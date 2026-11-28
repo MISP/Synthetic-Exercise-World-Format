@@ -257,6 +257,8 @@ Use the NACRE-01 walkthrough to load the Galaxies, document a synthetic port inc
 
 In NACRE-02, telecom defenders share URL and IP-port objects, replay proposed protections against synthetic traffic, and retire a withdrawn indicator. [Telecom indicator-sharing exercise](misp-exercise/telecom-defence.md)
 
+In NACRE-03, investigate an invoice lure, distinguish object references from correlations, and release a partner-event extension with one restricted attribute. [Invoice investigation exercise](misp-exercise/invoice-investigation.md)
+
 ## World extensions
 
 Select a preview to open its full-size SVG. Each extension guide includes a tabletop case and links to its MISP Galaxy definition and cluster collection. Extensions reference the base world's entities by UUID.
