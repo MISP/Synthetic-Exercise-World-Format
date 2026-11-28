@@ -2,6 +2,8 @@
 
 **NACRE-03** adapts the supplied MISP training into three 30-minute activities. Build and correlate a NovaCore investigation, extend a partner's event with your own assessment, and turn a source bulletin into a reviewed release. Each activity can be facilitated separately.
 
+Thanks to Koen Van Impe for the MISP user training on which this exercise is based. [cudeso.be](https://cudeso.be/)
+
 The case takes place in the fictional Asterin Union. It uses reserved domains, documentation addresses, and example hashes. The evidence is in this guide and the JSON fixtures. Treat the scenarios as records for analysis.
 
 ## Prepare the lab
