@@ -4,7 +4,9 @@ Use this walkthrough to load the Synthetic Exercise World Galaxy, build a synthe
 
 Use the latest version of MISP for the exercise. The screenshots show the MISP interface with MISP Book training data. Menu locations can vary by release. Use the named actions and the Nacre values from the walkthrough. [Latest MISP release](https://github.com/MISP/MISP/releases/latest)
 
-For a second walkthrough focused on defender decisions and indicator sharing, use the [NACRE-02 telecom exercise](telecom-defence.md).
+NACRE-02 covers defender decisions and indicator sharing. [Telecom exercise](telecom-defence.md)
+
+NACRE-03 covers object references, correlations, partner analysis, and reviewed release. [Invoice investigation](invoice-investigation.md)
 
 ## Prepare the exercise environment
 

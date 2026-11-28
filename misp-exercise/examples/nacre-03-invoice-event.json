@@ -1,0 +1,115 @@
+{
+  "Event": {
+    "uuid": "88516ece-90be-5bdb-b2cd-dd7fbd73dab2",
+    "info": "[EXERCISE] NACRE-03 · NovaCore invoice investigation",
+    "date": "2026-11-20",
+    "distribution": "0",
+    "threat_level_id": "4",
+    "analysis": "1",
+    "published": false,
+    "Object": [
+      {
+        "uuid": "b048726a-79cd-5d66-8961-db321876142a",
+        "name": "file",
+        "meta-category": "file",
+        "description": "File object describing a file with meta-information",
+        "template_uuid": "688c46fb-5edb-40a3-8273-1af7923e2215",
+        "template_version": "25",
+        "distribution": "5",
+        "comment": "Synthetic sandbox summary S01 reports this file and hash.",
+        "Attribute": [
+          {
+            "uuid": "c741544c-0eac-5498-9b32-b42d18897f41",
+            "category": "Payload delivery",
+            "type": "filename",
+            "object_relation": "filename",
+            "value": "Invoice-N03-051.pdf.exe",
+            "to_ids": false,
+            "disable_correlation": false,
+            "distribution": "5"
+          },
+          {
+            "uuid": "58195489-9305-578c-9f54-5f6f8078a6d9",
+            "category": "Payload delivery",
+            "type": "md5",
+            "object_relation": "md5",
+            "value": "8263d5c60fcf686d34eb45568f858e83",
+            "to_ids": false,
+            "disable_correlation": false,
+            "distribution": "5"
+          }
+        ],
+        "ObjectReference": [
+          {
+            "uuid": "ff682a6e-5ab5-5845-ae35-b9ffb8834bd1",
+            "object_uuid": "b048726a-79cd-5d66-8961-db321876142a",
+            "referenced_uuid": "931732dd-9f19-5593-a65f-eecc7a2c2a01",
+            "relationship_type": "downloaded-from",
+            "comment": "Proxy record P01 identifies the download."
+          },
+          {
+            "uuid": "3001630d-4044-5ebf-88c7-5097c08bf743",
+            "object_uuid": "b048726a-79cd-5d66-8961-db321876142a",
+            "referenced_uuid": "76a8a4c5-bfe6-53cd-af9b-2cb77660bb3f",
+            "relationship_type": "exfiltrates-to",
+            "comment": "Sandbox summary S01 reports this behavior in the synthetic sample."
+          }
+        ]
+      },
+      {
+        "uuid": "931732dd-9f19-5593-a65f-eecc7a2c2a01",
+        "name": "url",
+        "meta-category": "network",
+        "description": "url object describes an url along with its normalized field (like extracted using faup parsing library) and its metadata.",
+        "template_uuid": "60efb77b-40b5-4c46-871b-ed1ed999fce5",
+        "template_version": "10",
+        "distribution": "5",
+        "comment": "Synthetic proxy record P01 reports the download URL.",
+        "Attribute": [
+          {
+            "uuid": "3bc5cadf-fb47-5567-8b02-d7c4baa543f1",
+            "category": "Network activity",
+            "type": "url",
+            "object_relation": "url",
+            "value": "https://invoices.novamatrix.example/Invoice-N03-051.pdf.exe",
+            "to_ids": false,
+            "disable_correlation": false,
+            "distribution": "5"
+          }
+        ]
+      },
+      {
+        "uuid": "76a8a4c5-bfe6-53cd-af9b-2cb77660bb3f",
+        "name": "domain-ip",
+        "meta-category": "network",
+        "description": "A domain/hostname and IP address seen as a tuple in a specific time frame.",
+        "template_uuid": "43b3b146-77eb-4931-b4cc-b66c60f28734",
+        "template_version": "11",
+        "distribution": "5",
+        "comment": "Sandbox summary S01 gives the domain and address at observation time.",
+        "Attribute": [
+          {
+            "uuid": "58567aaf-427a-5c73-8a45-1807c5716f5a",
+            "category": "Network activity",
+            "type": "domain",
+            "object_relation": "domain",
+            "value": "sync.invoice-documents.example",
+            "to_ids": false,
+            "disable_correlation": false,
+            "distribution": "5"
+          },
+          {
+            "uuid": "aecd85d5-e94d-5efd-a980-271a22bd7fb5",
+            "category": "Network activity",
+            "type": "ip-dst",
+            "object_relation": "ip",
+            "value": "198.51.100.42",
+            "to_ids": false,
+            "disable_correlation": false,
+            "distribution": "5"
+          }
+        ]
+      }
+    ]
+  }
+}

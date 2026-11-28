@@ -1,0 +1,204 @@
+{
+  "response": [
+    {
+      "Event": {
+        "uuid": "ff451591-ae01-5db5-a52f-b04295a527e6",
+        "info": "[EXERCISE] NACRE-03 · NovaNimbus invoice lure",
+        "date": "2026-11-20",
+        "distribution": "1",
+        "threat_level_id": "4",
+        "analysis": "1",
+        "published": false,
+        "Object": [
+          {
+            "uuid": "192ecd40-a738-5e1e-bc6f-86e7feffa907",
+            "name": "file",
+            "meta-category": "file",
+            "description": "File object describing a file with meta-information",
+            "template_uuid": "688c46fb-5edb-40a3-8273-1af7923e2215",
+            "template_version": "25",
+            "distribution": "5",
+            "comment": "NovaNimbus recorded this filename and specimen hash.",
+            "Attribute": [
+              {
+                "uuid": "1f73c35a-22f9-5436-9a42-7a349f05a50c",
+                "category": "Payload delivery",
+                "type": "filename",
+                "object_relation": "filename",
+                "value": "Invoice-N03-copy.pdf.exe",
+                "to_ids": false,
+                "disable_correlation": false,
+                "distribution": "5"
+              },
+              {
+                "uuid": "25d09894-6bf1-566f-a42c-75338762b765",
+                "category": "Payload delivery",
+                "type": "md5",
+                "object_relation": "md5",
+                "value": "8263d5c60fcf686d34eb45568f858e83",
+                "to_ids": false,
+                "disable_correlation": false,
+                "distribution": "5"
+              }
+            ]
+          },
+          {
+            "uuid": "514f6677-9197-51ca-994a-a2d2018493f5",
+            "name": "domain-ip",
+            "meta-category": "network",
+            "description": "A domain/hostname and IP address seen as a tuple in a specific time frame.",
+            "template_uuid": "43b3b146-77eb-4931-b4cc-b66c60f28734",
+            "template_version": "11",
+            "distribution": "5",
+            "comment": "NovaNimbus observed this domain and address in its sandbox.",
+            "Attribute": [
+              {
+                "uuid": "a3e9bca2-bdec-5afc-bd18-8a339fc813dc",
+                "category": "Network activity",
+                "type": "domain",
+                "object_relation": "domain",
+                "value": "upload.statement-sync.example",
+                "to_ids": false,
+                "disable_correlation": false,
+                "distribution": "5"
+              },
+              {
+                "uuid": "3c7291c3-a48f-50db-9048-1b0776a997cf",
+                "category": "Network activity",
+                "type": "ip-dst",
+                "object_relation": "ip",
+                "value": "192.0.2.83",
+                "to_ids": false,
+                "disable_correlation": false,
+                "distribution": "5"
+              }
+            ]
+          }
+        ],
+        "Attribute": [
+          {
+            "uuid": "708de7fe-ba69-5ee9-bacc-6d81e3538f4b",
+            "category": "External analysis",
+            "type": "link",
+            "value": "https://reports.asterin.example/nacre-03/novanimbus-invoice",
+            "to_ids": false,
+            "disable_correlation": false,
+            "distribution": "5"
+          }
+        ],
+        "EventReport": [
+          {
+            "uuid": "651d920d-e3a6-58db-81ee-a6255e78f2f9",
+            "name": "Invoice lure investigation",
+            "distribution": "5",
+            "content": "NovaNimbus received a simulated invoice lure. The sandbox report records a connection to upload.statement-sync.example. The supplied evidence does not establish the transfer method. The sample hash may help compare the two incidents. Treat actor attribution as an open question."
+          }
+        ],
+        "Orgc": {
+          "name": "NovaNimbus SOC",
+          "uuid": "37e4a631-b458-547e-8ebf-a7579b7bc7c2"
+        }
+      }
+    },
+    {
+      "Event": {
+        "uuid": "6a21e836-6d29-5bbc-9ca4-ea8d67b24cf2",
+        "info": "[EXERCISE] NACRE-03 · NovaMatrix supplier payment phishing",
+        "date": "2026-11-20",
+        "distribution": "1",
+        "threat_level_id": "4",
+        "analysis": "1",
+        "published": false,
+        "Object": [
+          {
+            "uuid": "6e386430-1d99-59f1-a50a-ae77a161800e",
+            "name": "file",
+            "meta-category": "file",
+            "description": "File object describing a file with meta-information",
+            "template_uuid": "688c46fb-5edb-40a3-8273-1af7923e2215",
+            "template_version": "25",
+            "distribution": "5",
+            "comment": "NovaMatrix recorded a different example specimen.",
+            "Attribute": [
+              {
+                "uuid": "adee13ea-f445-5e2f-9272-703b8b3717f2",
+                "category": "Payload delivery",
+                "type": "filename",
+                "object_relation": "filename",
+                "value": "Payment-N03-notice.pdf.exe",
+                "to_ids": false,
+                "disable_correlation": false,
+                "distribution": "5"
+              },
+              {
+                "uuid": "f293cbf2-0fff-571f-9dce-d9b9926a2a2d",
+                "category": "Payload delivery",
+                "type": "md5",
+                "object_relation": "md5",
+                "value": "0c821e8e75c77df0f659ad3784477aa5",
+                "to_ids": false,
+                "disable_correlation": false,
+                "distribution": "5"
+              }
+            ]
+          },
+          {
+            "uuid": "c7e8151b-17c8-5a36-b6de-2ab8b47ea131",
+            "name": "domain-ip",
+            "meta-category": "network",
+            "description": "A domain/hostname and IP address seen as a tuple in a specific time frame.",
+            "template_uuid": "43b3b146-77eb-4931-b4cc-b66c60f28734",
+            "template_version": "11",
+            "distribution": "5",
+            "comment": "NovaMatrix recorded this destination address with a different domain.",
+            "Attribute": [
+              {
+                "uuid": "71f81cd9-1d84-53a2-abeb-4708e209cb6a",
+                "category": "Network activity",
+                "type": "domain",
+                "object_relation": "domain",
+                "value": "payments.supplier-check.example",
+                "to_ids": false,
+                "disable_correlation": false,
+                "distribution": "5"
+              },
+              {
+                "uuid": "6fae54d2-5f9c-59a8-af50-9348afbef5a4",
+                "category": "Network activity",
+                "type": "ip-dst",
+                "object_relation": "ip",
+                "value": "198.51.100.42",
+                "to_ids": false,
+                "disable_correlation": false,
+                "distribution": "5"
+              }
+            ]
+          }
+        ],
+        "Attribute": [
+          {
+            "uuid": "53503dbc-50eb-5437-bc3f-58747692e5f3",
+            "category": "External analysis",
+            "type": "link",
+            "value": "https://reports.asterin.example/nacre-03/novamatrix-supplier",
+            "to_ids": false,
+            "disable_correlation": false,
+            "distribution": "5"
+          }
+        ],
+        "EventReport": [
+          {
+            "uuid": "fdebeb62-c890-59d8-8636-597cf15c46e9",
+            "name": "Supplier message review",
+            "distribution": "5",
+            "content": "NovaMatrix reports a simulated supplier payment lure. Its connection shares a destination address with another observation. The distinct file hash and domain limit what can be inferred from that match."
+          }
+        ],
+        "Orgc": {
+          "name": "NovaMatrix SOC",
+          "uuid": "b937a39e-8a60-5adc-bbc0-0f28b8194259"
+        }
+      }
+    }
+  ]
+}
