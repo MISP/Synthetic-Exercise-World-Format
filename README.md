@@ -1,6 +1,6 @@
 # Synthetic Exercise World - Self-contained fictional world dataset for cyber exercises and standards documents.
 
-[Browse the world extensions and their maps](#world-extensions) · [Run an exercise in MISP](misp-exercise/README.md) · [Download the documentation PDF](https://misp.github.io/Synthetic-Exercise-World-Format/synthetic-exercise-world.pdf) · [Acknowledgements](acknowledgements/README.md)
+[Browse the world extensions and their maps](#world-extensions) · [Extension relationships](relationships/README.md) · [Run an exercise in MISP](misp-exercise/README.md) · [Download the documentation PDF](https://misp.github.io/Synthetic-Exercise-World-Format/synthetic-exercise-world.pdf) · [Acknowledgements](acknowledgements/README.md)
 
 ## Why the Synthetic Exercise World Format Matters
 
@@ -259,11 +259,13 @@ In NACRE-02, telecom defenders share URL and IP-port objects, replay proposed pr
 
 In NACRE-03, investigate an invoice lure, distinguish object references from correlations, and release a partner-event extension with one restricted attribute. [Invoice investigation exercise](misp-exercise/invoice-investigation.md)
 
+## Extension relationships
+
+The graph shows 187 direct references across 20 extensions. The [relationship guide](relationships/README.md) shows how to read the graph and lists the incoming and outgoing references for each extension.
+
+[Open the interactive explorer](relationships/explorer.html) or [view the overview graph](relationships/overview.svg). Select a line in the explorer to see the cluster names, relationship types and UUIDs behind it. The filters also cover links within each extension, links to the base world and Veyra.
+
 ## World extensions
-
-[View the extension relationship graph](relationships/overview.svg) · [Read the relationship review and regeneration guide](relationships/README.md)
-
-Open [the standalone explorer](relationships/index.html) locally to follow each line to the cluster names, relationship types, and UUIDs. The graph counts direct references between extensions. The explorer also covers links within each extension, links to the base world, and Veyra.
 
 Select a preview to open its full-size SVG. Each extension guide includes a tabletop case and links to its MISP Galaxy definition and cluster collection. Extensions reference the base world's entities by UUID.
 
@@ -303,7 +305,7 @@ Select a preview to open its full-size SVG. Each extension guide includes a tabl
 
 ## PDF documentation
 
-The PDF combines this README, the geographic atlas guide, and every extension guide. GitHub Pages serves the PDF from the latest published build of `main`. [Download the documentation PDF](https://misp.github.io/Synthetic-Exercise-World-Format/synthetic-exercise-world.pdf)
+The PDF combines this README, the geographic atlas, the MISP exercises, the relationship guide and every extension guide. GitHub Pages serves the PDF from the latest published build of `main`. [Download the documentation PDF](https://misp.github.io/Synthetic-Exercise-World-Format/synthetic-exercise-world.pdf)
 
 Pull request builds also attach the PDF as the `synthetic-exercise-world-pdf` artifact. [Build documentation PDF](https://github.com/MISP/Synthetic-Exercise-World-Format/actions/workflows/documentation-pdf.yml)
 

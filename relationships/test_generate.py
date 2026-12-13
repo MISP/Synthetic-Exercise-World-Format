@@ -59,7 +59,7 @@ class RelationshipTests(unittest.TestCase):
         svg = ElementTree.fromstring(outputs["overview.svg"])
         self.assertEqual(len(svg.findall(".//*[@data-source]")), 2)
         self.assertIn("Isolated", outputs["overview.svg"])
-        self.assertNotIn("<name>", outputs["index.html"])
+        self.assertNotIn("<name>", outputs["explorer.html"])
 
     def test_bad_links(self):
         for links, error in [

@@ -250,7 +250,7 @@ def render(data):
     base = {"type": BASE, "values": [
         {"uuid": uid, "value": v["value"]} for uid, v in sorted(data["nodes"].items()) if v["group"] == BASE
     ]}
-    return {"overview.svg": svg, "index.html": html, "base.json": json.dumps(base, indent=2) + "\n"}
+    return {"overview.svg": svg, "explorer.html": html, "base.json": json.dumps(base, indent=2) + "\n"}
 
 
 def main():

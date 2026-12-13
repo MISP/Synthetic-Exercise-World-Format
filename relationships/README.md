@@ -1,6 +1,6 @@
 # Nacre extension relationships
 
-[Open the full graph](overview.svg) or save [the standalone explorer](index.html) and open it in a browser. Select a count or line to see the records behind it. The filters also cover links within each extension, references to the base world, and the separate Veyra collection. Search by name, UUID, or relationship type.
+[Open the interactive explorer](explorer.html) or [view the full graph](overview.svg). Select a count or line to see the records behind it. The filters also cover links within each extension, references to the base world, and the separate Veyra collection. Search by name, UUID, or relationship type.
 
 [![Directed relationships between Nacre extensions, with counts for each pair and totals for each destination](overview.svg)](overview.svg)
 
@@ -62,7 +62,7 @@ python3 relationships/generate.py --check
 python3 -B -m unittest relationships.test_generate
 ```
 
-The first command writes `overview.svg`, `index.html` and the referenced UUID/name subset in `base.json` beside the script. Edit `template.html` for explorer changes. Use `--output-dir DIR` to write the three files elsewhere. The review and inventory above are a snapshot. Revisit them when the data changes.
+The first command writes `overview.svg`, `explorer.html` and the referenced UUID/name subset in `base.json` beside the script. Edit `template.html` for explorer changes. Use `--output-dir DIR` to write the three files elsewhere. The review and inventory above are a snapshot. Revisit them when the data changes.
 
 The generator discovers both halves of each local pair, indexes records by UUID, and checks destinations after loading all collections. Missing pairs, inconsistent metadata, duplicate or invalid UUIDs, malformed links, unresolved targets, self-links, duplicate triples and missing inverses for the roles listed in `INVERSES` fail the run. One-way internal `coordinates-with` links produce review notes. `--check` also fails on stale generated files without writing. Schema validation, guide comparisons, the geography validator and the scenario-specific checks above were separate review steps.
 
