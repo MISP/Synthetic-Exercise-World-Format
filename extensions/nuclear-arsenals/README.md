@@ -64,6 +64,7 @@ The `almanac-edition` record lists one example from each remaining extension. Th
 | [Electricity](../electricity/README.md#misp-galaxy) | Northwind Farms |
 | [Illicit drug production](../illicit-drugs/README.md#misp-galaxy) | Ilyndor case IP02 |
 | [Licit drug production](../licit-drugs/README.md#misp-galaxy) | Tidewell Medicines |
+| [Malware families and tools](../malware-tools/README.md#misp-galaxy) | MF01 · Vellum Tide |
 | [Marines](../marines/README.md#misp-galaxy) | Delta Marines Detachment |
 | [Microelectronics and computer manufacturing](../microelectronics/README.md#misp-galaxy) | Lantern W4 workstation |
 | [Military aviation](../military-aviation/README.md#misp-galaxy) | Sound Stores Service |

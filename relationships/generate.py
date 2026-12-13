@@ -15,6 +15,7 @@ BASE = "exercise-world"
 PREFIX = BASE + "-"
 ACTORS = PREFIX + "threat-actors"
 CAMPAIGNS = PREFIX + "campaigns"
+SOFTWARE = PREFIX + "malware-tools"
 ATTACK = "mitre-attack-pattern"
 
 # These roles have a specific inverse in the local model. Generic roles such
@@ -148,6 +149,69 @@ def check_campaigns(campaigns, records, edges):
         raise ValueError("Missing campaigns for one or more actors")
 
 
+def check_software(entries, records, edges):
+    """Reconcile software reports with campaign attributions and ATT&CK assignments."""
+    links = defaultdict(lambda: defaultdict(set))
+    for src, role, dst in edges:
+        links[src][role].add(dst)
+    campaigns = {k for k, v in records.items() if v["group"] == CAMPAIGNS}
+    vendors = {v["uuid"] for v in entries if v["meta"]["entity-type"] == ["surveillance-vendor"]}
+    contexts = {"malware-family": {"State-sponsored", "Surveillance vendor", "Cybercriminal"},
+                "exercise-tool": {"Dual-use tool"}}
+    coverage = {c: Counter() for c in campaigns}
+    products = defaultdict(set)
+    seen = set()
+    for entry in entries:
+        uid, meta = entry["uuid"], entry["meta"]
+        kind, = meta["entity-type"]
+        code, = meta["vendor-id" if uid in vendors else "software-id"]
+        if not code or code in seen or not entry["value"].startswith(code + " · "):
+            raise ValueError(f"{code}: invalid or duplicate catalogue ID")
+        seen.add(code)
+        if meta["mapping-status"] != ["synthetic"]:
+            raise ValueError(f"{code}: expected synthetic software catalogue data")
+        if uid in vendors:
+            continue
+        context, = meta["exercise-context"]
+        if context not in contexts.get(kind, set()):
+            raise ValueError(f"{code}: invalid software context")
+        refs = links[uid]
+        reports = refs["used-by"] & campaigns
+        creators = refs.get("created-by", set())
+        if context == "Surveillance vendor":
+            if len(creators) != 1 or not creators <= vendors:
+                raise ValueError(f"{code}: expected one surveillance vendor")
+            products[next(iter(creators))].add(uid)
+        elif creators:
+            raise ValueError(f"{code}: unexpected vendor")
+        actors = {a for c in reports for a in links[c]["attributed-to"]}
+        if not reports or refs["used-by"] != reports | actors | creators:
+            raise ValueError(f"{code}: inconsistent campaign, actor or vendor links")
+        patterns = refs["uses"]
+        if not patterns or any(records[t]["group"] != ATTACK for t in patterns):
+            raise ValueError(f"{code}: expected ATT&CK patterns")
+        ids = sorted(records[t]["external_id"] for t in patterns)
+        if ids != sorted(meta["technique-id"]):
+            raise ValueError(f"{code}: technique ID and UUID mismatch")
+        supported = set()
+        for campaign in reports:
+            overlap = patterns & links[campaign]["uses"]
+            if not overlap:
+                raise ValueError(f"{code}: no common technique with {records[campaign]['code']}")
+            supported.update(overlap)
+            coverage[campaign][kind] += 1
+        if supported != patterns:
+            raise ValueError(f"{code}: technique missing from related campaigns")
+        records[uid].update(context=context, techniques=ids, kind=kind, code=code)
+        if creators:
+            records[uid]["vendor"] = records[next(iter(creators))]["value"]
+    for vendor in vendors:
+        if not products[vendor] or links[vendor] != {"creates": products[vendor], "uses": products[vendor]}:
+            raise ValueError(f"{records[vendor]['value']}: inconsistent vendor relationships")
+    if any(counts != {"malware-family": 1, "exercise-tool": 1} for counts in coverage.values()):
+        raise ValueError("Expected one family and one tool for every campaign")
+
+
 def audit(root, base_path, attack_path=HERE / "attack.json"):
     records, groups, owners = {}, {}, {}
     edges = set()
@@ -175,6 +239,7 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
             actors[uid] = obj
 
     campaigns = []
+    software = []
     for group, top, galaxy, cluster in collections(root):
         if group in groups:
             raise ValueError(f"duplicate collection {group}")
@@ -217,6 +282,8 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
             check_profiles(values, actors, patterns)
         if group == CAMPAIGNS:
             campaigns = values
+        if group == SOFTWARE:
+            software = values
 
     if ACTORS in groups:
         targeting = {src for src, role, _ in edges if role == "targets"}
@@ -252,6 +319,8 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
 
     if campaigns:
         check_campaigns(campaigns, records, edges)
+    if software:
+        check_software(software, records, edges)
 
     # Keep every local record, but only referenced upstream records.
     targets = {dst for _, _, dst in edges}
@@ -286,7 +355,8 @@ def columns(pairs):
 
 def label(group):
     slug = group.removeprefix(PREFIX)
-    return {"datacenters": "Data centers", "civil-humanitarian": "Civil & humanitarian"}.get(
+    return {"datacenters": "Data centers", "civil-humanitarian": "Civil & humanitarian",
+            "malware-tools": "Malware & tools"}.get(
         slug, slug.replace("-", " ").capitalize()
     )
 
@@ -384,6 +454,8 @@ def focus_chart(data, group, pairs):
     if sources[ATTACK] and not sources[group]:
         # These profiles link directly to the external catalogue.
         metrics[2] = ("ATT&CK", sources[ATTACK], ink, "attack", group, ATTACK)
+    elif sources[ATTACK] and not sources[BASE]:
+        metrics[3] = ("ATT&CK", sources[ATTACK], ink, "attack", group, ATTACK)
     for j, (name, count, color, scope, source, target) in enumerate(metrics):
         x = 32 + j * 248
         if j == 2:
@@ -546,6 +618,68 @@ def actor_views(data, techniques):
     return {"compare.html": html, "actor-targets.svg": matrix, "actor-overlap.svg": "\n".join([*svg, "</svg>", ""])}
 
 
+def software_matrix(rows, actors):
+    """Group reports by software UUID and actor, retaining each campaign number."""
+    items = {}
+    cells = defaultdict(list)
+    for row in rows:
+        for item in row["software"]:
+            items[item["uuid"]] = item
+            cells[item["uuid"], row["actor"]].append(row["code"])
+    width = 550 + 36*len(actors)
+
+    def heading(item):
+        if item["kind"] == "exercise-tool":
+            return "Dual-use tools"
+        return item["context"] + " · " + item.get("vendor", "malware families")
+
+    categories = list(dict.fromkeys(heading(item) for item in sorted(items.values(), key=lambda i: i["code"])))
+    ordered = sorted(items.items(), key=lambda pair: (categories.index(heading(pair[1])), pair[1]["code"]))
+    height = 176 + 38*len(items) + 32*len(categories)
+    svg = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" '
+        'font-family="DejaVu Sans, sans-serif" fill="#eef6fa">',
+        '<title>Nacre · Malware families and tools by actor</title>',
+        '<desc>Columns identify actor profiles. Numbers in each cell identify the campaigns '
+        'reporting that software. ATT&amp;CK IDs cover the whole row.</desc>',
+        '<rect width="100%" height="100%" fill="#102334"/>',
+        '<text x="24" y="46" font-size="31" font-weight="700">Nacre · Malware families and tools</text>',
+        '<text x="24" y="80" font-size="17">Read down an actor column for campaign numbers (NC). '
+        'Read across to compare profiles. ATT&amp;CK IDs cover the whole row.</text>',
+        '<text x="24" y="120" font-size="15" font-weight="700">SOFTWARE  /  ACTOR (TA)</text>',
+        f'<text x="{width-280}" y="120" font-size="15" font-weight="700">MITRE ATT&amp;CK</text>',
+    ]
+    for j, actor in enumerate(actors):
+        number = actor.split()[0].removeprefix("TA-")
+        svg.append(f'<text x="{268+36*j}" y="120" font-size="14" text-anchor="middle">'
+                   f'<title>{escape(actor)}</title>{escape(number)}</text>')
+    y, context = 130, None
+    for uid, item in ordered:
+        color = "#89e3cc" if item["kind"] == "malware-family" else "#ffcb81"
+        title = heading(item)
+        if title != context:
+            context = title
+            svg.append(f'<text x="24" y="{y+22}" fill="{color}" font-weight="700" font-size="16">{escape(title)}</text>')
+            y += 32
+        svg.append(f'<g data-software="{uid}"><rect x="14" y="{y}" width="{width-28}" height="36" fill="#1d3547"/>'
+                   f'<text x="24" y="{y+23}" font-size="16">{escape(item["value"])}</text>'
+                   f'<text x="{width-280}" y="{y+23}" font-size="15">{escape(" · ".join(item["techniques"]))}</text>')
+        for j, actor in enumerate(actors):
+            codes = cells[uid, actor]
+            x = 251 + j*36
+            fill = color if codes else "#142b3c"
+            svg.append(f'<rect x="{x}" y="{y+1}" width="34" height="34" rx="4" fill="{fill}"/>')
+            for k, code in enumerate(codes):
+                baseline = y+23 if len(codes) == 1 else y+15+15*k
+                svg.append(f'<text x="{x+17}" y="{baseline}" text-anchor="middle" fill="#102334" '
+                           f'font-size="14" font-weight="700"><title>{escape(actor)} · {escape(code)}</title>'
+                           f'{escape(code.removeprefix("NC-"))}</text>')
+        svg.append('</g>')
+        y += 38
+    svg.append(f'<text x="24" y="{y+28}" font-size="16">Fictional exercise reports. Shared software alone cannot establish attribution.</text>')
+    return "\n".join([*svg, "</svg>", ""])
+
+
 def campaign_views(data):
     """Render a printable timeline and the same selectable bars in the standalone view."""
     nodes = data["nodes"]
@@ -553,6 +687,8 @@ def campaign_views(data):
     for src, role, dst in data["edges"]:
         if nodes[src]["group"] == CAMPAIGNS:
             links[src][role].append(dst)
+        elif nodes[src]["group"] == SOFTWARE and role == "used-by" and nodes[dst]["group"] == CAMPAIGNS:
+            links[dst]["software"].append({**nodes[src], "uuid": src})
     rows = []
     for uid, refs in links.items():
         actor, = refs["attributed-to"]
@@ -561,6 +697,7 @@ def campaign_views(data):
         techniques = [{"uuid": k, "id": nodes[k]["external_id"], "name": nodes[k]["value"].rsplit(" - ", 1)[0]}
                       for k in refs["uses"]]
         rows.append({**nodes[uid], "uuid": uid, "actor": nodes[actor]["value"].split(" · ")[0],
+                     "software": sorted(refs["software"], key=lambda s: s["code"]),
                      "actor_uuid": actor, "targets": sorted(targets, key=lambda t: t["name"]),
                      "techniques": sorted(techniques, key=lambda t: t["id"])})
     rows.sort(key=lambda r: (r["actor"], r["start"], r["code"]))
@@ -610,8 +747,12 @@ def campaign_views(data):
     timeline = "\n".join([*svg, "</svg>", ""])
     payload = json.dumps(rows, ensure_ascii=False).replace("<", r"\u003c")
     html = (HERE / "campaigns-template.html").read_text(encoding="utf-8")
-    return {"campaigns.svg": timeline,
-            "campaigns.html": html.replace("<!-- TIMELINE -->", timeline).replace("<!-- DATA -->", payload)}
+    files = {"campaigns.svg": timeline}
+    if SOFTWARE in data["groups"]:
+        files["software.svg"] = software_matrix(rows, actors)
+        html = html.replace("<!-- MATRIX -->", files["software.svg"])
+    files["campaigns.html"] = html.replace("<!-- TIMELINE -->", timeline).replace("<!-- DATA -->", payload)
+    return files
 
 
 def render(data):

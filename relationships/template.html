@@ -90,6 +90,7 @@ function nameOf(key) {
   if (key === 'mitre-attack-pattern') return 'MITRE ATT&CK';
   if (key === 'exercise-world') return 'Base world';
   const slug = key.slice('exercise-world-'.length);
+  if (slug === 'malware-tools') return 'Malware & tools';
   if (slug === 'datacenters') return 'Data centers';
   return slug[0].toUpperCase()+slug.slice(1).replaceAll('-', ' ');
 }
