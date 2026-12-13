@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="1128" viewBox="0 0 1040 1128" font-family="DejaVu Sans, sans-serif" fill="#162f46">
+<title>Direct relationships between Nacre extensions</title>
+<desc>Read from left to right. Each line counts directed relationships between two extensions.</desc>
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<text x="32" y="46.84" font-size="26" font-weight="700" fill="#162f46" text-anchor="start">Nacre  /  Extension relationships</text>
+<text x="32" y="78.44" font-size="16" font-weight="400" fill="#445f74" text-anchor="start">20 extensions    ·    30 directed pairs    ·    187 references between extensions</text>
+<text x="32" y="113.42" font-size="13" font-weight="700" fill="#51677a" text-anchor="start">SOURCE</text>
+<text x="280" y="113.42" font-size="13" font-weight="700" fill="#51677a" text-anchor="start">LINKS</text>
+<text x="728" y="113.42" font-size="13" font-weight="700" fill="#51677a" text-anchor="start">DESTINATION</text>
+<text x="947" y="113.42" font-size="13" font-weight="700" fill="#51677a" text-anchor="start">TOTAL</text>
+<rect x="21" y="125" width="300" height="74" rx="7" fill="#eaf0f5"/>
+<text x="32" y="167.44" font-size="16" font-weight="600" fill="#162f46" text-anchor="start">Air force</text>
+<rect x="21" y="208" width="300" height="52" rx="7" fill="#eaf0f5"/>
+<text x="32" y="239.44" font-size="16" font-weight="600" fill="#162f46" text-anchor="start">Space force</text>
+<rect x="21" y="269" width="300" height="30" rx="7" fill="#eaf0f5"/>
+<text x="32" y="289.44" font-size="16" font-weight="600" fill="#162f46" text-anchor="start">Military aviation</text>
+<rect x="21" y="308" width="300" height="74" rx="7" fill="#eaf0f5"/>
+<text x="32" y="350.44" font-size="16" font-weight="600" fill="#162f46" text-anchor="start">Seismic</text>
+<rect x="21" y="391" width="300" height="74" rx="7" fill="#eaf0f5"/>
+<text x="32" y="433.44" font-size="16" font-weight="600" fill="#162f46" text-anchor="start">Coast guard</text>
+<rect x="21" y="474" width="300" height="74" rx="7" fill="#eaf0f5"/>
+<text x="32" y="516.44" font-size="16" font-weight="600" fill="#162f46" text-anchor="start">Marines</text>
+<rect x="21" y="557" width="300" height="52" rx="7" fill="#eaf0f5"/>
+<text x="32" y="588.44" font-size="16" font-weight="600" fill="#162f46" text-anchor="start">Army</text>
+<rect x="21" y="618" width="300" height="74" rx="7" fill="#eaf0f5"/>
+<text x="32" y="660.44" font-size="16" font-weight="600" fill="#162f46" text-anchor="start">Satellite navigation</text>
+<rect x="21" y="701" width="300" height="30" rx="7" fill="#eaf0f5"/>
+<text x="32" y="721.44" font-size="16" font-weight="600" fill="#162f46" text-anchor="start">Navy</text>
+<rect x="21" y="740" width="300" height="30" rx="7" fill="#eaf0f5"/>
+<text x="32" y="760.44" font-size="16" font-weight="600" fill="#162f46" text-anchor="start">Oil refining</text>
+<rect x="21" y="779" width="300" height="30" rx="7" fill="#eaf0f5"/>
+<text x="32" y="799.44" font-size="16" font-weight="600" fill="#162f46" text-anchor="start">Water supply</text>
+<rect x="21" y="818" width="300" height="52" rx="7" fill="#eaf0f5"/>
+<text x="32" y="849.44" font-size="16" font-weight="600" fill="#162f46" text-anchor="start">Data centers</text>
+<rect x="21" y="879" width="300" height="96" rx="7" fill="#eaf0f5"/>
+<text x="32" y="932.44" font-size="16" font-weight="600" fill="#162f46" text-anchor="start">Civil &amp; humanitarian</text>
+<rect x="21" y="984" width="300" height="30" rx="7" fill="#eaf0f5"/>
+<text x="32" y="1004.44" font-size="16" font-weight="600" fill="#162f46" text-anchor="start">Satellite communications</text>
+<g data-source="exercise-world-air-force" data-target="exercise-world-army"><title>Air force → Army · part-of × 1</title>
+<text x="301" y="145.44" font-size="16" font-weight="700" fill="#11796e" text-anchor="middle">1</text>
+<path d="M325 140 C480 140 530 165.708 690 165.708" fill="none" stroke="#11796e" stroke-width="2.30" opacity=".82"/></g>
+<path d="M690 159.708 l13 6 -13 6 Z" fill="#11796e"/>
+<text x="728" y="171.148" font-size="16" font-weight="600" fill="#162f46" text-anchor="start">Army</text>
+<text x="995" y="171.828" font-size="18" font-weight="700" fill="#11796e" text-anchor="end">1</text>
+<g data-source="exercise-world-air-force" data-target="exercise-world-military-aviation"><title>Air force → Military aviation · has-liaison-at × 4</title>
+<text x="301" y="167.44" font-size="16" font-weight="700" fill="#425dad" text-anchor="middle">4</text>
+<path d="M325 162 C480 162 530 239.125 690 239.125" fill="none" stroke="#425dad" stroke-width="3.30" opacity=".82"/></g>
+<path d="M690 233.125 l13 6 -13 6 Z" fill="#425dad"/>
+<text x="728" y="244.565" font-size="16" font-weight="600" fill="#162f46" text-anchor="start">Military aviation</text>
+<text x="995" y="245.245" font-size="18" font-weight="700" fill="#425dad" text-anchor="end">4</text>
+<g data-source="exercise-world-space-force" data-target="exercise-world-air-force"><title>Space force → Air force · part-of × 1</title>
+<text x="301" y="228.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">1</text>
+<path d="M325 223 C480 223 530 312.542 690 312.542" fill="none" stroke="#b25324" stroke-width="2.30" opacity=".82"/></g>
+<path d="M690 306.542 l13 6 -13 6 Z" fill="#b25324"/>
+<text x="728" y="317.982" font-size="16" font-weight="600" fill="#162f46" text-anchor="start">Air force</text>
+<text x="995" y="318.662" font-size="18" font-weight="700" fill="#b25324" text-anchor="end">1</text>
+<g data-source="exercise-world-space-force" data-target="exercise-world-satellite-navigation"><title>Space force → Satellite navigation · has-liaison-at × 3, liaises-with × 3</title>
+<text x="301" y="250.44" font-size="16" font-weight="700" fill="#8554a2" text-anchor="middle">6</text>
+<path d="M325 245 C480 245 530 385.958 690 385.958" fill="none" stroke="#8554a2" stroke-width="3.75" opacity=".82"/></g>
+<path d="M690 379.958 l13 6 -13 6 Z" fill="#8554a2"/>
+<text x="728" y="391.398" font-size="16" font-weight="600" fill="#162f46" text-anchor="start">Satellite navigation</text>
+<text x="995" y="392.078" font-size="18" font-weight="700" fill="#8554a2" text-anchor="end">6</text>
+<g data-source="exercise-world-seismic" data-target="exercise-world-coast-guard"><title>Seismic → Coast guard · exercise-coordination-with × 1</title>
+<text x="301" y="328.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">1</text>
+<path d="M325 323 C480 323 530 459.375 690 459.375" fill="none" stroke="#27789d" stroke-width="2.30" opacity=".82"/></g>
+<path d="M690 453.375 l13 6 -13 6 Z" fill="#27789d"/>
+<text x="728" y="464.815" font-size="16" font-weight="600" fill="#162f46" text-anchor="start">Coast guard</text>
+<text x="995" y="465.495" font-size="18" font-weight="700" fill="#27789d" text-anchor="end">1</text>
+<g data-source="exercise-world-air-force" data-target="exercise-world-aviation"><title>Air force → Aviation · coordinates-with × 5, has-liaison-at × 1</title>
+<text x="301" y="189.44" font-size="16" font-weight="700" fill="#9d3e61" text-anchor="middle">6</text>
+<path d="M325 184 C480 184 530 532.792 690 532.792" fill="none" stroke="#9d3e61" stroke-width="3.75" opacity=".82"/></g>
+<g data-source="exercise-world-military-aviation" data-target="exercise-world-aviation"><title>Military aviation → Aviation · coordinates-with × 4, liaises-with × 4, reports-to × 4</title>
+<text x="301" y="289.44" font-size="16" font-weight="700" fill="#9d3e61" text-anchor="middle">12</text>
+<path d="M325 284 C480 284 530 532.792 690 532.792" fill="none" stroke="#9d3e61" stroke-width="4.76" opacity=".82"/></g>
+<g data-source="exercise-world-satellite-navigation" data-target="exercise-world-aviation"><title>Satellite navigation → Aviation · associated-with × 4</title>
+<text x="301" y="638.44" font-size="16" font-weight="700" fill="#9d3e61" text-anchor="middle">4</text>
+<path d="M325 633 C480 633 530 532.792 690 532.792" fill="none" stroke="#9d3e61" stroke-width="3.30" opacity=".82"/></g>
+<path d="M690 526.792 l13 6 -13 6 Z" fill="#9d3e61"/>
+<text x="728" y="538.232" font-size="16" font-weight="600" fill="#162f46" text-anchor="start">Aviation</text>
+<text x="995" y="538.912" font-size="18" font-weight="700" fill="#9d3e61" text-anchor="end">22</text>
+<g data-source="exercise-world-seismic" data-target="exercise-world-civil-humanitarian"><title>Seismic → Civil &amp; humanitarian · exercise-coordination-with × 1</title>
+<text x="301" y="350.44" font-size="16" font-weight="700" fill="#11796e" text-anchor="middle">1</text>
+<path d="M325 345 C480 345 530 606.208 690 606.208" fill="none" stroke="#11796e" stroke-width="2.30" opacity=".82"/></g>
+<g data-source="exercise-world-coast-guard" data-target="exercise-world-civil-humanitarian"><title>Coast guard → Civil &amp; humanitarian · coordinates-with × 3</title>
+<text x="301" y="411.44" font-size="16" font-weight="700" fill="#11796e" text-anchor="middle">3</text>
+<path d="M325 406 C480 406 530 606.208 690 606.208" fill="none" stroke="#11796e" stroke-width="3.03" opacity=".82"/></g>
+<g data-source="exercise-world-marines" data-target="exercise-world-civil-humanitarian"><title>Marines → Civil &amp; humanitarian · coordinates-with × 3</title>
+<text x="301" y="494.44" font-size="16" font-weight="700" fill="#11796e" text-anchor="middle">3</text>
+<path d="M325 489 C480 489 530 606.208 690 606.208" fill="none" stroke="#11796e" stroke-width="3.03" opacity=".82"/></g>
+<g data-source="exercise-world-army" data-target="exercise-world-civil-humanitarian"><title>Army → Civil &amp; humanitarian · has-liaison-at × 2</title>
+<text x="301" y="577.44" font-size="16" font-weight="700" fill="#11796e" text-anchor="middle">2</text>
+<path d="M325 572 C480 572 530 606.208 690 606.208" fill="none" stroke="#11796e" stroke-width="2.71" opacity=".82"/></g>
+<path d="M690 600.208 l13 6 -13 6 Z" fill="#11796e"/>
+<text x="728" y="611.648" font-size="16" font-weight="600" fill="#162f46" text-anchor="start">Civil &amp; humanitarian</text>
+<text x="995" y="612.328" font-size="18" font-weight="700" fill="#11796e" text-anchor="end">9</text>
+<g data-source="exercise-world-coast-guard" data-target="exercise-world-navy"><title>Coast guard → Navy · part-of × 1</title>
+<text x="301" y="433.44" font-size="16" font-weight="700" fill="#425dad" text-anchor="middle">1</text>
+<path d="M325 428 C480 428 530 679.625 690 679.625" fill="none" stroke="#425dad" stroke-width="2.30" opacity=".82"/></g>
+<g data-source="exercise-world-marines" data-target="exercise-world-navy"><title>Marines → Navy · part-of × 3</title>
+<text x="301" y="516.44" font-size="16" font-weight="700" fill="#425dad" text-anchor="middle">3</text>
+<path d="M325 511 C480 511 530 679.625 690 679.625" fill="none" stroke="#425dad" stroke-width="3.03" opacity=".82"/></g>
+<path d="M690 673.625 l13 6 -13 6 Z" fill="#425dad"/>
+<text x="728" y="685.065" font-size="16" font-weight="600" fill="#162f46" text-anchor="start">Navy</text>
+<text x="995" y="685.745" font-size="18" font-weight="700" fill="#425dad" text-anchor="end">4</text>
+<g data-source="exercise-world-seismic" data-target="exercise-world-transport"><title>Seismic → Transport · exercise-coordination-with × 1, hosted-at × 1</title>
+<text x="301" y="372.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">2</text>
+<path d="M325 367 C480 367 530 753.042 690 753.042" fill="none" stroke="#b25324" stroke-width="2.71" opacity=".82"/></g>
+<g data-source="exercise-world-coast-guard" data-target="exercise-world-transport"><title>Coast guard → Transport · has-liaison-at × 4</title>
+<text x="301" y="455.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">4</text>
+<path d="M325 450 C480 450 530 753.042 690 753.042" fill="none" stroke="#b25324" stroke-width="3.30" opacity=".82"/></g>
+<g data-source="exercise-world-marines" data-target="exercise-world-transport"><title>Marines → Transport · coordinates-with × 3</title>
+<text x="301" y="538.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">3</text>
+<path d="M325 533 C480 533 530 753.042 690 753.042" fill="none" stroke="#b25324" stroke-width="3.03" opacity=".82"/></g>
+<g data-source="exercise-world-army" data-target="exercise-world-transport"><title>Army → Transport · coordinates-with × 2, has-liaison-at × 3</title>
+<text x="301" y="599.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">5</text>
+<path d="M325 594 C480 594 530 753.042 690 753.042" fill="none" stroke="#b25324" stroke-width="3.54" opacity=".82"/></g>
+<g data-source="exercise-world-satellite-navigation" data-target="exercise-world-transport"><title>Satellite navigation → Transport · associated-with × 4</title>
+<text x="301" y="660.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">4</text>
+<path d="M325 655 C480 655 530 753.042 690 753.042" fill="none" stroke="#b25324" stroke-width="3.30" opacity=".82"/></g>
+<g data-source="exercise-world-navy" data-target="exercise-world-transport"><title>Navy → Transport · has-liaison-at × 4</title>
+<text x="301" y="721.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">4</text>
+<path d="M325 716 C480 716 530 753.042 690 753.042" fill="none" stroke="#b25324" stroke-width="3.30" opacity=".82"/></g>
+<g data-source="exercise-world-civil-humanitarian" data-target="exercise-world-transport"><title>Civil &amp; humanitarian → Transport · stages-supplies-via × 4, uses-transport-route × 1</title>
+<text x="301" y="899.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">5</text>
+<path d="M325 894 C480 894 530 753.042 690 753.042" fill="none" stroke="#b25324" stroke-width="3.54" opacity=".82"/></g>
+<path d="M690 747.042 l13 6 -13 6 Z" fill="#b25324"/>
+<text x="728" y="758.482" font-size="16" font-weight="600" fill="#162f46" text-anchor="start">Transport</text>
+<text x="995" y="759.162" font-size="18" font-weight="700" fill="#b25324" text-anchor="end">27</text>
+<g data-source="exercise-world-oil-refining" data-target="exercise-world-electricity"><title>Oil refining → Electricity · draws-power-from × 6, supplies-fuel-to × 1</title>
+<text x="301" y="760.44" font-size="16" font-weight="700" fill="#8554a2" text-anchor="middle">7</text>
+<path d="M325 755 C480 755 530 826.458 690 826.458" fill="none" stroke="#8554a2" stroke-width="3.95" opacity=".82"/></g>
+<g data-source="exercise-world-water-supply" data-target="exercise-world-electricity"><title>Water supply → Electricity · draws-power-from × 6</title>
+<text x="301" y="799.44" font-size="16" font-weight="700" fill="#8554a2" text-anchor="middle">6</text>
+<path d="M325 794 C480 794 530 826.458 690 826.458" fill="none" stroke="#8554a2" stroke-width="3.75" opacity=".82"/></g>
+<g data-source="exercise-world-datacenters" data-target="exercise-world-electricity"><title>Data centers → Electricity · draws-from × 10</title>
+<text x="301" y="838.44" font-size="16" font-weight="700" fill="#8554a2" text-anchor="middle">10</text>
+<path d="M325 833 C480 833 530 826.458 690 826.458" fill="none" stroke="#8554a2" stroke-width="4.46" opacity=".82"/></g>
+<g data-source="exercise-world-civil-humanitarian" data-target="exercise-world-electricity"><title>Civil &amp; humanitarian → Electricity · draws-power-from × 12</title>
+<text x="301" y="921.44" font-size="16" font-weight="700" fill="#8554a2" text-anchor="middle">12</text>
+<path d="M325 916 C480 916 530 826.458 690 826.458" fill="none" stroke="#8554a2" stroke-width="4.76" opacity=".82"/></g>
+<path d="M690 820.458 l13 6 -13 6 Z" fill="#8554a2"/>
+<text x="728" y="831.898" font-size="16" font-weight="600" fill="#162f46" text-anchor="start">Electricity</text>
+<text x="995" y="832.578" font-size="18" font-weight="700" fill="#8554a2" text-anchor="end">35</text>
+<g data-source="exercise-world-satellite-navigation" data-target="exercise-world-telecom"><title>Satellite navigation → Telecom · associated-with × 2</title>
+<text x="301" y="682.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">2</text>
+<path d="M325 677 C480 677 530 899.875 690 899.875" fill="none" stroke="#27789d" stroke-width="2.71" opacity=".82"/></g>
+<g data-source="exercise-world-datacenters" data-target="exercise-world-telecom"><title>Data centers → Telecom · local-handoff-to × 8, operated-by × 3, owned-by × 4, provided-by × 14, uses-fiber-route × 13</title>
+<text x="301" y="860.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">42</text>
+<path d="M325 855 C480 855 530 899.875 690 899.875" fill="none" stroke="#27789d" stroke-width="7.78" opacity=".82"/></g>
+<g data-source="exercise-world-civil-humanitarian" data-target="exercise-world-telecom"><title>Civil &amp; humanitarian → Telecom · uses-telecom-provider × 12</title>
+<text x="301" y="943.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">12</text>
+<path d="M325 938 C480 938 530 899.875 690 899.875" fill="none" stroke="#27789d" stroke-width="4.76" opacity=".82"/></g>
+<g data-source="exercise-world-satellite-communications" data-target="exercise-world-telecom"><title>Satellite communications → Telecom · hands-off-to × 7, provides-fallback-for × 2</title>
+<text x="301" y="1004.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">9</text>
+<path d="M325 999 C480 999 530 899.875 690 899.875" fill="none" stroke="#27789d" stroke-width="4.30" opacity=".82"/></g>
+<path d="M690 893.875 l13 6 -13 6 Z" fill="#27789d"/>
+<text x="728" y="905.315" font-size="16" font-weight="600" fill="#162f46" text-anchor="start">Telecom</text>
+<text x="995" y="905.995" font-size="18" font-weight="700" fill="#27789d" text-anchor="end">65</text>
+<g data-source="exercise-world-civil-humanitarian" data-target="exercise-world-water-supply"><title>Civil &amp; humanitarian → Water supply · receives-water-from × 12</title>
+<text x="301" y="965.44" font-size="16" font-weight="700" fill="#9d3e61" text-anchor="middle">12</text>
+<path d="M325 960 C480 960 530 973.292 690 973.292" fill="none" stroke="#9d3e61" stroke-width="4.76" opacity=".82"/></g>
+<path d="M690 967.292 l13 6 -13 6 Z" fill="#9d3e61"/>
+<text x="728" y="978.732" font-size="16" font-weight="600" fill="#162f46" text-anchor="start">Water supply</text>
+<text x="995" y="979.412" font-size="18" font-weight="700" fill="#9d3e61" text-anchor="end">12</text>
+<path d="M32 1033 H1008" stroke="#cad6de"/>
+<text x="32" y="1060.1" font-size="15" font-weight="400" fill="#162f46" text-anchor="start">Communities  ·  No direct links to other extensions</text>
+<text x="32" y="1084.1" font-size="15" font-weight="400" fill="#162f46" text-anchor="start">Country flags  ·  No direct links to other extensions</text>
+<text x="32" y="1116.42" font-size="13" font-weight="400" fill="#51677a" text-anchor="start">Source: Synthetic Exercise World  ·  CC BY 4.0  ·  Each link follows related[].dest-uuid.</text>
+</svg>

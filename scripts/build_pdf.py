@@ -60,6 +60,7 @@ def nodes(tree):
 def prepare_chapters(work, readme, revision):
     source_root = "README.md"
     atlas = "geography/README.md"
+    relationships = "relationships/README.md"
     exercise = "misp-exercise/README.md"
     telecom_exercise = "misp-exercise/telecom-defence.md"
     invoice_exercise = "misp-exercise/invoice-investigation.md"
@@ -70,6 +71,7 @@ def prepare_chapters(work, readme, revision):
     chapters = {
         source_root: "index",
         atlas: "geographic-atlas",
+        relationships: "extension-relationships",
         exercise: "misp-exercise",
         telecom_exercise: "telecom-defence",
         invoice_exercise: "invoice-investigation",
@@ -117,6 +119,8 @@ def prepare_chapters(work, readme, revision):
             if not destination.exists():
                 shutil.copyfile(resource, destination)
             return path
+        if path == "relationships/explorer.html":
+            return f"https://misp.github.io/Synthetic-Exercise-World-Format/{path}"
         if path in chapters:
             identifier = section_ids.get((path, unquote(url.fragment))) if url.fragment else chapters[path]
             if not identifier:
@@ -145,7 +149,9 @@ def prepare_chapters(work, readme, revision):
         "misp-exercise.qmd",
         "telecom-defence.qmd",
         "invoice-investigation.qmd",
-        {"part": "World extensions", "chapters": [f"{chapters[guide]}.qmd" for guide in guides]},
+        {"part": "World extensions", "chapters": [
+            f"{chapters[guide]}.qmd" for guide in [relationships, *guides]
+        ]},
         "acknowledgements.qmd",
     ]
 

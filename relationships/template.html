@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nacre · Extension relationships</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#e8eef3;color:#162f46;font:15px/1.45 system-ui,sans-serif}
+main{display:grid;grid-template-columns: minmax(0, 1.65fr) minmax(390px,1fr);max-width:1700px;margin:auto;gap:16px;padding:16px}
+figure,section{margin:0;border:1px solid #d5dfe6;border-radius:12px;background:white;overflow:hidden}
+figure{background:#f8fafc;align-self:start}
+svg{display:block;width:100%;height:auto}
+g[data-source]{cursor:pointer}
+g.muted{opacity:.17}
+g.muted:hover,g.muted:focus{opacity:1}
+g[data-source]:hover path,g[data-source]:focus path{opacity:1;stroke-width:7}
+section{display:flex;flex-direction:column;max-height:calc(100vh - 32px);position:sticky;top:16px}
+header{padding:20px}
+h1{font-size:21px;margin:0}
+p{margin:6px 0 15px;color:#476378}
+form{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+label{min-width:0;font-size:13px;font-weight:600}
+select,input,button{font:14px system-ui;background:white;border:1px solid #aebfcc;color:inherit;padding:8px;border-radius:6px;width:100%;margin-top:3px}
+button{color:#11685e;cursor:pointer;width:auto;font-weight:600;margin:0;padding:5px 12px}
+button:hover{background:#e2f5ef}
+input{grid-column:span 2}
+.summary{display:flex;align-items:center;justify-content:space-between;margin-top:16px}
+ol{overflow:auto;margin:0;list-style:none;padding:0;border-top:1px solid #d5dfe6}
+li{padding:14px 20px;border-bottom:1px solid #d5dfe6;overflow-wrap:anywhere}
+li:nth-child(odd){background:#f8fafc}
+small,code{display:block;color:#476378}
+code{font-size:12px;user-select:all}
+strong{display:inline-block;color:#10685f;background:#e1f4ef;border-radius:4px;padding:2px 6px;margin:6px 0;font-size:13px}
+@media(max-width:980px){main{grid-template-columns:100%;padding:8px}section{max-height:85vh;position:static}figure{overflow:auto}svg{min-width:715px}}
+@media(max-width:520px){header{padding:14px}select{font-size:13px;padding:7px 3px}}
+@media(max-height:600px){section{position:static;max-height:none}ol{max-height:70vh}}
+</style>
+<main>
+<figure><!-- GRAPH --></figure>
+<section>
+<header>
+<h1>Trace relationships</h1>
+<p>Select a count or line on the graph to see its records. Use the filters to include internal, base-world and Veyra links.</p>
+<form>
+<label>Scope<select id="scope">
+<option value="cross">Cross-extension</option>
+<option value="within">Internal</option>
+<option value="base">To base world</option>
+<option value="root">Root collections</option>
+<option value="">All local links</option>
+</select></label>
+<label>Relationship<select id="role"><option value="">All types</option></select></label>
+<label>Source<select id="source"><option value="">All sources</option></select></label>
+<label>Destination<select id="target"><option value="">All destinations</option></select></label>
+<input type="search" id="query" placeholder="Find a name, type or UUID" aria-label="Find a name, type or UUID">
+</form>
+<div class="summary"><b aria-live="polite" id="count"></b><button id="reset">Reset</button></div>
+</header>
+<ol></ol>
+</section>
+</main>
+<script type="application/json" id="records"><!-- DATA --></script>
+<script>
+const {nodes, edges, groups} = JSON.parse(document.querySelector('#records').textContent);
+const field = id => document.getElementById(id);
+const list = document.querySelector('ol');
+const lines = document.querySelectorAll('g[data-source]');
+const nameOf = key => key === 'exercise-world' ? 'Base world' : key.slice('exercise-world-'.length);
+const links = edges.map(([from, role, to]) => {
+  const source = nodes[from].group, target = nodes[to].group;
+  let scope = 'cross';
+  if (groups[source].scope === 'root' || groups[target]?.scope === 'root') scope = 'root';
+  else if (target === 'exercise-world') scope = 'base';
+  else if (source === target) scope = 'within';
+  const search = [from, to, nodes[from].value, nodes[to].value, role, source, target].join(' ').toLowerCase();
+  return {from, to, source, target, role, scope, search};
+}).sort((a,b) => a.source.localeCompare(b.source) || nodes[a.from].value.localeCompare(nodes[b.from].value));
+function options(key, rows) {
+  const select = field(key);
+  select.length = 1;
+  for (const id of [...new Set(rows.map(row => row[key]))].sort())
+    select.add(new Option(key === 'role' ? id : nameOf(id), id));
+}
+function scopeChanged() {
+  const rows = links.filter(row => !field('scope').value || row.scope === field('scope').value);
+  for (const key of ['role','source','target']) options(key, rows);
+}
+function append(item, tag, text) {
+  const child = document.createElement(tag);
+  child.textContent = text;
+  item.append(child);
+}
+function endpoint(item, id) {
+  append(item, 'small', nameOf(nodes[id].group));
+  append(item, 'b', nodes[id].value);
+  append(item, 'code', id);
+}
+function show() {
+  const query = field('query').value.trim().toLowerCase();
+  const matches = links.filter(row => ['scope','role','source','target'].every(
+    k => !field(k).value || field(k).value === row[k]) && row.search.includes(query));
+  const visible = new Set(matches.filter(r => r.scope === 'cross').map(r => r.source+' '+r.target));
+  for (const line of lines)
+    line.classList.toggle('muted', !visible.has(line.dataset.source+' '+line.dataset.target));
+  field('count').textContent = matches.length + (matches.length === 1 ? ' relationship' : ' relationships');
+  list.replaceChildren();
+  list.scrollTop = 0;
+  for (const {from, role, to} of matches) {
+    const item = document.createElement('li');
+    endpoint(item, from);
+    append(item, 'strong', '↓ '+role);
+    endpoint(item, to);
+    list.append(item);
+  }
+  if (!matches.length) append(list, 'li', 'No matching records. Clear a filter or change the scope.');
+}
+function reset() {
+  document.querySelector('form').reset();
+  scopeChanged();
+}
+for (const line of lines) {
+  line.setAttribute('tabindex','0');
+  line.setAttribute('role','button');
+  line.setAttribute('aria-label',line.querySelector('title').textContent);
+  line.onclick = () => {
+    reset();
+    field('source').value = line.dataset.source;
+    field('target').value = line.dataset.target;
+    show();
+    if (matchMedia('(max-width:980px)').matches) document.querySelector('section').scrollIntoView();
+  };
+  line.onkeydown = e => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); line.onclick(); }
+  };
+}
+field('scope').oninput = scopeChanged;
+document.querySelector('form').oninput = show;
+document.querySelector('form').onsubmit = e => e.preventDefault();
+field('reset').onclick = () => {reset();show();};
+reset();
+show();
+</script>
+</html>

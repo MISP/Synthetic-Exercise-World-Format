@@ -28,6 +28,9 @@ jobs:
           version: "1.9.38"
           tinytex: false
 
+      - name: Check relationship graph and explorer
+        run: python3 relationships/generate.py --check
+
       - name: Build PDF
         run: python3 scripts/build_pdf.py --revision "$GITHUB_SHA"
 
@@ -44,10 +47,15 @@ jobs:
       - name: Build the Jekyll site
         uses: actions/jekyll-build-pages@v1
 
-      - name: Check the published files and download link
+      - name: Check the published PDF and relationship pages
         run: |
           cmp _book/synthetic-exercise-world.pdf _site/synthetic-exercise-world.pdf
           grep -Fq 'href="https://misp.github.io/Synthetic-Exercise-World-Format/synthetic-exercise-world.pdf"' _site/index.html
+          grep -Eq 'href="[^"]*/relationships/"' _site/index.html
+          grep -Fq 'id="relationship-review"' _site/relationships/index.html
+          grep -Eq 'href="[^"]*/relationships/explorer.html"' _site/relationships/index.html
+          cmp relationships/overview.svg _site/relationships/overview.svg
+          cmp relationships/explorer.html _site/relationships/explorer.html
 
       - name: Upload GitHub Pages site
         uses: actions/upload-pages-artifact@v5
