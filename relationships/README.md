@@ -32,9 +32,17 @@ The 23 software records have 80 `used-by` links to campaigns, 65 to distinct act
 
 [Open the incident timeline](incidents.html) · [View the printable chart](incidents.svg) · [Read the exercise guide](../extensions/cyber-incidents/README.md)
 
-The [incident chart](explorer.html?extension=cyber-incidents) shows 520 outgoing links. Each of the 120 cases belongs to a campaign, names an actor profile and affects one record. The remaining 160 associations identify software mentioned in the reports. Filter by `affects` to see the 57 distinct affected records across 15 extensions. The Almanac adds one incoming index entry.
+The [incident chart](explorer.html?extension=cyber-incidents) shows 520 outgoing links. Each of the 120 cases belongs to a campaign, names an actor profile and affects one record. The remaining 160 associations identify software mentioned in the reports. Filter by `affects` to see the 57 distinct affected records across 15 extensions. CTI reports add 160 incoming citations and the Almanac adds one incoming index entry.
 
 Use the timeline to compare occurrence and reporting dates. A late report can refer to an incident that occurred within the campaign window. Severity reflects recovery time and confidence qualifies attribution.
+
+## CTI providers and intelligence reports
+
+[Compare publications](reports.html) · [View the printable matrix](reports.svg) · [Read the exercise guide](../extensions/cti-reports/README.md)
+
+The [CTI chart](explorer.html?extension=cti-reports) has 160 internal publication links between eight providers and 80 reports. The reports have 160 `documents` links to incident records, 80 campaign mentions and 80 actor mentions. The Almanac indexes one publisher.
+
+The `mentions` links describe what the publisher claims. Some are deliberately incorrect. To check a report, follow `documents` and compare the incident’s `part-of` and `attributed-to` links with the two mentions. Compare recovery time with the sum for the cited cases. **Check claims** displays that comparison without changing the source records.
 
 ## Microelectronics
 
@@ -70,9 +78,9 @@ The graph counts one link per source UUID, relationship type and destination UUI
 
 ## Relationship review
 
-The 31 extension galaxy and cluster pairs contain **686 records and 3,063 directed relationships**. Of these, 1,145 stay within their own extension, 342 point to the base world, 338 point to MITRE ATT&CK and 1,238 cross between extensions. Those 1,238 links cover 135 ordered extension pairs, 1,231 distinct ordered record pairs and 38 relationship types.
+The 32 extension galaxy and cluster pairs contain **774 records and 3,544 directed relationships**. Of these, 1,305 stay within their own extension, 342 point to the base world, 338 point to MITRE ATT&CK and 1,559 cross between extensions. Those 1,559 links cover 139 ordered extension pairs, 1,552 distinct ordered record pairs and 40 relationship types.
 
-**Publication links.** The [Nacre Almanac](../extensions/nuclear-arsenals/README.md) accounts for 39 cross-extension links. Ten declarations reference their country flags through `illustrated-by`. The edition’s 29 `has-index-entry` references identify other subjects in the publication. Of the other 1,199 links, 520 originate in [cyber incidents](../extensions/cyber-incidents/README.md), 145 originate in [malware families and tools](../extensions/malware-tools/README.md), 120 originate in [campaigns](../extensions/campaigns/README.md), 80 originate in [threat actors](../extensions/threat-actors/README.md), 52 originate in [microelectronics](../extensions/microelectronics/README.md) and 28 connect [agriculture and food production](../extensions/agriculture/README.md) to utility districts, freight services and community recipients.
+**Publication links.** The [Nacre Almanac](../extensions/nuclear-arsenals/README.md) accounts for 40 cross-extension links. Ten declarations reference their country flags through `illustrated-by`. The edition’s 30 `has-index-entry` references identify other subjects in the publication. Of the other 1,519 links, 520 originate in [cyber incidents](../extensions/cyber-incidents/README.md), 320 in [CTI reports](../extensions/cti-reports/README.md), 145 originate in [malware families and tools](../extensions/malware-tools/README.md), 120 originate in [campaigns](../extensions/campaigns/README.md), 80 originate in [threat actors](../extensions/threat-actors/README.md), 52 originate in [microelectronics](../extensions/microelectronics/README.md) and 28 connect [agriculture and food production](../extensions/agriculture/README.md) to utility districts, freight services and community recipients.
 
 **One pattern needs a decision.** In [Space Force](../extensions/space-force/clusters/exercise-world-space-force.json#L57-L64), Asterin Orbital Service has outgoing `coordinates-with` links to Caelum Space Coordination Wing and Velkar Orbital Liaison Office. Neither has a return link. The other 14 within-collection pairs using this role are recorded in both directions. An outgoing-only lookup from Caelum or Velkar will miss Asterin. If the desks are peers, add both return links and bump the galaxy and cluster versions together. If Asterin is the designated reporting lead, document the direction in the [guide](../extensions/space-force/README.md#misp-galaxy). The graph preserves the two original links.
 
@@ -80,7 +88,7 @@ The 31 extension galaxy and cluster pairs contain **686 records and 3,063 direct
 
 **A reference does not guarantee available service.** Telecom receives 114 references, including 42 from data centers. For example, Tideport Colocation circuit C12 points to the unlit F08 reserve. Check service state and access policy before interpreting a path as usable. The [data center guide](../extensions/datacenters/README.md#telecom-and-fiber-access) describes the distinction.
 
-**Coverage.** All 31 extensions form one connected group when ignoring direction. Communities and Country flags receive links from the almanac extension and still point only to the base world. The root [Veyra collection](../clusters/exercise-world-veyra.json) adds seven records, 11 internal links and three surface country links. It sits outside `extensions/` and is counted separately. The explorer therefore contains 3,077 links originating in this repository. It omits relationships originating in either upstream collection.
+**Coverage.** All 32 extensions form one connected group when ignoring direction. Communities and Country flags receive links from the almanac extension and still point only to the base world. The root [Veyra collection](../clusters/exercise-world-veyra.json) adds seven records, 11 internal links and three surface country links. It sits outside `extensions/` and is counted separately. The explorer therefore contains 3,558 links originating in this repository. It omits relationships originating in either upstream collection.
 
 ### Inventory
 
@@ -93,13 +101,14 @@ Select a name to open its chart in the explorer. “Out” and “In” count on
 | [Army](explorer.html?extension=army) | 5 | 2 | 5 | 7 | 2 |
 | [Arms manufacturers](explorer.html?extension=arms-manufacturers) | 12 | 18 | 12 | 5 | 1 |
 | [Aviation](explorer.html?extension=aviation) | 37 | 147 | 10 | 0 | 49 |
-| [Campaigns](explorer.html?extension=campaigns) | 40 | 0 | 0 | 120 | 201 |
+| [Campaigns](explorer.html?extension=campaigns) | 40 | 0 | 0 | 120 | 281 |
 | [Chemical industry](explorer.html?extension=chemical-industry) | 20 | 52 | 6 | 34 | 12 |
 | [Civil and humanitarian](explorer.html?extension=civil-humanitarian) | 13 | 2 | 12 | 41 | 35 |
 | [Coast guard](explorer.html?extension=coast-guard) | 4 | 2 | 4 | 8 | 5 |
 | [Communities](explorer.html?extension=communities) | 11 | 0 | 50 | 0 | 1 |
 | [Country flags](explorer.html?extension=country-flags) | 10 | 0 | 10 | 0 | 10 |
-| [Cyber incidents](explorer.html?extension=cyber-incidents) | 120 | 0 | 0 | 520 | 1 |
+| [CTI providers and intelligence reports](explorer.html?extension=cti-reports) | 88 | 160 | 0 | 320 | 1 |
+| [Cyber incidents](explorer.html?extension=cyber-incidents) | 120 | 0 | 0 | 520 | 161 |
 | [Data centers](explorer.html?extension=datacenters) | 34 | 51 | 19 | 52 | 52 |
 | [Electricity](explorer.html?extension=electricity) | 40 | 80 | 10 | 0 | 80 |
 | [Illicit drugs](explorer.html?extension=illicit-drugs) | 12 | 20 | 4 | 16 | 7 |
@@ -109,22 +118,22 @@ Select a name to open its chart in the explorer. “Out” and “In” count on
 | [Microelectronics](explorer.html?extension=microelectronics) | 51 | 203 | 31 | 52 | 20 |
 | [Military aviation](explorer.html?extension=military-aviation) | 19 | 48 | 10 | 12 | 5 |
 | [Navy](explorer.html?extension=navy) | 4 | 2 | 4 | 4 | 5 |
-| [Nuclear arsenals](explorer.html?extension=nuclear-arsenals) | 11 | 10 | 10 | 39 | 0 |
+| [Nuclear arsenals](explorer.html?extension=nuclear-arsenals) | 11 | 10 | 10 | 40 | 0 |
 | [Oil refining](explorer.html?extension=oil-refining) | 34 | 68 | 23 | 9 | 13 |
 | [Satellite communications](explorer.html?extension=satellite-communications) | 31 | 121 | 7 | 9 | 12 |
 | [Satellite navigation](explorer.html?extension=satellite-navigation) | 19 | 120 | 10 | 10 | 19 |
 | [Seismic](explorer.html?extension=seismic) | 14 | 15 | 14 | 4 | 1 |
 | [Space force](explorer.html?extension=space-force) | 3 | 2 | 3 | 7 | 1 |
 | [Telecom](explorer.html?extension=telecom) | 20 | 40 | 11 | 0 | 114 |
-| [Threat actors](explorer.html?extension=threat-actors) | 20 | 0 | 20 | 80 | 226 |
+| [Threat actors](explorer.html?extension=threat-actors) | 20 | 0 | 20 | 80 | 306 |
 | [Transport](explorer.html?extension=transport) | 24 | 56 | 10 | 0 | 122 |
 | [Water supply](explorer.html?extension=water-supply) | 21 | 36 | 18 | 6 | 39 |
-| **Total** | **686** | **1145** | **342** | **1238** | **1238** |
+| **Total** | **774** | **1305** | **342** | **1559** | **1559** |
 
 ### Checks performed
 
-- All 31 extension pairs and Veyra passed the pinned MISP galaxy and cluster schemas. Each local pair agrees on type, name, description and version. Galaxy, collection and record UUIDs are distinct. All local relationship destinations resolve to records. No self-links or repeated source/type/destination triples were found.
-- Each of the 135 cross-extension pairs has a link to the destination guide in the source README. The reviewed inverse roles, including chemical industry and microelectronics product inputs and outputs, route endpoints, satellite visibility, facility feeds and seismic observations, match in both directions. Cross-extension references are directional. No reverse references were inferred.
+- All 32 extension pairs and Veyra passed the pinned MISP galaxy and cluster schemas. Each local pair agrees on type, name, description and version. Galaxy, collection and record UUIDs are distinct. All local relationship destinations resolve to records. No self-links or repeated source/type/destination triples were found.
+- Each of the 139 cross-extension pairs has a link to the destination guide in the source README. The reviewed inverse roles, including chemical industry and microelectronics product inputs and outputs, route endpoints, satellite visibility, facility feeds and seismic observations, match in both directions. Cross-extension references are directional. No reverse references were inferred.
 - All 13 data center circuits with backbone routes match the linked carrier endpoints and service states. C13 uses local fiber. The 10 power feeds resolve to distribution areas in the corresponding facility countries. The humanitarian supply arrangement uses a route connecting its two staging terminals. The [geography validator](../geography/validate.py) passed with the pinned base cluster.
 
 ## Regenerate and verify
@@ -137,7 +146,7 @@ python3 relationships/generate.py --check
 python3 -B -m unittest relationships.test_generate
 ```
 
-The first command writes the full graph in `overview.svg`, the featured chart in `microelectronics.svg`, the standalone explorer in `explorer.html` and the referenced UUID/name subset in `base.json`. It also builds `actor-overlap.svg`, `actor-targets.svg`, `compare.html` and the referenced ATT&CK subset in `attack.json`. The target matrix and comparison group direct `targets` links by destination UUID. The campaign outputs are `campaigns.svg` and `campaigns.html`. The generator checks dates, attribution, actor coverage and the target and technique subsets before rendering. It also builds `software.svg` and checks software coverage, actor and campaign agreement, vendor relationships and ATT&CK overlap. Edit `campaigns-template.html` for timeline and matrix controls. The generator verifies incident dates, assessments, campaign coverage, affected records and software before writing `incidents.svg` and `incidents.html`. Edit `incidents-template.html` for the register controls. Edit `compare-template.html` for changes to the comparison tool. The explorer embeds a chart for each extension. To link directly to one, append `?extension=` and its directory name. Edit `template.html` for explorer changes. Use `--output-dir DIR` to write the files elsewhere. The review and inventory above are a snapshot. Revisit them when the data changes.
+The first command writes the full graph in `overview.svg`, the featured chart in `microelectronics.svg`, the standalone explorer in `explorer.html` and the referenced UUID/name subset in `base.json`. It also builds `actor-overlap.svg`, `actor-targets.svg`, `compare.html` and the referenced ATT&CK subset in `attack.json`. The target matrix and comparison group direct `targets` links by destination UUID. The campaign outputs are `campaigns.svg` and `campaigns.html`. The generator checks dates, attribution, actor coverage and the target and technique subsets before rendering. It also builds `software.svg` and checks software coverage, actor and campaign agreement, vendor relationships and ATT&CK overlap. Edit `campaigns-template.html` for timeline and matrix controls. The generator verifies incident dates, assessments, campaign coverage, affected records and software before writing `incidents.svg` and `incidents.html`. Edit `incidents-template.html` for the register controls. The CTI outputs are `reports.html` and `reports.svg`. Edit `reports-template.html` for the report controls. The validator rejects discrepancies outside marketing briefs and requires the precise claim and register values in [the facilitator key](report-discrepancies.json). Edit `compare-template.html` for changes to the comparison tool. The explorer embeds a chart for each extension. To link directly to one, append `?extension=` and its directory name. Edit `template.html` for explorer changes. Use `--output-dir DIR` to write the files elsewhere. The review and inventory above are a snapshot. Revisit them when the data changes.
 
 The generator discovers both halves of each local pair, indexes records by UUID, and checks destinations after loading all collections. Missing pairs, inconsistent metadata, duplicate or invalid UUIDs, malformed links, unresolved targets, self-links, duplicate triples and missing inverses for the roles listed in `INVERSES` and `PRODUCT_INVERSES` for microelectronics and the chemical industry fail the run. One-way internal `coordinates-with` links produce review notes. `--check` also fails on stale generated files without writing. Schema validation, guide comparisons, the geography validator and the scenario-specific checks above were separate review steps.
 

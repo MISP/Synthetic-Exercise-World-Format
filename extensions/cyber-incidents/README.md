@@ -28,6 +28,8 @@ Recovery measures how long the affected activity was disrupted. Reporting delay 
 
 **Facilitator check.** The desk had received INC-2025-0004 and INC-2025-0008. Northhaven Refinery’s fuel audit incident, INC-2025-0018, occurred on 22 February. Its two-hour disruption ended well before the report arrived on 27 February. Keep it in NC-01 and update the cumulative total to three on receipt. Across all 40 campaigns, 20 reports arrive after the associated campaign ends.
 
+The [intelligence reports](../cti-reports/README.md) cite all 120 cases. Filter the [report matrix](../../relationships/reports.html) by incident to compare different accounts of the same case.
+
 ## Campaign register
 
 Read each entry as the last four digits of `INC-2025-NNNN` followed by its severity letter. The three columns follow occurrence order. Use the full TA number to distinguish actors with a shared codename.

@@ -14,6 +14,8 @@ The [software matrix](../../relationships/campaigns.html?view=software) shows wh
 
 Each profile has six [incident assessments](../cyber-incidents/README.md). Filter the [incident timeline](../../relationships/incidents.html) by actor to compare impact severity with attribution confidence.
 
+The [CTI report matrix](../../relationships/reports.html) groups [published claims](../cti-reports/README.md) by named actor. Verify the actor UUID against the cited incident before treating a mention as an attribution.
+
 ## Targeted extensions
 
 [Open the interactive target matrix](../../relationships/compare.html?view=targets). Each profile names four records in other extensions. Across 15 extensions, **35 records are unique to one actor** and **22 are shared**. The 80 assignments are fictional. They describe the subject of an exercise report. They establish neither an incident nor the use of a particular technique against a target.

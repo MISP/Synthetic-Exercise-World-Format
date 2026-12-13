@@ -344,6 +344,8 @@ el('export').onclick = () => {
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href),1000);
 };
+const incidentCode = new URLSearchParams(location.search).get('incident');
+if (rows.some(r => r.code === incidentCode)) el('query').value = incidentCode;
 filter();
 </script>
 </body>

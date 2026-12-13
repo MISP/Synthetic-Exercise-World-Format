@@ -60,6 +60,7 @@ The `almanac-edition` record lists one example from each remaining extension. Th
 | [Civil and humanitarian services](../civil-humanitarian/README.md#misp-galaxy) | Orchard Learning Center |
 | [Coast guard](../coast-guard/README.md#misp-galaxy) | Soreth Polar Coast Guard |
 | [Communities](../communities/README.md#misp-galaxy) | Nethavell Cycle |
+| [CTI providers and intelligence reports](../cti-reports/README.md#misp-galaxy) | CP-01 · Harborlight Desk |
 | [Cyber incidents](../cyber-incidents/README.md#misp-galaxy) | INC-2025-0001 · Computer order reconciliation paused |
 | [Data centers](../datacenters/README.md#misp-galaxy) | NeutralGrid Colocation |
 | [Electricity](../electricity/README.md#misp-galaxy) | Northwind Farms |

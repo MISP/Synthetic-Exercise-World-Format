@@ -1,0 +1,9 @@
+{
+  "description": "Fictional Nacre intelligence publishers and their campaign reviews, case notes and marketing claims for source evaluation exercises.",
+  "icon": "newspaper",
+  "name": "Synthetic Exercise World - CTI Providers and Intelligence Reports",
+  "namespace": "misp",
+  "type": "exercise-world-cti-reports",
+  "uuid": "68d8a014-0c7f-52ad-aaf4-203ae92028f2",
+  "version": 1
+}

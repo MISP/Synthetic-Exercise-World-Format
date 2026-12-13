@@ -17,6 +17,7 @@ ACTORS = PREFIX + "threat-actors"
 CAMPAIGNS = PREFIX + "campaigns"
 SOFTWARE = PREFIX + "malware-tools"
 INCIDENTS = PREFIX + "cyber-incidents"
+REPORTS = PREFIX + "cti-reports"
 ATTACK = "mitre-attack-pattern"
 
 # These roles have a specific inverse in the local model. Generic roles such
@@ -268,6 +269,85 @@ def check_incidents(entries, records, edges):
             raise ValueError(f"{node['code']}: expected three incidents covering both targets")
 
 
+def check_reports(entries, records, edges, expected):
+    """Compare published claims with the cited incidents without changing either source."""
+    links = defaultdict(lambda: defaultdict(set))
+    for src, role, dst in edges:
+        links[src][role].add(dst)
+    providers, reports = set(), set()
+    seen = set()
+    for entry in entries:
+        uid, meta = entry["uuid"], entry["meta"]
+        kind, = meta["entity-type"]
+        if kind not in {"cti-provider", "intelligence-report"} or meta["mapping-status"] != ["synthetic"]:
+            raise ValueError(f"{uid}: expected synthetic CTI provider or report")
+        provider = kind == "cti-provider"
+        code, = meta["provider-id" if provider else "report-id"]
+        if not code or code in seen or not entry["value"].startswith(code + " · "):
+            raise ValueError(f"{code}: invalid or duplicate CTI ID")
+        seen.add(code)
+        records[uid].update(code=code, summary=required(entry, "description", code))
+        if provider:
+            providers.add(uid)
+            records[uid]["category"], = meta["provider-type"]
+        else:
+            reports.add(uid)
+
+    publications, differences = defaultdict(set), {}
+    covered = set()
+    for entry in entries:
+        uid, meta = entry["uuid"], entry["meta"]
+        if uid not in reports:
+            continue
+        code = records[uid]["code"]
+        refs = links[uid]
+        if set(refs) != {"published-by", "documents", "mentions"}:
+            raise ValueError(f"{code}: invalid report relationships")
+        publisher, = refs["published-by"]
+        if publisher not in providers or meta["provider-id"] != [records[publisher]["code"]]:
+            raise ValueError(f"{code}: publisher mismatch")
+        publications[publisher].add(uid)
+        form, = meta["report-type"]
+        published, = meta["publication-date"]
+        cases = refs["documents"]
+        sizes = {"Campaign review": 3, "Case note": 1, "Marketing brief": 1}
+        if len(cases) != sizes.get(form) or any(records[c]["group"] != INCIDENTS for c in cases):
+            raise ValueError(f"{code}: invalid incident citations")
+        if sorted(meta["incident-id"]) != sorted(records[c]["code"] for c in cases):
+            raise ValueError(f"{code}: incident ID and UUID mismatch")
+        if any(date.fromisoformat(published) < date.fromisoformat(records[c]["reported"]) for c in cases):
+            raise ValueError(f"{code}: published before incident report")
+        covered.update(cases)
+        mentions = {records[u]["group"]: u for u in refs["mentions"]}
+        if len(refs["mentions"]) != 2 or set(mentions) != {ACTORS, CAMPAIGNS}:
+            raise ValueError(f"{code}: expected one actor and one campaign mention")
+        hours, = meta["claimed-recovery-hours"]
+        claims = {"actor": records[mentions[ACTORS]]["value"].split()[0],
+                  "campaign": records[mentions[CAMPAIGNS]]["code"], "hours": int(hours)}
+        if (meta["claimed-actor-id"] != [claims["actor"]] or meta["claimed-campaign-id"] != [claims["campaign"]]
+                or claims["hours"] < 1):
+            raise ValueError(f"{code}: invalid claim or mention mismatch")
+        actor, = {u for c in cases for u in links[c]["attributed-to"]}
+        campaign, = {u for c in cases for u in links[c]["part-of"]}
+        reference = {"actor": records[actor]["value"].split()[0], "campaign": records[campaign]["code"],
+                     "hours": sum(records[c]["hours"] for c in cases)}
+        conflict = {k: {"claim": v, "register": reference[k]} for k, v in claims.items() if v != reference[k]}
+        if conflict:
+            if form != "Marketing brief":
+                raise ValueError(f"{code}: unexpected discrepancy outside a marketing brief")
+            differences[code] = conflict
+        records[uid].update(form=form, published=published, claims=claims, reference=reference)
+
+    for uid in providers:
+        if not publications[uid] or links[uid] != {"publishes": publications[uid]}:
+            raise ValueError(f"{records[uid]['code']}: inconsistent publication links")
+    if covered != {u for u, n in records.items() if n["group"] == INCIDENTS}:
+        raise ValueError("Incomplete CTI incident coverage")
+    for code in sorted(set(differences) | set(expected)):
+        if differences.get(code) != expected.get(code):
+            raise ValueError(f"{code}: discrepancies differ from the facilitator key")
+
+
 def audit(root, base_path, attack_path=HERE / "attack.json"):
     records, groups, owners = {}, {}, {}
     edges = set()
@@ -297,6 +377,7 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
     campaigns = []
     software = []
     incidents = []
+    reports = []
     for group, top, galaxy, cluster in collections(root):
         if group in groups:
             raise ValueError(f"duplicate collection {group}")
@@ -343,6 +424,8 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
             software = values
         if group == INCIDENTS:
             incidents = values
+        if group == REPORTS:
+            reports = values
 
     if ACTORS in groups:
         targeting = {src for src, role, _ in edges if role == "targets"}
@@ -382,6 +465,8 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
         check_software(software, records, edges)
     if incidents:
         check_incidents(incidents, records, edges)
+    if reports:
+        check_reports(reports, records, edges, read(HERE / "report-discrepancies.json"))
 
     # Keep every local record, but only referenced upstream records.
     targets = {dst for _, _, dst in edges}
@@ -417,7 +502,7 @@ def columns(pairs):
 def label(group):
     slug = group.removeprefix(PREFIX)
     return {"datacenters": "Data centers", "civil-humanitarian": "Civil & humanitarian",
-            "malware-tools": "Malware & tools"}.get(
+            "malware-tools": "Malware & tools", "cti-reports": "CTI reports"}.get(
         slug, slug.replace("-", " ").capitalize()
     )
 
@@ -893,6 +978,84 @@ def incident_views(data):
             "incidents.html": html.replace("<!-- TIMELINE -->", timeline).replace("<!-- DATA -->", payload)}
 
 
+def report_views(data):
+    """Position reports by the actor named by the publisher, including disputed mentions."""
+    nodes = data["nodes"]
+    links = defaultdict(lambda: defaultdict(list))
+    for src, role, dst in data["edges"]:
+        if nodes[src]["group"] == REPORTS and role != "publishes":
+            links[src][role].append(dst)
+
+    def ref(uid):
+        return {"uuid": uid, "name": nodes[uid]["value"]}
+
+    rows = []
+    for uid, refs in links.items():
+        provider, = refs["published-by"]
+        mentions = {nodes[u]["group"]: u for u in refs["mentions"]}
+        actor = mentions[ACTORS]
+        rows.append({**nodes[uid], "uuid": uid, "provider": ref(provider),
+                     "category": nodes[provider]["category"], "profile": nodes[provider]["summary"],
+                     "actor": {"uuid": actor, "name": nodes[actor]["value"].split(" · ")[0]},
+                     "campaign": ref(mentions[CAMPAIGNS]),
+                     "incidents": sorted(map(ref, refs["documents"]), key=lambda c: c["name"])})
+    rows.sort(key=lambda r: (r["published"], r["code"]))
+    providers = sorted({r["provider"]["name"] for r in rows})
+    actors = sorted({r["actor"]["name"] for r in rows})
+    cells = defaultdict(list)
+    for row in rows:
+        cells[row["actor"]["name"], row["provider"]["name"]].append(row)
+
+    styles = {"Campaign review": ("R", "#89e3cc"), "Case note": ("N", "#a7ceff"),
+              "Marketing brief": ("M", "#ffcb81")}
+    width, height = 330 + 142*len(providers), 230 + 42*len(actors)
+    svg = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" '
+        'font-family="DejaVu Sans, sans-serif" fill="#eef6fa">',
+        '<title>Nacre · CTI reports by publisher and named actor</title>',
+        '<desc>Each cell lists report numbers. R denotes a campaign review, N a case note and M a marketing brief. '
+        'The rows follow published claims, including intentionally incorrect attributions.</desc>',
+        '<rect width="100%" height="100%" fill="#102334"/>',
+        '<text x="24" y="46" font-weight="700" font-size="31">Nacre · Who reported which actor?</text>',
+        f'<text x="24" y="85" font-size="18">{len(rows)} publications from {len(providers)} providers</text>',
+        '<text x="24" y="150" font-size="16" font-weight="700">ACTOR NAMED IN REPORT</text>',
+    ]
+    for j, (form, (letter, color)) in enumerate(styles.items()):
+        x = 592 + j*278
+        svg.append(f'<rect x="{x}" y="67" width="22" height="22" rx="4" fill="{color}"/>'
+                   f'<text x="{x+32}" y="84" font-size="17">{letter} · {form}</text>')
+    for j, provider in enumerate(providers):
+        code, name = provider.split(" · ", 1)
+        x = 380 + j*142
+        svg.append(f'<text x="{x}" y="129" text-anchor="middle" font-weight="700" font-size="16">{escape(code)}</text>'
+                   f'<text x="{x}" y="153" text-anchor="middle" font-size="14">{escape(name)}</text>')
+    for i, actor in enumerate(actors):
+        y = 172 + i*42
+        fill = "#1d3547" if i % 2 else "#182e3f"
+        svg.append(f'<rect x="14" y="{y}" width="{width-28}" height="41" fill="{fill}"/>'
+                   f'<text x="24" y="{y+27}" font-size="17">{escape(actor)}</text>')
+        for j, provider in enumerate(providers):
+            x = 380 + j*142
+            svg.append(f'<path d="M{x-71} {y}v41" stroke="#3b5567"/>')
+            reports = cells[actor, provider]
+            for k, r in enumerate(reports):
+                pos = x + (k-(len(reports)-1)/2)*66
+                form = r["form"]
+                letter, color = styles[form]
+                title = f'{r["value"]} · {provider} · {actor} · {form}'
+                svg.append(f'<g data-report="{escape(r["code"])}"><title>{escape(title)}</title>'
+                           f'<rect x="{pos-30}" y="{y+6}" width="60" height="30" rx="6" fill="{color}"/>'
+                           f'<text x="{pos}" y="{y+26}" text-anchor="middle" fill="#102334" font-size="15" '
+                           f'font-weight="700">{letter} {escape(r["code"].removeprefix("IR-"))}</text></g>')
+    svg.append(f'<text x="24" y="{height-23}" font-size="17">Read M 003 as marketing brief IR-003. '
+               'Rows show publisher claims. Check each attribution against the cited incidents.</text>')
+    matrix = "\n".join([*svg, "</svg>", ""])
+    payload = json.dumps(rows, ensure_ascii=False).replace("<", r"\u003c")
+    html = (HERE / "reports-template.html").read_text(encoding="utf-8")
+    return {"reports.svg": matrix,
+            "reports.html": html.replace("<!-- MATRIX -->", matrix).replace("<!-- DATA -->", payload)}
+
+
 def render(data):
     svg = overview(data)
     extensions, pairs = cross_links(data)
@@ -918,6 +1081,8 @@ def render(data):
         files.update(campaign_views(data))
     if INCIDENTS in charts:
         files.update(incident_views(data))
+    if REPORTS in charts:
+        files.update(report_views(data))
     return files
 
 

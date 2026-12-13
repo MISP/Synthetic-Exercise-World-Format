@@ -22,6 +22,8 @@ The [actor comparison](../../relationships/compare.html?view=targets) combines c
 
 The [incident register](../../relationships/incidents.html) links [three fictional incidents](../cyber-incidents/README.md) to each campaign. Filter by campaign and compare occurrence and report dates.
 
+Each campaign has a [CTI review](../cti-reports/README.md) covering all three cases. The [report matrix](../../relationships/reports.html) also preserves incorrect campaign assignments in some marketing briefs.
+
 ## Campaign register
 
 NC-01 through NC-20 cover the first half of the exercise year. NC-21 through NC-40 cover the second half. Each actor’s two campaigns together cover all four of its target records and all seven of its technique IDs. One technique recurs across the pair. The two sets of targets are disjoint.
