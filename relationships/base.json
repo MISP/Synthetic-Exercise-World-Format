@@ -10,6 +10,10 @@
       "value": "BlueBridge Networks"
     },
     {
+      "uuid": "47a8428c-1427-4eb2-b7a6-6f4f40b69ed1",
+      "value": "DeltaNimbus Networks"
+    },
+    {
       "uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
       "value": "Caelum Protectorate"
     },
@@ -42,6 +46,10 @@
       "value": "Thyros Commonwealth"
     },
     {
+      "uuid": "a8685ecb-33cc-4f6a-850d-7b3e7ff21be6",
+      "value": "DeltaBeacon Networks"
+    },
+    {
       "uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
       "value": "Soreth Dominion"
     },
@@ -68,6 +76,10 @@
     {
       "uuid": "f0ca111f-53b1-491f-9c3e-f8ef6a83e974",
       "value": "QuantumMatrix Labs"
+    },
+    {
+      "uuid": "f68c4a8e-beff-4666-8c85-78deb549088e",
+      "value": "DeltaHarbor Networks"
     }
   ]
 }

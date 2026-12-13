@@ -50,6 +50,7 @@ The `almanac-edition` record lists one example from each remaining extension. Th
 
 | Section | Indexed subject |
 |---|---|
+| [Agriculture and food production](../agriculture/README.md#misp-galaxy) | Sunbend Orchards |
 | [Air force](../air-force/README.md#misp-galaxy) | Orinthia Air Rescue Service |
 | [Army](../army/README.md#misp-galaxy) | Ilyndor Territorial Reserve |
 | [Arms manufacturers](../arms-manufacturers/README.md#misp-galaxy) | Copperleaf Archive |
