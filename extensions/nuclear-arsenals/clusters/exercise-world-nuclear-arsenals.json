@@ -1,0 +1,532 @@
+{
+  "authors": [
+    "MISP Project"
+  ],
+  "category": "context",
+  "description": "Fictional national nuclear arsenal declarations and the public index of the first Nacre Almanac.",
+  "name": "Synthetic Exercise World - Nuclear Arsenals",
+  "source": "https://github.com/MISP/Synthetic-Exercise-World-Format",
+  "type": "exercise-world-nuclear-arsenals",
+  "uuid": "21775841-3331-5749-adc7-dabb8cdda951",
+  "values": [
+    {
+      "description": "Asterin Union reports a national total of 120 in the first Nacre Almanac.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Asterin Union",
+        "declared-total": [
+          "120"
+        ],
+        "edition": [
+          "1"
+        ],
+        "entity-type": [
+          "nuclear-arsenal-declaration"
+        ],
+        "geographic-feature-id": [
+          "cb97ba71-e477-4acb-9470-10f3e6c9e1a9"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "reporting-status": [
+          "published"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "profiles-country"
+        },
+        {
+          "dest-uuid": "a8399168-7f16-5367-bc99-75fa1fc27849",
+          "type": "illustrated-by"
+        }
+      ],
+      "uuid": "f64e4d11-3ff1-5113-b603-130b68dba470",
+      "value": "Asterin Union · Nuclear arsenal declaration 1"
+    },
+    {
+      "description": "Brinax Collective reports a national total of 0 in the first Nacre Almanac.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Brinax Collective",
+        "declared-total": [
+          "0"
+        ],
+        "edition": [
+          "1"
+        ],
+        "entity-type": [
+          "nuclear-arsenal-declaration"
+        ],
+        "geographic-feature-id": [
+          "91f273f8-66c0-446f-bdb2-4233fd0c55ef"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "reporting-status": [
+          "published"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "profiles-country"
+        },
+        {
+          "dest-uuid": "bd26e445-ad85-5859-86b2-49e375f88b63",
+          "type": "illustrated-by"
+        }
+      ],
+      "uuid": "57a968c2-b4be-54f2-b273-691dcd49c499",
+      "value": "Brinax Collective · Nuclear arsenal declaration 1"
+    },
+    {
+      "description": "Caelum Protectorate reports a national total of 0 in the first Nacre Almanac.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Caelum Protectorate",
+        "declared-total": [
+          "0"
+        ],
+        "edition": [
+          "1"
+        ],
+        "entity-type": [
+          "nuclear-arsenal-declaration"
+        ],
+        "geographic-feature-id": [
+          "4a600b9f-b843-446f-a234-415aded47e1b"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "reporting-status": [
+          "published"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "profiles-country"
+        },
+        {
+          "dest-uuid": "9018fd00-dda1-55d7-bd3a-360eb4ef61a7",
+          "type": "illustrated-by"
+        }
+      ],
+      "uuid": "4d2711d9-037c-59a8-9c83-e13645bd1f63",
+      "value": "Caelum Protectorate · Nuclear arsenal declaration 1"
+    },
+    {
+      "description": "Ilyndor reports a national total of 0 in the first Nacre Almanac.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Ilyndor",
+        "declared-total": [
+          "0"
+        ],
+        "edition": [
+          "1"
+        ],
+        "entity-type": [
+          "nuclear-arsenal-declaration"
+        ],
+        "geographic-feature-id": [
+          "1e875520-fb3e-4d26-a982-44a5fb7f9375"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "reporting-status": [
+          "published"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "profiles-country"
+        },
+        {
+          "dest-uuid": "e84fb78c-fac5-5bf5-921c-1a58887f5dc0",
+          "type": "illustrated-by"
+        }
+      ],
+      "uuid": "3afe386a-6cec-5d78-8fb0-d1fca7910ab3",
+      "value": "Ilyndor · Nuclear arsenal declaration 1"
+    },
+    {
+      "description": "Neruva Federation reports a national total of 0 in the first Nacre Almanac.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Neruva Federation",
+        "declared-total": [
+          "0"
+        ],
+        "edition": [
+          "1"
+        ],
+        "entity-type": [
+          "nuclear-arsenal-declaration"
+        ],
+        "geographic-feature-id": [
+          "cfe1b22e-38b5-4077-bb90-b2bc5fedb965"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "reporting-status": [
+          "published"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "profiles-country"
+        },
+        {
+          "dest-uuid": "127e6547-07d1-5745-961e-c093787ba225",
+          "type": "illustrated-by"
+        }
+      ],
+      "uuid": "8c0d730b-ede5-5352-9e66-120cb1aa23de",
+      "value": "Neruva Federation · Nuclear arsenal declaration 1"
+    },
+    {
+      "description": "Orinthia reports a national total of 0 in the first Nacre Almanac.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Orinthia",
+        "declared-total": [
+          "0"
+        ],
+        "edition": [
+          "1"
+        ],
+        "entity-type": [
+          "nuclear-arsenal-declaration"
+        ],
+        "geographic-feature-id": [
+          "74d2286a-1b87-4984-8dd1-c5bd466ecca5"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "reporting-status": [
+          "published"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "profiles-country"
+        },
+        {
+          "dest-uuid": "07050634-aab0-58e6-a564-5ab577298358",
+          "type": "illustrated-by"
+        }
+      ],
+      "uuid": "9a8c1d74-9690-5556-a175-e948b751769d",
+      "value": "Orinthia · Nuclear arsenal declaration 1"
+    },
+    {
+      "description": "The editors received no statement from Quenari League before the first edition closed.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Quenari League",
+        "edition": [
+          "1"
+        ],
+        "entity-type": [
+          "nuclear-arsenal-declaration"
+        ],
+        "geographic-feature-id": [
+          "54670ad5-49fe-4d0c-8a81-84b06a8b5050"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "reporting-status": [
+          "no-return"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "profiles-country"
+        },
+        {
+          "dest-uuid": "3ed3c842-1029-58d7-9b83-f56e577b4957",
+          "type": "illustrated-by"
+        }
+      ],
+      "uuid": "e548d7be-f88e-5263-94b6-f4602b2020e2",
+      "value": "Quenari League · Nuclear arsenal declaration 1"
+    },
+    {
+      "description": "Soreth Dominion submitted a statement and withheld its national total.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Soreth Dominion",
+        "edition": [
+          "1"
+        ],
+        "entity-type": [
+          "nuclear-arsenal-declaration"
+        ],
+        "geographic-feature-id": [
+          "c4be7f53-6d08-4472-8480-49ccb7946e78"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "reporting-status": [
+          "withheld"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "profiles-country"
+        },
+        {
+          "dest-uuid": "4923b235-b7c6-54ef-bbe4-150e320d4349",
+          "type": "illustrated-by"
+        }
+      ],
+      "uuid": "9a698249-92bb-5f3d-9707-41e4bca877c9",
+      "value": "Soreth Dominion · Nuclear arsenal declaration 1"
+    },
+    {
+      "description": "Thyros Commonwealth reports a national total of 15 in the first Nacre Almanac.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Thyros Commonwealth",
+        "declared-total": [
+          "15"
+        ],
+        "edition": [
+          "1"
+        ],
+        "entity-type": [
+          "nuclear-arsenal-declaration"
+        ],
+        "geographic-feature-id": [
+          "970fd807-b09e-4379-9a44-bebc5d0b9869"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "reporting-status": [
+          "published"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "profiles-country"
+        },
+        {
+          "dest-uuid": "c046def1-9c69-50ee-bef7-411059c5f22d",
+          "type": "illustrated-by"
+        }
+      ],
+      "uuid": "c58dcb21-f9d4-5c55-9ced-a714af8aefb3",
+      "value": "Thyros Commonwealth · Nuclear arsenal declaration 1"
+    },
+    {
+      "description": "Velkar Republic reports a national total of 45 in the first Nacre Almanac.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Velkar Republic",
+        "declared-total": [
+          "45"
+        ],
+        "edition": [
+          "1"
+        ],
+        "entity-type": [
+          "nuclear-arsenal-declaration"
+        ],
+        "geographic-feature-id": [
+          "e4cd09cc-7be7-46ef-8989-5b9a812b49fe"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "reporting-status": [
+          "published"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "profiles-country"
+        },
+        {
+          "dest-uuid": "c93afeee-7d8a-5e49-b07f-99dc7fc55d75",
+          "type": "illustrated-by"
+        }
+      ],
+      "uuid": "61b7ba51-9340-5aeb-91f6-d574d79f3976",
+      "value": "Velkar Republic · Nuclear arsenal declaration 1"
+    },
+    {
+      "description": "The editors publish national declarations in one table. The general index also lists unrelated entries from other sections of this edition.",
+      "meta": {
+        "edition": [
+          "1"
+        ],
+        "entity-type": [
+          "almanac-edition"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f64e4d11-3ff1-5113-b603-130b68dba470",
+          "type": "lists-declaration"
+        },
+        {
+          "dest-uuid": "57a968c2-b4be-54f2-b273-691dcd49c499",
+          "type": "lists-declaration"
+        },
+        {
+          "dest-uuid": "4d2711d9-037c-59a8-9c83-e13645bd1f63",
+          "type": "lists-declaration"
+        },
+        {
+          "dest-uuid": "3afe386a-6cec-5d78-8fb0-d1fca7910ab3",
+          "type": "lists-declaration"
+        },
+        {
+          "dest-uuid": "8c0d730b-ede5-5352-9e66-120cb1aa23de",
+          "type": "lists-declaration"
+        },
+        {
+          "dest-uuid": "9a8c1d74-9690-5556-a175-e948b751769d",
+          "type": "lists-declaration"
+        },
+        {
+          "dest-uuid": "e548d7be-f88e-5263-94b6-f4602b2020e2",
+          "type": "lists-declaration"
+        },
+        {
+          "dest-uuid": "9a698249-92bb-5f3d-9707-41e4bca877c9",
+          "type": "lists-declaration"
+        },
+        {
+          "dest-uuid": "c58dcb21-f9d4-5c55-9ced-a714af8aefb3",
+          "type": "lists-declaration"
+        },
+        {
+          "dest-uuid": "61b7ba51-9340-5aeb-91f6-d574d79f3976",
+          "type": "lists-declaration"
+        },
+        {
+          "dest-uuid": "4394c6cd-c7c5-501c-9869-fe4961832f36",
+          "type": "has-index-entry"
+        },
+        {
+          "dest-uuid": "98a2e790-c5c4-54aa-8709-492d7df2d0a7",
+          "type": "has-index-entry"
+        },
+        {
+          "dest-uuid": "394252c7-1651-5a3a-86b0-75cc07a89819",
+          "type": "has-index-entry"
+        },
+        {
+          "dest-uuid": "ee87470d-5286-52b6-a2f1-fa5362e6b698",
+          "type": "has-index-entry"
+        },
+        {
+          "dest-uuid": "1671aadb-66fa-5f28-b6cc-441d8832e8a8",
+          "type": "has-index-entry"
+        },
+        {
+          "dest-uuid": "838fd585-e142-5128-8624-b7a96858802b",
+          "type": "has-index-entry"
+        },
+        {
+          "dest-uuid": "0929d577-619b-57fd-8964-612cd1b6e48a",
+          "type": "has-index-entry"
+        },
+        {
+          "dest-uuid": "d7fbf9c8-d94c-5d85-a23b-7b7cc81a2362",
+          "type": "has-index-entry"
+        },
+        {
+          "dest-uuid": "80a78e34-f558-506b-874f-cfee4d4e1fe1",
+          "type": "has-index-entry"
+        },
+        {
+          "dest-uuid": "7a065cd1-983d-5b0f-97b9-827f32035765",
+          "type": "has-index-entry"
+        },
+        {
+          "dest-uuid": "ac0920a9-1b8f-544a-91ff-90c2221d80f9",
+          "type": "has-index-entry"
+        },
+        {
+          "dest-uuid": "428678e3-ba31-5980-9d6f-c845c51341a9",
+          "type": "has-index-entry"
+        },
+        {
+          "dest-uuid": "f463a785-cea7-5d96-a00a-093e2fc76074",
+          "type": "has-index-entry"
+        },
+        {
+          "dest-uuid": "dbb7f07f-235b-5790-846b-ec27510d542e",
+          "type": "has-index-entry"
+        },
+        {
+          "dest-uuid": "6adf3620-ecc1-5ebc-bc39-beea48f08831",
+          "type": "has-index-entry"
+        },
+        {
+          "dest-uuid": "d1346620-7683-58d8-9242-40051fd8ea8c",
+          "type": "has-index-entry"
+        },
+        {
+          "dest-uuid": "9547d310-1b5d-554f-95d7-1c1e2b223adb",
+          "type": "has-index-entry"
+        },
+        {
+          "dest-uuid": "62e1e333-57d8-5135-983c-3599755f5ffe",
+          "type": "has-index-entry"
+        },
+        {
+          "dest-uuid": "38bc0273-5b09-5f11-a263-ab83ce549fe2",
+          "type": "has-index-entry"
+        }
+      ],
+      "uuid": "886cbc71-855a-5635-ba7c-0f1b0d66c2df",
+      "value": "Nacre Almanac · Edition 1"
+    }
+  ],
+  "version": 1
+}
