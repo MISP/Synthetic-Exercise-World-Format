@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 758" role="img" aria-labelledby="title description">
+  <title id="title">Nacre · Agriculture and food production</title>
+  <desc id="description">Twelve numbered facilities in five countries. Arrows trace apples in Quenari, wheat from Thyros to Neruva, rice from Neruva to Ilyndor and spinach in Soreth.</desc>
+  <style>
+    text { font-family: "DejaVu Sans", sans-serif; fill: #eef5f4; }
+    .tick text { font-size: 13px; fill: #a6bcc9; }
+    .tick path { stroke: #567384; stroke-opacity: .46; stroke-dasharray: 3 5; }
+    .land { stroke-width: 1.6; stroke-linejoin: round; fill-rule: evenodd; }
+    .marker circle { stroke: #101e29; stroke-width: 3; }
+    .marker text, .badge text { text-anchor: middle; fill: #0c1b24; font-size: 14px; font-weight: 800; }
+    .name { font-size: 17px; font-weight: 600; }
+    .detail { font-size: 15px; fill: #c5d6df; text-anchor: end; }
+    .caption { font-size: 16px; fill: #bdd2de; }
+  </style>
+  <rect width="1320" height="758" fill="#101b25"/>
+  <path d="M 40,39 H 126" stroke="#b2e68e" stroke-width="4"/>
+  <text x="40" y="95" font-size="49" font-weight="750">Nacre · Agriculture and food production</text>
+  <text x="41" y="126" font-size="19">Four harvests pass through twelve farms, processing sites and stores in five countries.</text>
+  <rect x="40" y="149" width="766" height="548" rx="14" fill="#182c3b" stroke="#3b5666"/>
+  <g class="tick">
+    <path d="M 138,170 V 675"/><text x="138" y="171" text-anchor="middle">60°W</text>
+    <path d="M 247.5,170 V 675"/><text x="247.5" y="171" text-anchor="middle">30°W</text>
+    <path d="M 357,170 V 675"/><text x="357" y="171" text-anchor="middle">0°</text>
+    <path d="M 466.5,170 V 675"/><text x="466.5" y="171" text-anchor="middle">30°E</text>
+    <path d="M 576,170 V 675"/><text x="576" y="171" text-anchor="middle">60°E</text>
+    <path d="M 685.5,170 V 675"/><text x="685.5" y="171" text-anchor="middle">90°E</text>
+    <path d="M 55,586.5 H 794"/><text x="57" y="582.5">30°S</text>
+    <path d="M 55,477 H 794"/><text x="57" y="473">0°</text>
+    <path d="M 55,367.5 H 794"/><text x="57" y="363.5">30°N</text>
+    <path d="M 55,258 H 794"/><text x="57" y="254">60°N</text>
+  </g>
+  <g class="land">
+    <path id="land-cb97ba71-e477-4acb-9470-10f3e6c9e1a9" d="M 108.80,349.25 L 130.70,363.85 L 174.50,385.75 L 247.50,411.30 L 338.75,323.70 L 386.20,287.20 L 327.80,236.10 L 265.75,214.20 L 200.05,225.15 L 163.55,254.35 L 127.05,301.80 Z" fill="#243b4a" stroke="#526d7d"><title>Asterin Union</title></path>
+    <path id="land-c4be7f53-6d08-4472-8480-49ccb7946e78" d="M 265.75,214.20 L 327.80,236.10 L 400.80,250.70 L 484.75,258.00 L 546.80,254.35 L 539.50,221.50 L 473.80,188.65 L 393.50,177.70 L 316.85,188.65 Z" fill="#325366" stroke="#90b3c5"><title>Soreth Dominion</title></path>
+    <path id="land-4a600b9f-b843-446f-a234-415aded47e1b" d="M 338.75,323.70 L 378.90,356.55 L 459.20,367.50 L 539.50,363.85 L 561.40,320.05 L 546.80,276.25 L 484.75,258.00 L 386.20,287.20 Z" fill="#243b4a" stroke="#526d7d"><title>Caelum Protectorate</title></path>
+    <path id="land-74d2286a-1b87-4984-8dd1-c5bd466ecca5" d="M 586.95,294.50 L 601.55,323.70 L 638.05,327.35 L 656.30,301.80 L 641.70,276.25 L 605.20,268.95 Z M 652.65,258.00 L 663.60,294.50 L 692.80,290.85 L 700.10,265.30 L 678.20,247.05 Z M 623.45,232.45 L 630.75,254.35 L 656.30,258.00 L 678.20,243.40 L 670.90,221.50 L 641.70,214.20 Z M 568.70,247.05 L 576.00,265.30 L 601.55,261.65 L 608.85,239.75 L 586.95,232.45 Z M 696.45,334.65 L 692.80,360.20 L 718.35,367.50 L 736.60,345.60 L 722.00,323.70 Z M 605.20,363.85 L 616.15,382.10 L 649.00,378.45 L 656.30,356.55 L 630.75,345.60 Z M 543.15,305.45 L 546.80,323.70 L 568.70,323.70 L 576.00,305.45 L 561.40,290.85 Z" fill="#243b4a" stroke="#526d7d"><title>Orinthia</title></path>
+    <path id="land-e4cd09cc-7be7-46ef-8989-5b9a812b49fe" d="M 247.50,411.30 L 203.70,436.85 L 254.80,458.75 L 320.50,477.00 L 411.75,462.40 L 437.30,404.00 L 459.20,367.50 L 378.90,356.55 L 338.75,323.70 Z" fill="#243b4a" stroke="#526d7d"><title>Velkar Republic</title></path>
+    <path id="land-970fd807-b09e-4379-9a44-bebc5d0b9869" d="M 459.20,367.50 L 437.30,404.00 L 503.00,498.90 L 608.85,513.50 L 641.70,491.60 L 670.90,433.20 L 630.75,363.85 L 561.40,320.05 L 539.50,363.85 Z" fill="#325366" stroke="#90b3c5"><title>Thyros Commonwealth</title></path>
+    <path id="land-1e875520-fb3e-4d26-a982-44a5fb7f9375" d="M 156.25,517.15 L 225.60,550.00 L 327.80,542.70 L 462.85,564.60 L 535.85,535.40 L 503.00,498.90 L 411.75,462.40 L 320.50,477.00 L 254.80,458.75 L 203.70,436.85 Z" fill="#325366" stroke="#90b3c5"><title>Ilyndor</title></path>
+    <path id="land-cfe1b22e-38b5-4077-bb90-b2bc5fedb965" d="M 503.00,498.90 L 535.85,535.40 L 601.55,557.30 L 641.70,604.75 L 685.50,590.15 L 670.90,542.70 L 608.85,513.50 Z" fill="#325366" stroke="#90b3c5"><title>Neruva Federation</title></path>
+    <path id="land-91f273f8-66c0-446f-bdb2-4233fd0c55ef" d="M 473.80,641.25 L 513.95,663.15 L 597.90,655.85 L 641.70,604.75 L 601.55,557.30 L 535.85,535.40 L 462.85,564.60 Z" fill="#243b4a" stroke="#526d7d"><title>Brinax Collective</title></path>
+    <path id="land-54670ad5-49fe-4d0c-8a81-84b06a8b5050" d="M 97.85,604.75 L 130.70,633.95 L 229.25,655.85 L 371.60,666.80 L 473.80,641.25 L 462.85,564.60 L 327.80,542.70 L 225.60,550.00 L 156.25,517.15 Z" fill="#325366" stroke="#90b3c5"><title>Quenari League</title></path>
+  </g>
+  <g id="shipments">
+    <g><title>Sunbend Orchards to Pippin Hall</title><path d="M 167.20,582.85 Q 205.53,604.75 228.22,617.72" fill="none" stroke="#f99e8d" stroke-width="3"/><path d="M 0,0 L -10,-6 V 6 Z" fill="#f99e8d" transform="translate(228.22 617.72) rotate(29.74)"/></g>
+    <g><title>Pippin Hall to Sunvale Fruit Works</title><path d="M 243.85,626.65 Q 282.18,608.40 304.25,597.89" fill="none" stroke="#f99e8d" stroke-width="3"/><path d="M 0,0 L -10,-6 V 6 Z" fill="#f99e8d" transform="translate(304.25 597.89) rotate(-25.46)"/></g>
+    <g><title>Amber Steppe Farm to Windrow Mill</title><path d="M 510.30,400.35 Q 546.80,424.08 568.21,437.99" fill="none" stroke="#ffd07c" stroke-width="3"/><path d="M 0,0 L -10,-6 V 6 Z" fill="#ffd07c" transform="translate(568.21 437.99) rotate(33.02)"/></g>
+    <g><title>Windrow Mill to Tidemark Bakery</title><path d="M 583.30,447.80 Q 621.62,509.85 650.49,556.59" fill="none" stroke="#ffd07c" stroke-width="3"/><path d="M 0,0 L -10,-6 V 6 Z" fill="#ffd07c" transform="translate(650.49 556.59) rotate(58.30)"/></g>
+    <g><title>Reedwater Paddies to Whitebank Rice Mill</title><path d="M 561.40,528.10 Q 588.77,537.23 599.07,540.66" fill="none" stroke="#8ed9f3" stroke-width="3"/><path d="M 0,0 L -10,-6 V 6 Z" fill="#8ed9f3" transform="translate(599.07 540.66) rotate(18.43)"/></g>
+    <g><title>Whitebank Rice Mill to Crossway Grain Store</title><path d="M 616.15,546.35 Q 503.00,625.00 416.59,530.44" fill="none" stroke="#8ed9f3" stroke-width="3"/><path d="M 0,0 L -10,-6 V 6 Z" fill="#8ed9f3" transform="translate(416.59 530.44) rotate(-132.42)"/></g>
+    <g><title>Longlight Glasshouses to Frostleaf Packing Hall</title><path d="M 327.80,210.55 Q 369.77,219.68 394.16,224.98" fill="none" stroke="#b2e68e" stroke-width="3"/><path d="M 0,0 L -10,-6 V 6 Z" fill="#b2e68e" transform="translate(394.16 224.98) rotate(12.26)"/></g>
+    <g><title>Frostleaf Packing Hall to Aurora Cold Store</title><path d="M 411.75,228.80 Q 450.07,223.33 470.58,220.40" fill="none" stroke="#b2e68e" stroke-width="3"/><path d="M 0,0 L -10,-6 V 6 Z" fill="#b2e68e" transform="translate(470.58 220.40) rotate(-8.13)"/></g>
+  </g>
+  <g class="marker">
+    <g id="site-b430bbb6-5f6a-5219-a8db-f388c62ce31f" transform="translate(167.20 582.85)"><title>AG01 · Sunbend Orchards · Quenari League</title><circle r="16" fill="#f99e8d"/><text y="5">01</text></g>
+    <g id="site-55dbb74a-c482-5180-aa7d-305a1ef8c480" transform="translate(243.85 626.65)"><title>AG02 · Pippin Hall · Quenari League</title><circle r="16" fill="#f99e8d"/><text y="5">02</text></g>
+    <g id="site-ff560f6a-c3b1-53bc-bbbd-23dad734b815" transform="translate(320.50 590.15)"><title>AG03 · Sunvale Fruit Works · Quenari League</title><circle r="16" fill="#f99e8d"/><text y="5">03</text></g>
+    <g id="site-071c42ad-556b-5191-963d-f7e90463c153" transform="translate(510.30 400.35)"><title>AG04 · Amber Steppe Farm · Thyros Commonwealth</title><circle r="16" fill="#ffd07c"/><text y="5">04</text></g>
+    <g id="site-b167e97c-ccea-5d35-9896-040d77541e8f" transform="translate(583.30 447.80)"><title>AG05 · Windrow Mill · Thyros Commonwealth</title><circle r="16" fill="#ffd07c"/><text y="5">05</text></g>
+    <g id="site-321c40b9-b0f7-5a18-a02a-3ff3dd35bc6e" transform="translate(659.95 571.90)"><title>AG06 · Tidemark Bakery · Neruva Federation</title><circle r="16" fill="#ffd07c"/><text y="5">06</text></g>
+    <g id="site-9f38ef56-d7ee-5405-b30d-a16b91172f3f" transform="translate(561.40 528.10)"><title>AG07 · Reedwater Paddies · Neruva Federation</title><circle r="16" fill="#8ed9f3"/><text y="5">07</text></g>
+    <g id="site-af0ddd0e-89cd-5c2c-81e6-d3490e868633" transform="translate(616.15 546.35)"><title>AG08 · Whitebank Rice Mill · Neruva Federation</title><circle r="16" fill="#8ed9f3"/><text y="5">08</text></g>
+    <g id="site-832bb936-c2d5-5a95-9771-1d5f1be6bb2e" transform="translate(404.45 517.15)"><title>AG09 · Crossway Grain Store · Ilyndor</title><circle r="16" fill="#8ed9f3"/><text y="5">09</text></g>
+    <g id="site-e57438f7-cd55-5755-9b90-0d1b7293aa22" transform="translate(327.80 210.55)"><title>AG10 · Longlight Glasshouses · Soreth Dominion</title><circle r="16" fill="#b2e68e"/><text y="5">10</text></g>
+    <g id="site-650ffbb1-f82b-54cd-8e6e-4ad93d889a76" transform="translate(411.75 228.80)"><title>AG11 · Frostleaf Packing Hall · Soreth Dominion</title><circle r="16" fill="#b2e68e"/><text y="5">11</text></g>
+    <g id="site-47526923-16b7-5aaa-ad02-9535a14187f7" transform="translate(488.40 217.85)"><title>AG12 · Aurora Cold Store · Soreth Dominion</title><circle r="16" fill="#b2e68e"/><text y="5">12</text></g>
+  </g>
+  <rect x="828" y="149" width="452" height="548" rx="14" fill="#162632" stroke="#3b5666"/>
+  <text x="850" y="179" style="fill:#f99e8d" font-size="20" font-weight="700">Apples</text>
+  <text x="1257" y="179" class="detail">Quenari</text>
+  <g transform="translate(0 208)">
+    <g class="badge" transform="translate(864 0)"><circle r="13" fill="#f99e8d"/><text y="5">01</text></g>
+    <text class="name" x="889" y="6">Sunbend Orchards</text>
+    <text class="detail" x="1257" y="6">Apples</text>
+  </g>
+  <g transform="translate(0 239)">
+    <g class="badge" transform="translate(864 0)"><circle r="13" fill="#f99e8d"/><text y="5">02</text></g>
+    <text class="name" x="889" y="6">Pippin Hall</text>
+    <text class="detail" x="1257" y="6">Graded apples</text>
+  </g>
+  <g transform="translate(0 270)">
+    <g class="badge" transform="translate(864 0)"><circle r="13" fill="#f99e8d"/><text y="5">03</text></g>
+    <text class="name" x="889" y="6">Sunvale Fruit Works</text>
+    <text class="detail" x="1257" y="6">Dried apples</text>
+  </g>
+  <path d="M 850,289 H 1258" stroke="#3b5666"/>
+  <text x="850" y="313" style="fill:#ffd07c" font-size="20" font-weight="700">Wheat</text>
+  <text x="1257" y="313" class="detail">Thyros → Neruva</text>
+  <g transform="translate(0 342)">
+    <g class="badge" transform="translate(864 0)"><circle r="13" fill="#ffd07c"/><text y="5">04</text></g>
+    <text class="name" x="889" y="6">Amber Steppe Farm</text>
+    <text class="detail" x="1257" y="6">Wheat</text>
+  </g>
+  <g transform="translate(0 373)">
+    <g class="badge" transform="translate(864 0)"><circle r="13" fill="#ffd07c"/><text y="5">05</text></g>
+    <text class="name" x="889" y="6">Windrow Mill</text>
+    <text class="detail" x="1257" y="6">Wheat flour</text>
+  </g>
+  <g transform="translate(0 404)">
+    <g class="badge" transform="translate(864 0)"><circle r="13" fill="#ffd07c"/><text y="5">06</text></g>
+    <text class="name" x="889" y="6">Tidemark Bakery</text>
+    <text class="detail" x="1257" y="6">Bread</text>
+  </g>
+  <path d="M 850,423 H 1258" stroke="#3b5666"/>
+  <text x="850" y="447" style="fill:#8ed9f3" font-size="20" font-weight="700">Rice</text>
+  <text x="1257" y="447" class="detail">Neruva → Ilyndor</text>
+  <g transform="translate(0 476)">
+    <g class="badge" transform="translate(864 0)"><circle r="13" fill="#8ed9f3"/><text y="5">07</text></g>
+    <text class="name" x="889" y="6">Reedwater Paddies</text>
+    <text class="detail" x="1257" y="6">Paddy rice</text>
+  </g>
+  <g transform="translate(0 507)">
+    <g class="badge" transform="translate(864 0)"><circle r="13" fill="#8ed9f3"/><text y="5">08</text></g>
+    <text class="name" x="889" y="6">Whitebank Rice Mill</text>
+    <text class="detail" x="1257" y="6">Bagged rice</text>
+  </g>
+  <g transform="translate(0 538)">
+    <g class="badge" transform="translate(864 0)"><circle r="13" fill="#8ed9f3"/><text y="5">09</text></g>
+    <text class="name" x="889" y="6">Crossway Grain Store</text>
+    <text class="detail" x="1257" y="6">Bagged rice</text>
+  </g>
+  <path d="M 850,557 H 1258" stroke="#3b5666"/>
+  <text x="850" y="581" style="fill:#b2e68e" font-size="20" font-weight="700">Leafy greens</text>
+  <text x="1257" y="581" class="detail">Soreth</text>
+  <g transform="translate(0 610)">
+    <g class="badge" transform="translate(864 0)"><circle r="13" fill="#b2e68e"/><text y="5">10</text></g>
+    <text class="name" x="889" y="6">Longlight Glasshouses</text>
+    <text class="detail" x="1257" y="6">Spinach</text>
+  </g>
+  <g transform="translate(0 641)">
+    <g class="badge" transform="translate(864 0)"><circle r="13" fill="#b2e68e"/><text y="5">11</text></g>
+    <text class="name" x="889" y="6">Frostleaf Packing Hall</text>
+    <text class="detail" x="1257" y="6">Packed spinach</text>
+  </g>
+  <g transform="translate(0 672)">
+    <g class="badge" transform="translate(864 0)"><circle r="13" fill="#b2e68e"/><text y="5">12</text></g>
+    <text class="name" x="889" y="6">Aurora Cold Store</text>
+    <text class="detail" x="1257" y="6">Packed spinach</text>
+  </g>
+  <text x="40" y="733" class="caption">Arrows show who supplies whom. Use the transport map for the road and rail routes.</text>
+  <text x="1278" y="733" text-anchor="end" class="caption">Facility IDs · AG01–AG12</text>
+</svg>

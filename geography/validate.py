@@ -71,6 +71,41 @@ def segments_intersect(a, b, c, d):
     return overlap and turn(a, b, c) * turn(a, b, d) <= 0 and turn(c, d, a) * turn(c, d, b) <= 0
 
 
+def check_agriculture(feature, countries, features, records):
+    ident = feature["id"]
+    props = feature["properties"]
+    record = records[ident]
+    meta = record["meta"]
+    country = props["country"]
+    assert props["name"] == record["value"] and country == meta["country"], props
+    assert targets(record, "located-in") == [countries[country]["id"]], props
+    for field, key in (("facility-id", "map_id"), ("facility-type", "facility_type"),
+                       ("commodity", "commodity"), ("product", "product")):
+        assert meta[field] == [props[key]], props
+    suppliers = [props["supplier_id"]] if "supplier_id" in props else []
+    assert targets(record, "supplied-by") == suppliers, props
+    for supplier in suppliers:
+        assert ident in targets(records[supplier], "supplies"), props
+        assert features[supplier]["properties"]["commodity"] == props["commodity"], props
+    recipients = targets(record, "supplies")
+    assert set(recipients) == set(props.get("recipient_ids", [])), props
+    for recipient in recipients:
+        layer = features[recipient]["properties"]["layer"]
+        assert layer in {"agriculture", "civil-humanitarian"}, props
+        if layer == "agriculture":
+            assert targets(records[recipient], "supplied-by") == [ident], props
+    for role in ("draws-power-from", "receives-water-from", "stages-supplies-via"):
+        for site in targets(record, role):
+            assert features[site]["properties"]["country"] == country, props
+    for route in targets(record, "uses-transport-route"):
+        origin, = targets(record, "stages-supplies-via")
+        destination, = [site for site in recipients if features[site]["properties"]["layer"] == "agriculture"]
+        terminal, = targets(records[destination], "stages-supplies-via")
+        transport = features[route]["properties"]
+        assert "freight" in transport["services"], props
+        assert {origin, terminal} == set(transport["endpoint_ids"]), props
+
+
 def check_seismic(feature, countries, features, records):
     props = feature["properties"]
     record = records[feature["id"]]
@@ -244,6 +279,8 @@ def main():
             capitals[country] = feature
         if props.get("host_id"):
             assert coordinates == features[props["host_id"]]["geometry"]["coordinates"], props
+        if props["layer"] == "agriculture":
+            check_agriculture(feature, countries, features, records)
         if props["layer"] == "arms-manufacturers":
             record = records[ident]
             meta = record["meta"]

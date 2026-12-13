@@ -1,0 +1,9 @@
+{
+  "description": "Farms, food processors and stores on Nacre, with links to utilities, transport and community recipients.",
+  "icon": "seedling",
+  "name": "Synthetic Exercise World - Agriculture and Food Production",
+  "namespace": "misp",
+  "type": "exercise-world-agriculture",
+  "uuid": "02ec113c-3680-5659-8810-e97bd326809f",
+  "version": 1
+}

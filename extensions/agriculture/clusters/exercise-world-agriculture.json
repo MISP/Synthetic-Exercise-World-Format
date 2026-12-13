@@ -1,0 +1,730 @@
+{
+  "authors": [
+    "MISP Project"
+  ],
+  "category": "context",
+  "description": "Farms, food processors and stores on Nacre, with links to utilities, transport and community recipients.",
+  "name": "Synthetic Exercise World - Agriculture and Food Production",
+  "source": "https://github.com/MISP/Synthetic-Exercise-World-Format",
+  "type": "exercise-world-agriculture",
+  "uuid": "3c1d31c6-591e-5bf3-b3dd-9e6d4d24f8bd",
+  "values": [
+    {
+      "description": "Growers pool the apple harvest for grading at Pippin Hall.",
+      "meta": {
+        "commodity": [
+          "Apples"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Quenari League",
+        "entity-type": [
+          "food-production-facility"
+        ],
+        "facility-id": [
+          "AG01"
+        ],
+        "facility-type": [
+          "Orchard"
+        ],
+        "geographic-feature-id": [
+          "b430bbb6-5f6a-5219-a8db-f388c62ce31f"
+        ],
+        "latitude": [
+          "-29"
+        ],
+        "longitude": [
+          "-52"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Apples"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "55dbb74a-c482-5180-aa7d-305a1ef8c480",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "6cd6ca5e-ea24-5cc9-a821-0ea8e8bd65a8",
+          "type": "draws-power-from"
+        }
+      ],
+      "uuid": "b430bbb6-5f6a-5219-a8db-f388c62ce31f",
+      "value": "Sunbend Orchards"
+    },
+    {
+      "description": "The packing house sends fresh apples to Orchard Learning Center and a separate share to Sunvale for drying.",
+      "meta": {
+        "commodity": [
+          "Apples"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Quenari League",
+        "entity-type": [
+          "food-production-facility"
+        ],
+        "facility-id": [
+          "AG02"
+        ],
+        "facility-type": [
+          "Packing house"
+        ],
+        "geographic-feature-id": [
+          "55dbb74a-c482-5180-aa7d-305a1ef8c480"
+        ],
+        "latitude": [
+          "-41"
+        ],
+        "longitude": [
+          "-31"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Graded apples"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "b430bbb6-5f6a-5219-a8db-f388c62ce31f",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "ff560f6a-c3b1-53bc-bbbd-23dad734b815",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "ee87470d-5286-52b6-a2f1-fa5362e6b698",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "6cd6ca5e-ea24-5cc9-a821-0ea8e8bd65a8",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "38bc0273-5b09-5f11-a263-ab83ce549fe2",
+          "type": "receives-water-from"
+        }
+      ],
+      "uuid": "55dbb74a-c482-5180-aa7d-305a1ef8c480",
+      "value": "Pippin Hall"
+    },
+    {
+      "description": "The works packs dried apple slices for Quenari Relief Store.",
+      "meta": {
+        "commodity": [
+          "Apples"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Quenari League",
+        "entity-type": [
+          "food-production-facility"
+        ],
+        "facility-id": [
+          "AG03"
+        ],
+        "facility-type": [
+          "Fruit dryer"
+        ],
+        "geographic-feature-id": [
+          "ff560f6a-c3b1-53bc-bbbd-23dad734b815"
+        ],
+        "latitude": [
+          "-31"
+        ],
+        "longitude": [
+          "-10"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Dried apples"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "55dbb74a-c482-5180-aa7d-305a1ef8c480",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "3fd35d50-0700-54a8-bf6a-018e6107c290",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "6cd6ca5e-ea24-5cc9-a821-0ea8e8bd65a8",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "38bc0273-5b09-5f11-a263-ab83ce549fe2",
+          "type": "receives-water-from"
+        },
+        {
+          "dest-uuid": "a4788601-2f69-5810-ae59-aa6df5d19041",
+          "type": "stages-supplies-via"
+        }
+      ],
+      "uuid": "ff560f6a-c3b1-53bc-bbbd-23dad734b815",
+      "value": "Sunvale Fruit Works"
+    },
+    {
+      "description": "The farm sends bread wheat to Windrow Mill.",
+      "meta": {
+        "commodity": [
+          "Wheat"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Thyros Commonwealth",
+        "entity-type": [
+          "food-production-facility"
+        ],
+        "facility-id": [
+          "AG04"
+        ],
+        "facility-type": [
+          "Grain farm"
+        ],
+        "geographic-feature-id": [
+          "071c42ad-556b-5191-963d-f7e90463c153"
+        ],
+        "latitude": [
+          "21"
+        ],
+        "longitude": [
+          "42"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Wheat"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "b167e97c-ccea-5d35-9896-040d77541e8f",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "d4f819de-4304-59ce-a095-d5e52de53b8d",
+          "type": "draws-power-from"
+        }
+      ],
+      "uuid": "071c42ad-556b-5191-963d-f7e90463c153",
+      "value": "Amber Steppe Farm"
+    },
+    {
+      "description": "The mill stages flour at Steppe Yard for delivery to Tidemark Bakery via the Delta Highway.",
+      "meta": {
+        "commodity": [
+          "Wheat"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Thyros Commonwealth",
+        "entity-type": [
+          "food-production-facility"
+        ],
+        "facility-id": [
+          "AG05"
+        ],
+        "facility-type": [
+          "Flour mill"
+        ],
+        "geographic-feature-id": [
+          "b167e97c-ccea-5d35-9896-040d77541e8f"
+        ],
+        "latitude": [
+          "8"
+        ],
+        "longitude": [
+          "62"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Wheat flour"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "071c42ad-556b-5191-963d-f7e90463c153",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "321c40b9-b0f7-5a18-a02a-3ff3dd35bc6e",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "d4f819de-4304-59ce-a095-d5e52de53b8d",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "f0c047c4-b145-59cc-83f8-f2e15a7cb74d",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "2bf5584a-0f40-5258-b8a7-b9fb9250788d",
+          "type": "uses-transport-route"
+        }
+      ],
+      "uuid": "b167e97c-ccea-5d35-9896-040d77541e8f",
+      "value": "Windrow Mill"
+    },
+    {
+      "description": "The bakery collects flour at Delta Port and supplies bread to Riverbank Emergency Shelter.",
+      "meta": {
+        "commodity": [
+          "Wheat"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Neruva Federation",
+        "entity-type": [
+          "food-production-facility"
+        ],
+        "facility-id": [
+          "AG06"
+        ],
+        "facility-type": [
+          "Bakery"
+        ],
+        "geographic-feature-id": [
+          "321c40b9-b0f7-5a18-a02a-3ff3dd35bc6e"
+        ],
+        "latitude": [
+          "-26"
+        ],
+        "longitude": [
+          "83"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Bread"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "b167e97c-ccea-5d35-9896-040d77541e8f",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "897e79a4-6495-54a5-87e2-cda8a8b82782",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "16d9efa9-79d3-51fb-9dd2-34f11f87468a",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "fd510da1-f942-5112-bbdf-888da49b8b0b",
+          "type": "receives-water-from"
+        },
+        {
+          "dest-uuid": "7bd507fe-b88c-59b9-a4d1-d290020147f6",
+          "type": "stages-supplies-via"
+        }
+      ],
+      "uuid": "321c40b9-b0f7-5a18-a02a-3ff3dd35bc6e",
+      "value": "Tidemark Bakery"
+    },
+    {
+      "description": "Growers deliver harvested rice to Whitebank Rice Mill in the delta.",
+      "meta": {
+        "commodity": [
+          "Rice"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Neruva Federation",
+        "entity-type": [
+          "food-production-facility"
+        ],
+        "facility-id": [
+          "AG07"
+        ],
+        "facility-type": [
+          "Rice farm"
+        ],
+        "geographic-feature-id": [
+          "9f38ef56-d7ee-5405-b30d-a16b91172f3f"
+        ],
+        "latitude": [
+          "-14"
+        ],
+        "longitude": [
+          "56"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Paddy rice"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "af0ddd0e-89cd-5c2c-81e6-d3490e868633",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "16d9efa9-79d3-51fb-9dd2-34f11f87468a",
+          "type": "draws-power-from"
+        }
+      ],
+      "uuid": "9f38ef56-d7ee-5405-b30d-a16b91172f3f",
+      "value": "Reedwater Paddies"
+    },
+    {
+      "description": "The mill stages bagged rice at Delta Port for the Corridor–Delta Railway to Ilyndor.",
+      "meta": {
+        "commodity": [
+          "Rice"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Neruva Federation",
+        "entity-type": [
+          "food-production-facility"
+        ],
+        "facility-id": [
+          "AG08"
+        ],
+        "facility-type": [
+          "Rice mill"
+        ],
+        "geographic-feature-id": [
+          "af0ddd0e-89cd-5c2c-81e6-d3490e868633"
+        ],
+        "latitude": [
+          "-19"
+        ],
+        "longitude": [
+          "71"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Bagged rice"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "9f38ef56-d7ee-5405-b30d-a16b91172f3f",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "832bb936-c2d5-5a95-9771-1d5f1be6bb2e",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "16d9efa9-79d3-51fb-9dd2-34f11f87468a",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "fd510da1-f942-5112-bbdf-888da49b8b0b",
+          "type": "receives-water-from"
+        },
+        {
+          "dest-uuid": "7bd507fe-b88c-59b9-a4d1-d290020147f6",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "0b2220ac-6e02-578b-a8ba-d10c46c7434c",
+          "type": "uses-transport-route"
+        }
+      ],
+      "uuid": "af0ddd0e-89cd-5c2c-81e6-d3490e868633",
+      "value": "Whitebank Rice Mill"
+    },
+    {
+      "description": "The store collects rice at Corridor Interchange and releases counted bags to Corridor Relief Depot.",
+      "meta": {
+        "commodity": [
+          "Rice"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Ilyndor",
+        "entity-type": [
+          "food-production-facility"
+        ],
+        "facility-id": [
+          "AG09"
+        ],
+        "facility-type": [
+          "Dry warehouse"
+        ],
+        "geographic-feature-id": [
+          "832bb936-c2d5-5a95-9771-1d5f1be6bb2e"
+        ],
+        "latitude": [
+          "-11"
+        ],
+        "longitude": [
+          "13"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Bagged rice"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "af0ddd0e-89cd-5c2c-81e6-d3490e868633",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "329a021d-2be4-5006-801c-29b9e12dd864",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "993b1bc9-2616-5c0c-be4c-c3b8586dfebd",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "0dbdda68-7b32-5cd8-866f-298ec948c46f",
+          "type": "stages-supplies-via"
+        }
+      ],
+      "uuid": "832bb936-c2d5-5a95-9771-1d5f1be6bb2e",
+      "value": "Crossway Grain Store"
+    },
+    {
+      "description": "The glasshouses grow spinach during the short polar growing season.",
+      "meta": {
+        "commodity": [
+          "Leafy greens"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Soreth Dominion",
+        "entity-type": [
+          "food-production-facility"
+        ],
+        "facility-id": [
+          "AG10"
+        ],
+        "facility-type": [
+          "Greenhouse"
+        ],
+        "geographic-feature-id": [
+          "e57438f7-cd55-5755-9b90-0d1b7293aa22"
+        ],
+        "latitude": [
+          "73"
+        ],
+        "longitude": [
+          "-8"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Spinach"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "650ffbb1-f82b-54cd-8e6e-4ad93d889a76",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "f68c4a8e-beff-4666-8c85-78deb549088e",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "7c50efd5-c772-58cb-9741-42dc17aadfc1",
+          "type": "draws-power-from"
+        }
+      ],
+      "uuid": "e57438f7-cd55-5755-9b90-0d1b7293aa22",
+      "value": "Longlight Glasshouses"
+    },
+    {
+      "description": "The packing hall labels cartons by harvest lot for the cold store.",
+      "meta": {
+        "commodity": [
+          "Leafy greens"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Soreth Dominion",
+        "entity-type": [
+          "food-production-facility"
+        ],
+        "facility-id": [
+          "AG11"
+        ],
+        "facility-type": [
+          "Packing house"
+        ],
+        "geographic-feature-id": [
+          "650ffbb1-f82b-54cd-8e6e-4ad93d889a76"
+        ],
+        "latitude": [
+          "68"
+        ],
+        "longitude": [
+          "15"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Packed spinach"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "e57438f7-cd55-5755-9b90-0d1b7293aa22",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "47526923-16b7-5aaa-ad02-9535a14187f7",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "47a8428c-1427-4eb2-b7a6-6f4f40b69ed1",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "7c50efd5-c772-58cb-9741-42dc17aadfc1",
+          "type": "draws-power-from"
+        }
+      ],
+      "uuid": "650ffbb1-f82b-54cd-8e6e-4ad93d889a76",
+      "value": "Frostleaf Packing Hall"
+    },
+    {
+      "description": "The cold store consolidates cartons for dispatch through North Quay.",
+      "meta": {
+        "commodity": [
+          "Leafy greens"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Soreth Dominion",
+        "entity-type": [
+          "food-production-facility"
+        ],
+        "facility-id": [
+          "AG12"
+        ],
+        "facility-type": [
+          "Cold store"
+        ],
+        "geographic-feature-id": [
+          "47526923-16b7-5aaa-ad02-9535a14187f7"
+        ],
+        "latitude": [
+          "71"
+        ],
+        "longitude": [
+          "36"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Packed spinach"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "650ffbb1-f82b-54cd-8e6e-4ad93d889a76",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "a8685ecb-33cc-4f6a-850d-7b3e7ff21be6",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "7c50efd5-c772-58cb-9741-42dc17aadfc1",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "7dc0c17e-8526-5503-a94b-faf0973d49a1",
+          "type": "stages-supplies-via"
+        }
+      ],
+      "uuid": "47526923-16b7-5aaa-ad02-9535a14187f7",
+      "value": "Aurora Cold Store"
+    }
+  ],
+  "version": 1
+}
