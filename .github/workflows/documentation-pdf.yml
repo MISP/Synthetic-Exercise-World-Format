@@ -46,6 +46,10 @@ jobs:
           cmp _book/synthetic-exercise-world.pdf _site/synthetic-exercise-world.pdf
           grep -Fq 'name="generator" content="quarto-' _site/index.html
           grep -Fq 'href="synthetic-exercise-world.pdf"' _site/index.html
+          test -s _site/assets/misp-2-verti.png
+          grep -Fq 'class="guide-links"' _site/index.html
+          grep -Fq 'data-mode="dark"' _site/index.html
+          test "$(grep -Fl -- '--misp-accent' _site/site_libs/bootstrap/bootstrap-*.min.css | wc -l)" -ge 2
           test -s _site/search.json
           grep -Fq 'href="relationships/index.html"' _site/index.html
           grep -Fq 'id="relationship-review"' _site/relationships/index.html

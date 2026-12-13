@@ -318,7 +318,7 @@ python3 -m http.server --directory _site
 
 Open `http://localhost:8000/` to browse the HTML book. The site includes a copy of `_book/synthetic-exercise-world.pdf`. To build only the PDF, run `python3 scripts/build_pdf.py`.
 
-The build downloads the pinned MISP Book Typst layout, logo, and fonts, and uses the maps in the current checkout. The layout is credited to the MISP Book contributors under CC BY-SA 4.0, with the cover and running text adapted for Synthetic Exercise World. The fonts use the SIL Open Font License 1.1. [MISP Book PDF template](https://github.com/MISP/misp-book/tree/b675fdc9e3926490bd104a3280e2344c10269b8f/assets/pdf)
+Both formats use the MISP logo and templates from the same pinned revision of [MISP Book](https://github.com/MISP/misp-book/tree/b675fdc9e3926490bd104a3280e2344c10269b8f). The HTML book uses its [light and dark themes](https://github.com/MISP/misp-book/blob/b675fdc9e3926490bd104a3280e2344c10269b8f/assets/misp.scss) with a homepage adapted for Synthetic Exercise World. The PDF uses its [Typst layout](https://github.com/MISP/misp-book/tree/b675fdc9e3926490bd104a3280e2344c10269b8f/assets/pdf) with an adapted cover and running text. The templates are credited to the MISP Book contributors under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The fonts use the SIL Open Font License 1.1.
 
 # Contributing
 
