@@ -16,6 +16,7 @@ PREFIX = BASE + "-"
 ACTORS = PREFIX + "threat-actors"
 CAMPAIGNS = PREFIX + "campaigns"
 SOFTWARE = PREFIX + "malware-tools"
+INCIDENTS = PREFIX + "cyber-incidents"
 ATTACK = "mitre-attack-pattern"
 
 # These roles have a specific inverse in the local model. Generic roles such
@@ -212,6 +213,61 @@ def check_software(entries, records, edges):
         raise ValueError("Expected one family and one tool for every campaign")
 
 
+def check_incidents(entries, records, edges):
+    """Check each incident against its campaign, including reverse software links."""
+    links = defaultdict(lambda: defaultdict(set))
+    software = defaultdict(set)
+    for src, role, dst in edges:
+        links[src][role].add(dst)
+        if role == "used-by" and records[src]["group"] == SOFTWARE:
+            software[dst].add(src)
+    counts, affected, seen = Counter(), defaultdict(set), set()
+    for entry in entries:
+        uid, meta = entry["uuid"], entry["meta"]
+        code, = meta["incident-id"]
+        if not code or code in seen or entry["value"] != code + " · " + meta["operational-impact"][0]:
+            raise ValueError(f"{code}: invalid or duplicate incident ID or impact")
+        seen.add(code)
+        if meta["entity-type"] != ["cyber-incident"] or meta["mapping-status"] != ["synthetic"]:
+            raise ValueError(f"{code}: expected a synthetic incident")
+        refs = links[uid]
+        if set(refs) != {"part-of", "attributed-to", "affects", "associated-with"}:
+            raise ValueError(f"{code}: unexpected or missing incident relationships")
+        campaign, = refs["part-of"]
+        parent = records[campaign]
+        if parent["group"] != CAMPAIGNS or meta["campaign-id"] != [parent["code"]]:
+            raise ValueError(f"{code}: campaign ID and UUID mismatch")
+        actor, = refs["attributed-to"]
+        if actor not in links[campaign]["attributed-to"] or meta["actor-id"] != [records[actor]["value"].split()[0]]:
+            raise ValueError(f"{code}: inconsistent attribution")
+        target, = refs["affects"]
+        if target not in links[campaign]["targets"]:
+            raise ValueError(f"{code}: affected record outside campaign")
+        if not refs["associated-with"] <= software[campaign]:
+            raise ValueError(f"{code}: software outside campaign")
+        counts[campaign] += 1
+        affected[campaign].add(target)
+        occurred, = meta["incident-date"]
+        reported, = meta["reported-date"]
+        if not date.fromisoformat(parent["start"]) <= date.fromisoformat(occurred) <= date.fromisoformat(parent["end"]):
+            raise ValueError(f"{code}: incident outside campaign window")
+        if date.fromisoformat(reported) < date.fromisoformat(occurred):
+            raise ValueError(f"{code}: report precedes incident")
+        severity, = meta["severity"]
+        confidence, = meta["attribution-confidence"]
+        status, = meta["investigation-status"]
+        hours, = meta["recovery-hours"]
+        if int(hours) < 1 or severity != ("low" if int(hours) <= 4 else "moderate" if int(hours) <= 24 else "high"):
+            raise ValueError(f"{code}: inconsistent severity or recovery time")
+        if confidence not in {"low", "medium", "high"} or status not in {"closed", "disputed", "under review"}:
+            raise ValueError(f"{code}: invalid assessment")
+        records[uid].update(code=code, occurred=occurred, reported=reported, severity=severity,
+                            confidence=confidence, status=status, hours=int(hours), summary=entry["description"])
+    for uid, node in records.items():
+        if node["group"] == CAMPAIGNS and (counts[uid] != 3 or affected[uid] != links[uid]["targets"]):
+            raise ValueError(f"{node['code']}: expected three incidents covering both targets")
+
+
 def audit(root, base_path, attack_path=HERE / "attack.json"):
     records, groups, owners = {}, {}, {}
     edges = set()
@@ -240,6 +296,7 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
 
     campaigns = []
     software = []
+    incidents = []
     for group, top, galaxy, cluster in collections(root):
         if group in groups:
             raise ValueError(f"duplicate collection {group}")
@@ -284,6 +341,8 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
             campaigns = values
         if group == SOFTWARE:
             software = values
+        if group == INCIDENTS:
+            incidents = values
 
     if ACTORS in groups:
         targeting = {src for src, role, _ in edges if role == "targets"}
@@ -321,6 +380,8 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
         check_campaigns(campaigns, records, edges)
     if software:
         check_software(software, records, edges)
+    if incidents:
+        check_incidents(incidents, records, edges)
 
     # Keep every local record, but only referenced upstream records.
     targets = {dst for _, _, dst in edges}
@@ -755,6 +816,83 @@ def campaign_views(data):
     return files
 
 
+def incident_views(data):
+    """Render the register and the printable occurrence timeline from the same links."""
+    nodes = data["nodes"]
+    links = defaultdict(lambda: defaultdict(list))
+    for src, role, dst in data["edges"]:
+        if nodes[src]["group"] == INCIDENTS:
+            links[src][role].append(dst)
+
+    def reference(uid):
+        return {"uuid": uid, "name": nodes[uid]["value"]}
+
+    rows = []
+    for uid, refs in links.items():
+        actor, = refs["attributed-to"]
+        campaign, = refs["part-of"]
+        target, = refs["affects"]
+        rows.append({**nodes[uid], "uuid": uid, "campaign": reference(campaign),
+                     "actor": {**reference(actor), "name": nodes[actor]["value"].split(" · ")[0]},
+                     "target": reference(target), "extension": label(nodes[target]["group"]),
+                     "software": sorted(map(reference, refs["associated-with"]), key=lambda item: item["name"])})
+    rows.sort(key=lambda row: (row["occurred"], row["code"]))
+    actors = sorted({row["actor"]["name"] for row in rows})
+    year = date.fromisoformat(rows[0]["occurred"]).year
+    origin = date(year, 1, 1)
+
+    def position(iso):
+        day = date.fromisoformat(iso)
+        if day.year != year:
+            raise ValueError("Incident timeline expects one exercise year")
+        return 320 + (day - origin).days * 3
+
+    height = 201 + 36*len(actors)
+    colors = {"low": "#89e3cc", "moderate": "#ffcf83", "high": "#ff9289"}
+    svg = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 {height}" '
+        'font-family="DejaVu Sans, sans-serif" fill="#eef6fa">',
+        '<title>Nacre · Cyber incidents by actor and severity</title>',
+        '<desc>Each letter marks a fictional incident. L means low, M moderate and H high severity. '
+        'Each row shows the actor named in the attribution assessment.</desc>',
+        '<rect width="100%" height="100%" fill="#102334"/>',
+        f'<text x="24" y="46" font-weight="700" font-size="31">Nacre · Cyber incidents in {year}</text>',
+        f'<text x="24" y="83" font-size="18">{len(rows)} incidents across {len(actors)} actor profiles</text>',
+        '<text x="24" y="126" font-weight="700" font-size="15">ATTRIBUTED ACTOR</text>',
+    ]
+
+    def marker(level):
+        return (f'<rect x="-12" y="-12" width="24" height="24" rx="6" fill="{colors[level]}"/>'
+                f'<text y="5" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">{level[0].upper()}</text>')
+
+    totals = Counter(row["severity"] for row in rows)
+    for i, level in enumerate(colors):
+        svg.append(f'<g transform="translate({850+195*i} 76)">{marker(level)}'
+                   f'<text x="22" y="6" font-size="17">{level.title()} · {totals[level]}</text></g>')
+    for i, actor in enumerate(actors):
+        y = 142 + i*36
+        fill = "#1d3547" if i % 2 else "#182e3f"
+        svg.append(f'<rect x="14" y="{y}" width="1412" height="35" fill="{fill}"/>'
+                   f'<text x="24" y="{y+24}" font-size="17">{escape(actor)}</text>')
+    for m, name in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), 1):
+        x = position(date(year, m, 1).isoformat())
+        svg.append(f'<text x="{x+44}" y="126" font-size="16" text-anchor="middle">{name}</text>'
+                   f'<path d="M{x} 142 V{height-59}" stroke="#3b5567"/>')
+    for row in rows:
+        y = 160 + actors.index(row["actor"]["name"])*36
+        title = f'{row["value"]} · {row["target"]["name"]} · {row["severity"]} · {row["occurred"]} / reported {row["reported"]}'
+        svg.append(f'<g data-incident="{escape(row["code"])}" data-occurred="{position(row["occurred"])}" '
+                   f'data-reported="{position(row["reported"])}" data-y="{y}" transform="translate({position(row["occurred"])} {y})">'
+                   f'<title>{escape(title)}</title>{marker(row["severity"])}</g>')
+    svg.append(f'<text x="24" y="{height-23}" font-size="17"><tspan id="basis">Occurrence date</tspan>'
+               ' · Severity reflects recovery time. Attribution confidence is assessed separately.</text>')
+    timeline = "\n".join([*svg, "</svg>", ""])
+    payload = json.dumps(rows, ensure_ascii=False).replace("<", r"\u003c")
+    html = (HERE / "incidents-template.html").read_text(encoding="utf-8")
+    return {"incidents.svg": timeline,
+            "incidents.html": html.replace("<!-- TIMELINE -->", timeline).replace("<!-- DATA -->", payload)}
+
+
 def render(data):
     svg = overview(data)
     extensions, pairs = cross_links(data)
@@ -778,6 +916,8 @@ def render(data):
         files.update(actor_views(data, techniques))
     if CAMPAIGNS in charts:
         files.update(campaign_views(data))
+    if INCIDENTS in charts:
+        files.update(incident_views(data))
     return files
 
 

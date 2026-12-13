@@ -331,6 +331,53 @@ class RelationshipTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "technique missing from related campaigns"):
             generate.check_software(entries, nodes, data["edges"] + [(family["uuid"], "uses", pattern)])
 
+    def test_incident_coverage_and_timeline(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        nodes = data["nodes"]
+        cases = {u: n for u, n in nodes.items() if n["group"] == generate.INCIDENTS}
+        self.assertEqual(len(cases), 120)
+        self.assertEqual(Counter(n["severity"] for n in cases.values()),
+                         {"low": 25, "moderate": 66, "high": 29})
+        refs = defaultdict(list)
+        for src, role, dst in data["edges"]:
+            if src in cases:
+                refs[role].append((src, dst))
+        self.assertEqual(Counter(dst for _, dst in refs["attributed-to"]),
+                         {u: 6 for u, n in nodes.items() if n["group"] == generate.ACTORS})
+        self.assertEqual(len({dst for _, dst in refs["affects"]}), 57)
+        self.assertEqual(len(refs["associated-with"]), 160)
+        self.assertEqual(sum(cases[src]["reported"] > nodes[dst]["end"] for src, dst in refs["part-of"]), 20)
+        files = generate.render(data)
+        timeline = ElementTree.fromstring(files["incidents.svg"])
+        marks = timeline.findall(".//*[@data-incident]")
+        self.assertCountEqual([el.get("data-incident") for el in marks], [n["code"] for n in cases.values()])
+        for el in marks:
+            self.assertLessEqual(int(el.get("data-occurred")), int(el.get("data-reported")))
+        self.assertIn(files["incidents.svg"], files["incidents.html"])
+
+    def test_incident_validation(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        path = generate.ROOT / "extensions/cyber-incidents/clusters/exercise-world-cyber-incidents.json"
+        entries = generate.read(path)["values"]
+        first = entries[0]
+        for field, value, message in [("incident-date", "2024-12-01", "outside campaign window"),
+                                      ("reported-date", "2024-12-01", "report precedes incident"),
+                                      ("recovery-hours", "0", "inconsistent severity"),
+                                      ("attribution-confidence", "unknown", "invalid assessment")]:
+            with self.subTest(field=field):
+                changed = dict(first, meta={**first["meta"], field: [value]})
+                with self.assertRaisesRegex(ValueError, message):
+                    generate.check_incidents([changed], data["nodes"], data["edges"])
+        for role, message in [("part-of", "campaign ID"), ("attributed-to", "inconsistent attribution"),
+                              ("affects", "affected record outside"), ("associated-with", "software outside")]:
+            with self.subTest(role=role):
+                edges = [(src, rel, first["uuid"] if src == first["uuid"] and rel == role else dst)
+                         for src, rel, dst in data["edges"]]
+                with self.assertRaisesRegex(ValueError, message):
+                    generate.check_incidents(entries, data["nodes"], edges)
+        with self.assertRaisesRegex(ValueError, "three incidents"):
+            generate.check_incidents(entries[1:], data["nodes"], data["edges"])
+
     def test_all_published_outputs(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
         for filename, body in generate.render(data).items():

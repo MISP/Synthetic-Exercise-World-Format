@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nacre · Cyber incident register</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#163248;background:#f0f5f8;font:16px/1.45 system-ui,sans-serif}
+header{background:#102334;color:#f5fbff;padding:22px max(3%,(100% - 1540px)/2)}
+h1,h2,p{margin:0}
+h1{font-size:clamp(1.7rem,3vw,2.1rem);margin:.2em 0}
+h2{font-size:1.2rem}
+header b,dt{letter-spacing:.08em;font-size:.8rem;text-transform:uppercase;font-weight:700}
+header b{color:#89e3cc}
+main{width:min(94%,1540px);margin:18px auto 36px}
+form{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px 14px}
+label{min-width:0;font-size:.9rem;font-weight:600}
+input,select,button{padding:.52rem .6rem;border:1px solid #9aafbd;border-radius:6px;color:inherit;background:white;font:inherit;font-weight:400;max-width:100%}
+input,select{display:block;width:100%;margin-top:4px;min-height:42px}
+button,select{cursor:pointer}
+button:hover{background:#e2faf3}
+button:disabled{opacity:.55;cursor:default}
+.primary{color:white;background:#096a61;border-color:#096a61}
+.primary:hover{background:#05544d}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 10px}
+#counts{margin-right:auto}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(325px,28%);gap:16px;align-items:start}
+#timeline{overflow:auto;border-radius:12px;background:#102334}
+svg{display:block;width:100%;min-width:880px}
+g[data-incident]{cursor:pointer}
+g[data-incident]:is(:focus,:hover,[aria-pressed=true]) rect{stroke:white;stroke-width:4}
+g[aria-disabled=true]{opacity:.09;cursor:default;pointer-events:none}
+aside{background:white;border:1px solid #d5e0e6;border-radius:12px;padding:17px;overflow-wrap:anywhere}
+aside label{display:block;margin-bottom:14px}
+aside p{margin:8px 0}
+dl{margin-bottom:0}
+dt{color:#496479;margin-top:12px}
+dd{margin:2px 0}
+.note{font-size:.92rem;color:#486277;margin-top:12px}
+a{color:#096a61}
+@media(max-width:1270px){.layout{grid-template-columns:minmax(0,1fr)}#timeline{max-height:52vh}form{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){header{padding:15px}main{width:93%}form{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}label{font-size:.82rem}button{font-size:.9rem}aside{padding:14px}}
+</style>
+</head>
+<body>
+<header>
+<b>Nacre &nbsp; / &nbsp; CTI exercises</b>
+<h1>Cyber incident register</h1>
+<p>Choose a marker to review a fictional incident. Switch dates to see when reports reached the exercise desk.</p>
+</header>
+<main>
+<form id="filters">
+<label>Actor<select id="actor"><option value="">All actors</option></select></label>
+<label>Campaign<select id="campaign"><option value="">All campaigns</option></select></label>
+<label>Affected record<select id="target"><option value="">All records</option></select></label>
+<label>Family or tool<select id="software"><option value="">All software</option></select></label>
+<label>Incident<input type="search" id="query" placeholder="ID or impact"></label>
+<label>Date basis<select id="date"><option value="occurred">Occurrence date</option><option value="reported">Report date</option></select></label>
+<label>Through date (inclusive)<input id="until" type="date"></label>
+<label>Severity<select id="severity"><option value="">All severities</option></select></label>
+<label>Attribution confidence<select id="confidence"><option value="">All levels</option></select></label>
+<label>Investigation<select id="status"><option value="">All statuses</option></select></label>
+</form>
+<div class="bar"><strong id="counts" role="status"></strong>
+<button type="reset" form="filters">Reset</button><button class="primary" id="export">Download CSV</button></div>
+<div class="layout">
+<div>
+<div id="timeline"><!-- TIMELINE --></div>
+<p class="note">The legend counts all incidents. Faded markers fall outside the filters. Select a marker or use the matching list to inspect an incident. The date cutoff filters a fixed exercise register. Assessments reflect the full review.</p>
+<p class="note"><a href="campaigns.html">Campaign timeline</a> · <a href="campaigns.html?view=software">Software matrix</a> · <a href="explorer.html?extension=cyber-incidents">Relationship explorer</a></p>
+</div>
+<aside>
+<label>Matching incidents<select id="choice"></select></label>
+<div id="details" aria-live="polite"></div>
+</aside>
+</div>
+</main>
+<script type="application/json" id="data"><!-- DATA --></script>
+<script>
+const el = id => document.getElementById(id);
+const rows = JSON.parse(el('data').textContent);
+const markers = document.querySelectorAll('g[data-incident]');
+const name = item => item.name;
+const uuid = item => item.uuid;
+const days = row => (Date.parse(row.reported)-Date.parse(row.occurred))/86400000;
+let visible;
+for (const field of ['actor','campaign','target','software']) {
+  const values = new Map(rows.flatMap(r => r[field]).map(t => [t.uuid,t.name]));
+  for (const [id,label] of [...values].sort((a,b) => a[1].localeCompare(b[1]))) el(field).add(new Option(label,id));
+}
+for (const field of ['severity','confidence','status']) {
+  for (const value of [...new Set(rows.map(r => r[field]))].sort())
+    el(field).add(new Option(value[0].toUpperCase()+value.slice(1),value));
+}
+function select(code) {
+  const row = visible.find(r => r.code === code);
+  el('choice').value = code || '';
+  for (const marker of markers) marker.setAttribute('aria-pressed',String(marker.dataset.incident === code));
+  const box = el('details');
+  box.replaceChildren();
+  function add(parent,tag,text) {
+    const item = document.createElement(tag);
+    item.textContent = text;
+    parent.append(item);
+    return item;
+  }
+  if (!row) {
+    add(box,'p','No incidents match. Change a filter or reset.');
+    return;
+  }
+  add(box,'h2',row.value).title = row.uuid;
+  add(box,'p',row.summary);
+  const list = add(box,'dl','');
+  function detail(label,text) {
+    add(list,'dt',label);
+    return add(list,'dd',text);
+  }
+  detail('Affected record',row.target.name+' · '+row.extension).title = row.target.uuid;
+  detail('Occurred / reported',row.occurred+' / '+row.reported);
+  detail('Reporting delay',days(row)+(days(row) === 1 ? ' day' : ' days'));
+  detail('Severity / recovery',row.severity+' · '+row.hours+' h');
+  detail('Campaign',row.campaign.name).title = row.campaign.uuid;
+  detail('Attribution',row.actor.name+' · '+row.confidence+' confidence').title = row.actor.uuid;
+  detail('Investigation',row.status);
+  add(list,'dt','Reported software');
+  for (const s of row.software) add(list,'dd',s.name).title = s.uuid;
+}
+function filter() {
+  const date = el('date').value, q = el('query').value.trim().toLowerCase();
+  visible = rows.filter(r =>
+    ['actor','campaign','target'].every(k => !el(k).value || r[k].uuid === el(k).value) &&
+    ['severity','confidence','status'].every(k => !el(k).value || r[k] === el(k).value) &&
+    (!el('software').value || r.software.some(t => t.uuid === el('software').value)) &&
+    (!el('until').value || r[date] <= el('until').value) && r.value.toLowerCase().includes(q));
+  visible.sort((a,b) => a[date].localeCompare(b[date]) || a.code.localeCompare(b.code));
+  const codes = new Set(visible.map(r => r.code));
+  el('basis').textContent = el('date').selectedOptions[0].text;
+  el('counts').textContent = visible.length+' of '+rows.length+' incidents · '+
+    visible.filter(r => r.severity === 'high').length+' high severity';
+  const previous = el('choice').value;
+  el('choice').replaceChildren();
+  for (const r of visible) el('choice').add(new Option(r[date]+' · '+r.value,r.code));
+  el('choice').disabled = el('export').disabled = !visible.length;
+  for (const marker of markers) {
+    const active = codes.has(marker.dataset.incident);
+    marker.setAttribute('aria-disabled',String(!active));
+    marker.setAttribute('tabindex',active ? '0' : '-1');
+    marker.setAttribute('transform','translate('+marker.dataset[date]+' '+marker.dataset.y+')');
+  }
+  select(codes.has(previous) ? previous : visible[0]?.code);
+}
+for (const marker of markers) {
+  marker.setAttribute('role','button');
+  marker.setAttribute('aria-label',marker.querySelector('title').textContent);
+  marker.onclick = () => {
+    if (marker.getAttribute('aria-disabled') === 'true') return;
+    select(marker.dataset.incident);
+    if (matchMedia('(max-width:1270px)').matches) el('choice').scrollIntoView({block:'start'});
+  };
+  marker.onkeydown = e => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); marker.onclick(); }
+  };
+}
+el('choice').onchange = () => select(el('choice').value);
+el('filters').oninput = filter;
+el('filters').onsubmit = e => e.preventDefault();
+el('filters').onreset = () => setTimeout(filter,0);
+el('export').onclick = () => {
+  const lines = [['incident','incident_uuid','occurred','reported','delay_days','severity','recovery_hours',
+    'confidence','status','actor','actor_uuid','campaign','campaign_uuid','affected_record','target_uuid',
+    'extension','software','software_uuids','summary','mapping']];
+  for (const r of visible) lines.push([r.value,r.uuid,r.occurred,r.reported,days(r),r.severity,r.hours,
+    r.confidence,r.status,r.actor.name,r.actor.uuid,r.campaign.name,r.campaign.uuid,r.target.name,r.target.uuid,
+    r.extension,r.software.map(name).join(' | '),r.software.map(uuid).join(' | '),r.summary,'synthetic']);
+  const csv = lines.map(row => row.map(v => '"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+  a.download = 'nacre-incidents.csv';
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href),1000);
+};
+filter();
+</script>
+</body>
+</html>
