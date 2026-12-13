@@ -12,6 +12,8 @@ The [campaign timeline](../../relationships/campaigns.html) splits each actor’
 
 The [software matrix](../../relationships/campaigns.html?view=software) shows which campaigns report the same [malware families and tools](../malware-tools/README.md) across actor profiles.
 
+Each profile has six [incident assessments](../cyber-incidents/README.md). Filter the [incident timeline](../../relationships/incidents.html) by actor to compare impact severity with attribution confidence.
+
 ## Targeted extensions
 
 [Open the interactive target matrix](../../relationships/compare.html?view=targets). Each profile names four records in other extensions. Across 15 extensions, **35 records are unique to one actor** and **22 are shared**. The 80 assignments are fictional. They describe the subject of an exercise report. They establish neither an incident nor the use of a particular technique against a target.

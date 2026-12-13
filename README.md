@@ -261,9 +261,9 @@ In NACRE-03, investigate an invoice lure, distinguish object references from cor
 
 ## Extension relationships
 
-[Explore all 30 extensions](relationships/explorer.html) · [View the full graph](relationships/overview.svg) · [Read the relationship guide](relationships/README.md)
+[Explore all 31 extensions](relationships/explorer.html) · [View the full graph](relationships/overview.svg) · [Read the relationship guide](relationships/README.md)
 
-The graph counts **717 direct references** between extensions. Select a line to inspect its records, or choose one extension to see its incoming, outgoing, internal and base-world links.
+The graph counts **1,238 direct references** between extensions. Select a line to inspect its records, or choose one extension to see its incoming, outgoing, internal and base-world links.
 
 [Compare actor targets](relationships/compare.html?view=targets) across 15 extensions. The matrix distinguishes shared records from different records in the same extension.
 
@@ -271,7 +271,7 @@ The graph counts **717 direct references** between extensions. Select a line to 
 
 [Explore microelectronics](relationships/explorer.html?extension=microelectronics) to see how 20 manufacturing sites connect to utilities, transport and customers. The 52 outgoing links include 16 transport references. Ten point to terminals and six point to freight routes.
 
-[![Microelectronics has 52 outgoing links, 12 incoming links, 203 internal links and 31 references to the base world](relationships/microelectronics.svg)](relationships/microelectronics.svg)
+[![Microelectronics has 52 outgoing links, 20 incoming links, 203 internal links and 31 references to the base world](relationships/microelectronics.svg)](relationships/microelectronics.svg)
 
 ## World extensions
 
@@ -284,6 +284,7 @@ Select a preview to open its full-size SVG. Each extension guide includes a tabl
 | <a href="relationships/actor-overlap.svg"><img src="relationships/actor-overlap.svg" alt="Shared technique counts for all 20 Nacre threat actors" width="240"></a> | **[Threat actors, targets and ATT&CK techniques](extensions/threat-actors/README.md)**<br>Compare [target records](relationships/compare.html?view=targets) and [techniques](relationships/compare.html) across all 20 profiles. Combine clues and export a CSV for attribution exercises. |
 | <a href="relationships/campaigns.svg"><img src="relationships/campaigns.svg" alt="Timeline of 40 Nacre campaigns across 20 actor profiles" width="240"></a> | **[Threat actor campaigns](extensions/campaigns/README.md)**<br>[Compare reporting windows](relationships/campaigns.html), inspect campaign targets and ATT&CK IDs, and export the matching records. |
 | <a href="relationships/software.svg"><img src="relationships/software.svg" alt="Campaign numbers by software and actor profile" width="240"></a> | **[Malware families and tools](extensions/malware-tools/README.md)**<br>[Compare software across campaigns](relationships/campaigns.html?view=software), trace surveillance vendor relationships and check shared ATT&CK IDs. |
+| <a href="relationships/incidents.svg"><img src="relationships/incidents.svg" alt="120 fictional cyber incidents by actor and severity" width="240"></a> | **[Cyber incidents](extensions/cyber-incidents/README.md)**<br>[Explore 120 incident reports](relationships/incidents.html), compare occurrence and report dates, and export filtered cases. |
 | <a href="extensions/telecom/telecom-map.svg"><img src="extensions/telecom/telecom-map.svg" alt="Telecommunications operators and fiber routes across Nacre" width="240"></a> | **[Telecommunications](extensions/telecom/README.md)**<br>Fixed and radio access operators, shared and restricted fiber links, and a two-link outage exercise. |
 | <a href="extensions/satellite-communications/satellite-communications-map.svg"><img src="extensions/satellite-communications/satellite-communications-map.svg" alt="GEO, MEO, and LEO satellite communications footprints" width="240"></a> | **[Satellite communications](extensions/satellite-communications/README.md)**<br>GEO VSAT, MEO backhaul, and a low-latency LEO mesh with coverage footprints and links to terrestrial telecom. |
 | <a href="extensions/satellite-navigation/satellite-navigation-map.svg"><img src="extensions/satellite-navigation/satellite-navigation-map.svg" alt="Waymark satellite navigation visibility footprints over Nacre" width="240"></a> | **[Satellite navigation](extensions/satellite-navigation/README.md)**<br>Fictional positioning, navigation, and timing broadcasts, visibility footprints, and a defensive exercise on suspected jamming. |

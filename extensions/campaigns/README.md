@@ -20,6 +20,8 @@ Open the [software matrix](../../relationships/campaigns.html?view=software) to 
 
 The [actor comparison](../../relationships/compare.html?view=targets) combines clues across an actor’s whole profile. The campaign view keeps separate reports apart. For example, TA-700 has both Northwind Farms and T1114.001 in its profile. NC-01 names the target and NC-21 lists the technique. Filtering for both together returns no campaign.
 
+The [incident register](../../relationships/incidents.html) links [three fictional incidents](../cyber-incidents/README.md) to each campaign. Filter by campaign and compare occurrence and report dates.
+
 ## Campaign register
 
 NC-01 through NC-20 cover the first half of the exercise year. NC-21 through NC-40 cover the second half. Each actor’s two campaigns together cover all four of its target records and all seven of its technique IDs. One technique recurs across the pair. The two sets of targets are disjoint.
