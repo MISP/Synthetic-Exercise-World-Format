@@ -244,6 +244,19 @@ def main():
             capitals[country] = feature
         if props.get("host_id"):
             assert coordinates == features[props["host_id"]]["geometry"]["coordinates"], props
+        if props["layer"] == "arms-manufacturers":
+            record = records[ident]
+            meta = record["meta"]
+            assert props["name"] == record["value"] and country == meta["country"], props
+            assert targets(record, "located-in") == [countries[country]["id"]], props
+            assert meta["facility-id"] == [props["map_id"]], props
+            assert meta["facility-type"] == [props["facility_type"]], props
+            for role, field in (("owned-by", "owner"), ("operated-by", "operator")):
+                company, = targets(record, role)
+                assert records[company]["meta"]["company-type"] == ["arms-manufacturer"], props
+                assert records[company]["value"] == props[field], props
+            hosts = [props["host_id"]] if "host_id" in props else []
+            assert targets(record, "hosted-at") == hosts, props
         if props["kind"] == "force-liaison":
             record = records[ident]
             meta = record["meta"]

@@ -1,0 +1,517 @@
+{
+  "authors": [
+    "MISP Project"
+  ],
+  "category": "context",
+  "description": "Fictional arms manufacturers, facility ownership and operating responsibilities on Nacre.",
+  "name": "Synthetic Exercise World - Arms Manufacturers",
+  "source": "https://github.com/MISP/Synthetic-Exercise-World-Format",
+  "type": "exercise-world-arms-manufacturers",
+  "uuid": "b9f2a7d3-8b6d-5dba-a994-b03d336c83af",
+  "values": [
+    {
+      "description": "The Velkar company owns Flintbank Works and leases Kiln Row Depot to Tavren Manufacturing. BasinLink provides telephone service to its administrative office.",
+      "meta": {
+        "company-type": [
+          "arms-manufacturer"
+        ],
+        "country": "Velkar Republic",
+        "entity-type": [
+          "facility-company"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "7bf88fa9-be22-5b6a-bcd1-40879dd64602",
+          "type": "uses-telecom-provider"
+        }
+      ],
+      "uuid": "1b0e9004-bc20-580f-ac0f-4c36c6b0336d",
+      "value": "Cindrel Industries"
+    },
+    {
+      "description": "The Caelum company runs two domestic sites and a training centre in Ilyndor. BlueBridge Networks provides telephone service to its administrative office.",
+      "meta": {
+        "company-type": [
+          "arms-manufacturer"
+        ],
+        "country": "Caelum Protectorate",
+        "entity-type": [
+          "facility-company"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "9547d310-1b5d-554f-95d7-1c1e2b223adb",
+          "type": "uses-telecom-provider"
+        }
+      ],
+      "uuid": "c3257a52-8482-5da6-9f38-058020e5d436",
+      "value": "Senvar Industries"
+    },
+    {
+      "description": "The Thyros company runs three domestic sites and leases a depot in Velkar Republic from Cindrel Industries. SteppeWave provides telephone service to its administrative office.",
+      "meta": {
+        "company-type": [
+          "arms-manufacturer"
+        ],
+        "country": "Thyros Commonwealth",
+        "entity-type": [
+          "facility-company"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "4bf278fc-f88d-5335-bd29-a1aa6326adff",
+          "type": "uses-telecom-provider"
+        }
+      ],
+      "uuid": "8f41f162-8465-567e-8dcd-1479fc746b46",
+      "value": "Tavren Manufacturing"
+    },
+    {
+      "description": "The plant office publishes the annual employment report for Cindrel Industries.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Velkar Republic",
+        "entity-type": [
+          "manufacturer-facility"
+        ],
+        "facility-id": [
+          "AM01"
+        ],
+        "facility-type": [
+          "Production plant"
+        ],
+        "geographic-feature-id": [
+          "ea4b2b4e-13af-5a5f-9c95-d5c6e42378cb"
+        ],
+        "latitude": [
+          "28"
+        ],
+        "longitude": [
+          "-10"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "1b0e9004-bc20-580f-ac0f-4c36c6b0336d",
+          "type": "owned-by"
+        },
+        {
+          "dest-uuid": "1b0e9004-bc20-580f-ac0f-4c36c6b0336d",
+          "type": "operated-by"
+        }
+      ],
+      "uuid": "ea4b2b4e-13af-5a5f-9c95-d5c6e42378cb",
+      "value": "Flintbank Works"
+    },
+    {
+      "description": "Cindrel Industries owns the depot. Tavren Manufacturing handles correspondence under a lease.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Velkar Republic",
+        "entity-type": [
+          "manufacturer-facility"
+        ],
+        "facility-id": [
+          "AM02"
+        ],
+        "facility-type": [
+          "Storage depot"
+        ],
+        "geographic-feature-id": [
+          "847b8698-401c-54f5-8fa3-c8a9bec70d26"
+        ],
+        "latitude": [
+          "13"
+        ],
+        "longitude": [
+          "7"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "1b0e9004-bc20-580f-ac0f-4c36c6b0336d",
+          "type": "owned-by"
+        },
+        {
+          "dest-uuid": "8f41f162-8465-567e-8dcd-1479fc746b46",
+          "type": "operated-by"
+        }
+      ],
+      "uuid": "847b8698-401c-54f5-8fa3-c8a9bec70d26",
+      "value": "Kiln Row Depot"
+    },
+    {
+      "description": "The Cindrel records office at Basin Compute Campus holds copies of company filings.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Velkar Republic",
+        "entity-type": [
+          "manufacturer-facility"
+        ],
+        "facility-id": [
+          "AM03"
+        ],
+        "facility-type": [
+          "Records office"
+        ],
+        "geographic-feature-id": [
+          "94f3a79d-82f5-5072-9b99-f8b25bd69df8"
+        ],
+        "latitude": [
+          "11.9307"
+        ],
+        "longitude": [
+          "-24.5581"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "1b0e9004-bc20-580f-ac0f-4c36c6b0336d",
+          "type": "owned-by"
+        },
+        {
+          "dest-uuid": "1b0e9004-bc20-580f-ac0f-4c36c6b0336d",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "30b4cbe6-10ed-5f00-a81b-4de48a1b659c",
+          "type": "hosted-at"
+        }
+      ],
+      "uuid": "94f3a79d-82f5-5072-9b99-f8b25bd69df8",
+      "value": "Copperleaf Archive"
+    },
+    {
+      "description": "The laboratory administers the Senvar graduate fellowship register.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Caelum Protectorate",
+        "entity-type": [
+          "manufacturer-facility"
+        ],
+        "facility-id": [
+          "AM04"
+        ],
+        "facility-type": [
+          "Research laboratory"
+        ],
+        "geographic-feature-id": [
+          "2b8332d0-9f9d-5fc4-bff4-33fb0c1b497d"
+        ],
+        "latitude": [
+          "43"
+        ],
+        "longitude": [
+          "13"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "c3257a52-8482-5da6-9f38-058020e5d436",
+          "type": "owned-by"
+        },
+        {
+          "dest-uuid": "c3257a52-8482-5da6-9f38-058020e5d436",
+          "type": "operated-by"
+        }
+      ],
+      "uuid": "2b8332d0-9f9d-5fc4-bff4-33fb0c1b497d",
+      "value": "Cloudstep Laboratory"
+    },
+    {
+      "description": "The plant office represents Senvar Industries on the district employment council.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Caelum Protectorate",
+        "entity-type": [
+          "manufacturer-facility"
+        ],
+        "facility-id": [
+          "AM05"
+        ],
+        "facility-type": [
+          "Production plant"
+        ],
+        "geographic-feature-id": [
+          "9e8f89c5-62b2-54e7-92ec-104eddc7f276"
+        ],
+        "latitude": [
+          "48"
+        ],
+        "longitude": [
+          "39"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "c3257a52-8482-5da6-9f38-058020e5d436",
+          "type": "owned-by"
+        },
+        {
+          "dest-uuid": "c3257a52-8482-5da6-9f38-058020e5d436",
+          "type": "operated-by"
+        }
+      ],
+      "uuid": "9e8f89c5-62b2-54e7-92ec-104eddc7f276",
+      "value": "Glassfold Works"
+    },
+    {
+      "description": "Senvar Industries runs this centre in Ilyndor and hosts a careers fair with Corridor Technical School.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Ilyndor",
+        "entity-type": [
+          "manufacturer-facility"
+        ],
+        "facility-id": [
+          "AM06"
+        ],
+        "facility-type": [
+          "Training centre"
+        ],
+        "geographic-feature-id": [
+          "8ec57eef-e1b5-526a-b575-89cd151ee3d3"
+        ],
+        "latitude": [
+          "-10"
+        ],
+        "longitude": [
+          "-13"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "c3257a52-8482-5da6-9f38-058020e5d436",
+          "type": "owned-by"
+        },
+        {
+          "dest-uuid": "c3257a52-8482-5da6-9f38-058020e5d436",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "3405a0c1-08ff-5520-95bb-ab83c348f09d",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "8ec57eef-e1b5-526a-b575-89cd151ee3d3",
+      "value": "Crossing Training Centre"
+    },
+    {
+      "description": "The plant office compiles local employment figures for Tavren Manufacturing.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Thyros Commonwealth",
+        "entity-type": [
+          "manufacturer-facility"
+        ],
+        "facility-id": [
+          "AM07"
+        ],
+        "facility-type": [
+          "Production plant"
+        ],
+        "geographic-feature-id": [
+          "a655a11b-b450-53ca-a96c-21b6cd481dca"
+        ],
+        "latitude": [
+          "12"
+        ],
+        "longitude": [
+          "41"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "8f41f162-8465-567e-8dcd-1479fc746b46",
+          "type": "owned-by"
+        },
+        {
+          "dest-uuid": "8f41f162-8465-567e-8dcd-1479fc746b46",
+          "type": "operated-by"
+        }
+      ],
+      "uuid": "a655a11b-b450-53ca-a96c-21b6cd481dca",
+      "value": "Redgrass Works"
+    },
+    {
+      "description": "Tavren Manufacturing lists Far Meadow Range as a separate site in its annual public filing.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Thyros Commonwealth",
+        "entity-type": [
+          "manufacturer-facility"
+        ],
+        "facility-id": [
+          "AM08"
+        ],
+        "facility-type": [
+          "Missile test range"
+        ],
+        "geographic-feature-id": [
+          "36c48a36-c753-5045-b680-197f9e1f65bc"
+        ],
+        "latitude": [
+          "21"
+        ],
+        "longitude": [
+          "67"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "8f41f162-8465-567e-8dcd-1479fc746b46",
+          "type": "owned-by"
+        },
+        {
+          "dest-uuid": "8f41f162-8465-567e-8dcd-1479fc746b46",
+          "type": "operated-by"
+        }
+      ],
+      "uuid": "36c48a36-c753-5045-b680-197f9e1f65bc",
+      "value": "Far Meadow Range"
+    },
+    {
+      "description": "The registered office of Tavren Manufacturing handles lease enquiries for the company.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Thyros Commonwealth",
+        "entity-type": [
+          "manufacturer-facility"
+        ],
+        "facility-id": [
+          "AM09"
+        ],
+        "facility-type": [
+          "Headquarters"
+        ],
+        "geographic-feature-id": [
+          "1abdf495-384f-5fff-9935-0e93f1c2b899"
+        ],
+        "latitude": [
+          "4"
+        ],
+        "longitude": [
+          "71"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "8f41f162-8465-567e-8dcd-1479fc746b46",
+          "type": "owned-by"
+        },
+        {
+          "dest-uuid": "8f41f162-8465-567e-8dcd-1479fc746b46",
+          "type": "operated-by"
+        }
+      ],
+      "uuid": "1abdf495-384f-5fff-9935-0e93f1c2b899",
+      "value": "Reedgate Offices"
+    }
+  ],
+  "version": 1
+}

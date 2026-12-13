@@ -52,6 +52,7 @@ The `almanac-edition` record lists one example from each remaining extension. Th
 |---|---|
 | [Air force](../air-force/README.md#misp-galaxy) | Orinthia Air Rescue Service |
 | [Army](../army/README.md#misp-galaxy) | Ilyndor Territorial Reserve |
+| [Arms manufacturers](../arms-manufacturers/README.md#misp-galaxy) | Copperleaf Archive |
 | [Civil aviation](../aviation/README.md#misp-galaxy) | Delta Gateway |
 | [Civil and humanitarian services](../civil-humanitarian/README.md#misp-galaxy) | Orchard Learning Center |
 | [Coast guard](../coast-guard/README.md#misp-galaxy) | Soreth Polar Coast Guard |
