@@ -9,3 +9,8 @@ main :not(pre) > code {
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
+
+main a,
+.pagination-link {
+  overflow-wrap: anywhere;
+}
