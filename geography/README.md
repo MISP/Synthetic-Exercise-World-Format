@@ -1,6 +1,6 @@
 # Nacre geographic atlas
 
-The atlas registers country boundaries, capitals, and extension features to the latitude and longitude grid printed on the clear Nacre map. The [GeoJSON](nacre.geojson) covers 364 features across 23 layers. Open the [standalone atlas](atlas.html) in a browser to filter layers, search for a feature, and inspect its coordinates or endpoints. Browsers that require HTTP can load the atlas through `python3 -m http.server --directory geography` from the repository root.
+The atlas registers country boundaries, capitals, and extension features to the latitude and longitude grid printed on the clear Nacre map. The [GeoJSON](nacre.geojson) covers 374 features across 25 layers. Open the [standalone atlas](atlas.html) in a browser to filter layers, search for a feature, and inspect its coordinates or endpoints. Browsers that require HTTP can load the atlas through `python3 -m http.server --directory geography` from the repository root.
 
 ## Rotating Nacre
 
@@ -34,6 +34,8 @@ These point values do not define a continuous terrain surface. The globe keeps a
 | Countries and capitals | Country boundaries trace the clear atlas and use the original MISP country UUIDs. Capital locations come from the atlas star markers. Orinthia has seven polygon parts. |
 | Ground facilities | A point places each site on the shared grid. Existing markers were registered to the grid, with placements adjusted where needed to fit the named country. Water sources and plants have representative locations near their districts. |
 | [Agriculture and food production](../extensions/agriculture/README.md) | Search by commodity, product or map ID. Select a supplier or recipient in the details to follow a food shipment. Each point represents a facility, including farms whose fields extend beyond the marker. |
+| [Licit drug production](../extensions/licit-drugs/README.md) | Each marker represents a producer’s registered office. Select a product recipient or a related case to see its record. |
+| [Illicit drug production](../extensions/illicit-drugs/README.md) | Markers locate the offices holding the four case files. Production locations are unknown. Search by case ID, producer, product or finding. |
 | [Microelectronics](../extensions/microelectronics/README.md) | Search by product, operator or foundry process node (7 nm or 12 nm). Follow the supplier and recipient links between plants. Companies and products have separate records without map points. |
 | [Arms manufacturers](../extensions/arms-manufacturers/README.md) | Search by owner, operator, facility type or map ID. Each point represents a directory entry. Copperleaf Archive shares its host’s point at Basin Compute Campus. |
 | Utility districts and hubs | A point identifies each district's representative anchor. |

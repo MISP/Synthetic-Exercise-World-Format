@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 758" role="img" aria-labelledby="title description">
+  <title id="title">Nacre · Licit drug production</title>
+  <desc id="description">Six registered offices represent licensed opium producers and medicine manufacturers.</desc>
+  <style>
+    text { font-family: "DejaVu Sans", sans-serif; fill: #eef5f4; }
+    .tick text { font-size: 13px; fill: #a6bcc9; }
+    .tick path { stroke: #567384; stroke-opacity: .46; stroke-dasharray: 3 5; }
+    .land { stroke-width: 1.6; stroke-linejoin: round; fill-rule: evenodd; }
+    .marker circle { stroke: #101e29; stroke-width: 3; }
+    .marker text, .badge text { text-anchor: middle; fill: #0c1b24; font-size: 13px; font-weight: 800; }
+    .name { font-size: 20px; font-weight: 700; }
+    .note { font-size: 16px; fill: #c5d6df; }
+    .accent { font-size: 16px; font-weight: 700; }
+  </style>
+  <rect width="1320" height="758" fill="#101b25"/>
+  <path d="M 40,39 H 126" stroke="#92e8b1" stroke-width="4"/>
+  <text x="40" y="95" font-size="52" font-weight="750">Nacre · Licit drug production</text>
+  <text x="41" y="126" font-size="19">Six registered offices represent licensed opium producers and medicine manufacturers.</text>
+  <text x="1280" y="93" text-anchor="end" font-size="18" style="fill:#92e8b1">PRODUCER REGISTER  /  LP01–LP06</text>
+  <rect x="40" y="149" width="766" height="548" rx="14" fill="#182c3b" stroke="#3b5666"/>
+  <g class="tick">
+    <path d="M 138,170 V 675"/><text x="138" y="171" text-anchor="middle">60°W</text>
+    <path d="M 247.5,170 V 675"/><text x="247.5" y="171" text-anchor="middle">30°W</text>
+    <path d="M 357,170 V 675"/><text x="357" y="171" text-anchor="middle">0°</text>
+    <path d="M 466.5,170 V 675"/><text x="466.5" y="171" text-anchor="middle">30°E</text>
+    <path d="M 576,170 V 675"/><text x="576" y="171" text-anchor="middle">60°E</text>
+    <path d="M 685.5,170 V 675"/><text x="685.5" y="171" text-anchor="middle">90°E</text>
+    <path d="M 55,586.5 H 794"/><text x="57" y="582.5">30°S</text>
+    <path d="M 55,477 H 794"/><text x="57" y="473">0°</text>
+    <path d="M 55,367.5 H 794"/><text x="57" y="363.5">30°N</text>
+    <path d="M 55,258 H 794"/><text x="57" y="254">60°N</text>
+  </g>
+  <g class="land">
+    <path id="land-cb97ba71-e477-4acb-9470-10f3e6c9e1a9" d="M 108.80,349.25 L 130.70,363.85 L 174.50,385.75 L 247.50,411.30 L 338.75,323.70 L 386.20,287.20 L 327.80,236.10 L 265.75,214.20 L 200.05,225.15 L 163.55,254.35 L 127.05,301.80 Z" fill="#243b4a" stroke="#526d7d"><title>Asterin Union</title></path>
+    <path id="land-c4be7f53-6d08-4472-8480-49ccb7946e78" d="M 265.75,214.20 L 327.80,236.10 L 400.80,250.70 L 484.75,258.00 L 546.80,254.35 L 539.50,221.50 L 473.80,188.65 L 393.50,177.70 L 316.85,188.65 Z" fill="#243b4a" stroke="#526d7d"><title>Soreth Dominion</title></path>
+    <path id="land-4a600b9f-b843-446f-a234-415aded47e1b" d="M 338.75,323.70 L 378.90,356.55 L 459.20,367.50 L 539.50,363.85 L 561.40,320.05 L 546.80,276.25 L 484.75,258.00 L 386.20,287.20 Z" fill="#325366" stroke="#90b3c5"><title>Caelum Protectorate</title></path>
+    <path id="land-74d2286a-1b87-4984-8dd1-c5bd466ecca5" d="M 586.95,294.50 L 601.55,323.70 L 638.05,327.35 L 656.30,301.80 L 641.70,276.25 L 605.20,268.95 Z M 652.65,258.00 L 663.60,294.50 L 692.80,290.85 L 700.10,265.30 L 678.20,247.05 Z M 623.45,232.45 L 630.75,254.35 L 656.30,258.00 L 678.20,243.40 L 670.90,221.50 L 641.70,214.20 Z M 568.70,247.05 L 576.00,265.30 L 601.55,261.65 L 608.85,239.75 L 586.95,232.45 Z M 696.45,334.65 L 692.80,360.20 L 718.35,367.50 L 736.60,345.60 L 722.00,323.70 Z M 605.20,363.85 L 616.15,382.10 L 649.00,378.45 L 656.30,356.55 L 630.75,345.60 Z M 543.15,305.45 L 546.80,323.70 L 568.70,323.70 L 576.00,305.45 L 561.40,290.85 Z" fill="#325366" stroke="#90b3c5"><title>Orinthia</title></path>
+    <path id="land-e4cd09cc-7be7-46ef-8989-5b9a812b49fe" d="M 247.50,411.30 L 203.70,436.85 L 254.80,458.75 L 320.50,477.00 L 411.75,462.40 L 437.30,404.00 L 459.20,367.50 L 378.90,356.55 L 338.75,323.70 Z" fill="#243b4a" stroke="#526d7d"><title>Velkar Republic</title></path>
+    <path id="land-970fd807-b09e-4379-9a44-bebc5d0b9869" d="M 459.20,367.50 L 437.30,404.00 L 503.00,498.90 L 608.85,513.50 L 641.70,491.60 L 670.90,433.20 L 630.75,363.85 L 561.40,320.05 L 539.50,363.85 Z" fill="#243b4a" stroke="#526d7d"><title>Thyros Commonwealth</title></path>
+    <path id="land-1e875520-fb3e-4d26-a982-44a5fb7f9375" d="M 156.25,517.15 L 225.60,550.00 L 327.80,542.70 L 462.85,564.60 L 535.85,535.40 L 503.00,498.90 L 411.75,462.40 L 320.50,477.00 L 254.80,458.75 L 203.70,436.85 Z" fill="#325366" stroke="#90b3c5"><title>Ilyndor</title></path>
+    <path id="land-cfe1b22e-38b5-4077-bb90-b2bc5fedb965" d="M 503.00,498.90 L 535.85,535.40 L 601.55,557.30 L 641.70,604.75 L 685.50,590.15 L 670.90,542.70 L 608.85,513.50 Z" fill="#325366" stroke="#90b3c5"><title>Neruva Federation</title></path>
+    <path id="land-91f273f8-66c0-446f-bdb2-4233fd0c55ef" d="M 473.80,641.25 L 513.95,663.15 L 597.90,655.85 L 641.70,604.75 L 601.55,557.30 L 535.85,535.40 L 462.85,564.60 Z" fill="#325366" stroke="#90b3c5"><title>Brinax Collective</title></path>
+    <path id="land-54670ad5-49fe-4d0c-8a81-84b06a8b5050" d="M 97.85,604.75 L 130.70,633.95 L 229.25,655.85 L 371.60,666.80 L 473.80,641.25 L 462.85,564.60 L 327.80,542.70 L 225.60,550.00 L 156.25,517.15 Z" fill="#325366" stroke="#90b3c5"><title>Quenari League</title></path>
+  </g>
+  <g class="marker">
+    <g id="site-d49e7b5d-4f02-5968-b06c-72bcd219b0a8" transform="translate(192.75 590.15)"><title>LP01 · Linden Vale Cooperative · Quenari League</title><circle r="17" fill="#92e8b1"/><text y="5">01</text></g>
+    <g id="site-30366e4c-fd92-56f2-99d3-0e357780e089" transform="translate(251.15 509.85)"><title>LP02 · Fairbank Growers · Ilyndor</title><circle r="17" fill="#92e8b1"/><text y="5">02</text></g>
+    <g id="site-934197f9-a78a-5ee5-8925-e5a51912aa25" transform="translate(634.40 553.65)"><title>LP03 · Delta Formulary Works · Neruva Federation</title><circle r="17" fill="#ffd181"/><text y="5">03</text></g>
+    <g id="site-2fce0634-1b04-5687-885d-aa3783933ce3" transform="translate(543.15 597.45)"><title>LP04 · Tidewell Medicines · Brinax Collective</title><circle r="17" fill="#ffd181"/><text y="5">04</text></g>
+    <g id="site-4df5b550-55b6-5e6d-bbdb-041605546a78" transform="translate(619.80 298.15)"><title>LP05 · Aster Bay Therapeutics · Orinthia</title><circle r="17" fill="#bdbaff"/><text y="5">05</text></g>
+    <g id="site-8fbdcf0f-0f61-5b80-ba92-01c9f7db33ec" transform="translate(437.30 309.10)"><title>LP06 · Mesa Vale Pharma · Caelum Protectorate</title><circle r="17" fill="#bdbaff"/><text y="5">06</text></g>
+  </g>
+  <rect x="828" y="149" width="452" height="548" rx="14" fill="#162632" stroke="#3b5666"/>
+  <text x="850" y="190" font-size="24" font-weight="700">Licensed producers</text>
+  <g transform="translate(0 243)">
+    <path d="M 850,-35 H 1256" stroke="#3b5666"/>
+    <g class="badge" transform="translate(868 0)"><circle r="16" fill="#92e8b1"/><text y="5">01</text></g>
+    <text class="name" x="897" y="-7">Linden Vale Cooperative</text>
+    <text class="note" x="897" y="19">Quenari League · Linden medical opium</text>
+  </g>
+  <g transform="translate(0 323)">
+    <path d="M 850,-35 H 1256" stroke="#3b5666"/>
+    <g class="badge" transform="translate(868 0)"><circle r="16" fill="#92e8b1"/><text y="5">02</text></g>
+    <text class="name" x="897" y="-7">Fairbank Growers</text>
+    <text class="note" x="897" y="19">Ilyndor · Fairbank medical opium</text>
+  </g>
+  <g transform="translate(0 403)">
+    <path d="M 850,-35 H 1256" stroke="#3b5666"/>
+    <g class="badge" transform="translate(868 0)"><circle r="16" fill="#ffd181"/><text y="5">03</text></g>
+    <text class="name" x="897" y="-7">Delta Formulary Works</text>
+    <text class="note" x="897" y="19">Neruva Federation · Merrow analgesic</text>
+  </g>
+  <g transform="translate(0 483)">
+    <path d="M 850,-35 H 1256" stroke="#3b5666"/>
+    <g class="badge" transform="translate(868 0)"><circle r="16" fill="#ffd181"/><text y="5">04</text></g>
+    <text class="name" x="897" y="-7">Tidewell Medicines</text>
+    <text class="note" x="897" y="19">Brinax Collective · Nerelle analgesic</text>
+  </g>
+  <g transform="translate(0 563)">
+    <path d="M 850,-35 H 1256" stroke="#3b5666"/>
+    <g class="badge" transform="translate(868 0)"><circle r="16" fill="#bdbaff"/><text y="5">05</text></g>
+    <text class="name" x="897" y="-7">Aster Bay Therapeutics</text>
+    <text class="note" x="897" y="19">Orinthia · Velune analgesic</text>
+  </g>
+  <g transform="translate(0 643)">
+    <path d="M 850,-35 H 1256" stroke="#3b5666"/>
+    <g class="badge" transform="translate(868 0)"><circle r="16" fill="#bdbaff"/><text y="5">06</text></g>
+    <text class="name" x="897" y="-7">Mesa Vale Pharma</text>
+    <text class="note" x="897" y="19">Caelum Protectorate · Caldrin sedative</text>
+  </g>
+  <circle cx="50" cy="727" r="7" fill="#92e8b1"/><text x="66" y="733" font-size="17">Opium</text>
+  <circle cx="220" cy="727" r="7" fill="#ffd181"/><text x="236" y="733" font-size="17">Opium-derived medicine</text>
+  <circle cx="525" cy="727" r="7" fill="#bdbaff"/><text x="541" y="733" font-size="17">Synthetic drug</text>
+  <text x="1278" y="733" class="note" text-anchor="end">Marker numbers match the LP register.</text>
+</svg>

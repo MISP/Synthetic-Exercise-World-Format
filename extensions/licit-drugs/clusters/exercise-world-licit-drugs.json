@@ -1,0 +1,508 @@
+{
+  "authors": [
+    "MISP Project"
+  ],
+  "category": "context",
+  "description": "Fictional licensed opium producers and medicine manufacturers, registered products and healthcare recipients on Nacre.",
+  "name": "Synthetic Exercise World - Licit Drug Production",
+  "source": "https://github.com/MISP/Synthetic-Exercise-World-Format",
+  "type": "exercise-world-licit-drugs",
+  "uuid": "d56e12c9-4175-5f32-8497-c5f3246b7180",
+  "values": [
+    {
+      "description": "Licensed to produce medical opium for Delta Formulary Works. The licence covers the registered output only.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Quenari League",
+        "entity-type": [
+          "licensed-drug-producer"
+        ],
+        "geographic-feature-id": [
+          "d49e7b5d-4f02-5968-b06c-72bcd219b0a8"
+        ],
+        "latitude": [
+          "-31"
+        ],
+        "licence-id": [
+          "MED-01"
+        ],
+        "licence-status": [
+          "Active"
+        ],
+        "longitude": [
+          "-45"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "producer-id": [
+          "LP01"
+        ],
+        "product-family": [
+          "Opium"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "b64cdfcf-6f02-560c-bdf5-93b03becabd2",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "934197f9-a78a-5ee5-8925-e5a51912aa25",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "65aa14e1-799d-54c5-898e-1a2f3ecd775b",
+          "type": "operator-of"
+        }
+      ],
+      "uuid": "d49e7b5d-4f02-5968-b06c-72bcd219b0a8",
+      "value": "Linden Vale Cooperative"
+    },
+    {
+      "description": "Opium registered to Linden Vale Cooperative under MED-01 for medical use on Nacre.",
+      "meta": {
+        "entity-type": [
+          "drug-product"
+        ],
+        "legal-status": [
+          "Licensed"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-family": [
+          "Opium"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "d49e7b5d-4f02-5968-b06c-72bcd219b0a8",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "7b4f9a82-c338-5ccf-b3cc-7e5ad087bb97",
+          "type": "similar"
+        }
+      ],
+      "uuid": "b64cdfcf-6f02-560c-bdf5-93b03becabd2",
+      "value": "Linden medical opium"
+    },
+    {
+      "description": "Licensed to produce medical opium for Tidewell Medicines. An independent operation has used the cooperative’s name.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Ilyndor",
+        "entity-type": [
+          "licensed-drug-producer"
+        ],
+        "geographic-feature-id": [
+          "30366e4c-fd92-56f2-99d3-0e357780e089"
+        ],
+        "latitude": [
+          "-9"
+        ],
+        "licence-id": [
+          "MED-02"
+        ],
+        "licence-status": [
+          "Active"
+        ],
+        "longitude": [
+          "-29"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "producer-id": [
+          "LP02"
+        ],
+        "product-family": [
+          "Opium"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "03baa465-cfbf-5e33-8c46-c06349d5aa22",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "2fce0634-1b04-5687-885d-aa3783933ce3",
+          "type": "supplies"
+        }
+      ],
+      "uuid": "30366e4c-fd92-56f2-99d3-0e357780e089",
+      "value": "Fairbank Growers"
+    },
+    {
+      "description": "Opium registered to Fairbank Growers under MED-02 for medical use on Nacre.",
+      "meta": {
+        "entity-type": [
+          "drug-product"
+        ],
+        "legal-status": [
+          "Licensed"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-family": [
+          "Opium"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "30366e4c-fd92-56f2-99d3-0e357780e089",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "db4ec17f-77a1-5845-b8d9-a4bc45ab3650",
+          "type": "similar"
+        }
+      ],
+      "uuid": "03baa465-cfbf-5e33-8c46-c06349d5aa22",
+      "value": "Fairbank medical opium"
+    },
+    {
+      "description": "Manufactures Merrow for Delta General Hospital under a separate medicines licence.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Neruva Federation",
+        "entity-type": [
+          "licensed-drug-producer"
+        ],
+        "geographic-feature-id": [
+          "934197f9-a78a-5ee5-8925-e5a51912aa25"
+        ],
+        "latitude": [
+          "-21"
+        ],
+        "licence-id": [
+          "MED-03"
+        ],
+        "licence-status": [
+          "Active"
+        ],
+        "longitude": [
+          "76"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "producer-id": [
+          "LP03"
+        ],
+        "product-family": [
+          "Opium-derived medicine"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "2d7fc2cc-dfe4-5c0d-8094-d1b6a1f71f02",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "5a56b77c-ccd1-5fc2-aaeb-46787d4244a8",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "d49e7b5d-4f02-5968-b06c-72bcd219b0a8",
+          "type": "supplied-by"
+        }
+      ],
+      "uuid": "934197f9-a78a-5ee5-8925-e5a51912aa25",
+      "value": "Delta Formulary Works"
+    },
+    {
+      "description": "Opium-derived medicine registered to Delta Formulary Works under MED-03 for medical use on Nacre.",
+      "meta": {
+        "entity-type": [
+          "drug-product"
+        ],
+        "legal-status": [
+          "Licensed"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-family": [
+          "Opium-derived medicine"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "934197f9-a78a-5ee5-8925-e5a51912aa25",
+          "type": "manufactured-by"
+        }
+      ],
+      "uuid": "2d7fc2cc-dfe4-5c0d-8094-d1b6a1f71f02",
+      "value": "Merrow analgesic"
+    },
+    {
+      "description": "Manufactures Nerelle for Tideport Community Clinic under a separate medicines licence.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Brinax Collective",
+        "entity-type": [
+          "licensed-drug-producer"
+        ],
+        "geographic-feature-id": [
+          "2fce0634-1b04-5687-885d-aa3783933ce3"
+        ],
+        "latitude": [
+          "-33"
+        ],
+        "licence-id": [
+          "MED-04"
+        ],
+        "licence-status": [
+          "Active"
+        ],
+        "longitude": [
+          "51"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "producer-id": [
+          "LP04"
+        ],
+        "product-family": [
+          "Opium-derived medicine"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "9f55f878-b6d6-5aa0-86d8-df83d751a09c",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "e0ee3b96-1eba-5d69-a944-b40d2ee61bd3",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "30366e4c-fd92-56f2-99d3-0e357780e089",
+          "type": "supplied-by"
+        }
+      ],
+      "uuid": "2fce0634-1b04-5687-885d-aa3783933ce3",
+      "value": "Tidewell Medicines"
+    },
+    {
+      "description": "Opium-derived medicine registered to Tidewell Medicines under MED-04 for medical use on Nacre.",
+      "meta": {
+        "entity-type": [
+          "drug-product"
+        ],
+        "legal-status": [
+          "Licensed"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-family": [
+          "Opium-derived medicine"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "2fce0634-1b04-5687-885d-aa3783933ce3",
+          "type": "manufactured-by"
+        }
+      ],
+      "uuid": "9f55f878-b6d6-5aa0-86d8-df83d751a09c",
+      "value": "Nerelle analgesic"
+    },
+    {
+      "description": "Manufactures the registered synthetic medicine Velune for Sound Community Hospital. Its licence covers Velune only.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Orinthia",
+        "entity-type": [
+          "licensed-drug-producer"
+        ],
+        "geographic-feature-id": [
+          "4df5b550-55b6-5e6d-bbdb-041605546a78"
+        ],
+        "latitude": [
+          "49"
+        ],
+        "licence-id": [
+          "MED-05"
+        ],
+        "licence-status": [
+          "Active"
+        ],
+        "longitude": [
+          "72"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "producer-id": [
+          "LP05"
+        ],
+        "product-family": [
+          "Synthetic drug"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "4ec13b4b-3de2-52d6-aeb0-923ee9c89f3d",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "624d469d-f640-58c5-a4e4-58496d97aa03",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "6c623981-4f61-5397-82c3-d6e6505e692a",
+          "type": "operator-of"
+        }
+      ],
+      "uuid": "4df5b550-55b6-5e6d-bbdb-041605546a78",
+      "value": "Aster Bay Therapeutics"
+    },
+    {
+      "description": "Synthetic drug registered to Aster Bay Therapeutics under MED-05 for medical use on Nacre.",
+      "meta": {
+        "entity-type": [
+          "drug-product"
+        ],
+        "legal-status": [
+          "Licensed"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-family": [
+          "Synthetic drug"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4df5b550-55b6-5e6d-bbdb-041605546a78",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "44330a9d-69ec-5785-afee-3ea8adfa7f55",
+          "type": "similar"
+        }
+      ],
+      "uuid": "4ec13b4b-3de2-52d6-aeb0-923ee9c89f3d",
+      "value": "Velune analgesic"
+    },
+    {
+      "description": "Manufactures the registered synthetic medicine Caldrin for Plateau General Hospital. A copied name prompted an identity review.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Caelum Protectorate",
+        "entity-type": [
+          "licensed-drug-producer"
+        ],
+        "geographic-feature-id": [
+          "8fbdcf0f-0f61-5b80-ba92-01c9f7db33ec"
+        ],
+        "latitude": [
+          "46"
+        ],
+        "licence-id": [
+          "MED-06"
+        ],
+        "licence-status": [
+          "Active"
+        ],
+        "longitude": [
+          "22"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "producer-id": [
+          "LP06"
+        ],
+        "product-family": [
+          "Synthetic drug"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "e6bb2d22-7496-51f2-b37d-99106227482d",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "8816d546-9b3a-56fc-a7ea-eff612294939",
+          "type": "supplies"
+        }
+      ],
+      "uuid": "8fbdcf0f-0f61-5b80-ba92-01c9f7db33ec",
+      "value": "Mesa Vale Pharma"
+    },
+    {
+      "description": "Synthetic drug registered to Mesa Vale Pharma under MED-06 for medical use on Nacre.",
+      "meta": {
+        "entity-type": [
+          "drug-product"
+        ],
+        "legal-status": [
+          "Licensed"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-family": [
+          "Synthetic drug"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "8fbdcf0f-0f61-5b80-ba92-01c9f7db33ec",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "9f6c2be3-3689-5f1a-aeb5-f2d14b44d353",
+          "type": "similar"
+        }
+      ],
+      "uuid": "e6bb2d22-7496-51f2-b37d-99106227482d",
+      "value": "Caldrin sedative"
+    }
+  ],
+  "version": 1
+}

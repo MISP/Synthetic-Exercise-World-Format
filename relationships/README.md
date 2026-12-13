@@ -16,6 +16,12 @@ Choose an extension to see its relationships in both directions. Select a total 
 
 **Read the incoming link.** Select **Incoming**. The Almanac’s `has-index-entry` link lists the Lantern W4 workstation in the general index. It records an editorial reference only.
 
+## Drug production
+
+The [licit](../extensions/licit-drugs/README.md) and [illicit](../extensions/illicit-drugs/README.md) registers share 22 directed links. In the [illicit production chart](explorer.html?extension=illicit-drugs), select **Licit drugs** under **Outgoing to**. The 16 links include eight case references, four product comparisons, two findings of control (`operated-by`) and two instances of identity misuse (`impersonates`).
+
+The [licensed production chart](explorer.html?extension=licit-drugs) has six links back. Four `similar` links compare product classes. Only the two confirmed operators have an `operator-of` link. Compare the synthetic drug cases IP03 and IP04 before attributing an unauthorized product to a licence holder.
+
 ## All extensions
 
 [![Directed relationships between Nacre extensions, with outgoing and incoming totals and counts for each pair](overview.svg)](overview.svg)
@@ -26,9 +32,9 @@ The graph counts one link per source UUID, relationship type and destination UUI
 
 ## Relationship review
 
-The 24 extension galaxy and cluster pairs contain **437 records and 1,651 directed relationships**. Of these, 1,041 stay within their own extension, 306 point to the base world and 304 cross between extensions. Those 304 links cover 66 ordered extension pairs, 297 distinct ordered record pairs and 26 relationship types.
+The 26 extension galaxy and cluster pairs contain **461 records and 1,725 directed relationships**. Of these, 1,077 stay within their own extension, 316 point to the base world and 332 cross between extensions. Those 332 links cover 71 ordered extension pairs, 325 distinct ordered record pairs and 30 relationship types.
 
-**Publication links.** The [Nacre Almanac](../extensions/nuclear-arsenals/README.md) accounts for 32 cross-extension links. Ten declarations reference their country flags through `illustrated-by`. The edition’s 22 `has-index-entry` references identify other subjects in the publication. Of the other 272 links, 52 originate in [microelectronics](../extensions/microelectronics/README.md) and 28 connect [agriculture and food production](../extensions/agriculture/README.md) to utility districts, freight services and community recipients.
+**Publication links.** The [Nacre Almanac](../extensions/nuclear-arsenals/README.md) accounts for 34 cross-extension links. Ten declarations reference their country flags through `illustrated-by`. The edition’s 24 `has-index-entry` references identify other subjects in the publication. Of the other 298 links, 52 originate in [microelectronics](../extensions/microelectronics/README.md) and 28 connect [agriculture and food production](../extensions/agriculture/README.md) to utility districts, freight services and community recipients.
 
 **One pattern needs a decision.** In [Space Force](../extensions/space-force/clusters/exercise-world-space-force.json#L57-L64), Asterin Orbital Service has outgoing `coordinates-with` links to Caelum Space Coordination Wing and Velkar Orbital Liaison Office. Neither has a return link. The other 14 within-collection pairs using this role are recorded in both directions. An outgoing-only lookup from Caelum or Velkar will miss Asterin. If the desks are peers, add both return links and bump the galaxy and cluster versions together. If Asterin is the designated reporting lead, document the direction in the [guide](../extensions/space-force/README.md#misp-galaxy). The graph preserves the two original links.
 
@@ -36,11 +42,11 @@ The 24 extension galaxy and cluster pairs contain **437 records and 1,651 direct
 
 **A reference does not guarantee available service.** Telecom receives 76 references, including 42 from data centers. For example, Tideport Colocation circuit C12 points to the unlit F08 reserve. Check service state and access policy before interpreting a path as usable. The [data center guide](../extensions/datacenters/README.md#telecom-and-fiber-access) describes the distinction.
 
-**Coverage.** All 24 extensions form one connected group when ignoring direction. Communities and Country flags receive links from the almanac extension and still point only to the base world. The root [Veyra collection](../clusters/exercise-world-veyra.json) adds seven records, 11 internal links and three surface country links. It sits outside `extensions/` and is counted separately. The explorer therefore contains 1,665 links originating in this repository. It omits relationships originating in the upstream world.
+**Coverage.** All 26 extensions form one connected group when ignoring direction. Communities and Country flags receive links from the almanac extension and still point only to the base world. The root [Veyra collection](../clusters/exercise-world-veyra.json) adds seven records, 11 internal links and three surface country links. It sits outside `extensions/` and is counted separately. The explorer therefore contains 1,739 links originating in this repository. It omits relationships originating in the upstream world.
 
 ### Inventory
 
-Select a name to open its chart in the explorer. “Out” and “In” count only direct links between distinct extensions. Each appears once in each total. “Base” includes 288 country references and 18 company references.
+Select a name to open its chart in the explorer. “Out” and “In” count only direct links between distinct extensions. Each appears once in each total. “Base” includes 298 country references and 18 company references.
 
 | Extension | Records | Internal | Base | Out | In |
 |---|---:|---:|---:|---:|---:|
@@ -49,17 +55,19 @@ Select a name to open its chart in the explorer. “Out” and “In” count on
 | [Army](explorer.html?extension=army) | 5 | 2 | 5 | 7 | 2 |
 | [Arms manufacturers](explorer.html?extension=arms-manufacturers) | 12 | 18 | 12 | 5 | 1 |
 | [Aviation](explorer.html?extension=aviation) | 37 | 147 | 10 | 0 | 23 |
-| [Civil and humanitarian](explorer.html?extension=civil-humanitarian) | 13 | 2 | 12 | 41 | 16 |
+| [Civil and humanitarian](explorer.html?extension=civil-humanitarian) | 13 | 2 | 12 | 41 | 20 |
 | [Coast guard](explorer.html?extension=coast-guard) | 4 | 2 | 4 | 8 | 2 |
 | [Communities](explorer.html?extension=communities) | 11 | 0 | 50 | 0 | 1 |
 | [Country flags](explorer.html?extension=country-flags) | 10 | 0 | 10 | 0 | 10 |
 | [Data centers](explorer.html?extension=datacenters) | 34 | 51 | 19 | 52 | 3 |
 | [Electricity](explorer.html?extension=electricity) | 40 | 80 | 10 | 0 | 68 |
+| [Illicit drugs](explorer.html?extension=illicit-drugs) | 12 | 20 | 4 | 16 | 7 |
+| [Licit drugs](explorer.html?extension=licit-drugs) | 12 | 16 | 6 | 10 | 17 |
 | [Marines](explorer.html?extension=marines) | 3 | 0 | 3 | 9 | 1 |
 | [Microelectronics](explorer.html?extension=microelectronics) | 51 | 203 | 31 | 52 | 1 |
 | [Military aviation](explorer.html?extension=military-aviation) | 19 | 48 | 10 | 12 | 5 |
 | [Navy](explorer.html?extension=navy) | 4 | 2 | 4 | 4 | 5 |
-| [Nuclear arsenals](explorer.html?extension=nuclear-arsenals) | 11 | 10 | 10 | 32 | 0 |
+| [Nuclear arsenals](explorer.html?extension=nuclear-arsenals) | 11 | 10 | 10 | 34 | 0 |
 | [Oil refining](explorer.html?extension=oil-refining) | 34 | 68 | 23 | 7 | 1 |
 | [Satellite communications](explorer.html?extension=satellite-communications) | 31 | 121 | 7 | 9 | 1 |
 | [Satellite navigation](explorer.html?extension=satellite-navigation) | 19 | 120 | 10 | 10 | 7 |
@@ -68,12 +76,12 @@ Select a name to open its chart in the explorer. “Out” and “In” count on
 | [Telecom](explorer.html?extension=telecom) | 20 | 40 | 11 | 0 | 76 |
 | [Transport](explorer.html?extension=transport) | 24 | 56 | 10 | 0 | 52 |
 | [Water supply](explorer.html?extension=water-supply) | 21 | 36 | 18 | 6 | 24 |
-| **Total** | **437** | **1041** | **306** | **304** | **304** |
+| **Total** | **461** | **1077** | **316** | **332** | **332** |
 
 ### Checks performed
 
-- All 24 extension pairs and Veyra passed the pinned MISP galaxy and cluster schemas. Each local pair agrees on type, name, description and version. Galaxy, collection and record UUIDs are distinct. All local relationship destinations resolve to records. No self-links or repeated source/type/destination triples were found.
-- Each of the 66 cross-extension pairs has a link to the destination guide in the source README. The reviewed inverse roles, including microelectronics product inputs and outputs, route endpoints, satellite visibility, facility feeds and seismic observations, match in both directions. Cross-extension references are directional. No reverse references were inferred.
+- All 26 extension pairs and Veyra passed the pinned MISP galaxy and cluster schemas. Each local pair agrees on type, name, description and version. Galaxy, collection and record UUIDs are distinct. All local relationship destinations resolve to records. No self-links or repeated source/type/destination triples were found.
+- Each of the 71 cross-extension pairs has a link to the destination guide in the source README. The reviewed inverse roles, including microelectronics product inputs and outputs, route endpoints, satellite visibility, facility feeds and seismic observations, match in both directions. Cross-extension references are directional. No reverse references were inferred.
 - All 13 data center circuits with backbone routes match the linked carrier endpoints and service states. C13 uses local fiber. The 10 power feeds resolve to distribution areas in the corresponding facility countries. The humanitarian supply arrangement uses a route connecting its two staging terminals. The [geography validator](../geography/validate.py) passed with the pinned base cluster.
 
 ## Regenerate and verify
