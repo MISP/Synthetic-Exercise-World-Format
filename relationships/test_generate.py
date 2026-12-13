@@ -79,8 +79,14 @@ class RelationshipTests(unittest.TestCase):
             generate.audit(self.root, self.base)
 
     def test_microelectronics_product_links(self):
-        self.add_group("microelectronics", 40, [])
-        path = next((self.root / "extensions/microelectronics/clusters").glob("*.json"))
+        self.check_product_links("microelectronics")
+
+    def test_chemical_industry_product_links(self):
+        self.check_product_links("chemical-industry")
+
+    def check_product_links(self, slug):
+        self.add_group(slug, 40, [])
+        path = next((self.root / "extensions" / slug / "clusters").glob("*.json"))
         cluster = json.loads(path.read_text())
         cluster["values"].append({"uuid": uid(41), "value": "Product"})
         facility, product = cluster["values"]

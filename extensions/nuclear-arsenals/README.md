@@ -55,6 +55,7 @@ The `almanac-edition` record lists one example from each remaining extension. Th
 | [Army](../army/README.md#misp-galaxy) | Ilyndor Territorial Reserve |
 | [Arms manufacturers](../arms-manufacturers/README.md#misp-galaxy) | Copperleaf Archive |
 | [Civil aviation](../aviation/README.md#misp-galaxy) | Delta Gateway |
+| [Chemical industry](../chemical-industry/README.md#misp-galaxy) | Delta Polymer Works |
 | [Civil and humanitarian services](../civil-humanitarian/README.md#misp-galaxy) | Orchard Learning Center |
 | [Coast guard](../coast-guard/README.md#misp-galaxy) | Soreth Polar Coast Guard |
 | [Communities](../communities/README.md#misp-galaxy) | Nethavell Cycle |

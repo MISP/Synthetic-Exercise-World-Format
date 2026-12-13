@@ -44,6 +44,8 @@ All routes run in both directions in the exercise baseline. Road entries model t
 | S02 · Azure Ro-Pax Route | Sound Harbor ↔ Delta Port | Sea | Freight and passengers |
 | S03 · Brinax Island Ferry | Sound Harbor ↔ Coast Terminal | Sea | Passengers only |
 
+The [chemical industry delivery register](../chemical-industry/README.md#deliveries-and-handoffs) uses R02 for resin pellets, D07 for both freight trucks and road tankers, and S01 for lubricant cargo. The dedicated CX02 tanker calls at Delta Port and Sound Harbor independently of the S02 ferry.
+
 ## Exercise case · A ferry berth closes
 
 A storm damages the roll-on/roll-off berth at Neruva's Delta Port. The port suspends S02 while the passenger station and rail yard remain open. At Sound Harbor in Orinthia, 160 passengers and 30 pallets of essential supplies are waiting for transport to Neruva.

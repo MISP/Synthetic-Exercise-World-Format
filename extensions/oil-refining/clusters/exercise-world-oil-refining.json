@@ -808,7 +808,9 @@
           "Nacre"
         ],
         "produces": [
-          "diesel"
+          "diesel",
+          "Polymer feedstock",
+          "Base oil"
         ],
         "site-id": [
           "DLT"
@@ -840,6 +842,14 @@
         },
         {
           "dest-uuid": "7f2710e8-ebce-5088-a552-13f4397735cf",
+          "type": "sends-via"
+        },
+        {
+          "dest-uuid": "5fbc1946-ad34-58ba-82ba-551d82fd23bf",
+          "type": "sends-via"
+        },
+        {
+          "dest-uuid": "d044b245-4c53-559b-8687-0caf9b80ea82",
           "type": "sends-via"
         }
       ],
@@ -1461,5 +1471,5 @@
       "value": "Delta Associated Gas Feed"
     }
   ],
-  "version": 2
+  "version": 3
 }
