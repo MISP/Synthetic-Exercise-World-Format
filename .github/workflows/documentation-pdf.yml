@@ -100,18 +100,43 @@ jobs:
           PAGES_URL: ${{ steps.deployment.outputs.page_url }}
         run: |
           site="${PAGES_URL%/}"
-          pdf="$site/synthetic-exercise-world.pdf"
-          curl --fail --silent --show-error --location --retry 5 --retry-all-errors --max-time 40 \
-            "$site/?revision=$GITHUB_SHA" --output "$RUNNER_TEMP/index.html"
-          grep -Fq 'name="generator" content="quarto-' "$RUNNER_TEMP/index.html"
-          grep -Fq 'href="synthetic-exercise-world.pdf"' "$RUNNER_TEMP/index.html"
-          content_type=$(curl --fail --silent --show-error --location --retry 5 --retry-all-errors --max-time 40 \
-            "$pdf?revision=$GITHUB_SHA" --output "$RUNNER_TEMP/documentation.pdf" --write-out '%{content_type}')
-          test "${content_type%%;*}" = application/pdf
-          test "$(head -c 5 "$RUNNER_TEMP/documentation.pdf")" = %PDF-
-          printf 'Verified %s\n' "$pdf"
+
+          # Pages may return HTTP 200 before the expected content reaches this runner.
+          # Retry each resource independently, including validation of the response.
+          verify_download() {
+            local url=$1 file="$RUNNER_TEMP/$2" attempt content_type reason
+            for attempt in 1 2 3 4 5 6; do
+              if ! content_type=$(curl --fail --silent --show-error --location --max-time 40 \
+                  "$url?revision=$GITHUB_SHA&attempt=$attempt" --output "$file" --write-out '%{content_type}'); then
+                reason="Download failed"
+              elif [ "$2" = index.html ]; then
+                if ! grep -Fq 'name="generator" content="quarto-' "$file"; then
+                  reason="Missing Quarto generator tag"
+                elif ! grep -Fq 'href="synthetic-exercise-world.pdf"' "$file"; then
+                  reason="Missing PDF download link"
+                else
+                  return 0
+                fi
+              elif [ "${content_type%%;*}" != application/pdf ]; then
+                reason="Expected application/pdf, received ${content_type:-no Content-Type}"
+              elif [ "$(head -c 5 "$file")" != %PDF- ]; then
+                reason="Missing PDF signature"
+              else
+                return 0
+              fi
+              echo "Attempt $attempt/6 for $url failed. $reason"
+              if [ "$attempt" -lt 6 ]; then sleep 10; fi
+            done
+            echo "::error::Failed to verify $url after 6 attempts. $reason"
+            return 1
+          }
+
+          verify_download "$site/" index.html
+          verify_download "$site/synthetic-exercise-world.pdf" documentation.pdf
+          echo "Verified the Quarto site and PDF at $site"
 
       - name: Verify the published relationship graph
+        if: ${{ !cancelled() && steps.deployment.outcome == 'success' }}
         env:
           PAGES_URL: ${{ steps.deployment.outputs.page_url }}
           EXPECTED_SHA256: ${{ needs.pdf.outputs.overview_sha256 }}
