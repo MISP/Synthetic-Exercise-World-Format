@@ -432,6 +432,64 @@ class RelationshipTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "inconsistent publication"):
             generate.check_reports(entries, nodes, [e for e in edges if e != missing], expected)
 
+    def test_assessment_histories(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        nodes = data["nodes"]
+        assessments = {u: n for u, n in nodes.items() if n["group"] == generate.ASSESSMENTS}
+        self.assertEqual(Counter(n["status"] for n in assessments.values()),
+                         {"provisional": 120, "aligned": 28, "contested": 12,
+                          "retained": 4, "revised": 6, "unresolved": 2})
+        dest = defaultdict(set)
+        for src, role, dst in data["edges"]:
+            if src in assessments:
+                dest[role].add(dst)
+        self.assertEqual(len(dest["documents"]), 120)
+        self.assertEqual(len(dest["based-on"]), 80)
+        self.assertEqual(len(dest["references"]), 8)
+        self.assertEqual(Counter(nodes[u]["group"] for u in dest["mentions"]),
+                         {generate.ACTORS: 20, generate.CAMPAIGNS: 40})
+        self.assertEqual(len(dest["supersedes"]), 52)
+        decisions = {n["code"]: n["decision"] for n in assessments.values()}
+        self.assertEqual(decisions["AA-0008-1"], {"actor": "TA-710", "campaign": "NC-01"})
+        self.assertEqual(decisions["AA-0008-2"], {"campaign": "NC-01"})
+        self.assertEqual(decisions["AA-0008-3"], {"actor": "TA-700", "campaign": "NC-01"})
+        self.assertEqual(decisions["AA-0098-3"], {})
+        self.assertEqual(decisions["AA-0109-3"], {"actor": "TA-705"})
+        files = generate.render(data)
+        chart = ElementTree.fromstring(files["attribution.svg"])
+        contested = [nodes[t]["code"] for s, r, t in data["edges"]
+                     if s in assessments and assessments[s]["status"] == "contested" and r == "documents"]
+        self.assertCountEqual([row.get("data-case") for row in chart.findall(".//*[@data-case]")], contested)
+        self.assertNotIn("<!-- DATA -->", files["attribution.html"])
+
+    def test_assessment_validation(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        path = generate.ROOT / "extensions/attribution-assessments/clusters/exercise-world-attribution-assessments.json"
+        entries = generate.read(path)["values"]
+        nodes, edges = data["nodes"], data["edges"]
+        by_code = {n["code"]: u for u, n in nodes.items() if "code" in n}
+        for code, field, value, message in [
+            ("AA-0008-1", "assessment-date", "2025-02-06", "assessment date"),
+            ("AA-0008-2", "assessed-actor-id", "TA-700", "unsupported actor"),
+            ("AA-0008-2", "conflict-fields", "campaign", "inconsistent assessment"),
+            ("AA-0008-3", "assessment-status", "retained", "inconsistent assessment"),
+            ("AA-0109-3", "assessed-campaign-id", "NC-26", "unsupported campaign"),
+        ]:
+            with self.subTest(code=code, field=field):
+                changed = [{**v, "meta": {**v["meta"], field: [value]}} if v["uuid"] == by_code[code]
+                           else v for v in entries]
+                with self.assertRaisesRegex(ValueError, message):
+                    generate.check_assessments(changed, nodes, edges)
+        for role in ("supersedes", "references", "mentions", "based-on"):
+            with self.subTest(role=role):
+                changed = [e for e in edges if e[:2] != (by_code["AA-0008-3"], role)]
+                with self.assertRaisesRegex(ValueError, "evidence or revision chain"):
+                    generate.check_assessments(entries, nodes, changed)
+        with self.assertRaisesRegex(ValueError, "evidence or revision chain"):
+            generate.check_assessments(entries, nodes, edges + [(by_code["AA-0008-1"], "based-on", by_code["IR-007"])])
+        with self.assertRaisesRegex(ValueError, "incomplete or extra"):
+            generate.check_assessments([e for e in entries if e["uuid"] != by_code["AA-0008-2"]], nodes, edges)
+
     def test_all_published_outputs(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
         for filename, body in generate.render(data).items():

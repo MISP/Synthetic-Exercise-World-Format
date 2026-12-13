@@ -18,7 +18,7 @@ NON_GEOGRAPHIC = {
     "microelectronics-product", "military-aircraft-type", "navigation-coverage-snapshot", "navigation-interference-exercise",
     "threat-actor-profile", "threat-actor-campaign", "cyber-incident",
     "malware-family", "exercise-tool", "surveillance-vendor",
-    "cti-provider", "intelligence-report",
+    "cti-provider", "intelligence-report", "attribution-assessment",
     "satellite-link", "satellite-navigation-service", "satellite-service",
 }
 COUNTRY_REFERENCES = {

@@ -54,6 +54,7 @@ The `almanac-edition` record lists one example from each remaining extension. Th
 | [Air force](../air-force/README.md#misp-galaxy) | Orinthia Air Rescue Service |
 | [Army](../army/README.md#misp-galaxy) | Ilyndor Territorial Reserve |
 | [Arms manufacturers](../arms-manufacturers/README.md#misp-galaxy) | Copperleaf Archive |
+| [Attribution assessments](../attribution-assessments/README.md#misp-galaxy) | AA-0001-1 · Provisional · Computer order reconciliation paused |
 | [Civil aviation](../aviation/README.md#misp-galaxy) | Delta Gateway |
 | [Campaigns](../campaigns/README.md#misp-galaxy) | NC-01 · Slate Almanac |
 | [Chemical industry](../chemical-industry/README.md#misp-galaxy) | Delta Polymer Works |

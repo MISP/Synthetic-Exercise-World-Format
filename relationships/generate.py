@@ -4,7 +4,7 @@
 import argparse
 import json
 from collections import Counter, defaultdict
-from datetime import date
+from datetime import date, timedelta
 from html import escape
 from pathlib import Path
 from uuid import UUID
@@ -18,6 +18,7 @@ CAMPAIGNS = PREFIX + "campaigns"
 SOFTWARE = PREFIX + "malware-tools"
 INCIDENTS = PREFIX + "cyber-incidents"
 REPORTS = PREFIX + "cti-reports"
+ASSESSMENTS = PREFIX + "attribution-assessments"
 ATTACK = "mitre-attack-pattern"
 
 # These roles have a specific inverse in the local model. Generic roles such
@@ -348,6 +349,82 @@ def check_reports(entries, records, edges, expected):
             raise ValueError(f"{code}: discrepancies differ from the facilitator key")
 
 
+def check_assessments(entries, records, edges):
+    """Reconstruct evidence as it became available, without treating mentions as findings."""
+    links, publications = defaultdict(lambda: defaultdict(set)), defaultdict(list)
+    for src, role, dst in edges:
+        links[src][role].add(dst)
+        if records[src]["group"] == REPORTS and role == "documents":
+            publications[dst].append(src)
+
+    histories, seen = defaultdict(list), set()
+    for entry in entries:
+        uid, meta = entry["uuid"], entry["meta"]
+        code, = meta["assessment-id"]
+        if not code or code in seen or not entry["value"].startswith(code + " · "):
+            raise ValueError(f"{code}: invalid or duplicate assessment ID")
+        seen.add(code)
+        if meta["entity-type"] != ["attribution-assessment"] or meta["mapping-status"] != ["synthetic"]:
+            raise ValueError(f"{code}: expected synthetic assessment")
+        case, = links[uid]["documents"]
+        if case not in publications or meta["incident-id"] != [records[case]["code"]]:
+            raise ValueError(f"{code}: invalid incident citation")
+        histories[case].append(entry)
+    if set(histories) != set(publications):
+        raise ValueError("Missing incident assessment history")
+
+    fields = ("actor", "campaign")
+    for case, history in histories.items():
+        incident = records[case]
+        reports = sorted(publications[case], key=lambda k: (records[k]["published"], records[k]["code"]))
+        claims = [records[r]["claims"] for r in reports]
+        disagreements = [f for f in fields if len({claim[f] for claim in claims}) > 1]
+        if len(history) != len(reports) + bool(disagreements):
+            raise ValueError(f"{incident['code']}: incomplete or extra assessment revisions")
+        previous = None
+        for revision, entry in enumerate(sorted(history, key=lambda e: int(e["meta"]["revision"][0])), 1):
+            uid, meta = entry["uuid"], entry["meta"]
+            code, = meta["assessment-id"]
+            evidence = reports[:revision]
+            expected = {
+                "documents": {case}, "based-on": set(evidence),
+                "references": {p for report in evidence for p in links[report]["published-by"]},
+                "mentions": {m for report in evidence for m in links[report]["mentions"]},
+            }
+            if previous:
+                expected["supersedes"] = {previous}
+            if meta["revision"] != [str(revision)] or links[uid] != expected:
+                raise ValueError(f"{code}: inconsistent evidence or revision chain")
+            day = date.fromisoformat(records[evidence[-1]]["published"])
+            disputed = disagreements if revision > 1 else []
+            decision = {k: claims[0][k] for k in fields if k not in disputed}
+            if revision == 1:
+                status, confidence = "provisional", "low"
+            elif revision <= len(reports):
+                status, confidence = ("contested", "low") if disputed else ("aligned", "medium")
+            else:
+                day += timedelta(days=7)
+                confidence = incident["confidence"]
+                if confidence == "low" or incident["status"] == "disputed":
+                    status = "unresolved"
+                else:
+                    reference = records[reports[0]]["reference"]
+                    decision = {k: reference[k] for k in fields}
+                    status = "revised" if any(decision[k] != claims[0][k] for k in fields) else "retained"
+            if meta["assessment-date"] != [day.isoformat()]:
+                raise ValueError(f"{code}: invalid assessment date")
+            if (meta["assessment-status"] != [status] or meta["confidence"] != [confidence]
+                    or sorted(meta.get("conflict-fields", [])) != disputed):
+                raise ValueError(f"{code}: inconsistent assessment status, confidence or conflict")
+            for field in fields:
+                if meta.get(f"assessed-{field}-id") != ([decision[field]] if field in decision else None):
+                    raise ValueError(f"{code}: unsupported {field} decision")
+            records[uid].update(code=code, revision=revision, assessed=day.isoformat(), status=status,
+                                confidence=confidence, disputed=disputed, decision=decision,
+                                summary=required(entry, "description", code))
+            previous = uid
+
+
 def audit(root, base_path, attack_path=HERE / "attack.json"):
     records, groups, owners = {}, {}, {}
     edges = set()
@@ -378,6 +455,7 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
     software = []
     incidents = []
     reports = []
+    assessments = []
     for group, top, galaxy, cluster in collections(root):
         if group in groups:
             raise ValueError(f"duplicate collection {group}")
@@ -426,6 +504,8 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
             incidents = values
         if group == REPORTS:
             reports = values
+        if group == ASSESSMENTS:
+            assessments = values
 
     if ACTORS in groups:
         targeting = {src for src, role, _ in edges if role == "targets"}
@@ -468,6 +548,9 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
     if reports:
         check_reports(reports, records, edges, read(HERE / "report-discrepancies.json"))
 
+    if assessments:
+        check_assessments(assessments, records, edges)
+
     # Keep every local record, but only referenced upstream records.
     targets = {dst for _, _, dst in edges}
     nodes = {k: v for k, v in records.items() if v["group"] not in (BASE, ATTACK) or k in targets}
@@ -502,7 +585,8 @@ def columns(pairs):
 def label(group):
     slug = group.removeprefix(PREFIX)
     return {"datacenters": "Data centers", "civil-humanitarian": "Civil & humanitarian",
-            "malware-tools": "Malware & tools", "cti-reports": "CTI reports"}.get(
+            "malware-tools": "Malware & tools", "cti-reports": "CTI reports",
+            "attribution-assessments": "Attribution"}.get(
         slug, slug.replace("-", " ").capitalize()
     )
 
@@ -1056,6 +1140,79 @@ def report_views(data):
             "reports.html": html.replace("<!-- MATRIX -->", matrix).replace("<!-- DATA -->", payload)}
 
 
+def assessment_views(data):
+    """Build the full as-of register and a printable comparison of the contested cases."""
+    nodes = data["nodes"]
+    refs = defaultdict(lambda: defaultdict(list))
+    for src, role, dst in data["edges"]:
+        if nodes[src]["group"] in {ASSESSMENTS, REPORTS}:
+            refs[src][role].append(dst)
+
+    def publication(uid):
+        publisher, = refs[uid]["published-by"]
+        mentions = {nodes[m]["group"]: m for m in refs[uid]["mentions"]}
+        actor, campaign = mentions[ACTORS], mentions[CAMPAIGNS]
+        return {"uuid": uid, "code": nodes[uid]["code"], "name": nodes[uid]["value"],
+                "published": nodes[uid]["published"], "form": nodes[uid]["form"],
+                "provider": nodes[publisher]["value"], "provider_uuid": publisher,
+                "actor": nodes[actor]["value"].split(" · ")[0], "actor_uuid": actor,
+                "campaign": nodes[campaign]["value"], "campaign_uuid": campaign}
+
+    histories = defaultdict(list)
+    for uid, node in nodes.items():
+        if node["group"] == ASSESSMENTS:
+            incident, = refs[uid]["documents"]
+            sources = sorted(map(publication, refs[uid]["based-on"]), key=lambda p: (p["published"], p["code"]))
+            histories[incident].append({**node, "uuid": uid, "sources": sources})
+    cases = [{"uuid": k, "name": nodes[k]["value"], "code": nodes[k]["code"],
+              "history": sorted(v, key=lambda row: row["revision"])} for k, v in histories.items()]
+    cases.sort(key=lambda c: c["code"])
+    disputed = [case for case in cases if case["history"][-1]["disputed"]]
+    height = 201 + 69*len(disputed)
+    colors = {"revised": "#89e3cc", "retained": "#a7ceff", "unresolved": "#ffcb81"}
+    svg = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1330 {height}" '
+        'font-family="DejaVu Sans, sans-serif" fill="#eef6fa">',
+        '<title>Nacre · Conflicting attribution assessments</title>',
+        '<desc>Each row compares the first and second publications with the subsequent desk decision. '
+        'Amber text identifies disputed identifiers. Open means the desk withheld a finding.</desc>',
+        '<rect width="100%" height="100%" fill="#102334"/>',
+        '<text x="24" y="46" font-weight="700" font-size="31">Nacre · Conflicting attribution assessments</text>',
+        f'<text x="24" y="82" font-size="18">{len(disputed)} disputed cases · Amber identifiers differ between reports. '
+        'The desk reviews each case seven days after the second publication.</text>',
+    ]
+    for x, name in [(24, "INCIDENT"), (231, "FIRST PUBLICATION"), (545, "SECOND PUBLICATION"), (871, "DESK REVIEW")]:
+        svg.append(f'<text x="{x}" y="128" font-size="16" font-weight="700">{name}</text>')
+    for i, case in enumerate(disputed):
+        y = 144 + 69*i
+        last = case["history"][-1]
+        fill = "#1d3547" if i % 2 else "#182e3f"
+        svg.append(f'<g data-case="{escape(case["code"])}"><title>{escape(case["name"])}</title>'
+                   f'<rect x="14" y="{y}" width="1302" height="68" fill="{fill}"/>'
+                   f'<text x="24" y="{y+28}" font-size="18">{escape(case["code"])}</text>'
+                   f'<text x="24" y="{y+52}" font-size="16" fill="#b9cddd">{escape(" + ".join(last["disputed"]))}</text>')
+        for x, source in zip((231, 545), last["sources"]):
+            svg.append(f'<text x="{x}" y="{y+26}" font-size="16" fill="#b9cddd">{source["published"]} · '
+                       f'{escape(source["provider"].split()[0])} · {escape(source["code"])}</text>')
+            for offset, field in [(0, "actor"), (97, "campaign")]:
+                color = "#ffcb81" if field in last["disputed"] else "#eef6fa"
+                svg.append(f'<text x="{x+offset}" y="{y+52}" font-size="19" font-weight="700" fill="{color}">'
+                           f'{escape(source[field].split()[0])}</text>')
+        status = last["status"]
+        decision = " · ".join(last["decision"].get(k, "Open") for k in ("actor", "campaign"))
+        svg.append(f'<text x="871" y="{y+26}" font-size="16" fill="#b9cddd">{last["assessed"]} · '
+                   f'{last["confidence"]} confidence</text>'
+                   f'<text x="871" y="{y+52}" font-size="19" font-weight="700">{escape(decision)}</text>'
+                   f'<text x="1293" y="{y+41}" font-size="18" text-anchor="end" font-weight="700" '
+                   f'fill="{colors[status]}">{status.title()}</text></g>')
+    svg.append(f'<text x="24" y="{height-23}" font-size="17">Decisions list actor first, then campaign. '
+               'Open means the desk withheld that finding. Revised and retained refer to the first assessment.</text>')
+    chart = "\n".join([*svg, "</svg>", ""])
+    payload = json.dumps(cases, ensure_ascii=False).replace("<", r"\u003c")
+    html = (HERE / "attribution-template.html").read_text(encoding="utf-8")
+    return {"attribution.svg": chart, "attribution.html": html.replace("<!-- DATA -->", payload)}
+
+
 def render(data):
     svg = overview(data)
     extensions, pairs = cross_links(data)
@@ -1083,6 +1240,8 @@ def render(data):
         files.update(incident_views(data))
     if REPORTS in charts:
         files.update(report_views(data))
+    if ASSESSMENTS in charts:
+        files.update(assessment_views(data))
     return files
 
 

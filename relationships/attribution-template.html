@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nacre · Attribution history</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#163248;background:#f0f5f8;font:16px/1.45 system-ui,sans-serif}
+header{background:#102334;color:#f5fbff;padding:22px max(3%,(100% - 1540px)/2)}
+h1,h2,p{margin:0}
+h1{font-size:clamp(1.7rem,3vw,2.1rem);margin:.2em 0}
+h2{font-size:1.2rem}
+header b,dt{letter-spacing:.08em;font-size:.8rem;text-transform:uppercase;font-weight:700}
+header b{color:#89e3cc}
+main{width:min(94%,1540px);margin:18px auto 36px}
+form{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 14px}
+label{min-width:0;font-size:.9rem;font-weight:600}
+input,select,button{padding:.52rem .6rem;border:1px solid #9aafbd;border-radius:6px;color:inherit;background:white;font:inherit;font-weight:400;max-width:100%}
+input,select{display:block;width:100%;margin-top:4px;min-height:42px}
+button,select{cursor:pointer}
+button:hover{background:#e2faf3}
+button:disabled{opacity:.55;cursor:default}
+.primary{color:white;background:#096a61;border-color:#096a61}
+.primary:hover{background:#05544d}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 10px}
+#counts{margin-right:auto}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,31%);gap:16px;align-items:start}
+#ledger{max-height:73vh;overflow:auto;border-radius:12px;background:#102334;color:#f5fbff}
+.row{display:grid;grid-template-columns:1.35fr repeat(3,1fr);align-items:center;gap:12px;padding:12px 16px}
+.row:nth-child(even){background:#1d3547}
+.head{position:sticky;top:0;background:#102334;color:#89e3cc;border-bottom:1px solid #476173;z-index:1}
+.head,.eyebrow{font-size:.77rem;letter-spacing:.07em;text-transform:uppercase;font-weight:700}
+.row small,.step span{display:block;font-size:.86rem}
+.row small{color:#c6d6e0;line-height:1.3}
+.row strong{font-size:.94rem}
+.step{position:relative;text-align:left;color:#102334;font-size:.93rem;line-height:1.45;border:0;background:#d7e6f4;min-height:77px;scroll-margin-top:58px}
+.step.aligned,.step.retained{background:#a7ceff}
+.step.contested,.step.unresolved{background:#ffcb81}
+.step.revised{background:#89e3cc}
+.step:hover,.step:focus-visible,.step[aria-pressed=true]{outline:3px solid white;outline-offset:2px}
+.gap{text-align:center;color:#91acbd}
+aside{background:white;border:1px solid #d5e0e6;border-radius:12px;padding:17px;overflow-wrap:anywhere}
+aside p{margin:8px 0}
+.eyebrow{color:#496479}
+.facts{background:#e8f4f4;border-left:4px solid #096a61;padding:9px 12px;margin:12px 0}
+.source{border-top:1px solid #d5e0e6;padding:10px 0}
+.source span,.source a{display:block}
+.source b{color:#8e311c;background:#fff0e7}
+.note{font-size:.92rem;color:#486277;margin-top:12px}
+a{color:#096a61}
+[hidden]{display:none}
+@media(max-width:1250px){.layout{grid-template-columns:minmax(0,1fr)}#ledger{max-height:52vh}}
+@media(max-width:800px){form{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.head{display:none}.row{grid-template-columns:repeat(3,minmax(0,1fr));padding:12px;gap:8px}.row div{grid-column:1/-1}.step{padding:7px;min-height:74px;font-size:.83rem}.step span{font-size:.77rem}.row small{display:inline;padding-left:6px}label,button{font-size:.86rem}}
+@media(max-width:480px){.row{grid-template-columns:1fr}.step{display:flex;flex-wrap:wrap;gap:3px 8px;align-items:center;justify-content:space-between;min-height:44px}.gap{display:none}header{padding:15px}aside{padding:13px}}
+</style>
+</head>
+<body>
+<header>
+<b>Nacre &nbsp; / &nbsp; CTI exercises</b>
+<h1>Attribution history</h1>
+<p>Trace a first report through competing claims and desk review. Choose a date to see what the desk knew then.</p>
+</header>
+<main>
+<form id="filters">
+<label>As of (inclusive)<input id="cutoff" type="date"></label>
+<label>Incident or assessment<input type="search" id="query" placeholder="ID or incident title"></label>
+<label>Latest finding<select id="status"><option value="">All findings</option></select></label>
+<label>Conflict history<select id="conflict">
+<option value="">All cases</option><option value="any">Any disagreement</option>
+<option value="actor">Actor disputed</option><option value="campaign">Campaign disputed</option>
+<option value="both">Both disputed</option><option value="none">No disagreement</option></select></label>
+<label>Provider<select id="provider"><option value="">All providers</option></select></label>
+<label>Source report<select id="report"><option value="">All reports</option></select></label>
+<label>Named actor<select id="actor"><option value="">All actors</option></select></label>
+<label>Named campaign<select id="campaign"><option value="">All campaigns</option></select></label>
+</form>
+<div class="bar">
+<strong id="counts" role="status"></strong>
+<button id="disputes">Show disagreements</button>
+<button type="reset" form="filters">Reset</button><button class="primary" id="export">Download history CSV</button>
+</div>
+<div class="layout">
+<div>
+<div id="ledger" aria-label="Assessment revisions">
+<div class="row head"><span>Incident</span><span>First report</span><span>Comparison</span><span>Desk review</span></div>
+<div id="rows"></div>
+</div>
+<p class="note">Select any dated finding to see the evidence used at that point. A dash means no assessment at that stage by the cutoff. Open means the desk withheld a finding. Amber marks contested or unresolved findings.</p>
+<p class="note">Source filters must match the same report. Matching histories include all earlier evidence through the cutoff. The linked registers and <a href="attribution.svg">printable conflict chart</a> cover the full exercise year.</p>
+</div>
+<aside aria-live="polite" id="detail"></aside>
+</div>
+</main>
+<script type="application/json" id="data"><!-- DATA --></script>
+<script>
+const el = id => document.getElementById(id);
+const cases = JSON.parse(el('data').textContent);
+const fields = ['provider','report','actor','campaign'];
+const key = (s,k) => k === 'report' ? s.uuid : s[k+'_uuid'];
+const title = text => text[0].toUpperCase()+text.slice(1);
+const result = r => (r.decision.actor || 'Open')+' · '+(r.decision.campaign || 'Open');
+const last = c => c.history[c.history.length-1];
+const conflicts = r => r.disputed.join(' + ') || 'none';
+const shortDate = new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
+let visible;
+function add(parent,tag,text) {
+  const item = document.createElement(tag);
+  item.textContent = text;
+  parent.append(item);
+  return item;
+}
+function link(parent,page,query,code,label) {
+  const a = add(parent,'a',label);
+  a.href = page+'.html?'+query+'='+encodeURIComponent(code);
+  return a;
+}
+function select(c,r,button) {
+  const active = el('rows').querySelector('[aria-pressed=true]');
+  if (active) active.setAttribute('aria-pressed','false');
+  button.setAttribute('aria-pressed','true');
+  const box = el('detail');
+  box.replaceChildren();
+  add(box,'div',r.code+' · '+r.assessed).className = 'eyebrow';
+  add(box,'h2',title(r.status)+' · '+r.confidence+' confidence').title = r.uuid;
+  const facts = add(box,'div','');
+  facts.className = 'facts';
+  add(facts,'strong',result(r));
+  add(facts,'div','Disputed fields · '+conflicts(r));
+  add(box,'p',r.summary);
+  link(box,'incidents','incident',c.code,c.name).title = c.uuid;
+  add(box,'p','Reports available at this stage').className = 'eyebrow';
+  for (const s of r.sources) {
+    const source = add(box,'div','');
+    source.className = 'source';
+    add(source,'span',s.provider+' · '+s.published).title = s.provider_uuid;
+    link(source,'reports','report',s.code,s.name).title = s.uuid;
+    for (const k of ['actor','campaign']) {
+      const field = add(source,'span','');
+      add(field,r.disputed.includes(k) ? 'b' : 'span',s[k]).title = key(s,k);
+    }
+  }
+}
+function filter() {
+  const date = el('cutoff').value;
+  const available = cases.map(c => ({...c,history:c.history.filter(r => !date || r.assessed <= date)}))
+    .filter(c => c.history.length);
+  const sources = available.flatMap(c => last(c).sources);
+  for (const k of fields) {
+    const select = el(k), previous = select.value;
+    const values = new Map(sources.map(s => [key(s,k),k === 'report' ? s.name : s[k]]));
+    select.length = 1;
+    for (const [id,label] of [...values].sort((a,b) => a[1].localeCompare(b[1]))) select.add(new Option(label,id));
+    if (values.has(previous)) select.value = previous;
+  }
+  const query = el('query').value.trim().toLowerCase(), conflict = el('conflict').value;
+  visible = available.filter(c => {
+    const r = last(c), n = r.disputed.length;
+    return (!el('status').value || el('status').value === r.status) &&
+      (!conflict || (conflict === 'any' && n) || (conflict === 'none' && !n) ||
+       (conflict === 'both' && n === 2) || r.disputed.includes(conflict)) &&
+      (c.name.toLowerCase().includes(query) || c.history.some(v => v.code.toLowerCase().includes(query))) &&
+      r.sources.some(s => fields.every(k => !el(k).value || el(k).value === key(s,k)));
+  });
+  const count = visible.reduce((n,c) => n+c.history.length,0);
+  el('counts').textContent = visible.length+' incidents · '+count+' assessments · '+
+    visible.filter(c => last(c).disputed.length).length+' with disagreements';
+  el('export').disabled = !count;
+  el('disputes').textContent = conflict === 'any' ? 'Clear disagreement filter' : 'Show disagreements';
+  const rows = el('rows');
+  rows.replaceChildren();
+  el('ledger').scrollTop = 0;
+  let selected;
+  for (const c of visible) {
+    const row = add(rows,'div','');
+    row.className = 'row';
+    const label = add(row,'div','');
+    add(label,'strong',c.code);
+    add(label,'small',c.name.split(' · ')[1]);
+    for (const r of c.history) {
+      const button = add(row,'button','');
+      button.className = 'step '+r.status;
+      button.dataset.assessment = r.code;
+      button.setAttribute('aria-pressed','false');
+      button.setAttribute('aria-label',r.code+' · '+r.assessed+' · '+r.status+' · '+result(r));
+      add(button,'span',shortDate.format(new Date(r.assessed))+' '+r.assessed.slice(0,4));
+      add(button,'b',title(r.status));
+      add(button,'span',result(r));
+      button.onclick = () => {
+        select(c,r,button);
+        if (matchMedia('(max-width:1250px)').matches) el('detail').scrollIntoView({block:'start'});
+      };
+      if ((!selected && r === last(c)) || r.code.toLowerCase() === query) selected = [c,r,button];
+    }
+    for (let i=c.history.length;i<3;i++) add(row,'span','—').className = 'gap';
+  }
+  if (selected) select(...selected);
+  else el('detail').textContent = 'No assessments match. Change the date or filters, or reset.';
+}
+for (const state of ['provisional','aligned','contested','revised','retained','unresolved'])
+  el('status').add(new Option(title(state),state));
+el('disputes').onclick = () => {
+  el('conflict').value = el('conflict').value === 'any' ? '' : 'any';
+  filter();
+};
+el('filters').oninput = filter;
+el('filters').onsubmit = e => e.preventDefault();
+el('filters').onreset = () => setTimeout(filter,0);
+el('export').onclick = () => {
+  const lines = [['incident','incident_uuid','assessment','assessment_uuid','date','status','confidence',
+    'assessed_actor','assessed_campaign','conflict_fields','reports','report_uuids','providers','provider_uuids',
+    'named_actors','named_campaigns','supersedes','rationale']];
+  for (const c of visible) for (const r of c.history) {
+    const sources = field => r.sources.map(s => s[field]).join(' | ');
+    lines.push([c.name,c.uuid,r.code,r.uuid,r.assessed,r.status,r.confidence,r.decision.actor || '',
+      r.decision.campaign || '',r.disputed.join(' | '),sources('code'),sources('uuid'),sources('provider'),
+      sources('provider_uuid'),sources('actor'),sources('campaign'),c.history[r.revision-2]?.code || '',r.summary]);
+  }
+  const csv = lines.map(row => row.map(v => '"'+v.replaceAll('"','""')+'"').join(',')).join('\r\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+  a.download = 'nacre-attribution.csv';
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href),1000);
+};
+filter();
+</script>
+</body>
+</html>
