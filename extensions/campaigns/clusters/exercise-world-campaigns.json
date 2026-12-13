@@ -1,0 +1,2814 @@
+{
+  "authors": [
+    "MISP Project"
+  ],
+  "category": "context",
+  "description": "Fictional Nacre campaigns with reporting windows, actor attributions, target records and Enterprise ATT&CK assignments for CTI exercises.",
+  "name": "Synthetic Exercise World - Campaigns",
+  "source": "https://github.com/MISP/Synthetic-Exercise-World-Format",
+  "type": "exercise-world-campaigns",
+  "uuid": "64651726-8986-5e21-a17b-2074a2cc54aa",
+  "values": [
+    {
+      "description": "Fictional campaign attributed to TA-700. A regional energy audit groups conflicting generation and refinery statements.",
+      "meta": {
+        "actor-id": [
+          "TA-700"
+        ],
+        "campaign-id": [
+          "NC-01"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-01-14"
+        ],
+        "last-seen": [
+          "2025-02-22"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Espionage"
+        ],
+        "technique-id": [
+          "T1005",
+          "T1039",
+          "T1560.001",
+          "T1656"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "6080bedc-03c8-59f0-824a-77d813f3aa27",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "d7fbf9c8-d94c-5d85-a23b-7b7cc81a2362",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "b2808252-399f-5d62-8817-22978603eca8",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "3c4a2599-71ee-4405-ba1e-0e28414b4bc5",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "ae676644-d2d2-41b7-af7e-9bed1b55898c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "00f90846-cbd1-4fc5-9233-df5c2bf2a662",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        }
+      ],
+      "uuid": "a1068479-b280-52f5-b528-afecf942c687",
+      "value": "NC-01 · Slate Almanac"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-701. A finance desk disputes credits in two service statements.",
+      "meta": {
+        "actor-id": [
+          "TA-701"
+        ],
+        "campaign-id": [
+          "NC-02"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-03-20"
+        ],
+        "last-seen": [
+          "2025-05-04"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Financial disruption"
+        ],
+        "technique-id": [
+          "T1489",
+          "T1531",
+          "T1565.001",
+          "T1656"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "80b3aebd-cb37-534b-ae17-7c6f196a045a",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "30b4cbe6-10ed-5f00-a81b-4de48a1b659c",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "7bf88fa9-be22-5b6a-bcd1-40879dd64602",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b24e2a20-3b3d-4bf0-823b-1ed765398fb0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1cfcb312-b8d7-47a4-b560-4b16cc677292",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        }
+      ],
+      "uuid": "89a1652e-e53f-54bc-b16e-dc249c8f2a3e",
+      "value": "NC-02 · Blue Receipt"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-702. A medical research notice circulates with two different publication dates.",
+      "meta": {
+        "actor-id": [
+          "TA-702"
+        ],
+        "campaign-id": [
+          "NC-03"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-02-02"
+        ],
+        "last-seen": [
+          "2025-03-10"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Strategic signaling"
+        ],
+        "technique-id": [
+          "T1113",
+          "T1491.001",
+          "T1491.002",
+          "T1656"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "36974e92-71c4-5d9b-a643-5da9fe4eed91",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "fad0947b-941a-56e0-b9e4-6f950ad406cb",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "624d469d-f640-58c5-a4e4-58496d97aa03",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "0259baeb-9f63-4c69-bf10-eb038c390688",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8c41090b-aa47-4331-986b-8c9a51a91103",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        }
+      ],
+      "uuid": "fa6d11e8-b292-5c14-a9b6-e72c00651d0f",
+      "value": "NC-03 · Glass Petition"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-703. Two network operators report conflicting authorship of a service design.",
+      "meta": {
+        "actor-id": [
+          "TA-703"
+        ],
+        "campaign-id": [
+          "NC-04"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-04-11"
+        ],
+        "last-seen": [
+          "2025-06-07"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Technology theft"
+        ],
+        "technique-id": [
+          "T1005",
+          "T1119",
+          "T1530",
+          "T1566.002"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "ca7653f3-56d9-515f-9be3-3232e9534354",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "9547d310-1b5d-554f-95d7-1c1e2b223adb",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "a03e6843-a202-51cb-9f33-411c663ca1ef",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "3c4a2599-71ee-4405-ba1e-0e28414b4bc5",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "30208d3e-0d6b-43c8-883e-44462a514619",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3298ce88-1628-43b1-87d9-0b5336b193d7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2b742742-28c3-4e1b-bab7-8350d6300fa7",
+          "type": "uses"
+        }
+      ],
+      "uuid": "289b3114-8c6f-570e-b8ac-eee04eb98dc6",
+      "value": "NC-04 · Pale Relay"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-704. Two public notices disagree about the date of a freight reopening.",
+      "meta": {
+        "actor-id": [
+          "TA-704"
+        ],
+        "campaign-id": [
+          "NC-05"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-01-10"
+        ],
+        "last-seen": [
+          "2025-02-28"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Influence operations"
+        ],
+        "technique-id": [
+          "T1113",
+          "T1565.001",
+          "T1566.003",
+          "T1656"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1c18de2d-e8d3-5372-940b-c9ee62fda85b",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "394252c7-1651-5a3a-86b0-75cc07a89819",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "7bd507fe-b88c-59b9-a4d1-d290020147f6",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "0259baeb-9f63-4c69-bf10-eb038c390688",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1cfcb312-b8d7-47a4-b560-4b16cc677292",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        }
+      ],
+      "uuid": "7b53b5f6-3344-532c-b5a7-7532f5d9ea4a",
+      "value": "NC-05 · Delta Chorus"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-705. A freight audit finds inconsistent references to a shipment archive.",
+      "meta": {
+        "actor-id": [
+          "TA-705"
+        ],
+        "campaign-id": [
+          "NC-06"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-02-24"
+        ],
+        "last-seen": [
+          "2025-04-14"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Espionage"
+        ],
+        "technique-id": [
+          "T1005",
+          "T1113",
+          "T1530",
+          "T1566.001"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "237d1596-0174-5dfc-b015-874dc6b0ed30",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "8a94d3fe-7486-5c4f-94cc-f54650c78f9e",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "f0c047c4-b145-59cc-83f8-f2e15a7cb74d",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "3c4a2599-71ee-4405-ba1e-0e28414b4bc5",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0259baeb-9f63-4c69-bf10-eb038c390688",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3298ce88-1628-43b1-87d9-0b5336b193d7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2e34237d-8574-43f6-aace-ae2915de8597",
+          "type": "uses"
+        }
+      ],
+      "uuid": "2de3e32d-1997-5b95-93bd-a200da2e1638",
+      "value": "NC-06 · Winter Ledger"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-706. A procurement panel reconciles two versions of a hardware invoice.",
+      "meta": {
+        "actor-id": [
+          "TA-706"
+        ],
+        "campaign-id": [
+          "NC-07"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-03-03"
+        ],
+        "last-seen": [
+          "2025-04-28"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Financial disruption"
+        ],
+        "technique-id": [
+          "T1489",
+          "T1491.001",
+          "T1565.001",
+          "T1656"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "dd3440e2-e19e-5529-8aee-a8e59c4180d8",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "c64864e0-14cb-5172-b05a-8a2b4489b1a6",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "c1dde40e-5838-5b05-bb82-c07e0eaa5df4",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8c41090b-aa47-4331-986b-8c9a51a91103",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1cfcb312-b8d7-47a4-b560-4b16cc677292",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        }
+      ],
+      "uuid": "2664b8ad-59c7-501c-91c7-f9f0cb0c0bc2",
+      "value": "NC-07 · Bronze Balance"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-707. Two maritime offices disagree over the wording of a public exercise notice.",
+      "meta": {
+        "actor-id": [
+          "TA-707"
+        ],
+        "campaign-id": [
+          "NC-08"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-05-08"
+        ],
+        "last-seen": [
+          "2025-06-22"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Strategic signaling"
+        ],
+        "technique-id": [
+          "T1489",
+          "T1491.002",
+          "T1566.002",
+          "T1656"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "82fcf48f-7f09-50e6-9ebc-79e0cedbb0a0",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "a6a29bca-7989-509d-a8dc-d112e18747e6",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "7f120bd9-1eb2-59f6-a8d8-f91b7048fa74",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2b742742-28c3-4e1b-bab7-8350d6300fa7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        }
+      ],
+      "uuid": "b72201f7-8e17-536a-bee2-71e2aab3fc6d",
+      "value": "NC-08 · Harbor Lantern"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-708. Two food handlers dispute the ownership of a packing study.",
+      "meta": {
+        "actor-id": [
+          "TA-708"
+        ],
+        "campaign-id": [
+          "NC-09"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-02-10"
+        ],
+        "last-seen": [
+          "2025-03-26"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Technology theft"
+        ],
+        "technique-id": [
+          "T1005",
+          "T1113",
+          "T1119",
+          "T1566.001"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "8c28643b-74bc-5b01-9f2f-fb6038df4d9f",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "650ffbb1-f82b-54cd-8e6e-4ad93d889a76",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "47526923-16b7-5aaa-ad02-9535a14187f7",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "3c4a2599-71ee-4405-ba1e-0e28414b4bc5",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0259baeb-9f63-4c69-bf10-eb038c390688",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "30208d3e-0d6b-43c8-883e-44462a514619",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2e34237d-8574-43f6-aace-ae2915de8597",
+          "type": "uses"
+        }
+      ],
+      "uuid": "8324a94b-437d-58ea-ae30-77484799a473",
+      "value": "NC-09 · Frost Ledger"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-709. A broadcaster challenges the provenance of a regional interview.",
+      "meta": {
+        "actor-id": [
+          "TA-709"
+        ],
+        "campaign-id": [
+          "NC-10"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-01-07"
+        ],
+        "last-seen": [
+          "2025-02-17"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Influence operations"
+        ],
+        "technique-id": [
+          "T1491.001",
+          "T1530",
+          "T1566.003",
+          "T1656"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "49bde2da-ab2d-5ee6-86c2-6128345c5b4a",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "164729da-0b44-54b4-a6bf-f600310ea300",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "1747fb93-72b2-54dd-add1-8852bb420adb",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "8c41090b-aa47-4331-986b-8c9a51a91103",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3298ce88-1628-43b1-87d9-0b5336b193d7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        }
+      ],
+      "uuid": "3e7a13c8-89f3-535d-89bb-03fb107e7c30",
+      "value": "NC-10 · Orchard Echo"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-710. An airport planning review cites an unpublished wind survey.",
+      "meta": {
+        "actor-id": [
+          "TA-710"
+        ],
+        "campaign-id": [
+          "NC-11"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-02-06"
+        ],
+        "last-seen": [
+          "2025-03-18"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Espionage"
+        ],
+        "technique-id": [
+          "T1039",
+          "T1119",
+          "T1560.001",
+          "T1656"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9fa233c9-5ae3-537d-97b6-165652ee2887",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "d7fbf9c8-d94c-5d85-a23b-7b7cc81a2362",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "1d4fe652-d202-5cc3-a501-9feca5d26a6a",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "ae676644-d2d2-41b7-af7e-9bed1b55898c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "30208d3e-0d6b-43c8-883e-44462a514619",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "00f90846-cbd1-4fc5-9233-df5c2bf2a662",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        }
+      ],
+      "uuid": "f4dafc3b-c992-590e-ab39-3c79b72bacdb",
+      "value": "NC-11 · North Window"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-711. A clearing house disputes the duration of a service credit.",
+      "meta": {
+        "actor-id": [
+          "TA-711"
+        ],
+        "campaign-id": [
+          "NC-12"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-04-14"
+        ],
+        "last-seen": [
+          "2025-05-31"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Financial disruption"
+        ],
+        "technique-id": [
+          "T1119",
+          "T1530",
+          "T1531",
+          "T1566.001"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "270cb30a-a47a-5f06-bcdc-e96fdb166643",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "30b4cbe6-10ed-5f00-a81b-4de48a1b659c",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "7bf88fa9-be22-5b6a-bcd1-40879dd64602",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "30208d3e-0d6b-43c8-883e-44462a514619",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3298ce88-1628-43b1-87d9-0b5336b193d7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b24e2a20-3b3d-4bf0-823b-1ed765398fb0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2e34237d-8574-43f6-aace-ae2915de8597",
+          "type": "uses"
+        }
+      ],
+      "uuid": "f388b964-a085-5795-aad0-6dc412626b53",
+      "value": "NC-12 · Basin Ledger"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-712. Health researchers dispute a public statement on the release of a study.",
+      "meta": {
+        "actor-id": [
+          "TA-712"
+        ],
+        "campaign-id": [
+          "NC-13"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-02-14"
+        ],
+        "last-seen": [
+          "2025-04-06"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Strategic signaling"
+        ],
+        "technique-id": [
+          "T1491.001",
+          "T1491.002",
+          "T1565.001",
+          "T1656"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a9487216-749b-53cb-9207-101b7a602f2c",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "fad0947b-941a-56e0-b9e4-6f950ad406cb",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "624d469d-f640-58c5-a4e4-58496d97aa03",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "8c41090b-aa47-4331-986b-8c9a51a91103",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1cfcb312-b8d7-47a4-b560-4b16cc677292",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        }
+      ],
+      "uuid": "e754db92-b5d3-583a-9824-7c27af775a3d",
+      "value": "NC-13 · Island Banner"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-713. Two communications providers dispute ownership of a coverage study.",
+      "meta": {
+        "actor-id": [
+          "TA-713"
+        ],
+        "campaign-id": [
+          "NC-14"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-01-19"
+        ],
+        "last-seen": [
+          "2025-03-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Technology theft"
+        ],
+        "technique-id": [
+          "T1039",
+          "T1119",
+          "T1530",
+          "T1566.001"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "bceb762e-7dd6-5d36-b00d-9bf896c45850",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "9547d310-1b5d-554f-95d7-1c1e2b223adb",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "b623a0c7-77e5-52a2-8e6b-65053c3e54cc",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "ae676644-d2d2-41b7-af7e-9bed1b55898c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "30208d3e-0d6b-43c8-883e-44462a514619",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3298ce88-1628-43b1-87d9-0b5336b193d7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2e34237d-8574-43f6-aace-ae2915de8597",
+          "type": "uses"
+        }
+      ],
+      "uuid": "1b66e882-9794-5072-810c-0a926982046f",
+      "value": "NC-14 · Cloud Loom"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-714. A flight information bulletin appears under two different publishers.",
+      "meta": {
+        "actor-id": [
+          "TA-714"
+        ],
+        "campaign-id": [
+          "NC-15"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-03-12"
+        ],
+        "last-seen": [
+          "2025-04-20"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Influence operations"
+        ],
+        "technique-id": [
+          "T1113",
+          "T1531",
+          "T1566.003",
+          "T1656"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9db3d53f-9020-5303-b8d1-adc31608509c",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "394252c7-1651-5a3a-86b0-75cc07a89819",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "a8a57b75-e769-5ba1-b6b2-fdff1caa2b30",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "0259baeb-9f63-4c69-bf10-eb038c390688",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b24e2a20-3b3d-4bf0-823b-1ed765398fb0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        }
+      ],
+      "uuid": "fa0a27b9-a407-5cb2-8be8-5b3cc9873f94",
+      "value": "NC-15 · April Dispatch"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-715. Two freight records cite different revisions of a trade forecast.",
+      "meta": {
+        "actor-id": [
+          "TA-715"
+        ],
+        "campaign-id": [
+          "NC-16"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-03-21"
+        ],
+        "last-seen": [
+          "2025-05-26"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Espionage"
+        ],
+        "technique-id": [
+          "T1005",
+          "T1113",
+          "T1530",
+          "T1656"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "dfa8a924-ea38-503c-b1de-d02e6ce7646d",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "8a94d3fe-7486-5c4f-94cc-f54650c78f9e",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "f0c047c4-b145-59cc-83f8-f2e15a7cb74d",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "3c4a2599-71ee-4405-ba1e-0e28414b4bc5",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0259baeb-9f63-4c69-bf10-eb038c390688",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3298ce88-1628-43b1-87d9-0b5336b193d7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        }
+      ],
+      "uuid": "f0ba6ed7-deba-5a51-b751-c4699bed651d",
+      "value": "NC-16 · Grass Calendar"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-716. A customer disputes the quantity on a batch of computer orders.",
+      "meta": {
+        "actor-id": [
+          "TA-716"
+        ],
+        "campaign-id": [
+          "NC-17"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-01-04"
+        ],
+        "last-seen": [
+          "2025-02-12"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Financial disruption"
+        ],
+        "technique-id": [
+          "T1489",
+          "T1530",
+          "T1565.001",
+          "T1566.002"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4411fb6c-cfeb-5a92-a28d-1f00cfbb1a5f",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "c64864e0-14cb-5172-b05a-8a2b4489b1a6",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "c7e2e93f-4674-5e35-a41b-0e8108f14328",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3298ce88-1628-43b1-87d9-0b5336b193d7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1cfcb312-b8d7-47a4-b560-4b16cc677292",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2b742742-28c3-4e1b-bab7-8350d6300fa7",
+          "type": "uses"
+        }
+      ],
+      "uuid": "78471634-3e32-5997-814b-5fbf6c75605c",
+      "value": "NC-17 · Violet Tally"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-717. The port and its records custodian issue conflicting statements about a public hearing.",
+      "meta": {
+        "actor-id": [
+          "TA-717"
+        ],
+        "campaign-id": [
+          "NC-18"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-04-26"
+        ],
+        "last-seen": [
+          "2025-06-16"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Strategic signaling"
+        ],
+        "technique-id": [
+          "T1113",
+          "T1489",
+          "T1491.002",
+          "T1566.003"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "efeedda9-25eb-52d4-b8a6-93bb2d0d4244",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "229f3561-e7ee-52cc-a3b0-3636b8719213",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "a6a29bca-7989-509d-a8dc-d112e18747e6",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "0259baeb-9f63-4c69-bf10-eb038c390688",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317",
+          "type": "uses"
+        }
+      ],
+      "uuid": "bb00b712-fcd2-5034-b6ab-fa96c41fce44",
+      "value": "NC-18 · Tidal Ribbon"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-718. A food research review disputes ownership of an unpublished storage study.",
+      "meta": {
+        "actor-id": [
+          "TA-718"
+        ],
+        "campaign-id": [
+          "NC-19"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-02-20"
+        ],
+        "last-seen": [
+          "2025-04-12"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Technology theft"
+        ],
+        "technique-id": [
+          "T1005",
+          "T1119",
+          "T1530",
+          "T1566.003"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cbdb0a63-f5b7-51f6-acad-494dbe2043ab",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "47526923-16b7-5aaa-ad02-9535a14187f7",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "e57438f7-cd55-5755-9b90-0d1b7293aa22",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "3c4a2599-71ee-4405-ba1e-0e28414b4bc5",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "30208d3e-0d6b-43c8-883e-44462a514619",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3298ce88-1628-43b1-87d9-0b5336b193d7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317",
+          "type": "uses"
+        }
+      ],
+      "uuid": "a6a14bc2-7418-535c-b789-ee44aab83f0b",
+      "value": "NC-19 · Snow Glass"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-719. A media review finds inconsistent release dates on a public interview.",
+      "meta": {
+        "actor-id": [
+          "TA-719"
+        ],
+        "campaign-id": [
+          "NC-20"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-05-01"
+        ],
+        "last-seen": [
+          "2025-06-13"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Influence operations"
+        ],
+        "technique-id": [
+          "T1119",
+          "T1565.001",
+          "T1566.003",
+          "T1656"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "fb17aaeb-c9b6-5d9c-9b6a-33ddea5b2639",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "164729da-0b44-54b4-a6bf-f600310ea300",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "1747fb93-72b2-54dd-add1-8852bb420adb",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "30208d3e-0d6b-43c8-883e-44462a514619",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1cfcb312-b8d7-47a4-b560-4b16cc677292",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        }
+      ],
+      "uuid": "e363da31-be47-526a-8300-9d6451e484ba",
+      "value": "NC-20 · Equator Edition"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-700. A carrier invoice and a freight receipt cite the same disputed billing period.",
+      "meta": {
+        "actor-id": [
+          "TA-700"
+        ],
+        "campaign-id": [
+          "NC-21"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-08-12"
+        ],
+        "last-seen": [
+          "2025-09-25"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Espionage"
+        ],
+        "technique-id": [
+          "T1039",
+          "T1113",
+          "T1114.001",
+          "T1566.001"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "6080bedc-03c8-59f0-824a-77d813f3aa27",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "3d83a50d-7976-5da1-b751-203087492f8a",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "e0f89568-0d0e-5036-b6bd-d764e9e30055",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "ae676644-d2d2-41b7-af7e-9bed1b55898c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0259baeb-9f63-4c69-bf10-eb038c390688",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1e9eb839-294b-48cc-b0d3-c45555a2a004",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2e34237d-8574-43f6-aace-ae2915de8597",
+          "type": "uses"
+        }
+      ],
+      "uuid": "e55338a1-5b3e-590b-bd4a-977b4cdde7aa",
+      "value": "NC-21 · Quiet Turnstile"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-701. A reconciliation board reviews duplicate charges for equipment in transit.",
+      "meta": {
+        "actor-id": [
+          "TA-701"
+        ],
+        "campaign-id": [
+          "NC-22"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-10-03"
+        ],
+        "last-seen": [
+          "2025-11-22"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Financial disruption"
+        ],
+        "technique-id": [
+          "T1491.002",
+          "T1531",
+          "T1566.002",
+          "T1657"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "80b3aebd-cb37-534b-ae17-7c6f196a045a",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "4a93ab65-0a43-5658-9486-b9afa7ce4533",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "eae9ccf9-785c-5df2-b2d6-fe51bc501072",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b24e2a20-3b3d-4bf0-823b-1ed765398fb0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2b742742-28c3-4e1b-bab7-8350d6300fa7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "851e071f-208d-4c79-adc6-5974c85c78f3",
+          "type": "uses"
+        }
+      ],
+      "uuid": "a7e9a92e-c408-5fe4-8caf-e14c3a863b25",
+      "value": "NC-22 · Copper Fare"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-702. An airport bulletin and a medicine supplier disagree on a public delivery notice.",
+      "meta": {
+        "actor-id": [
+          "TA-702"
+        ],
+        "campaign-id": [
+          "NC-23"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-07-15"
+        ],
+        "last-seen": [
+          "2025-08-09"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Strategic signaling"
+        ],
+        "technique-id": [
+          "T1489",
+          "T1491.002",
+          "T1498",
+          "T1566.003"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "36974e92-71c4-5d9b-a643-5da9fe4eed91",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "4df5b550-55b6-5e6d-bbdb-041605546a78",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "227f9efe-a050-5e5a-948f-2c19c29d29ff",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "d74c4a7e-ffbf-432f-9365-7ebf1f787cab",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317",
+          "type": "uses"
+        }
+      ],
+      "uuid": "de98b34e-1eb9-528d-aeaa-c522cac44362",
+      "value": "NC-23 · Amber Passage"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-703. An engineering archive contains two versions of a supplier review.",
+      "meta": {
+        "actor-id": [
+          "TA-703"
+        ],
+        "campaign-id": [
+          "NC-24"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-09-08"
+        ],
+        "last-seen": [
+          "2025-10-22"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Technology theft"
+        ],
+        "technique-id": [
+          "T1039",
+          "T1119",
+          "T1213.003",
+          "T1560.001"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "ca7653f3-56d9-515f-9be3-3232e9534354",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "6e951297-c83c-5a5b-9ecf-ab1e49a4acbe",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "4f4962b4-fd49-5d26-ae91-2474a0120f5d",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "ae676644-d2d2-41b7-af7e-9bed1b55898c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "30208d3e-0d6b-43c8-883e-44462a514619",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "cff94884-3b1c-4987-a70b-6d5643c621c3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "00f90846-cbd1-4fc5-9233-df5c2bf2a662",
+          "type": "uses"
+        }
+      ],
+      "uuid": "8b5eb162-c613-5e66-898d-0846fd8a74f8",
+      "value": "NC-24 · Folded Silicon"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-704. Cloud and carrier press offices dispute a service announcement.",
+      "meta": {
+        "actor-id": [
+          "TA-704"
+        ],
+        "campaign-id": [
+          "NC-25"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-07-25"
+        ],
+        "last-seen": [
+          "2025-09-05"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Influence operations"
+        ],
+        "technique-id": [
+          "T1213.005",
+          "T1491.002",
+          "T1566.002",
+          "T1656"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1c18de2d-e8d3-5372-940b-c9ee62fda85b",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "21f8d527-4458-516b-944e-810cbe6ef162",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "a8a57b75-e769-5ba1-b6b2-fdff1caa2b30",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "fb75213f-cfb0-40bf-a02f-3bad93d6601e",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2b742742-28c3-4e1b-bab7-8350d6300fa7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        }
+      ],
+      "uuid": "44fbed06-7d01-5de4-b861-4ee82b6752d2",
+      "value": "NC-25 · Paper Kite"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-705. A coverage review cites an unpublished logistics survey.",
+      "meta": {
+        "actor-id": [
+          "TA-705"
+        ],
+        "campaign-id": [
+          "NC-26"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-10-14"
+        ],
+        "last-seen": [
+          "2025-12-02"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Espionage"
+        ],
+        "technique-id": [
+          "T1005",
+          "T1119",
+          "T1123",
+          "T1560.001"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "237d1596-0174-5dfc-b015-874dc6b0ed30",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "4bf278fc-f88d-5335-bd29-a1aa6326adff",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "dbb7f07f-235b-5790-846b-ec27510d542e",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "3c4a2599-71ee-4405-ba1e-0e28414b4bc5",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "30208d3e-0d6b-43c8-883e-44462a514619",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1035cdf2-3e5f-446f-a7a7-e8f6d7925967",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "00f90846-cbd1-4fc5-9233-df5c2bf2a662",
+          "type": "uses"
+        }
+      ],
+      "uuid": "957f1a3f-809b-50e6-bc1e-15ed8b333db5",
+      "value": "NC-26 · Far Meridian"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-706. A packaging order and a freight docket show different settlement dates.",
+      "meta": {
+        "actor-id": [
+          "TA-706"
+        ],
+        "campaign-id": [
+          "NC-27"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-08-04"
+        ],
+        "last-seen": [
+          "2025-09-26"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Financial disruption"
+        ],
+        "technique-id": [
+          "T1489",
+          "T1529",
+          "T1531",
+          "T1566.001"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "dd3440e2-e19e-5529-8aee-a8e59c4180d8",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "0dbdda68-7b32-5cd8-866f-298ec948c46f",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "e9bcd432-f264-57d3-99a1-cfe82505ae53",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "ff73aa03-0090-4464-83ac-f89e233c02bc",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b24e2a20-3b3d-4bf0-823b-1ed765398fb0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2e34237d-8574-43f6-aace-ae2915de8597",
+          "type": "uses"
+        }
+      ],
+      "uuid": "07cb759d-2b96-5ade-8732-9b588e8cb1ed",
+      "value": "NC-27 · Linen Mark"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-707. A supplier disputes the date on an archived trade announcement.",
+      "meta": {
+        "actor-id": [
+          "TA-707"
+        ],
+        "campaign-id": [
+          "NC-28"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-11-06"
+        ],
+        "last-seen": [
+          "2025-12-18"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Strategic signaling"
+        ],
+        "technique-id": [
+          "T1491.002",
+          "T1499",
+          "T1531",
+          "T1566.003"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "82fcf48f-7f09-50e6-9ebc-79e0cedbb0a0",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "229f3561-e7ee-52cc-a3b0-3636b8719213",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "017651c7-78d0-5ed8-bddf-13771aa01491",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c675646d-e204-4aa8-978d-e3d6d65885c4",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b24e2a20-3b3d-4bf0-823b-1ed765398fb0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317",
+          "type": "uses"
+        }
+      ],
+      "uuid": "f4a0e415-8504-5071-a169-67cdd1084fcb",
+      "value": "NC-28 · Salt Print"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-708. A quay manifest and a supplier report disagree about a machinery trial.",
+      "meta": {
+        "actor-id": [
+          "TA-708"
+        ],
+        "campaign-id": [
+          "NC-29"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-08-09"
+        ],
+        "last-seen": [
+          "2025-09-19"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Technology theft"
+        ],
+        "technique-id": [
+          "T1025",
+          "T1039",
+          "T1119",
+          "T1560.001"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "8c28643b-74bc-5b01-9f2f-fb6038df4d9f",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "7dc0c17e-8526-5503-a94b-faf0973d49a1",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "daeca253-6188-59b2-8111-6bf9b4bff821",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "1b7ba276-eedc-4951-a762-0ceea2c030ec",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "ae676644-d2d2-41b7-af7e-9bed1b55898c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "30208d3e-0d6b-43c8-883e-44462a514619",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "00f90846-cbd1-4fc5-9233-df5c2bf2a662",
+          "type": "uses"
+        }
+      ],
+      "uuid": "beb3fcc7-1b62-5605-9d79-31c62b0b3e5c",
+      "value": "NC-29 · White Parcel"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-709. Two versions of a community festival programme reach different audiences.",
+      "meta": {
+        "actor-id": [
+          "TA-709"
+        ],
+        "campaign-id": [
+          "NC-30"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-09-13"
+        ],
+        "last-seen": [
+          "2025-11-04"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Influence operations"
+        ],
+        "technique-id": [
+          "T1491.002",
+          "T1565.001",
+          "T1565.002",
+          "T1656"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "49bde2da-ab2d-5ee6-86c2-6128345c5b4a",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "ee87470d-5286-52b6-a2f1-fa5362e6b698",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "a4788601-2f69-5810-ae59-aa6df5d19041",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1cfcb312-b8d7-47a4-b560-4b16cc677292",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "d0613359-5781-4fd2-b5be-c269270be1f6",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        }
+      ],
+      "uuid": "073ac0f4-b0d1-54fc-9b36-218418195f08",
+      "value": "NC-30 · Green Poster"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-710. A logistics review and a satellite service report cite the same disputed contract.",
+      "meta": {
+        "actor-id": [
+          "TA-710"
+        ],
+        "campaign-id": [
+          "NC-31"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-10-05"
+        ],
+        "last-seen": [
+          "2025-11-18"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Espionage"
+        ],
+        "technique-id": [
+          "T1039",
+          "T1114.002",
+          "T1530",
+          "T1566.001"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9fa233c9-5ae3-537d-97b6-165652ee2887",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "e0f89568-0d0e-5036-b6bd-d764e9e30055",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "ea139803-dd7b-59fa-a3bd-58f8f05b1fe1",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "ae676644-d2d2-41b7-af7e-9bed1b55898c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b4694861-542c-48ea-9eb1-10d356e7140a",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3298ce88-1628-43b1-87d9-0b5336b193d7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2e34237d-8574-43f6-aace-ae2915de8597",
+          "type": "uses"
+        }
+      ],
+      "uuid": "2f8a0a60-08e1-5413-806b-12528612b4e3",
+      "value": "NC-31 · Still Orbit"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-711. A fuel payment dispute involves an airport and its supplier.",
+      "meta": {
+        "actor-id": [
+          "TA-711"
+        ],
+        "campaign-id": [
+          "NC-32"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-07-12"
+        ],
+        "last-seen": [
+          "2025-08-28"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Financial disruption"
+        ],
+        "technique-id": [
+          "T1489",
+          "T1496.001",
+          "T1531",
+          "T1565.001"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "270cb30a-a47a-5f06-bcdc-e96fdb166643",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "7d25284c-266d-586d-b450-7c10b8bc2621",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "f5033e86-9c17-54ea-953c-110d45cc0f03",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "a718a0c8-5768-41a1-9958-a1cc3f995e99",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b24e2a20-3b3d-4bf0-823b-1ed765398fb0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1cfcb312-b8d7-47a4-b560-4b16cc677292",
+          "type": "uses"
+        }
+      ],
+      "uuid": "ea41dbf3-522f-5ebc-9168-8b8d669dfcff",
+      "value": "NC-32 · Apron Stamp"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-712. A harbour notice and a district water bulletin give conflicting event dates.",
+      "meta": {
+        "actor-id": [
+          "TA-712"
+        ],
+        "campaign-id": [
+          "NC-33"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-09-21"
+        ],
+        "last-seen": [
+          "2025-11-11"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Strategic signaling"
+        ],
+        "technique-id": [
+          "T1491.001",
+          "T1531",
+          "T1566.003",
+          "T1667"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a9487216-749b-53cb-9207-101b7a602f2c",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "bf7e40db-7e91-5671-8a6e-af8e49c7d32d",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "73ca00e7-02ce-5b60-8832-dec02c43b624",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "8c41090b-aa47-4331-986b-8c9a51a91103",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b24e2a20-3b3d-4bf0-823b-1ed765398fb0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "bed81616-3dde-4685-be6e-ba9820f9a7ed",
+          "type": "uses"
+        }
+      ],
+      "uuid": "5ab335ef-d1c9-58a0-ac55-2aa325b44eab",
+      "value": "NC-33 · Rain Signal"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-713. A design review lists two custodians for a wafer research archive.",
+      "meta": {
+        "actor-id": [
+          "TA-713"
+        ],
+        "campaign-id": [
+          "NC-34"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-07-04"
+        ],
+        "last-seen": [
+          "2025-08-12"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Technology theft"
+        ],
+        "technique-id": [
+          "T1113",
+          "T1213.001",
+          "T1530",
+          "T1560.001"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "bceb762e-7dd6-5d36-b00d-9bf896c45850",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "6e951297-c83c-5a5b-9ecf-ab1e49a4acbe",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "7287bc04-3f05-5514-be2a-0d17990e1a58",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "0259baeb-9f63-4c69-bf10-eb038c390688",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "7ad38ef1-381a-406d-872a-38b136eb5ecc",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3298ce88-1628-43b1-87d9-0b5336b193d7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "00f90846-cbd1-4fc5-9233-df5c2bf2a662",
+          "type": "uses"
+        }
+      ],
+      "uuid": "fd8a833a-2ecb-551c-a571-7ef23183a0b5",
+      "value": "NC-34 · Mesa Folio"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-714. An emergency information review compares conflicting public service notices.",
+      "meta": {
+        "actor-id": [
+          "TA-714"
+        ],
+        "campaign-id": [
+          "NC-35"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-10-19"
+        ],
+        "last-seen": [
+          "2025-12-08"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Influence operations"
+        ],
+        "technique-id": [
+          "T1491.002",
+          "T1565.001",
+          "T1566.003",
+          "T1566.004"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9db3d53f-9020-5303-b8d1-adc31608509c",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "dbb7f07f-235b-5790-846b-ec27510d542e",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "fd510da1-f942-5112-bbdf-888da49b8b0b",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1cfcb312-b8d7-47a4-b560-4b16cc677292",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "bb5e59c4-abe7-40c7-8196-e373cb1e5974",
+          "type": "uses"
+        }
+      ],
+      "uuid": "9bd7a3f5-e390-5a39-bfcb-bd8bf3876c66",
+      "value": "NC-35 · Silver Rain"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-715. A cargo review links two disputed copies of a shipping register.",
+      "meta": {
+        "actor-id": [
+          "TA-715"
+        ],
+        "campaign-id": [
+          "NC-36"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-08-02"
+        ],
+        "last-seen": [
+          "2025-09-15"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Espionage"
+        ],
+        "technique-id": [
+          "T1113",
+          "T1119",
+          "T1125",
+          "T1566.002"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "dfa8a924-ea38-503c-b1de-d02e6ce7646d",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "1e653f40-3e70-5b8b-88e9-ee1959a3e838",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "7bd507fe-b88c-59b9-a4d1-d290020147f6",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "0259baeb-9f63-4c69-bf10-eb038c390688",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "30208d3e-0d6b-43c8-883e-44462a514619",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "6faf650d-bf31-4eb4-802d-1000cf38efaf",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2b742742-28c3-4e1b-bab7-8350d6300fa7",
+          "type": "uses"
+        }
+      ],
+      "uuid": "ce3f059f-2f89-5406-9b71-d2e1a3aa700b",
+      "value": "NC-36 · Twin Manifest"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-716. A settlement review questions two different service balances.",
+      "meta": {
+        "actor-id": [
+          "TA-716"
+        ],
+        "campaign-id": [
+          "NC-37"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-07-10"
+        ],
+        "last-seen": [
+          "2025-08-29"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Financial disruption"
+        ],
+        "technique-id": [
+          "T1491.001",
+          "T1496.002",
+          "T1531",
+          "T1565.001"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4411fb6c-cfeb-5a92-a28d-1f00cfbb1a5f",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "0dbdda68-7b32-5cd8-866f-298ec948c46f",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "31c6340b-f548-53a8-b107-20a6ea249021",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "8c41090b-aa47-4331-986b-8c9a51a91103",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "718cb208-6446-4572-a2f0-9c799c60091e",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b24e2a20-3b3d-4bf0-823b-1ed765398fb0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1cfcb312-b8d7-47a4-b560-4b16cc677292",
+          "type": "uses"
+        }
+      ],
+      "uuid": "27f5ea24-6d0f-5794-9a60-2504fd4206da",
+      "value": "NC-37 · Blue Meter"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-717. A delivery announcement cites a disputed navigation service notice.",
+      "meta": {
+        "actor-id": [
+          "TA-717"
+        ],
+        "campaign-id": [
+          "NC-38"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-09-24"
+        ],
+        "last-seen": [
+          "2025-11-16"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Strategic signaling"
+        ],
+        "technique-id": [
+          "T1489",
+          "T1491.001",
+          "T1565.003",
+          "T1566.002"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "efeedda9-25eb-52d4-b8a6-93bb2d0d4244",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "2fce0634-1b04-5687-885d-aa3783933ce3",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "dbb7f07f-235b-5790-846b-ec27510d542e",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8c41090b-aa47-4331-986b-8c9a51a91103",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "32ad5c86-2bcf-47d8-8fdc-d7f3d79a7490",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2b742742-28c3-4e1b-bab7-8350d6300fa7",
+          "type": "uses"
+        }
+      ],
+      "uuid": "3caf3fea-0b76-5223-abf2-20dde05197d0",
+      "value": "NC-38 · Round Compass"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-718. A logistics survey lists two conflicting owners of its communications appendix.",
+      "meta": {
+        "actor-id": [
+          "TA-718"
+        ],
+        "campaign-id": [
+          "NC-39"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-10-22"
+        ],
+        "last-seen": [
+          "2025-12-05"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Technology theft"
+        ],
+        "technique-id": [
+          "T1039",
+          "T1119",
+          "T1213.006",
+          "T1560.001"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cbdb0a63-f5b7-51f6-acad-494dbe2043ab",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "7dc0c17e-8526-5503-a94b-faf0973d49a1",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "8f31b6a5-fa95-5e4b-bdc0-7e2c7ba3d6d6",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "ae676644-d2d2-41b7-af7e-9bed1b55898c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "30208d3e-0d6b-43c8-883e-44462a514619",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "248d3fe1-7fe1-4d71-91c7-8bb7ef35cad3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "00f90846-cbd1-4fc5-9233-df5c2bf2a662",
+          "type": "uses"
+        }
+      ],
+      "uuid": "767725e1-56ef-5c8f-b8b4-fd4ce7d78fb6",
+      "value": "NC-39 · Polar Margin"
+    },
+    {
+      "description": "Fictional campaign attributed to TA-719. A relief announcement names two different arrival dates for the same consignment.",
+      "meta": {
+        "actor-id": [
+          "TA-719"
+        ],
+        "campaign-id": [
+          "NC-40"
+        ],
+        "entity-type": [
+          "threat-actor-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-07-21"
+        ],
+        "last-seen": [
+          "2025-09-06"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Influence operations"
+        ],
+        "technique-id": [
+          "T1213.004",
+          "T1491.002",
+          "T1566.002",
+          "T1656"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "fb17aaeb-c9b6-5d9c-9b6a-33ddea5b2639",
+          "type": "attributed-to"
+        },
+        {
+          "dest-uuid": "fc9a633d-9390-5609-81e7-134fb2d85054",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "3fd35d50-0700-54a8-bf6a-018e6107c290",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "bbfbb096-6561-4d7d-aa2c-a5ee8e44c696",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2b742742-28c3-4e1b-bab7-8350d6300fa7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        }
+      ],
+      "uuid": "999e631e-e4ef-5508-9c80-a59f52cf21a7",
+      "value": "NC-40 · Citrus Press"
+    }
+  ],
+  "version": 1
+}

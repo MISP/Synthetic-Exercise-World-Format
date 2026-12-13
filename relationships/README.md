@@ -14,9 +14,15 @@ Choose an extension to see its relationships in both directions. Select a total 
 
 The [overlap matrix](actor-overlap.svg) counts exact IDs held in common by each pair. The comparison tool also checks any set of clues against the full roster. The Nacre Almanac indexes one profile. Its editorial link carries no attribution.
 
+## Campaigns
+
+[Open the campaign timeline](campaigns.html) or [read the exercise guide](../extensions/campaigns/README.md). The [campaign chart](explorer.html?extension=campaigns) shows 40 `attributed-to` links to the actor profiles and 80 `targets` links to 15 extensions. Select **ATT&CK** to see 160 `uses` links to the upstream pattern collection.
+
+Profile and campaign links have different sources. The profile register summarizes the actor’s assignments across the year. Each campaign records a subset during one reporting window. A target named by both the actor and a campaign contributes two links to the graph and one target UUID to the comparison.
+
 ## Microelectronics
 
-[Explore the 293 links involving microelectronics](explorer.html?extension=microelectronics) or [read the manufacturing guide](../extensions/microelectronics/README.md). The 51 records describe six companies, 20 facilities and 25 products. They have 203 internal links, 31 references to base countries and companies, and 52 outgoing links to six extensions. Five profiles name microelectronics targets. Coast Moulding supplies chip trays to Inlet Package Works. The Nacre Almanac indexes one workstation.
+[Explore the 298 links involving microelectronics](explorer.html?extension=microelectronics) or [read the manufacturing guide](../extensions/microelectronics/README.md). The 51 records describe six companies, 20 facilities and 25 products. They have 203 internal links, 31 references to base countries and companies, and 52 outgoing links to six extensions. Five profiles and five campaigns name microelectronics targets. Coast Moulding supplies chip trays to Inlet Package Works. The Nacre Almanac indexes one workstation.
 
 [![Microelectronics sends 20 references to electricity, 16 to transport, seven each to telecom and water supply, and one each to civil services and data centers](microelectronics.svg)](microelectronics.svg)
 
@@ -24,11 +30,11 @@ The [overlap matrix](actor-overlap.svg) counts exact IDs held in common by each 
 
 **Check deliveries.** Select **Outgoing** and choose `supplies`. Lantern Systems supplies Corridor Technical School. Beacon Systems supplies Corridor Exchange Hall. Select the **Transport** bar to see a different kind of link. Ten references identify staging terminals and six identify freight routes.
 
-**Read the incoming links.** Select **Incoming**. Five `targets` links describe fictional exercise assignments. Coast Moulding’s `supplies` link describes a packaging delivery. The Almanac’s `has-index-entry` link lists the Lantern W4 workstation in the general index. It records an editorial reference only.
+**Read the incoming links.** Select **Incoming**. Ten `targets` links describe fictional exercise assignments. Coast Moulding’s `supplies` link describes a packaging delivery. The Almanac’s `has-index-entry` link lists the Lantern W4 workstation in the general index. It records an editorial reference only.
 
 ## Chemical industry
 
-[Explore the 98 links involving the chemical industry](explorer.html?extension=chemical-industry) or [open the delivery register](../extensions/chemical-industry/README.md#deliveries-and-handoffs). Select **Incoming** and filter by `sends-via` to find the two deliveries from Delta Refinery. CX01 is a pipeline to Delta Polymer Works. CX02 is the coastal tanker service to Sound Lubricants.
+[Explore the 101 links involving the chemical industry](explorer.html?extension=chemical-industry) or [open the delivery register](../extensions/chemical-industry/README.md#deliveries-and-handoffs). Select **Incoming** and filter by `sends-via` to find the two deliveries from Delta Refinery. CX01 is a pipeline to Delta Polymer Works. CX02 is the coastal tanker service to Sound Lubricants.
 
 Select **Reset**, then **Transport** under **Outgoing to**. Ten `uses-site` links identify terminal handoffs. Four `uses-transport-route` links identify shared corridors, including two separate bookings on the Coast Highway. The remaining `supplies` link records the lubricant that Sound Harbor uses locally.
 
@@ -48,58 +54,59 @@ The graph counts one link per source UUID, relationship type and destination UUI
 
 ## Relationship review
 
-The 28 extension galaxy and cluster pairs contain **501 records and 2,061 directed relationships**. Of these, 1,129 stay within their own extension, 342 point to the base world, 140 point to MITRE ATT&CK and 450 cross between extensions. Those 450 links cover 96 ordered extension pairs, 443 distinct ordered record pairs and 35 relationship types.
+The 29 extension galaxy and cluster pairs contain **541 records and 2,342 directed relationships**. Of these, 1,129 stay within their own extension, 342 point to the base world, 300 point to MITRE ATT&CK and 571 cross between extensions. Those 571 links cover 113 ordered extension pairs, 564 distinct ordered record pairs and 36 relationship types.
 
-**Publication links.** The [Nacre Almanac](../extensions/nuclear-arsenals/README.md) accounts for 36 cross-extension links. Ten declarations reference their country flags through `illustrated-by`. The edition’s 26 `has-index-entry` references identify other subjects in the publication. Of the other 414 links, 80 originate in [threat actors](../extensions/threat-actors/README.md), 52 originate in [microelectronics](../extensions/microelectronics/README.md) and 28 connect [agriculture and food production](../extensions/agriculture/README.md) to utility districts, freight services and community recipients.
+**Publication links.** The [Nacre Almanac](../extensions/nuclear-arsenals/README.md) accounts for 37 cross-extension links. Ten declarations reference their country flags through `illustrated-by`. The edition’s 27 `has-index-entry` references identify other subjects in the publication. Of the other 534 links, 120 originate in [campaigns](../extensions/campaigns/README.md), 80 originate in [threat actors](../extensions/threat-actors/README.md), 52 originate in [microelectronics](../extensions/microelectronics/README.md) and 28 connect [agriculture and food production](../extensions/agriculture/README.md) to utility districts, freight services and community recipients.
 
 **One pattern needs a decision.** In [Space Force](../extensions/space-force/clusters/exercise-world-space-force.json#L57-L64), Asterin Orbital Service has outgoing `coordinates-with` links to Caelum Space Coordination Wing and Velkar Orbital Liaison Office. Neither has a return link. The other 14 within-collection pairs using this role are recorded in both directions. An outgoing-only lookup from Caelum or Velkar will miss Asterin. If the desks are peers, add both return links and bump the galaxy and cluster versions together. If Asterin is the designated reporting lead, document the direction in the [guide](../extensions/space-force/README.md#misp-galaxy). The graph preserves the two original links.
 
 **The distinction between records and names matters.** The electricity and telecom collections each have a different “Delta Trunk”. The telecom operator “BlueBridge Networks” points to a separate base company of the same name through `models-role-of`. Merging by text would produce false links or a self-link. Conversely, Basin Compute Campus has three valid links to BasinLink for ownership, operation and local handoff. Deduplicating on the two UUIDs alone would lose two roles.
 
-**A reference does not guarantee available service.** Telecom receives 87 references, including 42 from data centers. For example, Tideport Colocation circuit C12 points to the unlit F08 reserve. Check service state and access policy before interpreting a path as usable. The [data center guide](../extensions/datacenters/README.md#telecom-and-fiber-access) describes the distinction.
+**A reference does not guarantee available service.** Telecom receives 98 references, including 42 from data centers. For example, Tideport Colocation circuit C12 points to the unlit F08 reserve. Check service state and access policy before interpreting a path as usable. The [data center guide](../extensions/datacenters/README.md#telecom-and-fiber-access) describes the distinction.
 
-**Coverage.** All 28 extensions form one connected group when ignoring direction. Communities and Country flags receive links from the almanac extension and still point only to the base world. The root [Veyra collection](../clusters/exercise-world-veyra.json) adds seven records, 11 internal links and three surface country links. It sits outside `extensions/` and is counted separately. The explorer therefore contains 2,075 links originating in this repository. It omits relationships originating in either upstream collection.
+**Coverage.** All 29 extensions form one connected group when ignoring direction. Communities and Country flags receive links from the almanac extension and still point only to the base world. The root [Veyra collection](../clusters/exercise-world-veyra.json) adds seven records, 11 internal links and three surface country links. It sits outside `extensions/` and is counted separately. The explorer therefore contains 2,356 links originating in this repository. It omits relationships originating in either upstream collection.
 
 ### Inventory
 
-Select a name to open its chart in the explorer. “Out” and “In” count only direct links between distinct extensions. Each appears once in each total. “Base” includes 304 country references, 18 company references and 20 actor references. The 140 external ATT&CK links are counted separately from these columns.
+Select a name to open its chart in the explorer. “Out” and “In” count only direct links between distinct extensions. Each appears once in each total. “Base” includes 304 country references, 18 company references and 20 actor references. The 300 external ATT&CK links are counted separately from these columns.
 
 | Extension | Records | Internal | Base | Out | In |
 |---|---:|---:|---:|---:|---:|
-| [Agriculture](explorer.html?extension=agriculture) | 12 | 16 | 15 | 28 | 7 |
+| [Agriculture](explorer.html?extension=agriculture) | 12 | 16 | 15 | 28 | 11 |
 | [Air force](explorer.html?extension=air-force) | 5 | 2 | 5 | 11 | 2 |
 | [Army](explorer.html?extension=army) | 5 | 2 | 5 | 7 | 2 |
 | [Arms manufacturers](explorer.html?extension=arms-manufacturers) | 12 | 18 | 12 | 5 | 1 |
-| [Aviation](explorer.html?extension=aviation) | 37 | 147 | 10 | 0 | 30 |
-| [Chemical industry](explorer.html?extension=chemical-industry) | 20 | 52 | 6 | 34 | 6 |
-| [Civil and humanitarian](explorer.html?extension=civil-humanitarian) | 13 | 2 | 12 | 41 | 24 |
-| [Coast guard](explorer.html?extension=coast-guard) | 4 | 2 | 4 | 8 | 3 |
+| [Aviation](explorer.html?extension=aviation) | 37 | 147 | 10 | 0 | 37 |
+| [Campaigns](explorer.html?extension=campaigns) | 40 | 0 | 0 | 120 | 1 |
+| [Chemical industry](explorer.html?extension=chemical-industry) | 20 | 52 | 6 | 34 | 9 |
+| [Civil and humanitarian](explorer.html?extension=civil-humanitarian) | 13 | 2 | 12 | 41 | 28 |
+| [Coast guard](explorer.html?extension=coast-guard) | 4 | 2 | 4 | 8 | 4 |
 | [Communities](explorer.html?extension=communities) | 11 | 0 | 50 | 0 | 1 |
 | [Country flags](explorer.html?extension=country-flags) | 10 | 0 | 10 | 0 | 10 |
-| [Data centers](explorer.html?extension=datacenters) | 34 | 51 | 19 | 52 | 18 |
-| [Electricity](explorer.html?extension=electricity) | 40 | 80 | 10 | 0 | 76 |
+| [Data centers](explorer.html?extension=datacenters) | 34 | 51 | 19 | 52 | 33 |
+| [Electricity](explorer.html?extension=electricity) | 40 | 80 | 10 | 0 | 78 |
 | [Illicit drugs](explorer.html?extension=illicit-drugs) | 12 | 20 | 4 | 16 | 7 |
-| [Licit drugs](explorer.html?extension=licit-drugs) | 12 | 16 | 6 | 10 | 20 |
+| [Licit drugs](explorer.html?extension=licit-drugs) | 12 | 16 | 6 | 10 | 22 |
 | [Marines](explorer.html?extension=marines) | 3 | 0 | 3 | 9 | 1 |
-| [Microelectronics](explorer.html?extension=microelectronics) | 51 | 203 | 31 | 52 | 7 |
+| [Microelectronics](explorer.html?extension=microelectronics) | 51 | 203 | 31 | 52 | 12 |
 | [Military aviation](explorer.html?extension=military-aviation) | 19 | 48 | 10 | 12 | 5 |
 | [Navy](explorer.html?extension=navy) | 4 | 2 | 4 | 4 | 5 |
-| [Nuclear arsenals](explorer.html?extension=nuclear-arsenals) | 11 | 10 | 10 | 36 | 0 |
-| [Oil refining](explorer.html?extension=oil-refining) | 34 | 68 | 23 | 9 | 7 |
-| [Satellite communications](explorer.html?extension=satellite-communications) | 31 | 121 | 7 | 9 | 4 |
-| [Satellite navigation](explorer.html?extension=satellite-navigation) | 19 | 120 | 10 | 10 | 10 |
+| [Nuclear arsenals](explorer.html?extension=nuclear-arsenals) | 11 | 10 | 10 | 37 | 0 |
+| [Oil refining](explorer.html?extension=oil-refining) | 34 | 68 | 23 | 9 | 9 |
+| [Satellite communications](explorer.html?extension=satellite-communications) | 31 | 121 | 7 | 9 | 7 |
+| [Satellite navigation](explorer.html?extension=satellite-navigation) | 19 | 120 | 10 | 10 | 13 |
 | [Seismic](explorer.html?extension=seismic) | 14 | 15 | 14 | 4 | 1 |
 | [Space force](explorer.html?extension=space-force) | 3 | 2 | 3 | 7 | 1 |
-| [Telecom](explorer.html?extension=telecom) | 20 | 40 | 11 | 0 | 87 |
-| [Threat actors](explorer.html?extension=threat-actors) | 20 | 0 | 20 | 80 | 1 |
-| [Transport](explorer.html?extension=transport) | 24 | 56 | 10 | 0 | 82 |
-| [Water supply](explorer.html?extension=water-supply) | 21 | 36 | 18 | 6 | 32 |
-| **Total** | **501** | **1129** | **342** | **450** | **450** |
+| [Telecom](explorer.html?extension=telecom) | 20 | 40 | 11 | 0 | 98 |
+| [Threat actors](explorer.html?extension=threat-actors) | 20 | 0 | 20 | 80 | 41 |
+| [Transport](explorer.html?extension=transport) | 24 | 56 | 10 | 0 | 97 |
+| [Water supply](explorer.html?extension=water-supply) | 21 | 36 | 18 | 6 | 35 |
+| **Total** | **541** | **1129** | **342** | **571** | **571** |
 
 ### Checks performed
 
-- All 28 extension pairs and Veyra passed the pinned MISP galaxy and cluster schemas. Each local pair agrees on type, name, description and version. Galaxy, collection and record UUIDs are distinct. All local relationship destinations resolve to records. No self-links or repeated source/type/destination triples were found.
-- Each of the 96 cross-extension pairs has a link to the destination guide in the source README. The reviewed inverse roles, including chemical industry and microelectronics product inputs and outputs, route endpoints, satellite visibility, facility feeds and seismic observations, match in both directions. Cross-extension references are directional. No reverse references were inferred.
+- All 29 extension pairs and Veyra passed the pinned MISP galaxy and cluster schemas. Each local pair agrees on type, name, description and version. Galaxy, collection and record UUIDs are distinct. All local relationship destinations resolve to records. No self-links or repeated source/type/destination triples were found.
+- Each of the 113 cross-extension pairs has a link to the destination guide in the source README. The reviewed inverse roles, including chemical industry and microelectronics product inputs and outputs, route endpoints, satellite visibility, facility feeds and seismic observations, match in both directions. Cross-extension references are directional. No reverse references were inferred.
 - All 13 data center circuits with backbone routes match the linked carrier endpoints and service states. C13 uses local fiber. The 10 power feeds resolve to distribution areas in the corresponding facility countries. The humanitarian supply arrangement uses a route connecting its two staging terminals. The [geography validator](../geography/validate.py) passed with the pinned base cluster.
 
 ## Regenerate and verify
@@ -112,7 +119,7 @@ python3 relationships/generate.py --check
 python3 -B -m unittest relationships.test_generate
 ```
 
-The first command writes the full graph in `overview.svg`, the featured chart in `microelectronics.svg`, the standalone explorer in `explorer.html` and the referenced UUID/name subset in `base.json`. It also builds `actor-overlap.svg`, `actor-targets.svg`, `compare.html` and the referenced ATT&CK subset in `attack.json`. The target matrix and comparison group direct `targets` links by destination UUID. Edit `compare-template.html` for changes to the comparison tool. The explorer embeds a chart for each extension. To link directly to one, append `?extension=` and its directory name. Edit `template.html` for explorer changes. Use `--output-dir DIR` to write the files elsewhere. The review and inventory above are a snapshot. Revisit them when the data changes.
+The first command writes the full graph in `overview.svg`, the featured chart in `microelectronics.svg`, the standalone explorer in `explorer.html` and the referenced UUID/name subset in `base.json`. It also builds `actor-overlap.svg`, `actor-targets.svg`, `compare.html` and the referenced ATT&CK subset in `attack.json`. The target matrix and comparison group direct `targets` links by destination UUID. The campaign outputs are `campaigns.svg` and `campaigns.html`. The generator checks dates, attribution, actor coverage and the target and technique subsets before rendering. Edit `campaigns-template.html` for timeline controls. Edit `compare-template.html` for changes to the comparison tool. The explorer embeds a chart for each extension. To link directly to one, append `?extension=` and its directory name. Edit `template.html` for explorer changes. Use `--output-dir DIR` to write the files elsewhere. The review and inventory above are a snapshot. Revisit them when the data changes.
 
 The generator discovers both halves of each local pair, indexes records by UUID, and checks destinations after loading all collections. Missing pairs, inconsistent metadata, duplicate or invalid UUIDs, malformed links, unresolved targets, self-links, duplicate triples and missing inverses for the roles listed in `INVERSES` and `PRODUCT_INVERSES` for microelectronics and the chemical industry fail the run. One-way internal `coordinates-with` links produce review notes. `--check` also fails on stale generated files without writing. Schema validation, guide comparisons, the geography validator and the scenario-specific checks above were separate review steps.
 

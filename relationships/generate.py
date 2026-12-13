@@ -4,6 +4,7 @@
 import argparse
 import json
 from collections import Counter, defaultdict
+from datetime import date
 from html import escape
 from pathlib import Path
 from uuid import UUID
@@ -13,6 +14,7 @@ ROOT = HERE.parent
 BASE = "exercise-world"
 PREFIX = BASE + "-"
 ACTORS = PREFIX + "threat-actors"
+CAMPAIGNS = PREFIX + "campaigns"
 ATTACK = "mitre-attack-pattern"
 
 # These roles have a specific inverse in the local model. Generic roles such
@@ -108,6 +110,44 @@ def check_profiles(profiles, actors, patterns):
         raise ValueError("Missing threat actor profiles")
 
 
+def check_campaigns(campaigns, records, edges):
+    """Check the campaign roster after all destination collections are loaded."""
+    links = defaultdict(lambda: defaultdict(set))
+    for src, role, dst in edges:
+        links[src][role].add(dst)
+    profiles = {uid for uid, node in records.items() if node["group"] == ACTORS}
+    seen, covered = set(), set()
+    for entry in campaigns:
+        meta = entry["meta"]
+        uid = entry["uuid"]
+        code, = meta["campaign-id"]
+        if not code or code in seen or not entry["value"].startswith(code + " · "):
+            raise ValueError(f"{code}: invalid or duplicate campaign ID")
+        seen.add(code)
+        if meta["mapping-status"] != ["synthetic"] or meta["entity-type"] != ["threat-actor-campaign"]:
+            raise ValueError(f"{code}: expected a synthetic campaign")
+        start, = meta["first-seen"]
+        end, = meta["last-seen"]
+        if date.fromisoformat(start) > date.fromisoformat(end):
+            raise ValueError(f"{code}: reversed date range")
+        attrs = links[uid]["attributed-to"]
+        if len(attrs) != 1 or not attrs <= profiles:
+            raise ValueError(f"{code}: expected one actor profile")
+        actor, = attrs
+        covered.add(actor)
+        if meta["actor-id"] != [records[actor]["value"].split()[0]]:
+            raise ValueError(f"{code}: actor ID and UUID mismatch")
+        for role in ("targets", "uses"):
+            if not links[uid][role] or not links[uid][role] <= links[actor][role]:
+                raise ValueError(f"{code}: missing or out-of-profile {role} links")
+        ids = sorted(records[t]["external_id"] for t in links[uid]["uses"])
+        if ids != sorted(meta["technique-id"]):
+            raise ValueError(f"{code}: technique ID and UUID mismatch")
+        records[uid].update(code=code, start=start, end=end, summary=entry["description"])
+    if covered != profiles:
+        raise ValueError("Missing campaigns for one or more actors")
+
+
 def audit(root, base_path, attack_path=HERE / "attack.json"):
     records, groups, owners = {}, {}, {}
     edges = set()
@@ -134,6 +174,7 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
         if entity == ["threat-actor"] or (entity is None and obj["value"].startswith("TA-")):
             actors[uid] = obj
 
+    campaigns = []
     for group, top, galaxy, cluster in collections(root):
         if group in groups:
             raise ValueError(f"duplicate collection {group}")
@@ -174,6 +215,8 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
                 edges.add(edge)
         if group == ACTORS:
             check_profiles(values, actors, patterns)
+        if group == CAMPAIGNS:
+            campaigns = values
 
     if ACTORS in groups:
         targeting = {src for src, role, _ in edges if role == "targets"}
@@ -206,6 +249,9 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
             notes.append(f"{context}: one-way {role} → {records[dst]['value']}")
     if errors:
         raise ValueError("\n".join(errors))
+
+    if campaigns:
+        check_campaigns(campaigns, records, edges)
 
     # Keep every local record, but only referenced upstream records.
     targets = {dst for _, _, dst in edges}
@@ -500,6 +546,74 @@ def actor_views(data, techniques):
     return {"compare.html": html, "actor-targets.svg": matrix, "actor-overlap.svg": "\n".join([*svg, "</svg>", ""])}
 
 
+def campaign_views(data):
+    """Render a printable timeline and the same selectable bars in the standalone view."""
+    nodes = data["nodes"]
+    links = defaultdict(lambda: defaultdict(list))
+    for src, role, dst in data["edges"]:
+        if nodes[src]["group"] == CAMPAIGNS:
+            links[src][role].append(dst)
+    rows = []
+    for uid, refs in links.items():
+        actor, = refs["attributed-to"]
+        targets = [{"uuid": k, "name": nodes[k]["value"], "extension": label(nodes[k]["group"])}
+                   for k in refs["targets"]]
+        techniques = [{"uuid": k, "id": nodes[k]["external_id"], "name": nodes[k]["value"].rsplit(" - ", 1)[0]}
+                      for k in refs["uses"]]
+        rows.append({**nodes[uid], "uuid": uid, "actor": nodes[actor]["value"].split(" · ")[0],
+                     "actor_uuid": actor, "targets": sorted(targets, key=lambda t: t["name"]),
+                     "techniques": sorted(techniques, key=lambda t: t["id"])})
+    rows.sort(key=lambda r: (r["actor"], r["start"], r["code"]))
+    actors = sorted({r["actor"] for r in rows})
+    year = date.fromisoformat(rows[0]["start"]).year
+    origin = date(year, 1, 1)
+    days = (date(year+1, 1, 1) - origin).days
+    height = 201 + 40*len(actors)
+    svg = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 {height}" '
+        'font-family="DejaVu Sans, sans-serif" fill="#eef6fa">',
+        '<title>Nacre · Fictional campaign reporting windows</title>',
+        '<desc>Each row shows one actor. Bars span the first through last reported dates, inclusive.</desc>',
+        '<rect width="100%" height="100%" fill="#102334"/>',
+        f'<text x="26" y="46" font-size="31" font-weight="700">Nacre · Campaigns in {year}</text>',
+        f'<text x="26" y="82" font-size="17">{len(rows)} fictional campaigns across {len(actors)} actor profiles</text>',
+        '<text x="26" y="127" font-size="16" font-weight="700">THREAT ACTOR</text>',
+    ]
+    for j, (name, color) in enumerate([("First campaign", "#89e3cc"), ("Second campaign", "#ffcb81")]):
+        x = 770 + j*216
+        svg.append(f'<rect x="{x}" y="66" width="18" height="18" rx="4" fill="{color}"/>'
+                   f'<text x="{x+26}" y="81" font-size="16">{name}</text>')
+    for i, actor in enumerate(actors):
+        y = 142 + i*40
+        svg.append(f'<rect x="16" y="{y}" width="1208" height="39" fill="{"#1d3547" if i%2 else "#182e3f"}"/>'
+                   f'<text x="26" y="{y+25}" font-size="17">{escape(actor)}</text>')
+    for m, name in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), 1):
+        x = 308 + (date(year, m, 1)-origin).days * 912/days
+        svg.append(f'<text x="{x+35:.1f}" y="127" font-size="16" text-anchor="middle">{name}</text>'
+                   f'<path d="M{x:.1f} 142 V{height-59}" stroke="#3b5567"/>')
+    counts = Counter()
+    for row in rows:
+        first, last = (date.fromisoformat(row[k]) for k in ("start", "end"))
+        if first.year != year or last.year != year:
+            raise ValueError("Campaign timeline expects one exercise year")
+        x = 308 + (first-origin).days * 912/days
+        width = ((last-first).days+1) * 912/days
+        y = 148 + actors.index(row["actor"])*40
+        color = "#89e3cc" if not counts[row["actor"]] else "#ffcb81"
+        counts[row["actor"]] += 1
+        svg.append(f'<g data-code="{escape(row["code"])}"><title>{escape(row["actor"])} · {escape(row["value"])} · '
+                   f'{first} to {last}</title><rect x="{x:.1f}" y="{y}" width="{width:.1f}" height="28" rx="5" fill="{color}"/>'
+                   f'<text x="{x+width/2:.1f}" y="{y+19}" text-anchor="middle" fill="#102334" '
+                   f'font-size="15" font-weight="700">{escape(row["code"])}</text></g>')
+    svg.append(f'<text x="26" y="{height-22}" font-size="16">Bars cover the first and last reported dates. '
+               'Overlapping dates alone do not establish a connection.</text>')
+    timeline = "\n".join([*svg, "</svg>", ""])
+    payload = json.dumps(rows, ensure_ascii=False).replace("<", r"\u003c")
+    html = (HERE / "campaigns-template.html").read_text(encoding="utf-8")
+    return {"campaigns.svg": timeline,
+            "campaigns.html": html.replace("<!-- TIMELINE -->", timeline).replace("<!-- DATA -->", payload)}
+
+
 def render(data):
     svg = overview(data)
     extensions, pairs = cross_links(data)
@@ -521,6 +635,8 @@ def render(data):
         techniques.sort(key=lambda t: t["meta"]["external_id"])
         files["attack.json"] = json.dumps({"type": ATTACK, "values": techniques}, indent=2) + "\n"
         files.update(actor_views(data, techniques))
+    if CAMPAIGNS in charts:
+        files.update(campaign_views(data))
     return files
 
 

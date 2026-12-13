@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1001" font-family="DejaVu Sans, sans-serif" fill="#eef6fa">
+<title>Nacre · Fictional campaign reporting windows</title>
+<desc>Each row shows one actor. Bars span the first through last reported dates, inclusive.</desc>
+<rect width="100%" height="100%" fill="#102334"/>
+<text x="26" y="46" font-size="31" font-weight="700">Nacre · Campaigns in 2025</text>
+<text x="26" y="82" font-size="17">40 fictional campaigns across 20 actor profiles</text>
+<text x="26" y="127" font-size="16" font-weight="700">THREAT ACTOR</text>
+<rect x="770" y="66" width="18" height="18" rx="4" fill="#89e3cc"/><text x="796" y="81" font-size="16">First campaign</text>
+<rect x="986" y="66" width="18" height="18" rx="4" fill="#ffcb81"/><text x="1012" y="81" font-size="16">Second campaign</text>
+<rect x="16" y="142" width="1208" height="39" fill="#182e3f"/><text x="26" y="167" font-size="17">TA-700 Obsidian Jackal</text>
+<rect x="16" y="182" width="1208" height="39" fill="#1d3547"/><text x="26" y="207" font-size="17">TA-701 Silver Mantis</text>
+<rect x="16" y="222" width="1208" height="39" fill="#182e3f"/><text x="26" y="247" font-size="17">TA-702 Crimson Rook</text>
+<rect x="16" y="262" width="1208" height="39" fill="#1d3547"/><text x="26" y="287" font-size="17">TA-703 Violet Hydra</text>
+<rect x="16" y="302" width="1208" height="39" fill="#182e3f"/><text x="26" y="327" font-size="17">TA-704 Amber Drift</text>
+<rect x="16" y="342" width="1208" height="39" fill="#1d3547"/><text x="26" y="367" font-size="17">TA-705 Cobalt Jackal</text>
+<rect x="16" y="382" width="1208" height="39" fill="#182e3f"/><text x="26" y="407" font-size="17">TA-706 Onyx Mantis</text>
+<rect x="16" y="422" width="1208" height="39" fill="#1d3547"/><text x="26" y="447" font-size="17">TA-707 Ivory Rook</text>
+<rect x="16" y="462" width="1208" height="39" fill="#182e3f"/><text x="26" y="487" font-size="17">TA-708 Sable Hydra</text>
+<rect x="16" y="502" width="1208" height="39" fill="#1d3547"/><text x="26" y="527" font-size="17">TA-709 Copper Drift</text>
+<rect x="16" y="542" width="1208" height="39" fill="#182e3f"/><text x="26" y="567" font-size="17">TA-710 Obsidian Jackal</text>
+<rect x="16" y="582" width="1208" height="39" fill="#1d3547"/><text x="26" y="607" font-size="17">TA-711 Silver Mantis</text>
+<rect x="16" y="622" width="1208" height="39" fill="#182e3f"/><text x="26" y="647" font-size="17">TA-712 Crimson Rook</text>
+<rect x="16" y="662" width="1208" height="39" fill="#1d3547"/><text x="26" y="687" font-size="17">TA-713 Violet Hydra</text>
+<rect x="16" y="702" width="1208" height="39" fill="#182e3f"/><text x="26" y="727" font-size="17">TA-714 Amber Drift</text>
+<rect x="16" y="742" width="1208" height="39" fill="#1d3547"/><text x="26" y="767" font-size="17">TA-715 Cobalt Jackal</text>
+<rect x="16" y="782" width="1208" height="39" fill="#182e3f"/><text x="26" y="807" font-size="17">TA-716 Onyx Mantis</text>
+<rect x="16" y="822" width="1208" height="39" fill="#1d3547"/><text x="26" y="847" font-size="17">TA-717 Ivory Rook</text>
+<rect x="16" y="862" width="1208" height="39" fill="#182e3f"/><text x="26" y="887" font-size="17">TA-718 Sable Hydra</text>
+<rect x="16" y="902" width="1208" height="39" fill="#1d3547"/><text x="26" y="927" font-size="17">TA-719 Copper Drift</text>
+<text x="343.0" y="127" font-size="16" text-anchor="middle">Jan</text><path d="M308.0 142 V942" stroke="#3b5567"/>
+<text x="420.5" y="127" font-size="16" text-anchor="middle">Feb</text><path d="M385.5 142 V942" stroke="#3b5567"/>
+<text x="490.4" y="127" font-size="16" text-anchor="middle">Mar</text><path d="M455.4 142 V942" stroke="#3b5567"/>
+<text x="567.9" y="127" font-size="16" text-anchor="middle">Apr</text><path d="M532.9 142 V942" stroke="#3b5567"/>
+<text x="642.8" y="127" font-size="16" text-anchor="middle">May</text><path d="M607.8 142 V942" stroke="#3b5567"/>
+<text x="720.3" y="127" font-size="16" text-anchor="middle">Jun</text><path d="M685.3 142 V942" stroke="#3b5567"/>
+<text x="795.3" y="127" font-size="16" text-anchor="middle">Jul</text><path d="M760.3 142 V942" stroke="#3b5567"/>
+<text x="872.7" y="127" font-size="16" text-anchor="middle">Aug</text><path d="M837.7 142 V942" stroke="#3b5567"/>
+<text x="950.2" y="127" font-size="16" text-anchor="middle">Sep</text><path d="M915.2 142 V942" stroke="#3b5567"/>
+<text x="1025.1" y="127" font-size="16" text-anchor="middle">Oct</text><path d="M990.1 142 V942" stroke="#3b5567"/>
+<text x="1102.6" y="127" font-size="16" text-anchor="middle">Nov</text><path d="M1067.6 142 V942" stroke="#3b5567"/>
+<text x="1177.5" y="127" font-size="16" text-anchor="middle">Dec</text><path d="M1142.5 142 V942" stroke="#3b5567"/>
+<g data-code="NC-01"><title>TA-700 Obsidian Jackal · NC-01 · Slate Almanac · 2025-01-14 to 2025-02-22</title><rect x="340.5" y="148" width="99.9" height="28" rx="5" fill="#89e3cc"/><text x="390.5" y="167" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-01</text></g>
+<g data-code="NC-21"><title>TA-700 Obsidian Jackal · NC-21 · Quiet Turnstile · 2025-08-12 to 2025-09-25</title><rect x="865.2" y="148" width="112.4" height="28" rx="5" fill="#ffcb81"/><text x="921.4" y="167" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-21</text></g>
+<g data-code="NC-02"><title>TA-701 Silver Mantis · NC-02 · Blue Receipt · 2025-03-20 to 2025-05-04</title><rect x="502.9" y="188" width="114.9" height="28" rx="5" fill="#89e3cc"/><text x="560.4" y="207" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-02</text></g>
+<g data-code="NC-22"><title>TA-701 Silver Mantis · NC-22 · Copper Fare · 2025-10-03 to 2025-11-22</title><rect x="995.1" y="188" width="127.4" height="28" rx="5" fill="#ffcb81"/><text x="1058.8" y="207" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-22</text></g>
+<g data-code="NC-03"><title>TA-702 Crimson Rook · NC-03 · Glass Petition · 2025-02-02 to 2025-03-10</title><rect x="388.0" y="228" width="92.4" height="28" rx="5" fill="#89e3cc"/><text x="434.2" y="247" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-03</text></g>
+<g data-code="NC-23"><title>TA-702 Crimson Rook · NC-23 · Amber Passage · 2025-07-15 to 2025-08-09</title><rect x="795.2" y="228" width="65.0" height="28" rx="5" fill="#ffcb81"/><text x="827.7" y="247" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-23</text></g>
+<g data-code="NC-04"><title>TA-703 Violet Hydra · NC-04 · Pale Relay · 2025-04-11 to 2025-06-07</title><rect x="557.9" y="268" width="144.9" height="28" rx="5" fill="#89e3cc"/><text x="630.3" y="287" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-04</text></g>
+<g data-code="NC-24"><title>TA-703 Violet Hydra · NC-24 · Folded Silicon · 2025-09-08 to 2025-10-22</title><rect x="932.7" y="268" width="112.4" height="28" rx="5" fill="#ffcb81"/><text x="988.9" y="287" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-24</text></g>
+<g data-code="NC-05"><title>TA-704 Amber Drift · NC-05 · Delta Chorus · 2025-01-10 to 2025-02-28</title><rect x="330.5" y="308" width="124.9" height="28" rx="5" fill="#89e3cc"/><text x="393.0" y="327" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-05</text></g>
+<g data-code="NC-25"><title>TA-704 Amber Drift · NC-25 · Paper Kite · 2025-07-25 to 2025-09-05</title><rect x="820.2" y="308" width="107.4" height="28" rx="5" fill="#ffcb81"/><text x="873.9" y="327" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-25</text></g>
+<g data-code="NC-06"><title>TA-705 Cobalt Jackal · NC-06 · Winter Ledger · 2025-02-24 to 2025-04-14</title><rect x="442.9" y="348" width="124.9" height="28" rx="5" fill="#89e3cc"/><text x="505.4" y="367" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-06</text></g>
+<g data-code="NC-26"><title>TA-705 Cobalt Jackal · NC-26 · Far Meridian · 2025-10-14 to 2025-12-02</title><rect x="1022.6" y="348" width="124.9" height="28" rx="5" fill="#ffcb81"/><text x="1085.1" y="367" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-26</text></g>
+<g data-code="NC-07"><title>TA-706 Onyx Mantis · NC-07 · Bronze Balance · 2025-03-03 to 2025-04-28</title><rect x="460.4" y="388" width="142.4" height="28" rx="5" fill="#89e3cc"/><text x="531.6" y="407" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-07</text></g>
+<g data-code="NC-27"><title>TA-706 Onyx Mantis · NC-27 · Linen Mark · 2025-08-04 to 2025-09-26</title><rect x="845.2" y="388" width="134.9" height="28" rx="5" fill="#ffcb81"/><text x="912.7" y="407" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-27</text></g>
+<g data-code="NC-08"><title>TA-707 Ivory Rook · NC-08 · Harbor Lantern · 2025-05-08 to 2025-06-22</title><rect x="625.3" y="428" width="114.9" height="28" rx="5" fill="#89e3cc"/><text x="682.8" y="447" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-08</text></g>
+<g data-code="NC-28"><title>TA-707 Ivory Rook · NC-28 · Salt Print · 2025-11-06 to 2025-12-18</title><rect x="1080.1" y="428" width="107.4" height="28" rx="5" fill="#ffcb81"/><text x="1133.8" y="447" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-28</text></g>
+<g data-code="NC-09"><title>TA-708 Sable Hydra · NC-09 · Frost Ledger · 2025-02-10 to 2025-03-26</title><rect x="407.9" y="468" width="112.4" height="28" rx="5" fill="#89e3cc"/><text x="464.2" y="487" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-09</text></g>
+<g data-code="NC-29"><title>TA-708 Sable Hydra · NC-29 · White Parcel · 2025-08-09 to 2025-09-19</title><rect x="857.7" y="468" width="104.9" height="28" rx="5" fill="#ffcb81"/><text x="910.2" y="487" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-29</text></g>
+<g data-code="NC-10"><title>TA-709 Copper Drift · NC-10 · Orchard Echo · 2025-01-07 to 2025-02-17</title><rect x="323.0" y="508" width="104.9" height="28" rx="5" fill="#89e3cc"/><text x="375.5" y="527" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-10</text></g>
+<g data-code="NC-30"><title>TA-709 Copper Drift · NC-30 · Green Poster · 2025-09-13 to 2025-11-04</title><rect x="945.2" y="508" width="132.4" height="28" rx="5" fill="#ffcb81"/><text x="1011.4" y="527" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-30</text></g>
+<g data-code="NC-11"><title>TA-710 Obsidian Jackal · NC-11 · North Window · 2025-02-06 to 2025-03-18</title><rect x="398.0" y="548" width="102.4" height="28" rx="5" fill="#89e3cc"/><text x="449.2" y="567" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-11</text></g>
+<g data-code="NC-31"><title>TA-710 Obsidian Jackal · NC-31 · Still Orbit · 2025-10-05 to 2025-11-18</title><rect x="1000.1" y="548" width="112.4" height="28" rx="5" fill="#ffcb81"/><text x="1056.3" y="567" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-31</text></g>
+<g data-code="NC-12"><title>TA-711 Silver Mantis · NC-12 · Basin Ledger · 2025-04-14 to 2025-05-31</title><rect x="565.4" y="588" width="119.9" height="28" rx="5" fill="#89e3cc"/><text x="625.3" y="607" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-12</text></g>
+<g data-code="NC-32"><title>TA-711 Silver Mantis · NC-32 · Apron Stamp · 2025-07-12 to 2025-08-28</title><rect x="787.7" y="588" width="119.9" height="28" rx="5" fill="#ffcb81"/><text x="847.7" y="607" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-32</text></g>
+<g data-code="NC-13"><title>TA-712 Crimson Rook · NC-13 · Island Banner · 2025-02-14 to 2025-04-06</title><rect x="417.9" y="628" width="129.9" height="28" rx="5" fill="#89e3cc"/><text x="482.9" y="647" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-13</text></g>
+<g data-code="NC-33"><title>TA-712 Crimson Rook · NC-33 · Rain Signal · 2025-09-21 to 2025-11-11</title><rect x="965.1" y="628" width="129.9" height="28" rx="5" fill="#ffcb81"/><text x="1030.1" y="647" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-33</text></g>
+<g data-code="NC-14"><title>TA-713 Violet Hydra · NC-14 · Cloud Loom · 2025-01-19 to 2025-03-01</title><rect x="353.0" y="668" width="104.9" height="28" rx="5" fill="#89e3cc"/><text x="405.4" y="687" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-14</text></g>
+<g data-code="NC-34"><title>TA-713 Violet Hydra · NC-34 · Mesa Folio · 2025-07-04 to 2025-08-12</title><rect x="767.7" y="668" width="99.9" height="28" rx="5" fill="#ffcb81"/><text x="817.7" y="687" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-34</text></g>
+<g data-code="NC-15"><title>TA-714 Amber Drift · NC-15 · April Dispatch · 2025-03-12 to 2025-04-20</title><rect x="482.9" y="708" width="99.9" height="28" rx="5" fill="#89e3cc"/><text x="532.9" y="727" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-15</text></g>
+<g data-code="NC-35"><title>TA-714 Amber Drift · NC-35 · Silver Rain · 2025-10-19 to 2025-12-08</title><rect x="1035.1" y="708" width="127.4" height="28" rx="5" fill="#ffcb81"/><text x="1098.8" y="727" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-35</text></g>
+<g data-code="NC-16"><title>TA-715 Cobalt Jackal · NC-16 · Grass Calendar · 2025-03-21 to 2025-05-26</title><rect x="505.4" y="748" width="167.4" height="28" rx="5" fill="#89e3cc"/><text x="589.1" y="767" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-16</text></g>
+<g data-code="NC-36"><title>TA-715 Cobalt Jackal · NC-36 · Twin Manifest · 2025-08-02 to 2025-09-15</title><rect x="840.2" y="748" width="112.4" height="28" rx="5" fill="#ffcb81"/><text x="896.4" y="767" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-36</text></g>
+<g data-code="NC-17"><title>TA-716 Onyx Mantis · NC-17 · Violet Tally · 2025-01-04 to 2025-02-12</title><rect x="315.5" y="788" width="99.9" height="28" rx="5" fill="#89e3cc"/><text x="365.5" y="807" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-17</text></g>
+<g data-code="NC-37"><title>TA-716 Onyx Mantis · NC-37 · Blue Meter · 2025-07-10 to 2025-08-29</title><rect x="782.7" y="788" width="127.4" height="28" rx="5" fill="#ffcb81"/><text x="846.5" y="807" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-37</text></g>
+<g data-code="NC-18"><title>TA-717 Ivory Rook · NC-18 · Tidal Ribbon · 2025-04-26 to 2025-06-16</title><rect x="595.3" y="828" width="129.9" height="28" rx="5" fill="#89e3cc"/><text x="660.3" y="847" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-18</text></g>
+<g data-code="NC-38"><title>TA-717 Ivory Rook · NC-38 · Round Compass · 2025-09-24 to 2025-11-16</title><rect x="972.6" y="828" width="134.9" height="28" rx="5" fill="#ffcb81"/><text x="1040.1" y="847" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-38</text></g>
+<g data-code="NC-19"><title>TA-718 Sable Hydra · NC-19 · Snow Glass · 2025-02-20 to 2025-04-12</title><rect x="432.9" y="868" width="129.9" height="28" rx="5" fill="#89e3cc"/><text x="497.9" y="887" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-19</text></g>
+<g data-code="NC-39"><title>TA-718 Sable Hydra · NC-39 · Polar Margin · 2025-10-22 to 2025-12-05</title><rect x="1042.6" y="868" width="112.4" height="28" rx="5" fill="#ffcb81"/><text x="1098.8" y="887" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-39</text></g>
+<g data-code="NC-20"><title>TA-719 Copper Drift · NC-20 · Equator Edition · 2025-05-01 to 2025-06-13</title><rect x="607.8" y="908" width="109.9" height="28" rx="5" fill="#89e3cc"/><text x="662.8" y="927" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-20</text></g>
+<g data-code="NC-40"><title>TA-719 Copper Drift · NC-40 · Citrus Press · 2025-07-21 to 2025-09-06</title><rect x="810.2" y="908" width="119.9" height="28" rx="5" fill="#ffcb81"/><text x="870.2" y="927" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">NC-40</text></g>
+<text x="26" y="979" font-size="16">Bars cover the first and last reported dates. Overlapping dates alone do not establish a connection.</text>
+</svg>

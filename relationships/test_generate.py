@@ -1,6 +1,6 @@
 """Run from the repository root with python3 -B -m unittest relationships.test_generate."""
 
-from collections import Counter
+from collections import Counter, defaultdict
 import json
 import tempfile
 import unittest
@@ -238,6 +238,54 @@ class RelationshipTests(unittest.TestCase):
         profile["meta"]["technique-id"] = ["T1039"]
         with self.assertRaisesRegex(ValueError, "ID and UUID mismatch"):
             generate.check_profiles([profile], actors, patterns)
+
+    def test_campaign_coverage_and_timeline(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        links = defaultdict(lambda: defaultdict(set))
+        for src, role, dst in data["edges"]:
+            links[src][role].add(dst)
+        roster = defaultdict(list)
+        codes = set()
+        for uid, node in data["nodes"].items():
+            if node["group"] != generate.CAMPAIGNS:
+                continue
+            codes.add(node["code"])
+            actor, = links[uid]["attributed-to"]
+            roster[actor].append(uid)
+            self.assertEqual(len(links[uid]["targets"]), 2)
+            self.assertEqual(len(links[uid]["uses"]), 4)
+        self.assertEqual(len(roster), 20)
+        for actor, pair in roster.items():
+            first, second = sorted(pair, key=lambda uid: data["nodes"][uid]["start"])
+            self.assertLess(data["nodes"][first]["end"], data["nodes"][second]["start"])
+            for role in ("targets", "uses"):
+                self.assertEqual(links[first][role] | links[second][role], links[actor][role])
+            self.assertEqual(len(links[first]["uses"] & links[second]["uses"]), 1)
+        files = generate.render(data)
+        timeline = ElementTree.fromstring(files["campaigns.svg"])
+        bars = [el.get("data-code") for el in timeline.findall(".//*[@data-code]")]
+        self.assertCountEqual(bars, codes)
+        self.assertIn(files["campaigns.svg"], files["campaigns.html"])
+
+    def test_campaign_validation(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        path = generate.ROOT / "extensions/campaigns/clusters/exercise-world-campaigns.json"
+        campaigns = generate.read(path)["values"]
+        campaign = campaigns[0]
+        for role, message in [("attributed-to", "one actor profile"), ("targets", "out-of-profile targets"),
+                              ("uses", "out-of-profile uses")]:
+            with self.subTest(role=role):
+                edges = [(src, relation, dst if src != campaign["uuid"] or relation != role else uid(99))
+                         for src, relation, dst in data["edges"]]
+                with self.assertRaisesRegex(ValueError, message):
+                    generate.check_campaigns(campaigns, data["nodes"], edges)
+        for field, value, message in [("first-seen", "2026-01-01", "reversed date"),
+                                      ("technique-id", "T0000", "technique ID and UUID mismatch"),
+                                      ("actor-id", "TA-710", "actor ID and UUID mismatch")]:
+            with self.subTest(field=field):
+                changed = dict(campaign, meta={**campaign["meta"], field: [value]})
+                with self.assertRaisesRegex(ValueError, message):
+                    generate.check_campaigns([changed], data["nodes"], data["edges"])
 
     def test_all_published_outputs(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
