@@ -261,9 +261,13 @@ In NACRE-03, investigate an invoice lure, distinguish object references from cor
 
 ## Extension relationships
 
-The graph shows 304 direct references across 24 extensions. The [relationship guide](relationships/README.md) shows how to read the graph and lists the incoming and outgoing references for each extension.
+[Explore all 24 extensions](relationships/explorer.html) · [View the full graph](relationships/overview.svg) · [Read the relationship guide](relationships/README.md)
 
-[Open the interactive explorer](relationships/explorer.html) or [view the overview graph](relationships/overview.svg). Select a line in the explorer to see the cluster names, relationship types and UUIDs behind it. The filters also cover links within each extension, links to the base world and Veyra.
+The graph counts **304 direct references** between extensions. Select a line to inspect its records, or choose one extension to see its incoming, outgoing, internal and base-world links.
+
+[Explore microelectronics](relationships/explorer.html?extension=microelectronics) to see how 20 manufacturing sites connect to utilities, transport and customers. The 52 outgoing links include 16 transport references. Ten point to terminals and six point to freight routes.
+
+[![Microelectronics has 52 outgoing links, one incoming link, 203 internal links and 31 references to the base world](relationships/microelectronics.svg)](relationships/microelectronics.svg)
 
 ## World extensions
 

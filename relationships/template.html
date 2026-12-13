@@ -9,11 +9,18 @@ body{margin:0;background:#e8eef3;color:#162f46;font:15px/1.45 system-ui,sans-ser
 main{display:grid;grid-template-columns: minmax(0, 1.65fr) minmax(390px,1fr);max-width:1700px;margin:auto;gap:16px;padding:16px}
 figure,section{margin:0;border:1px solid #d5dfe6;border-radius:12px;background:white;overflow:hidden}
 figure{background:#f8fafc;align-self:start}
+nav{display:flex;align-items:center;gap:12px;padding:13px 20px;background:white;border-bottom:1px solid #d5dfe6}
+nav select{width:auto;min-width:0;flex:1;margin:0;font-weight:600}
+nav button{display:none}
+#graph{overflow:auto}
+g[data-scope]:hover rect:first-of-type,g[data-scope]:focus rect:first-of-type{fill:#dbf3ee}
+g[data-scope]:focus-visible{outline:2px solid #10685f}
 svg{display:block;width:100%;height:auto}
 g[data-source]{cursor:pointer}
 g.muted{opacity:.17}
+g.muted[data-scope]{opacity:.48}
 g.muted:hover,g.muted:focus{opacity:1}
-g[data-source]:hover path,g[data-source]:focus path{opacity:1;stroke-width:7}
+g[data-source]:not([data-scope]):hover path,g[data-source]:not([data-scope]):focus path{opacity:1;stroke-width:7}
 section{display:flex;flex-direction:column;max-height:calc(100vh - 32px);position:sticky;top:16px}
 header{padding:20px}
 h1{font-size:21px;margin:0}
@@ -31,16 +38,24 @@ li:nth-child(odd){background:#f8fafc}
 small,code{display:block;color:#476378}
 code{font-size:12px;user-select:all}
 strong{display:inline-block;color:#10685f;background:#e1f4ef;border-radius:4px;padding:2px 6px;margin:6px 0;font-size:13px}
-@media(max-width:980px){main{grid-template-columns:100%;padding:8px}section{max-height:85vh;position:static}figure{overflow:auto}svg{min-width:715px}}
+@media(max-width:980px){main{grid-template-columns:100%;padding:8px}section{max-height:85vh;position:static}nav{padding:10px;gap:8px}nav button{display:inline}svg{min-width:715px}}
 @media(max-width:520px){header{padding:14px}select{font-size:13px;padding:7px 3px}}
 @media(max-height:600px){section{position:static;max-height:none}ol{max-height:70vh}}
 </style>
 <main>
-<figure><!-- GRAPH --></figure>
+<figure>
+<nav aria-label="Graph view">
+<label for="focus">Extension</label>
+<select id="focus"><option value="">All extensions</option></select>
+<button id="jump">Records</button>
+</nav>
+<div id="graph"><!-- GRAPH --></div>
+</figure>
+<!-- VIEWS -->
 <section>
 <header>
 <h1>Trace relationships</h1>
-<p>Select a count or line on the graph to see its records. Use the filters to include internal, base-world and Veyra links.</p>
+<p id="hint">Select a count or line to see the records. Choose an extension to explore its suppliers, customers and other links.</p>
 <form>
 <label>Scope<select id="scope">
 <option value="cross">Cross-extension</option>
@@ -64,8 +79,19 @@ strong{display:inline-block;color:#10685f;background:#e1f4ef;border-radius:4px;p
 const {nodes, edges, groups} = JSON.parse(document.querySelector('#records').textContent);
 const field = id => document.getElementById(id);
 const list = document.querySelector('ol');
-const lines = document.querySelectorAll('g[data-source]');
-const nameOf = key => key === 'exercise-world' ? 'Base world' : key.slice('exercise-world-'.length);
+const focusSelect = field('focus');
+const graph = field('graph');
+const overview = graph.querySelector('svg');
+const overviewHint = field('hint').textContent;
+const views = new Map(Array.from(document.querySelectorAll('template[data-group]'),
+  view => [view.dataset.group, view.content.firstElementChild]));
+function nameOf(key) {
+  if (key === 'exercise-world') return 'Base world';
+  const slug = key.slice('exercise-world-'.length);
+  if (slug === 'datacenters') return 'Data centers';
+  return slug[0].toUpperCase()+slug.slice(1).replaceAll('-', ' ');
+}
+for (const key of views.keys()) focusSelect.add(new Option(nameOf(key), key));
 const links = edges.map(([from, role, to]) => {
   const source = nodes[from].group, target = nodes[to].group;
   let scope = 'cross';
@@ -81,8 +107,9 @@ function options(key, rows) {
   for (const id of [...new Set(rows.map(row => row[key]))].sort())
     select.add(new Option(key === 'role' ? id : nameOf(id), id));
 }
+let activeLinks = links;
 function scopeChanged() {
-  const rows = links.filter(row => !field('scope').value || row.scope === field('scope').value);
+  const rows = activeLinks.filter(row => !field('scope').value || row.scope === field('scope').value);
   for (const key of ['role','source','target']) options(key, rows);
 }
 function append(item, tag, text) {
@@ -97,11 +124,14 @@ function endpoint(item, id) {
 }
 function show() {
   const query = field('query').value.trim().toLowerCase();
-  const matches = links.filter(row => ['scope','role','source','target'].every(
+  const matches = activeLinks.filter(row => ['scope','role','source','target'].every(
     k => !field(k).value || field(k).value === row[k]) && row.search.includes(query));
-  const visible = new Set(matches.filter(r => r.scope === 'cross').map(r => r.source+' '+r.target));
-  for (const line of lines)
-    line.classList.toggle('muted', !visible.has(line.dataset.source+' '+line.dataset.target));
+  for (const line of graph.querySelectorAll('g[data-source]')) {
+    const {scope = 'cross', source, target} = line.dataset;
+    const visible = matches.some(row => row.scope === scope && (!source || row.source === source)
+      && (!target || row.target === target));
+    line.classList.toggle('muted', !visible);
+  }
   field('count').textContent = matches.length + (matches.length === 1 ? ' relationship' : ' relationships');
   list.replaceChildren();
   list.scrollTop = 0;
@@ -114,30 +144,71 @@ function show() {
   }
   if (!matches.length) append(list, 'li', 'No matching records. Clear a filter or change the scope.');
 }
-function reset() {
+function reset(scope = focusSelect.value ? '' : 'cross') {
   document.querySelector('form').reset();
+  field('scope').value = scope;
   scopeChanged();
 }
-for (const line of lines) {
-  line.setAttribute('tabindex','0');
-  line.setAttribute('role','button');
-  line.setAttribute('aria-label',line.querySelector('title').textContent);
-  line.onclick = () => {
-    reset();
-    field('source').value = line.dataset.source;
-    field('target').value = line.dataset.target;
-    show();
-    if (matchMedia('(max-width:980px)').matches) document.querySelector('section').scrollIntoView();
-  };
-  line.onkeydown = e => {
-    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); line.onclick(); }
-  };
+function jumpToRecords() {
+  document.querySelector('section').scrollIntoView();
+  field('scope').focus({preventScroll:true});
 }
+// Keep the totals and bars together on narrow screens. The record list shows the roles.
+const narrow = matchMedia('(max-width:620px)');
+function sizeChart() {
+  const chart = views.get(focusSelect.value);
+  if (!chart) return;
+  const compact = narrow.matches;
+  const width = compact ? 566 : 1040;
+  const height = Number(chart.getAttribute('height')) + (compact ? 110 : 0);
+  chart.setAttribute('viewBox', '0 0 '+width+' '+height);
+  chart.style.minWidth = '0';
+  chart.style.aspectRatio = width+' / '+height;
+  chart.querySelector('.secondary').style.transform = compact ? 'translate(-496px,110px)' : '';
+  chart.querySelector('.breakdown').style.transform = compact ? 'translateY(110px)' : '';
+}
+narrow.addEventListener('change', sizeChart);
+function changeView() {
+  const key = focusSelect.value;
+  activeLinks = key ? links.filter(row => row.source === key || row.target === key) : links;
+  graph.replaceChildren(views.get(key) || overview);
+  sizeChart();
+  graph.scrollLeft = 0;
+  field('hint').textContent = key ?
+    'Select a total or a bar to see its records. Chart counts stay fixed as you filter. Reset shows all links for this extension.' :
+    overviewHint;
+  for (const line of graph.querySelectorAll('g[data-source]')) {
+    line.setAttribute('tabindex','0');
+    line.setAttribute('role','button');
+    line.setAttribute('aria-label',line.querySelector('title').textContent);
+    line.onclick = () => {
+      reset(line.dataset.scope || 'cross');
+      field('source').value = line.dataset.source;
+      field('target').value = line.dataset.target;
+      show();
+      if (matchMedia('(max-width:980px)').matches) jumpToRecords();
+    };
+    line.onkeydown = e => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); line.onclick(); }
+    };
+  }
+  reset();
+  show();
+}
+focusSelect.onchange = () => {
+  const url = new URL(location.href);
+  if (focusSelect.value) url.searchParams.set('extension', focusSelect.value.slice('exercise-world-'.length));
+  else url.searchParams.delete('extension');
+  if (location.protocol !== 'file:') history.replaceState(null, '', url);
+  changeView();
+};
+field('jump').onclick = jumpToRecords;
 field('scope').oninput = scopeChanged;
 document.querySelector('form').oninput = show;
 document.querySelector('form').onsubmit = e => e.preventDefault();
 field('reset').onclick = () => {reset();show();};
-reset();
-show();
+const requested = 'exercise-world-' + new URLSearchParams(location.search).get('extension');
+if (views.has(requested)) focusSelect.value = requested;
+changeView();
 </script>
 </html>

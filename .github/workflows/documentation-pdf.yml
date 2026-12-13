@@ -15,6 +15,8 @@ concurrency:
 
 jobs:
   pdf:
+    outputs:
+      overview_sha256: ${{ steps.overview.outputs.sha256 }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -32,7 +34,9 @@ jobs:
         run: python3 geography/validate.py
 
       - name: Check relationship graph and explorer
-        run: python3 relationships/generate.py --check
+        run: |
+          python3 relationships/generate.py --check
+          python3 -B -m unittest relationships.test_generate
 
       - name: Build PDF and GitHub Pages site
         run: python3 scripts/build_pdf.py --site --revision "$GITHUB_SHA"
@@ -58,11 +62,17 @@ jobs:
           grep -Fq 'id="relationship-review"' _site/relationships/index.html
           grep -Fq 'href="explorer.html"' _site/relationships/index.html
           cmp relationships/overview.svg _site/relationships/overview.svg
+          cmp relationships/microelectronics.svg _site/relationships/microelectronics.svg
+          grep -Fq 'explorer.html?extension=microelectronics' _site/relationships/index.html
           cmp relationships/explorer.html _site/relationships/explorer.html
           grep -Fq 'href="atlas.html"' _site/geography/index.html
           cmp images/planet_nacre_rotation.mp4 _site/images/planet_nacre_rotation.mp4
           cmp geography/atlas.html _site/geography/atlas.html
           cmp geography/nacre.geojson _site/geography/nacre.geojson
+
+      - name: Record the relationship graph checksum
+        id: overview
+        run: echo "sha256=$(sha256sum _site/relationships/overview.svg | cut -d ' ' -f1)" >> "$GITHUB_OUTPUT"
 
       - name: Upload GitHub Pages site
         uses: actions/upload-pages-artifact@v5
@@ -100,3 +110,22 @@ jobs:
           test "${content_type%%;*}" = application/pdf
           test "$(head -c 5 "$RUNNER_TEMP/documentation.pdf")" = %PDF-
           printf 'Verified %s\n' "$pdf"
+
+      - name: Verify the published relationship graph
+        env:
+          PAGES_URL: ${{ steps.deployment.outputs.page_url }}
+          EXPECTED_SHA256: ${{ needs.pdf.outputs.overview_sha256 }}
+        run: |
+          graph="${PAGES_URL%/}/relationships/overview.svg"
+          file="$RUNNER_TEMP/overview.svg"
+          for attempt in 1 2 3 4 5; do
+            if curl --fail --silent --show-error --location --max-time 40 \
+                "$graph?revision=$GITHUB_SHA&attempt=$attempt" --output "$file" &&
+                printf '%s  %s\n' "$EXPECTED_SHA256" "$file" | sha256sum --check --status; then
+              echo "Verified $graph"
+              exit 0
+            fi
+            if [ "$attempt" -lt 5 ]; then sleep 10; fi
+          done
+          echo "::error::Published graph at $graph does not match the Pages build for $GITHUB_SHA"
+          exit 1
