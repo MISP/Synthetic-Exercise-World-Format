@@ -12,6 +12,8 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 BASE = "exercise-world"
 PREFIX = BASE + "-"
+ACTORS = PREFIX + "threat-actors"
+ATTACK = "mitre-attack-pattern"
 
 # These roles have a specific inverse in the local model. Generic roles such
 # as "supplies" and "part-of" have different meanings in different collections.
@@ -78,7 +80,35 @@ def collections(root):
             yield kind, folder == root, galaxy, cluster
 
 
-def audit(root, base_path):
+def check_profiles(profiles, actors, patterns):
+    """Match the two upstream identities independently of local profile UUIDs."""
+    seen = set()
+    for profile in profiles:
+        links = profile["related"]
+        base = [r["dest-uuid"] for r in links if r["type"] == "models-role-of"]
+        if len(base) != 1 or base[0] not in actors or base[0] in seen:
+            raise ValueError(f"{profile['value']}: expected one distinct base actor")
+        seen.add(base[0])
+        actor = actors[base[0]]
+        meta = profile["meta"]
+        if meta.get("mapping-status") != ["synthetic"]:
+            raise ValueError(f"{profile['value']}: missing synthetic assignment label")
+        if (meta["actor-id"] != [actor["value"].split()[0]]
+                or profile["value"] != actor["value"] + " · exercise profile"):
+            raise ValueError(f"{profile['value']}: wrong base actor")
+        for field in ("origin", "primary-motivation", "sophistication"):
+            if "meta" in actor and meta[field] != actor["meta"][field]:
+                raise ValueError(f"{profile['value']}: inconsistent {field}")
+        uses = [r["dest-uuid"] for r in links if r["type"] == "uses"]
+        if not uses or any(uid not in patterns for uid in uses):
+            raise ValueError(f"{profile['value']}: expected ATT&CK technique UUIDs")
+        if sorted(patterns[u]["external_id"] for u in uses) != sorted(meta["technique-id"]):
+            raise ValueError(f"{profile['value']}: technique ID and UUID mismatch")
+    if seen != set(actors):
+        raise ValueError("Missing threat actor profiles")
+
+
+def audit(root, base_path, attack_path=HERE / "attack.json"):
     records, groups, owners = {}, {}, {}
     edges = set()
 
@@ -94,9 +124,15 @@ def audit(root, base_path):
         raise ValueError(f"{base_path}: expected {BASE}")
     if "uuid" in base:
         register(base, str(base_path))
+    actors = {}
     for obj in base["values"]:
         uid = register(obj, str(base_path))
         records[uid] = {"group": BASE, "value": required(obj, "value", uid)}
+
+        # Cached base records contain names and UUIDs only.
+        entity = obj.get("meta", {}).get("entity-type")
+        if entity == ["threat-actor"] or (entity is None and obj["value"].startswith("TA-")):
+            actors[uid] = obj
 
     for group, top, galaxy, cluster in collections(root):
         if group in groups:
@@ -107,6 +143,16 @@ def audit(root, base_path):
         if not isinstance(values, list) or not values:
             raise ValueError(f"{group}: expected a nonempty values array")
         groups[group] = {"scope": "root" if top else "extension", "records": len(values)}
+        if group == ACTORS:
+            catalog = read(attack_path)
+            if catalog["type"] != ATTACK:
+                raise ValueError(f"{attack_path}: expected {ATTACK}")
+            patterns = {}
+            for entry in catalog["values"]:
+                uid = register(entry, str(attack_path))
+                patterns[uid] = {"group": ATTACK, "value": required(entry, "value", uid),
+                                 "external_id": required(entry["meta"], "external_id", uid)}
+            records.update(patterns)
         for index, obj in enumerate(values):
             where = f"{group} values[{index}]"
             uid = register(obj, where)
@@ -126,6 +172,8 @@ def audit(root, base_path):
                 if edge in edges:
                     raise ValueError(f"{ref}: duplicate relationship {role} {dest}")
                 edges.add(edge)
+        if group == ACTORS:
+            check_profiles(values, actors, patterns)
 
     if not any(group["scope"] == "extension" for group in groups.values()):
         raise ValueError("No extension collections found")
@@ -149,9 +197,9 @@ def audit(root, base_path):
     if errors:
         raise ValueError("\n".join(errors))
 
-    # Keep every local record, but only the referenced portion of the upstream world.
+    # Keep every local record, but only referenced upstream records.
     targets = {dst for _, _, dst in edges}
-    nodes = {k: v for k, v in records.items() if v["group"] != BASE or k in targets}
+    nodes = {k: v for k, v in records.items() if v["group"] not in (BASE, ATTACK) or k in targets}
     return {"groups": groups, "nodes": nodes, "edges": sorted(edges)}, notes
 
 
@@ -277,6 +325,9 @@ def focus_chart(data, group, pairs):
         ("Internal", sources[group], ink, "within", group, group),
         ("To base world", sources[BASE], ink, "base", group, BASE),
     ]
+    if sources[ATTACK] and not sources[group]:
+        # These profiles link directly to the external catalogue.
+        metrics[2] = ("ATT&CK", sources[ATTACK], ink, "attack", group, ATTACK)
     for j, (name, count, color, scope, source, target) in enumerate(metrics):
         x = 32 + j * 248
         if j == 2:
@@ -335,6 +386,49 @@ def focus_chart(data, group, pairs):
     ])
 
 
+def actor_views(data, techniques):
+    """Build the static pair matrix and the offline comparison from the same uses edges."""
+    nodes = data["nodes"]
+    actors = {src: nodes[dst]["value"] for src, role, dst in data["edges"]
+              if nodes[src]["group"] == ACTORS and role == "models-role-of"}
+    profiles = defaultdict(set)
+    for src, role, dst in data["edges"]:
+        if src in actors and role == "uses":
+            profiles[actors[src]].add(nodes[dst]["external_id"])
+    names = sorted(profiles)
+    rows = [{"id": t["meta"]["external_id"], "name": t["value"].rsplit(" - ", 1)[0],
+             "uuid": t["uuid"], "actors": [a for a in names if t["meta"]["external_id"] in profiles[a]]}
+            for t in techniques]
+    payload = json.dumps(rows, ensure_ascii=False).replace("<", r"\u003c")
+    html = (HERE / "compare-template.html").read_text(encoding="utf-8").replace("<!-- DATA -->", payload)
+
+    width, height = 346 + 41 * len(names), 210 + 37 * len(names)
+    svg = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" '
+        'font-family="DejaVu Sans, sans-serif" fill="#eef6fa">',
+        '<title>Nacre · Shared ATT&amp;CK techniques</title>',
+        '<desc>Each cell counts exact technique IDs common to the row and column actors.</desc>',
+        '<rect width="100%" height="100%" fill="#101d28"/>',
+        '<text x="30" y="52" font-weight="700" font-size="32">Nacre · Shared ATT&amp;CK techniques</text>',
+        '<text x="31" y="86" font-size="17">Choose a row and a TA number. Darker green means more shared IDs.</text>',
+    ]
+    colors = ["#203241", "#d0ede8", "#92d9cb", "#47bfa8", "#168673", "#096354", "#064b44"]
+    for i, a in enumerate(names):
+        y = 145 + i * 37
+        svg.append(f'<text x="30" y="{y+22}" font-size="17">{escape(a)}</text>')
+        svg.append(f'<text x="{322+41*i}" y="128" font-size="15" text-anchor="middle">{escape(a.split()[0].removeprefix("TA-"))}</text>')
+        for j, b in enumerate(names):
+            n = len(profiles[a] & profiles[b])
+            fill = "#384e65" if i == j else colors[min(n, len(colors)-1)]
+            ink = "#122535" if 0 < n < 4 and i != j else "#f2fafb"
+            x = 303 + 41*j
+            svg.append(f'<g><title>{escape(a)} / {escape(b)} · {n}</title>'
+                       f'<rect x="{x}" y="{y}" width="38" height="34" rx="4" fill="{fill}"/>'
+                       f'<text x="{x+19}" y="{y+23}" text-anchor="middle" fill="{ink}" font-size="17">{n}</text></g>')
+    svg.append(f'<text x="30" y="{height-24}" font-size="16">Diagonal = profile size. Counts reflect fictional assignments only.</text>')
+    return {"compare.html": html, "actor-overlap.svg": "\n".join([*svg, "</svg>", ""])}
+
+
 def render(data):
     svg = overview(data)
     extensions, pairs = cross_links(data)
@@ -350,6 +444,12 @@ def render(data):
     files = {"overview.svg": svg, "explorer.html": html, "base.json": json.dumps(base, indent=2) + "\n"}
     if PREFIX + "microelectronics" in charts:
         files["microelectronics.svg"] = charts[PREFIX + "microelectronics"]
+    if ACTORS in charts:
+        techniques = [{"uuid": uid, "value": v["value"], "meta": {"external_id": v["external_id"]}}
+                      for uid, v in data["nodes"].items() if v["group"] == ATTACK]
+        techniques.sort(key=lambda t: t["meta"]["external_id"])
+        files["attack.json"] = json.dumps({"type": ATTACK, "values": techniques}, indent=2) + "\n"
+        files.update(actor_views(data, techniques))
     return files
 
 
@@ -357,12 +457,14 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--base-cluster", type=Path, default=HERE / "base.json",
                         help="Upstream exercise-world.json (defaults to the cached UUID and name subset)")
+    parser.add_argument("--attack-cluster", type=Path, default=HERE / "attack.json",
+                        help="Upstream mitre-attack-pattern.json (defaults to the cached subset)")
     parser.add_argument("--output-dir", type=Path, default=HERE)
     parser.add_argument("--check", action="store_true", help="Fail if generated files differ, without writing")
     parser.add_argument("--json", type=Path, help="Also write the full local relationship graph as JSON")
     args = parser.parse_args()
     try:
-        data, notes = audit(ROOT, args.base_cluster)
+        data, notes = audit(ROOT, args.base_cluster, args.attack_cluster)
         for note in notes:
             print("Review:", note)
         extensions, pairs = cross_links(data)
@@ -370,7 +472,7 @@ def main():
               f"{sum(sum(v.values()) for v in pairs.values())} cross-extension relationships")
         outputs = {args.output_dir / name: body for name, body in render(data).items()}
         if args.json:
-            if args.json.resolve() in {path.resolve() for path in [*outputs, args.base_cluster]}:
+            if args.json.resolve() in {path.resolve() for path in [*outputs, args.base_cluster, args.attack_cluster]}:
                 raise ValueError("Choose a separate path for --json")
             outputs[args.json] = json.dumps(data, indent=2, sort_keys=True) + "\n"
         for path, body in outputs.items():

@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="2299" viewBox="0 0 1040 2299" font-family="DejaVu Sans, sans-serif" fill="#162f46">
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="2321" viewBox="0 0 1040 2321" font-family="DejaVu Sans, sans-serif" fill="#162f46">
 <title>Direct relationships between Nacre extensions</title>
 <desc>Read from left to right. Each line counts directed relationships between two extensions.</desc>
 <rect width="100%" height="100%" fill="#f8fafc"/>
 <text x="32" y="46.84" font-size="26" font-weight="700" fill="#162f46" text-anchor="start">Nacre  /  Extension relationships</text>
-<text x="32" y="78.44" font-size="16" font-weight="400" fill="#445f74" text-anchor="start">27 extensions    ·    80 directed pairs    ·    369 references between extensions</text>
+<text x="32" y="78.44" font-size="16" font-weight="400" fill="#445f74" text-anchor="start">28 extensions    ·    81 directed pairs    ·    370 references between extensions</text>
 <text x="32" y="113.42" font-size="13" font-weight="700" fill="#51677a" text-anchor="start">SOURCE</text>
 <text x="228" y="113.42" font-size="13" font-weight="700" fill="#51677a" text-anchor="start">OUT</text>
 <text x="277" y="113.42" font-size="13" font-weight="700" fill="#51677a" text-anchor="start">PAIR</text>
@@ -21,375 +21,381 @@
 <rect x="21" y="308" width="300" height="52" rx="7" fill="#eaf0f5"/>
 <text x="32" y="339.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Licit drugs</text>
 <text x="244" y="339.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">10</text>
-<rect x="21" y="369" width="300" height="580" rx="7" fill="#eaf0f5"/>
-<text x="32" y="664.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Nuclear arsenals</text>
-<text x="244" y="664.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">35</text>
-<rect x="21" y="958" width="300" height="30" rx="7" fill="#eaf0f5"/>
-<text x="32" y="978.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Illicit drugs</text>
-<text x="244" y="978.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">16</text>
-<rect x="21" y="997" width="300" height="74" rx="7" fill="#eaf0f5"/>
-<text x="32" y="1039.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Satellite navigation</text>
-<text x="244" y="1039.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">10</text>
-<rect x="21" y="1080" width="300" height="52" rx="7" fill="#eaf0f5"/>
-<text x="32" y="1111.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Oil refining</text>
-<text x="244" y="1111.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">9</text>
-<rect x="21" y="1141" width="300" height="74" rx="7" fill="#eaf0f5"/>
-<text x="32" y="1183.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Seismic</text>
-<text x="244" y="1183.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">4</text>
-<rect x="21" y="1224" width="300" height="162" rx="7" fill="#eaf0f5"/>
-<text x="32" y="1310.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Chemical industry</text>
-<text x="244" y="1310.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">34</text>
-<rect x="21" y="1395" width="300" height="74" rx="7" fill="#eaf0f5"/>
-<text x="32" y="1437.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Coast guard</text>
-<text x="244" y="1437.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">8</text>
-<rect x="21" y="1478" width="300" height="74" rx="7" fill="#eaf0f5"/>
-<text x="32" y="1520.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Marines</text>
-<text x="244" y="1520.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">9</text>
-<rect x="21" y="1561" width="300" height="52" rx="7" fill="#eaf0f5"/>
-<text x="32" y="1592.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Army</text>
-<text x="244" y="1592.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">7</text>
-<rect x="21" y="1622" width="300" height="74" rx="7" fill="#eaf0f5"/>
-<text x="32" y="1664.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Arms manufacturers</text>
-<text x="244" y="1664.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">5</text>
-<rect x="21" y="1705" width="300" height="30" rx="7" fill="#eaf0f5"/>
-<text x="32" y="1725.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Navy</text>
-<text x="244" y="1725.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">4</text>
-<rect x="21" y="1744" width="300" height="96" rx="7" fill="#eaf0f5"/>
-<text x="32" y="1797.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Agriculture</text>
-<text x="244" y="1797.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">28</text>
-<rect x="21" y="1849" width="300" height="140" rx="7" fill="#eaf0f5"/>
-<text x="32" y="1924.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Microelectronics</text>
-<text x="244" y="1924.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">52</text>
-<rect x="21" y="1998" width="300" height="96" rx="7" fill="#eaf0f5"/>
-<text x="32" y="2051.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Civil &amp; humanitarian</text>
-<text x="244" y="2051.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">41</text>
-<rect x="21" y="2103" width="300" height="30" rx="7" fill="#eaf0f5"/>
-<text x="32" y="2123.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Water supply</text>
-<text x="244" y="2123.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">6</text>
-<rect x="21" y="2142" width="300" height="52" rx="7" fill="#eaf0f5"/>
-<text x="32" y="2173.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Data centers</text>
-<text x="244" y="2173.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">52</text>
-<rect x="21" y="2203" width="300" height="30" rx="7" fill="#eaf0f5"/>
-<text x="32" y="2222.42" font-size="13" font-weight="600" fill="#162f46" text-anchor="start">Satellite communications</text>
-<text x="244" y="2223.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">9</text>
+<rect x="21" y="369" width="300" height="602" rx="7" fill="#eaf0f5"/>
+<text x="32" y="675.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Nuclear arsenals</text>
+<text x="244" y="675.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">36</text>
+<rect x="21" y="980" width="300" height="30" rx="7" fill="#eaf0f5"/>
+<text x="32" y="1000.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Illicit drugs</text>
+<text x="244" y="1000.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">16</text>
+<rect x="21" y="1019" width="300" height="74" rx="7" fill="#eaf0f5"/>
+<text x="32" y="1061.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Satellite navigation</text>
+<text x="244" y="1061.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">10</text>
+<rect x="21" y="1102" width="300" height="162" rx="7" fill="#eaf0f5"/>
+<text x="32" y="1188.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Chemical industry</text>
+<text x="244" y="1188.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">34</text>
+<rect x="21" y="1273" width="300" height="74" rx="7" fill="#eaf0f5"/>
+<text x="32" y="1315.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Seismic</text>
+<text x="244" y="1315.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">4</text>
+<rect x="21" y="1356" width="300" height="74" rx="7" fill="#eaf0f5"/>
+<text x="32" y="1398.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Coast guard</text>
+<text x="244" y="1398.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">8</text>
+<rect x="21" y="1439" width="300" height="74" rx="7" fill="#eaf0f5"/>
+<text x="32" y="1481.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Marines</text>
+<text x="244" y="1481.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">9</text>
+<rect x="21" y="1522" width="300" height="52" rx="7" fill="#eaf0f5"/>
+<text x="32" y="1553.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Army</text>
+<text x="244" y="1553.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">7</text>
+<rect x="21" y="1583" width="300" height="30" rx="7" fill="#eaf0f5"/>
+<text x="32" y="1603.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Navy</text>
+<text x="244" y="1603.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">4</text>
+<rect x="21" y="1622" width="300" height="52" rx="7" fill="#eaf0f5"/>
+<text x="32" y="1653.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Oil refining</text>
+<text x="244" y="1653.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">9</text>
+<rect x="21" y="1683" width="300" height="96" rx="7" fill="#eaf0f5"/>
+<text x="32" y="1736.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Agriculture</text>
+<text x="244" y="1736.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">28</text>
+<rect x="21" y="1788" width="300" height="140" rx="7" fill="#eaf0f5"/>
+<text x="32" y="1863.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Microelectronics</text>
+<text x="244" y="1863.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">52</text>
+<rect x="21" y="1937" width="300" height="74" rx="7" fill="#eaf0f5"/>
+<text x="32" y="1979.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Arms manufacturers</text>
+<text x="244" y="1979.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">5</text>
+<rect x="21" y="2020" width="300" height="96" rx="7" fill="#eaf0f5"/>
+<text x="32" y="2073.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Civil &amp; humanitarian</text>
+<text x="244" y="2073.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">41</text>
+<rect x="21" y="2125" width="300" height="30" rx="7" fill="#eaf0f5"/>
+<text x="32" y="2145.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Water supply</text>
+<text x="244" y="2145.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">6</text>
+<rect x="21" y="2164" width="300" height="52" rx="7" fill="#eaf0f5"/>
+<text x="32" y="2195.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Data centers</text>
+<text x="244" y="2195.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">52</text>
+<rect x="21" y="2225" width="300" height="30" rx="7" fill="#eaf0f5"/>
+<text x="32" y="2244.42" font-size="13" font-weight="600" fill="#162f46" text-anchor="start">Satellite communications</text>
+<text x="244" y="2245.44" font-size="16" font-weight="700" fill="#162f46" text-anchor="middle">9</text>
 <g data-source="exercise-world-air-force" data-target="exercise-world-army"><title>Air force → Army · part-of × 1</title>
 <text x="301" y="145.44" font-size="16" font-weight="700" fill="#11796e" text-anchor="middle">1</text>
-<path d="M325 140 C480 140 530 169.385 690 169.385" fill="none" stroke="#11796e" stroke-width="2.30" opacity=".82"/></g>
+<path d="M325 140 C480 140 530 168.296 690 168.296" fill="none" stroke="#11796e" stroke-width="2.30" opacity=".82"/></g>
 <g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-army"><title>Nuclear arsenals → Army · has-index-entry × 1</title>
 <text x="301" y="389.44" font-size="16" font-weight="700" fill="#11796e" text-anchor="middle">1</text>
-<path d="M325 384 C480 384 530 169.385 690 169.385" fill="none" stroke="#11796e" stroke-width="2.30" opacity=".82"/></g>
-<path d="M690 163.385 l13 6 -13 6 Z" fill="#11796e"/>
-<text x="728" y="174.485" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Army</text>
-<text x="995" y="175.505" font-size="18" font-weight="700" fill="#11796e" text-anchor="end">2</text>
+<path d="M325 384 C480 384 530 168.296 690 168.296" fill="none" stroke="#11796e" stroke-width="2.30" opacity=".82"/></g>
+<path d="M690 162.296 l13 6 -13 6 Z" fill="#11796e"/>
+<text x="728" y="173.396" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Army</text>
+<text x="995" y="174.416" font-size="18" font-weight="700" fill="#11796e" text-anchor="end">2</text>
 <g data-source="exercise-world-air-force" data-target="exercise-world-military-aviation"><title>Air force → Military aviation · has-liaison-at × 4</title>
 <text x="301" y="167.44" font-size="16" font-weight="700" fill="#425dad" text-anchor="middle">4</text>
-<path d="M325 162 C480 162 530 250.154 690 250.154" fill="none" stroke="#425dad" stroke-width="3.30" opacity=".82"/></g>
+<path d="M325 162 C480 162 530 246.889 690 246.889" fill="none" stroke="#425dad" stroke-width="3.30" opacity=".82"/></g>
 <g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-military-aviation"><title>Nuclear arsenals → Military aviation · has-index-entry × 1</title>
 <text x="301" y="411.44" font-size="16" font-weight="700" fill="#425dad" text-anchor="middle">1</text>
-<path d="M325 406 C480 406 530 250.154 690 250.154" fill="none" stroke="#425dad" stroke-width="2.30" opacity=".82"/></g>
-<path d="M690 244.154 l13 6 -13 6 Z" fill="#425dad"/>
-<text x="728" y="255.254" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Military aviation</text>
-<text x="995" y="256.274" font-size="18" font-weight="700" fill="#425dad" text-anchor="end">5</text>
+<path d="M325 406 C480 406 530 246.889 690 246.889" fill="none" stroke="#425dad" stroke-width="2.30" opacity=".82"/></g>
+<path d="M690 240.889 l13 6 -13 6 Z" fill="#425dad"/>
+<text x="728" y="251.989" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Military aviation</text>
+<text x="995" y="253.009" font-size="18" font-weight="700" fill="#425dad" text-anchor="end">5</text>
 <g data-source="exercise-world-space-force" data-target="exercise-world-air-force"><title>Space force → Air force · part-of × 1</title>
 <text x="301" y="228.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">1</text>
-<path d="M325 223 C480 223 530 330.923 690 330.923" fill="none" stroke="#b25324" stroke-width="2.30" opacity=".82"/></g>
+<path d="M325 223 C480 223 530 325.481 690 325.481" fill="none" stroke="#b25324" stroke-width="2.30" opacity=".82"/></g>
 <g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-air-force"><title>Nuclear arsenals → Air force · has-index-entry × 1</title>
 <text x="301" y="433.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">1</text>
-<path d="M325 428 C480 428 530 330.923 690 330.923" fill="none" stroke="#b25324" stroke-width="2.30" opacity=".82"/></g>
-<path d="M690 324.923 l13 6 -13 6 Z" fill="#b25324"/>
-<text x="728" y="336.023" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Air force</text>
-<text x="995" y="337.043" font-size="18" font-weight="700" fill="#b25324" text-anchor="end">2</text>
+<path d="M325 428 C480 428 530 325.481 690 325.481" fill="none" stroke="#b25324" stroke-width="2.30" opacity=".82"/></g>
+<path d="M690 319.481 l13 6 -13 6 Z" fill="#b25324"/>
+<text x="728" y="330.581" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Air force</text>
+<text x="995" y="331.601" font-size="18" font-weight="700" fill="#b25324" text-anchor="end">2</text>
 <g data-source="exercise-world-space-force" data-target="exercise-world-satellite-navigation"><title>Space force → Satellite navigation · has-liaison-at × 3, liaises-with × 3</title>
 <text x="301" y="250.44" font-size="16" font-weight="700" fill="#8554a2" text-anchor="middle">6</text>
-<path d="M325 245 C480 245 530 411.692 690 411.692" fill="none" stroke="#8554a2" stroke-width="3.75" opacity=".82"/></g>
+<path d="M325 245 C480 245 530 404.074 690 404.074" fill="none" stroke="#8554a2" stroke-width="3.75" opacity=".82"/></g>
 <g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-satellite-navigation"><title>Nuclear arsenals → Satellite navigation · has-index-entry × 1</title>
 <text x="301" y="455.44" font-size="16" font-weight="700" fill="#8554a2" text-anchor="middle">1</text>
-<path d="M325 450 C480 450 530 411.692 690 411.692" fill="none" stroke="#8554a2" stroke-width="2.30" opacity=".82"/></g>
-<path d="M690 405.692 l13 6 -13 6 Z" fill="#8554a2"/>
-<text x="728" y="416.792" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Satellite navigation</text>
-<text x="995" y="417.812" font-size="18" font-weight="700" fill="#8554a2" text-anchor="end">7</text>
+<path d="M325 450 C480 450 530 404.074 690 404.074" fill="none" stroke="#8554a2" stroke-width="2.30" opacity=".82"/></g>
+<path d="M690 398.074 l13 6 -13 6 Z" fill="#8554a2"/>
+<text x="728" y="409.174" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Satellite navigation</text>
+<text x="995" y="410.194" font-size="18" font-weight="700" fill="#8554a2" text-anchor="end">7</text>
 <g data-source="exercise-world-air-force" data-target="exercise-world-aviation"><title>Air force → Aviation · coordinates-with × 5, has-liaison-at × 1</title>
 <text x="301" y="189.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">6</text>
-<path d="M325 184 C480 184 530 492.462 690 492.462" fill="none" stroke="#27789d" stroke-width="3.75" opacity=".82"/></g>
+<path d="M325 184 C480 184 530 482.667 690 482.667" fill="none" stroke="#27789d" stroke-width="3.75" opacity=".82"/></g>
 <g data-source="exercise-world-military-aviation" data-target="exercise-world-aviation"><title>Military aviation → Aviation · coordinates-with × 4, liaises-with × 4, reports-to × 4</title>
 <text x="301" y="289.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">12</text>
-<path d="M325 284 C480 284 530 492.462 690 492.462" fill="none" stroke="#27789d" stroke-width="4.76" opacity=".82"/></g>
+<path d="M325 284 C480 284 530 482.667 690 482.667" fill="none" stroke="#27789d" stroke-width="4.76" opacity=".82"/></g>
 <g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-aviation"><title>Nuclear arsenals → Aviation · has-index-entry × 1</title>
 <text x="301" y="477.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">1</text>
-<path d="M325 472 C480 472 530 492.462 690 492.462" fill="none" stroke="#27789d" stroke-width="2.30" opacity=".82"/></g>
+<path d="M325 472 C480 472 530 482.667 690 482.667" fill="none" stroke="#27789d" stroke-width="2.30" opacity=".82"/></g>
 <g data-source="exercise-world-satellite-navigation" data-target="exercise-world-aviation"><title>Satellite navigation → Aviation · associated-with × 4</title>
-<text x="301" y="1017.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">4</text>
-<path d="M325 1012 C480 1012 530 492.462 690 492.462" fill="none" stroke="#27789d" stroke-width="3.30" opacity=".82"/></g>
-<path d="M690 486.462 l13 6 -13 6 Z" fill="#27789d"/>
-<text x="728" y="497.562" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Aviation</text>
-<text x="995" y="498.582" font-size="18" font-weight="700" fill="#27789d" text-anchor="end">23</text>
+<text x="301" y="1039.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">4</text>
+<path d="M325 1034 C480 1034 530 482.667 690 482.667" fill="none" stroke="#27789d" stroke-width="3.30" opacity=".82"/></g>
+<path d="M690 476.667 l13 6 -13 6 Z" fill="#27789d"/>
+<text x="728" y="487.767" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Aviation</text>
+<text x="995" y="488.787" font-size="18" font-weight="700" fill="#27789d" text-anchor="end">23</text>
 <g data-source="exercise-world-licit-drugs" data-target="exercise-world-illicit-drugs"><title>Licit drugs → Illicit drugs · operator-of × 2, similar × 4</title>
 <text x="301" y="328.44" font-size="16" font-weight="700" fill="#9d3e61" text-anchor="middle">6</text>
-<path d="M325 323 C480 323 530 573.231 690 573.231" fill="none" stroke="#9d3e61" stroke-width="3.75" opacity=".82"/></g>
+<path d="M325 323 C480 323 530 561.259 690 561.259" fill="none" stroke="#9d3e61" stroke-width="3.75" opacity=".82"/></g>
 <g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-illicit-drugs"><title>Nuclear arsenals → Illicit drugs · has-index-entry × 1</title>
 <text x="301" y="499.44" font-size="16" font-weight="700" fill="#9d3e61" text-anchor="middle">1</text>
-<path d="M325 494 C480 494 530 573.231 690 573.231" fill="none" stroke="#9d3e61" stroke-width="2.30" opacity=".82"/></g>
-<path d="M690 567.231 l13 6 -13 6 Z" fill="#9d3e61"/>
-<text x="728" y="578.331" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Illicit drugs</text>
-<text x="995" y="579.351" font-size="18" font-weight="700" fill="#9d3e61" text-anchor="end">7</text>
+<path d="M325 494 C480 494 530 561.259 690 561.259" fill="none" stroke="#9d3e61" stroke-width="2.30" opacity=".82"/></g>
+<path d="M690 555.259 l13 6 -13 6 Z" fill="#9d3e61"/>
+<text x="728" y="566.359" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Illicit drugs</text>
+<text x="995" y="567.379" font-size="18" font-weight="700" fill="#9d3e61" text-anchor="end">7</text>
 <g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-arms-manufacturers"><title>Nuclear arsenals → Arms manufacturers · has-index-entry × 1</title>
 <text x="301" y="521.44" font-size="16" font-weight="700" fill="#11796e" text-anchor="middle">1</text>
-<path d="M325 516 C480 516 530 654 690 654" fill="none" stroke="#11796e" stroke-width="2.30" opacity=".82"/></g>
-<path d="M690 648 l13 6 -13 6 Z" fill="#11796e"/>
-<text x="728" y="659.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Arms manufacturers</text>
-<text x="995" y="660.12" font-size="18" font-weight="700" fill="#11796e" text-anchor="end">1</text>
+<path d="M325 516 C480 516 530 639.852 690 639.852" fill="none" stroke="#11796e" stroke-width="2.30" opacity=".82"/></g>
+<path d="M690 633.852 l13 6 -13 6 Z" fill="#11796e"/>
+<text x="728" y="644.952" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Arms manufacturers</text>
+<text x="995" y="645.972" font-size="18" font-weight="700" fill="#11796e" text-anchor="end">1</text>
 <g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-communities"><title>Nuclear arsenals → Communities · has-index-entry × 1</title>
 <text x="301" y="543.44" font-size="16" font-weight="700" fill="#425dad" text-anchor="middle">1</text>
-<path d="M325 538 C480 538 530 734.769 690 734.769" fill="none" stroke="#425dad" stroke-width="2.30" opacity=".82"/></g>
-<path d="M690 728.769 l13 6 -13 6 Z" fill="#425dad"/>
-<text x="728" y="739.869" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Communities</text>
-<text x="995" y="740.889" font-size="18" font-weight="700" fill="#425dad" text-anchor="end">1</text>
+<path d="M325 538 C480 538 530 718.444 690 718.444" fill="none" stroke="#425dad" stroke-width="2.30" opacity=".82"/></g>
+<path d="M690 712.444 l13 6 -13 6 Z" fill="#425dad"/>
+<text x="728" y="723.544" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Communities</text>
+<text x="995" y="724.564" font-size="18" font-weight="700" fill="#425dad" text-anchor="end">1</text>
 <g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-country-flags"><title>Nuclear arsenals → Country flags · illustrated-by × 10</title>
 <text x="301" y="565.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">10</text>
-<path d="M325 560 C480 560 530 815.538 690 815.538" fill="none" stroke="#b25324" stroke-width="4.46" opacity=".82"/></g>
-<path d="M690 809.538 l13 6 -13 6 Z" fill="#b25324"/>
-<text x="728" y="820.638" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Country flags</text>
-<text x="995" y="821.658" font-size="18" font-weight="700" fill="#b25324" text-anchor="end">10</text>
+<path d="M325 560 C480 560 530 797.037 690 797.037" fill="none" stroke="#b25324" stroke-width="4.46" opacity=".82"/></g>
+<path d="M690 791.037 l13 6 -13 6 Z" fill="#b25324"/>
+<text x="728" y="802.137" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Country flags</text>
+<text x="995" y="803.157" font-size="18" font-weight="700" fill="#b25324" text-anchor="end">10</text>
 <g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-marines"><title>Nuclear arsenals → Marines · has-index-entry × 1</title>
 <text x="301" y="587.44" font-size="16" font-weight="700" fill="#8554a2" text-anchor="middle">1</text>
-<path d="M325 582 C480 582 530 896.308 690 896.308" fill="none" stroke="#8554a2" stroke-width="2.30" opacity=".82"/></g>
-<path d="M690 890.308 l13 6 -13 6 Z" fill="#8554a2"/>
-<text x="728" y="901.408" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Marines</text>
-<text x="995" y="902.428" font-size="18" font-weight="700" fill="#8554a2" text-anchor="end">1</text>
+<path d="M325 582 C480 582 530 875.63 690 875.63" fill="none" stroke="#8554a2" stroke-width="2.30" opacity=".82"/></g>
+<path d="M690 869.63 l13 6 -13 6 Z" fill="#8554a2"/>
+<text x="728" y="880.73" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Marines</text>
+<text x="995" y="881.75" font-size="18" font-weight="700" fill="#8554a2" text-anchor="end">1</text>
 <g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-satellite-communications"><title>Nuclear arsenals → Satellite communications · has-index-entry × 1</title>
 <text x="301" y="609.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">1</text>
-<path d="M325 604 C480 604 530 977.077 690 977.077" fill="none" stroke="#27789d" stroke-width="2.30" opacity=".82"/></g>
-<path d="M690 971.077 l13 6 -13 6 Z" fill="#27789d"/>
-<text x="728" y="982.177" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Satellite communications</text>
-<text x="995" y="983.197" font-size="18" font-weight="700" fill="#27789d" text-anchor="end">1</text>
+<path d="M325 604 C480 604 530 954.222 690 954.222" fill="none" stroke="#27789d" stroke-width="2.30" opacity=".82"/></g>
+<path d="M690 948.222 l13 6 -13 6 Z" fill="#27789d"/>
+<text x="728" y="959.322" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Satellite communications</text>
+<text x="995" y="960.342" font-size="18" font-weight="700" fill="#27789d" text-anchor="end">1</text>
 <g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-seismic"><title>Nuclear arsenals → Seismic · has-index-entry × 1</title>
 <text x="301" y="631.44" font-size="16" font-weight="700" fill="#9d3e61" text-anchor="middle">1</text>
-<path d="M325 626 C480 626 530 1057.85 690 1057.85" fill="none" stroke="#9d3e61" stroke-width="2.30" opacity=".82"/></g>
-<path d="M690 1051.85 l13 6 -13 6 Z" fill="#9d3e61"/>
-<text x="728" y="1062.95" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Seismic</text>
-<text x="995" y="1063.97" font-size="18" font-weight="700" fill="#9d3e61" text-anchor="end">1</text>
+<path d="M325 626 C480 626 530 1032.81 690 1032.81" fill="none" stroke="#9d3e61" stroke-width="2.30" opacity=".82"/></g>
+<path d="M690 1026.81 l13 6 -13 6 Z" fill="#9d3e61"/>
+<text x="728" y="1037.91" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Seismic</text>
+<text x="995" y="1038.93" font-size="18" font-weight="700" fill="#9d3e61" text-anchor="end">1</text>
 <g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-space-force"><title>Nuclear arsenals → Space force · has-index-entry × 1</title>
 <text x="301" y="653.44" font-size="16" font-weight="700" fill="#11796e" text-anchor="middle">1</text>
-<path d="M325 648 C480 648 530 1138.62 690 1138.62" fill="none" stroke="#11796e" stroke-width="2.30" opacity=".82"/></g>
-<path d="M690 1132.62 l13 6 -13 6 Z" fill="#11796e"/>
-<text x="728" y="1143.72" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Space force</text>
-<text x="995" y="1144.74" font-size="18" font-weight="700" fill="#11796e" text-anchor="end">1</text>
-<g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-chemical-industry"><title>Nuclear arsenals → Chemical industry · has-index-entry × 1</title>
+<path d="M325 648 C480 648 530 1111.41 690 1111.41" fill="none" stroke="#11796e" stroke-width="2.30" opacity=".82"/></g>
+<path d="M690 1105.41 l13 6 -13 6 Z" fill="#11796e"/>
+<text x="728" y="1116.51" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Space force</text>
+<text x="995" y="1117.53" font-size="18" font-weight="700" fill="#11796e" text-anchor="end">1</text>
+<g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-threat-actors"><title>Nuclear arsenals → Threat actors · has-index-entry × 1</title>
 <text x="301" y="675.44" font-size="16" font-weight="700" fill="#425dad" text-anchor="middle">1</text>
-<path d="M325 670 C480 670 530 1219.38 690 1219.38" fill="none" stroke="#425dad" stroke-width="2.30" opacity=".82"/></g>
-<g data-source="exercise-world-oil-refining" data-target="exercise-world-chemical-industry"><title>Oil refining → Chemical industry · sends-via × 2</title>
-<text x="301" y="1100.44" font-size="16" font-weight="700" fill="#425dad" text-anchor="middle">2</text>
-<path d="M325 1095 C480 1095 530 1219.38 690 1219.38" fill="none" stroke="#425dad" stroke-width="2.71" opacity=".82"/></g>
-<path d="M690 1213.38 l13 6 -13 6 Z" fill="#425dad"/>
-<text x="728" y="1224.48" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Chemical industry</text>
-<text x="995" y="1225.5" font-size="18" font-weight="700" fill="#425dad" text-anchor="end">3</text>
-<g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-coast-guard"><title>Nuclear arsenals → Coast guard · has-index-entry × 1</title>
-<text x="301" y="697.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">1</text>
-<path d="M325 692 C480 692 530 1300.15 690 1300.15" fill="none" stroke="#b25324" stroke-width="2.30" opacity=".82"/></g>
-<g data-source="exercise-world-seismic" data-target="exercise-world-coast-guard"><title>Seismic → Coast guard · exercise-coordination-with × 1</title>
-<text x="301" y="1161.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">1</text>
-<path d="M325 1156 C480 1156 530 1300.15 690 1300.15" fill="none" stroke="#b25324" stroke-width="2.30" opacity=".82"/></g>
-<path d="M690 1294.15 l13 6 -13 6 Z" fill="#b25324"/>
-<text x="728" y="1305.25" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Coast guard</text>
-<text x="995" y="1306.27" font-size="18" font-weight="700" fill="#b25324" text-anchor="end">2</text>
+<path d="M325 670 C480 670 530 1190 690 1190" fill="none" stroke="#425dad" stroke-width="2.30" opacity=".82"/></g>
+<path d="M690 1184 l13 6 -13 6 Z" fill="#425dad"/>
+<text x="728" y="1195.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Threat actors</text>
+<text x="995" y="1196.12" font-size="18" font-weight="700" fill="#425dad" text-anchor="end">1</text>
 <g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-licit-drugs"><title>Nuclear arsenals → Licit drugs · has-index-entry × 1</title>
-<text x="301" y="719.44" font-size="16" font-weight="700" fill="#8554a2" text-anchor="middle">1</text>
-<path d="M325 714 C480 714 530 1380.92 690 1380.92" fill="none" stroke="#8554a2" stroke-width="2.30" opacity=".82"/></g>
+<text x="301" y="697.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">1</text>
+<path d="M325 692 C480 692 530 1268.59 690 1268.59" fill="none" stroke="#b25324" stroke-width="2.30" opacity=".82"/></g>
 <g data-source="exercise-world-illicit-drugs" data-target="exercise-world-licit-drugs"><title>Illicit drugs → Licit drugs · impersonates × 2, operated-by × 2, references × 8, similar × 4</title>
-<text x="301" y="978.44" font-size="16" font-weight="700" fill="#8554a2" text-anchor="middle">16</text>
-<path d="M325 973 C480 973 530 1380.92 690 1380.92" fill="none" stroke="#8554a2" stroke-width="5.30" opacity=".82"/></g>
+<text x="301" y="1000.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">16</text>
+<path d="M325 995 C480 995 530 1268.59 690 1268.59" fill="none" stroke="#b25324" stroke-width="5.30" opacity=".82"/></g>
 <g data-source="exercise-world-chemical-industry" data-target="exercise-world-licit-drugs"><title>Chemical industry → Licit drugs · supplies × 1</title>
-<text x="301" y="1244.44" font-size="16" font-weight="700" fill="#8554a2" text-anchor="middle">1</text>
-<path d="M325 1239 C480 1239 530 1380.92 690 1380.92" fill="none" stroke="#8554a2" stroke-width="2.30" opacity=".82"/></g>
-<path d="M690 1374.92 l13 6 -13 6 Z" fill="#8554a2"/>
-<text x="728" y="1386.02" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Licit drugs</text>
-<text x="995" y="1387.04" font-size="18" font-weight="700" fill="#8554a2" text-anchor="end">18</text>
+<text x="301" y="1122.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">1</text>
+<path d="M325 1117 C480 1117 530 1268.59 690 1268.59" fill="none" stroke="#b25324" stroke-width="2.30" opacity=".82"/></g>
+<path d="M690 1262.59 l13 6 -13 6 Z" fill="#b25324"/>
+<text x="728" y="1273.69" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Licit drugs</text>
+<text x="995" y="1274.71" font-size="18" font-weight="700" fill="#b25324" text-anchor="end">18</text>
 <g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-agriculture"><title>Nuclear arsenals → Agriculture · has-index-entry × 1</title>
-<text x="301" y="741.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">1</text>
-<path d="M325 736 C480 736 530 1461.69 690 1461.69" fill="none" stroke="#27789d" stroke-width="2.30" opacity=".82"/></g>
+<text x="301" y="719.44" font-size="16" font-weight="700" fill="#8554a2" text-anchor="middle">1</text>
+<path d="M325 714 C480 714 530 1347.19 690 1347.19" fill="none" stroke="#8554a2" stroke-width="2.30" opacity=".82"/></g>
 <g data-source="exercise-world-chemical-industry" data-target="exercise-world-agriculture"><title>Chemical industry → Agriculture · supplies × 2</title>
-<text x="301" y="1266.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">2</text>
-<path d="M325 1261 C480 1261 530 1461.69 690 1461.69" fill="none" stroke="#27789d" stroke-width="2.71" opacity=".82"/></g>
-<path d="M690 1455.69 l13 6 -13 6 Z" fill="#27789d"/>
-<text x="728" y="1466.79" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Agriculture</text>
-<text x="995" y="1467.81" font-size="18" font-weight="700" fill="#27789d" text-anchor="end">3</text>
+<text x="301" y="1144.44" font-size="16" font-weight="700" fill="#8554a2" text-anchor="middle">2</text>
+<path d="M325 1139 C480 1139 530 1347.19 690 1347.19" fill="none" stroke="#8554a2" stroke-width="2.71" opacity=".82"/></g>
+<path d="M690 1341.19 l13 6 -13 6 Z" fill="#8554a2"/>
+<text x="728" y="1352.29" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Agriculture</text>
+<text x="995" y="1353.31" font-size="18" font-weight="700" fill="#8554a2" text-anchor="end">3</text>
 <g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-microelectronics"><title>Nuclear arsenals → Microelectronics · has-index-entry × 1</title>
-<text x="301" y="763.44" font-size="16" font-weight="700" fill="#9d3e61" text-anchor="middle">1</text>
-<path d="M325 758 C480 758 530 1542.46 690 1542.46" fill="none" stroke="#9d3e61" stroke-width="2.30" opacity=".82"/></g>
+<text x="301" y="741.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">1</text>
+<path d="M325 736 C480 736 530 1425.78 690 1425.78" fill="none" stroke="#27789d" stroke-width="2.30" opacity=".82"/></g>
 <g data-source="exercise-world-chemical-industry" data-target="exercise-world-microelectronics"><title>Chemical industry → Microelectronics · supplies × 1</title>
-<text x="301" y="1288.44" font-size="16" font-weight="700" fill="#9d3e61" text-anchor="middle">1</text>
-<path d="M325 1283 C480 1283 530 1542.46 690 1542.46" fill="none" stroke="#9d3e61" stroke-width="2.30" opacity=".82"/></g>
-<path d="M690 1536.46 l13 6 -13 6 Z" fill="#9d3e61"/>
-<text x="728" y="1547.56" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Microelectronics</text>
-<text x="995" y="1548.58" font-size="18" font-weight="700" fill="#9d3e61" text-anchor="end">2</text>
+<text x="301" y="1166.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">1</text>
+<path d="M325 1161 C480 1161 530 1425.78 690 1425.78" fill="none" stroke="#27789d" stroke-width="2.30" opacity=".82"/></g>
+<path d="M690 1419.78 l13 6 -13 6 Z" fill="#27789d"/>
+<text x="728" y="1430.88" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Microelectronics</text>
+<text x="995" y="1431.9" font-size="18" font-weight="700" fill="#27789d" text-anchor="end">2</text>
 <g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-oil-refining"><title>Nuclear arsenals → Oil refining · has-index-entry × 1</title>
-<text x="301" y="785.44" font-size="16" font-weight="700" fill="#11796e" text-anchor="middle">1</text>
-<path d="M325 780 C480 780 530 1623.23 690 1623.23" fill="none" stroke="#11796e" stroke-width="2.30" opacity=".82"/></g>
+<text x="301" y="763.44" font-size="16" font-weight="700" fill="#9d3e61" text-anchor="middle">1</text>
+<path d="M325 758 C480 758 530 1504.37 690 1504.37" fill="none" stroke="#9d3e61" stroke-width="2.30" opacity=".82"/></g>
 <g data-source="exercise-world-chemical-industry" data-target="exercise-world-oil-refining"><title>Chemical industry → Oil refining · originates-at × 2, supplied-by × 2</title>
-<text x="301" y="1310.44" font-size="16" font-weight="700" fill="#11796e" text-anchor="middle">4</text>
-<path d="M325 1305 C480 1305 530 1623.23 690 1623.23" fill="none" stroke="#11796e" stroke-width="3.30" opacity=".82"/></g>
-<path d="M690 1617.23 l13 6 -13 6 Z" fill="#11796e"/>
-<text x="728" y="1628.33" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Oil refining</text>
-<text x="995" y="1629.35" font-size="18" font-weight="700" fill="#11796e" text-anchor="end">5</text>
+<text x="301" y="1188.44" font-size="16" font-weight="700" fill="#9d3e61" text-anchor="middle">4</text>
+<path d="M325 1183 C480 1183 530 1504.37 690 1504.37" fill="none" stroke="#9d3e61" stroke-width="3.30" opacity=".82"/></g>
+<path d="M690 1498.37 l13 6 -13 6 Z" fill="#9d3e61"/>
+<text x="728" y="1509.47" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Oil refining</text>
+<text x="995" y="1510.49" font-size="18" font-weight="700" fill="#9d3e61" text-anchor="end">5</text>
+<g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-coast-guard"><title>Nuclear arsenals → Coast guard · has-index-entry × 1</title>
+<text x="301" y="785.44" font-size="16" font-weight="700" fill="#11796e" text-anchor="middle">1</text>
+<path d="M325 780 C480 780 530 1582.96 690 1582.96" fill="none" stroke="#11796e" stroke-width="2.30" opacity=".82"/></g>
+<g data-source="exercise-world-seismic" data-target="exercise-world-coast-guard"><title>Seismic → Coast guard · exercise-coordination-with × 1</title>
+<text x="301" y="1293.44" font-size="16" font-weight="700" fill="#11796e" text-anchor="middle">1</text>
+<path d="M325 1288 C480 1288 530 1582.96 690 1582.96" fill="none" stroke="#11796e" stroke-width="2.30" opacity=".82"/></g>
+<path d="M690 1576.96 l13 6 -13 6 Z" fill="#11796e"/>
+<text x="728" y="1588.06" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Coast guard</text>
+<text x="995" y="1589.08" font-size="18" font-weight="700" fill="#11796e" text-anchor="end">2</text>
 <g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-navy"><title>Nuclear arsenals → Navy · has-index-entry × 1</title>
 <text x="301" y="807.44" font-size="16" font-weight="700" fill="#425dad" text-anchor="middle">1</text>
-<path d="M325 802 C480 802 530 1704 690 1704" fill="none" stroke="#425dad" stroke-width="2.30" opacity=".82"/></g>
+<path d="M325 802 C480 802 530 1661.56 690 1661.56" fill="none" stroke="#425dad" stroke-width="2.30" opacity=".82"/></g>
 <g data-source="exercise-world-coast-guard" data-target="exercise-world-navy"><title>Coast guard → Navy · part-of × 1</title>
-<text x="301" y="1415.44" font-size="16" font-weight="700" fill="#425dad" text-anchor="middle">1</text>
-<path d="M325 1410 C480 1410 530 1704 690 1704" fill="none" stroke="#425dad" stroke-width="2.30" opacity=".82"/></g>
+<text x="301" y="1376.44" font-size="16" font-weight="700" fill="#425dad" text-anchor="middle">1</text>
+<path d="M325 1371 C480 1371 530 1661.56 690 1661.56" fill="none" stroke="#425dad" stroke-width="2.30" opacity=".82"/></g>
 <g data-source="exercise-world-marines" data-target="exercise-world-navy"><title>Marines → Navy · part-of × 3</title>
-<text x="301" y="1498.44" font-size="16" font-weight="700" fill="#425dad" text-anchor="middle">3</text>
-<path d="M325 1493 C480 1493 530 1704 690 1704" fill="none" stroke="#425dad" stroke-width="3.03" opacity=".82"/></g>
-<path d="M690 1698 l13 6 -13 6 Z" fill="#425dad"/>
-<text x="728" y="1709.1" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Navy</text>
-<text x="995" y="1710.12" font-size="18" font-weight="700" fill="#425dad" text-anchor="end">5</text>
-<g data-source="exercise-world-licit-drugs" data-target="exercise-world-civil-humanitarian"><title>Licit drugs → Civil &amp; humanitarian · supplies × 4</title>
-<text x="301" y="350.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">4</text>
-<path d="M325 345 C480 345 530 1784.77 690 1784.77" fill="none" stroke="#b25324" stroke-width="3.30" opacity=".82"/></g>
-<g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-civil-humanitarian"><title>Nuclear arsenals → Civil &amp; humanitarian · has-index-entry × 1</title>
+<text x="301" y="1459.44" font-size="16" font-weight="700" fill="#425dad" text-anchor="middle">3</text>
+<path d="M325 1454 C480 1454 530 1661.56 690 1661.56" fill="none" stroke="#425dad" stroke-width="3.03" opacity=".82"/></g>
+<path d="M690 1655.56 l13 6 -13 6 Z" fill="#425dad"/>
+<text x="728" y="1666.66" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Navy</text>
+<text x="995" y="1667.68" font-size="18" font-weight="700" fill="#425dad" text-anchor="end">5</text>
+<g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-chemical-industry"><title>Nuclear arsenals → Chemical industry · has-index-entry × 1</title>
 <text x="301" y="829.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">1</text>
-<path d="M325 824 C480 824 530 1784.77 690 1784.77" fill="none" stroke="#b25324" stroke-width="2.30" opacity=".82"/></g>
-<g data-source="exercise-world-seismic" data-target="exercise-world-civil-humanitarian"><title>Seismic → Civil &amp; humanitarian · exercise-coordination-with × 1</title>
-<text x="301" y="1183.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">1</text>
-<path d="M325 1178 C480 1178 530 1784.77 690 1784.77" fill="none" stroke="#b25324" stroke-width="2.30" opacity=".82"/></g>
-<g data-source="exercise-world-coast-guard" data-target="exercise-world-civil-humanitarian"><title>Coast guard → Civil &amp; humanitarian · coordinates-with × 3</title>
-<text x="301" y="1437.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">3</text>
-<path d="M325 1432 C480 1432 530 1784.77 690 1784.77" fill="none" stroke="#b25324" stroke-width="3.03" opacity=".82"/></g>
-<g data-source="exercise-world-marines" data-target="exercise-world-civil-humanitarian"><title>Marines → Civil &amp; humanitarian · coordinates-with × 3</title>
-<text x="301" y="1520.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">3</text>
-<path d="M325 1515 C480 1515 530 1784.77 690 1784.77" fill="none" stroke="#b25324" stroke-width="3.03" opacity=".82"/></g>
-<g data-source="exercise-world-army" data-target="exercise-world-civil-humanitarian"><title>Army → Civil &amp; humanitarian · has-liaison-at × 2</title>
-<text x="301" y="1581.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">2</text>
-<path d="M325 1576 C480 1576 530 1784.77 690 1784.77" fill="none" stroke="#b25324" stroke-width="2.71" opacity=".82"/></g>
-<g data-source="exercise-world-arms-manufacturers" data-target="exercise-world-civil-humanitarian"><title>Arms manufacturers → Civil &amp; humanitarian · cooperates-with × 1</title>
-<text x="301" y="1642.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">1</text>
-<path d="M325 1637 C480 1637 530 1784.77 690 1784.77" fill="none" stroke="#b25324" stroke-width="2.30" opacity=".82"/></g>
-<g data-source="exercise-world-agriculture" data-target="exercise-world-civil-humanitarian"><title>Agriculture → Civil &amp; humanitarian · supplies × 4</title>
-<text x="301" y="1764.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">4</text>
-<path d="M325 1759 C480 1759 530 1784.77 690 1784.77" fill="none" stroke="#b25324" stroke-width="3.30" opacity=".82"/></g>
-<g data-source="exercise-world-microelectronics" data-target="exercise-world-civil-humanitarian"><title>Microelectronics → Civil &amp; humanitarian · supplies × 1</title>
-<text x="301" y="1869.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">1</text>
-<path d="M325 1864 C480 1864 530 1784.77 690 1784.77" fill="none" stroke="#b25324" stroke-width="2.30" opacity=".82"/></g>
-<path d="M690 1778.77 l13 6 -13 6 Z" fill="#b25324"/>
-<text x="728" y="1789.87" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Civil &amp; humanitarian</text>
-<text x="995" y="1790.89" font-size="18" font-weight="700" fill="#b25324" text-anchor="end">20</text>
-<g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-datacenters"><title>Nuclear arsenals → Data centers · has-index-entry × 1</title>
+<path d="M325 824 C480 824 530 1740.15 690 1740.15" fill="none" stroke="#b25324" stroke-width="2.30" opacity=".82"/></g>
+<g data-source="exercise-world-oil-refining" data-target="exercise-world-chemical-industry"><title>Oil refining → Chemical industry · sends-via × 2</title>
+<text x="301" y="1642.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">2</text>
+<path d="M325 1637 C480 1637 530 1740.15 690 1740.15" fill="none" stroke="#b25324" stroke-width="2.71" opacity=".82"/></g>
+<path d="M690 1734.15 l13 6 -13 6 Z" fill="#b25324"/>
+<text x="728" y="1745.25" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Chemical industry</text>
+<text x="995" y="1746.27" font-size="18" font-weight="700" fill="#b25324" text-anchor="end">3</text>
+<g data-source="exercise-world-licit-drugs" data-target="exercise-world-civil-humanitarian"><title>Licit drugs → Civil &amp; humanitarian · supplies × 4</title>
+<text x="301" y="350.44" font-size="16" font-weight="700" fill="#8554a2" text-anchor="middle">4</text>
+<path d="M325 345 C480 345 530 1818.74 690 1818.74" fill="none" stroke="#8554a2" stroke-width="3.30" opacity=".82"/></g>
+<g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-civil-humanitarian"><title>Nuclear arsenals → Civil &amp; humanitarian · has-index-entry × 1</title>
 <text x="301" y="851.44" font-size="16" font-weight="700" fill="#8554a2" text-anchor="middle">1</text>
-<path d="M325 846 C480 846 530 1865.54 690 1865.54" fill="none" stroke="#8554a2" stroke-width="2.30" opacity=".82"/></g>
-<g data-source="exercise-world-arms-manufacturers" data-target="exercise-world-datacenters"><title>Arms manufacturers → Data centers · hosted-at × 1</title>
-<text x="301" y="1664.44" font-size="16" font-weight="700" fill="#8554a2" text-anchor="middle">1</text>
-<path d="M325 1659 C480 1659 530 1865.54 690 1865.54" fill="none" stroke="#8554a2" stroke-width="2.30" opacity=".82"/></g>
-<g data-source="exercise-world-microelectronics" data-target="exercise-world-datacenters"><title>Microelectronics → Data centers · supplies × 1</title>
-<text x="301" y="1891.44" font-size="16" font-weight="700" fill="#8554a2" text-anchor="middle">1</text>
-<path d="M325 1886 C480 1886 530 1865.54 690 1865.54" fill="none" stroke="#8554a2" stroke-width="2.30" opacity=".82"/></g>
-<path d="M690 1859.54 l13 6 -13 6 Z" fill="#8554a2"/>
-<text x="728" y="1870.64" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Data centers</text>
-<text x="995" y="1871.66" font-size="18" font-weight="700" fill="#8554a2" text-anchor="end">3</text>
+<path d="M325 846 C480 846 530 1818.74 690 1818.74" fill="none" stroke="#8554a2" stroke-width="2.30" opacity=".82"/></g>
+<g data-source="exercise-world-seismic" data-target="exercise-world-civil-humanitarian"><title>Seismic → Civil &amp; humanitarian · exercise-coordination-with × 1</title>
+<text x="301" y="1315.44" font-size="16" font-weight="700" fill="#8554a2" text-anchor="middle">1</text>
+<path d="M325 1310 C480 1310 530 1818.74 690 1818.74" fill="none" stroke="#8554a2" stroke-width="2.30" opacity=".82"/></g>
+<g data-source="exercise-world-coast-guard" data-target="exercise-world-civil-humanitarian"><title>Coast guard → Civil &amp; humanitarian · coordinates-with × 3</title>
+<text x="301" y="1398.44" font-size="16" font-weight="700" fill="#8554a2" text-anchor="middle">3</text>
+<path d="M325 1393 C480 1393 530 1818.74 690 1818.74" fill="none" stroke="#8554a2" stroke-width="3.03" opacity=".82"/></g>
+<g data-source="exercise-world-marines" data-target="exercise-world-civil-humanitarian"><title>Marines → Civil &amp; humanitarian · coordinates-with × 3</title>
+<text x="301" y="1481.44" font-size="16" font-weight="700" fill="#8554a2" text-anchor="middle">3</text>
+<path d="M325 1476 C480 1476 530 1818.74 690 1818.74" fill="none" stroke="#8554a2" stroke-width="3.03" opacity=".82"/></g>
+<g data-source="exercise-world-army" data-target="exercise-world-civil-humanitarian"><title>Army → Civil &amp; humanitarian · has-liaison-at × 2</title>
+<text x="301" y="1542.44" font-size="16" font-weight="700" fill="#8554a2" text-anchor="middle">2</text>
+<path d="M325 1537 C480 1537 530 1818.74 690 1818.74" fill="none" stroke="#8554a2" stroke-width="2.71" opacity=".82"/></g>
+<g data-source="exercise-world-agriculture" data-target="exercise-world-civil-humanitarian"><title>Agriculture → Civil &amp; humanitarian · supplies × 4</title>
+<text x="301" y="1703.44" font-size="16" font-weight="700" fill="#8554a2" text-anchor="middle">4</text>
+<path d="M325 1698 C480 1698 530 1818.74 690 1818.74" fill="none" stroke="#8554a2" stroke-width="3.30" opacity=".82"/></g>
+<g data-source="exercise-world-microelectronics" data-target="exercise-world-civil-humanitarian"><title>Microelectronics → Civil &amp; humanitarian · supplies × 1</title>
+<text x="301" y="1808.44" font-size="16" font-weight="700" fill="#8554a2" text-anchor="middle">1</text>
+<path d="M325 1803 C480 1803 530 1818.74 690 1818.74" fill="none" stroke="#8554a2" stroke-width="2.30" opacity=".82"/></g>
+<g data-source="exercise-world-arms-manufacturers" data-target="exercise-world-civil-humanitarian"><title>Arms manufacturers → Civil &amp; humanitarian · cooperates-with × 1</title>
+<text x="301" y="1957.44" font-size="16" font-weight="700" fill="#8554a2" text-anchor="middle">1</text>
+<path d="M325 1952 C480 1952 530 1818.74 690 1818.74" fill="none" stroke="#8554a2" stroke-width="2.30" opacity=".82"/></g>
+<path d="M690 1812.74 l13 6 -13 6 Z" fill="#8554a2"/>
+<text x="728" y="1823.84" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Civil &amp; humanitarian</text>
+<text x="995" y="1824.86" font-size="18" font-weight="700" fill="#8554a2" text-anchor="end">20</text>
 <g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-transport"><title>Nuclear arsenals → Transport · has-index-entry × 1</title>
 <text x="301" y="873.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">1</text>
-<path d="M325 868 C480 868 530 1946.31 690 1946.31" fill="none" stroke="#27789d" stroke-width="2.30" opacity=".82"/></g>
+<path d="M325 868 C480 868 530 1897.33 690 1897.33" fill="none" stroke="#27789d" stroke-width="2.30" opacity=".82"/></g>
 <g data-source="exercise-world-satellite-navigation" data-target="exercise-world-transport"><title>Satellite navigation → Transport · associated-with × 4</title>
-<text x="301" y="1039.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">4</text>
-<path d="M325 1034 C480 1034 530 1946.31 690 1946.31" fill="none" stroke="#27789d" stroke-width="3.30" opacity=".82"/></g>
-<g data-source="exercise-world-seismic" data-target="exercise-world-transport"><title>Seismic → Transport · exercise-coordination-with × 1, hosted-at × 1</title>
-<text x="301" y="1205.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">2</text>
-<path d="M325 1200 C480 1200 530 1946.31 690 1946.31" fill="none" stroke="#27789d" stroke-width="2.71" opacity=".82"/></g>
+<text x="301" y="1061.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">4</text>
+<path d="M325 1056 C480 1056 530 1897.33 690 1897.33" fill="none" stroke="#27789d" stroke-width="3.30" opacity=".82"/></g>
 <g data-source="exercise-world-chemical-industry" data-target="exercise-world-transport"><title>Chemical industry → Transport · supplies × 1, uses-site × 10, uses-transport-route × 4</title>
-<text x="301" y="1332.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">15</text>
-<path d="M325 1327 C480 1327 530 1946.31 690 1946.31" fill="none" stroke="#27789d" stroke-width="5.17" opacity=".82"/></g>
+<text x="301" y="1210.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">15</text>
+<path d="M325 1205 C480 1205 530 1897.33 690 1897.33" fill="none" stroke="#27789d" stroke-width="5.17" opacity=".82"/></g>
+<g data-source="exercise-world-seismic" data-target="exercise-world-transport"><title>Seismic → Transport · exercise-coordination-with × 1, hosted-at × 1</title>
+<text x="301" y="1337.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">2</text>
+<path d="M325 1332 C480 1332 530 1897.33 690 1897.33" fill="none" stroke="#27789d" stroke-width="2.71" opacity=".82"/></g>
 <g data-source="exercise-world-coast-guard" data-target="exercise-world-transport"><title>Coast guard → Transport · has-liaison-at × 4</title>
-<text x="301" y="1459.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">4</text>
-<path d="M325 1454 C480 1454 530 1946.31 690 1946.31" fill="none" stroke="#27789d" stroke-width="3.30" opacity=".82"/></g>
+<text x="301" y="1420.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">4</text>
+<path d="M325 1415 C480 1415 530 1897.33 690 1897.33" fill="none" stroke="#27789d" stroke-width="3.30" opacity=".82"/></g>
 <g data-source="exercise-world-marines" data-target="exercise-world-transport"><title>Marines → Transport · coordinates-with × 3</title>
-<text x="301" y="1542.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">3</text>
-<path d="M325 1537 C480 1537 530 1946.31 690 1946.31" fill="none" stroke="#27789d" stroke-width="3.03" opacity=".82"/></g>
+<text x="301" y="1503.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">3</text>
+<path d="M325 1498 C480 1498 530 1897.33 690 1897.33" fill="none" stroke="#27789d" stroke-width="3.03" opacity=".82"/></g>
 <g data-source="exercise-world-army" data-target="exercise-world-transport"><title>Army → Transport · coordinates-with × 2, has-liaison-at × 3</title>
-<text x="301" y="1603.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">5</text>
-<path d="M325 1598 C480 1598 530 1946.31 690 1946.31" fill="none" stroke="#27789d" stroke-width="3.54" opacity=".82"/></g>
+<text x="301" y="1564.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">5</text>
+<path d="M325 1559 C480 1559 530 1897.33 690 1897.33" fill="none" stroke="#27789d" stroke-width="3.54" opacity=".82"/></g>
 <g data-source="exercise-world-navy" data-target="exercise-world-transport"><title>Navy → Transport · has-liaison-at × 4</title>
-<text x="301" y="1725.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">4</text>
-<path d="M325 1720 C480 1720 530 1946.31 690 1946.31" fill="none" stroke="#27789d" stroke-width="3.30" opacity=".82"/></g>
+<text x="301" y="1603.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">4</text>
+<path d="M325 1598 C480 1598 530 1897.33 690 1897.33" fill="none" stroke="#27789d" stroke-width="3.30" opacity=".82"/></g>
 <g data-source="exercise-world-agriculture" data-target="exercise-world-transport"><title>Agriculture → Transport · stages-supplies-via × 6, uses-transport-route × 2</title>
-<text x="301" y="1786.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">8</text>
-<path d="M325 1781 C480 1781 530 1946.31 690 1946.31" fill="none" stroke="#27789d" stroke-width="4.13" opacity=".82"/></g>
+<text x="301" y="1725.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">8</text>
+<path d="M325 1720 C480 1720 530 1897.33 690 1897.33" fill="none" stroke="#27789d" stroke-width="4.13" opacity=".82"/></g>
 <g data-source="exercise-world-microelectronics" data-target="exercise-world-transport"><title>Microelectronics → Transport · stages-supplies-via × 10, uses-transport-route × 6</title>
-<text x="301" y="1913.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">16</text>
-<path d="M325 1908 C480 1908 530 1946.31 690 1946.31" fill="none" stroke="#27789d" stroke-width="5.30" opacity=".82"/></g>
+<text x="301" y="1830.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">16</text>
+<path d="M325 1825 C480 1825 530 1897.33 690 1897.33" fill="none" stroke="#27789d" stroke-width="5.30" opacity=".82"/></g>
 <g data-source="exercise-world-civil-humanitarian" data-target="exercise-world-transport"><title>Civil &amp; humanitarian → Transport · stages-supplies-via × 4, uses-transport-route × 1</title>
-<text x="301" y="2018.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">5</text>
-<path d="M325 2013 C480 2013 530 1946.31 690 1946.31" fill="none" stroke="#27789d" stroke-width="3.54" opacity=".82"/></g>
-<path d="M690 1940.31 l13 6 -13 6 Z" fill="#27789d"/>
-<text x="728" y="1951.41" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Transport</text>
-<text x="995" y="1952.43" font-size="18" font-weight="700" fill="#27789d" text-anchor="end">67</text>
+<text x="301" y="2040.44" font-size="16" font-weight="700" fill="#27789d" text-anchor="middle">5</text>
+<path d="M325 2035 C480 2035 530 1897.33 690 1897.33" fill="none" stroke="#27789d" stroke-width="3.54" opacity=".82"/></g>
+<path d="M690 1891.33 l13 6 -13 6 Z" fill="#27789d"/>
+<text x="728" y="1902.43" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Transport</text>
+<text x="995" y="1903.45" font-size="18" font-weight="700" fill="#27789d" text-anchor="end">67</text>
 <g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-water-supply"><title>Nuclear arsenals → Water supply · has-index-entry × 1</title>
 <text x="301" y="895.44" font-size="16" font-weight="700" fill="#9d3e61" text-anchor="middle">1</text>
-<path d="M325 890 C480 890 530 2027.08 690 2027.08" fill="none" stroke="#9d3e61" stroke-width="2.30" opacity=".82"/></g>
+<path d="M325 890 C480 890 530 1975.93 690 1975.93" fill="none" stroke="#9d3e61" stroke-width="2.30" opacity=".82"/></g>
 <g data-source="exercise-world-chemical-industry" data-target="exercise-world-water-supply"><title>Chemical industry → Water supply · receives-water-from × 5</title>
-<text x="301" y="1354.44" font-size="16" font-weight="700" fill="#9d3e61" text-anchor="middle">5</text>
-<path d="M325 1349 C480 1349 530 2027.08 690 2027.08" fill="none" stroke="#9d3e61" stroke-width="3.54" opacity=".82"/></g>
+<text x="301" y="1232.44" font-size="16" font-weight="700" fill="#9d3e61" text-anchor="middle">5</text>
+<path d="M325 1227 C480 1227 530 1975.93 690 1975.93" fill="none" stroke="#9d3e61" stroke-width="3.54" opacity=".82"/></g>
 <g data-source="exercise-world-agriculture" data-target="exercise-world-water-supply"><title>Agriculture → Water supply · receives-water-from × 4</title>
-<text x="301" y="1808.44" font-size="16" font-weight="700" fill="#9d3e61" text-anchor="middle">4</text>
-<path d="M325 1803 C480 1803 530 2027.08 690 2027.08" fill="none" stroke="#9d3e61" stroke-width="3.30" opacity=".82"/></g>
+<text x="301" y="1747.44" font-size="16" font-weight="700" fill="#9d3e61" text-anchor="middle">4</text>
+<path d="M325 1742 C480 1742 530 1975.93 690 1975.93" fill="none" stroke="#9d3e61" stroke-width="3.30" opacity=".82"/></g>
 <g data-source="exercise-world-microelectronics" data-target="exercise-world-water-supply"><title>Microelectronics → Water supply · receives-water-from × 7</title>
-<text x="301" y="1935.44" font-size="16" font-weight="700" fill="#9d3e61" text-anchor="middle">7</text>
-<path d="M325 1930 C480 1930 530 2027.08 690 2027.08" fill="none" stroke="#9d3e61" stroke-width="3.95" opacity=".82"/></g>
+<text x="301" y="1852.44" font-size="16" font-weight="700" fill="#9d3e61" text-anchor="middle">7</text>
+<path d="M325 1847 C480 1847 530 1975.93 690 1975.93" fill="none" stroke="#9d3e61" stroke-width="3.95" opacity=".82"/></g>
 <g data-source="exercise-world-civil-humanitarian" data-target="exercise-world-water-supply"><title>Civil &amp; humanitarian → Water supply · receives-water-from × 12</title>
-<text x="301" y="2040.44" font-size="16" font-weight="700" fill="#9d3e61" text-anchor="middle">12</text>
-<path d="M325 2035 C480 2035 530 2027.08 690 2027.08" fill="none" stroke="#9d3e61" stroke-width="4.76" opacity=".82"/></g>
-<path d="M690 2021.08 l13 6 -13 6 Z" fill="#9d3e61"/>
-<text x="728" y="2032.18" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Water supply</text>
-<text x="995" y="2033.2" font-size="18" font-weight="700" fill="#9d3e61" text-anchor="end">29</text>
-<g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-electricity"><title>Nuclear arsenals → Electricity · has-index-entry × 1</title>
+<text x="301" y="2062.44" font-size="16" font-weight="700" fill="#9d3e61" text-anchor="middle">12</text>
+<path d="M325 2057 C480 2057 530 1975.93 690 1975.93" fill="none" stroke="#9d3e61" stroke-width="4.76" opacity=".82"/></g>
+<path d="M690 1969.93 l13 6 -13 6 Z" fill="#9d3e61"/>
+<text x="728" y="1981.03" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Water supply</text>
+<text x="995" y="1982.05" font-size="18" font-weight="700" fill="#9d3e61" text-anchor="end">29</text>
+<g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-datacenters"><title>Nuclear arsenals → Data centers · has-index-entry × 1</title>
 <text x="301" y="917.44" font-size="16" font-weight="700" fill="#11796e" text-anchor="middle">1</text>
-<path d="M325 912 C480 912 530 2107.85 690 2107.85" fill="none" stroke="#11796e" stroke-width="2.30" opacity=".82"/></g>
-<g data-source="exercise-world-oil-refining" data-target="exercise-world-electricity"><title>Oil refining → Electricity · draws-power-from × 6, supplies-fuel-to × 1</title>
-<text x="301" y="1122.44" font-size="16" font-weight="700" fill="#11796e" text-anchor="middle">7</text>
-<path d="M325 1117 C480 1117 530 2107.85 690 2107.85" fill="none" stroke="#11796e" stroke-width="3.95" opacity=".82"/></g>
-<g data-source="exercise-world-chemical-industry" data-target="exercise-world-electricity"><title>Chemical industry → Electricity · draws-power-from × 6</title>
-<text x="301" y="1376.44" font-size="16" font-weight="700" fill="#11796e" text-anchor="middle">6</text>
-<path d="M325 1371 C480 1371 530 2107.85 690 2107.85" fill="none" stroke="#11796e" stroke-width="3.75" opacity=".82"/></g>
-<g data-source="exercise-world-agriculture" data-target="exercise-world-electricity"><title>Agriculture → Electricity · draws-power-from × 12</title>
-<text x="301" y="1830.44" font-size="16" font-weight="700" fill="#11796e" text-anchor="middle">12</text>
-<path d="M325 1825 C480 1825 530 2107.85 690 2107.85" fill="none" stroke="#11796e" stroke-width="4.76" opacity=".82"/></g>
-<g data-source="exercise-world-microelectronics" data-target="exercise-world-electricity"><title>Microelectronics → Electricity · draws-power-from × 20</title>
-<text x="301" y="1957.44" font-size="16" font-weight="700" fill="#11796e" text-anchor="middle">20</text>
-<path d="M325 1952 C480 1952 530 2107.85 690 2107.85" fill="none" stroke="#11796e" stroke-width="5.77" opacity=".82"/></g>
-<g data-source="exercise-world-civil-humanitarian" data-target="exercise-world-electricity"><title>Civil &amp; humanitarian → Electricity · draws-power-from × 12</title>
-<text x="301" y="2062.44" font-size="16" font-weight="700" fill="#11796e" text-anchor="middle">12</text>
-<path d="M325 2057 C480 2057 530 2107.85 690 2107.85" fill="none" stroke="#11796e" stroke-width="4.76" opacity=".82"/></g>
-<g data-source="exercise-world-water-supply" data-target="exercise-world-electricity"><title>Water supply → Electricity · draws-power-from × 6</title>
-<text x="301" y="2123.44" font-size="16" font-weight="700" fill="#11796e" text-anchor="middle">6</text>
-<path d="M325 2118 C480 2118 530 2107.85 690 2107.85" fill="none" stroke="#11796e" stroke-width="3.75" opacity=".82"/></g>
-<g data-source="exercise-world-datacenters" data-target="exercise-world-electricity"><title>Data centers → Electricity · draws-from × 10</title>
-<text x="301" y="2162.44" font-size="16" font-weight="700" fill="#11796e" text-anchor="middle">10</text>
-<path d="M325 2157 C480 2157 530 2107.85 690 2107.85" fill="none" stroke="#11796e" stroke-width="4.46" opacity=".82"/></g>
-<path d="M690 2101.85 l13 6 -13 6 Z" fill="#11796e"/>
-<text x="728" y="2112.95" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Electricity</text>
-<text x="995" y="2113.97" font-size="18" font-weight="700" fill="#11796e" text-anchor="end">74</text>
-<g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-telecom"><title>Nuclear arsenals → Telecom · has-index-entry × 1</title>
+<path d="M325 912 C480 912 530 2054.52 690 2054.52" fill="none" stroke="#11796e" stroke-width="2.30" opacity=".82"/></g>
+<g data-source="exercise-world-microelectronics" data-target="exercise-world-datacenters"><title>Microelectronics → Data centers · supplies × 1</title>
+<text x="301" y="1874.44" font-size="16" font-weight="700" fill="#11796e" text-anchor="middle">1</text>
+<path d="M325 1869 C480 1869 530 2054.52 690 2054.52" fill="none" stroke="#11796e" stroke-width="2.30" opacity=".82"/></g>
+<g data-source="exercise-world-arms-manufacturers" data-target="exercise-world-datacenters"><title>Arms manufacturers → Data centers · hosted-at × 1</title>
+<text x="301" y="1979.44" font-size="16" font-weight="700" fill="#11796e" text-anchor="middle">1</text>
+<path d="M325 1974 C480 1974 530 2054.52 690 2054.52" fill="none" stroke="#11796e" stroke-width="2.30" opacity=".82"/></g>
+<path d="M690 2048.52 l13 6 -13 6 Z" fill="#11796e"/>
+<text x="728" y="2059.62" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Data centers</text>
+<text x="995" y="2060.64" font-size="18" font-weight="700" fill="#11796e" text-anchor="end">3</text>
+<g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-electricity"><title>Nuclear arsenals → Electricity · has-index-entry × 1</title>
 <text x="301" y="939.44" font-size="16" font-weight="700" fill="#425dad" text-anchor="middle">1</text>
-<path d="M325 934 C480 934 530 2188.62 690 2188.62" fill="none" stroke="#425dad" stroke-width="2.30" opacity=".82"/></g>
-<g data-source="exercise-world-satellite-navigation" data-target="exercise-world-telecom"><title>Satellite navigation → Telecom · associated-with × 2</title>
-<text x="301" y="1061.44" font-size="16" font-weight="700" fill="#425dad" text-anchor="middle">2</text>
-<path d="M325 1056 C480 1056 530 2188.62 690 2188.62" fill="none" stroke="#425dad" stroke-width="2.71" opacity=".82"/></g>
-<g data-source="exercise-world-arms-manufacturers" data-target="exercise-world-telecom"><title>Arms manufacturers → Telecom · uses-telecom-provider × 3</title>
-<text x="301" y="1686.44" font-size="16" font-weight="700" fill="#425dad" text-anchor="middle">3</text>
-<path d="M325 1681 C480 1681 530 2188.62 690 2188.62" fill="none" stroke="#425dad" stroke-width="3.03" opacity=".82"/></g>
-<g data-source="exercise-world-microelectronics" data-target="exercise-world-telecom"><title>Microelectronics → Telecom · uses-telecom-provider × 7</title>
-<text x="301" y="1979.44" font-size="16" font-weight="700" fill="#425dad" text-anchor="middle">7</text>
-<path d="M325 1974 C480 1974 530 2188.62 690 2188.62" fill="none" stroke="#425dad" stroke-width="3.95" opacity=".82"/></g>
-<g data-source="exercise-world-civil-humanitarian" data-target="exercise-world-telecom"><title>Civil &amp; humanitarian → Telecom · uses-telecom-provider × 12</title>
+<path d="M325 934 C480 934 530 2133.11 690 2133.11" fill="none" stroke="#425dad" stroke-width="2.30" opacity=".82"/></g>
+<g data-source="exercise-world-chemical-industry" data-target="exercise-world-electricity"><title>Chemical industry → Electricity · draws-power-from × 6</title>
+<text x="301" y="1254.44" font-size="16" font-weight="700" fill="#425dad" text-anchor="middle">6</text>
+<path d="M325 1249 C480 1249 530 2133.11 690 2133.11" fill="none" stroke="#425dad" stroke-width="3.75" opacity=".82"/></g>
+<g data-source="exercise-world-oil-refining" data-target="exercise-world-electricity"><title>Oil refining → Electricity · draws-power-from × 6, supplies-fuel-to × 1</title>
+<text x="301" y="1664.44" font-size="16" font-weight="700" fill="#425dad" text-anchor="middle">7</text>
+<path d="M325 1659 C480 1659 530 2133.11 690 2133.11" fill="none" stroke="#425dad" stroke-width="3.95" opacity=".82"/></g>
+<g data-source="exercise-world-agriculture" data-target="exercise-world-electricity"><title>Agriculture → Electricity · draws-power-from × 12</title>
+<text x="301" y="1769.44" font-size="16" font-weight="700" fill="#425dad" text-anchor="middle">12</text>
+<path d="M325 1764 C480 1764 530 2133.11 690 2133.11" fill="none" stroke="#425dad" stroke-width="4.76" opacity=".82"/></g>
+<g data-source="exercise-world-microelectronics" data-target="exercise-world-electricity"><title>Microelectronics → Electricity · draws-power-from × 20</title>
+<text x="301" y="1896.44" font-size="16" font-weight="700" fill="#425dad" text-anchor="middle">20</text>
+<path d="M325 1891 C480 1891 530 2133.11 690 2133.11" fill="none" stroke="#425dad" stroke-width="5.77" opacity=".82"/></g>
+<g data-source="exercise-world-civil-humanitarian" data-target="exercise-world-electricity"><title>Civil &amp; humanitarian → Electricity · draws-power-from × 12</title>
 <text x="301" y="2084.44" font-size="16" font-weight="700" fill="#425dad" text-anchor="middle">12</text>
-<path d="M325 2079 C480 2079 530 2188.62 690 2188.62" fill="none" stroke="#425dad" stroke-width="4.76" opacity=".82"/></g>
+<path d="M325 2079 C480 2079 530 2133.11 690 2133.11" fill="none" stroke="#425dad" stroke-width="4.76" opacity=".82"/></g>
+<g data-source="exercise-world-water-supply" data-target="exercise-world-electricity"><title>Water supply → Electricity · draws-power-from × 6</title>
+<text x="301" y="2145.44" font-size="16" font-weight="700" fill="#425dad" text-anchor="middle">6</text>
+<path d="M325 2140 C480 2140 530 2133.11 690 2133.11" fill="none" stroke="#425dad" stroke-width="3.75" opacity=".82"/></g>
+<g data-source="exercise-world-datacenters" data-target="exercise-world-electricity"><title>Data centers → Electricity · draws-from × 10</title>
+<text x="301" y="2184.44" font-size="16" font-weight="700" fill="#425dad" text-anchor="middle">10</text>
+<path d="M325 2179 C480 2179 530 2133.11 690 2133.11" fill="none" stroke="#425dad" stroke-width="4.46" opacity=".82"/></g>
+<path d="M690 2127.11 l13 6 -13 6 Z" fill="#425dad"/>
+<text x="728" y="2138.21" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Electricity</text>
+<text x="995" y="2139.23" font-size="18" font-weight="700" fill="#425dad" text-anchor="end">74</text>
+<g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-telecom"><title>Nuclear arsenals → Telecom · has-index-entry × 1</title>
+<text x="301" y="961.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">1</text>
+<path d="M325 956 C480 956 530 2211.7 690 2211.7" fill="none" stroke="#b25324" stroke-width="2.30" opacity=".82"/></g>
+<g data-source="exercise-world-satellite-navigation" data-target="exercise-world-telecom"><title>Satellite navigation → Telecom · associated-with × 2</title>
+<text x="301" y="1083.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">2</text>
+<path d="M325 1078 C480 1078 530 2211.7 690 2211.7" fill="none" stroke="#b25324" stroke-width="2.71" opacity=".82"/></g>
+<g data-source="exercise-world-microelectronics" data-target="exercise-world-telecom"><title>Microelectronics → Telecom · uses-telecom-provider × 7</title>
+<text x="301" y="1918.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">7</text>
+<path d="M325 1913 C480 1913 530 2211.7 690 2211.7" fill="none" stroke="#b25324" stroke-width="3.95" opacity=".82"/></g>
+<g data-source="exercise-world-arms-manufacturers" data-target="exercise-world-telecom"><title>Arms manufacturers → Telecom · uses-telecom-provider × 3</title>
+<text x="301" y="2001.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">3</text>
+<path d="M325 1996 C480 1996 530 2211.7 690 2211.7" fill="none" stroke="#b25324" stroke-width="3.03" opacity=".82"/></g>
+<g data-source="exercise-world-civil-humanitarian" data-target="exercise-world-telecom"><title>Civil &amp; humanitarian → Telecom · uses-telecom-provider × 12</title>
+<text x="301" y="2106.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">12</text>
+<path d="M325 2101 C480 2101 530 2211.7 690 2211.7" fill="none" stroke="#b25324" stroke-width="4.76" opacity=".82"/></g>
 <g data-source="exercise-world-datacenters" data-target="exercise-world-telecom"><title>Data centers → Telecom · local-handoff-to × 8, operated-by × 3, owned-by × 4, provided-by × 14, uses-fiber-route × 13</title>
-<text x="301" y="2184.44" font-size="16" font-weight="700" fill="#425dad" text-anchor="middle">42</text>
-<path d="M325 2179 C480 2179 530 2188.62 690 2188.62" fill="none" stroke="#425dad" stroke-width="7.78" opacity=".82"/></g>
+<text x="301" y="2206.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">42</text>
+<path d="M325 2201 C480 2201 530 2211.7 690 2211.7" fill="none" stroke="#b25324" stroke-width="7.78" opacity=".82"/></g>
 <g data-source="exercise-world-satellite-communications" data-target="exercise-world-telecom"><title>Satellite communications → Telecom · hands-off-to × 7, provides-fallback-for × 2</title>
-<text x="301" y="2223.44" font-size="16" font-weight="700" fill="#425dad" text-anchor="middle">9</text>
-<path d="M325 2218 C480 2218 530 2188.62 690 2188.62" fill="none" stroke="#425dad" stroke-width="4.30" opacity=".82"/></g>
-<path d="M690 2182.62 l13 6 -13 6 Z" fill="#425dad"/>
-<text x="728" y="2193.72" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Telecom</text>
-<text x="995" y="2194.74" font-size="18" font-weight="700" fill="#425dad" text-anchor="end">76</text>
-<path d="M32 2252 H1008" stroke="#cad6de"/>
-<text x="32" y="2287.42" font-size="13" font-weight="400" fill="#51677a" text-anchor="start">Source: Synthetic Exercise World  ·  CC BY 4.0  ·  Each link follows related[].dest-uuid.</text>
+<text x="301" y="2245.44" font-size="16" font-weight="700" fill="#b25324" text-anchor="middle">9</text>
+<path d="M325 2240 C480 2240 530 2211.7 690 2211.7" fill="none" stroke="#b25324" stroke-width="4.30" opacity=".82"/></g>
+<path d="M690 2205.7 l13 6 -13 6 Z" fill="#b25324"/>
+<text x="728" y="2216.8" font-size="15" font-weight="600" fill="#162f46" text-anchor="start">Telecom</text>
+<text x="995" y="2217.82" font-size="18" font-weight="700" fill="#b25324" text-anchor="end">76</text>
+<path d="M32 2274 H1008" stroke="#cad6de"/>
+<text x="32" y="2309.42" font-size="13" font-weight="400" fill="#51677a" text-anchor="start">Source: Synthetic Exercise World  ·  CC BY 4.0  ·  Each link follows related[].dest-uuid.</text>
 </svg>

@@ -60,6 +60,7 @@ strong{display:inline-block;color:#10685f;background:#e1f4ef;border-radius:4px;p
 <label>Scope<select id="scope">
 <option value="cross">Cross-extension</option>
 <option value="within">Internal</option>
+<option value="attack">To MITRE ATT&amp;CK</option>
 <option value="base">To base world</option>
 <option value="root">Root collections</option>
 <option value="">All local links</option>
@@ -86,6 +87,7 @@ const overviewHint = field('hint').textContent;
 const views = new Map(Array.from(document.querySelectorAll('template[data-group]'),
   view => [view.dataset.group, view.content.firstElementChild]));
 function nameOf(key) {
+  if (key === 'mitre-attack-pattern') return 'MITRE ATT&CK';
   if (key === 'exercise-world') return 'Base world';
   const slug = key.slice('exercise-world-'.length);
   if (slug === 'datacenters') return 'Data centers';
@@ -96,6 +98,7 @@ const links = edges.map(([from, role, to]) => {
   const source = nodes[from].group, target = nodes[to].group;
   let scope = 'cross';
   if (groups[source].scope === 'root' || groups[target]?.scope === 'root') scope = 'root';
+  else if (target === 'mitre-attack-pattern') scope = 'attack';
   else if (target === 'exercise-world') scope = 'base';
   else if (source === target) scope = 'within';
   const search = [from, to, nodes[from].value, nodes[to].value, role, source, target].join(' ').toLowerCase();

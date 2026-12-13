@@ -1,0 +1,9 @@
+{
+  "description": "Fictional Enterprise ATT&CK technique assignments for comparing Nacre threat actors in attribution exercises.",
+  "icon": "user-secret",
+  "name": "Synthetic Exercise World - Threat Actors",
+  "namespace": "misp",
+  "type": "exercise-world-threat-actors",
+  "uuid": "caebc691-c0b4-5c1b-9dce-f98c859dba92",
+  "version": 1
+}

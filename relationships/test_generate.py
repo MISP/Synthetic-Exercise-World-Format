@@ -154,6 +154,41 @@ class RelationshipTests(unittest.TestCase):
             self.assertIn(f'<template data-group="{key}">', files["explorer.html"])
         self.assertIn(files["microelectronics.svg"], files["explorer.html"])
 
+    def test_actor_assignments(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        nodes = data["nodes"]
+        profiles = {uid: set() for uid, item in nodes.items() if item["group"] == generate.ACTORS}
+        for src, role, dst in data["edges"]:
+            if src in profiles and role == "uses":
+                self.assertEqual(nodes[dst]["group"], generate.ATTACK)
+                profiles[src].add(nodes[dst]["external_id"])
+        self.assertEqual(len(profiles), 20)
+        self.assertEqual(len(set.union(*profiles.values())), 35)
+        for uid, ids in profiles.items():
+            others = set().union(*(v for k, v in profiles.items() if k != uid))
+            self.assertEqual(len(ids - others), 1)
+            self.assertEqual(len(ids & others), 6)
+        _, pairs = generate.cross_links(data)
+        self.assertFalse(any(generate.ATTACK in pair for pair in pairs))
+
+    def test_actor_validation(self):
+        actors = {uid(1): {"value": "TA-700 Example"}}
+        patterns = {uid(2): {"external_id": "T1005"}}
+        profile = {"value": "TA-700 Example · exercise profile",
+                   "meta": {"actor-id": ["TA-700"], "technique-id": ["T1005"], "mapping-status": ["synthetic"]},
+                   "related": [{"type": "models-role-of", "dest-uuid": uid(1)},
+                               {"type": "uses", "dest-uuid": uid(2)}]}
+        generate.check_profiles([profile], actors, patterns)
+        with self.assertRaisesRegex(ValueError, "Missing threat actor"):
+            generate.check_profiles([], actors, patterns)
+        with self.assertRaisesRegex(ValueError, "distinct base actor"):
+            generate.check_profiles([profile, profile], actors, patterns)
+        with self.assertRaisesRegex(ValueError, "technique UUIDs"):
+            generate.check_profiles([profile], actors, {})
+        profile["meta"]["technique-id"] = ["T1039"]
+        with self.assertRaisesRegex(ValueError, "ID and UUID mismatch"):
+            generate.check_profiles([profile], actors, patterns)
+
     def test_all_published_outputs(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
         for filename, body in generate.render(data).items():

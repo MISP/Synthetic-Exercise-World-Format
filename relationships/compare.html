@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nacre · Compare threat actors</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#183149;background:#f1f5f8;font:16px/1.5 system-ui,sans-serif}
+header{background:#102334;color:white;padding:28px max(5%,(100% - 1280px)/2)}
+h1,h2,p{margin:0}
+header p:first-child{color:#8ce7ce;font-weight:700;font-size:.8rem;letter-spacing:.13em}
+h1{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.2;margin:.4rem 0}
+h2{font-size:1.1rem}
+main{width:min(94%,1280px);margin:24px auto;display:grid;grid-template-columns:285px minmax(0,1fr);gap:20px;align-items:start}
+section,aside{background:white;border:1px solid #d5e0e6;border-radius:12px;padding:18px}
+.bar,.filters{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.bar{justify-content:space-between}
+button,input,select{font:inherit;color:inherit;min-width:0;max-width:100%;accent-color:#087764}
+button,select,input[type=search]{border:1px solid #9bb3c0;border-radius:6px;padding:.42rem .65rem;background:white}
+button,input[type=checkbox],select,label{cursor:pointer}
+input[type=checkbox]{width:17px;height:17px;margin:0 6px 0 0;vertical-align:middle}
+button:hover,#people label:hover{background:#e5f6f1}
+button:disabled{opacity:.55;cursor:default}
+#people{margin-top:12px;max-height:76vh;overflow:auto}
+#people label{display:block;padding:7px 4px;font-size:.9rem;border-radius:4px}
+#people label:has(:checked){background:#e1f4ef;color:#075b50;font-weight:600}
+.filters{margin:12px 0 16px}
+.filters>*{flex:1 1 190px}
+#export{color:white;background:#096c60;border-color:#096c60}
+small,.hint{color:#465f74;font-size:.875rem}
+#matches{border-left:4px solid #087764;padding:12px 14px;background:#eff8f6;margin:14px 0}
+#clues button{margin:6px 6px 4px 0;font-size:.88rem}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+td,th{text-align:left;vertical-align:top;padding:10px 6px;border-bottom:1px solid #d5e0e6}
+th{font-size:.83rem;color:#42596b}
+td:first-child{width:38%;overflow-wrap:anywhere}
+td label{display:block;color:#07695e;font-weight:700}
+td:last-child{width:5ch;text-align:center}
+.tag{display:inline-block;margin:2px;padding:2px 6px;border-radius:4px;background:#e8eef3;font-variant-numeric:tabular-nums;font-size:.85rem}
+.chosen{color:#fff;background:#166e64;font-weight:600}
+footer{margin-top:20px;font-size:.85rem;color:#536777}
+@media(max-width:850px){main{grid-template-columns:minmax(0,1fr)}#people{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));max-height:200px}section,aside{padding:12px}td,th{padding:8px 3px}td:first-child{width:44%}.tag{font-size:.76rem}td label{font-size:.83rem}}
+</style>
+</head>
+<body>
+<header>
+<p>NACRE &nbsp; / &nbsp; CTI EXERCISES</p>
+<h1>Compare threat actors</h1>
+<p>Explore fictional assignments of MITRE ATT&amp;CK techniques. A match alone cannot establish attribution.</p>
+</header>
+<main>
+<aside>
+<div class="bar"><h2>Actors <span id="selected"></span></h2><div>
+<button id="all">All</button> <button id="clear">Clear</button></div></div>
+<div id="people"></div>
+</aside>
+<section>
+<div class="bar"><h2 id="count" aria-live="polite"></h2><button id="export">Download CSV</button></div>
+<div class="filters">
+<select id="mode" aria-label="Technique filter">
+<option value="any">Any selected actor</option>
+<option value="every">Every selected actor</option>
+<option value="unique">Unique in Nacre</option>
+<option value="shared">Shared in Nacre</option>
+</select>
+<input type="search" id="search" placeholder="Technique name, ID or UUID" aria-label="Find a technique">
+</div>
+<p class="hint">Green tags show selected actors. The count includes all Nacre profiles. Tick technique IDs to test a set of exercise clues.</p>
+<div id="matches">
+<div class="bar"><strong id="summary" aria-live="polite"></strong><button id="reset">Clear clues</button></div>
+<div id="clues"></div><p id="candidates"></p>
+</div>
+<table>
+<thead><tr><th>Technique</th><th>All matching actors</th><th>Total</th></tr></thead>
+<tbody></tbody>
+</table>
+<footer>Source · MISP Galaxy 779b780 · MITRE ATT&amp;CK® for Enterprise. Exact IDs only. The CSV includes all matches for visible techniques and marks selected actors.</footer>
+</section>
+</main>
+<script type="application/json" id="data">[{"id": "T1005", "name": "Data from Local System", "uuid": "3c4a2599-71ee-4405-ba1e-0e28414b4bc5", "actors": ["TA-700 Obsidian Jackal", "TA-703 Violet Hydra", "TA-705 Cobalt Jackal", "TA-708 Sable Hydra", "TA-715 Cobalt Jackal", "TA-718 Sable Hydra"]}, {"id": "T1025", "name": "Data from Removable Media", "uuid": "1b7ba276-eedc-4951-a762-0ceea2c030ec", "actors": ["TA-708 Sable Hydra"]}, {"id": "T1039", "name": "Data from Network Shared Drive", "uuid": "ae676644-d2d2-41b7-af7e-9bed1b55898c", "actors": ["TA-700 Obsidian Jackal", "TA-703 Violet Hydra", "TA-708 Sable Hydra", "TA-710 Obsidian Jackal", "TA-713 Violet Hydra", "TA-718 Sable Hydra"]}, {"id": "T1113", "name": "Screen Capture", "uuid": "0259baeb-9f63-4c69-bf10-eb038c390688", "actors": ["TA-700 Obsidian Jackal", "TA-702 Crimson Rook", "TA-704 Amber Drift", "TA-705 Cobalt Jackal", "TA-708 Sable Hydra", "TA-713 Violet Hydra", "TA-714 Amber Drift", "TA-715 Cobalt Jackal", "TA-717 Ivory Rook"]}, {"id": "T1114.001", "name": "Local Email Collection", "uuid": "1e9eb839-294b-48cc-b0d3-c45555a2a004", "actors": ["TA-700 Obsidian Jackal"]}, {"id": "T1114.002", "name": "Remote Email Collection", "uuid": "b4694861-542c-48ea-9eb1-10d356e7140a", "actors": ["TA-710 Obsidian Jackal"]}, {"id": "T1119", "name": "Automated Collection", "uuid": "30208d3e-0d6b-43c8-883e-44462a514619", "actors": ["TA-703 Violet Hydra", "TA-705 Cobalt Jackal", "TA-708 Sable Hydra", "TA-710 Obsidian Jackal", "TA-711 Silver Mantis", "TA-713 Violet Hydra", "TA-715 Cobalt Jackal", "TA-718 Sable Hydra", "TA-719 Copper Drift"]}, {"id": "T1123", "name": "Audio Capture", "uuid": "1035cdf2-3e5f-446f-a7a7-e8f6d7925967", "actors": ["TA-705 Cobalt Jackal"]}, {"id": "T1125", "name": "Video Capture", "uuid": "6faf650d-bf31-4eb4-802d-1000cf38efaf", "actors": ["TA-715 Cobalt Jackal"]}, {"id": "T1213.001", "name": "Confluence", "uuid": "7ad38ef1-381a-406d-872a-38b136eb5ecc", "actors": ["TA-713 Violet Hydra"]}, {"id": "T1213.003", "name": "Code Repositories", "uuid": "cff94884-3b1c-4987-a70b-6d5643c621c3", "actors": ["TA-703 Violet Hydra"]}, {"id": "T1213.004", "name": "Customer Relationship Management Software", "uuid": "bbfbb096-6561-4d7d-aa2c-a5ee8e44c696", "actors": ["TA-719 Copper Drift"]}, {"id": "T1213.005", "name": "Messaging Applications", "uuid": "fb75213f-cfb0-40bf-a02f-3bad93d6601e", "actors": ["TA-704 Amber Drift"]}, {"id": "T1213.006", "name": "Databases", "uuid": "248d3fe1-7fe1-4d71-91c7-8bb7ef35cad3", "actors": ["TA-718 Sable Hydra"]}, {"id": "T1489", "name": "Service Stop", "uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b", "actors": ["TA-701 Silver Mantis", "TA-702 Crimson Rook", "TA-706 Onyx Mantis", "TA-707 Ivory Rook", "TA-711 Silver Mantis", "TA-716 Onyx Mantis", "TA-717 Ivory Rook"]}, {"id": "T1491.001", "name": "Internal Defacement", "uuid": "8c41090b-aa47-4331-986b-8c9a51a91103", "actors": ["TA-702 Crimson Rook", "TA-706 Onyx Mantis", "TA-709 Copper Drift", "TA-712 Crimson Rook", "TA-716 Onyx Mantis", "TA-717 Ivory Rook"]}, {"id": "T1491.002", "name": "External Defacement", "uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3", "actors": ["TA-701 Silver Mantis", "TA-702 Crimson Rook", "TA-704 Amber Drift", "TA-707 Ivory Rook", "TA-709 Copper Drift", "TA-712 Crimson Rook", "TA-714 Amber Drift", "TA-717 Ivory Rook", "TA-719 Copper Drift"]}, {"id": "T1496.001", "name": "Compute Hijacking", "uuid": "a718a0c8-5768-41a1-9958-a1cc3f995e99", "actors": ["TA-711 Silver Mantis"]}, {"id": "T1496.002", "name": "Bandwidth Hijacking", "uuid": "718cb208-6446-4572-a2f0-9c799c60091e", "actors": ["TA-716 Onyx Mantis"]}, {"id": "T1498", "name": "Network Denial of Service", "uuid": "d74c4a7e-ffbf-432f-9365-7ebf1f787cab", "actors": ["TA-702 Crimson Rook"]}, {"id": "T1499", "name": "Endpoint Denial of Service", "uuid": "c675646d-e204-4aa8-978d-e3d6d65885c4", "actors": ["TA-707 Ivory Rook"]}, {"id": "T1529", "name": "System Shutdown/Reboot", "uuid": "ff73aa03-0090-4464-83ac-f89e233c02bc", "actors": ["TA-706 Onyx Mantis"]}, {"id": "T1530", "name": "Data from Cloud Storage", "uuid": "3298ce88-1628-43b1-87d9-0b5336b193d7", "actors": ["TA-703 Violet Hydra", "TA-705 Cobalt Jackal", "TA-709 Copper Drift", "TA-710 Obsidian Jackal", "TA-711 Silver Mantis", "TA-713 Violet Hydra", "TA-715 Cobalt Jackal", "TA-716 Onyx Mantis", "TA-718 Sable Hydra"]}, {"id": "T1531", "name": "Account Access Removal", "uuid": "b24e2a20-3b3d-4bf0-823b-1ed765398fb0", "actors": ["TA-701 Silver Mantis", "TA-706 Onyx Mantis", "TA-707 Ivory Rook", "TA-711 Silver Mantis", "TA-712 Crimson Rook", "TA-714 Amber Drift", "TA-716 Onyx Mantis"]}, {"id": "T1560.001", "name": "Archive via Utility", "uuid": "00f90846-cbd1-4fc5-9233-df5c2bf2a662", "actors": ["TA-700 Obsidian Jackal", "TA-703 Violet Hydra", "TA-705 Cobalt Jackal", "TA-708 Sable Hydra", "TA-710 Obsidian Jackal", "TA-713 Violet Hydra", "TA-718 Sable Hydra"]}, {"id": "T1565.001", "name": "Stored Data Manipulation", "uuid": "1cfcb312-b8d7-47a4-b560-4b16cc677292", "actors": ["TA-701 Silver Mantis", "TA-704 Amber Drift", "TA-706 Onyx Mantis", "TA-709 Copper Drift", "TA-711 Silver Mantis", "TA-712 Crimson Rook", "TA-714 Amber Drift", "TA-716 Onyx Mantis", "TA-719 Copper Drift"]}, {"id": "T1565.002", "name": "Transmitted Data Manipulation", "uuid": "d0613359-5781-4fd2-b5be-c269270be1f6", "actors": ["TA-709 Copper Drift"]}, {"id": "T1565.003", "name": "Runtime Data Manipulation", "uuid": "32ad5c86-2bcf-47d8-8fdc-d7f3d79a7490", "actors": ["TA-717 Ivory Rook"]}, {"id": "T1566.001", "name": "Spearphishing Attachment", "uuid": "2e34237d-8574-43f6-aace-ae2915de8597", "actors": ["TA-700 Obsidian Jackal", "TA-705 Cobalt Jackal", "TA-706 Onyx Mantis", "TA-708 Sable Hydra", "TA-710 Obsidian Jackal", "TA-711 Silver Mantis", "TA-713 Violet Hydra"]}, {"id": "T1566.002", "name": "Spearphishing Link", "uuid": "2b742742-28c3-4e1b-bab7-8350d6300fa7", "actors": ["TA-701 Silver Mantis", "TA-703 Violet Hydra", "TA-704 Amber Drift", "TA-707 Ivory Rook", "TA-715 Cobalt Jackal", "TA-716 Onyx Mantis", "TA-717 Ivory Rook", "TA-719 Copper Drift"]}, {"id": "T1566.003", "name": "Spearphishing via Service", "uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317", "actors": ["TA-702 Crimson Rook", "TA-704 Amber Drift", "TA-707 Ivory Rook", "TA-709 Copper Drift", "TA-712 Crimson Rook", "TA-714 Amber Drift", "TA-717 Ivory Rook", "TA-718 Sable Hydra", "TA-719 Copper Drift"]}, {"id": "T1566.004", "name": "Spearphishing Voice", "uuid": "bb5e59c4-abe7-40c7-8196-e373cb1e5974", "actors": ["TA-714 Amber Drift"]}, {"id": "T1656", "name": "Impersonation", "uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada", "actors": ["TA-700 Obsidian Jackal", "TA-701 Silver Mantis", "TA-702 Crimson Rook", "TA-704 Amber Drift", "TA-706 Onyx Mantis", "TA-707 Ivory Rook", "TA-709 Copper Drift", "TA-710 Obsidian Jackal", "TA-712 Crimson Rook", "TA-714 Amber Drift", "TA-715 Cobalt Jackal", "TA-719 Copper Drift"]}, {"id": "T1657", "name": "Financial Theft", "uuid": "851e071f-208d-4c79-adc6-5974c85c78f3", "actors": ["TA-701 Silver Mantis"]}, {"id": "T1667", "name": "Email Bombing", "uuid": "bed81616-3dde-4685-be6e-ba9820f9a7ed", "actors": ["TA-712 Crimson Rook"]}]</script>
+<script>
+const el = id => document.getElementById(id);
+const rows = JSON.parse(el('data').textContent);
+const actors = [...new Set(rows.flatMap(r => r.actors))].sort();
+const selected = new Set(actors);
+const clues = new Set();
+let visible = [];
+function add(parent, tag, text = '') {
+  const item = document.createElement(tag);
+  item.textContent = text;
+  parent.append(item);
+  return item;
+}
+function checkbox(label, text, checked, onChange) {
+  const box = add(label, 'input');
+  box.type = 'checkbox';
+  box.checked = checked;
+  box.onchange = () => onChange(box.checked);
+  label.append(text);
+}
+function showCandidates() {
+  const matches = actors.filter(a => rows.every(r => !clues.has(r.id) || r.actors.includes(a)));
+  el('summary').textContent = clues.size ? matches.length + ' of ' + actors.length + ' match all clues' : 'No clues selected';
+  el('candidates').textContent = clues.size ? matches.join(' · ') : 'Clues are compared against every profile, even when filters change.';
+  el('reset').disabled = !clues.size;
+  el('clues').replaceChildren();
+  for (const id of clues) add(el('clues'), 'button', id+' ×').onclick = () => {clues.delete(id); render();};
+}
+function render() {
+  const mode = el('mode').value;
+  const query = el('search').value.toLowerCase().trim();
+  visible = rows.filter(r => {
+    const n = r.actors.filter(a => selected.has(a)).length;
+    return n && (mode !== 'every' || n === selected.size) &&
+      (mode !== 'unique' || r.actors.length === 1) && (mode !== 'shared' || r.actors.length > 1) &&
+      [r.name,r.id,r.uuid].some(v => v.toLowerCase().includes(query));
+  });
+  el('selected').textContent = '('+selected.size+')';
+  el('count').textContent = visible.length + (visible.length === 1 ? ' technique' : ' techniques');
+  el('export').disabled = !visible.length;
+  const table = document.querySelector('tbody');
+  table.replaceChildren();
+  if (!visible.length) add(add(table,'tr'),'td',selected.size ? 'No matches. Change the filter or search.' : 'Select at least one actor.').colSpan = 3;
+  for (const r of visible) {
+    const tr = add(table, 'tr');
+    const td = add(tr, 'td');
+    td.title = r.uuid;
+    checkbox(add(td,'label'), r.id, clues.has(r.id), checked => {
+      if (checked) clues.add(r.id); else clues.delete(r.id);
+      showCandidates();
+    });
+    td.append(r.name);
+    const list = add(tr,'td');
+    for (const a of r.actors) {
+      const tag = add(list,'span',a.split(' ')[0]);
+      tag.title = a;
+      tag.className = selected.has(a) ? 'tag chosen' : 'tag';
+    }
+    add(tr,'td',r.actors.length);
+  }
+  showCandidates();
+}
+for (const a of actors) checkbox(add(el('people'),'label'),a,true,checked => {
+  if (checked) selected.add(a); else selected.delete(a);
+  render();
+});
+function selectAll(on) {
+  for (const box of el('people').querySelectorAll('input')) box.checked = on;
+  selected.clear();
+  if (on) for (const a of actors) selected.add(a);
+  render();
+}
+el('all').onclick = () => selectAll(true);
+el('clear').onclick = () => selectAll(false);
+el('reset').onclick = () => {clues.clear(); render();};
+el('search').oninput = render;
+el('mode').onchange = render;
+el('export').onclick = () => {
+  const lines = [['actor','technique_id','technique','technique_uuid','actor_count','selected_actor','clue','mapping']];
+  for (const r of visible) for (const a of r.actors)
+    lines.push([a,r.id,r.name,r.uuid,r.actors.length,selected.has(a),clues.has(r.id),'synthetic']);
+  const csv = lines.map(row => row.map(v => '"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+  a.download = 'nacre-actor-techniques.csv';
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href),1000);
+};
+render();
+</script>
+</body>
+</html>

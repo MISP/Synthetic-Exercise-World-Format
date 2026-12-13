@@ -1,0 +1,105 @@
+# Nacre threat actors and ATT&CK techniques
+
+[Compare actors and export a CSV](../../relationships/compare.html) · [Explore Galaxy links](../../relationships/explorer.html?extension=threat-actors)
+
+Two actors share the name **Obsidian Jackal**. TA-700 and TA-710 share four technique IDs, but TA-700 shares five with TA-708 Sable Hydra. An analyst who starts with the codename may overlook a closer match.
+
+[![Pairwise counts of exact ATT&CK IDs shared by the 20 Nacre actors](../../relationships/actor-overlap.svg)](../../relationships/actor-overlap.svg)
+
+The base world supplies the 20 identities, origins, motivations and sophistication levels. It records targets and countries of operation without assigning ATT&CK techniques. This extension adds **140 fictional assignments** drawn from 35 MITRE ATT&CK® Enterprise techniques and sub-techniques. The selections give every actor six shared IDs and one unique ID. They describe the complete exercise roster for this edition. They make no claims about real groups or the attribution of existing Nacre incidents.
+
+## Choose clues for an exercise
+
+1. Open the [comparison tool](../../relationships/compare.html). Choose **Clear**, then select two or more actors by TA number. Use **Every selected actor** to find common clues.
+2. Switch to **Unique in Nacre** for clues assigned to exactly one of the 20 profiles. **Shared in Nacre** finds clues with at least two profiles worldwide, even when only one matching actor is selected.
+3. Tick technique IDs. The candidate list shows every actor matching **all** ticked clues. Changing filters keeps the clues. Use **Clear clues** to start a new case.
+4. Choose **Download CSV** for a facilitator key. It contains every actor assignment for the visible techniques, including unselected actors. The selected actor and clue flags identify your choices. With all actors and techniques visible the file contains 140 data rows.
+
+The comparison uses exact IDs. Sibling sub-techniques count separately. A parent ID is never inferred. Missing assignments mean only that the exercise profile omits the technique.
+
+## Complete actor register
+
+Each ID in the last column appears once across the whole roster. The middle column lists all other IDs assigned to that actor.
+
+| Base actor | Shared technique IDs | Unique ID |
+|---|---|---|
+| TA-700 Obsidian Jackal | T1005, T1039, T1113, T1560.001, T1566.001, T1656 | T1114.001 |
+| TA-701 Silver Mantis | T1489, T1491.002, T1531, T1565.001, T1566.002, T1656 | T1657 |
+| TA-702 Crimson Rook | T1113, T1489, T1491.001, T1491.002, T1566.003, T1656 | T1498 |
+| TA-703 Violet Hydra | T1005, T1039, T1119, T1530, T1560.001, T1566.002 | T1213.003 |
+| TA-704 Amber Drift | T1113, T1491.002, T1565.001, T1566.002, T1566.003, T1656 | T1213.005 |
+| TA-705 Cobalt Jackal | T1005, T1113, T1119, T1530, T1560.001, T1566.001 | T1123 |
+| TA-706 Onyx Mantis | T1489, T1491.001, T1531, T1565.001, T1566.001, T1656 | T1529 |
+| TA-707 Ivory Rook | T1489, T1491.002, T1531, T1566.002, T1566.003, T1656 | T1499 |
+| TA-708 Sable Hydra | T1005, T1039, T1113, T1119, T1560.001, T1566.001 | T1025 |
+| TA-709 Copper Drift | T1491.001, T1491.002, T1530, T1565.001, T1566.003, T1656 | T1565.002 |
+| TA-710 Obsidian Jackal | T1039, T1119, T1530, T1560.001, T1566.001, T1656 | T1114.002 |
+| TA-711 Silver Mantis | T1119, T1489, T1530, T1531, T1565.001, T1566.001 | T1496.001 |
+| TA-712 Crimson Rook | T1491.001, T1491.002, T1531, T1565.001, T1566.003, T1656 | T1667 |
+| TA-713 Violet Hydra | T1039, T1113, T1119, T1530, T1560.001, T1566.001 | T1213.001 |
+| TA-714 Amber Drift | T1113, T1491.002, T1531, T1565.001, T1566.003, T1656 | T1566.004 |
+| TA-715 Cobalt Jackal | T1005, T1113, T1119, T1530, T1566.002, T1656 | T1125 |
+| TA-716 Onyx Mantis | T1489, T1491.001, T1530, T1531, T1565.001, T1566.002 | T1496.002 |
+| TA-717 Ivory Rook | T1113, T1489, T1491.001, T1491.002, T1566.002, T1566.003 | T1565.003 |
+| TA-718 Sable Hydra | T1005, T1039, T1119, T1530, T1560.001, T1566.003 | T1213.006 |
+| TA-719 Copper Drift | T1119, T1491.002, T1565.001, T1566.002, T1566.003, T1656 | T1213.004 |
+
+## Technique index
+
+Use the numbers in the last column with the TA prefix. For instance, 700 means TA-700.
+
+| ATT&CK ID | Catalogue name | Actor numbers |
+|---|---|---|
+| T1005 | Data from Local System | 700, 703, 705, 708, 715, 718 |
+| T1025 | Data from Removable Media | 708 |
+| T1039 | Data from Network Shared Drive | 700, 703, 708, 710, 713, 718 |
+| T1113 | Screen Capture | 700, 702, 704, 705, 708, 713, 714, 715, 717 |
+| T1114.001 | Local Email Collection | 700 |
+| T1114.002 | Remote Email Collection | 710 |
+| T1119 | Automated Collection | 703, 705, 708, 710, 711, 713, 715, 718, 719 |
+| T1123 | Audio Capture | 705 |
+| T1125 | Video Capture | 715 |
+| T1213.001 | Confluence | 713 |
+| T1213.003 | Code Repositories | 703 |
+| T1213.004 | Customer Relationship Management Software | 719 |
+| T1213.005 | Messaging Applications | 704 |
+| T1213.006 | Databases | 718 |
+| T1489 | Service Stop | 701, 702, 706, 707, 711, 716, 717 |
+| T1491.001 | Internal Defacement | 702, 706, 709, 712, 716, 717 |
+| T1491.002 | External Defacement | 701, 702, 704, 707, 709, 712, 714, 717, 719 |
+| T1496.001 | Compute Hijacking | 711 |
+| T1496.002 | Bandwidth Hijacking | 716 |
+| T1498 | Network Denial of Service | 702 |
+| T1499 | Endpoint Denial of Service | 707 |
+| T1529 | System Shutdown/Reboot | 706 |
+| T1530 | Data from Cloud Storage | 703, 705, 709, 710, 711, 713, 715, 716, 718 |
+| T1531 | Account Access Removal | 701, 706, 707, 711, 712, 714, 716 |
+| T1560.001 | Archive via Utility | 700, 703, 705, 708, 710, 713, 718 |
+| T1565.001 | Stored Data Manipulation | 701, 704, 706, 709, 711, 712, 714, 716, 719 |
+| T1565.002 | Transmitted Data Manipulation | 709 |
+| T1565.003 | Runtime Data Manipulation | 717 |
+| T1566.001 | Spearphishing Attachment | 700, 705, 706, 708, 710, 711, 713 |
+| T1566.002 | Spearphishing Link | 701, 703, 704, 707, 715, 716, 717, 719 |
+| T1566.003 | Spearphishing via Service | 702, 704, 707, 709, 712, 714, 717, 718, 719 |
+| T1566.004 | Spearphishing Voice | 714 |
+| T1656 | Impersonation | 700, 701, 702, 704, 706, 707, 709, 710, 712, 714, 715, 719 |
+| T1657 | Financial Theft | 701 |
+| T1667 | Email Bombing | 712 |
+
+## Exercise case · Two Jackals
+
+A partner asks whether the two observations **T1566.001** and **T1560.001** in the [invoice exercise](../../misp-exercise/invoice-investigation.md) confirm TA-700. Treat the next two rounds as new fictional reports for this exercise. Keep the original incident assessment separate.
+
+**Participant task.** Record every matching profile. A second report adds T1039 and T1656. Revise the candidate list and explain why the codename alone cannot distinguish the remaining actors. A third report adds T1114.002. Write a one-sentence assessment that states what is still uncertain.
+
+**Facilitator check.** The first pair matches TA-700, TA-705, TA-708, TA-710 and TA-713. The second report narrows the set to TA-700 and TA-710. Only TA-710 matches the third report in this edition. The analyst still needs independent evidence linking the reports to each other and to the actor. For a conflicting report, add T1114.001 as well. No profile matches all six IDs. Ask participants to review the grouping of reports before naming an actor.
+
+## MISP Galaxy
+
+Load the [base world](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json) and the [MITRE ATT&CK pattern collection](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/mitre-attack-pattern.json) from the same pinned MISP Galaxy revision. Import the [Galaxy definition](galaxies/exercise-world-threat-actors.json) and [cluster collection](clusters/exercise-world-threat-actors.json) under type `exercise-world-threat-actors`.
+
+Each profile has a distinct UUID. Follow `models-role-of` to the original actor UUID for its existing `targets` and `operates-from` relationships. Each `uses` link points directly to a `mitre-attack-pattern` UUID. The profile’s `meta.technique-id` list mirrors those destinations by external ID. The `mapping-status` field marks every assignment as synthetic.
+
+The [relationship guide](../../relationships/README.md#threat-actors) explains how to verify the two source collections and rebuild the comparison. Profiles have no physical coordinates. The matrix replaces a geographic map for this extension.
+
+Technique names and identifiers come from [MITRE ATT&CK](https://attack.mitre.org/) via MISP Galaxy revision `779b780`. MITRE ATT&CK and ATT&CK are registered trademarks of The MITRE Corporation. See [MITRE’s terms of use](https://attack.mitre.org/resources/terms-of-use/).

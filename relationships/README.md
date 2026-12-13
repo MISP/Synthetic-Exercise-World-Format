@@ -4,6 +4,12 @@
 
 Choose an extension to see its relationships in both directions. Select a total or a bar to list the matching records, then search by name, UUID or relationship type. **Reset** clears the filters for that extension. Choose **All extensions** to return to the full graph.
 
+## Threat actors
+
+[Compare the 20 actor profiles](compare.html) or open the [threat actor guide](../extensions/threat-actors/README.md). In the [actor chart](explorer.html?extension=threat-actors), select **ATT&CK** to see 140 fictional `uses` links to 35 upstream patterns. Select **To base world** for the 20 original actor identities. Search for a full TA number to distinguish actors with the same codename.
+
+The [overlap matrix](actor-overlap.svg) counts exact IDs held in common by each pair. The comparison tool also checks any set of clues against the full roster. The Nacre Almanac indexes one profile. Its editorial link carries no attribution.
+
 ## Microelectronics
 
 [Explore the 288 links involving microelectronics](explorer.html?extension=microelectronics) or [read the manufacturing guide](../extensions/microelectronics/README.md). The 51 records describe six companies, 20 facilities and 25 products. They have 203 internal links, 31 references to base countries and companies, and 52 outgoing links to six extensions. Coast Moulding supplies chip trays to Inlet Package Works. The Nacre Almanac indexes one workstation.
@@ -38,9 +44,9 @@ The graph counts one link per source UUID, relationship type and destination UUI
 
 ## Relationship review
 
-The 27 extension galaxy and cluster pairs contain **481 records and 1,820 directed relationships**. Of these, 1,129 stay within their own extension, 322 point to the base world and 369 cross between extensions. Those 369 links cover 80 ordered extension pairs, 362 distinct ordered record pairs and 34 relationship types.
+The 28 extension galaxy and cluster pairs contain **501 records and 1,981 directed relationships**. Of these, 1,129 stay within their own extension, 342 point to the base world, 140 point to MITRE ATT&CK and 370 cross between extensions. Those 370 links cover 81 ordered extension pairs, 363 distinct ordered record pairs and 34 relationship types.
 
-**Publication links.** The [Nacre Almanac](../extensions/nuclear-arsenals/README.md) accounts for 35 cross-extension links. Ten declarations reference their country flags through `illustrated-by`. The edition’s 25 `has-index-entry` references identify other subjects in the publication. Of the other 334 links, 52 originate in [microelectronics](../extensions/microelectronics/README.md) and 28 connect [agriculture and food production](../extensions/agriculture/README.md) to utility districts, freight services and community recipients.
+**Publication links.** The [Nacre Almanac](../extensions/nuclear-arsenals/README.md) accounts for 36 cross-extension links. Ten declarations reference their country flags through `illustrated-by`. The edition’s 26 `has-index-entry` references identify other subjects in the publication. Of the other 334 links, 52 originate in [microelectronics](../extensions/microelectronics/README.md) and 28 connect [agriculture and food production](../extensions/agriculture/README.md) to utility districts, freight services and community recipients.
 
 **One pattern needs a decision.** In [Space Force](../extensions/space-force/clusters/exercise-world-space-force.json#L57-L64), Asterin Orbital Service has outgoing `coordinates-with` links to Caelum Space Coordination Wing and Velkar Orbital Liaison Office. Neither has a return link. The other 14 within-collection pairs using this role are recorded in both directions. An outgoing-only lookup from Caelum or Velkar will miss Asterin. If the desks are peers, add both return links and bump the galaxy and cluster versions together. If Asterin is the designated reporting lead, document the direction in the [guide](../extensions/space-force/README.md#misp-galaxy). The graph preserves the two original links.
 
@@ -48,11 +54,11 @@ The 27 extension galaxy and cluster pairs contain **481 records and 1,820 direct
 
 **A reference does not guarantee available service.** Telecom receives 76 references, including 42 from data centers. For example, Tideport Colocation circuit C12 points to the unlit F08 reserve. Check service state and access policy before interpreting a path as usable. The [data center guide](../extensions/datacenters/README.md#telecom-and-fiber-access) describes the distinction.
 
-**Coverage.** All 27 extensions form one connected group when ignoring direction. Communities and Country flags receive links from the almanac extension and still point only to the base world. The root [Veyra collection](../clusters/exercise-world-veyra.json) adds seven records, 11 internal links and three surface country links. It sits outside `extensions/` and is counted separately. The explorer therefore contains 1,834 links originating in this repository. It omits relationships originating in the upstream world.
+**Coverage.** All 28 extensions form one connected group when ignoring direction. Communities and Country flags receive links from the almanac extension and still point only to the base world. The root [Veyra collection](../clusters/exercise-world-veyra.json) adds seven records, 11 internal links and three surface country links. It sits outside `extensions/` and is counted separately. The explorer therefore contains 1,995 links originating in this repository. It omits relationships originating in either upstream collection.
 
 ### Inventory
 
-Select a name to open its chart in the explorer. “Out” and “In” count only direct links between distinct extensions. Each appears once in each total. “Base” includes 304 country references and 18 company references.
+Select a name to open its chart in the explorer. “Out” and “In” count only direct links between distinct extensions. Each appears once in each total. “Base” includes 304 country references, 18 company references and 20 actor references. The 140 external ATT&CK links are counted separately from these columns.
 
 | Extension | Records | Internal | Base | Out | In |
 |---|---:|---:|---:|---:|---:|
@@ -74,21 +80,22 @@ Select a name to open its chart in the explorer. “Out” and “In” count on
 | [Microelectronics](explorer.html?extension=microelectronics) | 51 | 203 | 31 | 52 | 2 |
 | [Military aviation](explorer.html?extension=military-aviation) | 19 | 48 | 10 | 12 | 5 |
 | [Navy](explorer.html?extension=navy) | 4 | 2 | 4 | 4 | 5 |
-| [Nuclear arsenals](explorer.html?extension=nuclear-arsenals) | 11 | 10 | 10 | 35 | 0 |
+| [Nuclear arsenals](explorer.html?extension=nuclear-arsenals) | 11 | 10 | 10 | 36 | 0 |
 | [Oil refining](explorer.html?extension=oil-refining) | 34 | 68 | 23 | 9 | 5 |
 | [Satellite communications](explorer.html?extension=satellite-communications) | 31 | 121 | 7 | 9 | 1 |
 | [Satellite navigation](explorer.html?extension=satellite-navigation) | 19 | 120 | 10 | 10 | 7 |
 | [Seismic](explorer.html?extension=seismic) | 14 | 15 | 14 | 4 | 1 |
 | [Space force](explorer.html?extension=space-force) | 3 | 2 | 3 | 7 | 1 |
 | [Telecom](explorer.html?extension=telecom) | 20 | 40 | 11 | 0 | 76 |
+| [Threat actors](explorer.html?extension=threat-actors) | 20 | 0 | 20 | 0 | 1 |
 | [Transport](explorer.html?extension=transport) | 24 | 56 | 10 | 0 | 67 |
 | [Water supply](explorer.html?extension=water-supply) | 21 | 36 | 18 | 6 | 29 |
-| **Total** | **481** | **1129** | **322** | **369** | **369** |
+| **Total** | **501** | **1129** | **342** | **370** | **370** |
 
 ### Checks performed
 
-- All 27 extension pairs and Veyra passed the pinned MISP galaxy and cluster schemas. Each local pair agrees on type, name, description and version. Galaxy, collection and record UUIDs are distinct. All local relationship destinations resolve to records. No self-links or repeated source/type/destination triples were found.
-- Each of the 80 cross-extension pairs has a link to the destination guide in the source README. The reviewed inverse roles, including chemical industry and microelectronics product inputs and outputs, route endpoints, satellite visibility, facility feeds and seismic observations, match in both directions. Cross-extension references are directional. No reverse references were inferred.
+- All 28 extension pairs and Veyra passed the pinned MISP galaxy and cluster schemas. Each local pair agrees on type, name, description and version. Galaxy, collection and record UUIDs are distinct. All local relationship destinations resolve to records. No self-links or repeated source/type/destination triples were found.
+- Each of the 81 cross-extension pairs has a link to the destination guide in the source README. The reviewed inverse roles, including chemical industry and microelectronics product inputs and outputs, route endpoints, satellite visibility, facility feeds and seismic observations, match in both directions. Cross-extension references are directional. No reverse references were inferred.
 - All 13 data center circuits with backbone routes match the linked carrier endpoints and service states. C13 uses local fiber. The 10 power feeds resolve to distribution areas in the corresponding facility countries. The humanitarian supply arrangement uses a route connecting its two staging terminals. The [geography validator](../geography/validate.py) passed with the pinned base cluster.
 
 ## Regenerate and verify
@@ -101,17 +108,18 @@ python3 relationships/generate.py --check
 python3 -B -m unittest relationships.test_generate
 ```
 
-The first command writes the full graph in `overview.svg`, the featured chart in `microelectronics.svg`, the standalone explorer in `explorer.html` and the referenced UUID/name subset in `base.json`. The explorer embeds a chart for each extension. To link directly to one, append `?extension=` and its directory name. Edit `template.html` for explorer changes. Use `--output-dir DIR` to write the files elsewhere. The review and inventory above are a snapshot. Revisit them when the data changes.
+The first command writes the full graph in `overview.svg`, the featured chart in `microelectronics.svg`, the standalone explorer in `explorer.html` and the referenced UUID/name subset in `base.json`. It also builds `actor-overlap.svg`, `compare.html` and the referenced ATT&CK subset in `attack.json`. Edit `compare-template.html` for changes to the comparison tool. The explorer embeds a chart for each extension. To link directly to one, append `?extension=` and its directory name. Edit `template.html` for explorer changes. Use `--output-dir DIR` to write the files elsewhere. The review and inventory above are a snapshot. Revisit them when the data changes.
 
 The generator discovers both halves of each local pair, indexes records by UUID, and checks destinations after loading all collections. Missing pairs, inconsistent metadata, duplicate or invalid UUIDs, malformed links, unresolved targets, self-links, duplicate triples and missing inverses for the roles listed in `INVERSES` and `PRODUCT_INVERSES` for microelectronics and the chemical industry fail the run. One-way internal `coordinates-with` links produce review notes. `--check` also fails on stale generated files without writing. Schema validation, guide comparisons, the geography validator and the scenario-specific checks above were separate review steps.
 
-To verify against the complete base world, supply the pinned upstream cluster. To reference a new upstream record, run the first command below without `--check` to refresh the subset. Keep the revision and attribution here current.
+To verify actor coverage, metadata and technique UUIDs against both full catalogues, supply the pinned upstream clusters. To reference a new upstream record, run the first command below without `--check` to refresh the subset. Keep the revision and attribution here current.
 
 ```sh
-python3 relationships/generate.py --base-cluster /path/to/misp-galaxy/clusters/exercise-world.json --check
+python3 relationships/generate.py --base-cluster /path/to/misp-galaxy/clusters/exercise-world.json \
+  --attack-cluster /path/to/misp-galaxy/clusters/mitre-attack-pattern.json --check
 python3 relationships/generate.py --json /tmp/nacre-relationships.json
 ```
 
-The optional JSON export contains `groups` keyed by collection type, `nodes` keyed by record UUID, and directed `edges` as `[source UUID, type, destination UUID]`. It includes all local records and only referenced base records.
+The optional JSON export contains `groups` keyed by collection type, `nodes` keyed by record UUID, and directed `edges` as `[source UUID, type, destination UUID]`. It includes all local records and only referenced upstream records. The [ATT&CK subset](attack.json) contains the UUID, name and external ID of each referenced [MITRE ATT&CK pattern from MISP Galaxy](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/mitre-attack-pattern.json).
 
 [Base cluster and schemas at MISP Galaxy revision 779b780](https://github.com/MISP/misp-galaxy/tree/779b780a13f67288d9b1a031b064fb140cdacaae) · [Synthetic Exercise World, CC BY 4.0](../LICENSE). The base subset extracts UUIDs and names from the MISP Project’s [exercise-world cluster](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json). The graph and explorer summarize the original relationships.
