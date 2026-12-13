@@ -14,6 +14,7 @@ DATA_START = '<script id="atlas-data" type="application/json">\n'
 DATA_END = "\n</script>"
 NON_GEOGRAPHIC = {
     "almanac-edition", "aircraft-type", "facility-company", "fictional-ethnicity", "fictional-religion",
+    "drug-product", "illicit-drug-producer",
     "microelectronics-product", "military-aircraft-type", "navigation-coverage-snapshot", "navigation-interference-exercise",
     "satellite-link", "satellite-navigation-service", "satellite-service",
 }
@@ -104,6 +105,58 @@ def check_agriculture(feature, countries, features, records):
         transport = features[route]["properties"]
         assert "freight" in transport["services"], props
         assert {origin, terminal} == set(transport["endpoint_ids"]), props
+
+
+def check_drug_register(feature, countries, features, records):
+    ident = feature["id"]
+    props = feature["properties"]
+    record = records[ident]
+    meta = record["meta"]
+    country = props["country"]
+    assert props["name"] == record["value"] and country == meta["country"], props
+    assert targets(record, "located-in") == [countries[country]["id"]], props
+    assert meta["product-family"] == [props["product_family"]], props
+    if props["layer"] == "licit-drugs":
+        assert meta["producer-id"] == [props["map_id"]], props
+        assert meta["licence-status"] == ["Active"] and len(meta["licence-id"]) == 1, props
+        status = "Licensed"
+        assert props["placement"] == "registered-office", props
+        assert targets(record, "supplies") == props["recipient_ids"], props
+        if "case_id" in props:
+            assert features[props["case_id"]]["properties"]["licensed_id"] == ident, props
+        producer = ident
+    else:
+        assert props["placement"] == "case-registry", props
+        status = "Illicit"
+        assert meta["case-id"] == [props["map_id"]] and meta["finding"] == [props["finding"]], props
+        licensed = props["licensed_id"]
+        assert features[licensed]["properties"]["case_id"] == ident, props
+        references = targets(record, "references")
+        producer, = [key for key in references if records[key]["meta"]["entity-type"] == ["illicit-drug-producer"]]
+        operation = records[producer]
+        assert operation["value"] == props["producer"] and targets(operation, "involved-in") == [ident], props
+        assert operation["meta"]["case-id"] == meta["case-id"], props
+        assert operation["meta"]["legal-status"] == ["Unauthorized"], props
+
+        # A copied producer identity must never imply operational control.
+        assert props["finding"] in {"Shared operator", "Impersonation"}, props
+        shared = props["finding"] == "Shared operator"
+        assert targets(operation, "operated-by") == ([licensed] if shared else []), props
+        assert targets(operation, "impersonates") == ([] if shared else [licensed]), props
+        assert targets(records[licensed], "operator-of") == ([producer] if shared else []), props
+        original, = targets(records[licensed], "manufactures")
+        comparison, = targets(operation, "manufactures")
+        assert set(references) == {producer, comparison, licensed, original}, props
+        assert targets(records[original], "similar") == [comparison], props
+        assert targets(records[comparison], "similar") == [original], props
+        assert records[original]["meta"]["product-family"] == meta["product-family"], props
+
+    product_id, = targets(records[producer], "manufactures")
+    product = records[product_id]
+    assert targets(product, "manufactured-by") == [producer], props
+    assert product["value"] == props["product"], props
+    assert product["meta"]["legal-status"] == [status], props
+    assert records[producer]["meta"]["product-family"] == product["meta"]["product-family"] == meta["product-family"], props
 
 
 def check_microelectronics(features, countries, records, base):
@@ -339,6 +392,8 @@ def main():
             capitals[country] = feature
         if props.get("host_id"):
             assert coordinates == features[props["host_id"]]["geometry"]["coordinates"], props
+        if props["layer"] in {"licit-drugs", "illicit-drugs"}:
+            check_drug_register(feature, countries, features, records)
         if props["layer"] == "agriculture":
             check_agriculture(feature, countries, features, records)
         if props["layer"] == "arms-manufacturers":

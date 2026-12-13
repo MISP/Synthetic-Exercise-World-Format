@@ -1,0 +1,9 @@
+{
+  "description": "Fictional licensed opium producers and medicine manufacturers, registered products and healthcare recipients on Nacre.",
+  "icon": "prescription-bottle",
+  "name": "Synthetic Exercise World - Licit Drug Production",
+  "namespace": "misp",
+  "type": "exercise-world-licit-drugs",
+  "uuid": "d7c662e9-942d-5738-84fd-1f480170ce0e",
+  "version": 1
+}

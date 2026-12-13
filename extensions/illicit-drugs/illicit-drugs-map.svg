@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 758" role="img" aria-labelledby="title description">
+  <title id="title">Nacre · Illicit drug production</title>
+  <desc id="description">Four case registries record findings about opium and synthetic drugs. Production sites are unknown.</desc>
+  <style>
+    text { font-family: "DejaVu Sans", sans-serif; fill: #eef5f4; }
+    .tick text { font-size: 13px; fill: #a6bcc9; }
+    .tick path { stroke: #567384; stroke-opacity: .46; stroke-dasharray: 3 5; }
+    .land { stroke-width: 1.6; stroke-linejoin: round; fill-rule: evenodd; }
+    .marker circle { stroke: #101e29; stroke-width: 3; }
+    .marker text, .badge text { text-anchor: middle; fill: #0c1b24; font-size: 13px; font-weight: 800; }
+    .name { font-size: 20px; font-weight: 700; }
+    .note { font-size: 16px; fill: #c5d6df; }
+    .accent { font-size: 16px; font-weight: 700; }
+  </style>
+  <rect width="1320" height="758" fill="#101b25"/>
+  <path d="M 40,39 H 126" stroke="#ffac94" stroke-width="4"/>
+  <text x="40" y="95" font-size="52" font-weight="750">Nacre · Illicit drug production</text>
+  <text x="41" y="126" font-size="19">Four case registries record findings about opium and synthetic drugs. Production sites are unknown.</text>
+  <text x="1280" y="93" text-anchor="end" font-size="18" style="fill:#ffac94">CASE REGISTER  /  IP01–IP04</text>
+  <rect x="40" y="149" width="766" height="548" rx="14" fill="#182c3b" stroke="#3b5666"/>
+  <g class="tick">
+    <path d="M 138,170 V 675"/><text x="138" y="171" text-anchor="middle">60°W</text>
+    <path d="M 247.5,170 V 675"/><text x="247.5" y="171" text-anchor="middle">30°W</text>
+    <path d="M 357,170 V 675"/><text x="357" y="171" text-anchor="middle">0°</text>
+    <path d="M 466.5,170 V 675"/><text x="466.5" y="171" text-anchor="middle">30°E</text>
+    <path d="M 576,170 V 675"/><text x="576" y="171" text-anchor="middle">60°E</text>
+    <path d="M 685.5,170 V 675"/><text x="685.5" y="171" text-anchor="middle">90°E</text>
+    <path d="M 55,586.5 H 794"/><text x="57" y="582.5">30°S</text>
+    <path d="M 55,477 H 794"/><text x="57" y="473">0°</text>
+    <path d="M 55,367.5 H 794"/><text x="57" y="363.5">30°N</text>
+    <path d="M 55,258 H 794"/><text x="57" y="254">60°N</text>
+  </g>
+  <g class="land">
+    <path id="land-cb97ba71-e477-4acb-9470-10f3e6c9e1a9" d="M 108.80,349.25 L 130.70,363.85 L 174.50,385.75 L 247.50,411.30 L 338.75,323.70 L 386.20,287.20 L 327.80,236.10 L 265.75,214.20 L 200.05,225.15 L 163.55,254.35 L 127.05,301.80 Z" fill="#243b4a" stroke="#526d7d"><title>Asterin Union</title></path>
+    <path id="land-c4be7f53-6d08-4472-8480-49ccb7946e78" d="M 265.75,214.20 L 327.80,236.10 L 400.80,250.70 L 484.75,258.00 L 546.80,254.35 L 539.50,221.50 L 473.80,188.65 L 393.50,177.70 L 316.85,188.65 Z" fill="#243b4a" stroke="#526d7d"><title>Soreth Dominion</title></path>
+    <path id="land-4a600b9f-b843-446f-a234-415aded47e1b" d="M 338.75,323.70 L 378.90,356.55 L 459.20,367.50 L 539.50,363.85 L 561.40,320.05 L 546.80,276.25 L 484.75,258.00 L 386.20,287.20 Z" fill="#325366" stroke="#90b3c5"><title>Caelum Protectorate</title></path>
+    <path id="land-74d2286a-1b87-4984-8dd1-c5bd466ecca5" d="M 586.95,294.50 L 601.55,323.70 L 638.05,327.35 L 656.30,301.80 L 641.70,276.25 L 605.20,268.95 Z M 652.65,258.00 L 663.60,294.50 L 692.80,290.85 L 700.10,265.30 L 678.20,247.05 Z M 623.45,232.45 L 630.75,254.35 L 656.30,258.00 L 678.20,243.40 L 670.90,221.50 L 641.70,214.20 Z M 568.70,247.05 L 576.00,265.30 L 601.55,261.65 L 608.85,239.75 L 586.95,232.45 Z M 696.45,334.65 L 692.80,360.20 L 718.35,367.50 L 736.60,345.60 L 722.00,323.70 Z M 605.20,363.85 L 616.15,382.10 L 649.00,378.45 L 656.30,356.55 L 630.75,345.60 Z M 543.15,305.45 L 546.80,323.70 L 568.70,323.70 L 576.00,305.45 L 561.40,290.85 Z" fill="#325366" stroke="#90b3c5"><title>Orinthia</title></path>
+    <path id="land-e4cd09cc-7be7-46ef-8989-5b9a812b49fe" d="M 247.50,411.30 L 203.70,436.85 L 254.80,458.75 L 320.50,477.00 L 411.75,462.40 L 437.30,404.00 L 459.20,367.50 L 378.90,356.55 L 338.75,323.70 Z" fill="#243b4a" stroke="#526d7d"><title>Velkar Republic</title></path>
+    <path id="land-970fd807-b09e-4379-9a44-bebc5d0b9869" d="M 459.20,367.50 L 437.30,404.00 L 503.00,498.90 L 608.85,513.50 L 641.70,491.60 L 670.90,433.20 L 630.75,363.85 L 561.40,320.05 L 539.50,363.85 Z" fill="#243b4a" stroke="#526d7d"><title>Thyros Commonwealth</title></path>
+    <path id="land-1e875520-fb3e-4d26-a982-44a5fb7f9375" d="M 156.25,517.15 L 225.60,550.00 L 327.80,542.70 L 462.85,564.60 L 535.85,535.40 L 503.00,498.90 L 411.75,462.40 L 320.50,477.00 L 254.80,458.75 L 203.70,436.85 Z" fill="#325366" stroke="#90b3c5"><title>Ilyndor</title></path>
+    <path id="land-cfe1b22e-38b5-4077-bb90-b2bc5fedb965" d="M 503.00,498.90 L 535.85,535.40 L 601.55,557.30 L 641.70,604.75 L 685.50,590.15 L 670.90,542.70 L 608.85,513.50 Z" fill="#243b4a" stroke="#526d7d"><title>Neruva Federation</title></path>
+    <path id="land-91f273f8-66c0-446f-bdb2-4233fd0c55ef" d="M 473.80,641.25 L 513.95,663.15 L 597.90,655.85 L 641.70,604.75 L 601.55,557.30 L 535.85,535.40 L 462.85,564.60 Z" fill="#243b4a" stroke="#526d7d"><title>Brinax Collective</title></path>
+    <path id="land-54670ad5-49fe-4d0c-8a81-84b06a8b5050" d="M 97.85,604.75 L 130.70,633.95 L 229.25,655.85 L 371.60,666.80 L 473.80,641.25 L 462.85,564.60 L 327.80,542.70 L 225.60,550.00 L 156.25,517.15 Z" fill="#325366" stroke="#90b3c5"><title>Quenari League</title></path>
+  </g>
+  <g class="marker">
+    <g id="site-2b6c7550-cc34-551a-89dc-407934555394" transform="translate(280.35 612.05)"><title>IP01 · Quenari League case IP01 · Quenari League</title><circle r="17" fill="#ffac94"/><text y="5">01</text></g>
+    <g id="site-77dc3137-2f4c-5680-b767-6ec4d817717e" transform="translate(360.65 520.80)"><title>IP02 · Ilyndor case IP02 · Ilyndor</title><circle r="17" fill="#97d4ff"/><text y="5">02</text></g>
+    <g id="site-db459d82-a72c-5154-b5b7-3e8d5e7e740a" transform="translate(674.55 276.25)"><title>IP03 · Orinthia case IP03 · Orinthia</title><circle r="17" fill="#ffac94"/><text y="5">03</text></g>
+    <g id="site-0233ad74-28a8-524b-98b0-2c1ff00149d1" transform="translate(499.35 331.00)"><title>IP04 · Caelum Protectorate case IP04 · Caelum Protectorate</title><circle r="17" fill="#97d4ff"/><text y="5">04</text></g>
+  </g>
+  <rect x="828" y="149" width="452" height="548" rx="14" fill="#162632" stroke="#3b5666"/>
+  <text x="850" y="190" font-size="24" font-weight="700">Findings by case</text>
+  <g transform="translate(0 259)">
+    <path d="M 850,-50 H 1256" stroke="#3b5666"/>
+    <g class="badge" transform="translate(868 0)"><circle r="16" fill="#ffac94"/><text y="5">01</text></g>
+    <text class="name" x="897" y="-20">Hollow Reed Unit</text>
+    <text class="note" x="897" y="6">Quenari League · Opium</text>
+    <text class="accent" x="897" y="34" style="fill:#ffac94">Shared operator · LP01</text>
+  </g>
+  <g transform="translate(0 379)">
+    <path d="M 850,-50 H 1256" stroke="#3b5666"/>
+    <g class="badge" transform="translate(868 0)"><circle r="16" fill="#97d4ff"/><text y="5">02</text></g>
+    <text class="name" x="897" y="-20">Slate Ford Group</text>
+    <text class="note" x="897" y="6">Ilyndor · Opium</text>
+    <text class="accent" x="897" y="34" style="fill:#97d4ff">Impersonation · LP02</text>
+  </g>
+  <g transform="translate(0 499)">
+    <path d="M 850,-50 H 1256" stroke="#3b5666"/>
+    <g class="badge" transform="translate(868 0)"><circle r="16" fill="#ffac94"/><text y="5">03</text></g>
+    <text class="name" x="897" y="-20">Nightglass Unit</text>
+    <text class="note" x="897" y="6">Orinthia · Synthetic drug</text>
+    <text class="accent" x="897" y="34" style="fill:#ffac94">Shared operator · LP05</text>
+  </g>
+  <g transform="translate(0 619)">
+    <path d="M 850,-50 H 1256" stroke="#3b5666"/>
+    <g class="badge" transform="translate(868 0)"><circle r="16" fill="#97d4ff"/><text y="5">04</text></g>
+    <text class="name" x="897" y="-20">Ember Row Group</text>
+    <text class="note" x="897" y="6">Caelum Protectorate · Synthetic drug</text>
+    <text class="accent" x="897" y="34" style="fill:#97d4ff">Impersonation · LP06</text>
+  </g>
+  <circle cx="50" cy="727" r="7" fill="#ffac94"/><text x="66" y="733" font-size="17">Shared operator</text>
+  <circle cx="290" cy="727" r="7" fill="#97d4ff"/><text x="306" y="733" font-size="17">Impersonation</text>
+  <text x="1278" y="733" class="note" text-anchor="end">LP numbers refer to the licensed producer register.</text>
+</svg>

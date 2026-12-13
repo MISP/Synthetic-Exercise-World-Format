@@ -1,0 +1,526 @@
+{
+  "authors": [
+    "MISP Project"
+  ],
+  "category": "context",
+  "description": "Fictional unauthorized opium and synthetic drug producers, products and case findings on Nacre.",
+  "name": "Synthetic Exercise World - Illicit Drug Production",
+  "source": "https://github.com/MISP/Synthetic-Exercise-World-Format",
+  "type": "exercise-world-illicit-drugs",
+  "uuid": "00075499-6a44-5a11-b461-6569dffd4653",
+  "values": [
+    {
+      "description": "A signed ruling identifies Linden Vale Cooperative as the operator of Hollow Reed. Its medical licence excludes this separate opium production.",
+      "meta": {
+        "case-id": [
+          "IP01"
+        ],
+        "case-status": [
+          "Closed"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Quenari League",
+        "entity-type": [
+          "drug-production-case"
+        ],
+        "finding": [
+          "Shared operator"
+        ],
+        "geographic-feature-id": [
+          "2b6c7550-cc34-551a-89dc-407934555394"
+        ],
+        "latitude": [
+          "-37"
+        ],
+        "longitude": [
+          "-21"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-family": [
+          "Opium"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "65aa14e1-799d-54c5-898e-1a2f3ecd775b",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "7b4f9a82-c338-5ccf-b3cc-7e5ad087bb97",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "d49e7b5d-4f02-5968-b06c-72bcd219b0a8",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "b64cdfcf-6f02-560c-bdf5-93b03becabd2",
+          "type": "references"
+        }
+      ],
+      "uuid": "2b6c7550-cc34-551a-89dc-407934555394",
+      "value": "Quenari League case IP01"
+    },
+    {
+      "description": "A signed ruling identifies Linden Vale Cooperative as the operator of Hollow Reed. Its medical licence excludes this separate opium production.",
+      "meta": {
+        "case-id": [
+          "IP01"
+        ],
+        "entity-type": [
+          "illicit-drug-producer"
+        ],
+        "legal-status": [
+          "Unauthorized"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-family": [
+          "Opium"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "7b4f9a82-c338-5ccf-b3cc-7e5ad087bb97",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "d49e7b5d-4f02-5968-b06c-72bcd219b0a8",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "2b6c7550-cc34-551a-89dc-407934555394",
+          "type": "involved-in"
+        }
+      ],
+      "uuid": "65aa14e1-799d-54c5-898e-1a2f3ecd775b",
+      "value": "Hollow Reed Unit"
+    },
+    {
+      "description": "Unauthorized output of Hollow Reed Unit. The comparison with Linden medical opium concerns the reported product class only. Composition is unknown.",
+      "meta": {
+        "case-id": [
+          "IP01"
+        ],
+        "entity-type": [
+          "drug-product"
+        ],
+        "legal-status": [
+          "Illicit"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-family": [
+          "Opium"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "65aa14e1-799d-54c5-898e-1a2f3ecd775b",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "b64cdfcf-6f02-560c-bdf5-93b03becabd2",
+          "type": "similar"
+        }
+      ],
+      "uuid": "7b4f9a82-c338-5ccf-b3cc-7e5ad087bb97",
+      "value": "Hollow Reed opium"
+    },
+    {
+      "description": "The registry attributes the unauthorized opium to Slate Ford. The group used the Fairbank name without permission. Fairbank had no operating role.",
+      "meta": {
+        "case-id": [
+          "IP02"
+        ],
+        "case-status": [
+          "Closed"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Ilyndor",
+        "entity-type": [
+          "drug-production-case"
+        ],
+        "finding": [
+          "Impersonation"
+        ],
+        "geographic-feature-id": [
+          "77dc3137-2f4c-5680-b767-6ec4d817717e"
+        ],
+        "latitude": [
+          "-12"
+        ],
+        "longitude": [
+          "1"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-family": [
+          "Opium"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "2e5ce0b4-3e2f-5698-be7f-d2c1ee752f52",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "db4ec17f-77a1-5845-b8d9-a4bc45ab3650",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "30366e4c-fd92-56f2-99d3-0e357780e089",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "03baa465-cfbf-5e33-8c46-c06349d5aa22",
+          "type": "references"
+        }
+      ],
+      "uuid": "77dc3137-2f4c-5680-b767-6ec4d817717e",
+      "value": "Ilyndor case IP02"
+    },
+    {
+      "description": "The registry attributes the unauthorized opium to Slate Ford. The group used the Fairbank name without permission. Fairbank had no operating role.",
+      "meta": {
+        "case-id": [
+          "IP02"
+        ],
+        "entity-type": [
+          "illicit-drug-producer"
+        ],
+        "legal-status": [
+          "Unauthorized"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-family": [
+          "Opium"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "db4ec17f-77a1-5845-b8d9-a4bc45ab3650",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "30366e4c-fd92-56f2-99d3-0e357780e089",
+          "type": "impersonates"
+        },
+        {
+          "dest-uuid": "77dc3137-2f4c-5680-b767-6ec4d817717e",
+          "type": "involved-in"
+        }
+      ],
+      "uuid": "2e5ce0b4-3e2f-5698-be7f-d2c1ee752f52",
+      "value": "Slate Ford Group"
+    },
+    {
+      "description": "Unauthorized output of Slate Ford Group. The comparison with Fairbank medical opium concerns the reported product class only. Composition is unknown.",
+      "meta": {
+        "case-id": [
+          "IP02"
+        ],
+        "entity-type": [
+          "drug-product"
+        ],
+        "legal-status": [
+          "Illicit"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-family": [
+          "Opium"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "2e5ce0b4-3e2f-5698-be7f-d2c1ee752f52",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "03baa465-cfbf-5e33-8c46-c06349d5aa22",
+          "type": "similar"
+        }
+      ],
+      "uuid": "db4ec17f-77a1-5845-b8d9-a4bc45ab3650",
+      "value": "Slate Ford opium"
+    },
+    {
+      "description": "An ownership review finds that Aster Bay Therapeutics operates Nightglass. Its Velune licence does not cover the separate synthetic drug.",
+      "meta": {
+        "case-id": [
+          "IP03"
+        ],
+        "case-status": [
+          "Closed"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Orinthia",
+        "entity-type": [
+          "drug-production-case"
+        ],
+        "finding": [
+          "Shared operator"
+        ],
+        "geographic-feature-id": [
+          "db459d82-a72c-5154-b5b7-3e8d5e7e740a"
+        ],
+        "latitude": [
+          "55"
+        ],
+        "longitude": [
+          "87"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-family": [
+          "Synthetic drug"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "6c623981-4f61-5397-82c3-d6e6505e692a",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "44330a9d-69ec-5785-afee-3ea8adfa7f55",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "4df5b550-55b6-5e6d-bbdb-041605546a78",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "4ec13b4b-3de2-52d6-aeb0-923ee9c89f3d",
+          "type": "references"
+        }
+      ],
+      "uuid": "db459d82-a72c-5154-b5b7-3e8d5e7e740a",
+      "value": "Orinthia case IP03"
+    },
+    {
+      "description": "An ownership review finds that Aster Bay Therapeutics operates Nightglass. Its Velune licence does not cover the separate synthetic drug.",
+      "meta": {
+        "case-id": [
+          "IP03"
+        ],
+        "entity-type": [
+          "illicit-drug-producer"
+        ],
+        "legal-status": [
+          "Unauthorized"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-family": [
+          "Synthetic drug"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "44330a9d-69ec-5785-afee-3ea8adfa7f55",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "4df5b550-55b6-5e6d-bbdb-041605546a78",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "db459d82-a72c-5154-b5b7-3e8d5e7e740a",
+          "type": "involved-in"
+        }
+      ],
+      "uuid": "6c623981-4f61-5397-82c3-d6e6505e692a",
+      "value": "Nightglass Unit"
+    },
+    {
+      "description": "Unauthorized output of Nightglass Unit. The comparison with Velune analgesic concerns the reported product class only. Composition is unknown.",
+      "meta": {
+        "case-id": [
+          "IP03"
+        ],
+        "entity-type": [
+          "drug-product"
+        ],
+        "legal-status": [
+          "Illicit"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-family": [
+          "Synthetic drug"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "6c623981-4f61-5397-82c3-d6e6505e692a",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "4ec13b4b-3de2-52d6-aeb0-923ee9c89f3d",
+          "type": "similar"
+        }
+      ],
+      "uuid": "44330a9d-69ec-5785-afee-3ea8adfa7f55",
+      "value": "Nightglass synthetic analgesic"
+    },
+    {
+      "description": "The case panel finds that Ember Row claimed the Mesa Vale identity without permission. Mesa Vale did not manufacture the illicit product.",
+      "meta": {
+        "case-id": [
+          "IP04"
+        ],
+        "case-status": [
+          "Closed"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Caelum Protectorate",
+        "entity-type": [
+          "drug-production-case"
+        ],
+        "finding": [
+          "Impersonation"
+        ],
+        "geographic-feature-id": [
+          "0233ad74-28a8-524b-98b0-2c1ff00149d1"
+        ],
+        "latitude": [
+          "40"
+        ],
+        "longitude": [
+          "39"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-family": [
+          "Synthetic drug"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "c99eb7d5-83e5-5824-9635-dc7dc8040a43",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "9f6c2be3-3689-5f1a-aeb5-f2d14b44d353",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "8fbdcf0f-0f61-5b80-ba92-01c9f7db33ec",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "e6bb2d22-7496-51f2-b37d-99106227482d",
+          "type": "references"
+        }
+      ],
+      "uuid": "0233ad74-28a8-524b-98b0-2c1ff00149d1",
+      "value": "Caelum Protectorate case IP04"
+    },
+    {
+      "description": "The case panel finds that Ember Row claimed the Mesa Vale identity without permission. Mesa Vale did not manufacture the illicit product.",
+      "meta": {
+        "case-id": [
+          "IP04"
+        ],
+        "entity-type": [
+          "illicit-drug-producer"
+        ],
+        "legal-status": [
+          "Unauthorized"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-family": [
+          "Synthetic drug"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9f6c2be3-3689-5f1a-aeb5-f2d14b44d353",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "8fbdcf0f-0f61-5b80-ba92-01c9f7db33ec",
+          "type": "impersonates"
+        },
+        {
+          "dest-uuid": "0233ad74-28a8-524b-98b0-2c1ff00149d1",
+          "type": "involved-in"
+        }
+      ],
+      "uuid": "c99eb7d5-83e5-5824-9635-dc7dc8040a43",
+      "value": "Ember Row Group"
+    },
+    {
+      "description": "Unauthorized output of Ember Row Group. The comparison with Caldrin sedative concerns the reported product class only. Composition is unknown.",
+      "meta": {
+        "case-id": [
+          "IP04"
+        ],
+        "entity-type": [
+          "drug-product"
+        ],
+        "legal-status": [
+          "Illicit"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-family": [
+          "Synthetic drug"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c99eb7d5-83e5-5824-9635-dc7dc8040a43",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "e6bb2d22-7496-51f2-b37d-99106227482d",
+          "type": "similar"
+        }
+      ],
+      "uuid": "9f6c2be3-3689-5f1a-aeb5-f2d14b44d353",
+      "value": "Ember Row synthetic sedative"
+    }
+  ],
+  "version": 1
+}
