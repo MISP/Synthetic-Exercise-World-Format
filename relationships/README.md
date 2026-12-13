@@ -8,21 +8,21 @@ Read left to right. An extension appears on both sides when it both sends and re
 
 ## Relationship review
 
-The 23 extension galaxy and cluster pairs contain **386 records and 1,364 directed relationships**. Of these, 838 stay within their own extension, 275 point to the base world and 251 cross between extensions. Those 251 links cover 59 ordered extension pairs, 244 distinct ordered record pairs and 26 relationship types.
+The 24 extension galaxy and cluster pairs contain **437 records and 1,651 directed relationships**. Of these, 1,041 stay within their own extension, 306 point to the base world and 304 cross between extensions. Those 304 links cover 66 ordered extension pairs, 297 distinct ordered record pairs and 26 relationship types.
 
-**Publication links.** The [Nacre Almanac](../extensions/nuclear-arsenals/README.md) accounts for 31 cross-extension links. Ten declarations reference their country flags through `illustrated-by`. The edition’s 21 `has-index-entry` references identify other subjects in the publication. Of the other 220 links, 28 connect [agriculture and food production](../extensions/agriculture/README.md) to utility districts, freight services and community recipients.
+**Publication links.** The [Nacre Almanac](../extensions/nuclear-arsenals/README.md) accounts for 32 cross-extension links. Ten declarations reference their country flags through `illustrated-by`. The edition’s 22 `has-index-entry` references identify other subjects in the publication. Of the other 272 links, 52 originate in [microelectronics](../extensions/microelectronics/README.md) and 28 connect [agriculture and food production](../extensions/agriculture/README.md) to utility districts, freight services and community recipients.
 
 **One pattern needs a decision.** In [Space Force](../extensions/space-force/clusters/exercise-world-space-force.json#L57-L64), Asterin Orbital Service has outgoing `coordinates-with` links to Caelum Space Coordination Wing and Velkar Orbital Liaison Office. Neither has a return link. The other 14 within-collection pairs using this role are recorded in both directions. An outgoing-only lookup from Caelum or Velkar will miss Asterin. If the desks are peers, add both return links and bump the galaxy and cluster versions together. If Asterin is the designated reporting lead, document the direction in the [guide](../extensions/space-force/README.md#misp-galaxy). The graph preserves the two original links.
 
 **The distinction between records and names matters.** The electricity and telecom collections each have a different “Delta Trunk”. The telecom operator “BlueBridge Networks” points to a separate base company of the same name through `models-role-of`. Merging by text would produce false links or a self-link. Conversely, Basin Compute Campus has three valid links to BasinLink for ownership, operation and local handoff. Deduplicating on the two UUIDs alone would lose two roles.
 
-**A reference does not guarantee available service.** Telecom receives 69 references, including 42 from data centers. For example, Tideport Colocation circuit C12 points to the unlit F08 reserve. Check service state and access policy before interpreting a path as usable. The [data center guide](../extensions/datacenters/README.md#telecom-and-fiber-access) describes the distinction.
+**A reference does not guarantee available service.** Telecom receives 76 references, including 42 from data centers. For example, Tideport Colocation circuit C12 points to the unlit F08 reserve. Check service state and access policy before interpreting a path as usable. The [data center guide](../extensions/datacenters/README.md#telecom-and-fiber-access) describes the distinction.
 
-**Coverage.** All 23 extensions form one connected group when ignoring direction. Communities and Country flags receive links from the almanac extension and still point only to the base world. The root [Veyra collection](../clusters/exercise-world-veyra.json) adds seven records, 11 internal links and three surface country links. It sits outside `extensions/` and is counted separately. The explorer therefore contains 1,378 links originating in this repository. It omits relationships originating in the upstream world.
+**Coverage.** All 24 extensions form one connected group when ignoring direction. Communities and Country flags receive links from the almanac extension and still point only to the base world. The root [Veyra collection](../clusters/exercise-world-veyra.json) adds seven records, 11 internal links and three surface country links. It sits outside `extensions/` and is counted separately. The explorer therefore contains 1,665 links originating in this repository. It omits relationships originating in the upstream world.
 
 ### Inventory
 
-“Out” and “In” count only direct links between distinct extensions. Each appears once in each total. “Base” includes 262 country references and 13 company references.
+“Out” and “In” count only direct links between distinct extensions. Each appears once in each total. “Base” includes 288 country references and 18 company references.
 
 | Extension | Records | Internal | Base | Out | In |
 |---|---:|---:|---:|---:|---:|
@@ -31,30 +31,31 @@ The 23 extension galaxy and cluster pairs contain **386 records and 1,364 direct
 | Army | 5 | 2 | 5 | 7 | 2 |
 | Arms manufacturers | 12 | 18 | 12 | 5 | 1 |
 | Aviation | 37 | 147 | 10 | 0 | 23 |
-| Civil and humanitarian | 13 | 2 | 12 | 41 | 15 |
+| Civil and humanitarian | 13 | 2 | 12 | 41 | 16 |
 | Coast guard | 4 | 2 | 4 | 8 | 2 |
 | Communities | 11 | 0 | 50 | 0 | 1 |
 | Country flags | 10 | 0 | 10 | 0 | 10 |
-| Data centers | 34 | 51 | 19 | 52 | 2 |
-| Electricity | 40 | 80 | 10 | 0 | 48 |
+| Data centers | 34 | 51 | 19 | 52 | 3 |
+| Electricity | 40 | 80 | 10 | 0 | 68 |
 | Marines | 3 | 0 | 3 | 9 | 1 |
+| Microelectronics | 51 | 203 | 31 | 52 | 1 |
 | Military aviation | 19 | 48 | 10 | 12 | 5 |
 | Navy | 4 | 2 | 4 | 4 | 5 |
-| Nuclear arsenals | 11 | 10 | 10 | 31 | 0 |
+| Nuclear arsenals | 11 | 10 | 10 | 32 | 0 |
 | Oil refining | 34 | 68 | 23 | 7 | 1 |
 | Satellite communications | 31 | 121 | 7 | 9 | 1 |
 | Satellite navigation | 19 | 120 | 10 | 10 | 7 |
 | Seismic | 14 | 15 | 14 | 4 | 1 |
 | Space force | 3 | 2 | 3 | 7 | 1 |
-| Telecom | 20 | 40 | 11 | 0 | 69 |
-| Transport | 24 | 56 | 10 | 0 | 36 |
-| Water supply | 21 | 36 | 18 | 6 | 17 |
-| **Total** | **386** | **838** | **275** | **251** | **251** |
+| Telecom | 20 | 40 | 11 | 0 | 76 |
+| Transport | 24 | 56 | 10 | 0 | 52 |
+| Water supply | 21 | 36 | 18 | 6 | 24 |
+| **Total** | **437** | **1041** | **306** | **304** | **304** |
 
 ### Checks performed
 
-- All 23 extension pairs and Veyra passed the pinned MISP galaxy and cluster schemas. Each local pair agrees on type, name, description and version. Galaxy, collection and record UUIDs are distinct. All local relationship destinations resolve to records. No self-links or repeated source/type/destination triples were found.
-- Each of the 59 cross-extension pairs has a link to the destination guide in the source README. The reviewed inverse roles, including route endpoints, satellite visibility, facility feeds and seismic observations, match in both directions. Cross-extension references are directional. No reverse references were inferred.
+- All 24 extension pairs and Veyra passed the pinned MISP galaxy and cluster schemas. Each local pair agrees on type, name, description and version. Galaxy, collection and record UUIDs are distinct. All local relationship destinations resolve to records. No self-links or repeated source/type/destination triples were found.
+- Each of the 66 cross-extension pairs has a link to the destination guide in the source README. The reviewed inverse roles, including route endpoints, satellite visibility, facility feeds and seismic observations, match in both directions. Cross-extension references are directional. No reverse references were inferred.
 - All 13 data center circuits with backbone routes match the linked carrier endpoints and service states. C13 uses local fiber. The 10 power feeds resolve to distribution areas in the corresponding facility countries. The humanitarian supply arrangement uses a route connecting its two staging terminals. The [geography validator](../geography/validate.py) passed with the pinned base cluster.
 
 ## Regenerate and verify

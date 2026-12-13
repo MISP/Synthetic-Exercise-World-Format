@@ -78,6 +78,23 @@ class RelationshipTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "missing reverse terminates"):
             generate.audit(self.root, self.base)
 
+    def test_microelectronics_product_links(self):
+        self.add_group("microelectronics", 40, [])
+        path = next((self.root / "extensions/microelectronics/clusters").glob("*.json"))
+        cluster = json.loads(path.read_text())
+        cluster["values"].append({"uuid": uid(41), "value": "Product"})
+        facility, product = cluster["values"]
+        for role, inverse in [("manufactures", "manufactured-by"), ("uses", "used-by")]:
+            with self.subTest(role=role):
+                facility["related"] = [{"dest-uuid": uid(41), "type": role}]
+                product["related"] = []
+                path.write_text(json.dumps(cluster))
+                with self.assertRaisesRegex(ValueError, "missing reverse " + inverse):
+                    generate.audit(self.root, self.base)
+                product["related"] = [{"dest-uuid": uid(40), "type": inverse}]
+                path.write_text(json.dumps(cluster))
+                generate.audit(self.root, self.base)
+
     def test_duplicate_uuid(self):
         self.add_group("extra", 20, [])
         with self.assertRaisesRegex(ValueError, "duplicate UUID"):

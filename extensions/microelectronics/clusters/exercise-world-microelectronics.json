@@ -1,0 +1,2584 @@
+{
+  "authors": [
+    "MISP Project"
+  ],
+  "category": "context",
+  "description": "Nacre manufacturers, facilities and products from silicon and chip design to tested CPUs, GPUs, memory, workstations and servers.",
+  "name": "Synthetic Exercise World - Microelectronics and Computer Manufacturing",
+  "source": "https://github.com/MISP/Synthetic-Exercise-World-Format",
+  "type": "exercise-world-microelectronics",
+  "uuid": "aaaf1605-56b6-5d99-8e09-a43159114372",
+  "values": [
+    {
+      "description": "Refines silicon and makes power supplies and enclosures in Velkar.",
+      "meta": {
+        "company-type": [
+          "electronics-manufacturer"
+        ],
+        "country": "Velkar Republic",
+        "entity-type": [
+          "facility-company"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "located-in"
+        }
+      ],
+      "uuid": "c787a02d-1a53-55a5-a84f-daca4e08389d",
+      "value": "Shalegate Industries"
+    },
+    {
+      "description": "Produces electronic-grade silicon and polished wafers and runs two logic foundries.",
+      "meta": {
+        "company-type": [
+          "electronics-manufacturer"
+        ],
+        "country": "Caelum Protectorate",
+        "entity-type": [
+          "facility-company"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "located-in"
+        }
+      ],
+      "uuid": "4f4962b4-fd49-5d26-ae91-2474a0120f5d",
+      "value": "Mesa Semiconductor"
+    },
+    {
+      "description": "Designs the Lumen CPU and Prism GPU and prepares their photomasks in Orinthia.",
+      "meta": {
+        "company-type": [
+          "electronics-manufacturer"
+        ],
+        "country": "Orinthia",
+        "entity-type": [
+          "facility-company"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "located-in"
+        }
+      ],
+      "uuid": "c6aff082-1504-5529-9598-3add637c053d",
+      "value": "Soundline Design"
+    },
+    {
+      "description": "Makes DRAM and flash chips and assembles memory modules and drives.",
+      "meta": {
+        "company-type": [
+          "electronics-manufacturer"
+        ],
+        "country": "Neruva Federation",
+        "entity-type": [
+          "facility-company"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "located-in"
+        }
+      ],
+      "uuid": "4e5a8990-0ecf-508b-a606-b77b11510e59",
+      "value": "Estuary Memory"
+    },
+    {
+      "description": "Makes bare motherboards and graphics boards in Brinax.",
+      "meta": {
+        "company-type": [
+          "electronics-manufacturer"
+        ],
+        "country": "Brinax Collective",
+        "entity-type": [
+          "facility-company"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "located-in"
+        }
+      ],
+      "uuid": "efdc8ae3-494c-5b40-bd73-fcecad5e841a",
+      "value": "Tideglass Circuits"
+    },
+    {
+      "description": "Packages graphics processors and assembles discrete graphics cards in Brinax.",
+      "meta": {
+        "company-type": [
+          "electronics-manufacturer"
+        ],
+        "country": "Brinax Collective",
+        "entity-type": [
+          "facility-company"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "located-in"
+        }
+      ],
+      "uuid": "86a60063-d6d2-55c5-ab63-6701aed37a9a",
+      "value": "Inlet Graphics"
+    },
+    {
+      "description": "The smelter refines quartz into silicon for Mesa.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Velkar Republic",
+        "entity-type": [
+          "microelectronics-facility"
+        ],
+        "facility-id": [
+          "ME01"
+        ],
+        "facility-type": [
+          "Silicon smelter"
+        ],
+        "geographic-feature-id": [
+          "f4ecfb1a-0a34-5f1a-b01e-dff970e9e7b0"
+        ],
+        "latitude": [
+          "17"
+        ],
+        "longitude": [
+          "-24"
+        ],
+        "operator": [
+          "Shalegate Industries"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Ridge silicon"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "c787a02d-1a53-55a5-a84f-daca4e08389d",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "209740be-8765-5b77-8ca8-b13427c32107",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "ca1fe4d6-bce1-5071-9c52-55beaf3ee7f8",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "1f79396a-6b4e-5c6c-bdd4-2653746bda20",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "4a93ab65-0a43-5658-9486-b9afa7ce4533",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "679aee1e-952b-53ff-995c-b1926789b855",
+          "type": "uses-transport-route"
+        }
+      ],
+      "uuid": "f4ecfb1a-0a34-5f1a-b01e-dff970e9e7b0",
+      "value": "Ridge Smelter"
+    },
+    {
+      "description": "The plant purifies the silicon feedstock to electronic grade.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Caelum Protectorate",
+        "entity-type": [
+          "microelectronics-facility"
+        ],
+        "facility-id": [
+          "ME02"
+        ],
+        "facility-type": [
+          "Polysilicon plant"
+        ],
+        "geographic-feature-id": [
+          "ca1fe4d6-bce1-5071-9c52-55beaf3ee7f8"
+        ],
+        "latitude": [
+          "44"
+        ],
+        "longitude": [
+          "12"
+        ],
+        "operator": [
+          "Mesa Semiconductor"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Mesa polysilicon"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "4f4962b4-fd49-5d26-ae91-2474a0120f5d",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "6c094dda-8e6d-56e3-b92d-7951e915c686",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "209740be-8765-5b77-8ca8-b13427c32107",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f4ecfb1a-0a34-5f1a-b01e-dff970e9e7b0",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "7287bc04-3f05-5514-be2a-0d17990e1a58",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "9bba65c7-9f4c-5436-8a09-d76fe550e776",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "515b3bb8-c927-57dd-a5a5-9525bc30ab60",
+          "type": "receives-water-from"
+        },
+        {
+          "dest-uuid": "f050ac0f-b398-5408-b0c1-e183e7433248",
+          "type": "stages-supplies-via"
+        }
+      ],
+      "uuid": "ca1fe4d6-bce1-5071-9c52-55beaf3ee7f8",
+      "value": "Mesa Purification"
+    },
+    {
+      "description": "The plant grows single crystals, slices the ingots and polishes blank wafers for two fabs.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Caelum Protectorate",
+        "entity-type": [
+          "microelectronics-facility"
+        ],
+        "facility-id": [
+          "ME03"
+        ],
+        "facility-type": [
+          "Wafer plant"
+        ],
+        "geographic-feature-id": [
+          "7287bc04-3f05-5514-be2a-0d17990e1a58"
+        ],
+        "latitude": [
+          "49"
+        ],
+        "longitude": [
+          "33"
+        ],
+        "operator": [
+          "Mesa Semiconductor"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Crest blank wafer"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "4f4962b4-fd49-5d26-ae91-2474a0120f5d",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "93cf3ce4-7e62-5578-9b0e-abe579336dd8",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "6c094dda-8e6d-56e3-b92d-7951e915c686",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "ca1fe4d6-bce1-5071-9c52-55beaf3ee7f8",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "48efd0d5-3dd9-555f-84c8-cc6c7c4e6081",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "d1f793f6-7aa3-5ec0-8d53-1f595b692026",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "bb9446a9-9565-5dea-b1c8-dda6b12d2c14",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "9bba65c7-9f4c-5436-8a09-d76fe550e776",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "515b3bb8-c927-57dd-a5a5-9525bc30ab60",
+          "type": "receives-water-from"
+        }
+      ],
+      "uuid": "7287bc04-3f05-5514-be2a-0d17990e1a58",
+      "value": "Crest Wafer Works"
+    },
+    {
+      "description": "The team designs and verifies the Lumen L4 CPU and releases its layout to the mask shop.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Orinthia",
+        "entity-type": [
+          "microelectronics-facility"
+        ],
+        "facility-id": [
+          "ME04"
+        ],
+        "facility-type": [
+          "CPU design office"
+        ],
+        "geographic-feature-id": [
+          "e3168bb9-f7fc-525f-afd2-707d4703b604"
+        ],
+        "latitude": [
+          "49"
+        ],
+        "longitude": [
+          "71"
+        ],
+        "operator": [
+          "Soundline Design"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Lumen L4 layout"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "c6aff082-1504-5529-9598-3add637c053d",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "cfb9605b-3aae-5c7e-b1eb-889585ea11eb",
+          "type": "developer-of"
+        },
+        {
+          "dest-uuid": "012be645-8aed-55b7-b5bb-7cd82370787c",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "d01782ea-fad6-5ed1-9c9f-5cc21e183de4",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "9df1eaab-6203-51c4-bd84-c7343ae224c1",
+          "type": "uses-telecom-provider"
+        }
+      ],
+      "uuid": "e3168bb9-f7fc-525f-afd2-707d4703b604",
+      "value": "Soundline Studio"
+    },
+    {
+      "description": "The shop produces separate photomask sets for the two logic foundries.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Orinthia",
+        "entity-type": [
+          "microelectronics-facility"
+        ],
+        "facility-id": [
+          "ME05"
+        ],
+        "facility-type": [
+          "Photomask shop"
+        ],
+        "geographic-feature-id": [
+          "012be645-8aed-55b7-b5bb-7cd82370787c"
+        ],
+        "latitude": [
+          "55"
+        ],
+        "longitude": [
+          "87"
+        ],
+        "operator": [
+          "Soundline Design"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Lumen L4 mask set",
+          "Prism G2 mask set"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "c6aff082-1504-5529-9598-3add637c053d",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "8ba4598c-1e7f-5786-8f9e-081786cfef4e",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "481344e9-1f44-54e1-b93f-50c0ed9fa564",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "cfb9605b-3aae-5c7e-b1eb-889585ea11eb",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "a31239c1-61d6-5f47-8436-fed6dfd0c529",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "e3168bb9-f7fc-525f-afd2-707d4703b604",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "27157372-c55d-5ab0-b212-c8cf3418e01f",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "48efd0d5-3dd9-555f-84c8-cc6c7c4e6081",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "bb9446a9-9565-5dea-b1c8-dda6b12d2c14",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "d01782ea-fad6-5ed1-9c9f-5cc21e183de4",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "73ca00e7-02ce-5b60-8832-dec02c43b624",
+          "type": "receives-water-from"
+        }
+      ],
+      "uuid": "012be645-8aed-55b7-b5bb-7cd82370787c",
+      "value": "Beacon Mask Shop"
+    },
+    {
+      "description": "The 7 nm foundry patterns the processor circuits and interconnects on Crest wafers.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Caelum Protectorate",
+        "entity-type": [
+          "microelectronics-facility"
+        ],
+        "facility-id": [
+          "ME06"
+        ],
+        "facility-type": [
+          "Logic foundry"
+        ],
+        "geographic-feature-id": [
+          "48efd0d5-3dd9-555f-84c8-cc6c7c4e6081"
+        ],
+        "latitude": [
+          "36"
+        ],
+        "longitude": [
+          "36"
+        ],
+        "operator": [
+          "Mesa Semiconductor"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "process-node-nm": [
+          "7"
+        ],
+        "product": [
+          "Lumen L4 wafer"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "4f4962b4-fd49-5d26-ae91-2474a0120f5d",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "5f6783fa-69ab-54b7-b442-778b130bbe02",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "93cf3ce4-7e62-5578-9b0e-abe579336dd8",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8ba4598c-1e7f-5786-8f9e-081786cfef4e",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "7287bc04-3f05-5514-be2a-0d17990e1a58",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "012be645-8aed-55b7-b5bb-7cd82370787c",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "3c742bf4-c821-5520-8452-f37d8b22494f",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "9bba65c7-9f4c-5436-8a09-d76fe550e776",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "515b3bb8-c927-57dd-a5a5-9525bc30ab60",
+          "type": "receives-water-from"
+        },
+        {
+          "dest-uuid": "9547d310-1b5d-554f-95d7-1c1e2b223adb",
+          "type": "uses-telecom-provider"
+        }
+      ],
+      "uuid": "48efd0d5-3dd9-555f-84c8-cc6c7c4e6081",
+      "value": "High Mesa Fab"
+    },
+    {
+      "description": "The hall tests dies on each wafer, separates them and sends passing dies to packaging.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Ilyndor",
+        "entity-type": [
+          "microelectronics-facility"
+        ],
+        "facility-id": [
+          "ME07"
+        ],
+        "facility-type": [
+          "Wafer sort and dicing"
+        ],
+        "geographic-feature-id": [
+          "3c742bf4-c821-5520-8452-f37d8b22494f"
+        ],
+        "latitude": [
+          "-6"
+        ],
+        "longitude": [
+          "-42"
+        ],
+        "operator": [
+          "CinderFoundry Group"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Lumen L4 die"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "6c295716-28f9-485e-af6f-0619677d9e37",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "19f7ec89-e32f-500d-a17d-642f57ee092f",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "5f6783fa-69ab-54b7-b442-778b130bbe02",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "48efd0d5-3dd9-555f-84c8-cc6c7c4e6081",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "533da98c-b719-52d3-8a4d-615e58f2598e",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "993b1bc9-2616-5c0c-be4c-c3b8586dfebd",
+          "type": "draws-power-from"
+        }
+      ],
+      "uuid": "3c742bf4-c821-5520-8452-f37d8b22494f",
+      "value": "Gate Probe Hall"
+    },
+    {
+      "description": "The works packages the dies and releases tested processors to both computer plants.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Ilyndor",
+        "entity-type": [
+          "microelectronics-facility"
+        ],
+        "facility-id": [
+          "ME08"
+        ],
+        "facility-type": [
+          "CPU packaging and test"
+        ],
+        "geographic-feature-id": [
+          "533da98c-b719-52d3-8a4d-615e58f2598e"
+        ],
+        "latitude": [
+          "-10"
+        ],
+        "longitude": [
+          "-25"
+        ],
+        "operator": [
+          "CinderFoundry Group"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Lumen L4 CPU"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "6c295716-28f9-485e-af6f-0619677d9e37",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "63c22a28-faee-5c18-9cf7-148917ac8289",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "19f7ec89-e32f-500d-a17d-642f57ee092f",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3c742bf4-c821-5520-8452-f37d8b22494f",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "c1dde40e-5838-5b05-bb82-c07e0eaa5df4",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "c7e2e93f-4674-5e35-a41b-0e8108f14328",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "993b1bc9-2616-5c0c-be4c-c3b8586dfebd",
+          "type": "draws-power-from"
+        }
+      ],
+      "uuid": "533da98c-b719-52d3-8a4d-615e58f2598e",
+      "value": "Gate Package Works"
+    },
+    {
+      "description": "Separate lines fabricate, package and test DRAM, NAND and graphics memory.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Neruva Federation",
+        "entity-type": [
+          "microelectronics-facility"
+        ],
+        "facility-id": [
+          "ME09"
+        ],
+        "facility-type": [
+          "Memory fabrication and packaging"
+        ],
+        "geographic-feature-id": [
+          "d1f793f6-7aa3-5ec0-8d53-1f595b692026"
+        ],
+        "latitude": [
+          "-14"
+        ],
+        "longitude": [
+          "58"
+        ],
+        "operator": [
+          "Estuary Memory"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Shoal D8 DRAM",
+          "Shoal N4 NAND",
+          "Shoal V6 GDDR6"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "4e5a8990-0ecf-508b-a606-b77b11510e59",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "3fd88cae-5316-55ad-a697-2cc8c831d581",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "ff815658-fea1-5879-9a61-82bef5721efb",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "1129d261-cf51-5ec4-89c6-f05008a96556",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "93cf3ce4-7e62-5578-9b0e-abe579336dd8",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "7287bc04-3f05-5514-be2a-0d17990e1a58",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "6630dca4-6963-553c-8335-67444cb364d6",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "ea68922a-a470-522a-8010-bc59974b898d",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "16d9efa9-79d3-51fb-9dd2-34f11f87468a",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "fd510da1-f942-5112-bbdf-888da49b8b0b",
+          "type": "receives-water-from"
+        },
+        {
+          "dest-uuid": "a8a57b75-e769-5ba1-b6b2-fdff1caa2b30",
+          "type": "uses-telecom-provider"
+        }
+      ],
+      "uuid": "d1f793f6-7aa3-5ec0-8d53-1f595b692026",
+      "value": "Shoal Memory Fab"
+    },
+    {
+      "description": "The plant fits DRAM to memory modules and NAND to solid-state drives and tests both products.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Neruva Federation",
+        "entity-type": [
+          "microelectronics-facility"
+        ],
+        "facility-id": [
+          "ME10"
+        ],
+        "facility-type": [
+          "Module and drive assembly"
+        ],
+        "geographic-feature-id": [
+          "6630dca4-6963-553c-8335-67444cb364d6"
+        ],
+        "latitude": [
+          "-24"
+        ],
+        "longitude": [
+          "78"
+        ],
+        "operator": [
+          "Estuary Memory"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Shore 16 GB DIMM",
+          "Strand 1 TB SSD"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "4e5a8990-0ecf-508b-a606-b77b11510e59",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "50743fe2-1484-5030-9099-6247b1b2c111",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "21061033-12fc-5b38-937d-cf894d93fff9",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "3fd88cae-5316-55ad-a697-2cc8c831d581",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "ff815658-fea1-5879-9a61-82bef5721efb",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "d1f793f6-7aa3-5ec0-8d53-1f595b692026",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "c1dde40e-5838-5b05-bb82-c07e0eaa5df4",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "c7e2e93f-4674-5e35-a41b-0e8108f14328",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "16d9efa9-79d3-51fb-9dd2-34f11f87468a",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "7bd507fe-b88c-59b9-a4d1-d290020147f6",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "0b2220ac-6e02-578b-a8ba-d10c46c7434c",
+          "type": "uses-transport-route"
+        }
+      ],
+      "uuid": "6630dca4-6963-553c-8335-67444cb364d6",
+      "value": "Strand Assembly"
+    },
+    {
+      "description": "The plant ships bare motherboards by rail and supplies graphics boards locally.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Brinax Collective",
+        "entity-type": [
+          "microelectronics-facility"
+        ],
+        "facility-id": [
+          "ME11"
+        ],
+        "facility-type": [
+          "Printed circuit board plant"
+        ],
+        "geographic-feature-id": [
+          "ce67e1ac-e579-5979-8794-f3a293dc5755"
+        ],
+        "latitude": [
+          "-34"
+        ],
+        "longitude": [
+          "50"
+        ],
+        "operator": [
+          "Tideglass Circuits"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Reef R4 board",
+          "Reef G2 board"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "efdc8ae3-494c-5b40-bd73-fcecad5e841a",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "7d9fa624-053f-5644-abad-2eecabd45102",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "b07bf2d1-baee-59fd-80b5-75b127064413",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "661ea6a0-fdf5-5cea-8970-bf49bc7e8c7b",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "ea68922a-a470-522a-8010-bc59974b898d",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "d1c53679-81b7-5825-ac54-4d16b05777c9",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "2d14cd2a-a810-55cc-bf98-46e813c3221f",
+          "type": "receives-water-from"
+        },
+        {
+          "dest-uuid": "a6a29bca-7989-509d-a8dc-d112e18747e6",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "2e249902-72e4-5619-8309-a7dc01a77897",
+          "type": "uses-transport-route"
+        }
+      ],
+      "uuid": "ce67e1ac-e579-5979-8794-f3a293dc5755",
+      "value": "Reef Circuits"
+    },
+    {
+      "description": "The plant fits sockets, connectors and other board components and tests the mainboards.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Ilyndor",
+        "entity-type": [
+          "microelectronics-facility"
+        ],
+        "facility-id": [
+          "ME12"
+        ],
+        "facility-type": [
+          "Motherboard assembly"
+        ],
+        "geographic-feature-id": [
+          "661ea6a0-fdf5-5cea-8970-bf49bc7e8c7b"
+        ],
+        "latitude": [
+          "-9"
+        ],
+        "longitude": [
+          "-8"
+        ],
+        "operator": [
+          "CinderFoundry Group"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Reef R4 mainboard"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "6c295716-28f9-485e-af6f-0619677d9e37",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "266fc17c-1483-5e21-bff5-c755045326be",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "7d9fa624-053f-5644-abad-2eecabd45102",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "ce67e1ac-e579-5979-8794-f3a293dc5755",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "c1dde40e-5838-5b05-bb82-c07e0eaa5df4",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "c7e2e93f-4674-5e35-a41b-0e8108f14328",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "993b1bc9-2616-5c0c-be4c-c3b8586dfebd",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "0dbdda68-7b32-5cd8-866f-298ec948c46f",
+          "type": "stages-supplies-via"
+        }
+      ],
+      "uuid": "661ea6a0-fdf5-5cea-8970-bf49bc7e8c7b",
+      "value": "Corridor Board Works"
+    },
+    {
+      "description": "The plant tests common power supplies for both computer plants.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Velkar Republic",
+        "entity-type": [
+          "microelectronics-facility"
+        ],
+        "facility-id": [
+          "ME13"
+        ],
+        "facility-type": [
+          "Power supply plant"
+        ],
+        "geographic-feature-id": [
+          "eae9ccf9-785c-5df2-b2d6-fe51bc501072"
+        ],
+        "latitude": [
+          "15"
+        ],
+        "longitude": [
+          "6"
+        ],
+        "operator": [
+          "Shalegate Industries"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Arbor P4 supply"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "c787a02d-1a53-55a5-a84f-daca4e08389d",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "973891c1-8d70-5a76-8488-0d353e6996b9",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "c1dde40e-5838-5b05-bb82-c07e0eaa5df4",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "c7e2e93f-4674-5e35-a41b-0e8108f14328",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "1f79396a-6b4e-5c6c-bdd4-2653746bda20",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "4a93ab65-0a43-5658-9486-b9afa7ce4533",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "7f57b5b3-9eef-5e32-a3a8-1f0879612e9b",
+          "type": "uses-transport-route"
+        }
+      ],
+      "uuid": "eae9ccf9-785c-5df2-b2d6-fe51bc501072",
+      "value": "Arbor Power Works"
+    },
+    {
+      "description": "The works makes tower cases for both computer plants.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Velkar Republic",
+        "entity-type": [
+          "microelectronics-facility"
+        ],
+        "facility-id": [
+          "ME14"
+        ],
+        "facility-type": [
+          "Enclosure plant"
+        ],
+        "geographic-feature-id": [
+          "ac20371a-311e-579e-a1a9-2c8f9ad20dcd"
+        ],
+        "latitude": [
+          "25"
+        ],
+        "longitude": [
+          "-5"
+        ],
+        "operator": [
+          "Shalegate Industries"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Arbor T4 case"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "c787a02d-1a53-55a5-a84f-daca4e08389d",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "b6465c04-90f0-56f5-a6e7-c2acad35688e",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "c1dde40e-5838-5b05-bb82-c07e0eaa5df4",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "c7e2e93f-4674-5e35-a41b-0e8108f14328",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "1f79396a-6b4e-5c6c-bdd4-2653746bda20",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "4a93ab65-0a43-5658-9486-b9afa7ce4533",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "7f57b5b3-9eef-5e32-a3a8-1f0879612e9b",
+          "type": "uses-transport-route"
+        }
+      ],
+      "uuid": "ac20371a-311e-579e-a1a9-2c8f9ad20dcd",
+      "value": "Arbor Metalworks"
+    },
+    {
+      "description": "The plant assembles and tests workstations for Corridor Technical School.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Ilyndor",
+        "entity-type": [
+          "microelectronics-facility"
+        ],
+        "facility-id": [
+          "ME15"
+        ],
+        "facility-type": [
+          "Workstation assembly"
+        ],
+        "geographic-feature-id": [
+          "c1dde40e-5838-5b05-bb82-c07e0eaa5df4"
+        ],
+        "latitude": [
+          "-8"
+        ],
+        "longitude": [
+          "11"
+        ],
+        "operator": [
+          "CinderHarbor Group"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Lantern W4 workstation"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "5196ad35-99b3-41fd-bb4a-286bf08adc4c",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "47eafcc6-37b5-5246-881e-2645163e65c1",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "63c22a28-faee-5c18-9cf7-148917ac8289",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "50743fe2-1484-5030-9099-6247b1b2c111",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "21061033-12fc-5b38-937d-cf894d93fff9",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "266fc17c-1483-5e21-bff5-c755045326be",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "973891c1-8d70-5a76-8488-0d353e6996b9",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b6465c04-90f0-56f5-a6e7-c2acad35688e",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "ce436d05-8b70-5173-ae54-ef0a34244d73",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "533da98c-b719-52d3-8a4d-615e58f2598e",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "6630dca4-6963-553c-8335-67444cb364d6",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "661ea6a0-fdf5-5cea-8970-bf49bc7e8c7b",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "eae9ccf9-785c-5df2-b2d6-fe51bc501072",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "ac20371a-311e-579e-a1a9-2c8f9ad20dcd",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "ea68922a-a470-522a-8010-bc59974b898d",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "3405a0c1-08ff-5520-95bb-ab83c348f09d",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "993b1bc9-2616-5c0c-be4c-c3b8586dfebd",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "69aa2d21-8251-52f8-91c0-c33b1f684040",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "0dbdda68-7b32-5cd8-866f-298ec948c46f",
+          "type": "stages-supplies-via"
+        }
+      ],
+      "uuid": "c1dde40e-5838-5b05-bb82-c07e0eaa5df4",
+      "value": "Lantern Systems"
+    },
+    {
+      "description": "The plant assembles and tests tower servers for Corridor Exchange Hall.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Ilyndor",
+        "entity-type": [
+          "microelectronics-facility"
+        ],
+        "facility-id": [
+          "ME16"
+        ],
+        "facility-type": [
+          "Server assembly"
+        ],
+        "geographic-feature-id": [
+          "c7e2e93f-4674-5e35-a41b-0e8108f14328"
+        ],
+        "latitude": [
+          "-14"
+        ],
+        "longitude": [
+          "29"
+        ],
+        "operator": [
+          "CinderLattice Group"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Beacon S4 server"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "d7748db1-8949-456f-a3b3-1072c6baacc3",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "87ecb293-2c3d-5e4d-8e45-fc88d5edb02b",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "63c22a28-faee-5c18-9cf7-148917ac8289",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "50743fe2-1484-5030-9099-6247b1b2c111",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "21061033-12fc-5b38-937d-cf894d93fff9",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "266fc17c-1483-5e21-bff5-c755045326be",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "973891c1-8d70-5a76-8488-0d353e6996b9",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b6465c04-90f0-56f5-a6e7-c2acad35688e",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "533da98c-b719-52d3-8a4d-615e58f2598e",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "6630dca4-6963-553c-8335-67444cb364d6",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "661ea6a0-fdf5-5cea-8970-bf49bc7e8c7b",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "eae9ccf9-785c-5df2-b2d6-fe51bc501072",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "ac20371a-311e-579e-a1a9-2c8f9ad20dcd",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "c64864e0-14cb-5172-b05a-8a2b4489b1a6",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "993b1bc9-2616-5c0c-be4c-c3b8586dfebd",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "69aa2d21-8251-52f8-91c0-c33b1f684040",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "0dbdda68-7b32-5cd8-866f-298ec948c46f",
+          "type": "stages-supplies-via"
+        }
+      ],
+      "uuid": "c7e2e93f-4674-5e35-a41b-0e8108f14328",
+      "value": "Beacon Systems"
+    },
+    {
+      "description": "The team verifies the GPU design and sends the released layout to Beacon Mask Shop.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Orinthia",
+        "entity-type": [
+          "microelectronics-facility"
+        ],
+        "facility-id": [
+          "ME17"
+        ],
+        "facility-type": [
+          "GPU design office"
+        ],
+        "geographic-feature-id": [
+          "27157372-c55d-5ab0-b212-c8cf3418e01f"
+        ],
+        "latitude": [
+          "67"
+        ],
+        "longitude": [
+          "80"
+        ],
+        "operator": [
+          "Soundline Design"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Prism G2 layout"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "c6aff082-1504-5529-9598-3add637c053d",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "a31239c1-61d6-5f47-8436-fed6dfd0c529",
+          "type": "developer-of"
+        },
+        {
+          "dest-uuid": "012be645-8aed-55b7-b5bb-7cd82370787c",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "d01782ea-fad6-5ed1-9c9f-5cc21e183de4",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "9df1eaab-6203-51c4-bd84-c7343ae224c1",
+          "type": "uses-telecom-provider"
+        }
+      ],
+      "uuid": "27157372-c55d-5ab0-b212-c8cf3418e01f",
+      "value": "Prism Studio"
+    },
+    {
+      "description": "The 12 nm foundry uses blank wafers and G2 masks to fabricate graphics chips.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Caelum Protectorate",
+        "entity-type": [
+          "microelectronics-facility"
+        ],
+        "facility-id": [
+          "ME18"
+        ],
+        "facility-type": [
+          "Graphics foundry"
+        ],
+        "geographic-feature-id": [
+          "bb9446a9-9565-5dea-b1c8-dda6b12d2c14"
+        ],
+        "latitude": [
+          "46"
+        ],
+        "longitude": [
+          "48"
+        ],
+        "operator": [
+          "Mesa Semiconductor"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "process-node-nm": [
+          "12"
+        ],
+        "product": [
+          "Prism G2 wafer"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "4f4962b4-fd49-5d26-ae91-2474a0120f5d",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "6115d477-400a-5d17-a304-a7067d984a76",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "93cf3ce4-7e62-5578-9b0e-abe579336dd8",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "481344e9-1f44-54e1-b93f-50c0ed9fa564",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "7287bc04-3f05-5514-be2a-0d17990e1a58",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "012be645-8aed-55b7-b5bb-7cd82370787c",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "6d7f6b90-7bab-52f6-92ed-c2f385935b91",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "9bba65c7-9f4c-5436-8a09-d76fe550e776",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "515b3bb8-c927-57dd-a5a5-9525bc30ab60",
+          "type": "receives-water-from"
+        },
+        {
+          "dest-uuid": "9547d310-1b5d-554f-95d7-1c1e2b223adb",
+          "type": "uses-telecom-provider"
+        }
+      ],
+      "uuid": "bb9446a9-9565-5dea-b1c8-dda6b12d2c14",
+      "value": "East Mesa Fab"
+    },
+    {
+      "description": "The works screens and separates graphics dies, packages them and releases only tested GPUs.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Brinax Collective",
+        "entity-type": [
+          "microelectronics-facility"
+        ],
+        "facility-id": [
+          "ME19"
+        ],
+        "facility-type": [
+          "GPU packaging and test"
+        ],
+        "geographic-feature-id": [
+          "6d7f6b90-7bab-52f6-92ed-c2f385935b91"
+        ],
+        "latitude": [
+          "-30"
+        ],
+        "longitude": [
+          "37"
+        ],
+        "operator": [
+          "Inlet Graphics"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Prism G2 GPU"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "86a60063-d6d2-55c5-ab63-6701aed37a9a",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "36327514-9bad-5fde-bcea-e5f8c1172011",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "6115d477-400a-5d17-a304-a7067d984a76",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "bb9446a9-9565-5dea-b1c8-dda6b12d2c14",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "ea68922a-a470-522a-8010-bc59974b898d",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "d1c53679-81b7-5825-ac54-4d16b05777c9",
+          "type": "draws-power-from"
+        }
+      ],
+      "uuid": "6d7f6b90-7bab-52f6-92ed-c2f385935b91",
+      "value": "Inlet Package Works"
+    },
+    {
+      "description": "The plant mounts tested GPUs and GDDR6 on Reef graphics boards, tests the cards and dispatches them to Lantern Systems.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Brinax Collective",
+        "entity-type": [
+          "microelectronics-facility"
+        ],
+        "facility-id": [
+          "ME20"
+        ],
+        "facility-type": [
+          "Graphics card assembly"
+        ],
+        "geographic-feature-id": [
+          "ea68922a-a470-522a-8010-bc59974b898d"
+        ],
+        "latitude": [
+          "-44"
+        ],
+        "longitude": [
+          "57"
+        ],
+        "operator": [
+          "Inlet Graphics"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Prism G2 graphics card"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "86a60063-d6d2-55c5-ab63-6701aed37a9a",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "ce436d05-8b70-5173-ae54-ef0a34244d73",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "36327514-9bad-5fde-bcea-e5f8c1172011",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1129d261-cf51-5ec4-89c6-f05008a96556",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b07bf2d1-baee-59fd-80b5-75b127064413",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "d1f793f6-7aa3-5ec0-8d53-1f595b692026",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "ce67e1ac-e579-5979-8794-f3a293dc5755",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "6d7f6b90-7bab-52f6-92ed-c2f385935b91",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "c1dde40e-5838-5b05-bb82-c07e0eaa5df4",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "d1c53679-81b7-5825-ac54-4d16b05777c9",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "a6a29bca-7989-509d-a8dc-d112e18747e6",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "2e249902-72e4-5619-8309-a7dc01a77897",
+          "type": "uses-transport-route"
+        }
+      ],
+      "uuid": "ea68922a-a470-522a-8010-bc59974b898d",
+      "value": "Inlet Card Works"
+    },
+    {
+      "description": "Silicon refined from quartz for further purification.",
+      "meta": {
+        "entity-type": [
+          "microelectronics-product"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Metallurgical silicon"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f4ecfb1a-0a34-5f1a-b01e-dff970e9e7b0",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "ca1fe4d6-bce1-5071-9c52-55beaf3ee7f8",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "209740be-8765-5b77-8ca8-b13427c32107",
+      "value": "Ridge silicon"
+    },
+    {
+      "description": "Feedstock for growing single crystals.",
+      "meta": {
+        "entity-type": [
+          "microelectronics-product"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Electronic-grade silicon"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "ca1fe4d6-bce1-5071-9c52-55beaf3ee7f8",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "7287bc04-3f05-5514-be2a-0d17990e1a58",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "6c094dda-8e6d-56e3-b92d-7951e915c686",
+      "value": "Mesa polysilicon"
+    },
+    {
+      "description": "A polished silicon wafer used by the logic and memory fabs.",
+      "meta": {
+        "entity-type": [
+          "microelectronics-product"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Silicon wafer"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "7287bc04-3f05-5514-be2a-0d17990e1a58",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "48efd0d5-3dd9-555f-84c8-cc6c7c4e6081",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "d1f793f6-7aa3-5ec0-8d53-1f595b692026",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "bb9446a9-9565-5dea-b1c8-dda6b12d2c14",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "93cf3ce4-7e62-5578-9b0e-abe579336dd8",
+      "value": "Crest blank wafer"
+    },
+    {
+      "description": "The released design for the Lumen L4 processor.",
+      "meta": {
+        "entity-type": [
+          "microelectronics-product"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "process-node-nm": [
+          "7"
+        ],
+        "product-type": [
+          "CPU design"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "012be645-8aed-55b7-b5bb-7cd82370787c",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "cfb9605b-3aae-5c7e-b1eb-889585ea11eb",
+      "value": "Lumen L4 layout"
+    },
+    {
+      "description": "A set of photomasks made from the released L4 layout.",
+      "meta": {
+        "entity-type": [
+          "microelectronics-product"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "process-node-nm": [
+          "7"
+        ],
+        "product-type": [
+          "Photomasks"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "012be645-8aed-55b7-b5bb-7cd82370787c",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "cfb9605b-3aae-5c7e-b1eb-889585ea11eb",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "48efd0d5-3dd9-555f-84c8-cc6c7c4e6081",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "8ba4598c-1e7f-5786-8f9e-081786cfef4e",
+      "value": "Lumen L4 mask set"
+    },
+    {
+      "description": "A processed wafer carrying multiple processor dies.",
+      "meta": {
+        "entity-type": [
+          "microelectronics-product"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "process-node-nm": [
+          "7"
+        ],
+        "product-type": [
+          "Logic wafer"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "48efd0d5-3dd9-555f-84c8-cc6c7c4e6081",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "3c742bf4-c821-5520-8452-f37d8b22494f",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "5f6783fa-69ab-54b7-b442-778b130bbe02",
+      "value": "Lumen L4 wafer"
+    },
+    {
+      "description": "A bare processor die selected after wafer sort and separation.",
+      "meta": {
+        "entity-type": [
+          "microelectronics-product"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "process-node-nm": [
+          "7"
+        ],
+        "product-type": [
+          "Screened die"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3c742bf4-c821-5520-8452-f37d8b22494f",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "533da98c-b719-52d3-8a4d-615e58f2598e",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "19f7ec89-e32f-500d-a17d-642f57ee092f",
+      "value": "Lumen L4 die"
+    },
+    {
+      "description": "A packaged L4 processor released after final electrical testing.",
+      "meta": {
+        "entity-type": [
+          "microelectronics-product"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "process-node-nm": [
+          "7"
+        ],
+        "product-type": [
+          "Processor"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "533da98c-b719-52d3-8a4d-615e58f2598e",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "19f7ec89-e32f-500d-a17d-642f57ee092f",
+          "type": "contains"
+        },
+        {
+          "dest-uuid": "c1dde40e-5838-5b05-bb82-c07e0eaa5df4",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "c7e2e93f-4674-5e35-a41b-0e8108f14328",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "63c22a28-faee-5c18-9cf7-148917ac8289",
+      "value": "Lumen L4 CPU"
+    },
+    {
+      "description": "A packaged volatile memory chip for Shore modules.",
+      "meta": {
+        "entity-type": [
+          "microelectronics-product"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "DRAM chip"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "d1f793f6-7aa3-5ec0-8d53-1f595b692026",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "6630dca4-6963-553c-8335-67444cb364d6",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "3fd88cae-5316-55ad-a697-2cc8c831d581",
+      "value": "Shoal D8 DRAM"
+    },
+    {
+      "description": "A packaged nonvolatile memory chip for Strand drives.",
+      "meta": {
+        "entity-type": [
+          "microelectronics-product"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "NAND flash chip"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "d1f793f6-7aa3-5ec0-8d53-1f595b692026",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "6630dca4-6963-553c-8335-67444cb364d6",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "ff815658-fea1-5879-9a61-82bef5721efb",
+      "value": "Shoal N4 NAND"
+    },
+    {
+      "description": "A 16 GB memory module assembled with Shoal DRAM.",
+      "meta": {
+        "entity-type": [
+          "microelectronics-product"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Memory module"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "6630dca4-6963-553c-8335-67444cb364d6",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "3fd88cae-5316-55ad-a697-2cc8c831d581",
+          "type": "contains"
+        },
+        {
+          "dest-uuid": "c1dde40e-5838-5b05-bb82-c07e0eaa5df4",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "c7e2e93f-4674-5e35-a41b-0e8108f14328",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "50743fe2-1484-5030-9099-6247b1b2c111",
+      "value": "Shore 16 GB DIMM"
+    },
+    {
+      "description": "A 1 TB storage drive assembled with Shoal NAND flash.",
+      "meta": {
+        "entity-type": [
+          "microelectronics-product"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Solid-state drive"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "6630dca4-6963-553c-8335-67444cb364d6",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "ff815658-fea1-5879-9a61-82bef5721efb",
+          "type": "contains"
+        },
+        {
+          "dest-uuid": "c1dde40e-5838-5b05-bb82-c07e0eaa5df4",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "c7e2e93f-4674-5e35-a41b-0e8108f14328",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "21061033-12fc-5b38-937d-cf894d93fff9",
+      "value": "Strand 1 TB SSD"
+    },
+    {
+      "description": "An unpopulated board for the R4 motherboard.",
+      "meta": {
+        "entity-type": [
+          "microelectronics-product"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Bare printed circuit board"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "ce67e1ac-e579-5979-8794-f3a293dc5755",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "661ea6a0-fdf5-5cea-8970-bf49bc7e8c7b",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "7d9fa624-053f-5644-abad-2eecabd45102",
+      "value": "Reef R4 board"
+    },
+    {
+      "description": "An assembled motherboard with one L4 socket and four memory slots.",
+      "meta": {
+        "entity-type": [
+          "microelectronics-product"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Motherboard"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "661ea6a0-fdf5-5cea-8970-bf49bc7e8c7b",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "7d9fa624-053f-5644-abad-2eecabd45102",
+          "type": "contains"
+        },
+        {
+          "dest-uuid": "c1dde40e-5838-5b05-bb82-c07e0eaa5df4",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "c7e2e93f-4674-5e35-a41b-0e8108f14328",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "266fc17c-1483-5e21-bff5-c755045326be",
+      "value": "Reef R4 mainboard"
+    },
+    {
+      "description": "A common power supply for the two computer models.",
+      "meta": {
+        "entity-type": [
+          "microelectronics-product"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Power supply"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "eae9ccf9-785c-5df2-b2d6-fe51bc501072",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "c1dde40e-5838-5b05-bb82-c07e0eaa5df4",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "c7e2e93f-4674-5e35-a41b-0e8108f14328",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "973891c1-8d70-5a76-8488-0d353e6996b9",
+      "value": "Arbor P4 supply"
+    },
+    {
+      "description": "A shared enclosure for the workstation and tower server.",
+      "meta": {
+        "entity-type": [
+          "microelectronics-product"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Tower chassis"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "ac20371a-311e-579e-a1a9-2c8f9ad20dcd",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "c1dde40e-5838-5b05-bb82-c07e0eaa5df4",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "c7e2e93f-4674-5e35-a41b-0e8108f14328",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "b6465c04-90f0-56f5-a6e7-c2acad35688e",
+      "value": "Arbor T4 case"
+    },
+    {
+      "description": "A teaching workstation with one L4 CPU, two DIMMs, one SSD and a Prism graphics card.",
+      "meta": {
+        "cpu-count": [
+          "1"
+        ],
+        "drive-count": [
+          "1"
+        ],
+        "entity-type": [
+          "microelectronics-product"
+        ],
+        "graphics-card-count": [
+          "1"
+        ],
+        "memory-module-count": [
+          "2"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Workstation"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c1dde40e-5838-5b05-bb82-c07e0eaa5df4",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "63c22a28-faee-5c18-9cf7-148917ac8289",
+          "type": "contains"
+        },
+        {
+          "dest-uuid": "50743fe2-1484-5030-9099-6247b1b2c111",
+          "type": "contains"
+        },
+        {
+          "dest-uuid": "21061033-12fc-5b38-937d-cf894d93fff9",
+          "type": "contains"
+        },
+        {
+          "dest-uuid": "266fc17c-1483-5e21-bff5-c755045326be",
+          "type": "contains"
+        },
+        {
+          "dest-uuid": "973891c1-8d70-5a76-8488-0d353e6996b9",
+          "type": "contains"
+        },
+        {
+          "dest-uuid": "b6465c04-90f0-56f5-a6e7-c2acad35688e",
+          "type": "contains"
+        },
+        {
+          "dest-uuid": "ce436d05-8b70-5173-ae54-ef0a34244d73",
+          "type": "contains"
+        }
+      ],
+      "uuid": "47eafcc6-37b5-5246-881e-2645163e65c1",
+      "value": "Lantern W4 workstation"
+    },
+    {
+      "description": "A server with one L4 CPU, four DIMMs and two SSDs.",
+      "meta": {
+        "cpu-count": [
+          "1"
+        ],
+        "drive-count": [
+          "2"
+        ],
+        "entity-type": [
+          "microelectronics-product"
+        ],
+        "graphics-card-count": [
+          "0"
+        ],
+        "memory-module-count": [
+          "4"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Tower server"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c7e2e93f-4674-5e35-a41b-0e8108f14328",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "63c22a28-faee-5c18-9cf7-148917ac8289",
+          "type": "contains"
+        },
+        {
+          "dest-uuid": "50743fe2-1484-5030-9099-6247b1b2c111",
+          "type": "contains"
+        },
+        {
+          "dest-uuid": "21061033-12fc-5b38-937d-cf894d93fff9",
+          "type": "contains"
+        },
+        {
+          "dest-uuid": "266fc17c-1483-5e21-bff5-c755045326be",
+          "type": "contains"
+        },
+        {
+          "dest-uuid": "973891c1-8d70-5a76-8488-0d353e6996b9",
+          "type": "contains"
+        },
+        {
+          "dest-uuid": "b6465c04-90f0-56f5-a6e7-c2acad35688e",
+          "type": "contains"
+        }
+      ],
+      "uuid": "87ecb293-2c3d-5e4d-8e45-fc88d5edb02b",
+      "value": "Beacon S4 server"
+    },
+    {
+      "description": "The released design for the Prism G2 graphics processor.",
+      "meta": {
+        "entity-type": [
+          "microelectronics-product"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "process-node-nm": [
+          "12"
+        ],
+        "product-type": [
+          "GPU design"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "012be645-8aed-55b7-b5bb-7cd82370787c",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "a31239c1-61d6-5f47-8436-fed6dfd0c529",
+      "value": "Prism G2 layout"
+    },
+    {
+      "description": "The 12 nm mask set for the Prism G2 layout.",
+      "meta": {
+        "entity-type": [
+          "microelectronics-product"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "process-node-nm": [
+          "12"
+        ],
+        "product-type": [
+          "Photomasks"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "012be645-8aed-55b7-b5bb-7cd82370787c",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "a31239c1-61d6-5f47-8436-fed6dfd0c529",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "bb9446a9-9565-5dea-b1c8-dda6b12d2c14",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "481344e9-1f44-54e1-b93f-50c0ed9fa564",
+      "value": "Prism G2 mask set"
+    },
+    {
+      "description": "A processed wafer carrying graphics processor dies.",
+      "meta": {
+        "entity-type": [
+          "microelectronics-product"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "process-node-nm": [
+          "12"
+        ],
+        "product-type": [
+          "Logic wafer"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "bb9446a9-9565-5dea-b1c8-dda6b12d2c14",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "6d7f6b90-7bab-52f6-92ed-c2f385935b91",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "6115d477-400a-5d17-a304-a7067d984a76",
+      "value": "Prism G2 wafer"
+    },
+    {
+      "description": "A packaged graphics chip that has passed final test.",
+      "meta": {
+        "entity-type": [
+          "microelectronics-product"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "process-node-nm": [
+          "12"
+        ],
+        "product-type": [
+          "Graphics processor"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "6d7f6b90-7bab-52f6-92ed-c2f385935b91",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "ea68922a-a470-522a-8010-bc59974b898d",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "36327514-9bad-5fde-bcea-e5f8c1172011",
+      "value": "Prism G2 GPU"
+    },
+    {
+      "description": "A packaged graphics memory chip for the Prism card.",
+      "meta": {
+        "entity-type": [
+          "microelectronics-product"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Graphics memory"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "d1f793f6-7aa3-5ec0-8d53-1f595b692026",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "ea68922a-a470-522a-8010-bc59974b898d",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "1129d261-cf51-5ec4-89c6-f05008a96556",
+      "value": "Shoal V6 GDDR6"
+    },
+    {
+      "description": "A bare board for the discrete graphics card.",
+      "meta": {
+        "entity-type": [
+          "microelectronics-product"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Bare printed circuit board"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "ce67e1ac-e579-5979-8794-f3a293dc5755",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "ea68922a-a470-522a-8010-bc59974b898d",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "b07bf2d1-baee-59fd-80b5-75b127064413",
+      "value": "Reef G2 board"
+    },
+    {
+      "description": "A discrete card with one G2 GPU and Shoal graphics memory.",
+      "meta": {
+        "entity-type": [
+          "microelectronics-product"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Graphics card"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "ea68922a-a470-522a-8010-bc59974b898d",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "36327514-9bad-5fde-bcea-e5f8c1172011",
+          "type": "contains"
+        },
+        {
+          "dest-uuid": "1129d261-cf51-5ec4-89c6-f05008a96556",
+          "type": "contains"
+        },
+        {
+          "dest-uuid": "b07bf2d1-baee-59fd-80b5-75b127064413",
+          "type": "contains"
+        },
+        {
+          "dest-uuid": "c1dde40e-5838-5b05-bb82-c07e0eaa5df4",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "ce436d05-8b70-5173-ae54-ef0a34244d73",
+      "value": "Prism G2 graphics card"
+    }
+  ],
+  "version": 1
+}

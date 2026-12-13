@@ -14,7 +14,7 @@ DATA_START = '<script id="atlas-data" type="application/json">\n'
 DATA_END = "\n</script>"
 NON_GEOGRAPHIC = {
     "almanac-edition", "aircraft-type", "facility-company", "fictional-ethnicity", "fictional-religion",
-    "military-aircraft-type", "navigation-coverage-snapshot", "navigation-interference-exercise",
+    "microelectronics-product", "military-aircraft-type", "navigation-coverage-snapshot", "navigation-interference-exercise",
     "satellite-link", "satellite-navigation-service", "satellite-service",
 }
 COUNTRY_REFERENCES = {
@@ -104,6 +104,63 @@ def check_agriculture(feature, countries, features, records):
         transport = features[route]["properties"]
         assert "freight" in transport["services"], props
         assert {origin, terminal} == set(transport["endpoint_ids"]), props
+
+
+def check_microelectronics(features, countries, records, base):
+    sites = {key: f["properties"] for key, f in features.items()
+             if f["properties"]["layer"] == "microelectronics"}
+    makers = {}
+    for key, props in sites.items():
+        record = records[key]
+        meta = record["meta"]
+        country = props["country"]
+        assert props["name"] == record["value"] and country == meta["country"], props
+        assert targets(record, "located-in") == [countries[country]["id"]], props
+        assert meta["facility-id"] == [props["map_id"]], props
+        assert meta["facility-type"] == [props["facility_type"]], props
+        operator, = targets(record, "operated-by")
+        name = records[operator]["value"] if operator in records else base[operator]
+        assert [name] == meta["operator"] == [props["operator"]], props
+        outputs = targets(record, "manufactures") + targets(record, "developer-of")
+        assert [records[p]["value"] for p in outputs] == meta["product"] == props["products"], props
+        for product in outputs:
+            assert product not in makers, product
+            makers[product] = key
+            assert records[product]["meta"]["entity-type"] == ["microelectronics-product"], product
+        if "process-node-nm" in meta or "process_node_nm" in props:
+            node = meta["process-node-nm"]
+            assert node == [str(props["process_node_nm"])], props
+            for product in outputs + targets(record, "uses"):
+                # Blank wafers are shared across process nodes.
+                product_meta = records[product]["meta"]
+                if product_meta["product-type"] != ["Silicon wafer"]:
+                    assert product_meta["process-node-nm"] == node, props
+
+    for key, props in sites.items():
+        record = records[key]
+        inputs = targets(record, "uses")
+        suppliers = {makers[product] for product in inputs}
+        assert suppliers == set(props["supplier_ids"]) == set(targets(record, "supplied-by")), props
+        for supplier in suppliers:
+            assert key in targets(records[supplier], "supplies"), props
+        recipients = targets(record, "supplies")
+        assert set(recipients) == set(props["recipient_ids"]), props
+        for dest in recipients:
+            if dest in sites:
+                assert key in sites[dest]["supplier_ids"], props
+            else:
+                assert features[dest]["properties"]["layer"] in {"datacenters", "civil-humanitarian"}, props
+        for product in targets(record, "manufactures"):
+            assert set(targets(records[product], "contains")) <= set(inputs), props
+        for role in ("draws-power-from", "receives-water-from", "stages-supplies-via", "uses-telecom-provider"):
+            for dest in targets(record, role):
+                assert records[dest]["meta"]["country"] == props["country"], props
+        for route in targets(record, "uses-transport-route"):
+            origin, = targets(record, "stages-supplies-via")
+            transport = features[route]["properties"]
+            assert "freight" in transport["services"], props
+            assert any({origin, terminal} == set(transport["endpoint_ids"])
+                       for dest in recipients for terminal in targets(records[dest], "stages-supplies-via")), props
 
 
 def check_seismic(feature, countries, features, records):
@@ -259,6 +316,9 @@ def main():
             assert meta["geographic-feature-id"] == flag["geographic-feature-id"] == [
                 countries[meta["country"]]["id"]
             ], entry
+
+    base = load(args.base_cluster or ROOT / "relationships" / "base.json")
+    check_microelectronics(features, countries, records, {r["uuid"]: r["value"] for r in base["values"]})
 
     capitals = {}
     for ident, feature in features.items():

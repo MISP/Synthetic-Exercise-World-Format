@@ -1,0 +1,9 @@
+{
+  "description": "Nacre manufacturers, facilities and products from silicon and chip design to tested CPUs, GPUs, memory, workstations and servers.",
+  "icon": "microchip",
+  "name": "Synthetic Exercise World - Microelectronics and Computer Manufacturing",
+  "namespace": "misp",
+  "type": "exercise-world-microelectronics",
+  "uuid": "719846d3-d9f8-555c-8f0e-2b3bcd128d06",
+  "version": 1
+}

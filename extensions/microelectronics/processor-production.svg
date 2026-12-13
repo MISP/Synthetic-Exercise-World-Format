@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 748" role="img" aria-labelledby="title description">
+  <title id="title">Lumen CPU and Prism GPU production on Nacre</title>
+  <desc id="description">Two layout releases and separate mask sets share a mask shop. Crest supplies both foundries. Tested CPUs go to both systems, while tested GPUs go into cards for workstations only.</desc>
+  <style>
+    text {font-family:"DejaVu Sans",sans-serif; fill:#eef5f4}
+    .head {font-size:21px; font-weight:700}
+    .note {font-size:17px; fill:#c4d6e0}
+    .code {font-size:16px; font-weight:700; letter-spacing:1px}
+    .link {stroke-width:3; fill:none; stroke-linejoin:round}
+  </style>
+  <rect width="1320" height="748" fill="#101b25"/>
+  <path d="M 40,38 H 126" stroke="#88e2d7" stroke-width="4"/>
+  <text x="40" y="91" font-size="45" font-weight="750">From chip design to finished computers</text>
+  <text x="41" y="127" font-size="20">Crest Wafer Works (ME03) supplies blank wafers to both foundries. Each uses its own mask set.</text>
+  <g transform="translate(40 164)">
+    <rect width="216" height="111" rx="10" stroke="#9ec9ff" fill="#192d3c"/>
+    <text x="16" y="27" class="code" style="fill:#9ec9ff">ME04</text>
+    <text x="16" y="60" class="head">Lumen L4</text>
+    <text x="16" y="88" class="note">CPU layout</text>
+  </g>
+  <path d="M 256,219 h 32 l -8,-6 m 8,6 l -8,6" class="link" stroke="#9ec9ff"/>
+  <g transform="translate(296 164)">
+    <rect width="216" height="111" rx="10" stroke="#9ec9ff" fill="#192d3c"/>
+    <text x="16" y="27" class="code" style="fill:#9ec9ff">ME05</text>
+    <text x="16" y="60" class="head">Mask shop</text>
+    <text x="16" y="88" class="note">L4 mask set</text>
+  </g>
+  <path d="M 512,219 h 32 l -8,-6 m 8,6 l -8,6" class="link" stroke="#9ec9ff"/>
+  <g transform="translate(552 164)">
+    <rect width="216" height="111" rx="10" stroke="#9ec9ff" fill="#192d3c"/>
+    <text x="16" y="27" class="code" style="fill:#9ec9ff">ME06</text>
+    <text x="16" y="60" class="head">7 nm fab</text>
+    <text x="16" y="88" class="note">Logic wafers</text>
+  </g>
+  <path d="M 768,219 h 32 l -8,-6 m 8,6 l -8,6" class="link" stroke="#9ec9ff"/>
+  <g transform="translate(808 164)">
+    <rect width="216" height="111" rx="10" stroke="#9ec9ff" fill="#192d3c"/>
+    <text x="16" y="27" class="code" style="fill:#9ec9ff">ME07</text>
+    <text x="16" y="60" class="head">Wafer sort</text>
+    <text x="16" y="88" class="note">Screened dies</text>
+  </g>
+  <path d="M 1024,219 h 32 l -8,-6 m 8,6 l -8,6" class="link" stroke="#9ec9ff"/>
+  <g transform="translate(1064 164)">
+    <rect width="216" height="111" rx="10" stroke="#9ec9ff" fill="#192d3c"/>
+    <text x="16" y="27" class="code" style="fill:#9ec9ff">ME08</text>
+    <text x="16" y="60" class="head">Final test</text>
+    <text x="16" y="88" class="note">Packaged CPUs</text>
+  </g>
+  <g transform="translate(40 311)">
+    <rect width="216" height="111" rx="10" stroke="#ff9e92" fill="#192d3c"/>
+    <text x="16" y="27" class="code" style="fill:#ff9e92">ME17</text>
+    <text x="16" y="60" class="head">Prism G2</text>
+    <text x="16" y="88" class="note">GPU layout</text>
+  </g>
+  <path d="M 256,366 h 32 l -8,-6 m 8,6 l -8,6" class="link" stroke="#ff9e92"/>
+  <g transform="translate(296 311)">
+    <rect width="216" height="111" rx="10" stroke="#ff9e92" fill="#192d3c"/>
+    <text x="16" y="27" class="code" style="fill:#ff9e92">ME05</text>
+    <text x="16" y="60" class="head">Mask shop</text>
+    <text x="16" y="88" class="note">G2 mask set</text>
+  </g>
+  <path d="M 512,366 h 32 l -8,-6 m 8,6 l -8,6" class="link" stroke="#ff9e92"/>
+  <g transform="translate(552 311)">
+    <rect width="216" height="111" rx="10" stroke="#ff9e92" fill="#192d3c"/>
+    <text x="16" y="27" class="code" style="fill:#ff9e92">ME18</text>
+    <text x="16" y="60" class="head">12 nm fab</text>
+    <text x="16" y="88" class="note">Logic wafers</text>
+  </g>
+  <path d="M 768,366 h 32 l -8,-6 m 8,6 l -8,6" class="link" stroke="#ff9e92"/>
+  <g transform="translate(808 311)">
+    <rect width="216" height="111" rx="10" stroke="#ff9e92" fill="#192d3c"/>
+    <text x="16" y="27" class="code" style="fill:#ff9e92">ME19</text>
+    <text x="16" y="60" class="head">Sort and test</text>
+    <text x="16" y="88" class="note">Packaged GPUs</text>
+  </g>
+  <path d="M 1024,366 h 32 l -8,-6 m 8,6 l -8,6" class="link" stroke="#ff9e92"/>
+  <g transform="translate(1064 311)">
+    <rect width="216" height="111" rx="10" stroke="#ff9e92" fill="#192d3c"/>
+    <text x="16" y="27" class="code" style="fill:#ff9e92">ME20</text>
+    <text x="16" y="60" class="head">Card assembly</text>
+    <text x="16" y="88" class="note">GPU and GDDR6</text>
+  </g>
+  <path d="M 40,461 H 1280" stroke="#416275"/>
+  <text x="40" y="503" class="head">Final assembly</text>
+  <text x="240" y="503" class="note">Each plant adds one Reef R4 mainboard, one Arbor power supply and one tower case.</text>
+  <g transform="translate(40 531)">
+    <rect width="607" height="172" rx="12" fill="#192d3c" stroke="#466374"/>
+    <text x="22" y="34" class="code" style="fill:#ffd07c">ME15  /  LANTERN SYSTEMS</text>
+    <text x="22" y="72" font-size="26" font-weight="700">Lantern W4 workstation</text>
+    <text x="22" y="108" font-size="19">1 L4 CPU   ·   2 DIMMs   ·   1 SSD   ·   1 Prism card</text>
+    <text x="22" y="145" class="note">Delivered to Corridor Technical School</text>
+  </g>
+  <g transform="translate(673 531)">
+    <rect width="607" height="172" rx="12" fill="#192d3c" stroke="#466374"/>
+    <text x="22" y="34" class="code" style="fill:#ffd07c">ME16  /  BEACON SYSTEMS</text>
+    <text x="22" y="72" font-size="26" font-weight="700">Beacon S4 tower server</text>
+    <text x="22" y="108" font-size="19">1 L4 CPU   ·   4 DIMMs   ·   2 SSDs   ·   No discrete GPU</text>
+    <text x="22" y="145" class="note">Delivered to Corridor Exchange Hall</text>
+  </g>
+</svg>
