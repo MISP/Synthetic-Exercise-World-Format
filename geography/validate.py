@@ -16,7 +16,7 @@ NON_GEOGRAPHIC = {
     "almanac-edition", "aircraft-type", "facility-company", "fictional-ethnicity", "fictional-religion",
     "chemical-product", "chemical-tanker", "drug-product", "illicit-drug-producer",
     "microelectronics-product", "military-aircraft-type", "navigation-coverage-snapshot", "navigation-interference-exercise",
-    "threat-actor-profile",
+    "threat-actor-profile", "threat-actor-campaign",
     "satellite-link", "satellite-navigation-service", "satellite-service",
 }
 COUNTRY_REFERENCES = {

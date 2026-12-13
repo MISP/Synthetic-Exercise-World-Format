@@ -8,6 +8,8 @@ Two actors share the name **Obsidian Jackal**. TA-700 and TA-710 share four tech
 
 The base world supplies the 20 identities, origins, motivations and sophistication levels. It records targets and countries of operation without assigning ATT&CK techniques. This extension adds **140 fictional assignments** drawn from 35 MITRE ATT&CK® Enterprise techniques and sub-techniques. The selections give every actor six shared IDs and one unique ID. They describe the complete exercise roster for this edition. They make no claims about real groups or the attribution of existing Nacre incidents.
 
+The [campaign timeline](../../relationships/campaigns.html) splits each actor’s assignments into two fictional reporting windows. Use the [campaign register](../campaigns/README.md#campaign-register) to check which clues belong to the same report.
+
 ## Targeted extensions
 
 [Open the interactive target matrix](../../relationships/compare.html?view=targets). Each profile names four records in other extensions. Across 15 extensions, **35 records are unique to one actor** and **22 are shared**. The 80 assignments are fictional. They describe the subject of an exercise report. They establish neither an incident nor the use of a particular technique against a target.

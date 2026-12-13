@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nacre · Campaign timeline</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#163248;background:#f0f5f8;font:16px/1.45 system-ui,sans-serif}
+header{background:#102334;color:#f5fbff;padding:24px max(3%,(100% - 1540px)/2)}
+h1,h2,p{margin:0}
+h1{font-size:clamp(1.7rem,3vw,2.1rem);margin:.2em 0}
+h2{font-size:1.28rem}
+header b, h3{letter-spacing:.1em;font-size:.81rem;text-transform:uppercase}
+header b{color:#89e3cc}
+h3{margin:18px 0 4px;color:#496479}
+main{width:min(94%,1540px);margin:18px auto 36px}
+form,.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+label{flex:1 1 155px;min-width:0;font-size:.9rem;font-weight:600}
+input,select,button{padding:.52rem .6rem;border:1px solid #9aafbd;border-radius:6px;color:inherit;background:white;font:inherit;font-weight:400;max-width:100%}
+input,select{display:block;width:100%;margin-top:4px;min-height:42px}
+button,select{cursor:pointer}
+button:hover{background:#e2faf3}
+button:disabled{opacity:.55;cursor:default}
+.primary{color:white;background:#096a61;border-color:#096a61}
+.primary:hover{background:#05544d}
+.bar{align-items:center;justify-content:space-between;margin:18px 0 10px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(325px,28%);gap:16px;align-items:start}
+#timeline{overflow:auto;border-radius:12px;background:#102334}
+svg{display:block;width:100%;min-width:880px}
+g[data-code]{cursor:pointer}
+g[data-code]:is(:focus,:hover,[aria-pressed=true]) rect{stroke:white;stroke-width:4}
+g[aria-pressed=true] rect{fill:#fff}
+g[aria-disabled=true]{opacity:.13;cursor:default;pointer-events:none}
+aside{background:white;border:1px solid #d5e0e6;border-radius:12px;padding:18px;overflow-wrap:anywhere}
+aside label{display:block;margin-bottom:14px}
+aside p{margin:6px 0}
+ul{list-style:none;padding:0;margin:0}
+li{padding:5px 0;border-bottom:1px solid #e6eef1}
+small{display:block;color:#4a6477}
+#pin{margin-top:15px}
+#comparison{margin-top:14px;background:#e4f5ef;border-left:4px solid #09806f;padding:12px;font-size:.92rem}
+#comparison p{margin:5px 0}
+#count{font-weight:700}
+.note{font-size:.9rem;color:#486277;margin-top:12px}
+@media(max-width:1050px){.layout{grid-template-columns:minmax(0,1fr)}#timeline{max-height:54vh}label{flex-basis:40%}}
+@media(max-width:520px){header{padding:15px}main{width:93%}form{gap:8px}label{font-size:.82rem}button{font-size:.9rem}aside{padding:14px}}
+</style>
+</head>
+<body>
+<header>
+<b>Nacre &nbsp; / &nbsp; CTI exercises</b>
+<h1>Campaign timeline</h1>
+<p>Filter fictional reports and select a bar to inspect its actor, targets and ATT&amp;CK assignments.</p>
+</header>
+<main>
+<form id="filters">
+<label>Actor<select id="actor"><option value="">All actors</option></select></label>
+<label>Target record<select id="target"><option value="">All targets</option></select></label>
+<label>ATT&amp;CK technique<select id="technique"><option value="">All techniques</option></select></label>
+<label>Reported on<input id="when" type="date"></label>
+<label>Campaign<input id="query" type="search" placeholder="ID or name"></label>
+<button type="reset">Reset</button>
+</form>
+<div class="bar"><span id="count" role="status"></span><button class="primary" id="export">Download CSV</button></div>
+<div class="layout">
+<div>
+<div id="timeline"><!-- TIMELINE --></div>
+<p class="note">Select a campaign and pin it. Choose a second campaign to compare exact records, technique IDs and dates. Filters apply to the same campaign. A pinned campaign stays available when you change filters.</p>
+</div>
+<aside>
+<label>Matching campaigns<select id="choice"></select></label>
+<div id="details" aria-live="polite"></div>
+<button id="pin">Pin for comparison</button>
+<div id="comparison" aria-live="polite" hidden></div>
+</aside>
+</div>
+<p class="note">Exercise data only. Campaign assignments do not establish which techniques were used against individual targets. Dates refer to the fictional exercise calendar. Technique names and IDs come from MITRE ATT&amp;CK® for Enterprise via MISP Galaxy 779b780.</p>
+</main>
+<script type="application/json" id="data"><!-- DATA --></script>
+<script>
+const el = id => document.getElementById(id);
+const rows = JSON.parse(el('data').textContent);
+const bars = document.querySelectorAll('g[data-code]');
+let selected, pinned, visible;
+function add(parent,tag,text) {
+  const item = document.createElement(tag);
+  item.textContent = text;
+  parent.append(item);
+  return item;
+}
+function options(field,pairs) {
+  const values = [...new Map(pairs)].sort((a,b) => a[1].localeCompare(b[1]));
+  for (const [id,label] of values) el(field).add(new Option(label,id));
+}
+options('actor', rows.map(r => [r.actor_uuid,r.actor]));
+options('target', rows.flatMap(r => r.targets.map(t => [t.uuid,t.name+' · '+t.extension])));
+options('technique', rows.flatMap(r => r.techniques.map(t => [t.uuid,t.id+' · '+t.name])));
+function compare() {
+  const box = el('comparison');
+  box.replaceChildren();
+  box.hidden = !pinned;
+  el('pin').disabled = !pinned && !selected;
+  el('pin').textContent = pinned ? 'Unpin '+pinned.code : 'Pin for comparison';
+  if (!pinned) return;
+  add(box,'strong','Pinned · '+pinned.value);
+  if (!selected || pinned === selected) {
+    add(box,'p','Select another campaign to see what they share.');
+    return;
+  }
+  const common = (field,key) => selected[field].filter(t => pinned[field].some(u => u.uuid === t.uuid))
+    .map(t => t[key]).join(', ') || 'None';
+  const start = [pinned.start,selected.start].sort()[1];
+  const end = [pinned.end,selected.end].sort()[0];
+  add(box,'p',pinned.actor_uuid === selected.actor_uuid ? 'Same actor' : 'Different actors');
+  add(box,'p','Shared targets · '+common('targets','name'));
+  add(box,'p','Shared techniques · '+common('techniques','id'));
+  add(box,'p','Overlap · '+(start <= end ? start+' to '+end : 'None'));
+}
+function select(code) {
+  selected = visible.find(r => r.code === code);
+  el('choice').value = code || '';
+  for (const bar of bars) bar.setAttribute('aria-pressed',String(bar.dataset.code === code));
+  const box = el('details');
+  box.replaceChildren();
+  if (selected) {
+    add(box,'h2',selected.value);
+    add(box,'p',selected.start+' to '+selected.end);
+    add(box,'strong',selected.actor).title = selected.actor_uuid;
+    add(box,'p',selected.summary);
+    add(box,'h3','Targets');
+    const targets = add(box,'ul','');
+    for (const t of selected.targets) {
+      const row = add(targets,'li',t.name);
+      row.title = t.uuid;
+      add(row,'small',t.extension);
+    }
+    add(box,'h3','MITRE ATT&CK');
+    const techniques = add(box,'ul','');
+    for (const t of selected.techniques) add(techniques,'li',t.id+' · '+t.name).title = t.uuid;
+  } else add(box,'p','No campaign matches all filters. Change a filter or reset.');
+  compare();
+}
+function filter() {
+  const date = el('when').value, q = el('query').value.trim().toLowerCase();
+  visible = rows.filter(r =>
+    (!el('actor').value || r.actor_uuid === el('actor').value) &&
+    (!el('target').value || r.targets.some(t => t.uuid === el('target').value)) &&
+    (!el('technique').value || r.techniques.some(t => t.uuid === el('technique').value)) &&
+    (!date || (r.start <= date && date <= r.end)) && r.value.toLowerCase().includes(q));
+  el('count').textContent = visible.length+' of '+rows.length+' campaigns';
+  el('choice').replaceChildren();
+  for (const row of visible) el('choice').add(new Option(row.value,row.code));
+  el('choice').disabled = el('export').disabled = !visible.length;
+  for (const bar of bars) {
+    const active = visible.some(r => r.code === bar.dataset.code);
+    bar.setAttribute('aria-disabled',String(!active));
+    bar.setAttribute('tabindex',active ? '0' : '-1');
+  }
+  select(visible.includes(selected) ? selected.code : visible[0]?.code);
+}
+for (const bar of bars) {
+  bar.setAttribute('role','button');
+  bar.setAttribute('aria-label',bar.querySelector('title').textContent);
+  bar.onclick = () => {
+    if (bar.getAttribute('aria-disabled') === 'true') return;
+    select(bar.dataset.code);
+    if (matchMedia('(max-width:1050px)').matches) el('choice').scrollIntoView({block:'start'});
+  };
+  bar.onkeydown = e => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); bar.onclick(); }
+  };
+}
+el('choice').onchange = () => select(el('choice').value);
+el('pin').onclick = () => {pinned = pinned ? null : selected; compare();};
+el('filters').oninput = filter;
+el('filters').onsubmit = e => e.preventDefault();
+el('filters').onreset = () => {selected = pinned = null; setTimeout(filter,0);};
+el('export').onclick = () => {
+  const lines = [['campaign','campaign_uuid','actor','actor_uuid','first_seen','last_seen','targets','target_uuids','techniques','technique_uuids','mapping']];
+  for (const r of visible) lines.push([r.value,r.uuid,r.actor,r.actor_uuid,r.start,r.end,
+    r.targets.map(t => t.name).join(' | '),r.targets.map(t => t.uuid).join(' | '),
+    r.techniques.map(t => t.id).join(' | '),r.techniques.map(t => t.uuid).join(' | '),'synthetic']);
+  const csv = lines.map(row => row.map(v => '"'+v.replaceAll('"','""')+'"').join(',')).join('\r\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+  a.download = 'nacre-campaigns.csv';
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href),1000);
+};
+filter();
+</script>
+</body>
+</html>
