@@ -16,6 +16,8 @@ The date includes all assessments issued that day. Leave it blank for the whole 
 
 **Download history CSV** includes all revisions of the matching cases up to the cutoff. Blank actor or campaign fields mean the desk withheld that finding. The interactive page contains the full dataset, and source links lead to full-year registers. For a staged exercise, distribute the dated CSV before sharing the page or the chart below.
 
+The [sharing matrix](../../relationships/sharing.html) shows which findings the [response teams](../response-teams/README.md) kept within the assigned pair and which reached community members.
+
 ## How the desk decides
 
 | Finding | Assessments | Exercise rule |

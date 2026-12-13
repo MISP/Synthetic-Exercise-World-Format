@@ -261,9 +261,9 @@ In NACRE-03, investigate an invoice lure, distinguish object references from cor
 
 ## Extension relationships
 
-[Explore all 33 extensions](relationships/explorer.html) · [View the full graph](relationships/overview.svg) · [Read the relationship guide](relationships/README.md)
+[Explore all 34 extensions](relationships/explorer.html) · [View the full graph](relationships/overview.svg) · [Read the relationship guide](relationships/README.md)
 
-The graph counts **2,556 direct references** between extensions. Select a line to inspect its records, or choose one extension to see its incoming, outgoing, internal and base-world links.
+The graph counts **3,302 direct references** between extensions. Select a line to inspect its records, or choose one extension to see its incoming, outgoing, internal and base-world links.
 
 [Compare actor targets](relationships/compare.html?view=targets) across 15 extensions. The matrix distinguishes shared records from different records in the same extension.
 
@@ -287,6 +287,7 @@ Select a preview to open its full-size SVG. Each extension guide includes a tabl
 | <a href="relationships/incidents.svg"><img src="relationships/incidents.svg" alt="120 fictional cyber incidents by actor and severity" width="240"></a> | **[Cyber incidents](extensions/cyber-incidents/README.md)**<br>[Explore 120 incident reports](relationships/incidents.html), compare occurrence and report dates, and export filtered cases. |
 | <a href="relationships/reports.svg"><img src="relationships/reports.svg" alt="80 CTI reports by publisher and named actor" width="240"></a> | **[CTI providers and intelligence reports](extensions/cti-reports/README.md)**<br>[Compare eight publishers](relationships/reports.html) and check marketing claims against the cited incidents. |
 | <a href="relationships/attribution.svg"><img src="relationships/attribution.svg" alt="12 conflicting intelligence cases showing both claims and the desk decision" width="240"></a> | **[Attribution assessments](extensions/attribution-assessments/README.md)**<br>[Replay the assessment history](relationships/attribution.html) through a chosen date and compare conflicting claims. |
+| <a href="relationships/sharing.svg"><img src="relationships/sharing.svg" alt="Case assignments and member bulletins for CERTs and CSIRTs" width="240"></a> | **[CERTs, CSIRTs and information sharing](extensions/response-teams/README.md)**<br>[Trace incident handling](relationships/sharing.html) and check which assessments reached each sharing community. |
 | <a href="extensions/telecom/telecom-map.svg"><img src="extensions/telecom/telecom-map.svg" alt="Telecommunications operators and fiber routes across Nacre" width="240"></a> | **[Telecommunications](extensions/telecom/README.md)**<br>Fixed and radio access operators, shared and restricted fiber links, and a two-link outage exercise. |
 | <a href="extensions/satellite-communications/satellite-communications-map.svg"><img src="extensions/satellite-communications/satellite-communications-map.svg" alt="GEO, MEO, and LEO satellite communications footprints" width="240"></a> | **[Satellite communications](extensions/satellite-communications/README.md)**<br>GEO VSAT, MEO backhaul, and a low-latency LEO mesh with coverage footprints and links to terrestrial telecom. |
 | <a href="extensions/satellite-navigation/satellite-navigation-map.svg"><img src="extensions/satellite-navigation/satellite-navigation-map.svg" alt="Waymark satellite navigation visibility footprints over Nacre" width="240"></a> | **[Satellite navigation](extensions/satellite-navigation/README.md)**<br>Fictional positioning, navigation, and timing broadcasts, visibility footprints, and a defensive exercise on suspected jamming. |

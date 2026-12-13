@@ -1,0 +1,9 @@
+{
+  "description": "Fictional Nacre response teams and sector communities linking incident assignments, intelligence sources, attribution reviews and member bulletins.",
+  "icon": "people-arrows",
+  "name": "Synthetic Exercise World - CERTs, CSIRTs and Sharing Communities",
+  "namespace": "misp",
+  "type": "exercise-world-response-teams",
+  "uuid": "3ddfae11-79aa-56f8-9d49-66d671c918a8",
+  "version": 1
+}

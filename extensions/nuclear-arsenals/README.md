@@ -73,6 +73,7 @@ The `almanac-edition` record lists one example from each remaining extension. Th
 | [Military aviation](../military-aviation/README.md#misp-galaxy) | Sound Stores Service |
 | [Navy](../navy/README.md#misp-galaxy) | Orinthia Sound Navy |
 | [Oil refining](../oil-refining/README.md#misp-galaxy) | Brinax Collective petroleum profile |
+| [Response teams and sharing communities](../response-teams/README.md#misp-galaxy) | CE-01 · Asterin CERT |
 | [Satellite communications](../satellite-communications/README.md#misp-galaxy) | Arc MEO Backhaul |
 | [Satellite navigation](../satellite-navigation/README.md#misp-galaxy) | Waymark Navigation Service |
 | [Seismic hazards](../seismic/README.md#misp-galaxy) | Mount Vireth |

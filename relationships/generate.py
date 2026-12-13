@@ -19,6 +19,7 @@ SOFTWARE = PREFIX + "malware-tools"
 INCIDENTS = PREFIX + "cyber-incidents"
 REPORTS = PREFIX + "cti-reports"
 ASSESSMENTS = PREFIX + "attribution-assessments"
+RESPONSE = PREFIX + "response-teams"
 ATTACK = "mitre-attack-pattern"
 
 # These roles have a specific inverse in the local model. Generic roles such
@@ -425,6 +426,92 @@ def check_assessments(entries, records, edges):
             previous = uid
 
 
+SHAREABLE = {"aligned", "retained", "revised"}
+
+
+def check_response_teams(entries, records, edges, metadata):
+    """Derive each team's assignments and each community's circulation from the source records."""
+    refs = defaultdict(lambda: defaultdict(set))
+    assessments = defaultdict(set)
+    for src, role, dst in edges:
+        refs[src][role].add(dst)
+        if records[src]["group"] == ASSESSMENTS and role == "documents":
+            assessments[dst].add(src)
+
+    expected = defaultdict(lambda: defaultdict(set))
+    countries, sectors, forums = {}, {}, {}
+    codes, regional, teams = set(), set(), set()
+    for entry in entries:
+        uid, meta = entry["uuid"], entry["meta"]
+        kind, = meta["entity-type"]
+        code, = meta["response-id"]
+        if not code or code in codes or not entry["value"].startswith(code + " · "):
+            raise ValueError(f"{code}: invalid or duplicate response ID")
+        codes.add(code)
+        if meta["mapping-status"] != ["synthetic"]:
+            raise ValueError(f"{code}: expected synthetic response record")
+        records[uid].update(code=code, kind=kind, summary=entry["description"])
+        if kind == "national-cert":
+            country, = meta["geographic-feature-id"]
+            name = meta["country"]
+            if name in countries or records[country]["group"] != BASE or records[country]["value"] != name:
+                raise ValueError(f"{code}: inconsistent national constituency")
+            countries[name] = uid
+            expected[uid]["operates-in"].add(country)
+        elif kind == "cross-border-cert":
+            regional.add(uid)
+        elif kind == "sector-csirt":
+            teams.add(uid)
+            for slug in meta["sector-extension"]:
+                if PREFIX + slug in sectors:
+                    raise ValueError(f"{code}: duplicate sector coverage for {slug}")
+                sectors[PREFIX + slug] = uid
+        elif kind == "sharing-community":
+            operator, = refs[uid]["operated-by"]
+            if operator in forums or set(meta["sharing-status"]) != SHAREABLE or meta["audience"] != ["member teams"]:
+                raise ValueError(f"{code}: invalid community operator or audience policy")
+            forums[operator] = uid
+            records[uid].update(category=meta["community-type"][0])
+            expected[uid]["operated-by"].add(operator)
+            expected[operator]["operator-of"].add(uid)
+        else:
+            raise ValueError(f"{code}: unknown response entity")
+    if len(regional) != 1 or set(forums) != teams or set(sectors.values()) != teams:
+        raise ValueError("Expected one cross-border CERT and one community per sector CSIRT")
+    orbital, = regional
+    for case, node in records.items():
+        if node["group"] != INCIDENTS:
+            continue
+        target, = refs[case]["affects"]
+        group = records[target]["group"]
+        country = metadata[target].get("country")
+        cert = countries.get(country)
+        if not country and metadata[target]["entity-type"] in (["satellite-service"], ["satellite-navigation-service"]):
+            cert = orbital
+        if not cert or group not in sectors or not assessments[case]:
+            raise ValueError(f"{node['code']}: missing CERT, sector CSIRT or assessment")
+        team = sectors[group]
+        forum = forums[team]
+        for desk, partner in ((cert, team), (team, cert)):
+            expected[desk]["assigned"].add(case)
+            expected[desk]["coordinates-with"].add(partner)
+            expected[desk]["member-of"].add(forum)
+        for finding in assessments[case]:
+            reports = refs[finding]["based-on"]
+            providers = refs[finding]["references"]
+            expected[cert]["uses"].add(finding)
+            expected[team]["uses"].update(reports)
+            expected[team]["references"].update(providers)
+            if records[finding]["status"] in SHAREABLE:
+                expected[forum]["shares"].add(finding)
+                expected[forum]["references"].update({case} | reports | providers)
+    for entry in entries:
+        uid = entry["uuid"]
+        for role in sorted(set(refs[uid]) | set(expected[uid])):
+            if refs[uid][role] != expected[uid][role]:
+                raise ValueError(f"{entry['value']}: inconsistent {role} links")
+
+
 def audit(root, base_path, attack_path=HERE / "attack.json"):
     records, groups, owners = {}, {}, {}
     edges = set()
@@ -456,6 +543,7 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
     incidents = []
     reports = []
     assessments = []
+    response, metadata = [], {}
     for group, top, galaxy, cluster in collections(root):
         if group in groups:
             raise ValueError(f"duplicate collection {group}")
@@ -480,6 +568,7 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
             uid = register(obj, where)
             value = required(obj, "value", where)
             records[uid] = {"group": group, "value": value}
+            metadata[uid] = obj.get("meta", {})
             where += f" ({value})"
             links = obj.get("related", [])
             if not isinstance(links, list):
@@ -506,6 +595,8 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
             reports = values
         if group == ASSESSMENTS:
             assessments = values
+        if group == RESPONSE:
+            response = values
 
     if ACTORS in groups:
         targeting = {src for src, role, _ in edges if role == "targets"}
@@ -550,6 +641,8 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
 
     if assessments:
         check_assessments(assessments, records, edges)
+    if response:
+        check_response_teams(response, records, edges, metadata)
 
     # Keep every local record, but only referenced upstream records.
     targets = {dst for _, _, dst in edges}
@@ -586,7 +679,7 @@ def label(group):
     slug = group.removeprefix(PREFIX)
     return {"datacenters": "Data centers", "civil-humanitarian": "Civil & humanitarian",
             "malware-tools": "Malware & tools", "cti-reports": "CTI reports",
-            "attribution-assessments": "Attribution"}.get(
+            "attribution-assessments": "Attribution", "response-teams": "Response teams"}.get(
         slug, slug.replace("-", " ").capitalize()
     )
 
@@ -1213,6 +1306,105 @@ def assessment_views(data):
     return {"attribution.svg": chart, "attribution.html": html.replace("<!-- DATA -->", payload)}
 
 
+def sharing_views(data):
+    """Summarize incident assignments and the subset circulated to each membership."""
+    nodes = data["nodes"]
+    refs = defaultdict(lambda: defaultdict(list))
+    assigned, revisions, members = defaultdict(list), defaultdict(list), defaultdict(list)
+    for src, role, dst in data["edges"]:
+        refs[src][role].append(dst)
+        if nodes[src]["group"] == RESPONSE:
+            if role == "assigned":
+                assigned[dst].append(src)
+            if role == "member-of":
+                members[dst].append(src)
+        if nodes[src]["group"] == ASSESSMENTS and role == "documents":
+            revisions[dst].append(src)
+
+    def desks(*kinds):
+        return sorted((u for u, n in nodes.items() if n["group"] == RESPONSE and n["kind"] in kinds),
+                      key=lambda u: nodes[u]["code"])
+
+    certs = desks("national-cert", "cross-border-cert")
+    teams = desks("sector-csirt")
+    directory = {u: n for u, n in nodes.items() if n["group"] == RESPONSE}
+    forums = {}
+    for team in teams:
+        forum, = refs[team]["operator-of"]
+        forums[team] = {"uuid": forum, "members": sorted(members[forum], key=lambda k: nodes[k]["code"])}
+    cases, reports = [], {}
+    counts, shared = Counter(), Counter()
+    for case in sorted(assigned, key=lambda u: nodes[u]["code"]):
+        cert, = set(assigned[case]) & set(certs)
+        team, = set(assigned[case]) & set(teams)
+        forum = forums[team]["uuid"]
+        target, = refs[case]["affects"]
+        history = []
+        for uid in sorted(revisions[case], key=lambda k: nodes[k]["revision"]):
+            finding = nodes[uid]
+            sources = sorted(refs[uid]["based-on"], key=lambda k: nodes[k]["published"])
+            for report in sources:
+                provider, = refs[report]["published-by"]
+                reports[report] = {"name": nodes[report]["value"], "code": nodes[report]["code"],
+                                   "provider": nodes[provider]["value"], "provider_uuid": provider}
+            history.append({"uuid": uid, "code": finding["code"], "date": finding["assessed"],
+                            "status": finding["status"], "reports": sources,
+                            "shared": uid in refs[forum]["shares"]})
+        counts[cert, team] += 1
+        shared[cert, team] += any(h["shared"] for h in history)
+        cases.append({"uuid": case, "code": nodes[case]["code"], "name": nodes[case]["value"],
+                      "target": nodes[target]["value"], "reported": nodes[case]["reported"],
+                      "cert": cert, "team": team, "history": history})
+
+    width, height = 306 + 160*len(teams), 275 + 51*len(certs)
+    svg = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" '
+        'font-family="DejaVu Sans, sans-serif" fill="#eef6fa">',
+        '<title>Nacre · Response teams and information sharing</title>',
+        '<desc>Rows show CERTs. Columns pair a sector CSIRT with its community. Each occupied cell '
+        'shows assigned incidents followed by the number with a member bulletin.</desc>',
+        '<rect width="100%" height="100%" fill="#102334"/>',
+        '<text x="24" y="46" font-weight="700" font-size="31">Nacre · Response teams and information sharing</text>',
+        f'<text id="matrixTotal" x="24" y="84" font-size="18">{len(cases)} incidents · {sum(shared.values())} member bulletins</text>',
+        '<text x="516" y="84" font-size="18">Read each cell as</text>',
+        '<text x="682" y="84" font-size="18" font-weight="700" fill="#89e3cc">assigned incidents</text>',
+        '<text x="882" y="84" font-size="18">/</text>',
+        '<text x="907" y="84" font-size="18" font-weight="700" fill="#ffcb81">member bulletins</text>',
+        '<text x="24" y="133" font-size="15" font-weight="700">CERT / SECTOR CSIRT</text>',
+        '<text x="24" y="158" font-size="15" fill="#bfd2dd">Sharing community</text>',
+    ]
+    for j, team in enumerate(teams):
+        x = 367 + j*160
+        name = nodes[team]["value"].split(" · ")[1].removesuffix(" CSIRT")
+        forum = nodes[forums[team]["uuid"]]["value"].split(" · ")[1]
+        svg.append(f'<text x="{x}" y="133" font-weight="700" text-anchor="middle" font-size="17">{escape(name)}</text>'
+                   f'<text x="{x}" y="158" text-anchor="middle" font-size="14" fill="#bfd2dd">{escape(forum)}</text>')
+    for i, cert in enumerate(certs):
+        y = 176 + i*51
+        fill = "#1d3547" if i % 2 else "#182e3f"
+        svg.append(f'<rect x="14" y="{y}" width="{width-28}" height="50" fill="{fill}"/>'
+                   f'<text x="24" y="{y+31}" font-size="17">{escape(nodes[cert]["value"])}</text>')
+        for j, team in enumerate(teams):
+            x = 367 + j*160
+            total, sent = counts[cert, team], shared[cert, team]
+            if not total:
+                svg.append(f'<text x="{x}" y="{y+31}" text-anchor="middle" fill="#829eaf">—</text>')
+                continue
+            title = f'{nodes[cert]["value"]} · {nodes[team]["value"]} · {total} assigned · {sent} shared'
+            svg.append(f'<g data-cert="{cert}" data-team="{team}"><title>{escape(title)}</title>'
+                       f'<rect x="{x-67}" y="{y+5}" width="134" height="40" rx="6" fill="#102334"/>'
+                       f'<text x="{x}" y="{y+32}" text-anchor="middle" font-size="20" font-weight="700">'
+                       f'<tspan fill="#89e3cc">{total}</tspan> / <tspan fill="#ffcb81">{sent}</tspan></text></g>')
+    svg.append(f'<text x="24" y="{height-56}" font-size="17">A dash means no assignment. Zero bulletins means the pair handled cases without circulating a finding.</text>'
+               f'<text x="24" y="{height-26}" font-size="17">Only aligned, revised and retained findings go to members. The original source reports stay with the response teams.</text>')
+    matrix = "\n".join([*svg, "</svg>", ""])
+    payload = json.dumps({"directory": directory, "forums": forums, "cases": cases, "reports": reports},
+                         ensure_ascii=False, sort_keys=True).replace("<", r"\u003c")
+    html = (HERE / "sharing-template.html").read_text(encoding="utf-8")
+    return {"sharing.svg": matrix,
+            "sharing.html": html.replace("<!-- MATRIX -->", matrix).replace("<!-- DATA -->", payload)}
+
+
 def render(data):
     svg = overview(data)
     extensions, pairs = cross_links(data)
@@ -1242,6 +1434,8 @@ def render(data):
         files.update(report_views(data))
     if ASSESSMENTS in charts:
         files.update(assessment_views(data))
+    if RESPONSE in charts:
+        files.update(sharing_views(data))
     return files
 
 

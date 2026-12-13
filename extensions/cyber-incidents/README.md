@@ -32,6 +32,8 @@ The [intelligence reports](../cti-reports/README.md) cite all 120 cases. Filter 
 
 The [attribution history](../../relationships/attribution.html) shows how the exercise desk [reassesses each incident](../attribution-assessments/README.md) as publications arrive.
 
+The [sharing matrix](../../relationships/sharing.html) links each incident to its [assigned CERT and CSIRT](../response-teams/README.md) and shows any community bulletin.
+
 ## Campaign register
 
 Read each entry as the last four digits of `INC-2025-NNNN` followed by its severity letter. The three columns follow occurrence order. Use the full TA number to distinguish actors with a shared codename.

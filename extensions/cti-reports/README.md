@@ -18,6 +18,8 @@ Each column represents a publisher. Each row follows the actor **named by the pu
 
 The [assessment history](../../relationships/attribution.html) tracks how the exercise desk [compares reports about the same incident](../attribution-assessments/README.md) and revises its findings.
 
+The [response teams](../response-teams/README.md) cite publishers and source reports. Use the [sharing matrix](../../relationships/sharing.html) to trace a report to the team that reviewed it.
+
 ## Provider directory
 
 Every provider issued five campaign reviews and five shorter publications. The public, member, academic and news desks wrote case notes. The commercial publishers wrote marketing briefs. Each cited incident with two publications has two different publishers.
