@@ -1,6 +1,6 @@
 # Synthetic Exercise World - Self-contained fictional world dataset for cyber exercises and standards documents.
 
-[Browse the world extensions and their maps](#world-extensions) · [Extension relationships](relationships/README.md) · [Run an exercise in MISP](misp-exercise/README.md) · [Download the documentation PDF](https://misp.github.io/Synthetic-Exercise-World-Format/synthetic-exercise-world.pdf) · [Acknowledgements](acknowledgements/README.md)
+[Read the documentation online](https://misp.github.io/Synthetic-Exercise-World-Format/) · [Browse the world extensions and their maps](#world-extensions) · [Extension relationships](relationships/README.md) · [Run an exercise in MISP](misp-exercise/README.md) · [Download the documentation PDF](https://misp.github.io/Synthetic-Exercise-World-Format/synthetic-exercise-world.pdf) · [Acknowledgements](acknowledgements/README.md)
 
 ## Why the Synthetic Exercise World Format Matters
 
@@ -303,19 +303,22 @@ Select a preview to open its full-size SVG. Each extension guide includes a tabl
   [range42/range42-playbooks#151](https://github.com/range42/range42-playbooks/pull/151).
   Status: integration in progress.
 
-## PDF documentation
+## HTML and PDF documentation
 
-The PDF combines this README, the geographic atlas, the MISP exercises, the relationship guide and every extension guide. GitHub Pages serves the PDF from the latest published build of `main`. [Download the documentation PDF](https://misp.github.io/Synthetic-Exercise-World-Format/synthetic-exercise-world.pdf)
+[Read the searchable Quarto book](https://misp.github.io/Synthetic-Exercise-World-Format/) or [download the PDF](https://misp.github.io/Synthetic-Exercise-World-Format/synthetic-exercise-world.pdf). Both editions include this overview, the geographic atlas, the MISP exercises, the relationship guide, all extension guides and the acknowledgements.
 
-Pull request builds also attach the PDF as the `synthetic-exercise-world-pdf` artifact. [Build documentation PDF](https://github.com/MISP/Synthetic-Exercise-World-Format/actions/workflows/documentation-pdf.yml)
+The [documentation workflow](https://github.com/MISP/Synthetic-Exercise-World-Format/actions/workflows/documentation-pdf.yml) builds both formats on pull requests and publishes from `main` to GitHub Pages. Each build uploads the PDF as `synthetic-exercise-world-pdf` and the complete site as `github-pages`.
 
-To build locally, install Python 3.9 or later and Quarto 1.9.38, then run this command from the repository root.
+To build both formats locally, install Python 3.9 or later and Quarto 1.9.38, then run these commands from the repository root.
 
 ```sh
-python3 scripts/build_pdf.py
+python3 scripts/build_pdf.py --site
+python3 -m http.server --directory _site
 ```
 
-The PDF is written to `_book/synthetic-exercise-world.pdf`. The build downloads the pinned MISP Book Typst layout, logo, and fonts, and uses the maps in the current checkout. The layout is credited to the MISP Book contributors under CC BY-SA 4.0, with the cover and running text adapted for Synthetic Exercise World. The fonts use the SIL Open Font License 1.1. [MISP Book PDF template](https://github.com/MISP/misp-book/tree/b675fdc9e3926490bd104a3280e2344c10269b8f/assets/pdf)
+Open `http://localhost:8000/` to browse the HTML book. The site includes a copy of `_book/synthetic-exercise-world.pdf`. To build only the PDF, run `python3 scripts/build_pdf.py`.
+
+The build downloads the pinned MISP Book Typst layout, logo, and fonts, and uses the maps in the current checkout. The layout is credited to the MISP Book contributors under CC BY-SA 4.0, with the cover and running text adapted for Synthetic Exercise World. The fonts use the SIL Open Font License 1.1. [MISP Book PDF template](https://github.com/MISP/misp-book/tree/b675fdc9e3926490bd104a3280e2344c10269b8f/assets/pdf)
 
 # Contributing
 
