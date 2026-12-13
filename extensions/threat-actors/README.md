@@ -16,6 +16,8 @@ Each profile has six [incident assessments](../cyber-incidents/README.md). Filte
 
 The [CTI report matrix](../../relationships/reports.html) groups [published claims](../cti-reports/README.md) by named actor. Verify the actor UUID against the cited incident before treating a mention as an attribution.
 
+Use the [attribution history](../../relationships/attribution.html) to compare [competing actor assessments](../attribution-assessments/README.md) that cite the same incident.
+
 ## Targeted extensions
 
 [Open the interactive target matrix](../../relationships/compare.html?view=targets). Each profile names four records in other extensions. Across 15 extensions, **35 records are unique to one actor** and **22 are shared**. The 80 assignments are fictional. They describe the subject of an exercise report. They establish neither an incident nor the use of a particular technique against a target.

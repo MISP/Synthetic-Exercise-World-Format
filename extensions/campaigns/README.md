@@ -24,6 +24,8 @@ The [incident register](../../relationships/incidents.html) links [three fiction
 
 Each campaign has a [CTI review](../cti-reports/README.md) covering all three cases. The [report matrix](../../relationships/reports.html) also preserves incorrect campaign assignments in some marketing briefs.
 
+The [attribution assessments](../attribution-assessments/README.md) distinguish campaign disagreements from actor disagreements. Filter the [assessment history](../../relationships/attribution.html) by named campaign to inspect the competing claims.
+
 ## Campaign register
 
 NC-01 through NC-20 cover the first half of the exercise year. NC-21 through NC-40 cover the second half. Each actor’s two campaigns together cover all four of its target records and all seven of its technique IDs. One technique recurs across the pair. The two sets of targets are disjoint.

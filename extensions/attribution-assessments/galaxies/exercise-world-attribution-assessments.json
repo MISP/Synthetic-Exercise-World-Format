@@ -1,0 +1,9 @@
+{
+  "description": "Dated Nacre attribution assessments that track published claims, competing actor and campaign hypotheses, and evidence reviews for fictional incidents.",
+  "icon": "balance-scale",
+  "name": "Synthetic Exercise World - Attribution Assessments",
+  "namespace": "misp",
+  "type": "exercise-world-attribution-assessments",
+  "uuid": "3ddb7ab6-4d64-5fb7-82d7-4c1bf78b9e93",
+  "version": 1
+}

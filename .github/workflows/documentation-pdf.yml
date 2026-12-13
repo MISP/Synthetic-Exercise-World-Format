@@ -67,6 +67,8 @@ jobs:
           cmp relationships/incidents.svg _site/relationships/incidents.svg
           cmp relationships/reports.html _site/relationships/reports.html
           cmp relationships/reports.svg _site/relationships/reports.svg
+          cmp relationships/attribution.html _site/relationships/attribution.html
+          cmp relationships/attribution.svg _site/relationships/attribution.svg
           cmp relationships/software.svg _site/relationships/software.svg
           cmp relationships/compare.html _site/relationships/compare.html
           cmp relationships/actor-targets.svg _site/relationships/actor-targets.svg

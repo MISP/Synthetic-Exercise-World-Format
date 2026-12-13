@@ -16,6 +16,8 @@ Eight fictional cyber threat intelligence (CTI) providers publish **80 reports**
 
 Each column represents a publisher. Each row follows the actor **named by the publisher**, including incorrect claims. Select a numbered report to read it, expand the provider name for background or follow a citation to the incident register. Filter by **Cited incident** to find publications about the same case even when they name different actors or campaigns.
 
+The [assessment history](../../relationships/attribution.html) tracks how the exercise desk [compares reports about the same incident](../attribution-assessments/README.md) and revises its findings.
+
 ## Provider directory
 
 Every provider issued five campaign reviews and five shorter publications. The public, member, academic and news desks wrote case notes. The commercial publishers wrote marketing briefs. Each cited incident with two publications has two different publishers.

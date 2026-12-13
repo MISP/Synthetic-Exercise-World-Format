@@ -217,6 +217,8 @@ el('export').onclick = () => {
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href),1000);
 };
+const reportCode = new URLSearchParams(location.search).get('report');
+if (rows.some(r => r.code === reportCode)) el('query').value = reportCode;
 filter();
 </script>
 </body>
