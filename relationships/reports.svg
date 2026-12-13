@@ -1,0 +1,280 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1466 1070" font-family="DejaVu Sans, sans-serif" fill="#eef6fa">
+<title>Nacre · CTI reports by publisher and named actor</title>
+<desc>Each cell lists report numbers. R denotes a campaign review, N a case note and M a marketing brief. The rows follow published claims, including intentionally incorrect attributions.</desc>
+<rect width="100%" height="100%" fill="#102334"/>
+<text x="24" y="46" font-weight="700" font-size="31">Nacre · Who reported which actor?</text>
+<text x="24" y="85" font-size="18">80 publications from 8 providers</text>
+<text x="24" y="150" font-size="16" font-weight="700">ACTOR NAMED IN REPORT</text>
+<rect x="592" y="67" width="22" height="22" rx="4" fill="#89e3cc"/><text x="624" y="84" font-size="17">R · Campaign review</text>
+<rect x="870" y="67" width="22" height="22" rx="4" fill="#a7ceff"/><text x="902" y="84" font-size="17">N · Case note</text>
+<rect x="1148" y="67" width="22" height="22" rx="4" fill="#ffcb81"/><text x="1180" y="84" font-size="17">M · Marketing brief</text>
+<text x="380" y="129" text-anchor="middle" font-weight="700" font-size="16">CP-01</text><text x="380" y="153" text-anchor="middle" font-size="14">Harborlight Desk</text>
+<text x="522" y="129" text-anchor="middle" font-weight="700" font-size="16">CP-02</text><text x="522" y="153" text-anchor="middle" font-size="14">Kestrel Forum</text>
+<text x="664" y="129" text-anchor="middle" font-weight="700" font-size="16">CP-03</text><text x="664" y="153" text-anchor="middle" font-size="14">Aster Archive</text>
+<text x="806" y="129" text-anchor="middle" font-weight="700" font-size="16">CP-04</text><text x="806" y="153" text-anchor="middle" font-size="14">Quill Collective</text>
+<text x="948" y="129" text-anchor="middle" font-weight="700" font-size="16">CP-05</text><text x="948" y="153" text-anchor="middle" font-size="14">Signal Loom</text>
+<text x="1090" y="129" text-anchor="middle" font-weight="700" font-size="16">CP-06</text><text x="1090" y="153" text-anchor="middle" font-size="14">Prism Watch</text>
+<text x="1232" y="129" text-anchor="middle" font-weight="700" font-size="16">CP-07</text><text x="1232" y="153" text-anchor="middle" font-size="14">Northglass Labs</text>
+<text x="1374" y="129" text-anchor="middle" font-weight="700" font-size="16">CP-08</text><text x="1374" y="153" text-anchor="middle" font-size="14">Coral Index</text>
+<rect x="14" y="172" width="1438" height="41" fill="#182e3f"/><text x="24" y="199" font-size="17">TA-700 Obsidian Jackal</text>
+<path d="M309 172v41" stroke="#3b5567"/>
+<path d="M451 172v41" stroke="#3b5567"/>
+<g data-report="IR-060"><title>IR-060 · Quiet Turnstile in review · CP-02 · Kestrel Forum · TA-700 Obsidian Jackal · Campaign review</title><rect x="492.0" y="178" width="60" height="30" rx="6" fill="#89e3cc"/><text x="522.0" y="198" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 060</text></g>
+<path d="M593 172v41" stroke="#3b5567"/>
+<g data-report="IR-050"><title>IR-050 · Carrier billing period questioned · CP-03 · Aster Archive · TA-700 Obsidian Jackal · Case note</title><rect x="634.0" y="178" width="60" height="30" rx="6" fill="#a7ceff"/><text x="664.0" y="198" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">N 050</text></g>
+<path d="M735 172v41" stroke="#3b5567"/>
+<path d="M877 172v41" stroke="#3b5567"/>
+<path d="M1019 172v41" stroke="#3b5567"/>
+<path d="M1161 172v41" stroke="#3b5567"/>
+<g data-report="IR-007"><title>IR-007 · Slate Almanac in review · CP-07 · Northglass Labs · TA-700 Obsidian Jackal · Campaign review</title><rect x="1202.0" y="178" width="60" height="30" rx="6" fill="#89e3cc"/><text x="1232.0" y="198" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 007</text></g>
+<path d="M1303 172v41" stroke="#3b5567"/>
+<rect x="14" y="214" width="1438" height="41" fill="#1d3547"/><text x="24" y="241" font-size="17">TA-701 Silver Mantis</text>
+<path d="M309 214v41" stroke="#3b5567"/>
+<g data-report="IR-021"><title>IR-021 · Campus credits frozen · CP-01 · Harborlight Desk · TA-701 Silver Mantis · Case note</title><rect x="350.0" y="220" width="60" height="30" rx="6" fill="#a7ceff"/><text x="380.0" y="240" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">N 021</text></g>
+<path d="M451 214v41" stroke="#3b5567"/>
+<path d="M593 214v41" stroke="#3b5567"/>
+<path d="M735 214v41" stroke="#3b5567"/>
+<path d="M877 214v41" stroke="#3b5567"/>
+<path d="M1019 214v41" stroke="#3b5567"/>
+<g data-report="IR-033"><title>IR-033 · Blue Receipt in review · CP-06 · Prism Watch · TA-701 Silver Mantis · Campaign review</title><rect x="1060.0" y="220" width="60" height="30" rx="6" fill="#89e3cc"/><text x="1090.0" y="240" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 033</text></g>
+<path d="M1161 214v41" stroke="#3b5567"/>
+<path d="M1303 214v41" stroke="#3b5567"/>
+<g data-report="IR-047"><title>IR-047 · Fuel costs beyond the invoice · CP-08 · Coral Index · TA-701 Silver Mantis · Marketing brief</title><rect x="1311.0" y="220" width="60" height="30" rx="6" fill="#ffcb81"/><text x="1341.0" y="240" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">M 047</text></g>
+<g data-report="IR-075"><title>IR-075 · Copper Fare in review · CP-08 · Coral Index · TA-701 Silver Mantis · Campaign review</title><rect x="1377.0" y="220" width="60" height="30" rx="6" fill="#89e3cc"/><text x="1407.0" y="240" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 075</text></g>
+<rect x="14" y="256" width="1438" height="41" fill="#182e3f"/><text x="24" y="283" font-size="17">TA-702 Crimson Rook</text>
+<path d="M309 256v41" stroke="#3b5567"/>
+<g data-report="IR-013"><title>IR-013 · Glass Petition in review · CP-01 · Harborlight Desk · TA-702 Crimson Rook · Campaign review</title><rect x="350.0" y="262" width="60" height="30" rx="6" fill="#89e3cc"/><text x="380.0" y="282" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 013</text></g>
+<path d="M451 256v41" stroke="#3b5567"/>
+<path d="M593 256v41" stroke="#3b5567"/>
+<path d="M735 256v41" stroke="#3b5567"/>
+<g data-report="IR-042"><title>IR-042 · Airport delivery bulletin withdrawn · CP-04 · Quill Collective · TA-702 Crimson Rook · Case note</title><rect x="776.0" y="262" width="60" height="30" rx="6" fill="#a7ceff"/><text x="806.0" y="282" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">N 042</text></g>
+<path d="M877 256v41" stroke="#3b5567"/>
+<path d="M1019 256v41" stroke="#3b5567"/>
+<g data-report="IR-006"><title>IR-006 · One calendar, one verdict · CP-06 · Prism Watch · TA-702 Crimson Rook · Marketing brief</title><rect x="1060.0" y="262" width="60" height="30" rx="6" fill="#ffcb81"/><text x="1090.0" y="282" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">M 006</text></g>
+<path d="M1161 256v41" stroke="#3b5567"/>
+<g data-report="IR-048"><title>IR-048 · Amber Passage in review · CP-07 · Northglass Labs · TA-702 Crimson Rook · Campaign review</title><rect x="1202.0" y="262" width="60" height="30" rx="6" fill="#89e3cc"/><text x="1232.0" y="282" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 048</text></g>
+<path d="M1303 256v41" stroke="#3b5567"/>
+<rect x="14" y="298" width="1438" height="41" fill="#1d3547"/><text x="24" y="325" font-size="17">TA-703 Violet Hydra</text>
+<path d="M309 298v41" stroke="#3b5567"/>
+<path d="M451 298v41" stroke="#3b5567"/>
+<g data-report="IR-026"><title>IR-026 · Carrier design credits contested · CP-02 · Kestrel Forum · TA-703 Violet Hydra · Case note</title><rect x="459.0" y="304" width="60" height="30" rx="6" fill="#a7ceff"/><text x="489.0" y="324" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">N 026</text></g>
+<g data-report="IR-067"><title>IR-067 · Folded Silicon in review · CP-02 · Kestrel Forum · TA-703 Violet Hydra · Campaign review</title><rect x="525.0" y="304" width="60" height="30" rx="6" fill="#89e3cc"/><text x="555.0" y="324" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 067</text></g>
+<path d="M593 298v41" stroke="#3b5567"/>
+<path d="M735 298v41" stroke="#3b5567"/>
+<g data-report="IR-037"><title>IR-037 · Pale Relay in review · CP-04 · Quill Collective · TA-703 Violet Hydra · Campaign review</title><rect x="776.0" y="304" width="60" height="30" rx="6" fill="#89e3cc"/><text x="806.0" y="324" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 037</text></g>
+<path d="M877 298v41" stroke="#3b5567"/>
+<path d="M1019 298v41" stroke="#3b5567"/>
+<path d="M1161 298v41" stroke="#3b5567"/>
+<path d="M1303 298v41" stroke="#3b5567"/>
+<g data-report="IR-061"><title>IR-061 · The new cost of supplier uncertainty · CP-08 · Coral Index · TA-703 Violet Hydra · Marketing brief</title><rect x="1344.0" y="304" width="60" height="30" rx="6" fill="#ffcb81"/><text x="1374.0" y="324" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">M 061</text></g>
+<rect x="14" y="340" width="1438" height="41" fill="#182e3f"/><text x="24" y="367" font-size="17">TA-704 Amber Drift</text>
+<path d="M309 340v41" stroke="#3b5567"/>
+<g data-report="IR-044"><title>IR-044 · Cloud press notice contested · CP-01 · Harborlight Desk · TA-704 Amber Drift · Case note</title><rect x="350.0" y="346" width="60" height="30" rx="6" fill="#a7ceff"/><text x="380.0" y="366" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">N 044</text></g>
+<path d="M451 340v41" stroke="#3b5567"/>
+<path d="M593 340v41" stroke="#3b5567"/>
+<g data-report="IR-053"><title>IR-053 · Paper Kite in review · CP-03 · Aster Archive · TA-704 Amber Drift · Campaign review</title><rect x="634.0" y="346" width="60" height="30" rx="6" fill="#89e3cc"/><text x="664.0" y="366" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 053</text></g>
+<path d="M735 340v41" stroke="#3b5567"/>
+<path d="M877 340v41" stroke="#3b5567"/>
+<path d="M1019 340v41" stroke="#3b5567"/>
+<path d="M1161 340v41" stroke="#3b5567"/>
+<path d="M1303 340v41" stroke="#3b5567"/>
+<g data-report="IR-009"><title>IR-009 · Delta Chorus in review · CP-08 · Coral Index · TA-704 Amber Drift · Campaign review</title><rect x="1344.0" y="346" width="60" height="30" rx="6" fill="#89e3cc"/><text x="1374.0" y="366" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 009</text></g>
+<rect x="14" y="382" width="1438" height="41" fill="#1d3547"/><text x="24" y="409" font-size="17">TA-705 Cobalt Jackal</text>
+<path d="M309 382v41" stroke="#3b5567"/>
+<g data-report="IR-028"><title>IR-028 · Winter Ledger in review · CP-01 · Harborlight Desk · TA-705 Cobalt Jackal · Campaign review</title><rect x="350.0" y="388" width="60" height="30" rx="6" fill="#89e3cc"/><text x="380.0" y="408" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 028</text></g>
+<path d="M451 382v41" stroke="#3b5567"/>
+<path d="M593 382v41" stroke="#3b5567"/>
+<g data-report="IR-011"><title>IR-011 · Archive references lost · CP-03 · Aster Archive · TA-705 Cobalt Jackal · Case note</title><rect x="634.0" y="388" width="60" height="30" rx="6" fill="#a7ceff"/><text x="664.0" y="408" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">N 011</text></g>
+<path d="M735 382v41" stroke="#3b5567"/>
+<path d="M877 382v41" stroke="#3b5567"/>
+<g data-report="IR-071"><title>IR-071 · A survey that changed the conversation · CP-05 · Signal Loom · TA-705 Cobalt Jackal · Marketing brief</title><rect x="918.0" y="388" width="60" height="30" rx="6" fill="#ffcb81"/><text x="948.0" y="408" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">M 071</text></g>
+<path d="M1019 382v41" stroke="#3b5567"/>
+<g data-report="IR-076"><title>IR-076 · Far Meridian in review · CP-06 · Prism Watch · TA-705 Cobalt Jackal · Campaign review</title><rect x="1060.0" y="388" width="60" height="30" rx="6" fill="#89e3cc"/><text x="1090.0" y="408" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 076</text></g>
+<path d="M1161 382v41" stroke="#3b5567"/>
+<path d="M1303 382v41" stroke="#3b5567"/>
+<rect x="14" y="424" width="1438" height="41" fill="#182e3f"/><text x="24" y="451" font-size="17">TA-706 Onyx Mantis</text>
+<path d="M309 424v41" stroke="#3b5567"/>
+<path d="M451 424v41" stroke="#3b5567"/>
+<g data-report="IR-045"><title>IR-045 · Interchange settlement delayed · CP-02 · Kestrel Forum · TA-706 Onyx Mantis · Case note</title><rect x="492.0" y="430" width="60" height="30" rx="6" fill="#a7ceff"/><text x="522.0" y="450" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">N 045</text></g>
+<path d="M593 424v41" stroke="#3b5567"/>
+<g data-report="IR-031"><title>IR-031 · Bronze Balance in review · CP-03 · Aster Archive · TA-706 Onyx Mantis · Campaign review</title><rect x="634.0" y="430" width="60" height="30" rx="6" fill="#89e3cc"/><text x="664.0" y="450" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 031</text></g>
+<path d="M735 424v41" stroke="#3b5567"/>
+<path d="M877 424v41" stroke="#3b5567"/>
+<g data-report="IR-012"><title>IR-012 · No small discrepancies · CP-05 · Signal Loom · TA-706 Onyx Mantis · Marketing brief</title><rect x="918.0" y="430" width="60" height="30" rx="6" fill="#ffcb81"/><text x="948.0" y="450" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">M 012</text></g>
+<path d="M1019 424v41" stroke="#3b5567"/>
+<path d="M1161 424v41" stroke="#3b5567"/>
+<g data-report="IR-059"><title>IR-059 · Linen Mark in review · CP-07 · Northglass Labs · TA-706 Onyx Mantis · Campaign review</title><rect x="1202.0" y="430" width="60" height="30" rx="6" fill="#89e3cc"/><text x="1232.0" y="450" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 059</text></g>
+<path d="M1303 424v41" stroke="#3b5567"/>
+<g data-report="IR-022"><title>IR-022 · Worth more than the invoice · CP-08 · Coral Index · TA-706 Onyx Mantis · Marketing brief</title><rect x="1344.0" y="430" width="60" height="30" rx="6" fill="#ffcb81"/><text x="1374.0" y="450" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">M 022</text></g>
+<rect x="14" y="466" width="1438" height="41" fill="#1d3547"/><text x="24" y="493" font-size="17">TA-707 Ivory Rook</text>
+<path d="M309 466v41" stroke="#3b5567"/>
+<path d="M451 466v41" stroke="#3b5567"/>
+<path d="M593 466v41" stroke="#3b5567"/>
+<path d="M735 466v41" stroke="#3b5567"/>
+<g data-report="IR-034"><title>IR-034 · Safety exercise circular withdrawn · CP-04 · Quill Collective · TA-707 Ivory Rook · Case note</title><rect x="743.0" y="472" width="60" height="30" rx="6" fill="#a7ceff"/><text x="773.0" y="492" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">N 034</text></g>
+<g data-report="IR-080"><title>IR-080 · Salt Print in review · CP-04 · Quill Collective · TA-707 Ivory Rook · Campaign review</title><rect x="809.0" y="472" width="60" height="30" rx="6" fill="#89e3cc"/><text x="839.0" y="492" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 080</text></g>
+<path d="M877 466v41" stroke="#3b5567"/>
+<path d="M1019 466v41" stroke="#3b5567"/>
+<g data-report="IR-077"><title>IR-077 · A date worth remembering · CP-06 · Prism Watch · TA-707 Ivory Rook · Marketing brief</title><rect x="1060.0" y="472" width="60" height="30" rx="6" fill="#ffcb81"/><text x="1090.0" y="492" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">M 077</text></g>
+<path d="M1161 466v41" stroke="#3b5567"/>
+<path d="M1303 466v41" stroke="#3b5567"/>
+<g data-report="IR-040"><title>IR-040 · Harbor Lantern in review · CP-08 · Coral Index · TA-707 Ivory Rook · Campaign review</title><rect x="1344.0" y="472" width="60" height="30" rx="6" fill="#89e3cc"/><text x="1374.0" y="492" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 040</text></g>
+<rect x="14" y="508" width="1438" height="41" fill="#182e3f"/><text x="24" y="535" font-size="17">TA-708 Sable Hydra</text>
+<path d="M309 508v41" stroke="#3b5567"/>
+<path d="M451 508v41" stroke="#3b5567"/>
+<g data-report="IR-020"><title>IR-020 · Frost Ledger in review · CP-02 · Kestrel Forum · TA-708 Sable Hydra · Campaign review</title><rect x="492.0" y="514" width="60" height="30" rx="6" fill="#89e3cc"/><text x="522.0" y="534" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 020</text></g>
+<path d="M593 508v41" stroke="#3b5567"/>
+<g data-report="IR-046"><title>IR-046 · Quay trial manifest withdrawn · CP-03 · Aster Archive · TA-708 Sable Hydra · Case note</title><rect x="634.0" y="514" width="60" height="30" rx="6" fill="#a7ceff"/><text x="664.0" y="534" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">N 046</text></g>
+<path d="M735 508v41" stroke="#3b5567"/>
+<path d="M877 508v41" stroke="#3b5567"/>
+<path d="M1019 508v41" stroke="#3b5567"/>
+<path d="M1161 508v41" stroke="#3b5567"/>
+<path d="M1303 508v41" stroke="#3b5567"/>
+<g data-report="IR-056"><title>IR-056 · White Parcel in review · CP-08 · Coral Index · TA-708 Sable Hydra · Campaign review</title><rect x="1344.0" y="514" width="60" height="30" rx="6" fill="#89e3cc"/><text x="1374.0" y="534" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 056</text></g>
+<rect x="14" y="550" width="1438" height="41" fill="#1d3547"/><text x="24" y="577" font-size="17">TA-709 Copper Drift</text>
+<path d="M309 550v41" stroke="#3b5567"/>
+<g data-report="IR-001"><title>IR-001 · Interview transcript withdrawn · CP-01 · Harborlight Desk · TA-709 Copper Drift · Case note</title><rect x="350.0" y="556" width="60" height="30" rx="6" fill="#a7ceff"/><text x="380.0" y="576" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">N 001</text></g>
+<path d="M451 550v41" stroke="#3b5567"/>
+<path d="M593 550v41" stroke="#3b5567"/>
+<path d="M735 550v41" stroke="#3b5567"/>
+<path d="M877 550v41" stroke="#3b5567"/>
+<g data-report="IR-005"><title>IR-005 · Orchard Echo in review · CP-05 · Signal Loom · TA-709 Copper Drift · Campaign review</title><rect x="918.0" y="556" width="60" height="30" rx="6" fill="#89e3cc"/><text x="948.0" y="576" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 005</text></g>
+<path d="M1019 550v41" stroke="#3b5567"/>
+<g data-report="IR-070"><title>IR-070 · Green Poster in review · CP-06 · Prism Watch · TA-709 Copper Drift · Campaign review</title><rect x="1060.0" y="556" width="60" height="30" rx="6" fill="#89e3cc"/><text x="1090.0" y="576" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 070</text></g>
+<path d="M1161 550v41" stroke="#3b5567"/>
+<path d="M1303 550v41" stroke="#3b5567"/>
+<g data-report="IR-055"><title>IR-055 · The cost of conflicting arrival dates · CP-08 · Coral Index · TA-709 Copper Drift · Marketing brief</title><rect x="1344.0" y="556" width="60" height="30" rx="6" fill="#ffcb81"/><text x="1374.0" y="576" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">M 055</text></g>
+<rect x="14" y="592" width="1438" height="41" fill="#182e3f"/><text x="24" y="619" font-size="17">TA-710 Obsidian Jackal</text>
+<path d="M309 592v41" stroke="#3b5567"/>
+<path d="M451 592v41" stroke="#3b5567"/>
+<path d="M593 592v41" stroke="#3b5567"/>
+<path d="M735 592v41" stroke="#3b5567"/>
+<g data-report="IR-062"><title>IR-062 · Terminal contract abstract withheld · CP-04 · Quill Collective · TA-710 Obsidian Jackal · Case note</title><rect x="776.0" y="598" width="60" height="30" rx="6" fill="#a7ceff"/><text x="806.0" y="618" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">N 062</text></g>
+<path d="M877 592v41" stroke="#3b5567"/>
+<g data-report="IR-003"><title>IR-003 · The hidden cost of a missing figure · CP-05 · Signal Loom · TA-710 Obsidian Jackal · Marketing brief</title><rect x="918.0" y="598" width="60" height="30" rx="6" fill="#ffcb81"/><text x="948.0" y="618" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">M 003</text></g>
+<path d="M1019 592v41" stroke="#3b5567"/>
+<g data-report="IR-010"><title>IR-010 · The wind survey behind the headlines · CP-06 · Prism Watch · TA-710 Obsidian Jackal · Marketing brief</title><rect x="1060.0" y="598" width="60" height="30" rx="6" fill="#ffcb81"/><text x="1090.0" y="618" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">M 010</text></g>
+<path d="M1161 592v41" stroke="#3b5567"/>
+<g data-report="IR-017"><title>IR-017 · North Window in review · CP-07 · Northglass Labs · TA-710 Obsidian Jackal · Campaign review</title><rect x="1202.0" y="598" width="60" height="30" rx="6" fill="#89e3cc"/><text x="1232.0" y="618" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 017</text></g>
+<path d="M1303 592v41" stroke="#3b5567"/>
+<g data-report="IR-074"><title>IR-074 · Still Orbit in review · CP-08 · Coral Index · TA-710 Obsidian Jackal · Campaign review</title><rect x="1344.0" y="598" width="60" height="30" rx="6" fill="#89e3cc"/><text x="1374.0" y="618" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 074</text></g>
+<rect x="14" y="634" width="1438" height="41" fill="#1d3547"/><text x="24" y="661" font-size="17">TA-711 Silver Mantis</text>
+<path d="M309 634v41" stroke="#3b5567"/>
+<g data-report="IR-036"><title>IR-036 · Basin Ledger in review · CP-01 · Harborlight Desk · TA-711 Silver Mantis · Campaign review</title><rect x="350.0" y="640" width="60" height="30" rx="6" fill="#89e3cc"/><text x="380.0" y="660" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 036</text></g>
+<path d="M451 634v41" stroke="#3b5567"/>
+<g data-report="IR-027"><title>IR-027 · Campus rebate calculations disputed · CP-02 · Kestrel Forum · TA-711 Silver Mantis · Case note</title><rect x="492.0" y="640" width="60" height="30" rx="6" fill="#a7ceff"/><text x="522.0" y="660" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">N 027</text></g>
+<path d="M593 634v41" stroke="#3b5567"/>
+<path d="M735 634v41" stroke="#3b5567"/>
+<path d="M877 634v41" stroke="#3b5567"/>
+<g data-report="IR-051"><title>IR-051 · Apron Stamp in review · CP-05 · Signal Loom · TA-711 Silver Mantis · Campaign review</title><rect x="918.0" y="640" width="60" height="30" rx="6" fill="#89e3cc"/><text x="948.0" y="660" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 051</text></g>
+<path d="M1019 634v41" stroke="#3b5567"/>
+<path d="M1161 634v41" stroke="#3b5567"/>
+<g data-report="IR-069"><title>IR-069 · The charge nobody counted · CP-07 · Northglass Labs · TA-711 Silver Mantis · Marketing brief</title><rect x="1202.0" y="640" width="60" height="30" rx="6" fill="#ffcb81"/><text x="1232.0" y="660" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">M 069</text></g>
+<path d="M1303 634v41" stroke="#3b5567"/>
+<rect x="14" y="676" width="1438" height="41" fill="#182e3f"/><text x="24" y="703" font-size="17">TA-712 Crimson Rook</text>
+<path d="M309 676v41" stroke="#3b5567"/>
+<g data-report="IR-058"><title>IR-058 · Water district event rescheduled · CP-01 · Harborlight Desk · TA-712 Crimson Rook · Case note</title><rect x="350.0" y="682" width="60" height="30" rx="6" fill="#a7ceff"/><text x="380.0" y="702" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">N 058</text></g>
+<path d="M451 676v41" stroke="#3b5567"/>
+<path d="M593 676v41" stroke="#3b5567"/>
+<path d="M735 676v41" stroke="#3b5567"/>
+<path d="M877 676v41" stroke="#3b5567"/>
+<g data-report="IR-024"><title>IR-024 · Island Banner in review · CP-05 · Signal Loom · TA-712 Crimson Rook · Campaign review</title><rect x="918.0" y="682" width="60" height="30" rx="6" fill="#89e3cc"/><text x="948.0" y="702" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 024</text></g>
+<path d="M1019 676v41" stroke="#3b5567"/>
+<path d="M1161 676v41" stroke="#3b5567"/>
+<g data-report="IR-014"><title>IR-014 · The real price of waiting · CP-07 · Northglass Labs · TA-712 Crimson Rook · Marketing brief</title><rect x="1169.0" y="682" width="60" height="30" rx="6" fill="#ffcb81"/><text x="1199.0" y="702" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">M 014</text></g>
+<g data-report="IR-072"><title>IR-072 · Rain Signal in review · CP-07 · Northglass Labs · TA-712 Crimson Rook · Campaign review</title><rect x="1235.0" y="682" width="60" height="30" rx="6" fill="#89e3cc"/><text x="1265.0" y="702" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 072</text></g>
+<path d="M1303 676v41" stroke="#3b5567"/>
+<rect x="14" y="718" width="1438" height="41" fill="#1d3547"/><text x="24" y="745" font-size="17">TA-713 Violet Hydra</text>
+<path d="M309 718v41" stroke="#3b5567"/>
+<path d="M451 718v41" stroke="#3b5567"/>
+<g data-report="IR-008"><title>IR-008 · Cloud Loom in review · CP-02 · Kestrel Forum · TA-713 Violet Hydra · Campaign review</title><rect x="459.0" y="724" width="60" height="30" rx="6" fill="#89e3cc"/><text x="489.0" y="744" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 008</text></g>
+<g data-report="IR-049"><title>IR-049 · Mesa Folio in review · CP-02 · Kestrel Forum · TA-713 Violet Hydra · Campaign review</title><rect x="525.0" y="724" width="60" height="30" rx="6" fill="#89e3cc"/><text x="555.0" y="744" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 049</text></g>
+<path d="M593 718v41" stroke="#3b5567"/>
+<g data-report="IR-002"><title>IR-002 · Coverage maps recalled · CP-03 · Aster Archive · TA-713 Violet Hydra · Case note</title><rect x="634.0" y="724" width="60" height="30" rx="6" fill="#a7ceff"/><text x="664.0" y="744" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">N 002</text></g>
+<path d="M735 718v41" stroke="#3b5567"/>
+<path d="M877 718v41" stroke="#3b5567"/>
+<g data-report="IR-043"><title>IR-043 · Who holds the archive? · CP-05 · Signal Loom · TA-713 Violet Hydra · Marketing brief</title><rect x="918.0" y="724" width="60" height="30" rx="6" fill="#ffcb81"/><text x="948.0" y="744" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">M 043</text></g>
+<path d="M1019 718v41" stroke="#3b5567"/>
+<path d="M1161 718v41" stroke="#3b5567"/>
+<path d="M1303 718v41" stroke="#3b5567"/>
+<rect x="14" y="760" width="1438" height="41" fill="#182e3f"/><text x="24" y="787" font-size="17">TA-714 Amber Drift</text>
+<path d="M309 760v41" stroke="#3b5567"/>
+<path d="M451 760v41" stroke="#3b5567"/>
+<g data-report="IR-065"><title>IR-065 · Service advisory withdrawn · CP-02 · Kestrel Forum · TA-714 Amber Drift · Case note</title><rect x="492.0" y="766" width="60" height="30" rx="6" fill="#a7ceff"/><text x="522.0" y="786" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">N 065</text></g>
+<path d="M593 760v41" stroke="#3b5567"/>
+<g data-report="IR-078"><title>IR-078 · Silver Rain in review · CP-03 · Aster Archive · TA-714 Amber Drift · Campaign review</title><rect x="634.0" y="766" width="60" height="30" rx="6" fill="#89e3cc"/><text x="664.0" y="786" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 078</text></g>
+<path d="M735 760v41" stroke="#3b5567"/>
+<path d="M877 760v41" stroke="#3b5567"/>
+<path d="M1019 760v41" stroke="#3b5567"/>
+<g data-report="IR-030"><title>IR-030 · April Dispatch in review · CP-06 · Prism Watch · TA-714 Amber Drift · Campaign review</title><rect x="1060.0" y="766" width="60" height="30" rx="6" fill="#89e3cc"/><text x="1090.0" y="786" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 030</text></g>
+<path d="M1161 760v41" stroke="#3b5567"/>
+<g data-report="IR-015"><title>IR-015 · The reopening story everyone missed · CP-07 · Northglass Labs · TA-714 Amber Drift · Marketing brief</title><rect x="1202.0" y="766" width="60" height="30" rx="6" fill="#ffcb81"/><text x="1232.0" y="786" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">M 015</text></g>
+<path d="M1303 760v41" stroke="#3b5567"/>
+<g data-report="IR-023"><title>IR-023 · A bulletin with a second life · CP-08 · Coral Index · TA-714 Amber Drift · Marketing brief</title><rect x="1344.0" y="766" width="60" height="30" rx="6" fill="#ffcb81"/><text x="1374.0" y="786" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">M 023</text></g>
+<rect x="14" y="802" width="1438" height="41" fill="#1d3547"/><text x="24" y="829" font-size="17">TA-715 Cobalt Jackal</text>
+<path d="M309 802v41" stroke="#3b5567"/>
+<path d="M451 802v41" stroke="#3b5567"/>
+<path d="M593 802v41" stroke="#3b5567"/>
+<g data-report="IR-057"><title>IR-057 · Twin Manifest in review · CP-03 · Aster Archive · TA-715 Cobalt Jackal · Campaign review</title><rect x="634.0" y="808" width="60" height="30" rx="6" fill="#89e3cc"/><text x="664.0" y="828" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 057</text></g>
+<path d="M735 802v41" stroke="#3b5567"/>
+<g data-report="IR-018"><title>IR-018 · Trade outlook file unavailable · CP-04 · Quill Collective · TA-715 Cobalt Jackal · Case note</title><rect x="776.0" y="808" width="60" height="30" rx="6" fill="#a7ceff"/><text x="806.0" y="828" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">N 018</text></g>
+<path d="M877 802v41" stroke="#3b5567"/>
+<path d="M1019 802v41" stroke="#3b5567"/>
+<g data-report="IR-035"><title>IR-035 · Grass Calendar in review · CP-06 · Prism Watch · TA-715 Cobalt Jackal · Campaign review</title><rect x="1027.0" y="808" width="60" height="30" rx="6" fill="#89e3cc"/><text x="1057.0" y="828" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 035</text></g>
+<g data-report="IR-063"><title>IR-063 · The register that stopped the clock · CP-06 · Prism Watch · TA-715 Cobalt Jackal · Marketing brief</title><rect x="1093.0" y="808" width="60" height="30" rx="6" fill="#ffcb81"/><text x="1123.0" y="828" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">M 063</text></g>
+<path d="M1161 802v41" stroke="#3b5567"/>
+<path d="M1303 802v41" stroke="#3b5567"/>
+<rect x="14" y="844" width="1438" height="41" fill="#182e3f"/><text x="24" y="871" font-size="17">TA-716 Onyx Mantis</text>
+<path d="M309 844v41" stroke="#3b5567"/>
+<g data-report="IR-052"><title>IR-052 · Blue Meter in review · CP-01 · Harborlight Desk · TA-716 Onyx Mantis · Campaign review</title><rect x="350.0" y="850" width="60" height="30" rx="6" fill="#89e3cc"/><text x="380.0" y="870" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 052</text></g>
+<path d="M451 844v41" stroke="#3b5567"/>
+<path d="M593 844v41" stroke="#3b5567"/>
+<g data-report="IR-041"><title>IR-041 · Interchange balance frozen · CP-03 · Aster Archive · TA-716 Onyx Mantis · Case note</title><rect x="634.0" y="850" width="60" height="30" rx="6" fill="#a7ceff"/><text x="664.0" y="870" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">N 041</text></g>
+<path d="M735 844v41" stroke="#3b5567"/>
+<g data-report="IR-004"><title>IR-004 · Violet Tally in review · CP-04 · Quill Collective · TA-716 Onyx Mantis · Campaign review</title><rect x="776.0" y="850" width="60" height="30" rx="6" fill="#89e3cc"/><text x="806.0" y="870" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 004</text></g>
+<path d="M877 844v41" stroke="#3b5567"/>
+<path d="M1019 844v41" stroke="#3b5567"/>
+<path d="M1161 844v41" stroke="#3b5567"/>
+<path d="M1303 844v41" stroke="#3b5567"/>
+<rect x="14" y="886" width="1438" height="41" fill="#1d3547"/><text x="24" y="913" font-size="17">TA-717 Ivory Rook</text>
+<path d="M309 886v41" stroke="#3b5567"/>
+<g data-report="IR-029"><title>IR-029 · Hearing transcript unavailable · CP-01 · Harborlight Desk · TA-717 Ivory Rook · Case note</title><rect x="350.0" y="892" width="60" height="30" rx="6" fill="#a7ceff"/><text x="380.0" y="912" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">N 029</text></g>
+<path d="M451 886v41" stroke="#3b5567"/>
+<path d="M593 886v41" stroke="#3b5567"/>
+<path d="M735 886v41" stroke="#3b5567"/>
+<g data-report="IR-039"><title>IR-039 · Tidal Ribbon in review · CP-04 · Quill Collective · TA-717 Ivory Rook · Campaign review</title><rect x="776.0" y="892" width="60" height="30" rx="6" fill="#89e3cc"/><text x="806.0" y="912" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 039</text></g>
+<path d="M877 886v41" stroke="#3b5567"/>
+<g data-report="IR-073"><title>IR-073 · Round Compass in review · CP-05 · Signal Loom · TA-717 Ivory Rook · Campaign review</title><rect x="918.0" y="892" width="60" height="30" rx="6" fill="#89e3cc"/><text x="948.0" y="912" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 073</text></g>
+<path d="M1019 886v41" stroke="#3b5567"/>
+<path d="M1161 886v41" stroke="#3b5567"/>
+<g data-report="IR-066"><title>IR-066 · When a delivery notice makes news · CP-07 · Northglass Labs · TA-717 Ivory Rook · Marketing brief</title><rect x="1202.0" y="892" width="60" height="30" rx="6" fill="#ffcb81"/><text x="1232.0" y="912" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">M 066</text></g>
+<path d="M1303 886v41" stroke="#3b5567"/>
+<rect x="14" y="928" width="1438" height="41" fill="#182e3f"/><text x="24" y="955" font-size="17">TA-718 Sable Hydra</text>
+<path d="M309 928v41" stroke="#3b5567"/>
+<g data-report="IR-025"><title>IR-025 · Snow Glass in review · CP-01 · Harborlight Desk · TA-718 Sable Hydra · Campaign review</title><rect x="350.0" y="934" width="60" height="30" rx="6" fill="#89e3cc"/><text x="380.0" y="954" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 025</text></g>
+<path d="M451 928v41" stroke="#3b5567"/>
+<path d="M593 928v41" stroke="#3b5567"/>
+<path d="M735 928v41" stroke="#3b5567"/>
+<g data-report="IR-068"><title>IR-068 · Quay survey appendix missing · CP-04 · Quill Collective · TA-718 Sable Hydra · Case note</title><rect x="776.0" y="934" width="60" height="30" rx="6" fill="#a7ceff"/><text x="806.0" y="954" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">N 068</text></g>
+<path d="M877 928v41" stroke="#3b5567"/>
+<g data-report="IR-016"><title>IR-016 · Who really owns the study? · CP-05 · Signal Loom · TA-718 Sable Hydra · Marketing brief</title><rect x="885.0" y="934" width="60" height="30" rx="6" fill="#ffcb81"/><text x="915.0" y="954" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">M 016</text></g>
+<g data-report="IR-079"><title>IR-079 · Polar Margin in review · CP-05 · Signal Loom · TA-718 Sable Hydra · Campaign review</title><rect x="951.0" y="934" width="60" height="30" rx="6" fill="#89e3cc"/><text x="981.0" y="954" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 079</text></g>
+<path d="M1019 928v41" stroke="#3b5567"/>
+<g data-report="IR-019"><title>IR-019 · The next big story in cold storage · CP-06 · Prism Watch · TA-718 Sable Hydra · Marketing brief</title><rect x="1060.0" y="934" width="60" height="30" rx="6" fill="#ffcb81"/><text x="1090.0" y="954" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">M 019</text></g>
+<path d="M1161 928v41" stroke="#3b5567"/>
+<path d="M1303 928v41" stroke="#3b5567"/>
+<rect x="14" y="970" width="1438" height="41" fill="#1d3547"/><text x="24" y="997" font-size="17">TA-719 Copper Drift</text>
+<path d="M309 970v41" stroke="#3b5567"/>
+<path d="M451 970v41" stroke="#3b5567"/>
+<g data-report="IR-032"><title>IR-032 · Interview release register frozen · CP-02 · Kestrel Forum · TA-719 Copper Drift · Case note</title><rect x="492.0" y="976" width="60" height="30" rx="6" fill="#a7ceff"/><text x="522.0" y="996" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">N 032</text></g>
+<path d="M593 970v41" stroke="#3b5567"/>
+<g data-report="IR-038"><title>IR-038 · Equator Edition in review · CP-03 · Aster Archive · TA-719 Copper Drift · Campaign review</title><rect x="634.0" y="976" width="60" height="30" rx="6" fill="#89e3cc"/><text x="664.0" y="996" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 038</text></g>
+<path d="M735 970v41" stroke="#3b5567"/>
+<g data-report="IR-054"><title>IR-054 · Citrus Press in review · CP-04 · Quill Collective · TA-719 Copper Drift · Campaign review</title><rect x="776.0" y="976" width="60" height="30" rx="6" fill="#89e3cc"/><text x="806.0" y="996" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">R 054</text></g>
+<path d="M877 970v41" stroke="#3b5567"/>
+<path d="M1019 970v41" stroke="#3b5567"/>
+<path d="M1161 970v41" stroke="#3b5567"/>
+<g data-report="IR-064"><title>IR-064 · The festival behind the figures · CP-07 · Northglass Labs · TA-719 Copper Drift · Marketing brief</title><rect x="1202.0" y="976" width="60" height="30" rx="6" fill="#ffcb81"/><text x="1232.0" y="996" text-anchor="middle" fill="#102334" font-size="15" font-weight="700">M 064</text></g>
+<path d="M1303 970v41" stroke="#3b5567"/>
+<text x="24" y="1047" font-size="17">Read M 003 as marketing brief IR-003. Rows show publisher claims. Check each attribution against the cited incidents.</text>
+</svg>

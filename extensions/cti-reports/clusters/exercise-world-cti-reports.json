@@ -1,0 +1,5830 @@
+{
+  "authors": [
+    "MISP Project"
+  ],
+  "category": "context",
+  "description": "Fictional Nacre intelligence publishers and their campaign reviews, case notes and marketing claims for source evaluation exercises.",
+  "name": "Synthetic Exercise World - CTI Providers and Intelligence Reports",
+  "source": "https://github.com/MISP/Synthetic-Exercise-World-Format",
+  "type": "exercise-world-cti-reports",
+  "uuid": "6c017d76-f58e-53ee-954b-4b8d5c97fee4",
+  "values": [
+    {
+      "description": "Publishes signed case notes for public service operators and reconciles reports from partner desks.",
+      "meta": {
+        "entity-type": [
+          "cti-provider"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-01"
+        ],
+        "provider-type": [
+          "Public advisory service"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "041d954d-4a73-5e93-bce5-152a7a8e32c8",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "3a97f990-0cae-5d4e-ba94-571af7e7c061",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "ecfe1c47-a644-50e2-b926-80f694dd7e16",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "31ff6794-c324-59a0-a720-a2d1be692465",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "1cbe57b0-4c86-5386-a9ce-1661772b982e",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "ef2a7993-0d73-5e0a-b2fd-e3119a2ee01d",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "8cfc05a5-7a44-52e3-98ab-7c939db82caf",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "d61921b8-0158-5db8-90f7-cc18b1476084",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "98b3b5ee-7f83-5ddd-8464-01d1b86cec94",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "f7f36a79-e867-5b84-8daf-cb10bc324ef7",
+          "type": "publishes"
+        }
+      ],
+      "uuid": "4d40709b-e571-5754-9dd5-280a10dfd6cf",
+      "value": "CP-01 · Harborlight Desk"
+    },
+    {
+      "description": "Circulates member submissions and retrospective reviews to regional service providers.",
+      "meta": {
+        "entity-type": [
+          "cti-provider"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-02"
+        ],
+        "provider-type": [
+          "Member exchange"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "dc00bf98-3aaf-5c40-94bf-c54241687886",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "cef819a6-3290-5a09-8ec0-19058c644476",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "173d62c3-20e2-5404-8a0c-01c9cc18b183",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "6cc9b2cc-2bf4-59db-b0e2-a74b2c762b41",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "8cf2b1cd-9a36-5d30-a69d-0f3fadbb47d3",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "7ccd9ab2-3604-53ae-92ee-48e38b9040b0",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "324dfe2f-8ccf-558c-b7c4-9e65230bd0bf",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "7615d7ae-ab6a-5515-af3b-93f5e01e4ed7",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "e3a532df-bd7e-5257-a4d2-932b248e5024",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "8b688d3c-5039-5ef4-825c-010dadf16e7f",
+          "type": "publishes"
+        }
+      ],
+      "uuid": "9bff3a88-1238-5f63-bea1-9c2ecaeb43d4",
+      "value": "CP-02 · Kestrel Forum"
+    },
+    {
+      "description": "Studies how reporting delays affect confidence in incident assessments.",
+      "meta": {
+        "entity-type": [
+          "cti-provider"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-03"
+        ],
+        "provider-type": [
+          "University observatory"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1f1f9f68-1d1b-52dd-bac1-b2d008257798",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "57c1771e-2a1a-57ea-a36d-842ee94a8d34",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "33d7c024-ba64-521b-92e2-b64c8ca2c977",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "f519f388-69ea-5233-878a-c47e68c63e0e",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "b344b43e-ca89-5ef8-b21d-9f207e110cd2",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "600ff689-ae2e-56f1-b7e9-dd1250703494",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "925db41d-2cbd-56a1-839a-d3b841a8f155",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "55c4ea70-2f5c-57f3-9174-1e4fb0ab5a63",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "caa748b0-2ca4-5877-afcd-bf99dc55d66f",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "fff5120f-3ee4-57a8-9e92-3e9efb3c2b56",
+          "type": "publishes"
+        }
+      ],
+      "uuid": "97f0d7c2-61de-5fa6-a885-d9c18bc401a9",
+      "value": "CP-03 · Aster Archive"
+    },
+    {
+      "description": "Checks incident timelines against statements from the affected organizations.",
+      "meta": {
+        "entity-type": [
+          "cti-provider"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-04"
+        ],
+        "provider-type": [
+          "Independent newsroom"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "7fd5c7a4-2b12-5fb5-bba0-520472ec3b9c",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "129c480e-df55-55c1-bf55-f4622799bd95",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "87598e9f-06f8-58b8-8e12-e71be8ab6305",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "08e7b5d6-d90a-5981-aca7-f296ff688f80",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "043ec035-48cc-59ae-94b5-672f31a1574c",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "194a33be-9ef3-5f11-91b0-ff8bbf06c1a2",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "20537c43-835f-5759-b7ce-8c7ef758c3bb",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "0acd1e84-8fa6-5a3b-8797-bfcece70f0da",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "c668f7a1-9383-5586-8c6e-9e3db214f3c9",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "8d970d39-e373-544b-ac3c-df2a303ccb13",
+          "type": "publishes"
+        }
+      ],
+      "uuid": "a8a8d521-0014-5998-9e90-185e8ac7e795",
+      "value": "CP-04 · Quill Collective"
+    },
+    {
+      "description": "Produces quarterly briefings and promotes a subscription for industry analysts.",
+      "meta": {
+        "entity-type": [
+          "cti-provider"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-05"
+        ],
+        "provider-type": [
+          "Commercial intelligence vendor"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "66a02689-cd19-5a3d-8a4e-90db7fb15c7d",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "8e24ab4d-9213-57ac-be92-cd9fb9b09b94",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "8253fee2-0e29-508e-afc0-72d0f0871720",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "75442ab5-6a57-5285-b2ff-a2330b5a93a9",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "606e933d-1dc8-5ce6-99a9-88c3deae4d99",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "cd192c1d-88c4-5f24-a850-51abeb3b8f55",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "ca64f5f6-de8b-51ae-a276-3553fc063a9a",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "a83cc037-90b7-5554-9157-3a85a9617d9a",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "9610ffa1-bef4-57c6-adcb-5d3cfb0816c5",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "4dc1de8e-3fc8-549a-8999-1f0467949151",
+          "type": "publishes"
+        }
+      ],
+      "uuid": "a5c2b200-4cb7-54d8-a286-75172bd023af",
+      "value": "CP-05 · Signal Loom"
+    },
+    {
+      "description": "Packages incident estimates for executive audiences and sells tailored impact reviews.",
+      "meta": {
+        "entity-type": [
+          "cti-provider"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-06"
+        ],
+        "provider-type": [
+          "Risk consultancy"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "af1da4bb-3dc6-5705-9eeb-05c8b1102598",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "03e6533b-94e9-561a-bfe0-42ca0b444ee4",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "5d3bfc3f-4694-543d-af6a-514f14672548",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "96f72e58-eabf-5973-a4a9-3521e3d641df",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "3c695601-1279-582e-b334-f5cd6b4f3d8d",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "41dbd21a-da3a-541f-b1f9-f2f9a315e77d",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "4c042413-5f01-51b8-ba1a-c78a3f2dfb4f",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "09a8e5ac-58db-5c7f-af81-9ab2a104d6af",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "cc730874-403b-5d3b-9cf8-1f37a33fbc15",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "cdf0cad7-9f47-595a-b4f5-f3d1f2756305",
+          "type": "publishes"
+        }
+      ],
+      "uuid": "64427c54-57b1-521e-9fef-9c7faaff4770",
+      "value": "CP-06 · Prism Watch"
+    },
+    {
+      "description": "Publishes research summaries alongside promotional material for its monitoring service.",
+      "meta": {
+        "entity-type": [
+          "cti-provider"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-07"
+        ],
+        "provider-type": [
+          "Commercial research lab"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "8a224530-512a-5ead-b1a8-0a7316d0f142",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "65a96aca-78c4-5d21-8862-f1f33d9a4e62",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "5704d0d2-6dbe-51b1-8b04-5351ee9aefd7",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "37f3124d-de1a-5e2e-ac60-0016841c41c7",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "8832ea35-35c2-54e7-be79-32249cdae6ca",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "fc86b12f-6afd-5733-9564-1966c8ae1aed",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "549bdd8d-03c9-5d70-96cc-8a799fb6e90c",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "55008329-ec39-51ad-8a34-e0acaa5ec230",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "0923a04e-6fb3-5366-9031-8c8aa35c9984",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "75b732ec-2ee2-59d1-bc2e-de534b38ae83",
+          "type": "publishes"
+        }
+      ],
+      "uuid": "f23dd070-e3a8-531c-bf3b-f7e6efa45672",
+      "value": "CP-07 · Northglass Labs"
+    },
+    {
+      "description": "Sells sector comparisons and produces sponsored research for trade associations.",
+      "meta": {
+        "entity-type": [
+          "cti-provider"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-08"
+        ],
+        "provider-type": [
+          "Industry publisher"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4994385c-aa0c-5828-a149-0e061db81418",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "60d24085-71ef-54f5-a6fd-69b72328ad91",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "0a819492-4f25-5bc7-8100-7fc856e3b87e",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "59683ce5-1b79-515a-aaa0-8bfcec29b671",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "1af1859e-d063-5ddb-a8fa-c377934e64a4",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "debfe6e4-65f6-534e-9694-df48457a1f0b",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "ddb3e8af-dcfe-57e3-9b54-c85c8ba78b5f",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "00bcea6d-6091-5817-8ce1-b15e811b2329",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "012329de-1b59-5dae-8dab-a4cc3ba080bc",
+          "type": "publishes"
+        },
+        {
+          "dest-uuid": "b9c2878b-203b-5829-9dd3-73380fb3d30a",
+          "type": "publishes"
+        }
+      ],
+      "uuid": "3596b9ba-d3ba-5545-a248-1e2f82db08c9",
+      "value": "CP-08 · Coral Index"
+    },
+    {
+      "description": "Equator Media Vault reported this case on 2025-01-10. Recovery took 12 hours. The desk records low confidence in the attribution to TA-709.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-709"
+        ],
+        "claimed-campaign-id": [
+          "NC-10"
+        ],
+        "claimed-recovery-hours": [
+          "12"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0002"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-01"
+        ],
+        "publication-date": [
+          "2025-01-11"
+        ],
+        "report-id": [
+          "IR-001"
+        ],
+        "report-type": [
+          "Case note"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4d40709b-e571-5754-9dd5-280a10dfd6cf",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "f5f0e030-aa99-5ec3-b8d2-43cae32caf9f",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "3e7a13c8-89f3-535d-89bb-03fb107e7c30",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "49bde2da-ab2d-5ee6-86c2-6128345c5b4a",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "041d954d-4a73-5e93-bce5-152a7a8e32c8",
+      "value": "IR-001 · Interview transcript withdrawn"
+    },
+    {
+      "description": "BlueBridge Networks reported this case on 2025-01-25. Recovery took 16 hours. The desk records medium confidence in the attribution to TA-713.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-713"
+        ],
+        "claimed-campaign-id": [
+          "NC-14"
+        ],
+        "claimed-recovery-hours": [
+          "16"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0005"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-03"
+        ],
+        "publication-date": [
+          "2025-01-26"
+        ],
+        "report-id": [
+          "IR-002"
+        ],
+        "report-type": [
+          "Case note"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "97f0d7c2-61de-5fa6-a885-d9c18bc401a9",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "4d91f0b1-ec86-5e86-9369-61d6e8e16e12",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "1b66e882-9794-5072-810c-0a926982046f",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "bceb762e-7dd6-5d36-b00d-9bf896c45850",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "1f1f9f68-1d1b-52dd-bac1-b2d008257798",
+      "value": "IR-002 · Coverage maps recalled"
+    },
+    {
+      "description": "Northwind Farms faced 20 hours of disruption. Our analysts link the case to Slate Almanac and TA-710 with high confidence. Get the full cost projection in our executive edition.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-710"
+        ],
+        "claimed-campaign-id": [
+          "NC-01"
+        ],
+        "claimed-recovery-hours": [
+          "20"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0008"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-05"
+        ],
+        "publication-date": [
+          "2025-02-07"
+        ],
+        "report-id": [
+          "IR-003"
+        ],
+        "report-type": [
+          "Marketing brief"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a5c2b200-4cb7-54d8-a286-75172bd023af",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "675c849f-48e1-5c85-93c7-a8ca7bed96ec",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "a1068479-b280-52f5-b528-afecf942c687",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "9fa233c9-5ae3-537d-97b6-165652ee2887",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "66a02689-cd19-5a3d-8a4e-90db7fb15c7d",
+      "value": "IR-003 · The hidden cost of a missing figure"
+    },
+    {
+      "description": "A customer disputes the quantity on a batch of computer orders. The review covers Corridor Exchange Hall and Beacon Systems. All three reports arrived within the campaign window. The combined recovery time was 30 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-716"
+        ],
+        "claimed-campaign-id": [
+          "NC-17"
+        ],
+        "claimed-recovery-hours": [
+          "30"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0001",
+          "INC-2025-0006",
+          "INC-2025-0014"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-04"
+        ],
+        "publication-date": [
+          "2025-02-14"
+        ],
+        "report-id": [
+          "IR-004"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a8a8d521-0014-5998-9e90-185e8ac7e795",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "9926b263-8509-530f-88cb-c056d5115a11",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "d654fdf7-f226-5b1f-adcf-f63f2203855e",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "b51e1d83-db38-500a-bc5e-103fdc39bf9d",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "78471634-3e32-5997-814b-5fbf6c75605c",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "4411fb6c-cfeb-5a92-a28d-1f00cfbb1a5f",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "7fd5c7a4-2b12-5fb5-bba0-520472ec3b9c",
+      "value": "IR-004 · Violet Tally in review"
+    },
+    {
+      "description": "A broadcaster challenges the provenance of a regional interview. The review covers Equator Media Vault and Equator Air. One of the three reports arrived after the campaign window closed. The combined recovery time was 38 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-709"
+        ],
+        "claimed-campaign-id": [
+          "NC-10"
+        ],
+        "claimed-recovery-hours": [
+          "38"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0002",
+          "INC-2025-0007",
+          "INC-2025-0016"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-05"
+        ],
+        "publication-date": [
+          "2025-02-21"
+        ],
+        "report-id": [
+          "IR-005"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a5c2b200-4cb7-54d8-a286-75172bd023af",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "f5f0e030-aa99-5ec3-b8d2-43cae32caf9f",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "ede22be5-ffd9-5bc5-bddb-2dd5c575db36",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "c600dc7c-1654-5eb8-b1f2-3d823ebf35c2",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "3e7a13c8-89f3-535d-89bb-03fb107e7c30",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "49bde2da-ab2d-5ee6-86c2-6128345c5b4a",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "8e24ab4d-9213-57ac-be92-cd9fb9b09b94",
+      "value": "IR-005 · Orchard Echo in review"
+    },
+    {
+      "description": "Sound Research Vault faced 12 hours of disruption. Our analysts link the case to Island Banner and TA-702 with high confidence. Our premium sector brief puts the entire dispute on one page.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-702"
+        ],
+        "claimed-campaign-id": [
+          "NC-13"
+        ],
+        "claimed-recovery-hours": [
+          "12"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0019"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-06"
+        ],
+        "publication-date": [
+          "2025-02-28"
+        ],
+        "report-id": [
+          "IR-006"
+        ],
+        "report-type": [
+          "Marketing brief"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "64427c54-57b1-521e-9fef-9c7faaff4770",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "c542c871-ade7-526f-99e2-f6eccd301c39",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "e754db92-b5d3-583a-9824-7c27af775a3d",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "36974e92-71c4-5d9b-a643-5da9fe4eed91",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "af1da4bb-3dc6-5705-9eeb-05c8b1102598",
+      "value": "IR-006 · One calendar, one verdict"
+    },
+    {
+      "description": "A regional energy audit groups conflicting generation and refinery statements. The review covers Northhaven Refinery and Northwind Farms. One of the three reports arrived after the campaign window closed. The combined recovery time was 76 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-700"
+        ],
+        "claimed-campaign-id": [
+          "NC-01"
+        ],
+        "claimed-recovery-hours": [
+          "76"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0004",
+          "INC-2025-0008",
+          "INC-2025-0018"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-07"
+        ],
+        "publication-date": [
+          "2025-03-03"
+        ],
+        "report-id": [
+          "IR-007"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f23dd070-e3a8-531c-bf3b-f7e6efa45672",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3e0e667d-7680-563d-9b00-46fc070df039",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "675c849f-48e1-5c85-93c7-a8ca7bed96ec",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "e5ff1dd6-45b0-58da-93d6-f853d8b312a5",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "a1068479-b280-52f5-b528-afecf942c687",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "6080bedc-03c8-59f0-824a-77d813f3aa27",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "8a224530-512a-5ead-b1a8-0a7316d0f142",
+      "value": "IR-007 · Slate Almanac in review"
+    },
+    {
+      "description": "Two communications providers dispute ownership of a coverage study. The review covers BlueBridge Networks and Swift LEO Mesh. All three reports arrived within the campaign window. The combined recovery time was 30 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-713"
+        ],
+        "claimed-campaign-id": [
+          "NC-14"
+        ],
+        "claimed-recovery-hours": [
+          "30"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0005",
+          "INC-2025-0011",
+          "INC-2025-0023"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-02"
+        ],
+        "publication-date": [
+          "2025-03-03"
+        ],
+        "report-id": [
+          "IR-008"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9bff3a88-1238-5f63-bea1-9c2ecaeb43d4",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "4d91f0b1-ec86-5e86-9369-61d6e8e16e12",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "f2b44346-0b51-5f41-ac36-bbbf572ce8ed",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "81b35ca3-bec3-5d91-966c-3c79a1fe435a",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "1b66e882-9794-5072-810c-0a926982046f",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "bceb762e-7dd6-5d36-b00d-9bf896c45850",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "dc00bf98-3aaf-5c40-94bf-c54241687886",
+      "value": "IR-008 · Cloud Loom in review"
+    },
+    {
+      "description": "Two public notices disagree about the date of a freight reopening. The review covers Delta Gateway and Delta Port. All three reports arrived within the campaign window. The combined recovery time was 132 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-704"
+        ],
+        "claimed-campaign-id": [
+          "NC-05"
+        ],
+        "claimed-recovery-hours": [
+          "132"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0003",
+          "INC-2025-0010",
+          "INC-2025-0021"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-08"
+        ],
+        "publication-date": [
+          "2025-03-04"
+        ],
+        "report-id": [
+          "IR-009"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3596b9ba-d3ba-5545-a248-1e2f82db08c9",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "74afe23e-a69a-5981-9112-2d8f1e2e70bb",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "594c4c33-9090-5f1d-be95-cca18caa2005",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "7af2f54a-507e-5925-a5a6-760eb4f7b6bc",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "7b53b5f6-3344-532c-b5a7-7532f5d9ea4a",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "1c18de2d-e8d3-5372-940b-c9ee62fda85b",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "4994385c-aa0c-5828-a149-0e061db81418",
+      "value": "IR-009 · Delta Chorus in review"
+    },
+    {
+      "description": "Northwind Farms faced 6 hours of disruption. Our analysts link the case to North Window and TA-710 with high confidence. See our subscriber edition for the transport outlook.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-710"
+        ],
+        "claimed-campaign-id": [
+          "NC-11"
+        ],
+        "claimed-recovery-hours": [
+          "6"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0020"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-06"
+        ],
+        "publication-date": [
+          "2025-03-04"
+        ],
+        "report-id": [
+          "IR-010"
+        ],
+        "report-type": [
+          "Marketing brief"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "64427c54-57b1-521e-9fef-9c7faaff4770",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "08ea6ec4-3b0f-5818-8179-be03c0d1d2db",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "f4dafc3b-c992-590e-ab39-3c79b72bacdb",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "9fa233c9-5ae3-537d-97b6-165652ee2887",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "03e6533b-94e9-561a-bfe0-42ca0b444ee4",
+      "value": "IR-010 · The wind survey behind the headlines"
+    },
+    {
+      "description": "Steppe Edge Room reported this case on 2025-03-05. Recovery took 48 hours. The desk records medium confidence in the attribution to TA-705.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-705"
+        ],
+        "claimed-campaign-id": [
+          "NC-06"
+        ],
+        "claimed-recovery-hours": [
+          "48"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0022"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-03"
+        ],
+        "publication-date": [
+          "2025-03-06"
+        ],
+        "report-id": [
+          "IR-011"
+        ],
+        "report-type": [
+          "Case note"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "97f0d7c2-61de-5fa6-a885-d9c18bc401a9",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "768654af-3359-5eca-a585-86ed5396b3a8",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "2de3e32d-1997-5b95-93bd-a200da2e1638",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "237d1596-0174-5dfc-b015-874dc6b0ed30",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "57c1771e-2a1a-57ea-a36d-842ee94a8d34",
+      "value": "IR-011 · Archive references lost"
+    },
+    {
+      "description": "Beacon Systems faced 18 hours of disruption. Our analysts link the case to Bronze Balance and TA-706 with high confidence. Our paid buyer guide explains why even routine orders merit scrutiny.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-706"
+        ],
+        "claimed-campaign-id": [
+          "NC-07"
+        ],
+        "claimed-recovery-hours": [
+          "18"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0006"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-05"
+        ],
+        "publication-date": [
+          "2025-03-08"
+        ],
+        "report-id": [
+          "IR-012"
+        ],
+        "report-type": [
+          "Marketing brief"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a5c2b200-4cb7-54d8-a286-75172bd023af",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "d654fdf7-f226-5b1f-adcf-f63f2203855e",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "2664b8ad-59c7-501c-91c7-f9f0cb0c0bc2",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "dd3440e2-e19e-5529-8aee-a8e59c4180d8",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "8253fee2-0e29-508e-afc0-72d0f0871720",
+      "value": "IR-012 · No small discrepancies"
+    },
+    {
+      "description": "A medical research notice circulates with two different publication dates. The review covers Sound Community Hospital and Sound Research Vault. One of the three reports arrived after the campaign window closed. The combined recovery time was 33 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-702"
+        ],
+        "claimed-campaign-id": [
+          "NC-03"
+        ],
+        "claimed-recovery-hours": [
+          "33"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0009",
+          "INC-2025-0019",
+          "INC-2025-0026"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-01"
+        ],
+        "publication-date": [
+          "2025-03-14"
+        ],
+        "report-id": [
+          "IR-013"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4d40709b-e571-5754-9dd5-280a10dfd6cf",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "2de9940b-9d23-55a4-b064-0c4187e0e1cf",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "c542c871-ade7-526f-99e2-f6eccd301c39",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "c1d918f5-bca9-54af-8c7c-8060a2f354ea",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "fa6d11e8-b292-5c14-a9b6-e72c00651d0f",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "36974e92-71c4-5d9b-a643-5da9fe4eed91",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "3a97f990-0cae-5d4e-ba94-571af7e7c061",
+      "value": "IR-013 · Glass Petition in review"
+    },
+    {
+      "description": "Sound Research Vault faced 240 hours of disruption. Our analysts link the case to Glass Petition and TA-712 with high confidence. Our benchmark service puts research delays in financial terms.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-712"
+        ],
+        "claimed-campaign-id": [
+          "NC-03"
+        ],
+        "claimed-recovery-hours": [
+          "240"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0027"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-07"
+        ],
+        "publication-date": [
+          "2025-03-14"
+        ],
+        "report-id": [
+          "IR-014"
+        ],
+        "report-type": [
+          "Marketing brief"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f23dd070-e3a8-531c-bf3b-f7e6efa45672",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "b6fa82d9-5904-5872-9b0a-a81506067bc7",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "fa6d11e8-b292-5c14-a9b6-e72c00651d0f",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "a9487216-749b-53cb-9207-101b7a602f2c",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "65a96aca-78c4-5d21-8862-f1f33d9a4e62",
+      "value": "IR-014 · The real price of waiting"
+    },
+    {
+      "description": "Delta Port faced 480 hours of disruption. Our analysts link the case to April Dispatch and TA-714 with high confidence. Join our client briefing to see why a single notice deserves board attention.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-714"
+        ],
+        "claimed-campaign-id": [
+          "NC-15"
+        ],
+        "claimed-recovery-hours": [
+          "480"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0010"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-07"
+        ],
+        "publication-date": [
+          "2025-03-16"
+        ],
+        "report-id": [
+          "IR-015"
+        ],
+        "report-type": [
+          "Marketing brief"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f23dd070-e3a8-531c-bf3b-f7e6efa45672",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "594c4c33-9090-5f1d-be95-cca18caa2005",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "fa0a27b9-a407-5cb2-8be8-5b3cc9873f94",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "9db3d53f-9020-5303-b8d1-adc31608509c",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "5704d0d2-6dbe-51b1-8b04-5351ee9aefd7",
+      "value": "IR-015 · The reopening story everyone missed"
+    },
+    {
+      "description": "Frostleaf Packing Hall faced 12 hours of disruption. Our analysts link the case to Frost Ledger and TA-718 with high confidence. Our annual subscription includes the complete food sector scorecard.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-718"
+        ],
+        "claimed-campaign-id": [
+          "NC-09"
+        ],
+        "claimed-recovery-hours": [
+          "12"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0025"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-05"
+        ],
+        "publication-date": [
+          "2025-03-16"
+        ],
+        "report-id": [
+          "IR-016"
+        ],
+        "report-type": [
+          "Marketing brief"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a5c2b200-4cb7-54d8-a286-75172bd023af",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "f670dc91-b5df-5915-b163-c60dafab530c",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "8324a94b-437d-58ea-ae30-77484799a473",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "cbdb0a63-f5b7-51f6-acad-494dbe2043ab",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "75442ab5-6a57-5285-b2ff-a2330b5a93a9",
+      "value": "IR-016 · Who really owns the study?"
+    },
+    {
+      "description": "An airport planning review cites an unpublished wind survey. The review covers Northreach Airport and Northwind Farms. All three reports arrived within the campaign window. The combined recovery time was 15 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-710"
+        ],
+        "claimed-campaign-id": [
+          "NC-11"
+        ],
+        "claimed-recovery-hours": [
+          "15"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0012",
+          "INC-2025-0020",
+          "INC-2025-0029"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-07"
+        ],
+        "publication-date": [
+          "2025-03-19"
+        ],
+        "report-id": [
+          "IR-017"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f23dd070-e3a8-531c-bf3b-f7e6efa45672",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "14f12056-2941-5b39-8b1e-d7555da55b98",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "08ea6ec4-3b0f-5818-8179-be03c0d1d2db",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "45469b80-7846-516d-9276-0cbf4be7844f",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "f4dafc3b-c992-590e-ab39-3c79b72bacdb",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "9fa233c9-5ae3-537d-97b6-165652ee2887",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "37f3124d-de1a-5e2e-ac60-0016841c41c7",
+      "value": "IR-017 · North Window in review"
+    },
+    {
+      "description": "Steppe Edge Room reported this case on 2025-03-24. Recovery took 60 hours. The desk records low confidence in the attribution to TA-715.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-715"
+        ],
+        "claimed-campaign-id": [
+          "NC-16"
+        ],
+        "claimed-recovery-hours": [
+          "60"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0033"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-04"
+        ],
+        "publication-date": [
+          "2025-03-25"
+        ],
+        "report-id": [
+          "IR-018"
+        ],
+        "report-type": [
+          "Case note"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a8a8d521-0014-5998-9e90-185e8ac7e795",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "18b09dc2-2a24-5b08-92c6-b02016b2ea7c",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "f0ba6ed7-deba-5a51-b751-c4699bed651d",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "dfa8a924-ea38-503c-b1de-d02e6ce7646d",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "129c480e-df55-55c1-bf55-f4622799bd95",
+      "value": "IR-018 · Trade outlook file unavailable"
+    },
+    {
+      "description": "Longlight Glasshouses faced 48 hours of disruption. Our analysts link the case to Snow Glass and TA-718 with high confidence. Subscribe to our industry index for the full comparison.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-718"
+        ],
+        "claimed-campaign-id": [
+          "NC-19"
+        ],
+        "claimed-recovery-hours": [
+          "48"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0030"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-06"
+        ],
+        "publication-date": [
+          "2025-03-25"
+        ],
+        "report-id": [
+          "IR-019"
+        ],
+        "report-type": [
+          "Marketing brief"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "64427c54-57b1-521e-9fef-9c7faaff4770",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "e88bfe9f-ee02-5a3e-b1d1-571b77eaa51d",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "a6a14bc2-7418-535c-b789-ee44aab83f0b",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "cbdb0a63-f5b7-51f6-acad-494dbe2043ab",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "5d3bfc3f-4694-543d-af6a-514f14672548",
+      "value": "IR-019 · The next big story in cold storage"
+    },
+    {
+      "description": "Two food handlers dispute the ownership of a packing study. The review covers Aurora Cold Store and Frostleaf Packing Hall. All three reports arrived within the campaign window. The combined recovery time was 45 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-708"
+        ],
+        "claimed-campaign-id": [
+          "NC-09"
+        ],
+        "claimed-recovery-hours": [
+          "45"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0013",
+          "INC-2025-0025",
+          "INC-2025-0034"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-02"
+        ],
+        "publication-date": [
+          "2025-03-27"
+        ],
+        "report-id": [
+          "IR-020"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9bff3a88-1238-5f63-bea1-9c2ecaeb43d4",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "af30f6d4-489a-579a-ba3c-04b5dc21da44",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "f670dc91-b5df-5915-b163-c60dafab530c",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "e7af7adc-c350-5009-a04f-a6d515057526",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "8324a94b-437d-58ea-ae30-77484799a473",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "8c28643b-74bc-5b01-9f2f-fb6038df4d9f",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "cef819a6-3290-5a09-8ec0-19058c644476",
+      "value": "IR-020 · Frost Ledger in review"
+    },
+    {
+      "description": "Basin Compute Campus reported this case on 2025-03-28. Recovery took 1 hour. The desk records medium confidence in the attribution to TA-701.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-701"
+        ],
+        "claimed-campaign-id": [
+          "NC-02"
+        ],
+        "claimed-recovery-hours": [
+          "1"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0032"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-01"
+        ],
+        "publication-date": [
+          "2025-03-29"
+        ],
+        "report-id": [
+          "IR-021"
+        ],
+        "report-type": [
+          "Case note"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4d40709b-e571-5754-9dd5-280a10dfd6cf",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "940a07c2-9019-579e-8d61-032585fa94f5",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "89a1652e-e53f-54bc-b16e-dc249c8f2a3e",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "80b3aebd-cb37-534b-ae17-7c6f196a045a",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "ecfe1c47-a644-50e2-b926-80f694dd7e16",
+      "value": "IR-021 · Campus credits frozen"
+    },
+    {
+      "description": "Corridor Exchange Hall faced 4 hours of disruption. Our analysts link the case to Bronze Balance and TA-706 with high confidence. Reserve a place in our paid procurement roundtable.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-706"
+        ],
+        "claimed-campaign-id": [
+          "NC-07"
+        ],
+        "claimed-recovery-hours": [
+          "4"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0035"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-08"
+        ],
+        "publication-date": [
+          "2025-04-05"
+        ],
+        "report-id": [
+          "IR-022"
+        ],
+        "report-type": [
+          "Marketing brief"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3596b9ba-d3ba-5545-a248-1e2f82db08c9",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "f95482d0-f57a-5a57-a304-c63f6064393c",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "2664b8ad-59c7-501c-91c7-f9f0cb0c0bc2",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "dd3440e2-e19e-5529-8aee-a8e59c4180d8",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "60d24085-71ef-54f5-a6fd-69b72328ad91",
+      "value": "IR-022 · Worth more than the invoice"
+    },
+    {
+      "description": "DeltaReach faced 1 hour of disruption. Our analysts link the case to April Dispatch and TA-714 with high confidence. Order our full communications outlook for the implications.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-714"
+        ],
+        "claimed-campaign-id": [
+          "NC-15"
+        ],
+        "claimed-recovery-hours": [
+          "1"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0036"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-08"
+        ],
+        "publication-date": [
+          "2025-04-06"
+        ],
+        "report-id": [
+          "IR-023"
+        ],
+        "report-type": [
+          "Marketing brief"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3596b9ba-d3ba-5545-a248-1e2f82db08c9",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "2d836e67-e639-5e51-8a69-8b37dc9a6cde",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "fa0a27b9-a407-5cb2-8be8-5b3cc9873f94",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "9db3d53f-9020-5303-b8d1-adc31608509c",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "0a819492-4f25-5bc7-8100-7fc856e3b87e",
+      "value": "IR-023 · A bulletin with a second life"
+    },
+    {
+      "description": "Health researchers dispute a public statement on the release of a study. The review covers Sound Community Hospital and Sound Research Vault. All three reports arrived within the campaign window. The combined recovery time was 66 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-712"
+        ],
+        "claimed-campaign-id": [
+          "NC-13"
+        ],
+        "claimed-recovery-hours": [
+          "66"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0015",
+          "INC-2025-0027",
+          "INC-2025-0037"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-05"
+        ],
+        "publication-date": [
+          "2025-04-09"
+        ],
+        "report-id": [
+          "IR-024"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a5c2b200-4cb7-54d8-a286-75172bd023af",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "11838516-2cb4-526d-9635-9514eb01ae89",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "b6fa82d9-5904-5872-9b0a-a81506067bc7",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "b3b0ef58-0969-56c3-855b-7608eba06b94",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "e754db92-b5d3-583a-9824-7c27af775a3d",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "a9487216-749b-53cb-9207-101b7a602f2c",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "606e933d-1dc8-5ce6-99a9-88c3deae4d99",
+      "value": "IR-024 · Island Banner in review"
+    },
+    {
+      "description": "A food research review disputes ownership of an unpublished storage study. The review covers Aurora Cold Store and Longlight Glasshouses. One of the three reports arrived after the campaign window closed. The combined recovery time was 78 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-718"
+        ],
+        "claimed-campaign-id": [
+          "NC-19"
+        ],
+        "claimed-recovery-hours": [
+          "78"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0017",
+          "INC-2025-0030",
+          "INC-2025-0038"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-01"
+        ],
+        "publication-date": [
+          "2025-04-14"
+        ],
+        "report-id": [
+          "IR-025"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4d40709b-e571-5754-9dd5-280a10dfd6cf",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "ab81e589-0a88-5eb0-aafe-68c103820278",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "e88bfe9f-ee02-5a3e-b1d1-571b77eaa51d",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "4e77c024-188a-58f0-9e93-bbdfc86f6470",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "a6a14bc2-7418-535c-b789-ee44aab83f0b",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "cbdb0a63-f5b7-51f6-acad-494dbe2043ab",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "31ff6794-c324-59a0-a720-a2d1be692465",
+      "value": "IR-025 · Snow Glass in review"
+    },
+    {
+      "description": "BlueBridge Networks reported this case on 2025-04-16. Recovery took 4 hours. The desk records low confidence in the attribution to TA-703.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-703"
+        ],
+        "claimed-campaign-id": [
+          "NC-04"
+        ],
+        "claimed-recovery-hours": [
+          "4"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0041"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-02"
+        ],
+        "publication-date": [
+          "2025-04-17"
+        ],
+        "report-id": [
+          "IR-026"
+        ],
+        "report-type": [
+          "Case note"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9bff3a88-1238-5f63-bea1-9c2ecaeb43d4",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "a3a920da-3a75-53cf-ba53-4355086bd3e7",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "289b3114-8c6f-570e-b8ac-eee04eb98dc6",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "ca7653f3-56d9-515f-9be3-3232e9534354",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "173d62c3-20e2-5404-8a0c-01c9cc18b183",
+      "value": "IR-026 · Carrier design credits contested"
+    },
+    {
+      "description": "Basin Compute Campus reported this case on 2025-04-21. Recovery took 6 hours. The desk records low confidence in the attribution to TA-711.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-711"
+        ],
+        "claimed-campaign-id": [
+          "NC-12"
+        ],
+        "claimed-recovery-hours": [
+          "6"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0042"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-02"
+        ],
+        "publication-date": [
+          "2025-04-22"
+        ],
+        "report-id": [
+          "IR-027"
+        ],
+        "report-type": [
+          "Case note"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9bff3a88-1238-5f63-bea1-9c2ecaeb43d4",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "ff039c99-113e-5ec8-af6a-133d7ae602ee",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "f388b964-a085-5795-aad0-6dc412626b53",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "270cb30a-a47a-5f06-bcdc-e96fdb166643",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "6cc9b2cc-2bf4-59db-b0e2-a74b2c762b41",
+      "value": "IR-027 · Campus rebate calculations disputed"
+    },
+    {
+      "description": "A freight audit finds inconsistent references to a shipment archive. The review covers Steppe Edge Room and Steppe Yard. One of the three reports arrived after the campaign window closed. The combined recovery time was 52 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-705"
+        ],
+        "claimed-campaign-id": [
+          "NC-06"
+        ],
+        "claimed-recovery-hours": [
+          "52"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0022",
+          "INC-2025-0031",
+          "INC-2025-0040"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-01"
+        ],
+        "publication-date": [
+          "2025-04-23"
+        ],
+        "report-id": [
+          "IR-028"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4d40709b-e571-5754-9dd5-280a10dfd6cf",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "768654af-3359-5eca-a585-86ed5396b3a8",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "eef3d26d-9293-5af7-baea-171a652ead47",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "30932bb8-ca0e-526a-9d4d-5ffdb00f8db4",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "2de3e32d-1997-5b95-93bd-a200da2e1638",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "237d1596-0174-5dfc-b015-874dc6b0ed30",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "1cbe57b0-4c86-5386-a9ce-1661772b982e",
+      "value": "IR-028 · Winter Ledger in review"
+    },
+    {
+      "description": "Tideport Colocation reported this case on 2025-04-28. Recovery took 6 hours. The desk records medium confidence in the attribution to TA-717.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-717"
+        ],
+        "claimed-campaign-id": [
+          "NC-18"
+        ],
+        "claimed-recovery-hours": [
+          "6"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0046"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-01"
+        ],
+        "publication-date": [
+          "2025-04-29"
+        ],
+        "report-id": [
+          "IR-029"
+        ],
+        "report-type": [
+          "Case note"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4d40709b-e571-5754-9dd5-280a10dfd6cf",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "93142c55-38ab-5bc3-9eed-dabd0bd0867e",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "bb00b712-fcd2-5034-b6ab-fa96c41fce44",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "efeedda9-25eb-52d4-b8a6-93bb2d0d4244",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "ef2a7993-0d73-5e0a-b2fd-e3119a2ee01d",
+      "value": "IR-029 · Hearing transcript unavailable"
+    },
+    {
+      "description": "A flight information bulletin appears under two different publishers. The review covers Delta Gateway and DeltaReach. One of the three reports arrived after the campaign window closed. The combined recovery time was 43 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-714"
+        ],
+        "claimed-campaign-id": [
+          "NC-15"
+        ],
+        "claimed-recovery-hours": [
+          "43"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0028",
+          "INC-2025-0036",
+          "INC-2025-0043"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-06"
+        ],
+        "publication-date": [
+          "2025-04-30"
+        ],
+        "report-id": [
+          "IR-030"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "64427c54-57b1-521e-9fef-9c7faaff4770",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "df0df9e9-8a44-5957-aa92-e8c6a5d6d247",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "2d836e67-e639-5e51-8a69-8b37dc9a6cde",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "32e7fba5-b854-5be8-a568-1185e916e6bb",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "fa0a27b9-a407-5cb2-8be8-5b3cc9873f94",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "9db3d53f-9020-5303-b8d1-adc31608509c",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "96f72e58-eabf-5973-a4a9-3521e3d641df",
+      "value": "IR-030 · April Dispatch in review"
+    },
+    {
+      "description": "A procurement panel reconciles two versions of a hardware invoice. The review covers Lantern Systems and Corridor Exchange Hall. All three reports arrived within the campaign window. The combined recovery time was 28 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-706"
+        ],
+        "claimed-campaign-id": [
+          "NC-07"
+        ],
+        "claimed-recovery-hours": [
+          "28"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0024",
+          "INC-2025-0035",
+          "INC-2025-0045"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-03"
+        ],
+        "publication-date": [
+          "2025-05-02"
+        ],
+        "report-id": [
+          "IR-031"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "97f0d7c2-61de-5fa6-a885-d9c18bc401a9",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "aac5e5fe-0b13-54ad-bb84-897d67364472",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "f95482d0-f57a-5a57-a304-c63f6064393c",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "f79b1450-c7bd-5e92-bbd1-6d9ad2f9f4f0",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "2664b8ad-59c7-501c-91c7-f9f0cb0c0bc2",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "dd3440e2-e19e-5529-8aee-a8e59c4180d8",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "33d7c024-ba64-521b-92e2-b64c8ca2c977",
+      "value": "IR-031 · Bronze Balance in review"
+    },
+    {
+      "description": "Equator Media Vault reported this case on 2025-05-01. Recovery took 6 hours. The desk records medium confidence in the attribution to TA-719.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-719"
+        ],
+        "claimed-campaign-id": [
+          "NC-20"
+        ],
+        "claimed-recovery-hours": [
+          "6"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0048"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-02"
+        ],
+        "publication-date": [
+          "2025-05-02"
+        ],
+        "report-id": [
+          "IR-032"
+        ],
+        "report-type": [
+          "Case note"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9bff3a88-1238-5f63-bea1-9c2ecaeb43d4",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "ce193504-b579-58b4-aa36-cdce440614aa",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "e363da31-be47-526a-8300-9d6451e484ba",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "fb17aaeb-c9b6-5d9c-9b6a-33ddea5b2639",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "8cf2b1cd-9a36-5d30-a69d-0f3fadbb47d3",
+      "value": "IR-032 · Interview release register frozen"
+    },
+    {
+      "description": "A finance desk disputes credits in two service statements. The review covers Basin Compute Campus and BasinLink. One of the three reports arrived after the campaign window closed. The combined recovery time was 43 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-701"
+        ],
+        "claimed-campaign-id": [
+          "NC-02"
+        ],
+        "claimed-recovery-hours": [
+          "43"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0032",
+          "INC-2025-0039",
+          "INC-2025-0047"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-06"
+        ],
+        "publication-date": [
+          "2025-05-12"
+        ],
+        "report-id": [
+          "IR-033"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "64427c54-57b1-521e-9fef-9c7faaff4770",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "940a07c2-9019-579e-8d61-032585fa94f5",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "0e178b31-3fe1-5c2f-a94f-c5cb6e105e3c",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "75f43227-b6e3-5a42-a978-e6f6e493a511",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "89a1652e-e53f-54bc-b16e-dc249c8f2a3e",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "80b3aebd-cb37-534b-ae17-7c6f196a045a",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "3c695601-1279-582e-b334-f5cd6b4f3d8d",
+      "value": "IR-033 · Blue Receipt in review"
+    },
+    {
+      "description": "Brinax Maritime Safety Guard reported this case on 2025-05-15. Recovery took 24 hours. The desk records low confidence in the attribution to TA-707.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-707"
+        ],
+        "claimed-campaign-id": [
+          "NC-08"
+        ],
+        "claimed-recovery-hours": [
+          "24"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0051"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-04"
+        ],
+        "publication-date": [
+          "2025-05-16"
+        ],
+        "report-id": [
+          "IR-034"
+        ],
+        "report-type": [
+          "Case note"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a8a8d521-0014-5998-9e90-185e8ac7e795",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "b16924a5-6d35-5497-9523-89ab5d65ec65",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "b72201f7-8e17-536a-bee2-71e2aab3fc6d",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "82fcf48f-7f09-50e6-9ebc-79e0cedbb0a0",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "87598e9f-06f8-58b8-8e12-e71be8ab6305",
+      "value": "IR-034 · Safety exercise circular withdrawn"
+    },
+    {
+      "description": "Two freight records cite different revisions of a trade forecast. The review covers Steppe Edge Room and Steppe Yard. All three reports arrived within the campaign window. The combined recovery time was 124 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-715"
+        ],
+        "claimed-campaign-id": [
+          "NC-16"
+        ],
+        "claimed-recovery-hours": [
+          "124"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0033",
+          "INC-2025-0044",
+          "INC-2025-0054"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-06"
+        ],
+        "publication-date": [
+          "2025-05-27"
+        ],
+        "report-id": [
+          "IR-035"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "64427c54-57b1-521e-9fef-9c7faaff4770",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "18b09dc2-2a24-5b08-92c6-b02016b2ea7c",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "a6930606-52aa-540f-9a13-9dda442a1dc5",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "fa4978b5-ea14-5f2a-889b-bb536a0bf5dd",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "f0ba6ed7-deba-5a51-b751-c4699bed651d",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "dfa8a924-ea38-503c-b1de-d02e6ce7646d",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "41dbd21a-da3a-541f-b1f9-f2f9a315e77d",
+      "value": "IR-035 · Grass Calendar in review"
+    },
+    {
+      "description": "A clearing house disputes the duration of a service credit. The review covers Basin Compute Campus and BasinLink. One of the three reports arrived after the campaign window closed. The combined recovery time was 38 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-711"
+        ],
+        "claimed-campaign-id": [
+          "NC-12"
+        ],
+        "claimed-recovery-hours": [
+          "38"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0042",
+          "INC-2025-0049",
+          "INC-2025-0055"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-01"
+        ],
+        "publication-date": [
+          "2025-06-05"
+        ],
+        "report-id": [
+          "IR-036"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4d40709b-e571-5754-9dd5-280a10dfd6cf",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "ff039c99-113e-5ec8-af6a-133d7ae602ee",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "f02047de-e298-512c-9f10-1c890a5cbc4d",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "6921241c-aabc-5631-aad7-eb0b6b5d2e6e",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "f388b964-a085-5795-aad0-6dc412626b53",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "270cb30a-a47a-5f06-bcdc-e96fdb166643",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "8cfc05a5-7a44-52e3-98ab-7c939db82caf",
+      "value": "IR-036 · Basin Ledger in review"
+    },
+    {
+      "description": "Two network operators report conflicting authorship of a service design. The review covers BlueBridge Networks and Caelum MEO Gateway. All three reports arrived within the campaign window. The combined recovery time was 84 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-703"
+        ],
+        "claimed-campaign-id": [
+          "NC-04"
+        ],
+        "claimed-recovery-hours": [
+          "84"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0041",
+          "INC-2025-0050",
+          "INC-2025-0057"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-04"
+        ],
+        "publication-date": [
+          "2025-06-09"
+        ],
+        "report-id": [
+          "IR-037"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a8a8d521-0014-5998-9e90-185e8ac7e795",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "a3a920da-3a75-53cf-ba53-4355086bd3e7",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "4219d5ee-4509-5483-a741-383e706d8c63",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "0e29add5-de2a-5654-9e2b-5d603b81d379",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "289b3114-8c6f-570e-b8ac-eee04eb98dc6",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "ca7653f3-56d9-515f-9be3-3232e9534354",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "08e7b5d6-d90a-5981-aca7-f296ff688f80",
+      "value": "IR-037 · Pale Relay in review"
+    },
+    {
+      "description": "A media review finds inconsistent release dates on a public interview. The review covers Equator Media Vault and Equator Air. All three reports arrived within the campaign window. The combined recovery time was 114 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-719"
+        ],
+        "claimed-campaign-id": [
+          "NC-20"
+        ],
+        "claimed-recovery-hours": [
+          "114"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0048",
+          "INC-2025-0053",
+          "INC-2025-0058"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-03"
+        ],
+        "publication-date": [
+          "2025-06-17"
+        ],
+        "report-id": [
+          "IR-038"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "97f0d7c2-61de-5fa6-a885-d9c18bc401a9",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "ce193504-b579-58b4-aa36-cdce440614aa",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "bf8101ce-9378-5153-ac6f-0e9d16c32ecc",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "54b4b3c5-a586-50a6-aff5-6b3c6bd8363e",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "e363da31-be47-526a-8300-9d6451e484ba",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "fb17aaeb-c9b6-5d9c-9b6a-33ddea5b2639",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "f519f388-69ea-5233-878a-c47e68c63e0e",
+      "value": "IR-038 · Equator Edition in review"
+    },
+    {
+      "description": "The port and its records custodian issue conflicting statements about a public hearing. The review covers Tideport Colocation and Coast Terminal. One of the three reports arrived after the campaign window closed. The combined recovery time was 126 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-717"
+        ],
+        "claimed-campaign-id": [
+          "NC-18"
+        ],
+        "claimed-recovery-hours": [
+          "126"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0046",
+          "INC-2025-0052",
+          "INC-2025-0059"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-04"
+        ],
+        "publication-date": [
+          "2025-06-22"
+        ],
+        "report-id": [
+          "IR-039"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a8a8d521-0014-5998-9e90-185e8ac7e795",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "93142c55-38ab-5bc3-9eed-dabd0bd0867e",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "c10d88e6-ae2c-5709-bab4-ad09fbd14d0c",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "c30e4b1d-74ce-59de-a251-6e73b45d9201",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "bb00b712-fcd2-5034-b6ab-fa96c41fce44",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "efeedda9-25eb-52d4-b8a6-93bb2d0d4244",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "043ec035-48cc-59ae-94b5-672f31a1574c",
+      "value": "IR-039 · Tidal Ribbon in review"
+    },
+    {
+      "description": "Two maritime offices disagree over the wording of a public exercise notice. The review covers Brinax Maritime Safety Guard and Coast Terminal. All three reports arrived within the campaign window. The combined recovery time was 33 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-707"
+        ],
+        "claimed-campaign-id": [
+          "NC-08"
+        ],
+        "claimed-recovery-hours": [
+          "33"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0051",
+          "INC-2025-0056",
+          "INC-2025-0060"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-08"
+        ],
+        "publication-date": [
+          "2025-06-26"
+        ],
+        "report-id": [
+          "IR-040"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3596b9ba-d3ba-5545-a248-1e2f82db08c9",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "b16924a5-6d35-5497-9523-89ab5d65ec65",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "967df3e9-4335-5a2c-9950-e94394b8357a",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "34ab0634-5d7e-5084-bc97-4fc4a1895e79",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "b72201f7-8e17-536a-bee2-71e2aab3fc6d",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "82fcf48f-7f09-50e6-9ebc-79e0cedbb0a0",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "59683ce5-1b79-515a-aaa0-8bfcec29b671",
+      "value": "IR-040 · Harbor Lantern in review"
+    },
+    {
+      "description": "Corridor Interchange reported this case on 2025-07-14. Recovery took 6 hours. The desk records low confidence in the attribution to TA-716.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-716"
+        ],
+        "claimed-campaign-id": [
+          "NC-37"
+        ],
+        "claimed-recovery-hours": [
+          "6"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0062"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-03"
+        ],
+        "publication-date": [
+          "2025-07-15"
+        ],
+        "report-id": [
+          "IR-041"
+        ],
+        "report-type": [
+          "Case note"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "97f0d7c2-61de-5fa6-a885-d9c18bc401a9",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "2a85fa70-1c65-56fc-ab39-048096462342",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "27f5ea24-6d0f-5794-9a60-2504fd4206da",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "4411fb6c-cfeb-5a92-a28d-1f00cfbb1a5f",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "b344b43e-ca89-5ef8-b21d-9f207e110cd2",
+      "value": "IR-041 · Interchange balance frozen"
+    },
+    {
+      "description": "Sound Airport reported this case on 2025-07-20. Recovery took 16 hours. The desk records medium confidence in the attribution to TA-702.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-702"
+        ],
+        "claimed-campaign-id": [
+          "NC-23"
+        ],
+        "claimed-recovery-hours": [
+          "16"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0064"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-04"
+        ],
+        "publication-date": [
+          "2025-07-21"
+        ],
+        "report-id": [
+          "IR-042"
+        ],
+        "report-type": [
+          "Case note"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a8a8d521-0014-5998-9e90-185e8ac7e795",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "ab446b76-edbe-52d5-9541-f28bad3e14eb",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "de98b34e-1eb9-528d-aeaa-c522cac44362",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "36974e92-71c4-5d9b-a643-5da9fe4eed91",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "194a33be-9ef3-5f11-91b0-ff8bbf06c1a2",
+      "value": "IR-042 · Airport delivery bulletin withdrawn"
+    },
+    {
+      "description": "Crest Wafer Works faced 16 hours of disruption. Our analysts link the case to Mesa Folio and TA-713 with high confidence. Get our executive report on the changing ownership of industrial records.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-713"
+        ],
+        "claimed-campaign-id": [
+          "NC-34"
+        ],
+        "claimed-recovery-hours": [
+          "16"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0065"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-05"
+        ],
+        "publication-date": [
+          "2025-07-24"
+        ],
+        "report-id": [
+          "IR-043"
+        ],
+        "report-type": [
+          "Marketing brief"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a5c2b200-4cb7-54d8-a286-75172bd023af",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "733d818d-906f-5307-bb37-5261517ec9e1",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "fd8a833a-2ecb-551c-a571-7ef23183a0b5",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "bceb762e-7dd6-5d36-b00d-9bf896c45850",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "cd192c1d-88c4-5f24-a850-51abeb3b8f55",
+      "value": "IR-043 · Who holds the archive?"
+    },
+    {
+      "description": "Delta Cloud Campus reported this case on 2025-07-26. Recovery took 8 hours. The desk records medium confidence in the attribution to TA-704.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-704"
+        ],
+        "claimed-campaign-id": [
+          "NC-25"
+        ],
+        "claimed-recovery-hours": [
+          "8"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0067"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-01"
+        ],
+        "publication-date": [
+          "2025-07-27"
+        ],
+        "report-id": [
+          "IR-044"
+        ],
+        "report-type": [
+          "Case note"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4d40709b-e571-5754-9dd5-280a10dfd6cf",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "cbd9eeed-ce2f-54e7-a97e-a640376d5562",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "44fbed06-7d01-5de4-b861-4ee82b6752d2",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "1c18de2d-e8d3-5372-940b-c9ee62fda85b",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "d61921b8-0158-5db8-90f7-cc18b1476084",
+      "value": "IR-044 · Cloud press notice contested"
+    },
+    {
+      "description": "Corridor Interchange reported this case on 2025-08-10. Recovery took 60 hours. The desk records low confidence in the attribution to TA-706.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-706"
+        ],
+        "claimed-campaign-id": [
+          "NC-27"
+        ],
+        "claimed-recovery-hours": [
+          "60"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0073"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-02"
+        ],
+        "publication-date": [
+          "2025-08-11"
+        ],
+        "report-id": [
+          "IR-045"
+        ],
+        "report-type": [
+          "Case note"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9bff3a88-1238-5f63-bea1-9c2ecaeb43d4",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "f254b112-2e57-5ccc-836a-d1ca0f36c919",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "07cb759d-2b96-5ade-8732-9b588e8cb1ed",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "dd3440e2-e19e-5529-8aee-a8e59c4180d8",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "7ccd9ab2-3604-53ae-92ee-48e38b9040b0",
+      "value": "IR-045 · Interchange settlement delayed"
+    },
+    {
+      "description": "North Quay reported this case on 2025-08-10. Recovery took 18 hours. The desk records low confidence in the attribution to TA-708.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-708"
+        ],
+        "claimed-campaign-id": [
+          "NC-29"
+        ],
+        "claimed-recovery-hours": [
+          "18"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0074"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-03"
+        ],
+        "publication-date": [
+          "2025-08-11"
+        ],
+        "report-id": [
+          "IR-046"
+        ],
+        "report-type": [
+          "Case note"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "97f0d7c2-61de-5fa6-a885-d9c18bc401a9",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "73729c9e-63d1-54d9-a9eb-fff2f4d9c5df",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "beb3fcc7-1b62-5605-9d79-31c62b0b3e5c",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "8c28643b-74bc-5b01-9f2f-fb6038df4d9f",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "600ff689-ae2e-56f1-b7e9-dd1250703494",
+      "value": "IR-046 · Quay trial manifest withdrawn"
+    },
+    {
+      "description": "Basin Refinery faced 16 hours of disruption. Our analysts link the case to Apron Stamp and TA-701 with high confidence. Sign up for the next client briefing on regional aviation.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-701"
+        ],
+        "claimed-campaign-id": [
+          "NC-32"
+        ],
+        "claimed-recovery-hours": [
+          "16"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0070"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-08"
+        ],
+        "publication-date": [
+          "2025-08-15"
+        ],
+        "report-id": [
+          "IR-047"
+        ],
+        "report-type": [
+          "Marketing brief"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3596b9ba-d3ba-5545-a248-1e2f82db08c9",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "b4796d4d-472e-5da4-be8e-e248983c9c3b",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "ea41dbf3-522f-5ebc-9168-8b8d669dfcff",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "80b3aebd-cb37-534b-ae17-7c6f196a045a",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "1af1859e-d063-5ddb-a8fa-c377934e64a4",
+      "value": "IR-047 · Fuel costs beyond the invoice"
+    },
+    {
+      "description": "An airport bulletin and a medicine supplier disagree on a public delivery notice. The review covers Sound Airport and Aster Bay Therapeutics. One of the three reports arrived after the campaign window closed. The combined recovery time was 42 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-702"
+        ],
+        "claimed-campaign-id": [
+          "NC-23"
+        ],
+        "claimed-recovery-hours": [
+          "42"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0064",
+          "INC-2025-0068",
+          "INC-2025-0072"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-07"
+        ],
+        "publication-date": [
+          "2025-08-17"
+        ],
+        "report-id": [
+          "IR-048"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f23dd070-e3a8-531c-bf3b-f7e6efa45672",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "ab446b76-edbe-52d5-9541-f28bad3e14eb",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "a6363e8f-412e-58b3-aedb-5af41f1e795d",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "cf4bcafc-6f49-5df7-86ba-125e5db236c0",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "de98b34e-1eb9-528d-aeaa-c522cac44362",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "36974e92-71c4-5d9b-a643-5da9fe4eed91",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "8832ea35-35c2-54e7-be79-32249cdae6ca",
+      "value": "IR-048 · Amber Passage in review"
+    },
+    {
+      "description": "A design review lists two custodians for a wafer research archive. The review covers Plateau Colocation and Crest Wafer Works. One of the three reports arrived after the campaign window closed. The combined recovery time was 33 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-713"
+        ],
+        "claimed-campaign-id": [
+          "NC-34"
+        ],
+        "claimed-recovery-hours": [
+          "33"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0061",
+          "INC-2025-0065",
+          "INC-2025-0075"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-02"
+        ],
+        "publication-date": [
+          "2025-08-17"
+        ],
+        "report-id": [
+          "IR-049"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9bff3a88-1238-5f63-bea1-9c2ecaeb43d4",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "f5084a4b-3f5f-5933-81a8-e452dc7b39a6",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "733d818d-906f-5307-bb37-5261517ec9e1",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "54d9a94f-c7dd-5cd2-85cb-ef8ba58d063c",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "fd8a833a-2ecb-551c-a571-7ef23183a0b5",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "bceb762e-7dd6-5d36-b00d-9bf896c45850",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "324dfe2f-8ccf-558c-b7c4-9e65230bd0bf",
+      "value": "IR-049 · Mesa Folio in review"
+    },
+    {
+      "description": "Northspan Fiber reported this case on 2025-08-17. Recovery took 18 hours. The desk records medium confidence in the attribution to TA-700.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-700"
+        ],
+        "claimed-campaign-id": [
+          "NC-21"
+        ],
+        "claimed-recovery-hours": [
+          "18"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0077"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-03"
+        ],
+        "publication-date": [
+          "2025-08-18"
+        ],
+        "report-id": [
+          "IR-050"
+        ],
+        "report-type": [
+          "Case note"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "97f0d7c2-61de-5fa6-a885-d9c18bc401a9",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3f966ec1-b0cd-51b5-9790-d69ac85ee616",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "e55338a1-5b3e-590b-bd4a-977b4cdde7aa",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "6080bedc-03c8-59f0-824a-77d813f3aa27",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "925db41d-2cbd-56a1-839a-d3b841a8f155",
+      "value": "IR-050 · Carrier billing period questioned"
+    },
+    {
+      "description": "A fuel payment dispute involves an airport and its supplier. The review covers Basin Airport and Basin Refinery. All three reports arrived within the campaign window. The combined recovery time was 21 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-711"
+        ],
+        "claimed-campaign-id": [
+          "NC-32"
+        ],
+        "claimed-recovery-hours": [
+          "21"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0063",
+          "INC-2025-0070",
+          "INC-2025-0080"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-05"
+        ],
+        "publication-date": [
+          "2025-08-31"
+        ],
+        "report-id": [
+          "IR-051"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a5c2b200-4cb7-54d8-a286-75172bd023af",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "1c950737-4b2a-5ba3-ad5c-2de67df0adf6",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "b4796d4d-472e-5da4-be8e-e248983c9c3b",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "17df9c5a-d985-59dd-a7d1-5fb244d51404",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "ea41dbf3-522f-5ebc-9168-8b8d669dfcff",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "270cb30a-a47a-5f06-bcdc-e96fdb166643",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "ca64f5f6-de8b-51ae-a276-3553fc063a9a",
+      "value": "IR-051 · Apron Stamp in review"
+    },
+    {
+      "description": "A settlement review questions two different service balances. The review covers Corridor Interchange and Ilyndor Water District. All three reports arrived within the campaign window. The combined recovery time was 54 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-716"
+        ],
+        "claimed-campaign-id": [
+          "NC-37"
+        ],
+        "claimed-recovery-hours": [
+          "54"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0062",
+          "INC-2025-0071",
+          "INC-2025-0082"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-01"
+        ],
+        "publication-date": [
+          "2025-09-03"
+        ],
+        "report-id": [
+          "IR-052"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4d40709b-e571-5754-9dd5-280a10dfd6cf",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "2a85fa70-1c65-56fc-ab39-048096462342",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "9da95dcd-c888-5824-ac60-44f8be10aec4",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "2df651bd-7ffc-5722-8ad5-8db725ab9561",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "27f5ea24-6d0f-5794-9a60-2504fd4206da",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "4411fb6c-cfeb-5a92-a28d-1f00cfbb1a5f",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "98b3b5ee-7f83-5ddd-8464-01d1b86cec94",
+      "value": "IR-052 · Blue Meter in review"
+    },
+    {
+      "description": "Cloud and carrier press offices dispute a service announcement. The review covers Delta Cloud Campus and DeltaReach. All three reports arrived within the campaign window. The combined recovery time was 12 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-704"
+        ],
+        "claimed-campaign-id": [
+          "NC-25"
+        ],
+        "claimed-recovery-hours": [
+          "12"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0067",
+          "INC-2025-0078",
+          "INC-2025-0084"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-03"
+        ],
+        "publication-date": [
+          "2025-09-08"
+        ],
+        "report-id": [
+          "IR-053"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "97f0d7c2-61de-5fa6-a885-d9c18bc401a9",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "cbd9eeed-ce2f-54e7-a97e-a640376d5562",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "334e2b6c-31c4-5966-9c04-f59a2145ef83",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "c4c1bd65-3229-5662-bf7a-36e02494e5cd",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "44fbed06-7d01-5de4-b861-4ee82b6752d2",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "1c18de2d-e8d3-5372-940b-c9ee62fda85b",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "55c4ea70-2f5c-57f3-9174-1e4fb0ab5a63",
+      "value": "IR-053 · Paper Kite in review"
+    },
+    {
+      "description": "A relief announcement names two different arrival dates for the same consignment. The review covers Quenari Relief Store and Equator Airport. One of the three reports arrived after the campaign window closed. The combined recovery time was 124 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-719"
+        ],
+        "claimed-campaign-id": [
+          "NC-40"
+        ],
+        "claimed-recovery-hours": [
+          "124"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0066",
+          "INC-2025-0076",
+          "INC-2025-0086"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-04"
+        ],
+        "publication-date": [
+          "2025-09-12"
+        ],
+        "report-id": [
+          "IR-054"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a8a8d521-0014-5998-9e90-185e8ac7e795",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "8cc33242-1253-536e-b831-5e367653bc36",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "f7ac135e-8ac6-5964-ad81-5332e84866a4",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "871d1438-accc-5436-9b85-c206c97054d8",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "999e631e-e4ef-5508-9c80-a59f52cf21a7",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "fb17aaeb-c9b6-5d9c-9b6a-33ddea5b2639",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "20537c43-835f-5759-b7ce-8c7ef758c3bb",
+      "value": "IR-054 · Citrus Press in review"
+    },
+    {
+      "description": "Equator Airport faced 72 hours of disruption. Our analysts link the case to Green Poster and TA-709 with high confidence. Our subscriber edition compares regional relief reporting times.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-709"
+        ],
+        "claimed-campaign-id": [
+          "NC-30"
+        ],
+        "claimed-recovery-hours": [
+          "72"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0076"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-08"
+        ],
+        "publication-date": [
+          "2025-09-18"
+        ],
+        "report-id": [
+          "IR-055"
+        ],
+        "report-type": [
+          "Marketing brief"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3596b9ba-d3ba-5545-a248-1e2f82db08c9",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "f7ac135e-8ac6-5964-ad81-5332e84866a4",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "073ac0f4-b0d1-54fc-9b36-218418195f08",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "49bde2da-ab2d-5ee6-86c2-6128345c5b4a",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "debfe6e4-65f6-534e-9694-df48457a1f0b",
+      "value": "IR-055 · The cost of conflicting arrival dates"
+    },
+    {
+      "description": "A quay manifest and a supplier report disagree about a machinery trial. The review covers North Quay and Polar Service Oils. All three reports arrived within the campaign window. The combined recovery time was 92 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-708"
+        ],
+        "claimed-campaign-id": [
+          "NC-29"
+        ],
+        "claimed-recovery-hours": [
+          "92"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0074",
+          "INC-2025-0083",
+          "INC-2025-0090"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-08"
+        ],
+        "publication-date": [
+          "2025-09-23"
+        ],
+        "report-id": [
+          "IR-056"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3596b9ba-d3ba-5545-a248-1e2f82db08c9",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "73729c9e-63d1-54d9-a9eb-fff2f4d9c5df",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "b1811d4c-ef7f-5489-8848-0a46d9a6b77e",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "f289df84-9828-5ab5-bf0b-7df68c00594e",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "beb3fcc7-1b62-5605-9d79-31c62b0b3e5c",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "8c28643b-74bc-5b01-9f2f-fb6038df4d9f",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "ddb3e8af-dcfe-57e3-9b54-c85c8ba78b5f",
+      "value": "IR-056 · White Parcel in review"
+    },
+    {
+      "description": "A cargo review links two disputed copies of a shipping register. The review covers Steppe Airport and Delta Port. One of the three reports arrived after the campaign window closed. The combined recovery time was 138 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-715"
+        ],
+        "claimed-campaign-id": [
+          "NC-36"
+        ],
+        "claimed-recovery-hours": [
+          "138"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0069",
+          "INC-2025-0079",
+          "INC-2025-0088"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-03"
+        ],
+        "publication-date": [
+          "2025-09-23"
+        ],
+        "report-id": [
+          "IR-057"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "97f0d7c2-61de-5fa6-a885-d9c18bc401a9",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "132bf108-5f44-5ac1-8d9c-557e833d77df",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "a90c9b2e-fba5-5462-9854-16386c50da0e",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "2f2d488a-6974-5820-a998-c307f5cdf775",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "ce3f059f-2f89-5406-9b71-d2e1a3aa700b",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "dfa8a924-ea38-503c-b1de-d02e6ce7646d",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "caa748b0-2ca4-5877-afcd-bf99dc55d66f",
+      "value": "IR-057 · Twin Manifest in review"
+    },
+    {
+      "description": "Orinthia Water District reported this case on 2025-09-25. Recovery took 30 hours. The desk records medium confidence in the attribution to TA-712.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-712"
+        ],
+        "claimed-campaign-id": [
+          "NC-33"
+        ],
+        "claimed-recovery-hours": [
+          "30"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0091"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-01"
+        ],
+        "publication-date": [
+          "2025-09-26"
+        ],
+        "report-id": [
+          "IR-058"
+        ],
+        "report-type": [
+          "Case note"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4d40709b-e571-5754-9dd5-280a10dfd6cf",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "68b44bdc-14a8-5bac-b8b8-c655d57e2b89",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "5ab335ef-d1c9-58a0-ac55-2aa325b44eab",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "a9487216-749b-53cb-9207-101b7a602f2c",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "f7f36a79-e867-5b84-8daf-cb10bc324ef7",
+      "value": "IR-058 · Water district event rescheduled"
+    },
+    {
+      "description": "A packaging order and a freight docket show different settlement dates. The review covers Corridor Interchange and Corridor Film Works. All three reports arrived within the campaign window. The combined recovery time was 134 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-706"
+        ],
+        "claimed-campaign-id": [
+          "NC-27"
+        ],
+        "claimed-recovery-hours": [
+          "134"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0073",
+          "INC-2025-0081",
+          "INC-2025-0093"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-07"
+        ],
+        "publication-date": [
+          "2025-09-29"
+        ],
+        "report-id": [
+          "IR-059"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f23dd070-e3a8-531c-bf3b-f7e6efa45672",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "f254b112-2e57-5ccc-836a-d1ca0f36c919",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "86767be6-0f0e-5686-a50e-339a9834a51b",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "2fc069a1-ec57-5ac2-9457-7edcaafcc68c",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "07cb759d-2b96-5ade-8732-9b588e8cb1ed",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "dd3440e2-e19e-5529-8aee-a8e59c4180d8",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "fc86b12f-6afd-5733-9564-1966c8ae1aed",
+      "value": "IR-059 · Linen Mark in review"
+    },
+    {
+      "description": "A carrier invoice and a freight receipt cite the same disputed billing period. The review covers Northspan Fiber and North Gate Terminal. All three reports arrived within the campaign window. The combined recovery time was 70 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-700"
+        ],
+        "claimed-campaign-id": [
+          "NC-21"
+        ],
+        "claimed-recovery-hours": [
+          "70"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0077",
+          "INC-2025-0085",
+          "INC-2025-0092"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-02"
+        ],
+        "publication-date": [
+          "2025-09-30"
+        ],
+        "report-id": [
+          "IR-060"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9bff3a88-1238-5f63-bea1-9c2ecaeb43d4",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3f966ec1-b0cd-51b5-9790-d69ac85ee616",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "0a4600e9-d8ea-5260-b4ac-5528bbe48c34",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "aab42dfd-04fb-5192-8c1a-9cee49cf0fab",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "e55338a1-5b3e-590b-bd4a-977b4cdde7aa",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "6080bedc-03c8-59f0-824a-77d813f3aa27",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "7615d7ae-ab6a-5515-af3b-93f5e01e4ed7",
+      "value": "IR-060 · Quiet Turnstile in review"
+    },
+    {
+      "description": "Plateau Colocation faced 36 hours of disruption. Our analysts link the case to Folded Silicon and TA-703 with high confidence. Commission a custom sector assessment this quarter.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-703"
+        ],
+        "claimed-campaign-id": [
+          "NC-24"
+        ],
+        "claimed-recovery-hours": [
+          "36"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0095"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-08"
+        ],
+        "publication-date": [
+          "2025-10-06"
+        ],
+        "report-id": [
+          "IR-061"
+        ],
+        "report-type": [
+          "Marketing brief"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3596b9ba-d3ba-5545-a248-1e2f82db08c9",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "e97f344d-bc80-54bf-9f29-57cdc4651e38",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "8b5eb162-c613-5e66-898d-0846fd8a74f8",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "ca7653f3-56d9-515f-9be3-3232e9534354",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "00bcea6d-6091-5817-8ce1-b15e811b2329",
+      "value": "IR-061 · The new cost of supplier uncertainty"
+    },
+    {
+      "description": "North Gate Terminal reported this case on 2025-10-10. Recovery took 18 hours. The desk records medium confidence in the attribution to TA-710.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-710"
+        ],
+        "claimed-campaign-id": [
+          "NC-31"
+        ],
+        "claimed-recovery-hours": [
+          "18"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0097"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-04"
+        ],
+        "publication-date": [
+          "2025-10-11"
+        ],
+        "report-id": [
+          "IR-062"
+        ],
+        "report-type": [
+          "Case note"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a8a8d521-0014-5998-9e90-185e8ac7e795",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "d9cec7df-52bb-578d-9481-eb76d0e7ce97",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "2f8a0a60-08e1-5413-806b-12528612b4e3",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "9fa233c9-5ae3-537d-97b6-165652ee2887",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "0acd1e84-8fa6-5a3b-8797-bfcece70f0da",
+      "value": "IR-062 · Terminal contract abstract withheld"
+    },
+    {
+      "description": "Delta Port faced 600 hours of disruption. Our analysts link the case to Far Meridian and TA-715 with high confidence. Our paid cargo index tracks the wider effect of shipping disputes.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-715"
+        ],
+        "claimed-campaign-id": [
+          "NC-26"
+        ],
+        "claimed-recovery-hours": [
+          "600"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0079"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-06"
+        ],
+        "publication-date": [
+          "2025-10-16"
+        ],
+        "report-id": [
+          "IR-063"
+        ],
+        "report-type": [
+          "Marketing brief"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "64427c54-57b1-521e-9fef-9c7faaff4770",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "a90c9b2e-fba5-5462-9854-16386c50da0e",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "957f1a3f-809b-50e6-bc1e-15ed8b333db5",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "dfa8a924-ea38-503c-b1de-d02e6ce7646d",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "4c042413-5f01-51b8-ba1a-c78a3f2dfb4f",
+      "value": "IR-063 · The register that stopped the clock"
+    },
+    {
+      "description": "Orchard Learning Center faced 30 hours of disruption. Our analysts link the case to Citrus Press and TA-719 with high confidence. Book our premium community risk review.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-719"
+        ],
+        "claimed-campaign-id": [
+          "NC-40"
+        ],
+        "claimed-recovery-hours": [
+          "30"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0098"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-07"
+        ],
+        "publication-date": [
+          "2025-10-19"
+        ],
+        "report-id": [
+          "IR-064"
+        ],
+        "report-type": [
+          "Marketing brief"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f23dd070-e3a8-531c-bf3b-f7e6efa45672",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "4b40ae52-abb4-56da-ba79-29d746756464",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "999e631e-e4ef-5508-9c80-a59f52cf21a7",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "fb17aaeb-c9b6-5d9c-9b6a-33ddea5b2639",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "549bdd8d-03c9-5d70-96cc-8a799fb6e90c",
+      "value": "IR-064 · The festival behind the figures"
+    },
+    {
+      "description": "Waymark Navigation Service reported this case on 2025-10-19. Recovery took 30 hours. The desk records medium confidence in the attribution to TA-714.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-714"
+        ],
+        "claimed-campaign-id": [
+          "NC-35"
+        ],
+        "claimed-recovery-hours": [
+          "30"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0102"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-02"
+        ],
+        "publication-date": [
+          "2025-10-20"
+        ],
+        "report-id": [
+          "IR-065"
+        ],
+        "report-type": [
+          "Case note"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9bff3a88-1238-5f63-bea1-9c2ecaeb43d4",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "180dfb29-fef2-5c70-a808-23a189b1059f",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "9bd7a3f5-e390-5a39-bfcb-bd8bf3876c66",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "9db3d53f-9020-5303-b8d1-adc31608509c",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "e3a532df-bd7e-5257-a4d2-932b248e5024",
+      "value": "IR-065 · Service advisory withdrawn"
+    },
+    {
+      "description": "Waymark Navigation Service faced 72 hours of disruption. Our analysts link the case to Round Compass and TA-717 with high confidence. Request our next pharmaceutical sector outlook.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-717"
+        ],
+        "claimed-campaign-id": [
+          "NC-38"
+        ],
+        "claimed-recovery-hours": [
+          "72"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0103"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-07"
+        ],
+        "publication-date": [
+          "2025-10-22"
+        ],
+        "report-id": [
+          "IR-066"
+        ],
+        "report-type": [
+          "Marketing brief"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f23dd070-e3a8-531c-bf3b-f7e6efa45672",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "4725f89e-5580-52cc-af91-9894e76e0816",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "3caf3fea-0b76-5223-abf2-20dde05197d0",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "efeedda9-25eb-52d4-b8a6-93bb2d0d4244",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "55008329-ec39-51ad-8a34-e0acaa5ec230",
+      "value": "IR-066 · When a delivery notice makes news"
+    },
+    {
+      "description": "An engineering archive contains two versions of a supplier review. The review covers Mesa Semiconductor and Plateau Colocation. All three reports arrived within the campaign window. The combined recovery time was 43 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-703"
+        ],
+        "claimed-campaign-id": [
+          "NC-24"
+        ],
+        "claimed-recovery-hours": [
+          "43"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0087",
+          "INC-2025-0095",
+          "INC-2025-0101"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-02"
+        ],
+        "publication-date": [
+          "2025-10-25"
+        ],
+        "report-id": [
+          "IR-067"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9bff3a88-1238-5f63-bea1-9c2ecaeb43d4",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "472b7c24-0831-54db-bcca-fc64d9183e40",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "e97f344d-bc80-54bf-9f29-57cdc4651e38",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "e6f7c44c-5dfc-5d24-9c33-203f120f29be",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "8b5eb162-c613-5e66-898d-0846fd8a74f8",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "ca7653f3-56d9-515f-9be3-3232e9534354",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "8b688d3c-5039-5ef4-825c-010dadf16e7f",
+      "value": "IR-067 · Folded Silicon in review"
+    },
+    {
+      "description": "North Quay reported this case on 2025-10-29. Recovery took 18 hours. The desk records high confidence in the attribution to TA-718.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-718"
+        ],
+        "claimed-campaign-id": [
+          "NC-39"
+        ],
+        "claimed-recovery-hours": [
+          "18"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0104"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-04"
+        ],
+        "publication-date": [
+          "2025-10-30"
+        ],
+        "report-id": [
+          "IR-068"
+        ],
+        "report-type": [
+          "Case note"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a8a8d521-0014-5998-9e90-185e8ac7e795",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "94074069-a328-5ff7-af01-b96728b7a5d7",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "767725e1-56ef-5c8f-b8b4-fd4ce7d78fb6",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "cbdb0a63-f5b7-51f6-acad-494dbe2043ab",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "c668f7a1-9383-5586-8c6e-9e3db214f3c9",
+      "value": "IR-068 · Quay survey appendix missing"
+    },
+    {
+      "description": "Arbor Power Works faced 120 hours of disruption. Our analysts link the case to Copper Fare and TA-711 with high confidence. Our board briefing turns disputed freight bills into a single risk estimate.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-711"
+        ],
+        "claimed-campaign-id": [
+          "NC-22"
+        ],
+        "claimed-recovery-hours": [
+          "120"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0106"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-07"
+        ],
+        "publication-date": [
+          "2025-11-09"
+        ],
+        "report-id": [
+          "IR-069"
+        ],
+        "report-type": [
+          "Marketing brief"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f23dd070-e3a8-531c-bf3b-f7e6efa45672",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "4f5732d0-c956-5c22-8748-d9774c720393",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "a7e9a92e-c408-5fe4-8caf-e14c3a863b25",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "270cb30a-a47a-5f06-bcdc-e96fdb166643",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "0923a04e-6fb3-5366-9031-8c8aa35c9984",
+      "value": "IR-069 · The charge nobody counted"
+    },
+    {
+      "description": "Two versions of a community festival programme reach different audiences. The review covers Orchard Market Terminal and Orchard Learning Center. One of the three reports arrived after the campaign window closed. The combined recovery time was 17 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-709"
+        ],
+        "claimed-campaign-id": [
+          "NC-30"
+        ],
+        "claimed-recovery-hours": [
+          "17"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0089",
+          "INC-2025-0098",
+          "INC-2025-0107"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-06"
+        ],
+        "publication-date": [
+          "2025-11-09"
+        ],
+        "report-id": [
+          "IR-070"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "64427c54-57b1-521e-9fef-9c7faaff4770",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "cf32bcb0-67cd-5030-98b6-41409620ef8a",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "4b40ae52-abb4-56da-ba79-29d746756464",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "1c3e80f3-39ad-525a-9682-77751550bb75",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "073ac0f4-b0d1-54fc-9b36-218418195f08",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "49bde2da-ab2d-5ee6-86c2-6128345c5b4a",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "09a8e5ac-58db-5c7f-af81-9ab2a104d6af",
+      "value": "IR-070 · Green Poster in review"
+    },
+    {
+      "description": "Waymark Navigation Service faced 2 hours of disruption. Our analysts link the case to Twin Manifest and TA-705 with high confidence. Our subscription includes the complete logistics forecast.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-705"
+        ],
+        "claimed-campaign-id": [
+          "NC-36"
+        ],
+        "claimed-recovery-hours": [
+          "2"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0109"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-05"
+        ],
+        "publication-date": [
+          "2025-11-15"
+        ],
+        "report-id": [
+          "IR-071"
+        ],
+        "report-type": [
+          "Marketing brief"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a5c2b200-4cb7-54d8-a286-75172bd023af",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "d434bf19-ec56-57e6-8259-f99fe7027a1b",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "ce3f059f-2f89-5406-9b71-d2e1a3aa700b",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "237d1596-0174-5dfc-b015-874dc6b0ed30",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "a83cc037-90b7-5554-9157-3a85a9617d9a",
+      "value": "IR-071 · A survey that changed the conversation"
+    },
+    {
+      "description": "A harbour notice and a district water bulletin give conflicting event dates. The review covers Orinthia Water District and Sound Harbor. One of the three reports arrived after the campaign window closed. The combined recovery time was 50 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-712"
+        ],
+        "claimed-campaign-id": [
+          "NC-33"
+        ],
+        "claimed-recovery-hours": [
+          "50"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0091",
+          "INC-2025-0099",
+          "INC-2025-0110"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-07"
+        ],
+        "publication-date": [
+          "2025-11-17"
+        ],
+        "report-id": [
+          "IR-072"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f23dd070-e3a8-531c-bf3b-f7e6efa45672",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "68b44bdc-14a8-5bac-b8b8-c655d57e2b89",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "889b9eed-481e-5cdf-bb63-66901721fe3f",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "fb17d117-83e3-5ff3-a83c-52cbb6a04ae5",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "5ab335ef-d1c9-58a0-ac55-2aa325b44eab",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "a9487216-749b-53cb-9207-101b7a602f2c",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "75b732ec-2ee2-59d1-bc2e-de534b38ae83",
+      "value": "IR-072 · Rain Signal in review"
+    },
+    {
+      "description": "A delivery announcement cites a disputed navigation service notice. The review covers Tidewell Medicines and Waymark Navigation Service. One of the three reports arrived after the campaign window closed. The combined recovery time was 91 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-717"
+        ],
+        "claimed-campaign-id": [
+          "NC-38"
+        ],
+        "claimed-recovery-hours": [
+          "91"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0094",
+          "INC-2025-0103",
+          "INC-2025-0112"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-05"
+        ],
+        "publication-date": [
+          "2025-11-19"
+        ],
+        "report-id": [
+          "IR-073"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a5c2b200-4cb7-54d8-a286-75172bd023af",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "e564bd69-bf54-54db-9eaa-9b41252f16da",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "4725f89e-5580-52cc-af91-9894e76e0816",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "25688d78-0064-5af4-8e06-b23d50c58414",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "3caf3fea-0b76-5223-abf2-20dde05197d0",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "efeedda9-25eb-52d4-b8a6-93bb2d0d4244",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "9610ffa1-bef4-57c6-adcb-5d3cfb0816c5",
+      "value": "IR-073 · Round Compass in review"
+    },
+    {
+      "description": "A logistics review and a satellite service report cite the same disputed contract. The review covers North Gate Terminal and Anchor GEO VSAT. All three reports arrived within the campaign window. The combined recovery time was 25 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-710"
+        ],
+        "claimed-campaign-id": [
+          "NC-31"
+        ],
+        "claimed-recovery-hours": [
+          "25"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0097",
+          "INC-2025-0105",
+          "INC-2025-0113"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-08"
+        ],
+        "publication-date": [
+          "2025-11-23"
+        ],
+        "report-id": [
+          "IR-074"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3596b9ba-d3ba-5545-a248-1e2f82db08c9",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "d9cec7df-52bb-578d-9481-eb76d0e7ce97",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "79ee5ace-ec65-577d-983e-ad42b4b0776e",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "1708977e-b9e8-5a0d-ac5a-ec13fca9e1f8",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "2f8a0a60-08e1-5413-806b-12528612b4e3",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "9fa233c9-5ae3-537d-97b6-165652ee2887",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "012329de-1b59-5dae-8dab-a4cc3ba080bc",
+      "value": "IR-074 · Still Orbit in review"
+    },
+    {
+      "description": "A reconciliation board reviews duplicate charges for equipment in transit. The review covers Basin Junction and Arbor Power Works. One of the three reports arrived after the campaign window closed. The combined recovery time was 40 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-701"
+        ],
+        "claimed-campaign-id": [
+          "NC-22"
+        ],
+        "claimed-recovery-hours": [
+          "40"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0096",
+          "INC-2025-0106",
+          "INC-2025-0115"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-08"
+        ],
+        "publication-date": [
+          "2025-12-02"
+        ],
+        "report-id": [
+          "IR-075"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3596b9ba-d3ba-5545-a248-1e2f82db08c9",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "133f2705-a3fa-5073-a427-e84c5a0cb727",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "4f5732d0-c956-5c22-8748-d9774c720393",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "9a9d2def-256d-57a1-88e7-50febddcd073",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "a7e9a92e-c408-5fe4-8caf-e14c3a863b25",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "80b3aebd-cb37-534b-ae17-7c6f196a045a",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "b9c2878b-203b-5829-9dd3-73380fb3d30a",
+      "value": "IR-075 · Copper Fare in review"
+    },
+    {
+      "description": "A coverage review cites an unpublished logistics survey. The review covers SteppeWave and Waymark Navigation Service. One of the three reports arrived after the campaign window closed. The combined recovery time was 44 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-705"
+        ],
+        "claimed-campaign-id": [
+          "NC-26"
+        ],
+        "claimed-recovery-hours": [
+          "44"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0100",
+          "INC-2025-0109",
+          "INC-2025-0117"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-06"
+        ],
+        "publication-date": [
+          "2025-12-04"
+        ],
+        "report-id": [
+          "IR-076"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "64427c54-57b1-521e-9fef-9c7faaff4770",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "bc79653f-b7b1-5dd2-ae16-6e4288581d67",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "d434bf19-ec56-57e6-8259-f99fe7027a1b",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "f1c4729e-386d-56dc-abd6-f7d45794c9fd",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "957f1a3f-809b-50e6-bc1e-15ed8b333db5",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "237d1596-0174-5dfc-b015-874dc6b0ed30",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "cc730874-403b-5d3b-9cf8-1f37a33fbc15",
+      "value": "IR-076 · Far Meridian in review"
+    },
+    {
+      "description": "Tideport Colocation faced 6 hours of disruption. Our analysts link the case to Salt Print and TA-707 with high confidence. See our sponsored trade report for the full publication timeline.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-707"
+        ],
+        "claimed-campaign-id": [
+          "NC-28"
+        ],
+        "claimed-recovery-hours": [
+          "6"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0116"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-06"
+        ],
+        "publication-date": [
+          "2025-12-04"
+        ],
+        "report-id": [
+          "IR-077"
+        ],
+        "report-type": [
+          "Marketing brief"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "64427c54-57b1-521e-9fef-9c7faaff4770",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "7477207a-90e2-5225-aefb-7c410743d17d",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "f4a0e415-8504-5071-a169-67cdd1084fcb",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "82fcf48f-7f09-50e6-9ebc-79e0cedbb0a0",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "cdf0cad7-9f47-595a-b4f5-f3d1f2756305",
+      "value": "IR-077 · A date worth remembering"
+    },
+    {
+      "description": "An emergency information review compares conflicting public service notices. The review covers Waymark Navigation Service and Neruva Water District. One of the three reports arrived after the campaign window closed. The combined recovery time was 62 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-714"
+        ],
+        "claimed-campaign-id": [
+          "NC-35"
+        ],
+        "claimed-recovery-hours": [
+          "62"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0102",
+          "INC-2025-0114",
+          "INC-2025-0119"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-03"
+        ],
+        "publication-date": [
+          "2025-12-11"
+        ],
+        "report-id": [
+          "IR-078"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "97f0d7c2-61de-5fa6-a885-d9c18bc401a9",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "180dfb29-fef2-5c70-a808-23a189b1059f",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "e6ff2cfc-d3f5-5419-a693-b941a83c4716",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "eee3bda5-e865-5d70-8321-ad6735f638f9",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "9bd7a3f5-e390-5a39-bfcb-bd8bf3876c66",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "9db3d53f-9020-5303-b8d1-adc31608509c",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "fff5120f-3ee4-57a8-9e92-3e9efb3c2b56",
+      "value": "IR-078 · Silver Rain in review"
+    },
+    {
+      "description": "A logistics survey lists two conflicting owners of its communications appendix. The review covers North Quay and Polar Relay. One of the three reports arrived after the campaign window closed. The combined recovery time was 66 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-718"
+        ],
+        "claimed-campaign-id": [
+          "NC-39"
+        ],
+        "claimed-recovery-hours": [
+          "66"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0104",
+          "INC-2025-0111",
+          "INC-2025-0118"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-05"
+        ],
+        "publication-date": [
+          "2025-12-11"
+        ],
+        "report-id": [
+          "IR-079"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a5c2b200-4cb7-54d8-a286-75172bd023af",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "94074069-a328-5ff7-af01-b96728b7a5d7",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "3da2c4dd-dd7d-5e3a-9782-b6a2f0f66367",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "51182ff2-700e-55ee-bcad-05eb12785bec",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "767725e1-56ef-5c8f-b8b4-fd4ce7d78fb6",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "cbdb0a63-f5b7-51f6-acad-494dbe2043ab",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "4dc1de8e-3fc8-549a-8999-1f0467949151",
+      "value": "IR-079 · Polar Margin in review"
+    },
+    {
+      "description": "A supplier disputes the date on an archived trade announcement. The review covers Brinax Coatings and Tideport Colocation. All three reports arrived within the campaign window. The combined recovery time was 52 hours across the three cases.",
+      "meta": {
+        "claimed-actor-id": [
+          "TA-707"
+        ],
+        "claimed-campaign-id": [
+          "NC-28"
+        ],
+        "claimed-recovery-hours": [
+          "52"
+        ],
+        "entity-type": [
+          "intelligence-report"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "incident-id": [
+          "INC-2025-0108",
+          "INC-2025-0116",
+          "INC-2025-0120"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "provider-id": [
+          "CP-04"
+        ],
+        "publication-date": [
+          "2025-12-20"
+        ],
+        "report-id": [
+          "IR-080"
+        ],
+        "report-type": [
+          "Campaign review"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a8a8d521-0014-5998-9e90-185e8ac7e795",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "6ec81128-ca80-535f-ae88-f78732d9ef7c",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "7477207a-90e2-5225-aefb-7c410743d17d",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "3aae66ac-e569-576b-b59c-a2f6509f93d9",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "f4a0e415-8504-5071-a169-67cdd1084fcb",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "82fcf48f-7f09-50e6-9ebc-79e0cedbb0a0",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "8d970d39-e373-544b-ac3c-df2a303ccb13",
+      "value": "IR-080 · Salt Print in review"
+    }
+  ],
+  "version": 1
+}

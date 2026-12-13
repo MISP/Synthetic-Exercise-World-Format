@@ -20,6 +20,10 @@ MISP_BOOK_REVISION = "b675fdc9e3926490bd104a3280e2344c10269b8f"
 MISP_BOOK_SOURCE = f"https://raw.githubusercontent.com/MISP/misp-book/{MISP_BOOK_REVISION}"
 MISP_LOGO = "assets/misp-2-verti.png"
 PAGES = "https://misp.github.io/Synthetic-Exercise-World-Format/"
+RELATIONSHIP_PAGES = (
+    "relationships/explorer.html", "relationships/compare.html", "relationships/campaigns.html",
+    "relationships/incidents.html", "relationships/reports.html",
+)
 PDF_NAME = "synthetic-exercise-world.pdf"
 PANDOC_READER = "markdown+gfm_auto_identifiers+autolink_bare_uris-blank_before_header"
 
@@ -139,7 +143,7 @@ def prepare_chapters(work, readme, revision, *, resources=None):
             if not destination.exists():
                 shutil.copyfile(resource, destination)
             return posixpath.relpath(path, posixpath.dirname(source)) if website else path
-        if path in {"relationships/explorer.html", "relationships/compare.html", "relationships/campaigns.html", "relationships/incidents.html"}:
+        if path in RELATIONSHIP_PAGES:
             return PAGES + url._replace(path=path).geturl()
         fragment = f"#{url.fragment}" if url.fragment else ""
         query = f"?{url.query}" if url.query else ""
@@ -217,8 +221,8 @@ def build_site(work, readme, revision, title, subtitle, pdf):
         "images/*", "extensions/**/*.svg", "extensions/**/*.json", "clusters/*.json",
         "galaxies/*.json", "misp-exercise/examples/*", "misp-exercise/figures/*",
         "geography/atlas.html", "geography/nacre.geojson", "relationships/*.svg",
-        "relationships/explorer.html", "relationships/compare.html", "relationships/campaigns.html", "relationships/incidents.html",
-        "relationships/base.json", "relationships/attack.json",
+        *RELATIONSHIP_PAGES,
+        "relationships/base.json", "relationships/attack.json", "relationships/report-discrepancies.json",
     ]
     resources = sorted(path.relative_to(ROOT).as_posix() for pattern in patterns
                        for path in ROOT.glob(pattern) if path.is_file())

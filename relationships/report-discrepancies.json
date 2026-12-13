@@ -1,0 +1,114 @@
+{
+  "IR-003": {
+    "actor": {
+      "claim": "TA-710",
+      "register": "TA-700"
+    },
+    "hours": {
+      "claim": 20,
+      "register": 2
+    }
+  },
+  "IR-006": {
+    "campaign": {
+      "claim": "NC-13",
+      "register": "NC-03"
+    }
+  },
+  "IR-012": {
+    "actor": {
+      "claim": "TA-706",
+      "register": "TA-716"
+    },
+    "campaign": {
+      "claim": "NC-07",
+      "register": "NC-17"
+    }
+  },
+  "IR-014": {
+    "campaign": {
+      "claim": "NC-03",
+      "register": "NC-13"
+    },
+    "hours": {
+      "claim": 240,
+      "register": 24
+    }
+  },
+  "IR-015": {
+    "actor": {
+      "claim": "TA-714",
+      "register": "TA-704"
+    },
+    "campaign": {
+      "claim": "NC-15",
+      "register": "NC-05"
+    },
+    "hours": {
+      "claim": 480,
+      "register": 48
+    }
+  },
+  "IR-016": {
+    "actor": {
+      "claim": "TA-718",
+      "register": "TA-708"
+    }
+  },
+  "IR-047": {
+    "actor": {
+      "claim": "TA-701",
+      "register": "TA-711"
+    }
+  },
+  "IR-055": {
+    "actor": {
+      "claim": "TA-709",
+      "register": "TA-719"
+    },
+    "campaign": {
+      "claim": "NC-30",
+      "register": "NC-40"
+    }
+  },
+  "IR-063": {
+    "campaign": {
+      "claim": "NC-26",
+      "register": "NC-36"
+    },
+    "hours": {
+      "claim": 600,
+      "register": 60
+    }
+  },
+  "IR-064": {
+    "actor": {
+      "claim": "TA-719",
+      "register": "TA-709"
+    },
+    "campaign": {
+      "claim": "NC-40",
+      "register": "NC-30"
+    },
+    "hours": {
+      "claim": 30,
+      "register": 3
+    }
+  },
+  "IR-069": {
+    "actor": {
+      "claim": "TA-711",
+      "register": "TA-701"
+    },
+    "hours": {
+      "claim": 120,
+      "register": 12
+    }
+  },
+  "IR-071": {
+    "campaign": {
+      "claim": "NC-36",
+      "register": "NC-26"
+    }
+  }
+}

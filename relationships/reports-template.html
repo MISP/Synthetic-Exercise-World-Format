@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nacre · CTI report review</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#163248;background:#f0f5f8;font:16px/1.45 system-ui,sans-serif}
+header{background:#102334;color:#f5fbff;padding:22px max(3%,(100% - 1540px)/2)}
+h1,h2,p{margin:0}
+h1{font-size:clamp(1.7rem,3vw,2.1rem);margin:.2em 0}
+h2{font-size:1.2rem}
+header b,dt{letter-spacing:.08em;font-size:.8rem;text-transform:uppercase;font-weight:700}
+header b{color:#89e3cc}
+main{width:min(94%,1540px);margin:18px auto 36px}
+form{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px 14px}
+label{min-width:0;font-size:.9rem;font-weight:600}
+input,select,button{padding:.52rem .6rem;border:1px solid #9aafbd;border-radius:6px;color:inherit;background:white;font:inherit;font-weight:400;max-width:100%}
+input,select{display:block;width:100%;margin-top:4px;min-height:42px}
+button,select{cursor:pointer}
+button:hover{background:#e2faf3}
+button:disabled{opacity:.55;cursor:default}
+.primary{color:white;background:#096a61;border-color:#096a61}
+.primary:hover{background:#05544d}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 10px}
+#counts{margin-right:auto}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(325px,28%);gap:16px;align-items:start}
+#matrix{overflow:auto;border-radius:12px;background:#102334}
+svg{display:block;width:100%;min-width:880px}
+g[data-report]{cursor:pointer}
+g[data-report]:is(:focus,:hover,[aria-pressed=true]) rect{stroke:white;stroke-width:4}
+g[aria-disabled=true]{opacity:.09;cursor:default;pointer-events:none}
+aside{background:white;border:1px solid #d5e0e6;border-radius:12px;padding:17px;overflow-wrap:anywhere}
+aside label{display:block;margin-bottom:14px}
+aside p{margin:8px 0}
+dl{margin-bottom:0}
+dt{color:#496479;margin-top:12px}
+dd{margin:2px 0}
+.note{font-size:.92rem;color:#486277;margin-top:12px}
+a{color:#096a61}
+@media(max-width:1270px){.layout{grid-template-columns:minmax(0,1fr)}#matrix{max-height:52vh}form{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){header{padding:15px}main{width:93%}form{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}label{font-size:.82rem}button{font-size:.9rem}aside{padding:14px}}
+table{border-collapse:collapse;width:100%;margin-top:10px;font-size:.92rem}
+th,td{text-align:left;padding:6px;border-bottom:1px solid #d5e0e6}
+.conflict{color:#8e311c;background:#fff0e7;font-weight:600}
+#check[aria-pressed=true]{color:white;background:#096a61}
+#only{display:inline;min-height:auto;width:auto}
+#verdict{font-weight:600}
+details{margin-top:14px;font-size:.91rem}
+summary{cursor:pointer;color:#096a61}
+</style>
+</head>
+<body>
+<header>
+<b>Nacre &nbsp; / &nbsp; CTI exercises</b>
+<h1>Intelligence report review</h1>
+<p>Compare fictional publishers covering the same incidents. The matrix follows their claims, including incorrect attributions.</p>
+</header>
+<main>
+<form id="filters">
+<label>Provider<select id="provider"><option value="">All providers</option></select></label>
+<label>Publication<select id="form"><option value="">All formats</option></select></label>
+<label>Cited incident<select id="incident"><option value="">All incidents</option></select></label>
+<label>Named campaign<select id="campaign"><option value="">All campaigns</option></select></label>
+<label>Named actor<select id="actor"><option value="">All actors</option></select></label>
+<label>Report<input type="search" id="query" placeholder="ID or headline"></label>
+</form>
+<div class="bar">
+<strong id="counts" role="status"></strong>
+<label id="limit" hidden><input id="only" type="checkbox"> Only discrepancies</label>
+<button id="check" aria-pressed="false">Check claims</button>
+<button type="reset" form="filters">Reset</button><button class="primary" id="export">Download CSV</button>
+</div>
+<div class="layout">
+<div>
+<div id="matrix"><!-- MATRIX --></div>
+<p class="note">Select a report number or choose a matching report from the list. Use the incident filter to compare coverage by different providers. Open a cited incident to verify the publisher’s claims.</p>
+<p class="note"><b>Facilitators</b> can use <b>Check claims</b> to compare actor, campaign and recovery hours against the incident register. The CSV includes reference values only while checks are visible.</p>
+<p class="note"><a href="incidents.html">Incident register</a> · <a href="campaigns.html">Campaign timeline</a> · <a href="explorer.html?extension=cti-reports">Relationship explorer</a></p>
+</div>
+<aside>
+<label>Matching reports<select id="choice"></select></label>
+<div id="details" aria-live="polite"></div>
+</aside>
+</div>
+</main>
+<script type="application/json" id="data"><!-- DATA --></script>
+<script>
+const el = id => document.getElementById(id);
+const rows = JSON.parse(el('data').textContent);
+const markers = document.querySelectorAll('g[data-report]');
+const fields = {actor:'Actor',campaign:'Campaign',hours:'Hours'};
+const differences = r => Object.keys(fields).filter(k => r.claims[k] !== r.reference[k]);
+let visible, checking = false;
+for (const field of ['provider','actor','campaign','incident']) {
+  const values = new Map(rows.flatMap(r => field === 'incident' ? r.incidents : r[field]).map(t => [t.uuid,t.name]));
+  for (const [id,label] of [...values].sort((a,b) => a[1].localeCompare(b[1]))) el(field).add(new Option(label,id));
+}
+for (const form of [...new Set(rows.map(r => r.form))].sort()) el('form').add(new Option(form,form));
+function add(parent,tag,text) {
+  const item = document.createElement(tag);
+  item.textContent = text;
+  parent.append(item);
+  return item;
+}
+function select(code) {
+  const row = visible.find(r => r.code === code);
+  el('choice').value = code || '';
+  for (const marker of markers) marker.setAttribute('aria-pressed',String(marker.dataset.report === code));
+  const box = el('details');
+  box.replaceChildren();
+  if (!row) {
+    add(box,'p','No reports match. Change a filter or reset.');
+    return;
+  }
+  add(box,'h2',row.value).title = row.uuid;
+  add(box,'p',row.form+' · '+row.published).className = 'note';
+  const publisher = add(box,'details','');
+  add(publisher,'summary',row.provider.name).title = row.provider.uuid;
+  add(publisher,'p',row.category+' · '+row.profile);
+  add(box,'p',row.summary);
+  const claims = add(box,'dl','');
+  add(claims,'dt','Named actor and campaign');
+  for (const t of [row.actor,row.campaign]) add(claims,'dd',t.name).title = t.uuid;
+  add(claims,'dt','Cited incidents');
+  for (const c of row.incidents) {
+    const link = add(add(claims,'dd',''),'a',c.name);
+    link.title = c.uuid;
+    link.href = 'incidents.html?incident='+encodeURIComponent(c.name.split(' ')[0]);
+  }
+  if (!checking) {
+    add(claims,'dt','Claimed recovery time');
+    add(claims,'dd',row.claims.hours+' h across cited incidents');
+    return;
+  }
+  const diff = differences(row);
+  const verdict = add(box,'p',diff.length ? 'Discrepancies · '+diff.map(k => fields[k]).join(', ') : 'Matches the incident register');
+  verdict.id = 'verdict';
+  if (diff.length) verdict.className = 'conflict';
+  const table = add(box,'table','');
+  const head = table.createTHead().insertRow();
+  for (const label of ['Field','Claim','Register']) add(head,'th',label).scope = 'col';
+  const body = table.createTBody();
+  for (const [k,label] of Object.entries(fields)) {
+    const tr = body.insertRow();
+    if (diff.includes(k)) tr.className = 'conflict';
+    add(tr,'th',label).scope = 'row';
+    add(tr,'td',row.claims[k]);
+    add(tr,'td',row.reference[k]);
+  }
+  add(box,'p','Hours sum recovery times across cited incidents. Attribution follows the exercise register.').className = 'note';
+}
+function filter() {
+  const q = el('query').value.trim().toLowerCase();
+  visible = rows.filter(r =>
+    ['provider','campaign','actor'].every(k => !el(k).value || r[k].uuid === el(k).value) &&
+    (!el('form').value || r.form === el('form').value) &&
+    (!el('incident').value || r.incidents.some(t => t.uuid === el('incident').value)) &&
+    (!checking || !el('only').checked || differences(r).length) && r.value.toLowerCase().includes(q));
+  const codes = new Set(visible.map(r => r.code));
+  el('counts').textContent = visible.length+' of '+rows.length+' reports'+
+    (checking ? ' · '+visible.filter(r => differences(r).length).length+' with discrepancies' : '');
+  const previous = el('choice').value;
+  el('choice').replaceChildren();
+  for (const r of visible) el('choice').add(new Option(r.value,r.code));
+  el('choice').disabled = el('export').disabled = !visible.length;
+  for (const marker of markers) {
+    const active = codes.has(marker.dataset.report);
+    marker.setAttribute('aria-disabled',String(!active));
+    marker.setAttribute('tabindex',active ? '0' : '-1');
+  }
+  select(codes.has(previous) ? previous : visible[0]?.code);
+}
+for (const marker of markers) {
+  marker.setAttribute('role','button');
+  marker.setAttribute('aria-label',marker.querySelector('title').textContent);
+  marker.onclick = () => {
+    if (marker.getAttribute('aria-disabled') === 'true') return;
+    select(marker.dataset.report);
+    if (matchMedia('(max-width:1270px)').matches) el('choice').scrollIntoView({block:'start'});
+  };
+  marker.onkeydown = e => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); marker.onclick(); }
+  };
+}
+function setChecking(value) {
+  checking = value;
+  el('check').setAttribute('aria-pressed',String(checking));
+  el('check').textContent = checking ? 'Hide checks' : 'Check claims';
+  el('limit').hidden = !checking;
+  el('only').checked = false;
+  filter();
+}
+el('check').onclick = () => setChecking(!checking);
+el('only').onchange = filter;
+el('choice').onchange = () => select(el('choice').value);
+el('filters').oninput = filter;
+el('filters').onsubmit = e => e.preventDefault();
+el('filters').onreset = () => setTimeout(() => setChecking(false),0);
+el('export').onclick = () => {
+  const columns = ['report','report_uuid','published','format','provider','provider_uuid','incident_ids',
+    'incident_uuids','claimed_actor','actor_uuid','claimed_campaign','campaign_uuid','claimed_hours','summary','mapping'];
+  if (checking) columns.push('register_actor','register_campaign','register_hours','discrepancies');
+  const lines = [columns];
+  for (const r of visible) {
+    const line = [r.value,r.uuid,r.published,r.form,r.provider.name,r.provider.uuid,
+      r.incidents.map(t => t.name.split(' ')[0]).join(' | '),r.incidents.map(t => t.uuid).join(' | '),
+      r.claims.actor,r.actor.uuid,r.claims.campaign,r.campaign.uuid,r.claims.hours,r.summary,'synthetic'];
+    if (checking) line.push(r.reference.actor,r.reference.campaign,r.reference.hours,differences(r).join(' | '));
+    lines.push(line);
+  }
+  const csv = lines.map(row => row.map(v => '"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+  a.download = checking ? 'nacre-checked-reports.csv' : 'nacre-reports.csv';
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href),1000);
+};
+filter();
+</script>
+</body>
+</html>

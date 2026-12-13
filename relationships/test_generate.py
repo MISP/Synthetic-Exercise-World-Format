@@ -378,6 +378,60 @@ class RelationshipTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "three incidents"):
             generate.check_incidents(entries[1:], data["nodes"], data["edges"])
 
+    def test_cti_publications_and_matrix(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        nodes = data["nodes"]
+        reports = {u: n for u, n in nodes.items() if n["group"] == generate.REPORTS and "form" in n}
+        self.assertEqual(Counter(n["form"] for n in reports.values()),
+                         {"Campaign review": 40, "Case note": 20, "Marketing brief": 20})
+        publishers = {s: t for s, r, t in data["edges"] if s in reports and r == "published-by"}
+        self.assertEqual(sorted(Counter(publishers.values()).values()), [10] * 8)
+        coverage = defaultdict(list)
+        for src, role, dst in data["edges"]:
+            if src in reports and role == "documents":
+                coverage[dst].append(src)
+        self.assertEqual(len(coverage), 120)
+        for sources in coverage.values():
+            self.assertEqual(len(sources), len({publishers[u] for u in sources}))
+            self.assertEqual(sum(reports[u]["form"] == "Campaign review" for u in sources), 1)
+        mismatches = [n for n in reports.values() if n["claims"] != n["reference"]]
+        self.assertEqual(len(mismatches), 12)
+        self.assertEqual({n["form"] for n in mismatches}, {"Marketing brief"})
+        self.assertEqual(Counter(k for n in mismatches for k in n["claims"] if n["claims"][k] != n["reference"][k]),
+                         {"actor": 8, "campaign": 8, "hours": 6})
+        files = generate.render(data)
+        matrix = ElementTree.fromstring(files["reports.svg"])
+        marks = matrix.findall(".//*[@data-report]")
+        self.assertCountEqual([el.get("data-report") for el in marks], [n["code"] for n in reports.values()])
+        example = matrix.find(".//*[@data-report='IR-003']/{*}title")
+        self.assertIn("TA-710", example.text)
+        self.assertIn(files["reports.svg"], files["reports.html"])
+
+    def test_cti_validation(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        path = generate.ROOT / "extensions/cti-reports/clusters/exercise-world-cti-reports.json"
+        entries = generate.read(path)["values"]
+        expected = generate.read(generate.HERE / "report-discrepancies.json")
+        nodes, edges = data["nodes"], data["edges"]
+        with self.assertRaisesRegex(ValueError, "facilitator key"):
+            generate.check_reports(entries, nodes, edges, {})
+        for code, field, value, message in [
+            ("IR-001", "claimed-recovery-hours", "90", "outside a marketing brief"),
+            ("IR-003", "claimed-recovery-hours", "21", "facilitator key"),
+            ("IR-003", "claimed-actor-id", "TA-700", "mention mismatch"),
+            ("IR-003", "publication-date", "2024-12-01", "published before"),
+            ("IR-007", "incident-id", "INC-2025-0008", "incident ID and UUID mismatch"),
+            ("IR-007", "provider-id", "CP-99", "publisher mismatch"),
+        ]:
+            with self.subTest(code=code, field=field):
+                changed = [{**v, "meta": {**v["meta"], field: [value]}} if v["meta"].get("report-id") == [code]
+                           else v for v in entries]
+                with self.assertRaisesRegex(ValueError, message):
+                    generate.check_reports(changed, nodes, edges, expected)
+        missing = next(e for e in edges if e[1] == "publishes" and nodes[e[0]]["group"] == generate.REPORTS)
+        with self.assertRaisesRegex(ValueError, "inconsistent publication"):
+            generate.check_reports(entries, nodes, [e for e in edges if e != missing], expected)
+
     def test_all_published_outputs(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
         for filename, body in generate.render(data).items():

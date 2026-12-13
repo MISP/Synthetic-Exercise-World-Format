@@ -91,6 +91,7 @@ function nameOf(key) {
   if (key === 'exercise-world') return 'Base world';
   const slug = key.slice('exercise-world-'.length);
   if (slug === 'malware-tools') return 'Malware & tools';
+  if (slug === 'cti-reports') return 'CTI reports';
   if (slug === 'datacenters') return 'Data centers';
   return slug[0].toUpperCase()+slug.slice(1).replaceAll('-', ' ');
 }
