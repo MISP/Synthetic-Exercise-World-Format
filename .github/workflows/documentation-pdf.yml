@@ -28,6 +28,9 @@ jobs:
           version: "1.9.38"
           tinytex: false
 
+      - name: Check geographic data and standalone atlas
+        run: python3 geography/validate.py
+
       - name: Check relationship graph and explorer
         run: python3 relationships/generate.py --check
 
@@ -57,6 +60,7 @@ jobs:
           cmp relationships/overview.svg _site/relationships/overview.svg
           cmp relationships/explorer.html _site/relationships/explorer.html
           grep -Fq 'href="atlas.html"' _site/geography/index.html
+          cmp images/planet_nacre_rotation.mp4 _site/images/planet_nacre_rotation.mp4
           cmp geography/atlas.html _site/geography/atlas.html
           cmp geography/nacre.geojson _site/geography/nacre.geojson
 
