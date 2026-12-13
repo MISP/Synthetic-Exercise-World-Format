@@ -261,6 +261,10 @@ In NACRE-03, investigate an invoice lure, distinguish object references from cor
 
 ## World extensions
 
+[View the extension relationship graph](relationships/overview.svg) · [Read the relationship review and regeneration guide](relationships/README.md)
+
+Open [the standalone explorer](relationships/index.html) locally to follow each line to the cluster names, relationship types, and UUIDs. The graph counts direct references between extensions. The explorer also covers links within each extension, links to the base world, and Veyra.
+
 Select a preview to open its full-size SVG. Each extension guide includes a tabletop case and links to its MISP Galaxy definition and cluster collection. Extensions reference the base world's entities by UUID.
 
 | Map or diagram | Extension guide and coverage |

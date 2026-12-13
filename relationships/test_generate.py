@@ -1,0 +1,97 @@
+"""Run from the repository root with python3 -B -m unittest relationships.test_generate."""
+
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from uuid import UUID
+from xml.etree import ElementTree
+
+from relationships import generate
+
+
+def uid(n):
+    return str(UUID(int=n))
+
+
+class RelationshipTests(unittest.TestCase):
+    def setUp(self):
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.root = Path(folder.name)
+        self.base = self.root / "base.json"
+        self.base.write_text(json.dumps({"type": "exercise-world", "values": [
+            {"uuid": uid(1), "value": "Country"}
+        ]}))
+        self.add_group("left", 10, [(11, "terminates"), (20, "owns"), (20, "uses"), (1, "located-in")])
+        self.add_group("right", 20, [(10, "uses")])
+        self.add_group("isolated", 30, [(1, "located-in")])
+
+    def add_group(self, slug, n, links):
+        kind = "exercise-world-" + slug
+        folder = self.root / "extensions" / slug
+        shared = {"name": slug, "description": "Test", "version": 1, "type": kind}
+        values = [{"uuid": uid(n), "value": "Same <name>", "related": [
+            {"dest-uuid": uid(target), "type": role} for target, role in links
+        ]}]
+        if n == 10:
+            values.append({"uuid": uid(11), "value": "Route", "related": [
+                {"dest-uuid": uid(10), "type": "terminated-by"}
+            ]})
+        for subdir, fields in [("galaxies", {"uuid": uid(n+2)}),
+                               ("clusters", {"uuid": uid(n+3), "values": values})]:
+            path = folder / subdir / (kind + ".json")
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(json.dumps({**shared, **fields}))
+
+    def test_scopes_and_direction(self):
+        data, notes = generate.audit(self.root, self.base)
+        groups, pairs = generate.cross_links(data)
+        self.assertEqual(len(groups), 3)
+        self.assertEqual(len(data["edges"]), 7)
+        self.assertEqual(len(data["nodes"]), 5)
+        self.assertFalse(notes)
+        self.assertEqual(dict(pairs), {
+            ("exercise-world-left", "exercise-world-right"): {"owns": 1, "uses": 1},
+            ("exercise-world-right", "exercise-world-left"): {"uses": 1},
+        })
+        outputs = generate.render(data)
+        svg = ElementTree.fromstring(outputs["overview.svg"])
+        self.assertEqual(len(svg.findall(".//*[@data-source]")), 2)
+        self.assertIn("Isolated", outputs["overview.svg"])
+        self.assertNotIn("<name>", outputs["index.html"])
+
+    def test_bad_links(self):
+        for links, error in [
+            ([(99, "uses")], "unresolved"),
+            ([(20, "uses")], "self-link"),
+            ([(10, "uses"), (10, "uses")], "duplicate relationship"),
+            ([(10, "")], "invalid type"),
+        ]:
+            with self.subTest(error=error):
+                self.add_group("right", 20, links)
+                with self.assertRaisesRegex(ValueError, error):
+                    generate.audit(self.root, self.base)
+
+    def test_missing_reverse(self):
+        self.add_group("left", 10, [])
+        with self.assertRaisesRegex(ValueError, "missing reverse terminates"):
+            generate.audit(self.root, self.base)
+
+    def test_duplicate_uuid(self):
+        self.add_group("extra", 20, [])
+        with self.assertRaisesRegex(ValueError, "duplicate UUID"):
+            generate.audit(self.root, self.base)
+
+    def test_metadata_mismatch(self):
+        path = next(self.root.glob("extensions/left/galaxies/*.json"))
+        obj = generate.read(path)
+        obj["version"] += 1
+        path.write_text(json.dumps(obj))
+        with self.assertRaisesRegex(ValueError, "inconsistent version"):
+            generate.audit(self.root, self.base)
+
+    def test_all_published_outputs(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        for filename, body in generate.render(data).items():
+            self.assertEqual((generate.HERE / filename).read_bytes(), body.encode(), filename)

@@ -1,0 +1,73 @@
+{
+  "type": "exercise-world",
+  "values": [
+    {
+      "uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+      "value": "Ilyndor"
+    },
+    {
+      "uuid": "2531f94d-d514-4530-b4eb-35fce204aa36",
+      "value": "BlueBridge Networks"
+    },
+    {
+      "uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+      "value": "Caelum Protectorate"
+    },
+    {
+      "uuid": "5196ad35-99b3-41fd-bb4a-286bf08adc4c",
+      "value": "CinderHarbor Group"
+    },
+    {
+      "uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+      "value": "Quenari League"
+    },
+    {
+      "uuid": "7477aeca-f4ba-4d9c-a261-7e5609033ad6",
+      "value": "IronCore Dynamics"
+    },
+    {
+      "uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+      "value": "Orinthia"
+    },
+    {
+      "uuid": "8d018f2a-03c2-4467-8b4e-14ee2ea33df8",
+      "value": "VertexBridge Systems"
+    },
+    {
+      "uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+      "value": "Brinax Collective"
+    },
+    {
+      "uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+      "value": "Thyros Commonwealth"
+    },
+    {
+      "uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+      "value": "Soreth Dominion"
+    },
+    {
+      "uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+      "value": "Asterin Union"
+    },
+    {
+      "uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+      "value": "Neruva Federation"
+    },
+    {
+      "uuid": "d3631b81-e8b1-473c-bd9e-d2daf003a467",
+      "value": "AuroraHarbor Dynamics"
+    },
+    {
+      "uuid": "df601e63-1a5f-4cec-a071-152f1c62f310",
+      "value": "HelixCore Group"
+    },
+    {
+      "uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+      "value": "Velkar Republic"
+    },
+    {
+      "uuid": "f0ca111f-53b1-491f-9c3e-f8ef6a83e974",
+      "value": "QuantumMatrix Labs"
+    }
+  ]
+}
