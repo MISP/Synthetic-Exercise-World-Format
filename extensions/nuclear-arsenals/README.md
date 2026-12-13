@@ -73,6 +73,7 @@ The `almanac-edition` record lists one example from each remaining extension. Th
 | [Seismic hazards](../seismic/README.md#misp-galaxy) | Mount Vireth |
 | [Space force](../space-force/README.md#misp-galaxy) | Velkar Orbital Liaison Office |
 | [Telecommunications](../telecom/README.md#misp-galaxy) | BlueBridge Networks |
+| [Threat actors](../threat-actors/README.md#misp-galaxy) | TA-700 Obsidian Jackal · exercise profile |
 | [Transport](../transport/README.md#misp-galaxy) | Brinax Island Ferry |
 | [Water supply](../water-supply/README.md#misp-galaxy) | Quenari Water District |
 

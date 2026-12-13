@@ -1,0 +1,250 @@
+{
+  "type": "mitre-attack-pattern",
+  "values": [
+    {
+      "uuid": "3c4a2599-71ee-4405-ba1e-0e28414b4bc5",
+      "value": "Data from Local System - T1005",
+      "meta": {
+        "external_id": "T1005"
+      }
+    },
+    {
+      "uuid": "1b7ba276-eedc-4951-a762-0ceea2c030ec",
+      "value": "Data from Removable Media - T1025",
+      "meta": {
+        "external_id": "T1025"
+      }
+    },
+    {
+      "uuid": "ae676644-d2d2-41b7-af7e-9bed1b55898c",
+      "value": "Data from Network Shared Drive - T1039",
+      "meta": {
+        "external_id": "T1039"
+      }
+    },
+    {
+      "uuid": "0259baeb-9f63-4c69-bf10-eb038c390688",
+      "value": "Screen Capture - T1113",
+      "meta": {
+        "external_id": "T1113"
+      }
+    },
+    {
+      "uuid": "1e9eb839-294b-48cc-b0d3-c45555a2a004",
+      "value": "Local Email Collection - T1114.001",
+      "meta": {
+        "external_id": "T1114.001"
+      }
+    },
+    {
+      "uuid": "b4694861-542c-48ea-9eb1-10d356e7140a",
+      "value": "Remote Email Collection - T1114.002",
+      "meta": {
+        "external_id": "T1114.002"
+      }
+    },
+    {
+      "uuid": "30208d3e-0d6b-43c8-883e-44462a514619",
+      "value": "Automated Collection - T1119",
+      "meta": {
+        "external_id": "T1119"
+      }
+    },
+    {
+      "uuid": "1035cdf2-3e5f-446f-a7a7-e8f6d7925967",
+      "value": "Audio Capture - T1123",
+      "meta": {
+        "external_id": "T1123"
+      }
+    },
+    {
+      "uuid": "6faf650d-bf31-4eb4-802d-1000cf38efaf",
+      "value": "Video Capture - T1125",
+      "meta": {
+        "external_id": "T1125"
+      }
+    },
+    {
+      "uuid": "7ad38ef1-381a-406d-872a-38b136eb5ecc",
+      "value": "Confluence - T1213.001",
+      "meta": {
+        "external_id": "T1213.001"
+      }
+    },
+    {
+      "uuid": "cff94884-3b1c-4987-a70b-6d5643c621c3",
+      "value": "Code Repositories - T1213.003",
+      "meta": {
+        "external_id": "T1213.003"
+      }
+    },
+    {
+      "uuid": "bbfbb096-6561-4d7d-aa2c-a5ee8e44c696",
+      "value": "Customer Relationship Management Software - T1213.004",
+      "meta": {
+        "external_id": "T1213.004"
+      }
+    },
+    {
+      "uuid": "fb75213f-cfb0-40bf-a02f-3bad93d6601e",
+      "value": "Messaging Applications - T1213.005",
+      "meta": {
+        "external_id": "T1213.005"
+      }
+    },
+    {
+      "uuid": "248d3fe1-7fe1-4d71-91c7-8bb7ef35cad3",
+      "value": "Databases - T1213.006",
+      "meta": {
+        "external_id": "T1213.006"
+      }
+    },
+    {
+      "uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b",
+      "value": "Service Stop - T1489",
+      "meta": {
+        "external_id": "T1489"
+      }
+    },
+    {
+      "uuid": "8c41090b-aa47-4331-986b-8c9a51a91103",
+      "value": "Internal Defacement - T1491.001",
+      "meta": {
+        "external_id": "T1491.001"
+      }
+    },
+    {
+      "uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3",
+      "value": "External Defacement - T1491.002",
+      "meta": {
+        "external_id": "T1491.002"
+      }
+    },
+    {
+      "uuid": "a718a0c8-5768-41a1-9958-a1cc3f995e99",
+      "value": "Compute Hijacking - T1496.001",
+      "meta": {
+        "external_id": "T1496.001"
+      }
+    },
+    {
+      "uuid": "718cb208-6446-4572-a2f0-9c799c60091e",
+      "value": "Bandwidth Hijacking - T1496.002",
+      "meta": {
+        "external_id": "T1496.002"
+      }
+    },
+    {
+      "uuid": "d74c4a7e-ffbf-432f-9365-7ebf1f787cab",
+      "value": "Network Denial of Service - T1498",
+      "meta": {
+        "external_id": "T1498"
+      }
+    },
+    {
+      "uuid": "c675646d-e204-4aa8-978d-e3d6d65885c4",
+      "value": "Endpoint Denial of Service - T1499",
+      "meta": {
+        "external_id": "T1499"
+      }
+    },
+    {
+      "uuid": "ff73aa03-0090-4464-83ac-f89e233c02bc",
+      "value": "System Shutdown/Reboot - T1529",
+      "meta": {
+        "external_id": "T1529"
+      }
+    },
+    {
+      "uuid": "3298ce88-1628-43b1-87d9-0b5336b193d7",
+      "value": "Data from Cloud Storage - T1530",
+      "meta": {
+        "external_id": "T1530"
+      }
+    },
+    {
+      "uuid": "b24e2a20-3b3d-4bf0-823b-1ed765398fb0",
+      "value": "Account Access Removal - T1531",
+      "meta": {
+        "external_id": "T1531"
+      }
+    },
+    {
+      "uuid": "00f90846-cbd1-4fc5-9233-df5c2bf2a662",
+      "value": "Archive via Utility - T1560.001",
+      "meta": {
+        "external_id": "T1560.001"
+      }
+    },
+    {
+      "uuid": "1cfcb312-b8d7-47a4-b560-4b16cc677292",
+      "value": "Stored Data Manipulation - T1565.001",
+      "meta": {
+        "external_id": "T1565.001"
+      }
+    },
+    {
+      "uuid": "d0613359-5781-4fd2-b5be-c269270be1f6",
+      "value": "Transmitted Data Manipulation - T1565.002",
+      "meta": {
+        "external_id": "T1565.002"
+      }
+    },
+    {
+      "uuid": "32ad5c86-2bcf-47d8-8fdc-d7f3d79a7490",
+      "value": "Runtime Data Manipulation - T1565.003",
+      "meta": {
+        "external_id": "T1565.003"
+      }
+    },
+    {
+      "uuid": "2e34237d-8574-43f6-aace-ae2915de8597",
+      "value": "Spearphishing Attachment - T1566.001",
+      "meta": {
+        "external_id": "T1566.001"
+      }
+    },
+    {
+      "uuid": "2b742742-28c3-4e1b-bab7-8350d6300fa7",
+      "value": "Spearphishing Link - T1566.002",
+      "meta": {
+        "external_id": "T1566.002"
+      }
+    },
+    {
+      "uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317",
+      "value": "Spearphishing via Service - T1566.003",
+      "meta": {
+        "external_id": "T1566.003"
+      }
+    },
+    {
+      "uuid": "bb5e59c4-abe7-40c7-8196-e373cb1e5974",
+      "value": "Spearphishing Voice - T1566.004",
+      "meta": {
+        "external_id": "T1566.004"
+      }
+    },
+    {
+      "uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+      "value": "Impersonation - T1656",
+      "meta": {
+        "external_id": "T1656"
+      }
+    },
+    {
+      "uuid": "851e071f-208d-4c79-adc6-5974c85c78f3",
+      "value": "Financial Theft - T1657",
+      "meta": {
+        "external_id": "T1657"
+      }
+    },
+    {
+      "uuid": "bed81616-3dde-4685-be6e-ba9820f9a7ed",
+      "value": "Email Bombing - T1667",
+      "meta": {
+        "external_id": "T1667"
+      }
+    }
+  ]
+}

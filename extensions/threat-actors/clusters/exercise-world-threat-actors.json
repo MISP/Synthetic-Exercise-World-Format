@@ -1,0 +1,1494 @@
+{
+  "authors": [
+    "MISP Project"
+  ],
+  "category": "context",
+  "description": "Fictional Enterprise ATT&CK technique assignments for comparing Nacre threat actors in attribution exercises.",
+  "name": "Synthetic Exercise World - Threat Actors",
+  "source": "https://github.com/MISP/Synthetic-Exercise-World-Format",
+  "type": "exercise-world-threat-actors",
+  "uuid": "3b0650df-793b-5859-a0ce-896a0ce6f472",
+  "values": [
+    {
+      "description": "Fictional ATT&CK assignments for TA-700 Obsidian Jackal in Nacre comparison exercises. No incident attribution is implied.",
+      "meta": {
+        "actor-id": [
+          "TA-700"
+        ],
+        "entity-type": [
+          "threat-actor-profile"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "origin": [
+          "Asterin Union"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Espionage"
+        ],
+        "sophistication": [
+          "minimal"
+        ],
+        "technique-id": [
+          "T1005",
+          "T1039",
+          "T1113",
+          "T1114.001",
+          "T1560.001",
+          "T1566.001",
+          "T1656"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "6c922d71-43e3-40c4-a1ea-85929f0c2f1a",
+          "type": "models-role-of"
+        },
+        {
+          "dest-uuid": "3c4a2599-71ee-4405-ba1e-0e28414b4bc5",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "ae676644-d2d2-41b7-af7e-9bed1b55898c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0259baeb-9f63-4c69-bf10-eb038c390688",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1e9eb839-294b-48cc-b0d3-c45555a2a004",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "00f90846-cbd1-4fc5-9233-df5c2bf2a662",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2e34237d-8574-43f6-aace-ae2915de8597",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        }
+      ],
+      "uuid": "6080bedc-03c8-59f0-824a-77d813f3aa27",
+      "value": "TA-700 Obsidian Jackal · exercise profile"
+    },
+    {
+      "description": "Fictional ATT&CK assignments for TA-701 Silver Mantis in Nacre comparison exercises. No incident attribution is implied.",
+      "meta": {
+        "actor-id": [
+          "TA-701"
+        ],
+        "entity-type": [
+          "threat-actor-profile"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "origin": [
+          "Velkar Republic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Financial disruption"
+        ],
+        "sophistication": [
+          "intermediate"
+        ],
+        "technique-id": [
+          "T1489",
+          "T1491.002",
+          "T1531",
+          "T1565.001",
+          "T1566.002",
+          "T1656",
+          "T1657"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e8b1ce9a-128c-4546-907d-02178fc72e49",
+          "type": "models-role-of"
+        },
+        {
+          "dest-uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b24e2a20-3b3d-4bf0-823b-1ed765398fb0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1cfcb312-b8d7-47a4-b560-4b16cc677292",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2b742742-28c3-4e1b-bab7-8350d6300fa7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "851e071f-208d-4c79-adc6-5974c85c78f3",
+          "type": "uses"
+        }
+      ],
+      "uuid": "80b3aebd-cb37-534b-ae17-7c6f196a045a",
+      "value": "TA-701 Silver Mantis · exercise profile"
+    },
+    {
+      "description": "Fictional ATT&CK assignments for TA-702 Crimson Rook in Nacre comparison exercises. No incident attribution is implied.",
+      "meta": {
+        "actor-id": [
+          "TA-702"
+        ],
+        "entity-type": [
+          "threat-actor-profile"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "origin": [
+          "Orinthia"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Strategic signaling"
+        ],
+        "sophistication": [
+          "advanced"
+        ],
+        "technique-id": [
+          "T1113",
+          "T1489",
+          "T1491.001",
+          "T1491.002",
+          "T1498",
+          "T1566.003",
+          "T1656"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "8ea5ed6e-8753-4150-946f-157b3bf49bc0",
+          "type": "models-role-of"
+        },
+        {
+          "dest-uuid": "0259baeb-9f63-4c69-bf10-eb038c390688",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8c41090b-aa47-4331-986b-8c9a51a91103",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "d74c4a7e-ffbf-432f-9365-7ebf1f787cab",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        }
+      ],
+      "uuid": "36974e92-71c4-5d9b-a643-5da9fe4eed91",
+      "value": "TA-702 Crimson Rook · exercise profile"
+    },
+    {
+      "description": "Fictional ATT&CK assignments for TA-703 Violet Hydra in Nacre comparison exercises. No incident attribution is implied.",
+      "meta": {
+        "actor-id": [
+          "TA-703"
+        ],
+        "entity-type": [
+          "threat-actor-profile"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "origin": [
+          "Caelum Protectorate"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Technology theft"
+        ],
+        "sophistication": [
+          "expert"
+        ],
+        "technique-id": [
+          "T1005",
+          "T1039",
+          "T1119",
+          "T1213.003",
+          "T1530",
+          "T1560.001",
+          "T1566.002"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "56eb0bfc-4fe4-4fbc-bd0d-9e26a87e1217",
+          "type": "models-role-of"
+        },
+        {
+          "dest-uuid": "3c4a2599-71ee-4405-ba1e-0e28414b4bc5",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "ae676644-d2d2-41b7-af7e-9bed1b55898c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "30208d3e-0d6b-43c8-883e-44462a514619",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "cff94884-3b1c-4987-a70b-6d5643c621c3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3298ce88-1628-43b1-87d9-0b5336b193d7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "00f90846-cbd1-4fc5-9233-df5c2bf2a662",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2b742742-28c3-4e1b-bab7-8350d6300fa7",
+          "type": "uses"
+        }
+      ],
+      "uuid": "ca7653f3-56d9-515f-9be3-3232e9534354",
+      "value": "TA-703 Violet Hydra · exercise profile"
+    },
+    {
+      "description": "Fictional ATT&CK assignments for TA-704 Amber Drift in Nacre comparison exercises. No incident attribution is implied.",
+      "meta": {
+        "actor-id": [
+          "TA-704"
+        ],
+        "entity-type": [
+          "threat-actor-profile"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "origin": [
+          "Neruva Federation"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Influence operations"
+        ],
+        "sophistication": [
+          "minimal"
+        ],
+        "technique-id": [
+          "T1113",
+          "T1213.005",
+          "T1491.002",
+          "T1565.001",
+          "T1566.002",
+          "T1566.003",
+          "T1656"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "716458aa-8ba1-4a82-9783-926381bfeb43",
+          "type": "models-role-of"
+        },
+        {
+          "dest-uuid": "0259baeb-9f63-4c69-bf10-eb038c390688",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "fb75213f-cfb0-40bf-a02f-3bad93d6601e",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1cfcb312-b8d7-47a4-b560-4b16cc677292",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2b742742-28c3-4e1b-bab7-8350d6300fa7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        }
+      ],
+      "uuid": "1c18de2d-e8d3-5372-940b-c9ee62fda85b",
+      "value": "TA-704 Amber Drift · exercise profile"
+    },
+    {
+      "description": "Fictional ATT&CK assignments for TA-705 Cobalt Jackal in Nacre comparison exercises. No incident attribution is implied.",
+      "meta": {
+        "actor-id": [
+          "TA-705"
+        ],
+        "entity-type": [
+          "threat-actor-profile"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "origin": [
+          "Thyros Commonwealth"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Espionage"
+        ],
+        "sophistication": [
+          "intermediate"
+        ],
+        "technique-id": [
+          "T1005",
+          "T1113",
+          "T1119",
+          "T1123",
+          "T1530",
+          "T1560.001",
+          "T1566.001"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfecc787-5ee0-4786-a285-dc3c7919e7a0",
+          "type": "models-role-of"
+        },
+        {
+          "dest-uuid": "3c4a2599-71ee-4405-ba1e-0e28414b4bc5",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0259baeb-9f63-4c69-bf10-eb038c390688",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "30208d3e-0d6b-43c8-883e-44462a514619",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1035cdf2-3e5f-446f-a7a7-e8f6d7925967",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3298ce88-1628-43b1-87d9-0b5336b193d7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "00f90846-cbd1-4fc5-9233-df5c2bf2a662",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2e34237d-8574-43f6-aace-ae2915de8597",
+          "type": "uses"
+        }
+      ],
+      "uuid": "237d1596-0174-5dfc-b015-874dc6b0ed30",
+      "value": "TA-705 Cobalt Jackal · exercise profile"
+    },
+    {
+      "description": "Fictional ATT&CK assignments for TA-706 Onyx Mantis in Nacre comparison exercises. No incident attribution is implied.",
+      "meta": {
+        "actor-id": [
+          "TA-706"
+        ],
+        "entity-type": [
+          "threat-actor-profile"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "origin": [
+          "Ilyndor"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Financial disruption"
+        ],
+        "sophistication": [
+          "advanced"
+        ],
+        "technique-id": [
+          "T1489",
+          "T1491.001",
+          "T1529",
+          "T1531",
+          "T1565.001",
+          "T1566.001",
+          "T1656"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "10170ce4-b93c-48e0-84a5-a32f7e6818be",
+          "type": "models-role-of"
+        },
+        {
+          "dest-uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8c41090b-aa47-4331-986b-8c9a51a91103",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "ff73aa03-0090-4464-83ac-f89e233c02bc",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b24e2a20-3b3d-4bf0-823b-1ed765398fb0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1cfcb312-b8d7-47a4-b560-4b16cc677292",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2e34237d-8574-43f6-aace-ae2915de8597",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        }
+      ],
+      "uuid": "dd3440e2-e19e-5529-8aee-a8e59c4180d8",
+      "value": "TA-706 Onyx Mantis · exercise profile"
+    },
+    {
+      "description": "Fictional ATT&CK assignments for TA-707 Ivory Rook in Nacre comparison exercises. No incident attribution is implied.",
+      "meta": {
+        "actor-id": [
+          "TA-707"
+        ],
+        "entity-type": [
+          "threat-actor-profile"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "origin": [
+          "Brinax Collective"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Strategic signaling"
+        ],
+        "sophistication": [
+          "expert"
+        ],
+        "technique-id": [
+          "T1489",
+          "T1491.002",
+          "T1499",
+          "T1531",
+          "T1566.002",
+          "T1566.003",
+          "T1656"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "7a6197e0-ee8f-4e21-ba48-ce0a42f67856",
+          "type": "models-role-of"
+        },
+        {
+          "dest-uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c675646d-e204-4aa8-978d-e3d6d65885c4",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b24e2a20-3b3d-4bf0-823b-1ed765398fb0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2b742742-28c3-4e1b-bab7-8350d6300fa7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        }
+      ],
+      "uuid": "82fcf48f-7f09-50e6-9ebc-79e0cedbb0a0",
+      "value": "TA-707 Ivory Rook · exercise profile"
+    },
+    {
+      "description": "Fictional ATT&CK assignments for TA-708 Sable Hydra in Nacre comparison exercises. No incident attribution is implied.",
+      "meta": {
+        "actor-id": [
+          "TA-708"
+        ],
+        "entity-type": [
+          "threat-actor-profile"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "origin": [
+          "Soreth Dominion"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Technology theft"
+        ],
+        "sophistication": [
+          "minimal"
+        ],
+        "technique-id": [
+          "T1005",
+          "T1025",
+          "T1039",
+          "T1113",
+          "T1119",
+          "T1560.001",
+          "T1566.001"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "fd0dcf97-33f4-47d7-84c7-9a1559929f3e",
+          "type": "models-role-of"
+        },
+        {
+          "dest-uuid": "3c4a2599-71ee-4405-ba1e-0e28414b4bc5",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1b7ba276-eedc-4951-a762-0ceea2c030ec",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "ae676644-d2d2-41b7-af7e-9bed1b55898c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0259baeb-9f63-4c69-bf10-eb038c390688",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "30208d3e-0d6b-43c8-883e-44462a514619",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "00f90846-cbd1-4fc5-9233-df5c2bf2a662",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2e34237d-8574-43f6-aace-ae2915de8597",
+          "type": "uses"
+        }
+      ],
+      "uuid": "8c28643b-74bc-5b01-9f2f-fb6038df4d9f",
+      "value": "TA-708 Sable Hydra · exercise profile"
+    },
+    {
+      "description": "Fictional ATT&CK assignments for TA-709 Copper Drift in Nacre comparison exercises. No incident attribution is implied.",
+      "meta": {
+        "actor-id": [
+          "TA-709"
+        ],
+        "entity-type": [
+          "threat-actor-profile"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "origin": [
+          "Quenari League"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Influence operations"
+        ],
+        "sophistication": [
+          "intermediate"
+        ],
+        "technique-id": [
+          "T1491.001",
+          "T1491.002",
+          "T1530",
+          "T1565.001",
+          "T1565.002",
+          "T1566.003",
+          "T1656"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f3d700cb-3106-46d6-8d3d-a7b6da24d107",
+          "type": "models-role-of"
+        },
+        {
+          "dest-uuid": "8c41090b-aa47-4331-986b-8c9a51a91103",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3298ce88-1628-43b1-87d9-0b5336b193d7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1cfcb312-b8d7-47a4-b560-4b16cc677292",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "d0613359-5781-4fd2-b5be-c269270be1f6",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        }
+      ],
+      "uuid": "49bde2da-ab2d-5ee6-86c2-6128345c5b4a",
+      "value": "TA-709 Copper Drift · exercise profile"
+    },
+    {
+      "description": "Fictional ATT&CK assignments for TA-710 Obsidian Jackal in Nacre comparison exercises. No incident attribution is implied.",
+      "meta": {
+        "actor-id": [
+          "TA-710"
+        ],
+        "entity-type": [
+          "threat-actor-profile"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "origin": [
+          "Asterin Union"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Espionage"
+        ],
+        "sophistication": [
+          "advanced"
+        ],
+        "technique-id": [
+          "T1039",
+          "T1114.002",
+          "T1119",
+          "T1530",
+          "T1560.001",
+          "T1566.001",
+          "T1656"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e69c8045-5c58-4c57-adca-050f8bfe6d9b",
+          "type": "models-role-of"
+        },
+        {
+          "dest-uuid": "ae676644-d2d2-41b7-af7e-9bed1b55898c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b4694861-542c-48ea-9eb1-10d356e7140a",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "30208d3e-0d6b-43c8-883e-44462a514619",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3298ce88-1628-43b1-87d9-0b5336b193d7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "00f90846-cbd1-4fc5-9233-df5c2bf2a662",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2e34237d-8574-43f6-aace-ae2915de8597",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        }
+      ],
+      "uuid": "9fa233c9-5ae3-537d-97b6-165652ee2887",
+      "value": "TA-710 Obsidian Jackal · exercise profile"
+    },
+    {
+      "description": "Fictional ATT&CK assignments for TA-711 Silver Mantis in Nacre comparison exercises. No incident attribution is implied.",
+      "meta": {
+        "actor-id": [
+          "TA-711"
+        ],
+        "entity-type": [
+          "threat-actor-profile"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "origin": [
+          "Velkar Republic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Financial disruption"
+        ],
+        "sophistication": [
+          "expert"
+        ],
+        "technique-id": [
+          "T1119",
+          "T1489",
+          "T1496.001",
+          "T1530",
+          "T1531",
+          "T1565.001",
+          "T1566.001"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "aeb9675f-e0e6-4353-9773-d59aa3bfbc73",
+          "type": "models-role-of"
+        },
+        {
+          "dest-uuid": "30208d3e-0d6b-43c8-883e-44462a514619",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "a718a0c8-5768-41a1-9958-a1cc3f995e99",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3298ce88-1628-43b1-87d9-0b5336b193d7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b24e2a20-3b3d-4bf0-823b-1ed765398fb0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1cfcb312-b8d7-47a4-b560-4b16cc677292",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2e34237d-8574-43f6-aace-ae2915de8597",
+          "type": "uses"
+        }
+      ],
+      "uuid": "270cb30a-a47a-5f06-bcdc-e96fdb166643",
+      "value": "TA-711 Silver Mantis · exercise profile"
+    },
+    {
+      "description": "Fictional ATT&CK assignments for TA-712 Crimson Rook in Nacre comparison exercises. No incident attribution is implied.",
+      "meta": {
+        "actor-id": [
+          "TA-712"
+        ],
+        "entity-type": [
+          "threat-actor-profile"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "origin": [
+          "Orinthia"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Strategic signaling"
+        ],
+        "sophistication": [
+          "minimal"
+        ],
+        "technique-id": [
+          "T1491.001",
+          "T1491.002",
+          "T1531",
+          "T1565.001",
+          "T1566.003",
+          "T1656",
+          "T1667"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a99082c4-860b-4dd2-8582-da152d27332c",
+          "type": "models-role-of"
+        },
+        {
+          "dest-uuid": "8c41090b-aa47-4331-986b-8c9a51a91103",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b24e2a20-3b3d-4bf0-823b-1ed765398fb0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1cfcb312-b8d7-47a4-b560-4b16cc677292",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "bed81616-3dde-4685-be6e-ba9820f9a7ed",
+          "type": "uses"
+        }
+      ],
+      "uuid": "a9487216-749b-53cb-9207-101b7a602f2c",
+      "value": "TA-712 Crimson Rook · exercise profile"
+    },
+    {
+      "description": "Fictional ATT&CK assignments for TA-713 Violet Hydra in Nacre comparison exercises. No incident attribution is implied.",
+      "meta": {
+        "actor-id": [
+          "TA-713"
+        ],
+        "entity-type": [
+          "threat-actor-profile"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "origin": [
+          "Caelum Protectorate"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Technology theft"
+        ],
+        "sophistication": [
+          "intermediate"
+        ],
+        "technique-id": [
+          "T1039",
+          "T1113",
+          "T1119",
+          "T1213.001",
+          "T1530",
+          "T1560.001",
+          "T1566.001"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "81444ffd-67c9-43e7-9a5c-5dc3a9119778",
+          "type": "models-role-of"
+        },
+        {
+          "dest-uuid": "ae676644-d2d2-41b7-af7e-9bed1b55898c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0259baeb-9f63-4c69-bf10-eb038c390688",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "30208d3e-0d6b-43c8-883e-44462a514619",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "7ad38ef1-381a-406d-872a-38b136eb5ecc",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3298ce88-1628-43b1-87d9-0b5336b193d7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "00f90846-cbd1-4fc5-9233-df5c2bf2a662",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2e34237d-8574-43f6-aace-ae2915de8597",
+          "type": "uses"
+        }
+      ],
+      "uuid": "bceb762e-7dd6-5d36-b00d-9bf896c45850",
+      "value": "TA-713 Violet Hydra · exercise profile"
+    },
+    {
+      "description": "Fictional ATT&CK assignments for TA-714 Amber Drift in Nacre comparison exercises. No incident attribution is implied.",
+      "meta": {
+        "actor-id": [
+          "TA-714"
+        ],
+        "entity-type": [
+          "threat-actor-profile"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "origin": [
+          "Neruva Federation"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Influence operations"
+        ],
+        "sophistication": [
+          "advanced"
+        ],
+        "technique-id": [
+          "T1113",
+          "T1491.002",
+          "T1531",
+          "T1565.001",
+          "T1566.003",
+          "T1566.004",
+          "T1656"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "5c0cc8ef-72b8-4794-bc5c-a9cb7c549f75",
+          "type": "models-role-of"
+        },
+        {
+          "dest-uuid": "0259baeb-9f63-4c69-bf10-eb038c390688",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b24e2a20-3b3d-4bf0-823b-1ed765398fb0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1cfcb312-b8d7-47a4-b560-4b16cc677292",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "bb5e59c4-abe7-40c7-8196-e373cb1e5974",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        }
+      ],
+      "uuid": "9db3d53f-9020-5303-b8d1-adc31608509c",
+      "value": "TA-714 Amber Drift · exercise profile"
+    },
+    {
+      "description": "Fictional ATT&CK assignments for TA-715 Cobalt Jackal in Nacre comparison exercises. No incident attribution is implied.",
+      "meta": {
+        "actor-id": [
+          "TA-715"
+        ],
+        "entity-type": [
+          "threat-actor-profile"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "origin": [
+          "Thyros Commonwealth"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Espionage"
+        ],
+        "sophistication": [
+          "expert"
+        ],
+        "technique-id": [
+          "T1005",
+          "T1113",
+          "T1119",
+          "T1125",
+          "T1530",
+          "T1566.002",
+          "T1656"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "5487d618-0462-4a0b-8b03-b16f1253ed20",
+          "type": "models-role-of"
+        },
+        {
+          "dest-uuid": "3c4a2599-71ee-4405-ba1e-0e28414b4bc5",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0259baeb-9f63-4c69-bf10-eb038c390688",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "30208d3e-0d6b-43c8-883e-44462a514619",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "6faf650d-bf31-4eb4-802d-1000cf38efaf",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3298ce88-1628-43b1-87d9-0b5336b193d7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2b742742-28c3-4e1b-bab7-8350d6300fa7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        }
+      ],
+      "uuid": "dfa8a924-ea38-503c-b1de-d02e6ce7646d",
+      "value": "TA-715 Cobalt Jackal · exercise profile"
+    },
+    {
+      "description": "Fictional ATT&CK assignments for TA-716 Onyx Mantis in Nacre comparison exercises. No incident attribution is implied.",
+      "meta": {
+        "actor-id": [
+          "TA-716"
+        ],
+        "entity-type": [
+          "threat-actor-profile"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "origin": [
+          "Ilyndor"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Financial disruption"
+        ],
+        "sophistication": [
+          "minimal"
+        ],
+        "technique-id": [
+          "T1489",
+          "T1491.001",
+          "T1496.002",
+          "T1530",
+          "T1531",
+          "T1565.001",
+          "T1566.002"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9b878df9-4c6e-416f-8d48-2ef872055622",
+          "type": "models-role-of"
+        },
+        {
+          "dest-uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8c41090b-aa47-4331-986b-8c9a51a91103",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "718cb208-6446-4572-a2f0-9c799c60091e",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3298ce88-1628-43b1-87d9-0b5336b193d7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b24e2a20-3b3d-4bf0-823b-1ed765398fb0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1cfcb312-b8d7-47a4-b560-4b16cc677292",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2b742742-28c3-4e1b-bab7-8350d6300fa7",
+          "type": "uses"
+        }
+      ],
+      "uuid": "4411fb6c-cfeb-5a92-a28d-1f00cfbb1a5f",
+      "value": "TA-716 Onyx Mantis · exercise profile"
+    },
+    {
+      "description": "Fictional ATT&CK assignments for TA-717 Ivory Rook in Nacre comparison exercises. No incident attribution is implied.",
+      "meta": {
+        "actor-id": [
+          "TA-717"
+        ],
+        "entity-type": [
+          "threat-actor-profile"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "origin": [
+          "Brinax Collective"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Strategic signaling"
+        ],
+        "sophistication": [
+          "intermediate"
+        ],
+        "technique-id": [
+          "T1113",
+          "T1489",
+          "T1491.001",
+          "T1491.002",
+          "T1565.003",
+          "T1566.002",
+          "T1566.003"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "84d00f48-6a15-45fd-bc4a-0aa9c8dac8cf",
+          "type": "models-role-of"
+        },
+        {
+          "dest-uuid": "0259baeb-9f63-4c69-bf10-eb038c390688",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8c41090b-aa47-4331-986b-8c9a51a91103",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "32ad5c86-2bcf-47d8-8fdc-d7f3d79a7490",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2b742742-28c3-4e1b-bab7-8350d6300fa7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317",
+          "type": "uses"
+        }
+      ],
+      "uuid": "efeedda9-25eb-52d4-b8a6-93bb2d0d4244",
+      "value": "TA-717 Ivory Rook · exercise profile"
+    },
+    {
+      "description": "Fictional ATT&CK assignments for TA-718 Sable Hydra in Nacre comparison exercises. No incident attribution is implied.",
+      "meta": {
+        "actor-id": [
+          "TA-718"
+        ],
+        "entity-type": [
+          "threat-actor-profile"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "origin": [
+          "Soreth Dominion"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Technology theft"
+        ],
+        "sophistication": [
+          "advanced"
+        ],
+        "technique-id": [
+          "T1005",
+          "T1039",
+          "T1119",
+          "T1213.006",
+          "T1530",
+          "T1560.001",
+          "T1566.003"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3a98840d-72f2-4f65-9781-bc02aee78193",
+          "type": "models-role-of"
+        },
+        {
+          "dest-uuid": "3c4a2599-71ee-4405-ba1e-0e28414b4bc5",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "ae676644-d2d2-41b7-af7e-9bed1b55898c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "30208d3e-0d6b-43c8-883e-44462a514619",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "248d3fe1-7fe1-4d71-91c7-8bb7ef35cad3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3298ce88-1628-43b1-87d9-0b5336b193d7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "00f90846-cbd1-4fc5-9233-df5c2bf2a662",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317",
+          "type": "uses"
+        }
+      ],
+      "uuid": "cbdb0a63-f5b7-51f6-acad-494dbe2043ab",
+      "value": "TA-718 Sable Hydra · exercise profile"
+    },
+    {
+      "description": "Fictional ATT&CK assignments for TA-719 Copper Drift in Nacre comparison exercises. No incident attribution is implied.",
+      "meta": {
+        "actor-id": [
+          "TA-719"
+        ],
+        "entity-type": [
+          "threat-actor-profile"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "origin": [
+          "Quenari League"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "primary-motivation": [
+          "Influence operations"
+        ],
+        "sophistication": [
+          "expert"
+        ],
+        "technique-id": [
+          "T1119",
+          "T1213.004",
+          "T1491.002",
+          "T1565.001",
+          "T1566.002",
+          "T1566.003",
+          "T1656"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "82b93df3-2d87-4018-a5d4-cb93cad38cdc",
+          "type": "models-role-of"
+        },
+        {
+          "dest-uuid": "30208d3e-0d6b-43c8-883e-44462a514619",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "bbfbb096-6561-4d7d-aa2c-a5ee8e44c696",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1cfcb312-b8d7-47a4-b560-4b16cc677292",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2b742742-28c3-4e1b-bab7-8350d6300fa7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
+          "type": "uses"
+        }
+      ],
+      "uuid": "fb17aaeb-c9b6-5d9c-9b6a-33ddea5b2639",
+      "value": "TA-719 Copper Drift · exercise profile"
+    }
+  ],
+  "version": 1
+}

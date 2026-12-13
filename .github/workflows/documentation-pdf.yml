@@ -61,6 +61,8 @@ jobs:
           grep -Fq 'href="relationships/index.html"' _site/index.html
           grep -Fq 'id="relationship-review"' _site/relationships/index.html
           grep -Fq 'href="explorer.html"' _site/relationships/index.html
+          cmp relationships/compare.html _site/relationships/compare.html
+          cmp relationships/actor-overlap.svg _site/relationships/actor-overlap.svg
           cmp relationships/overview.svg _site/relationships/overview.svg
           cmp relationships/microelectronics.svg _site/relationships/microelectronics.svg
           grep -Fq 'explorer.html?extension=microelectronics' _site/relationships/index.html

@@ -139,7 +139,7 @@ def prepare_chapters(work, readme, revision, *, resources=None):
             if not destination.exists():
                 shutil.copyfile(resource, destination)
             return posixpath.relpath(path, posixpath.dirname(source)) if website else path
-        if path == "relationships/explorer.html":
+        if path in {"relationships/explorer.html", "relationships/compare.html"}:
             return PAGES + url._replace(path=path).geturl()
         fragment = f"#{url.fragment}" if url.fragment else ""
         query = f"?{url.query}" if url.query else ""
@@ -217,7 +217,7 @@ def build_site(work, readme, revision, title, subtitle, pdf):
         "images/*", "extensions/**/*.svg", "extensions/**/*.json", "clusters/*.json",
         "galaxies/*.json", "misp-exercise/examples/*", "misp-exercise/figures/*",
         "geography/atlas.html", "geography/nacre.geojson", "relationships/*.svg",
-        "relationships/explorer.html", "relationships/base.json",
+        "relationships/explorer.html", "relationships/compare.html", "relationships/base.json", "relationships/attack.json",
     ]
     resources = sorted(path.relative_to(ROOT).as_posix() for pattern in patterns
                        for path in ROOT.glob(pattern) if path.is_file())
