@@ -111,6 +111,7 @@
     "civil-humanitarian": "Civil and humanitarian services",
     "datacenters": "Data centers",
     "electricity": "Electricity",
+    "microelectronics": "Microelectronics and computer manufacturing",
     "military-aviation": "Military aviation",
     "army": "Army",
     "arms-manufacturers": "Arms manufacturers",
@@ -234,6 +235,26 @@
     {"type":"Feature","id":"3c98c2b1-4553-593f-bd31-fb83ffc83edf","geometry":{"type":"Point","coordinates":[17.4647,42.5313]},"properties":{"name":"North Control","layer":"aviation","kind":"air-traffic-control-unit","country":"Caelum Protectorate","placement":"host-site","host_id":"da6f38c1-48d5-59ba-a828-efe34e48301b"}},
     {"type":"Feature","id":"156bf5c7-67a6-5067-8721-9f07d50e80ca","geometry":{"type":"Point","coordinates":[6.8713,-8.763]},"properties":{"name":"Continental Control","layer":"aviation","kind":"air-traffic-control-unit","country":"Ilyndor","placement":"host-site","host_id":"cffbae5f-b340-5c62-b68f-65f6b7294e21"}},
     {"type":"Feature","id":"063b1752-29db-57cc-86bc-7f6524847a08","geometry":{"type":"Point","coordinates":[78.516,-21.5866]},"properties":{"name":"Coastal Control","layer":"aviation","kind":"air-traffic-control-unit","country":"Neruva Federation","placement":"host-site","host_id":"394252c7-1651-5a3a-86b0-75cc07a89819"}},
+    {"type":"Feature","id":"f4ecfb1a-0a34-5f1a-b01e-dff970e9e7b0","geometry":{"type":"Point","coordinates":[-24,17]},"properties":{"name":"Ridge Smelter","layer":"microelectronics","kind":"microelectronics-facility","country":"Velkar Republic","placement":"diagram-marker","map_id":"ME01","facility_type":"Silicon smelter","operator":"Shalegate Industries","products":["Ridge silicon"],"supplier_ids":[],"recipient_ids":["ca1fe4d6-bce1-5071-9c52-55beaf3ee7f8"]}},
+    {"type":"Feature","id":"ca1fe4d6-bce1-5071-9c52-55beaf3ee7f8","geometry":{"type":"Point","coordinates":[12,44]},"properties":{"name":"Mesa Purification","layer":"microelectronics","kind":"microelectronics-facility","country":"Caelum Protectorate","placement":"diagram-marker","map_id":"ME02","facility_type":"Polysilicon plant","operator":"Mesa Semiconductor","products":["Mesa polysilicon"],"supplier_ids":["f4ecfb1a-0a34-5f1a-b01e-dff970e9e7b0"],"recipient_ids":["7287bc04-3f05-5514-be2a-0d17990e1a58"]}},
+    {"type":"Feature","id":"7287bc04-3f05-5514-be2a-0d17990e1a58","geometry":{"type":"Point","coordinates":[33,49]},"properties":{"name":"Crest Wafer Works","layer":"microelectronics","kind":"microelectronics-facility","country":"Caelum Protectorate","placement":"diagram-marker","map_id":"ME03","facility_type":"Wafer plant","operator":"Mesa Semiconductor","products":["Crest blank wafer"],"supplier_ids":["ca1fe4d6-bce1-5071-9c52-55beaf3ee7f8"],"recipient_ids":["48efd0d5-3dd9-555f-84c8-cc6c7c4e6081","d1f793f6-7aa3-5ec0-8d53-1f595b692026","bb9446a9-9565-5dea-b1c8-dda6b12d2c14"]}},
+    {"type":"Feature","id":"e3168bb9-f7fc-525f-afd2-707d4703b604","geometry":{"type":"Point","coordinates":[71,49]},"properties":{"name":"Soundline Studio","layer":"microelectronics","kind":"microelectronics-facility","country":"Orinthia","placement":"diagram-marker","map_id":"ME04","facility_type":"CPU design office","operator":"Soundline Design","products":["Lumen L4 layout"],"supplier_ids":[],"recipient_ids":["012be645-8aed-55b7-b5bb-7cd82370787c"]}},
+    {"type":"Feature","id":"012be645-8aed-55b7-b5bb-7cd82370787c","geometry":{"type":"Point","coordinates":[87,55]},"properties":{"name":"Beacon Mask Shop","layer":"microelectronics","kind":"microelectronics-facility","country":"Orinthia","placement":"diagram-marker","map_id":"ME05","facility_type":"Photomask shop","operator":"Soundline Design","products":["Lumen L4 mask set","Prism G2 mask set"],"supplier_ids":["e3168bb9-f7fc-525f-afd2-707d4703b604","27157372-c55d-5ab0-b212-c8cf3418e01f"],"recipient_ids":["48efd0d5-3dd9-555f-84c8-cc6c7c4e6081","bb9446a9-9565-5dea-b1c8-dda6b12d2c14"]}},
+    {"type":"Feature","id":"48efd0d5-3dd9-555f-84c8-cc6c7c4e6081","geometry":{"type":"Point","coordinates":[36,36]},"properties":{"name":"High Mesa Fab","layer":"microelectronics","kind":"microelectronics-facility","country":"Caelum Protectorate","placement":"diagram-marker","map_id":"ME06","facility_type":"Logic foundry","operator":"Mesa Semiconductor","products":["Lumen L4 wafer"],"process_node_nm":7,"supplier_ids":["7287bc04-3f05-5514-be2a-0d17990e1a58","012be645-8aed-55b7-b5bb-7cd82370787c"],"recipient_ids":["3c742bf4-c821-5520-8452-f37d8b22494f"]}},
+    {"type":"Feature","id":"3c742bf4-c821-5520-8452-f37d8b22494f","geometry":{"type":"Point","coordinates":[-42,-6]},"properties":{"name":"Gate Probe Hall","layer":"microelectronics","kind":"microelectronics-facility","country":"Ilyndor","placement":"diagram-marker","map_id":"ME07","facility_type":"Wafer sort and dicing","operator":"CinderFoundry Group","products":["Lumen L4 die"],"supplier_ids":["48efd0d5-3dd9-555f-84c8-cc6c7c4e6081"],"recipient_ids":["533da98c-b719-52d3-8a4d-615e58f2598e"]}},
+    {"type":"Feature","id":"533da98c-b719-52d3-8a4d-615e58f2598e","geometry":{"type":"Point","coordinates":[-25,-10]},"properties":{"name":"Gate Package Works","layer":"microelectronics","kind":"microelectronics-facility","country":"Ilyndor","placement":"diagram-marker","map_id":"ME08","facility_type":"CPU packaging and test","operator":"CinderFoundry Group","products":["Lumen L4 CPU"],"supplier_ids":["3c742bf4-c821-5520-8452-f37d8b22494f"],"recipient_ids":["c1dde40e-5838-5b05-bb82-c07e0eaa5df4","c7e2e93f-4674-5e35-a41b-0e8108f14328"]}},
+    {"type":"Feature","id":"d1f793f6-7aa3-5ec0-8d53-1f595b692026","geometry":{"type":"Point","coordinates":[58,-14]},"properties":{"name":"Shoal Memory Fab","layer":"microelectronics","kind":"microelectronics-facility","country":"Neruva Federation","placement":"diagram-marker","map_id":"ME09","facility_type":"Memory fabrication and packaging","operator":"Estuary Memory","products":["Shoal D8 DRAM","Shoal N4 NAND","Shoal V6 GDDR6"],"supplier_ids":["7287bc04-3f05-5514-be2a-0d17990e1a58"],"recipient_ids":["6630dca4-6963-553c-8335-67444cb364d6","ea68922a-a470-522a-8010-bc59974b898d"]}},
+    {"type":"Feature","id":"6630dca4-6963-553c-8335-67444cb364d6","geometry":{"type":"Point","coordinates":[78,-24]},"properties":{"name":"Strand Assembly","layer":"microelectronics","kind":"microelectronics-facility","country":"Neruva Federation","placement":"diagram-marker","map_id":"ME10","facility_type":"Module and drive assembly","operator":"Estuary Memory","products":["Shore 16 GB DIMM","Strand 1 TB SSD"],"supplier_ids":["d1f793f6-7aa3-5ec0-8d53-1f595b692026"],"recipient_ids":["c1dde40e-5838-5b05-bb82-c07e0eaa5df4","c7e2e93f-4674-5e35-a41b-0e8108f14328"]}},
+    {"type":"Feature","id":"ce67e1ac-e579-5979-8794-f3a293dc5755","geometry":{"type":"Point","coordinates":[50,-34]},"properties":{"name":"Reef Circuits","layer":"microelectronics","kind":"microelectronics-facility","country":"Brinax Collective","placement":"diagram-marker","map_id":"ME11","facility_type":"Printed circuit board plant","operator":"Tideglass Circuits","products":["Reef R4 board","Reef G2 board"],"supplier_ids":[],"recipient_ids":["661ea6a0-fdf5-5cea-8970-bf49bc7e8c7b","ea68922a-a470-522a-8010-bc59974b898d"]}},
+    {"type":"Feature","id":"661ea6a0-fdf5-5cea-8970-bf49bc7e8c7b","geometry":{"type":"Point","coordinates":[-8,-9]},"properties":{"name":"Corridor Board Works","layer":"microelectronics","kind":"microelectronics-facility","country":"Ilyndor","placement":"diagram-marker","map_id":"ME12","facility_type":"Motherboard assembly","operator":"CinderFoundry Group","products":["Reef R4 mainboard"],"supplier_ids":["ce67e1ac-e579-5979-8794-f3a293dc5755"],"recipient_ids":["c1dde40e-5838-5b05-bb82-c07e0eaa5df4","c7e2e93f-4674-5e35-a41b-0e8108f14328"]}},
+    {"type":"Feature","id":"eae9ccf9-785c-5df2-b2d6-fe51bc501072","geometry":{"type":"Point","coordinates":[6,15]},"properties":{"name":"Arbor Power Works","layer":"microelectronics","kind":"microelectronics-facility","country":"Velkar Republic","placement":"diagram-marker","map_id":"ME13","facility_type":"Power supply plant","operator":"Shalegate Industries","products":["Arbor P4 supply"],"supplier_ids":[],"recipient_ids":["c1dde40e-5838-5b05-bb82-c07e0eaa5df4","c7e2e93f-4674-5e35-a41b-0e8108f14328"]}},
+    {"type":"Feature","id":"ac20371a-311e-579e-a1a9-2c8f9ad20dcd","geometry":{"type":"Point","coordinates":[-5,25]},"properties":{"name":"Arbor Metalworks","layer":"microelectronics","kind":"microelectronics-facility","country":"Velkar Republic","placement":"diagram-marker","map_id":"ME14","facility_type":"Enclosure plant","operator":"Shalegate Industries","products":["Arbor T4 case"],"supplier_ids":[],"recipient_ids":["c1dde40e-5838-5b05-bb82-c07e0eaa5df4","c7e2e93f-4674-5e35-a41b-0e8108f14328"]}},
+    {"type":"Feature","id":"c1dde40e-5838-5b05-bb82-c07e0eaa5df4","geometry":{"type":"Point","coordinates":[11,-8]},"properties":{"name":"Lantern Systems","layer":"microelectronics","kind":"microelectronics-facility","country":"Ilyndor","placement":"diagram-marker","map_id":"ME15","facility_type":"Workstation assembly","operator":"CinderHarbor Group","products":["Lantern W4 workstation"],"supplier_ids":["533da98c-b719-52d3-8a4d-615e58f2598e","6630dca4-6963-553c-8335-67444cb364d6","661ea6a0-fdf5-5cea-8970-bf49bc7e8c7b","eae9ccf9-785c-5df2-b2d6-fe51bc501072","ac20371a-311e-579e-a1a9-2c8f9ad20dcd","ea68922a-a470-522a-8010-bc59974b898d"],"recipient_ids":["3405a0c1-08ff-5520-95bb-ab83c348f09d"]}},
+    {"type":"Feature","id":"c7e2e93f-4674-5e35-a41b-0e8108f14328","geometry":{"type":"Point","coordinates":[29,-14]},"properties":{"name":"Beacon Systems","layer":"microelectronics","kind":"microelectronics-facility","country":"Ilyndor","placement":"diagram-marker","map_id":"ME16","facility_type":"Server assembly","operator":"CinderLattice Group","products":["Beacon S4 server"],"supplier_ids":["533da98c-b719-52d3-8a4d-615e58f2598e","6630dca4-6963-553c-8335-67444cb364d6","661ea6a0-fdf5-5cea-8970-bf49bc7e8c7b","eae9ccf9-785c-5df2-b2d6-fe51bc501072","ac20371a-311e-579e-a1a9-2c8f9ad20dcd"],"recipient_ids":["c64864e0-14cb-5172-b05a-8a2b4489b1a6"]}},
+    {"type":"Feature","id":"27157372-c55d-5ab0-b212-c8cf3418e01f","geometry":{"type":"Point","coordinates":[80,67]},"properties":{"name":"Prism Studio","layer":"microelectronics","kind":"microelectronics-facility","country":"Orinthia","placement":"diagram-marker","map_id":"ME17","facility_type":"GPU design office","operator":"Soundline Design","products":["Prism G2 layout"],"supplier_ids":[],"recipient_ids":["012be645-8aed-55b7-b5bb-7cd82370787c"]}},
+    {"type":"Feature","id":"bb9446a9-9565-5dea-b1c8-dda6b12d2c14","geometry":{"type":"Point","coordinates":[48,46]},"properties":{"name":"East Mesa Fab","layer":"microelectronics","kind":"microelectronics-facility","country":"Caelum Protectorate","placement":"diagram-marker","map_id":"ME18","facility_type":"Graphics foundry","operator":"Mesa Semiconductor","products":["Prism G2 wafer"],"process_node_nm":12,"supplier_ids":["7287bc04-3f05-5514-be2a-0d17990e1a58","012be645-8aed-55b7-b5bb-7cd82370787c"],"recipient_ids":["6d7f6b90-7bab-52f6-92ed-c2f385935b91"]}},
+    {"type":"Feature","id":"6d7f6b90-7bab-52f6-92ed-c2f385935b91","geometry":{"type":"Point","coordinates":[37,-30]},"properties":{"name":"Inlet Package Works","layer":"microelectronics","kind":"microelectronics-facility","country":"Brinax Collective","placement":"diagram-marker","map_id":"ME19","facility_type":"GPU packaging and test","operator":"Inlet Graphics","products":["Prism G2 GPU"],"supplier_ids":["bb9446a9-9565-5dea-b1c8-dda6b12d2c14"],"recipient_ids":["ea68922a-a470-522a-8010-bc59974b898d"]}},
+    {"type":"Feature","id":"ea68922a-a470-522a-8010-bc59974b898d","geometry":{"type":"Point","coordinates":[57,-44]},"properties":{"name":"Inlet Card Works","layer":"microelectronics","kind":"microelectronics-facility","country":"Brinax Collective","placement":"diagram-marker","map_id":"ME20","facility_type":"Graphics card assembly","operator":"Inlet Graphics","products":["Prism G2 graphics card"],"supplier_ids":["d1f793f6-7aa3-5ec0-8d53-1f595b692026","ce67e1ac-e579-5979-8794-f3a293dc5755","6d7f6b90-7bab-52f6-92ed-c2f385935b91"],"recipient_ids":["c1dde40e-5838-5b05-bb82-c07e0eaa5df4"]}},
     {"type":"Feature","id":"41711bf5-d46a-5e6c-8c53-9a3fe972f690","geometry":{"type":"Point","coordinates":[31.1246,39.4648]},"properties":{"name":"High Mesa Air Base","layer":"military-aviation","kind":"military-airfield","country":"Caelum Protectorate","placement":"diagram-marker"}},
     {"type":"Feature","id":"46daf5c1-7b9f-56bf-8a1b-fd162de8b6b5","geometry":{"type":"Point","coordinates":[-5.116,-9.8781]},"properties":{"name":"Corridor Support Airfield","layer":"military-aviation","kind":"military-airfield","country":"Ilyndor","placement":"diagram-marker"}},
     {"type":"Feature","id":"8a6b5411-9044-5185-ac39-6ad030d81376","geometry":{"type":"Point","coordinates":[52.0326,-44.7248]},"properties":{"name":"Copper Shoal Air Base","layer":"military-aviation","kind":"military-airfield","country":"Brinax Collective","placement":"diagram-marker"}},
@@ -490,7 +511,7 @@
   const namespace = "http://www.w3.org/2000/svg";
   const colors = {
     world: "#f7dfa9", agriculture: "#c5e87d", aviation: "#a0dae9", "civil-humanitarian": "#ffbdaa",
-    datacenters: "#ddbff5", electricity: "#f8c879", "military-aviation": "#f2aaa8",
+    datacenters: "#ddbff5", electricity: "#f8c879", microelectronics: "#8ef0ec", "military-aviation": "#f2aaa8",
     army: "#c1dc8a", "arms-manufacturers": "#ffb48e", navy: "#79d7eb", "air-force": "#a4c5ff", "space-force": "#dbb8f7",
     marines: "#ffb399", "coast-guard": "#f8c97d",
     "oil-refining": "#ffc1a0", "satellite-communications": "#a3dec6", "satellite-navigation": "#bdbaff",
@@ -652,18 +673,19 @@
       }
       if (props.magnitude_mw !== undefined) addDetail(list, "Simulated magnitude", "Mw " + props.magnitude_mw);
     }
-    if (props.layer === "agriculture") {
-      addDetail(list, "Facility type", props.facility_type);
-      addDetail(list, "Commodity", props.commodity);
-      addDetail(list, "Product", props.product);
-      if (props.supplier_id) addDetail(list, "Supplied by", siteLinks([props.supplier_id]));
-      if (props.recipient_ids) addDetail(list, "Supplies", siteLinks(props.recipient_ids));
+    if (props.facility_type) addDetail(list, "Facility type", props.facility_type);
+    if (props.owner) addDetail(list, "Owner", props.owner);
+    if (props.operator) addDetail(list, "Operator", props.operator);
+    if (props.layer === "arms-manufacturers" && props.host_id) {
+      addDetail(list, "Host", featureById.get(props.host_id).properties.name);
     }
-    if (props.layer === "arms-manufacturers") {
-      addDetail(list, "Facility type", props.facility_type);
-      addDetail(list, "Owner", props.owner);
-      addDetail(list, "Operator", props.operator);
-      if (props.host_id) addDetail(list, "Host", featureById.get(props.host_id).properties.name);
+    if (props.layer === "agriculture" || props.layer === "microelectronics") {
+      if (props.commodity) addDetail(list, "Commodity", props.commodity);
+      if (props.process_node_nm) addDetail(list, "Process node", props.process_node_nm + " nm");
+      addDetail(list, "Output", props.products?.join(", ") || props.product);
+      const suppliers = props.supplier_ids || (props.supplier_id ? [props.supplier_id] : []);
+      if (suppliers.length) addDetail(list, "Supplied by", siteLinks(suppliers));
+      if (props.recipient_ids?.length) addDetail(list, "Supplies", siteLinks(props.recipient_ids));
     }
     if (props.service_model) {
       addDetail(list, "Organization", props.service_model);
@@ -716,6 +738,9 @@
     const matches = data.features.filter(({id, properties}) =>
       [id, properties.name, properties.country, properties.near_country, data.layers[properties.layer],
         properties.owner, properties.operator, properties.facility_type, properties.commodity, properties.product,
+        ...(properties.products || []),
+        properties.process_node_nm && properties.process_node_nm + " nm",
+        properties.process_node_nm && properties.process_node_nm + "nm",
         properties.map_id, properties.route_id, properties.circuit_id, properties.feed_id]
         .some(value => value && value.toLowerCase().includes(query)));
     for (const feature of matches.slice(0, 40)) {

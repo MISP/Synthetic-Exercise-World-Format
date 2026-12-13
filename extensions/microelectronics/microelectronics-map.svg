@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 758" role="img" aria-labelledby="title description">
+  <title id="title">Nacre · Microelectronics</title>
+  <desc id="description">Twenty manufacturing sites in six countries. The CPU and GPU foundries in Caelum supply separate assembly lines.</desc>
+  <style>
+    text { font-family: "DejaVu Sans", sans-serif; fill: #eef5f4; }
+    .tick text { font-size: 13px; fill: #a6bcc9; }
+    .tick path { stroke: #567384; stroke-opacity: .46; stroke-dasharray: 3 5; }
+    .land { stroke-width: 1.6; stroke-linejoin: round; fill-rule: evenodd; }
+    .marker circle { stroke: #101e29; stroke-width: 3; }
+    .marker text, .badge text { text-anchor: middle; fill: #0c1b24; font-size: 14px; font-weight: 800; }
+    .name { font-size: 17px; font-weight: 600; }
+    .detail { font-size: 15px; fill: #c5d6df; text-anchor: end; }
+    .caption { font-size: 16px; fill: #bdd2de; }
+  </style>
+  <rect width="1320" height="758" fill="#101b25"/>
+  <path d="M 40,39 H 126" stroke="#88e2d7" stroke-width="4"/>
+  <text x="40" y="95" font-size="49" font-weight="750">Nacre · Microelectronics</text>
+  <text x="41" y="126" font-size="19">Twenty sites across six countries connect silicon producers, chip designers and computer manufacturers.</text>
+  <rect x="40" y="149" width="766" height="548" rx="14" fill="#182c3b" stroke="#3b5666"/>
+  <g class="tick">
+    <path d="M 138,170 V 675"/><text x="138" y="171" text-anchor="middle">60°W</text>
+    <path d="M 247.5,170 V 675"/><text x="247.5" y="171" text-anchor="middle">30°W</text>
+    <path d="M 357,170 V 675"/><text x="357" y="171" text-anchor="middle">0°</text>
+    <path d="M 466.5,170 V 675"/><text x="466.5" y="171" text-anchor="middle">30°E</text>
+    <path d="M 576,170 V 675"/><text x="576" y="171" text-anchor="middle">60°E</text>
+    <path d="M 685.5,170 V 675"/><text x="685.5" y="171" text-anchor="middle">90°E</text>
+    <path d="M 55,586.5 H 794"/><text x="57" y="582.5">30°S</text>
+    <path d="M 55,477 H 794"/><text x="57" y="473">0°</text>
+    <path d="M 55,367.5 H 794"/><text x="57" y="363.5">30°N</text>
+    <path d="M 55,258 H 794"/><text x="57" y="254">60°N</text>
+  </g>
+  <g class="land">
+    <path id="land-cb97ba71-e477-4acb-9470-10f3e6c9e1a9" d="M 108.80,349.25 L 130.70,363.85 L 174.50,385.75 L 247.50,411.30 L 338.75,323.70 L 386.20,287.20 L 327.80,236.10 L 265.75,214.20 L 200.05,225.15 L 163.55,254.35 L 127.05,301.80 Z" fill="#243b4a" stroke="#526d7d"><title>Asterin Union</title></path>
+    <path id="land-c4be7f53-6d08-4472-8480-49ccb7946e78" d="M 265.75,214.20 L 327.80,236.10 L 400.80,250.70 L 484.75,258.00 L 546.80,254.35 L 539.50,221.50 L 473.80,188.65 L 393.50,177.70 L 316.85,188.65 Z" fill="#243b4a" stroke="#526d7d"><title>Soreth Dominion</title></path>
+    <path id="land-4a600b9f-b843-446f-a234-415aded47e1b" d="M 338.75,323.70 L 378.90,356.55 L 459.20,367.50 L 539.50,363.85 L 561.40,320.05 L 546.80,276.25 L 484.75,258.00 L 386.20,287.20 Z" fill="#325366" stroke="#90b3c5"><title>Caelum Protectorate</title></path>
+    <path id="land-74d2286a-1b87-4984-8dd1-c5bd466ecca5" d="M 586.95,294.50 L 601.55,323.70 L 638.05,327.35 L 656.30,301.80 L 641.70,276.25 L 605.20,268.95 Z M 652.65,258.00 L 663.60,294.50 L 692.80,290.85 L 700.10,265.30 L 678.20,247.05 Z M 623.45,232.45 L 630.75,254.35 L 656.30,258.00 L 678.20,243.40 L 670.90,221.50 L 641.70,214.20 Z M 568.70,247.05 L 576.00,265.30 L 601.55,261.65 L 608.85,239.75 L 586.95,232.45 Z M 696.45,334.65 L 692.80,360.20 L 718.35,367.50 L 736.60,345.60 L 722.00,323.70 Z M 605.20,363.85 L 616.15,382.10 L 649.00,378.45 L 656.30,356.55 L 630.75,345.60 Z M 543.15,305.45 L 546.80,323.70 L 568.70,323.70 L 576.00,305.45 L 561.40,290.85 Z" fill="#325366" stroke="#90b3c5"><title>Orinthia</title></path>
+    <path id="land-e4cd09cc-7be7-46ef-8989-5b9a812b49fe" d="M 247.50,411.30 L 203.70,436.85 L 254.80,458.75 L 320.50,477.00 L 411.75,462.40 L 437.30,404.00 L 459.20,367.50 L 378.90,356.55 L 338.75,323.70 Z" fill="#325366" stroke="#90b3c5"><title>Velkar Republic</title></path>
+    <path id="land-970fd807-b09e-4379-9a44-bebc5d0b9869" d="M 459.20,367.50 L 437.30,404.00 L 503.00,498.90 L 608.85,513.50 L 641.70,491.60 L 670.90,433.20 L 630.75,363.85 L 561.40,320.05 L 539.50,363.85 Z" fill="#243b4a" stroke="#526d7d"><title>Thyros Commonwealth</title></path>
+    <path id="land-1e875520-fb3e-4d26-a982-44a5fb7f9375" d="M 156.25,517.15 L 225.60,550.00 L 327.80,542.70 L 462.85,564.60 L 535.85,535.40 L 503.00,498.90 L 411.75,462.40 L 320.50,477.00 L 254.80,458.75 L 203.70,436.85 Z" fill="#325366" stroke="#90b3c5"><title>Ilyndor</title></path>
+    <path id="land-cfe1b22e-38b5-4077-bb90-b2bc5fedb965" d="M 503.00,498.90 L 535.85,535.40 L 601.55,557.30 L 641.70,604.75 L 685.50,590.15 L 670.90,542.70 L 608.85,513.50 Z" fill="#325366" stroke="#90b3c5"><title>Neruva Federation</title></path>
+    <path id="land-91f273f8-66c0-446f-bdb2-4233fd0c55ef" d="M 473.80,641.25 L 513.95,663.15 L 597.90,655.85 L 641.70,604.75 L 601.55,557.30 L 535.85,535.40 L 462.85,564.60 Z" fill="#325366" stroke="#90b3c5"><title>Brinax Collective</title></path>
+    <path id="land-54670ad5-49fe-4d0c-8a81-84b06a8b5050" d="M 97.85,604.75 L 130.70,633.95 L 229.25,655.85 L 371.60,666.80 L 473.80,641.25 L 462.85,564.60 L 327.80,542.70 L 225.60,550.00 L 156.25,517.15 Z" fill="#243b4a" stroke="#526d7d"><title>Quenari League</title></path>
+  </g>
+  <g class="marker">
+    <g id="site-f4ecfb1a-0a34-5f1a-b01e-dff970e9e7b0" transform="translate(269.40 414.95)"><title>ME01 · Ridge Smelter · Velkar Republic</title><circle r="16" fill="#88e2d7"/><text y="5">01</text></g>
+    <g id="site-ca1fe4d6-bce1-5071-9c52-55beaf3ee7f8" transform="translate(400.80 316.40)"><title>ME02 · Mesa Purification · Caelum Protectorate</title><circle r="16" fill="#88e2d7"/><text y="5">02</text></g>
+    <g id="site-7287bc04-3f05-5514-be2a-0d17990e1a58" transform="translate(477.45 298.15)"><title>ME03 · Crest Wafer Works · Caelum Protectorate</title><circle r="16" fill="#88e2d7"/><text y="5">03</text></g>
+    <g id="site-e3168bb9-f7fc-525f-afd2-707d4703b604" transform="translate(616.15 298.15)"><title>ME04 · Soundline Studio · Orinthia</title><circle r="16" fill="#88e2d7"/><text y="5">04</text></g>
+    <g id="site-012be645-8aed-55b7-b5bb-7cd82370787c" transform="translate(674.55 276.25)"><title>ME05 · Beacon Mask Shop · Orinthia</title><circle r="16" fill="#9ec9ff"/><text y="5">05</text></g>
+    <g id="site-48efd0d5-3dd9-555f-84c8-cc6c7c4e6081" transform="translate(488.40 345.60)"><title>ME06 · High Mesa Fab · Caelum Protectorate</title><circle r="16" fill="#9ec9ff"/><text y="5">06</text></g>
+    <g id="site-3c742bf4-c821-5520-8452-f37d8b22494f" transform="translate(203.70 498.90)"><title>ME07 · Gate Probe Hall · Ilyndor</title><circle r="16" fill="#9ec9ff"/><text y="5">07</text></g>
+    <g id="site-533da98c-b719-52d3-8a4d-615e58f2598e" transform="translate(265.75 513.50)"><title>ME08 · Gate Package Works · Ilyndor</title><circle r="16" fill="#9ec9ff"/><text y="5">08</text></g>
+    <g id="site-d1f793f6-7aa3-5ec0-8d53-1f595b692026" transform="translate(568.70 528.10)"><title>ME09 · Shoal Memory Fab · Neruva Federation</title><circle r="16" fill="#ebbcff"/><text y="5">09</text></g>
+    <g id="site-6630dca4-6963-553c-8335-67444cb364d6" transform="translate(641.70 564.60)"><title>ME10 · Strand Assembly · Neruva Federation</title><circle r="16" fill="#ebbcff"/><text y="5">10</text></g>
+    <g id="site-ce67e1ac-e579-5979-8794-f3a293dc5755" transform="translate(539.50 601.10)"><title>ME11 · Reef Circuits · Brinax Collective</title><circle r="16" fill="#ebbcff"/><text y="5">11</text></g>
+    <g id="site-661ea6a0-fdf5-5cea-8970-bf49bc7e8c7b" transform="translate(327.80 509.85)"><title>ME12 · Corridor Board Works · Ilyndor</title><circle r="16" fill="#ebbcff"/><text y="5">12</text></g>
+    <g id="site-eae9ccf9-785c-5df2-b2d6-fe51bc501072" transform="translate(378.90 422.25)"><title>ME13 · Arbor Power Works · Velkar Republic</title><circle r="16" fill="#ffd07c"/><text y="5">13</text></g>
+    <g id="site-ac20371a-311e-579e-a1a9-2c8f9ad20dcd" transform="translate(338.75 385.75)"><title>ME14 · Arbor Metalworks · Velkar Republic</title><circle r="16" fill="#ffd07c"/><text y="5">14</text></g>
+    <g id="site-c1dde40e-5838-5b05-bb82-c07e0eaa5df4" transform="translate(397.15 506.20)"><title>ME15 · Lantern Systems · Ilyndor</title><circle r="16" fill="#ffd07c"/><text y="5">15</text></g>
+    <g id="site-c7e2e93f-4674-5e35-a41b-0e8108f14328" transform="translate(462.85 528.10)"><title>ME16 · Beacon Systems · Ilyndor</title><circle r="16" fill="#ffd07c"/><text y="5">16</text></g>
+    <g id="site-27157372-c55d-5ab0-b212-c8cf3418e01f" transform="translate(649.00 232.45)"><title>ME17 · Prism Studio · Orinthia</title><circle r="16" fill="#ff9e92"/><text y="5">17</text></g>
+    <g id="site-bb9446a9-9565-5dea-b1c8-dda6b12d2c14" transform="translate(532.20 309.10)"><title>ME18 · East Mesa Fab · Caelum Protectorate</title><circle r="16" fill="#ff9e92"/><text y="5">18</text></g>
+    <g id="site-6d7f6b90-7bab-52f6-92ed-c2f385935b91" transform="translate(492.05 586.50)"><title>ME19 · Inlet Package Works · Brinax Collective</title><circle r="16" fill="#ff9e92"/><text y="5">19</text></g>
+    <g id="site-ea68922a-a470-522a-8010-bc59974b898d" transform="translate(565.05 637.60)"><title>ME20 · Inlet Card Works · Brinax Collective</title><circle r="16" fill="#ff9e92"/><text y="5">20</text></g>
+  </g>
+  <rect x="828" y="149" width="452" height="548" rx="14" fill="#162632" stroke="#3b5666"/>
+  <g transform="translate(0 170.0)">
+    <g class="badge" transform="translate(860 0)"><circle r="11.8" fill="#88e2d7"/><text y="5">01</text></g>
+    <text class="name" x="883" y="6">Ridge Smelter</text>
+    <text class="detail" x="1257" y="6">Silicon</text>
+  </g>
+  <g transform="translate(0 195.5)">
+    <g class="badge" transform="translate(860 0)"><circle r="11.8" fill="#88e2d7"/><text y="5">02</text></g>
+    <text class="name" x="883" y="6">Mesa Purification</text>
+    <text class="detail" x="1257" y="6">Polysilicon</text>
+  </g>
+  <g transform="translate(0 221.0)">
+    <g class="badge" transform="translate(860 0)"><circle r="11.8" fill="#88e2d7"/><text y="5">03</text></g>
+    <text class="name" x="883" y="6">Crest Wafer Works</text>
+    <text class="detail" x="1257" y="6">Blank wafers</text>
+  </g>
+  <g transform="translate(0 246.5)">
+    <g class="badge" transform="translate(860 0)"><circle r="11.8" fill="#88e2d7"/><text y="5">04</text></g>
+    <text class="name" x="883" y="6">Soundline Studio</text>
+    <text class="detail" x="1257" y="6">CPU design</text>
+  </g>
+  <path d="M 850,261.0 H 1258" stroke="#3b5666"/>
+  <g transform="translate(0 277.0)">
+    <g class="badge" transform="translate(860 0)"><circle r="11.8" fill="#9ec9ff"/><text y="5">05</text></g>
+    <text class="name" x="883" y="6">Beacon Mask Shop</text>
+    <text class="detail" x="1257" y="6">Photomasks</text>
+  </g>
+  <g transform="translate(0 302.5)">
+    <g class="badge" transform="translate(860 0)"><circle r="11.8" fill="#9ec9ff"/><text y="5">06</text></g>
+    <text class="name" x="883" y="6">High Mesa Fab</text>
+    <text class="detail" x="1257" y="6">7 nm CPU fab</text>
+  </g>
+  <g transform="translate(0 328.0)">
+    <g class="badge" transform="translate(860 0)"><circle r="11.8" fill="#9ec9ff"/><text y="5">07</text></g>
+    <text class="name" x="883" y="6">Gate Probe Hall</text>
+    <text class="detail" x="1257" y="6">Wafer sort</text>
+  </g>
+  <g transform="translate(0 353.5)">
+    <g class="badge" transform="translate(860 0)"><circle r="11.8" fill="#9ec9ff"/><text y="5">08</text></g>
+    <text class="name" x="883" y="6">Gate Package Works</text>
+    <text class="detail" x="1257" y="6">Tested CPUs</text>
+  </g>
+  <path d="M 850,368.0 H 1258" stroke="#3b5666"/>
+  <g transform="translate(0 384.0)">
+    <g class="badge" transform="translate(860 0)"><circle r="11.8" fill="#ebbcff"/><text y="5">09</text></g>
+    <text class="name" x="883" y="6">Shoal Memory Fab</text>
+    <text class="detail" x="1257" y="6">DRAM and flash</text>
+  </g>
+  <g transform="translate(0 409.5)">
+    <g class="badge" transform="translate(860 0)"><circle r="11.8" fill="#ebbcff"/><text y="5">10</text></g>
+    <text class="name" x="883" y="6">Strand Assembly</text>
+    <text class="detail" x="1257" y="6">DIMMs and SSDs</text>
+  </g>
+  <g transform="translate(0 435.0)">
+    <g class="badge" transform="translate(860 0)"><circle r="11.8" fill="#ebbcff"/><text y="5">11</text></g>
+    <text class="name" x="883" y="6">Reef Circuits</text>
+    <text class="detail" x="1257" y="6">Bare boards</text>
+  </g>
+  <g transform="translate(0 460.5)">
+    <g class="badge" transform="translate(860 0)"><circle r="11.8" fill="#ebbcff"/><text y="5">12</text></g>
+    <text class="name" x="883" y="6">Corridor Board Works</text>
+    <text class="detail" x="1257" y="6">Mainboards</text>
+  </g>
+  <path d="M 850,475.0 H 1258" stroke="#3b5666"/>
+  <g transform="translate(0 491.0)">
+    <g class="badge" transform="translate(860 0)"><circle r="11.8" fill="#ffd07c"/><text y="5">13</text></g>
+    <text class="name" x="883" y="6">Arbor Power Works</text>
+    <text class="detail" x="1257" y="6">Power supplies</text>
+  </g>
+  <g transform="translate(0 516.5)">
+    <g class="badge" transform="translate(860 0)"><circle r="11.8" fill="#ffd07c"/><text y="5">14</text></g>
+    <text class="name" x="883" y="6">Arbor Metalworks</text>
+    <text class="detail" x="1257" y="6">Tower cases</text>
+  </g>
+  <g transform="translate(0 542.0)">
+    <g class="badge" transform="translate(860 0)"><circle r="11.8" fill="#ffd07c"/><text y="5">15</text></g>
+    <text class="name" x="883" y="6">Lantern Systems</text>
+    <text class="detail" x="1257" y="6">Workstations</text>
+  </g>
+  <g transform="translate(0 567.5)">
+    <g class="badge" transform="translate(860 0)"><circle r="11.8" fill="#ffd07c"/><text y="5">16</text></g>
+    <text class="name" x="883" y="6">Beacon Systems</text>
+    <text class="detail" x="1257" y="6">Servers</text>
+  </g>
+  <path d="M 850,582.0 H 1258" stroke="#3b5666"/>
+  <g transform="translate(0 598.0)">
+    <g class="badge" transform="translate(860 0)"><circle r="11.8" fill="#ff9e92"/><text y="5">17</text></g>
+    <text class="name" x="883" y="6">Prism Studio</text>
+    <text class="detail" x="1257" y="6">GPU design</text>
+  </g>
+  <g transform="translate(0 623.5)">
+    <g class="badge" transform="translate(860 0)"><circle r="11.8" fill="#ff9e92"/><text y="5">18</text></g>
+    <text class="name" x="883" y="6">East Mesa Fab</text>
+    <text class="detail" x="1257" y="6">12 nm GPU fab</text>
+  </g>
+  <g transform="translate(0 649.0)">
+    <g class="badge" transform="translate(860 0)"><circle r="11.8" fill="#ff9e92"/><text y="5">19</text></g>
+    <text class="name" x="883" y="6">Inlet Package Works</text>
+    <text class="detail" x="1257" y="6">Tested GPUs</text>
+  </g>
+  <g transform="translate(0 674.5)">
+    <g class="badge" transform="translate(860 0)"><circle r="11.8" fill="#ff9e92"/><text y="5">20</text></g>
+    <text class="name" x="883" y="6">Inlet Card Works</text>
+    <text class="detail" x="1257" y="6">Graphics cards</text>
+  </g>
+  <circle cx="50" cy="727" r="7" fill="#88e2d7"/><text class="caption" x="66" y="733">Silicon and design</text>
+  <circle cx="272" cy="727" r="7" fill="#9ec9ff"/><text class="caption" x="288" y="733">Masks and CPUs</text>
+  <circle cx="485" cy="727" r="7" fill="#ebbcff"/><text class="caption" x="501" y="733">Memory and boards</text>
+  <circle cx="735" cy="727" r="7" fill="#ffd07c"/><text class="caption" x="751" y="733">Power and systems</text>
+  <circle cx="1000" cy="727" r="7" fill="#ff9e92"/><text class="caption" x="1016" y="733">GPUs and graphics cards</text>
+  <text x="1278" y="92" text-anchor="end" font-size="20" style="fill:#88e2d7">FACILITY REGISTER  /  ME01–ME20</text>
+</svg>

@@ -61,6 +61,7 @@ The `almanac-edition` record lists one example from each remaining extension. Th
 | [Data centers](../datacenters/README.md#misp-galaxy) | NeutralGrid Colocation |
 | [Electricity](../electricity/README.md#misp-galaxy) | Northwind Farms |
 | [Marines](../marines/README.md#misp-galaxy) | Delta Marines Detachment |
+| [Microelectronics and computer manufacturing](../microelectronics/README.md#misp-galaxy) | Lantern W4 workstation |
 | [Military aviation](../military-aviation/README.md#misp-galaxy) | Sound Stores Service |
 | [Navy](../navy/README.md#misp-galaxy) | Orinthia Sound Navy |
 | [Oil refining](../oil-refining/README.md#misp-galaxy) | Brinax Collective petroleum profile |

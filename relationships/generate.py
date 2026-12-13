@@ -30,6 +30,13 @@ INVERSES = {
     "monitors": "observed-by",
 }
 INVERSES.update({b: a for a, b in INVERSES.items()})
+# These roles are reciprocal in the microelectronics catalogue only.
+PRODUCT_INVERSES = {
+    "manufactures": "manufactured-by",
+    "manufactured-by": "manufactures",
+    "uses": "used-by",
+    "used-by": "uses",
+}
 
 
 def read(path):
@@ -133,6 +140,8 @@ def audit(root, base_path):
         if group != records[dst]["group"]:
             continue
         inverse = INVERSES.get(role)
+        if group == "exercise-world-microelectronics":
+            inverse = PRODUCT_INVERSES.get(role, inverse)
         if inverse and (dst, inverse, src) not in edges:
             errors.append(f"{context}: {role} → {dst} missing reverse {inverse}")
         if role == "coordinates-with" and (dst, role, src) not in edges:
