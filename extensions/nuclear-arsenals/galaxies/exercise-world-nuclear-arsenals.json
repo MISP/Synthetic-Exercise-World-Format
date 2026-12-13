@@ -1,0 +1,9 @@
+{
+  "description": "Fictional national nuclear arsenal declarations and the public index of the first Nacre Almanac.",
+  "icon": "book",
+  "name": "Synthetic Exercise World - Nuclear Arsenals",
+  "namespace": "misp",
+  "type": "exercise-world-nuclear-arsenals",
+  "uuid": "fdf4ae9a-54fa-5020-bc80-dabc4691634e",
+  "version": 1
+}

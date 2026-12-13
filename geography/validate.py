@@ -13,12 +13,13 @@ ROOT = HERE.parent
 DATA_START = '<script id="atlas-data" type="application/json">\n'
 DATA_END = "\n</script>"
 NON_GEOGRAPHIC = {
-    "aircraft-type", "facility-company", "fictional-ethnicity", "fictional-religion",
+    "almanac-edition", "aircraft-type", "facility-company", "fictional-ethnicity", "fictional-religion",
     "military-aircraft-type", "navigation-coverage-snapshot", "navigation-interference-exercise",
     "satellite-link", "satellite-navigation-service", "satellite-service",
 }
 COUNTRY_REFERENCES = {
     "country-flag": "represents",
+    "nuclear-arsenal-declaration": "profiles-country",
     "petroleum-country-profile": "profiles-country",
 }
 
@@ -212,6 +213,17 @@ def main():
                     assert float(meta["depth-km"][0]) == depth, entry
             else:
                 assert "longitude" not in meta and "latitude" not in meta, entry
+
+    # A declaration and its flag must both refer to the named country's polygon.
+    for entry in records.values():
+        meta = entry["meta"]
+        if meta["entity-type"] == ["nuclear-arsenal-declaration"]:
+            flag_id, = targets(entry, "illustrated-by")
+            flag = records[flag_id]["meta"]
+            assert flag["entity-type"] == ["country-flag"], entry
+            assert meta["geographic-feature-id"] == flag["geographic-feature-id"] == [
+                countries[meta["country"]]["id"]
+            ], entry
 
     capitals = {}
     for ident, feature in features.items():

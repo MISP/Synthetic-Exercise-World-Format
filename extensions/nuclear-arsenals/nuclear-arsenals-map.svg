@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1320 758" role="img" aria-labelledby="title description">
+  <title id="title">Nacre · Nuclear arsenal declarations</title>
+  <desc id="description">Country boundaries shaded by reporting status. Eight figures total 180. Soreth withheld its total and Quenari sent no return.</desc>
+  <style>
+    text { font-family: "DejaVu Sans", sans-serif; fill: #eef5f4; }
+    .tick text { font-size: 13px; fill: #a6bcc9; }
+    .tick path { stroke: #567384; stroke-opacity: .46; stroke-dasharray: 3 5; }
+    .land { stroke-width: 1.6; stroke-linejoin: round; fill-rule: evenodd; }
+    .key { font-size: 18px; font-weight: 700; text-anchor: middle; }
+    .name { font-size: 17px; font-weight: 600; }
+    .number { font-size: 15px; fill: #a6bcc9; }
+    .total { font-size: 18px; text-anchor: end; font-weight: 700; }
+    .published { fill: #84dfce; }
+    .withheld { fill: #ffc97a; }
+    .missing { fill: #c5bbf7; }
+  </style>
+  <defs>
+    <symbol id="flag-asterin-union" viewBox="0 0 150 100">
+      <rect width="150" height="100" fill="#112b4b" />
+      <path d="M 0,0 H 31 L 77,50 31,100 H 0 L 45,50 Z" fill="#56d2e1" />
+      <path d="M 112,24 117,40 126,36 122,45 138,50 122,55 126,64 117,60 112,76              107,60 98,64 102,55 86,50 102,45 98,36 107,40 Z" fill="#ffc96a" />
+    </symbol>
+    <symbol id="flag-brinax-collective" viewBox="0 0 150 100">
+      <rect width="150" height="100" fill="#215145" />
+      <rect y="81" width="150" height="19" fill="#79d2b2" />
+      <path d="M 75,15 94,26 94,48 75,59 56,48 56,26 Z M 56,37 37,48 37,70 56,81 75,70 75,59 M 94,37 113,48 113,70 94,81 75,70" fill="none" stroke="#ffde99" stroke-width="4" stroke-linejoin="round" />
+    </symbol>
+    <symbol id="flag-caelum-protectorate" viewBox="0 0 150 100">
+      <rect width="150" height="100" fill="#45478e" />
+      <circle cx="108" cy="31" r="11" fill="#ffcb7f" />
+      <path d="M 0,100 52,38 73,64 87,50 130,100 Z" fill="#e6ecfa" />
+      <path d="M 22,100 52,64 67,82 86,69 112,100 Z" fill="#94acd9" />
+    </symbol>
+    <symbol id="flag-ilyndor" viewBox="0 0 150 100">
+      <rect width="150" height="100" fill="#f3e7cc" />
+      <path d="M 0,0 H 44 V 100 H 0 Z M 106,0 H 150 V 100 H 106 Z" fill="#648777" />
+      <path d="M 40,65 V 50 L 75,33 110,50 V 65 M 34,64 H 116" fill="none" stroke="#223f39" stroke-width="5" />
+      <path d="M 49,63 H 101" stroke="#dca650" stroke-width="7" />
+    </symbol>
+    <symbol id="flag-neruva-federation" viewBox="0 0 150 100">
+      <rect width="150" height="100" fill="#8ce1df" />
+      <path d="M 0,85 38,76 75,86 113,76 150,85 V 100 H 0 Z" fill="#f3c77b" />
+      <path d="M 75,0 V 48 M 75,41 33,69 V 91 M 75,46 V 95 M 75,41 117,69 V 91" fill="none" stroke="#195365" stroke-width="10" stroke-linejoin="round" />
+    </symbol>
+    <symbol id="flag-orinthia" viewBox="0 0 150 100">
+      <rect width="150" height="100" fill="#174d59" />
+      <path d="M 0,76 Q 25,62 50,76 T 100,76 T 150,76 V 100 H 0 Z" fill="#69cbbb" />
+      <path d="M 39,37 49,47 39,57 29,47 Z M 75,21 87,33 75,45 63,33 Z M 111,37 121,47 111,57 101,47 Z" fill="#fff7de" />
+    </symbol>
+    <symbol id="flag-quenari-league" viewBox="0 0 150 100">
+      <rect width="150" height="100" fill="#512a64" />
+      <path d="M 0,100 H 150 V 56 L 0,88 Z" fill="#e47b70" />
+      <circle cx="94" cy="37" r="17" fill="#ffd27e" />
+      <path d="M 24,37 H 59 M 34,52 H 64" stroke="#ffd27e" stroke-width="4" stroke-linecap="round" />
+    </symbol>
+    <symbol id="flag-soreth-dominion" viewBox="0 0 150 100">
+      <rect width="150" height="100" fill="#eaf3f7" />
+      <path d="M 0,0 51,50 0,100 Z" fill="#2b465f" />
+      <path d="M 99,18 105,43 128,50 105,57 99,82 93,57 70,50 93,43 Z" fill="#387fa7" />
+      <circle cx="99" cy="50" r="4" fill="#eaf3f7" />
+    </symbol>
+    <symbol id="flag-thyros-commonwealth" viewBox="0 0 150 100">
+      <rect width="150" height="100" fill="#e8af53" />
+      <rect y="76" width="150" height="24" fill="#2f342d" />
+      <circle cx="75" cy="38" r="21" fill="none" stroke="#2f342d" stroke-width="6" />
+      <path d="M 75,19 V 57 M 56,38 H 94" stroke="#2f342d" stroke-width="6" />
+      <circle cx="75" cy="38" r="5" fill="#fff0c1" />
+    </symbol>
+    <symbol id="flag-velkar-republic" viewBox="0 0 150 100">
+      <rect width="150" height="100" fill="#752d49" />
+      <path d="M 0,63 H 31 V 69 H 44 V 77 H 57 V 85 H 93 V 77 H 106 V 69 H 119 V 63 H 150 V 100 H 0 Z" fill="#df9266" />
+      <path d="M 75,20 92,38 75,56 58,38 Z" fill="#fff2d5" />
+    </symbol>
+  </defs>
+  <rect width="1320" height="758" fill="#101b25"/>
+  <path d="M 40,39 H 126" stroke="#84dfce" stroke-width="4"/>
+  <text x="40" y="95" font-size="50" font-weight="750">Nacre · Nuclear arsenal declarations</text>
+  <text x="41" y="126" font-size="19" fill="#c5d6df">Eight countries published a total of 180. Two figures remain unknown.</text>
+  <text x="1280" y="93" text-anchor="end" font-size="17" class="published">NACRE ALMANAC  /  01</text>
+  <rect x="40" y="149" width="766" height="548" rx="14" fill="#182c3b" stroke="#3b5666"/>
+  <g class="tick">
+    <path d="M 138,170 V 675"/><text x="138" y="171" text-anchor="middle">60°W</text>
+    <path d="M 247.5,170 V 675"/><text x="247.5" y="171" text-anchor="middle">30°W</text>
+    <path d="M 357,170 V 675"/><text x="357" y="171" text-anchor="middle">0°</text>
+    <path d="M 466.5,170 V 675"/><text x="466.5" y="171" text-anchor="middle">30°E</text>
+    <path d="M 576,170 V 675"/><text x="576" y="171" text-anchor="middle">60°E</text>
+    <path d="M 685.5,170 V 675"/><text x="685.5" y="171" text-anchor="middle">90°E</text>
+    <path d="M 55,586.5 H 794"/><text x="57" y="582.5">30°S</text>
+    <path d="M 55,477 H 794"/><text x="57" y="473">0°</text>
+    <path d="M 55,367.5 H 794"/><text x="57" y="363.5">30°N</text>
+    <path d="M 55,258 H 794"/><text x="57" y="254">60°N</text>
+  </g>
+  <g class="land">
+    <path id="land-cb97ba71-e477-4acb-9470-10f3e6c9e1a9" d="M 108.80,349.25 L 130.70,363.85 L 174.50,385.75 L 247.50,411.30 L 338.75,323.70 L 386.20,287.20 L 327.80,236.10 L 265.75,214.20 L 200.05,225.15 L 163.55,254.35 L 127.05,301.80 Z" fill="#225a5c" stroke="#84dfce"><title>Asterin Union · 120</title></path>
+    <path id="land-91f273f8-66c0-446f-bdb2-4233fd0c55ef" d="M 473.80,641.25 L 513.95,663.15 L 597.90,655.85 L 641.70,604.75 L 601.55,557.30 L 535.85,535.40 L 462.85,564.60 Z" fill="#225a5c" stroke="#84dfce"><title>Brinax Collective · 0</title></path>
+    <path id="land-4a600b9f-b843-446f-a234-415aded47e1b" d="M 338.75,323.70 L 378.90,356.55 L 459.20,367.50 L 539.50,363.85 L 561.40,320.05 L 546.80,276.25 L 484.75,258.00 L 386.20,287.20 Z" fill="#225a5c" stroke="#84dfce"><title>Caelum Protectorate · 0</title></path>
+    <path id="land-1e875520-fb3e-4d26-a982-44a5fb7f9375" d="M 156.25,517.15 L 225.60,550.00 L 327.80,542.70 L 462.85,564.60 L 535.85,535.40 L 503.00,498.90 L 411.75,462.40 L 320.50,477.00 L 254.80,458.75 L 203.70,436.85 Z" fill="#225a5c" stroke="#84dfce"><title>Ilyndor · 0</title></path>
+    <path id="land-cfe1b22e-38b5-4077-bb90-b2bc5fedb965" d="M 503.00,498.90 L 535.85,535.40 L 601.55,557.30 L 641.70,604.75 L 685.50,590.15 L 670.90,542.70 L 608.85,513.50 Z" fill="#225a5c" stroke="#84dfce"><title>Neruva Federation · 0</title></path>
+    <path id="land-74d2286a-1b87-4984-8dd1-c5bd466ecca5" d="M 586.95,294.50 L 601.55,323.70 L 638.05,327.35 L 656.30,301.80 L 641.70,276.25 L 605.20,268.95 Z M 652.65,258.00 L 663.60,294.50 L 692.80,290.85 L 700.10,265.30 L 678.20,247.05 Z M 623.45,232.45 L 630.75,254.35 L 656.30,258.00 L 678.20,243.40 L 670.90,221.50 L 641.70,214.20 Z M 568.70,247.05 L 576.00,265.30 L 601.55,261.65 L 608.85,239.75 L 586.95,232.45 Z M 696.45,334.65 L 692.80,360.20 L 718.35,367.50 L 736.60,345.60 L 722.00,323.70 Z M 605.20,363.85 L 616.15,382.10 L 649.00,378.45 L 656.30,356.55 L 630.75,345.60 Z M 543.15,305.45 L 546.80,323.70 L 568.70,323.70 L 576.00,305.45 L 561.40,290.85 Z" fill="#225a5c" stroke="#84dfce"><title>Orinthia · 0</title></path>
+    <path id="land-54670ad5-49fe-4d0c-8a81-84b06a8b5050" d="M 97.85,604.75 L 130.70,633.95 L 229.25,655.85 L 371.60,666.80 L 473.80,641.25 L 462.85,564.60 L 327.80,542.70 L 225.60,550.00 L 156.25,517.15 Z" fill="#464065" stroke="#c5bbf7"><title>Quenari League · No return</title></path>
+    <path id="land-c4be7f53-6d08-4472-8480-49ccb7946e78" d="M 265.75,214.20 L 327.80,236.10 L 400.80,250.70 L 484.75,258.00 L 546.80,254.35 L 539.50,221.50 L 473.80,188.65 L 393.50,177.70 L 316.85,188.65 Z" fill="#6c4930" stroke="#ffc97a"><title>Soreth Dominion · Withheld</title></path>
+    <path id="land-970fd807-b09e-4379-9a44-bebc5d0b9869" d="M 459.20,367.50 L 437.30,404.00 L 503.00,498.90 L 608.85,513.50 L 641.70,491.60 L 670.90,433.20 L 630.75,363.85 L 561.40,320.05 L 539.50,363.85 Z" fill="#225a5c" stroke="#84dfce"><title>Thyros Commonwealth · 15</title></path>
+    <path id="land-e4cd09cc-7be7-46ef-8989-5b9a812b49fe" d="M 247.50,411.30 L 203.70,436.85 L 254.80,458.75 L 320.50,477.00 L 411.75,462.40 L 437.30,404.00 L 459.20,367.50 L 378.90,356.55 L 338.75,323.70 Z" fill="#225a5c" stroke="#84dfce"><title>Velkar Republic · 45</title></path>
+  </g>
+  <g class="key">
+    <text x="236" y="301">01</text>
+    <text x="547" y="606">02</text>
+    <text x="452" y="312">03</text>
+    <text x="324" y="508">04</text>
+    <text x="604" y="532">05</text>
+    <text x="615" y="304">06</text>
+    <text x="276" y="608">07</text>
+    <text x="402" y="215">08</text>
+    <text x="545" y="429">09</text>
+    <text x="319" y="414">10</text>
+  </g>
+  <rect x="830" y="149" width="450" height="548" rx="14" fill="#182c3b" stroke="#3b5666"/>
+  <text x="854" y="184" class="number">ID</text>
+  <text x="945" y="184" class="number">COUNTRY</text>
+  <text x="1257" y="184" class="number" text-anchor="end">DECLARATION</text>
+  <g transform="translate(0 226)">
+    <path d="M 851,-26 H 1260" stroke="#324d5f"/>
+    <text x="854" y="5" class="number">01</text>
+    <use xlink:href="#flag-asterin-union" x="890" y="-13" width="39" height="26"/>
+    <text x="945" y="6" class="name">Asterin Union</text>
+    <text x="1257" y="6" class="total published">120</text>
+  </g>
+  <g transform="translate(0 275)">
+    <path d="M 851,-26 H 1260" stroke="#324d5f"/>
+    <text x="854" y="5" class="number">02</text>
+    <use xlink:href="#flag-brinax-collective" x="890" y="-13" width="39" height="26"/>
+    <text x="945" y="6" class="name">Brinax Collective</text>
+    <text x="1257" y="6" class="total published">0</text>
+  </g>
+  <g transform="translate(0 324)">
+    <path d="M 851,-26 H 1260" stroke="#324d5f"/>
+    <text x="854" y="5" class="number">03</text>
+    <use xlink:href="#flag-caelum-protectorate" x="890" y="-13" width="39" height="26"/>
+    <text x="945" y="6" class="name">Caelum Protectorate</text>
+    <text x="1257" y="6" class="total published">0</text>
+  </g>
+  <g transform="translate(0 373)">
+    <path d="M 851,-26 H 1260" stroke="#324d5f"/>
+    <text x="854" y="5" class="number">04</text>
+    <use xlink:href="#flag-ilyndor" x="890" y="-13" width="39" height="26"/>
+    <text x="945" y="6" class="name">Ilyndor</text>
+    <text x="1257" y="6" class="total published">0</text>
+  </g>
+  <g transform="translate(0 422)">
+    <path d="M 851,-26 H 1260" stroke="#324d5f"/>
+    <text x="854" y="5" class="number">05</text>
+    <use xlink:href="#flag-neruva-federation" x="890" y="-13" width="39" height="26"/>
+    <text x="945" y="6" class="name">Neruva Federation</text>
+    <text x="1257" y="6" class="total published">0</text>
+  </g>
+  <g transform="translate(0 471)">
+    <path d="M 851,-26 H 1260" stroke="#324d5f"/>
+    <text x="854" y="5" class="number">06</text>
+    <use xlink:href="#flag-orinthia" x="890" y="-13" width="39" height="26"/>
+    <text x="945" y="6" class="name">Orinthia</text>
+    <text x="1257" y="6" class="total published">0</text>
+  </g>
+  <g transform="translate(0 520)">
+    <path d="M 851,-26 H 1260" stroke="#324d5f"/>
+    <text x="854" y="5" class="number">07</text>
+    <use xlink:href="#flag-quenari-league" x="890" y="-13" width="39" height="26"/>
+    <text x="945" y="6" class="name">Quenari League</text>
+    <text x="1257" y="6" class="total missing">No return</text>
+  </g>
+  <g transform="translate(0 569)">
+    <path d="M 851,-26 H 1260" stroke="#324d5f"/>
+    <text x="854" y="5" class="number">08</text>
+    <use xlink:href="#flag-soreth-dominion" x="890" y="-13" width="39" height="26"/>
+    <text x="945" y="6" class="name">Soreth Dominion</text>
+    <text x="1257" y="6" class="total withheld">Withheld</text>
+  </g>
+  <g transform="translate(0 618)">
+    <path d="M 851,-26 H 1260" stroke="#324d5f"/>
+    <text x="854" y="5" class="number">09</text>
+    <use xlink:href="#flag-thyros-commonwealth" x="890" y="-13" width="39" height="26"/>
+    <text x="945" y="6" class="name">Thyros Commonwealth</text>
+    <text x="1257" y="6" class="total published">15</text>
+  </g>
+  <g transform="translate(0 667)">
+    <path d="M 851,-26 H 1260" stroke="#324d5f"/>
+    <text x="854" y="5" class="number">10</text>
+    <use xlink:href="#flag-velkar-republic" x="890" y="-13" width="39" height="26"/>
+    <text x="945" y="6" class="name">Velkar Republic</text>
+    <text x="1257" y="6" class="total published">45</text>
+  </g>
+  <text x="41" y="732" font-size="16" class="published">●  Published figure</text>
+  <text x="242" y="732" font-size="16" class="withheld">●  Withheld</text>
+  <text x="389" y="732" font-size="16" class="missing">●  No return</text>
+  <text x="1280" y="732" text-anchor="end" class="number">Country numbers refer to directory rows. A zero is an explicit declaration.</text>
+</svg>
