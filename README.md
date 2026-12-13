@@ -261,7 +261,7 @@ In NACRE-03, investigate an invoice lure, distinguish object references from cor
 
 ## Extension relationships
 
-The graph shows 216 direct references across 21 extensions. The [relationship guide](relationships/README.md) shows how to read the graph and lists the incoming and outgoing references for each extension.
+The graph shows 222 direct references across 22 extensions. The [relationship guide](relationships/README.md) shows how to read the graph and lists the incoming and outgoing references for each extension.
 
 [Open the interactive explorer](relationships/explorer.html) or [view the overview graph](relationships/overview.svg). Select a line in the explorer to see the cluster names, relationship types and UUIDs behind it. The filters also cover links within each extension, links to the base world and Veyra.
 
@@ -290,6 +290,7 @@ Select a preview to open its full-size SVG. Each extension guide includes a tabl
 | <a href="extensions/space-force/space-force-map.svg"><img src="extensions/space-force/space-force-map.svg" alt="Nacre space force liaison locations by country" width="240"></a> | **[Space force](extensions/space-force/README.md)**<br>Three models for space-service liaison, with links to Waymark timing and navigation monitors. |
 | <a href="extensions/marines/marines-map.svg"><img src="extensions/marines/marines-map.svg" alt="Nacre marines liaison locations by country" width="240"></a> | **[Marines](extensions/marines/README.md)**<br>Marine contingents within three navies, with ship-to-shore relief and civil handoff links. |
 | <a href="extensions/coast-guard/coast-guard-map.svg"><img src="extensions/coast-guard/coast-guard-map.svg" alt="Nacre coast guard liaison locations by country" width="240"></a> | **[Coast guard](extensions/coast-guard/README.md)**<br>Military and civilian coast guard models, with rescue, safety, and port reception links. |
+| <a href="extensions/arms-manufacturers/arms-manufacturers-map.svg"><img src="extensions/arms-manufacturers/arms-manufacturers-map.svg" alt="Nacre directory of nine facilities by operator" width="240"></a> | **[Arms manufacturers](extensions/arms-manufacturers/README.md)**<br>Three fictional manufacturers, nine facilities and an exercise about distinguishing a site’s owner, operator and host. |
 | <a href="extensions/nuclear-arsenals/nuclear-arsenals-map.svg"><img src="extensions/nuclear-arsenals/nuclear-arsenals-map.svg" alt="Nacre map of national declaration status and published figures" width="240"></a> | **[Nuclear arsenal declarations](extensions/nuclear-arsenals/README.md)**<br>Ten fictional country records, an almanac index and a reporting exercise about the difference between zero and missing data. |
 | <a href="extensions/seismic/seismic-map.svg"><img src="extensions/seismic/seismic-map.svg" alt="Nacre map showing onshore and offshore faults, monitoring sites, Mount Vireth, and a simulated epicenter" width="240"></a> | **[Seismic hazards](extensions/seismic/README.md)**<br>Onshore and offshore faults, seven monitoring sites, Mount Vireth, and a coastal earthquake exercise. |
 

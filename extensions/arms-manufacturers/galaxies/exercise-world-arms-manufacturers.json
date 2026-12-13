@@ -1,0 +1,9 @@
+{
+  "description": "Fictional arms manufacturers, facility ownership and operating responsibilities on Nacre.",
+  "icon": "industry",
+  "name": "Synthetic Exercise World - Arms Manufacturers",
+  "namespace": "misp",
+  "type": "exercise-world-arms-manufacturers",
+  "uuid": "c36b7143-1091-5428-98ad-47099d9226fe",
+  "version": 1
+}

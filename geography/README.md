@@ -1,6 +1,6 @@
 # Nacre geographic atlas
 
-The atlas registers country boundaries, capitals, and extension features to the latitude and longitude grid printed on the clear Nacre map. The [GeoJSON](nacre.geojson) covers 323 features across 20 layers. Open the [standalone atlas](atlas.html) in a browser to filter layers, search for a feature, and inspect its coordinates or endpoints. Browsers that require HTTP can load the atlas through `python3 -m http.server --directory geography` from the repository root.
+The atlas registers country boundaries, capitals, and extension features to the latitude and longitude grid printed on the clear Nacre map. The [GeoJSON](nacre.geojson) covers 332 features across 21 layers. Open the [standalone atlas](atlas.html) in a browser to filter layers, search for a feature, and inspect its coordinates or endpoints. Browsers that require HTTP can load the atlas through `python3 -m http.server --directory geography` from the repository root.
 
 ## Rotating Nacre
 
@@ -33,6 +33,7 @@ These point values do not define a continuous terrain surface. The globe keeps a
 |---|---|
 | Countries and capitals | Country boundaries trace the clear atlas and use the original MISP country UUIDs. Capital locations come from the atlas star markers. Orinthia has seven polygon parts. |
 | Ground facilities | A point places each site on the shared grid. Existing markers were registered to the grid, with placements adjusted where needed to fit the named country. Water sources and plants have representative locations near their districts. |
+| [Arms manufacturers](../extensions/arms-manufacturers/README.md) | Search by owner, operator, facility type or map ID. Each point represents a directory entry. Copperleaf Archive shares its host’s point at Basin Compute Campus. |
 | Utility districts and hubs | A point identifies each district's representative anchor. |
 | Force liaison points | Each point uses an existing host facility or capital. The service model identifies whether the organization is independent, a component, a reserve, or a civilian authority. |
 | Transport and utility routes | LineStrings follow the schematic corridors and terminate at registered endpoints. Data center circuits and feeds show logical handoffs, with the underlying assets identified by UUID. |
