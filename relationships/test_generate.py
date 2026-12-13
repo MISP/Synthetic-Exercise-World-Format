@@ -1,5 +1,6 @@
 """Run from the repository root with python3 -B -m unittest relationships.test_generate."""
 
+from collections import Counter
 import json
 import tempfile
 import unittest
@@ -170,6 +171,55 @@ class RelationshipTests(unittest.TestCase):
             self.assertEqual(len(ids & others), 6)
         _, pairs = generate.cross_links(data)
         self.assertFalse(any(generate.ATTACK in pair for pair in pairs))
+
+    def test_actor_target_matrix(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        nodes = data["nodes"]
+        profiles = {uid: set() for uid, item in nodes.items() if item["group"] == generate.ACTORS}
+        for src, role, dst in data["edges"]:
+            if src in profiles and role == "targets":
+                profiles[src].add(dst)
+        counts = Counter(dst for ids in profiles.values() for dst in ids)
+        self.assertEqual(len(counts), 57)
+        self.assertEqual(sum(n == 1 for n in counts.values()), 35)
+        self.assertEqual(len({nodes[dst]["group"] for dst in counts}), 15)
+        for ids in profiles.values():
+            self.assertEqual(len(ids), 4)
+            self.assertTrue(any(counts[dst] == 1 for dst in ids))
+            self.assertTrue(any(counts[dst] > 1 for dst in ids))
+
+        files = generate.render(data)
+        matrix = ElementTree.fromstring(files["actor-targets.svg"])
+        self.assertIn(files["actor-targets.svg"], files["compare.html"])
+        expected = Counter((nodes[src]["value"].split(" · ")[0], nodes[dst]["group"],
+                            "U" if counts[dst] == 1 else "S")
+                           for src, ids in profiles.items() for dst in ids)
+        actual = Counter((cell.get("data-actor"), cell.get("data-group"), mark.text)
+                         for cell in matrix.findall(".//*[@data-actor]") for mark in cell.findall("{*}text"))
+        self.assertEqual(actual, expected)
+
+    def test_actor_targets_must_reference_other_extensions(self):
+        self.base.write_text(json.dumps({"type": generate.BASE, "values": [
+            {"uuid": uid(1), "value": "TA-700 Example"}]}))
+        attack = generate.read(generate.HERE / "attack.json")["values"][0]
+        self.add_group("threat-actors", 40, [(1, "models-role-of")])
+        path = next((self.root / "extensions/threat-actors/clusters").glob("*.json"))
+        cluster = generate.read(path)
+        profile = cluster["values"][0]
+        profile["value"] = "TA-700 Example · exercise profile"
+        profile["meta"] = {"actor-id": ["TA-700"], "technique-id": [attack["meta"]["external_id"]],
+                           "mapping-status": ["synthetic"]}
+        profile["related"].append({"type": "uses", "dest-uuid": attack["uuid"]})
+        path.write_text(json.dumps(cluster))
+        with self.assertRaisesRegex(ValueError, "missing extension targets"):
+            generate.audit(self.root, self.base)
+        profile["related"].append({"type": "targets", "dest-uuid": uid(1)})
+        path.write_text(json.dumps(cluster))
+        with self.assertRaisesRegex(ValueError, "target in another extension"):
+            generate.audit(self.root, self.base)
+        profile["related"][-1]["dest-uuid"] = uid(20)
+        path.write_text(json.dumps(cluster))
+        generate.audit(self.root, self.base)
 
     def test_actor_validation(self):
         actors = {uid(1): {"value": "TA-700 Example"}}
