@@ -490,6 +490,59 @@ class RelationshipTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "incomplete or extra"):
             generate.check_assessments([e for e in entries if e["uuid"] != by_code["AA-0008-2"]], nodes, edges)
 
+    def test_response_coverage_and_matrix(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        nodes = data["nodes"]
+        desks = {u: n for u, n in nodes.items() if n["group"] == generate.RESPONSE}
+        self.assertEqual(Counter(n["kind"] for n in desks.values()),
+                         {"national-cert": 10, "cross-border-cert": 1, "sector-csirt": 6, "sharing-community": 6})
+        refs = defaultdict(lambda: defaultdict(set))
+        for src, role, dst in data["edges"]:
+            refs[src][role].add(dst)
+        certs = {u for u in desks if desks[u]["kind"].endswith("-cert")}
+        teams = {u for u in desks if desks[u]["kind"] == "sector-csirt"}
+        for cohort in (certs, teams):
+            assigned = Counter(c for desk in cohort for c in refs[desk]["assigned"])
+            self.assertEqual(assigned, {u: 1 for u, n in nodes.items() if n["group"] == generate.INCIDENTS})
+        self.assertEqual(len(set.union(*(refs[u]["uses"] for u in certs))), 172)
+        self.assertEqual(len(set.union(*(refs[u]["uses"] for u in teams))), 80)
+        self.assertEqual(len(set.union(*(refs[u]["references"] for u in teams))), 8)
+
+        files = generate.render(data)
+        matrix = ElementTree.fromstring(files["sharing.svg"])
+        cells = matrix.findall(".//*[@data-cert]")
+        self.assertEqual(len(cells), 37)
+        for cell in cells:
+            cert, team = cell.get("data-cert"), cell.get("data-team")
+            cases = refs[cert]["assigned"] & refs[team]["assigned"]
+            forum, = refs[team]["operator-of"]
+            released = {case for assessment in refs[forum]["shares"] for case in refs[assessment]["documents"]}
+            self.assertEqual([int(t.text) for t in cell.findall(".//{*}tspan")],
+                             [len(cases), len(cases & released)])
+        self.assertIn(files["sharing.svg"], files["sharing.html"])
+        self.assertEqual(Counter(nodes[t]["status"] for u in desks for t in refs[u]["shares"]),
+                         {"aligned": 28, "retained": 4, "revised": 6})
+
+    def test_response_assignment_and_circulation_errors(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        nodes, edges = data["nodes"], data["edges"]
+        metadata = {}
+        for group, _, _, cluster in generate.collections(generate.ROOT):
+            if group == generate.RESPONSE:
+                entries = cluster["values"]
+            metadata.update({v["uuid"]: v.get("meta", {}) for v in cluster["values"]})
+        by_code = {n["code"]: u for u, n in nodes.items() if "code" in n}
+        for role in ("member-of", "assigned", "coordinates-with", "references", "uses", "shares", "operator-of"):
+            with self.subTest(role=role):
+                missing = next(e for e in edges if e[1] == role and nodes[e[0]]["group"] == generate.RESPONSE)
+                with self.assertRaisesRegex(ValueError, "inconsistent "+role):
+                    generate.check_response_teams(entries, nodes, [e for e in edges if e != missing], metadata)
+        for code in ("AA-0008-1", "AA-0008-2", "AA-0098-3"):
+            with self.subTest(code=code):
+                extra = (by_code["IX-01"], "shares", by_code[code])
+                with self.assertRaisesRegex(ValueError, "inconsistent shares"):
+                    generate.check_response_teams(entries, nodes, edges + [extra], metadata)
+
     def test_all_published_outputs(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
         for filename, body in generate.render(data).items():

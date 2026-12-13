@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nacre · Response and information sharing</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#163248;background:#f0f5f8;font:16px/1.45 system-ui,sans-serif}
+header{background:#102334;color:#f5fbff;padding:22px max(3%,(100% - 1540px)/2)}
+h1,h2,p{margin:0}
+h1{font-size:clamp(1.7rem,3vw,2.1rem);margin:.2em 0}
+h2{font-size:1.2rem}
+header b,dt{letter-spacing:.08em;font-size:.8rem;text-transform:uppercase;font-weight:700}
+header b{color:#89e3cc}
+main{width:min(94%,1540px);margin:18px auto 36px}
+form{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 14px}
+label{min-width:0;font-size:.9rem;font-weight:600}
+input,select,button{padding:.52rem .6rem;border:1px solid #9aafbd;border-radius:6px;color:inherit;background:white;font:inherit;font-weight:400;max-width:100%}
+input,select{display:block;width:100%;margin-top:4px;min-height:42px}
+button,select{cursor:pointer}
+button:hover{background:#e2faf3}
+button:disabled{opacity:.55;cursor:default}
+.primary{color:white;background:#096a61;border-color:#096a61}
+.primary:hover{background:#05544d}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 10px}
+#counts{margin-right:auto}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(325px,28%);gap:16px;align-items:start}
+#matrix{overflow:auto;border-radius:12px;background:#102334}
+svg{display:block;width:100%;min-width:880px}
+g[data-cert]{cursor:pointer}
+g[data-cert]:is(:focus,:hover,[aria-pressed=true]) rect{stroke:white;stroke-width:4}
+g[aria-disabled=true]{opacity:.09;cursor:default;pointer-events:none}
+aside{background:white;border:1px solid #d5e0e6;border-radius:12px;padding:17px;overflow-wrap:anywhere}
+aside label{display:block;margin-bottom:14px}
+aside p{margin:8px 0}
+dl{margin-bottom:0}
+dt{color:#496479;margin-top:12px}
+dd{margin:2px 0}
+.note{font-size:.92rem;color:#486277;margin-top:12px}
+a{color:#096a61}
+@media(max-width:1270px){.layout{grid-template-columns:minmax(0,1fr)}#matrix{max-height:52vh}form{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){header{padding:15px}main{width:93%}form{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}label{font-size:.82rem}button{font-size:.9rem}aside{padding:14px}}
+.route{padding:10px 14px;border:1px solid #d5e0e6;border-radius:10px;background:white;margin:10px 0}
+.route b{color:#096a61}
+.route span{display:inline-block;margin:2px 6px}
+.route span+span::before{content:'→';padding-right:12px;color:#57778b}
+.status{background:#fff0dc;border-left:4px solid #995708;padding:9px 12px}
+.shared{background:#e2f6ec;border-color:#096a61}
+dt{margin-top:14px}
+dd a{display:block}
+small{display:block;color:#486277}
+details{margin-top:14px;font-size:.92rem}
+summary{cursor:pointer;color:#096a61}
+</style>
+</head>
+<body>
+<header>
+<b>Nacre &nbsp; / &nbsp; CTI exercises</b>
+<h1>Response teams and information sharing</h1>
+<p>Choose a CERT and a sector CSIRT to trace an incident from intake to a community bulletin.</p>
+</header>
+<main>
+<form id="filters">
+<label>Coordination desk<select id="cert"><option value="">All CERTs</option></select></label>
+<label>Sector team<select id="team"><option value="">All CSIRTs</option></select></label>
+<label>Community<select id="community"><option value="">All communities</option></select></label>
+<label>Circulation<select id="audience"><option value="">All cases</option><option value="shared">Member bulletin</option><option value="pair">Team pair only</option><option value="pending">Awaiting assessment</option></select></label>
+<label>CTI provider<select id="provider"><option value="">All providers</option></select></label>
+<label>Source report<select id="report"><option value="">All reports</option></select></label>
+<label>As of (inclusive)<input id="cutoff" type="date"></label>
+<label>Incident or affected record<input type="search" id="query" placeholder="ID, title or name"></label>
+</form>
+<div class="bar"><strong id="counts" role="status"></strong>
+<button id="clear">Clear teams</button>
+<button type="reset" form="filters">Reset</button><button class="primary" id="export">Download CSV</button></div>
+<div class="layout">
+<div>
+<div id="matrix"><!-- MATRIX --></div>
+<div class="route" id="route" aria-live="polite"></div>
+<p class="note">Select a cell to inspect the pair or select it again to clear. The matrix keeps other teams visible for comparison. The date, circulation, source and incident filters update the counts. Provider and report filters must match the same publication.</p>
+<p class="note">Teams see the case from its reporting date. Community members receive only aligned, revised or retained assessment summaries. Membership alone never grants access to the source files. Linked registers cover the full exercise.</p>
+<p class="note"><a href="incidents.html">Incident register</a> · <a href="reports.html">CTI reports</a> · <a href="attribution.html">Assessment history</a> · <a href="explorer.html?extension=response-teams">Relationship explorer</a></p>
+</div>
+<aside>
+<label>Matching incidents<select id="choice"></select></label>
+<div id="details" aria-live="polite"></div>
+</aside>
+</div>
+</main>
+<script type="application/json" id="data"><!-- DATA --></script>
+<script>
+const el = id => document.getElementById(id);
+const {directory,forums,cases,reports} = JSON.parse(el('data').textContent);
+const cells = document.querySelectorAll('g[data-cert]');
+const nameOf = uid => directory[uid].value;
+const groupOf = c => forums[c.team].uuid;
+const label = {shared:'Member bulletin',pair:'Team pair only',pending:'Awaiting assessment'};
+const sources = c => c.history.length ? c.history[c.history.length-1].reports : [];
+const circulation = c => c.history.some(h => h.shared) ? 'shared' : c.history.length ? 'pair' : 'pending';
+const bulletins = list => list.filter(c => circulation(c)==='shared').length;
+let visible;
+function add(parent,tag,text) {
+  const item = document.createElement(tag);
+  item.textContent = text;
+  parent.append(item);
+  return item;
+}
+function link(parent,page,query,code,text) {
+  const a = add(parent,'a',text);
+  a.href = page+'.html?'+query+'='+encodeURIComponent(code);
+  return a;
+}
+function options(field,pairs) {
+  const select = el(field), current = select.value;
+  select.length = 1;
+  const values = new Map(pairs);
+  for (const [id,label] of [...values].sort((a,b) => a[1].localeCompare(b[1]))) select.add(new Option(label,id));
+  if (values.has(current)) select.value = current;
+}
+for (const k of ['cert','team']) options(k,cases.map(c => [c[k],nameOf(c[k])]));
+options('community',Object.values(forums).map(f => [f.uuid,nameOf(f.uuid)]));
+function select(code) {
+  const c = visible.find(item => item.code === code);
+  const box = el('details'), route = el('route');
+  box.replaceChildren();
+  route.replaceChildren();
+  route.hidden = !c;
+  el('choice').value = code || '';
+  if (!c) {
+    add(box,'p','No incidents match. Change the date or filters, or reset.');
+    return;
+  }
+  const audience = circulation(c), forum = forums[c.team];
+  add(route,'b',c.code);
+  add(route,'span',nameOf(c.cert).split(' · ')[1]+' + '+nameOf(c.team).split(' · ')[1]);
+  add(route,'span',audience === 'shared' ? nameOf(forum.uuid).split(' · ')[1] : 'No member bulletin');
+  add(box,'h2',c.name).title = c.uuid;
+  add(box,'p',c.target+' · Reported '+c.reported);
+  add(box,'p',label[audience]).className = 'status '+audience;
+  const list = add(box,'dl','');
+  add(list,'dt','Assigned teams');
+  for (const uid of [c.cert,c.team]) add(list,'dd',nameOf(uid)).title = uid;
+  add(list,'dt','Sharing community');
+  add(list,'dd',nameOf(forum.uuid)).title = forum.uuid;
+  add(list,'dd',directory[forum.uuid].category);
+  const roster = add(box,'details','');
+  add(roster,'summary',forum.members.length+' member teams');
+  for (const uid of forum.members) add(roster,'div',nameOf(uid));
+  const history = add(box,'dl','');
+  add(history,'dt','Assessment history');
+  if (!c.history.length) add(history,'dd','No assessment available on this date.');
+  for (const h of c.history) {
+    const row = add(history,'dd','');
+    link(row,'attribution','assessment',h.code,h.code+' · '+h.status).title = h.uuid;
+    add(row,'small',h.date+' · '+(h.shared ? 'Member bulletin' : 'Team pair only'));
+  }
+  if (sources(c).length) add(history,'dt','Sources used by the CSIRT');
+  for (const id of sources(c)) {
+    const r = reports[id], row = add(history,'dd','');
+    link(row,'reports','report',r.code,r.name).title = id;
+    add(row,'small',r.provider).title = r.provider_uuid;
+  }
+  link(add(box,'p',''),'incidents','incident',c.code,'Open incident record');
+}
+function filter() {
+  const date = el('cutoff').value, q = el('query').value.trim().toLowerCase();
+  const available = cases.filter(c => !date || c.reported <= date)
+    .map(c => ({...c,history:c.history.filter(h => !date || h.date <= date)}));
+  const ids = available.flatMap(sources);
+  options('report',ids.map(id => [id,reports[id].name]));
+  options('provider',ids.map(id => [reports[id].provider_uuid,reports[id].provider]));
+  const provider = el('provider').value, report = el('report').value;
+  const matches = available.filter(c =>
+    (!el('audience').value || circulation(c) === el('audience').value) &&
+    (!provider && !report || sources(c).some(id => (!provider || provider===reports[id].provider_uuid) && (!report || id===report))) &&
+    (c.name+' '+c.target).toLowerCase().includes(q));
+  visible = matches.filter(c => (!el('cert').value || c.cert===el('cert').value) &&
+    (!el('team').value || c.team===el('team').value) && (!el('community').value || groupOf(c)===el('community').value));
+  const counts = list => list.length+' incidents · '+bulletins(list)+' member bulletins';
+  el('matrixTotal').textContent = counts(matches);
+  el('counts').textContent = counts(visible);
+  for (const cell of cells) {
+    const {cert,team} = cell.dataset;
+    const records = matches.filter(c => c.cert===cert && c.team===team);
+    const [total,shared] = cell.querySelectorAll('tspan');
+    total.textContent = records.length;
+    shared.textContent = bulletins(records);
+    const title = nameOf(cert)+' · '+nameOf(team)+' · '+counts(records);
+    cell.querySelector('title').textContent = title;
+    cell.setAttribute('aria-label',title);
+    cell.setAttribute('aria-disabled',String(!records.length));
+    cell.setAttribute('tabindex',records.length ? '0' : '-1');
+    cell.setAttribute('aria-pressed',String(cert===el('cert').value && team===el('team').value));
+  }
+  const previous = el('choice').value;
+  el('choice').replaceChildren();
+  for (const c of visible) el('choice').add(new Option(c.name,c.code));
+  el('choice').disabled = el('export').disabled = !visible.length;
+  select(visible.some(c => c.code===previous) ? previous : visible[0]?.code);
+}
+function choosePair(cert='',team='') {
+  el('cert').value = cert;
+  el('team').value = team;
+  el('community').value = team ? forums[team].uuid : '';
+  filter();
+}
+for (const cell of cells) {
+  cell.setAttribute('role','button');
+  cell.onclick = () => {
+    if (cell.getAttribute('aria-disabled')==='true') return;
+    if (cell.getAttribute('aria-pressed')==='true') choosePair();
+    else choosePair(cell.dataset.cert,cell.dataset.team);
+    if (matchMedia('(max-width:1270px)').matches) el('choice').scrollIntoView({block:'start'});
+  };
+  cell.onkeydown = e => {
+    if (e.key==='Enter' || e.key===' ') { e.preventDefault(); cell.onclick(); }
+  };
+}
+el('clear').onclick = () => choosePair();
+el('choice').onchange = () => select(el('choice').value);
+el('filters').oninput = e => {
+  if (e.target.id==='team') el('community').value = forums[e.target.value]?.uuid || '';
+  if (e.target.id==='community') el('team').value = Object.keys(forums).find(k => forums[k].uuid===e.target.value) || '';
+  filter();
+};
+el('filters').onsubmit = e => e.preventDefault();
+el('filters').onreset = () => setTimeout(filter,0);
+el('export').onclick = () => {
+  const lines = [['incident','incident_uuid','reported','target','cert','cert_uuid','csirt','csirt_uuid',
+    'community','community_uuid','circulation','member_bulletin','assessments','assessment_uuids',
+    'reports','report_uuids','providers','provider_uuids']];
+  for (const c of visible) {
+    const ids = sources(c), providers = new Map(ids.map(id => [reports[id].provider_uuid,reports[id].provider]));
+    lines.push([c.name,c.uuid,c.reported,c.target,nameOf(c.cert),c.cert,nameOf(c.team),c.team,
+      nameOf(groupOf(c)),groupOf(c),label[circulation(c)],c.history.find(h => h.shared)?.code || '',
+      c.history.map(h => h.code).join(' | '),c.history.map(h => h.uuid).join(' | '),
+      ids.map(id => reports[id].code).join(' | '),ids.join(' | '),
+      [...providers.values()].join(' | '),[...providers.keys()].join(' | ')]);
+  }
+  const csv = lines.map(row => row.map(v => '"'+v.replaceAll('"','""')+'"').join(',')).join('\r\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+  a.download = 'nacre-sharing.csv';
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href),1000);
+};
+filter();
+</script>
+</body>
+</html>

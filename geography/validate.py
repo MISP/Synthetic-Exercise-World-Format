@@ -19,10 +19,12 @@ NON_GEOGRAPHIC = {
     "threat-actor-profile", "threat-actor-campaign", "cyber-incident",
     "malware-family", "exercise-tool", "surveillance-vendor",
     "cti-provider", "intelligence-report", "attribution-assessment",
+    "cross-border-cert", "sector-csirt", "sharing-community",
     "satellite-link", "satellite-navigation-service", "satellite-service",
 }
 COUNTRY_REFERENCES = {
     "country-flag": "represents",
+    "national-cert": "operates-in",
     "nuclear-arsenal-declaration": "profiles-country",
     "petroleum-country-profile": "profiles-country",
 }

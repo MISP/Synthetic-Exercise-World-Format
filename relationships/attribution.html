@@ -223,6 +223,12 @@ el('export').onclick = () => {
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href),1000);
 };
+const assessmentCode = new URLSearchParams(location.search).get('assessment');
+const requested = cases.flatMap(c => c.history).find(r => r.code === assessmentCode);
+if (requested) {
+  el('query').value = requested.code;
+  el('cutoff').value = requested.assessed;
+}
 filter();
 </script>
 </body>

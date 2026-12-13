@@ -1,0 +1,4265 @@
+{
+  "authors": [
+    "MISP Project"
+  ],
+  "category": "context",
+  "description": "Fictional Nacre response teams and sector communities linking incident assignments, intelligence sources, attribution reviews and member bulletins.",
+  "name": "Synthetic Exercise World - CERTs, CSIRTs and Sharing Communities",
+  "source": "https://github.com/MISP/Synthetic-Exercise-World-Format",
+  "type": "exercise-world-response-teams",
+  "uuid": "a7a5630e-f2d3-5727-80fe-46dd52a8e811",
+  "values": [
+    {
+      "description": "The national response desk for Asterin Union registers local incidents, coordinates with sector teams and tracks changes to attribution.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Asterin Union",
+        "entity-type": [
+          "national-cert"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cb97ba71-e477-4acb-9470-10f3e6c9e1a9"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response-id": [
+          "CE-01"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3e0e667d-7680-563d-9b00-46fc070df039",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "675c849f-48e1-5c85-93c7-a8ca7bed96ec",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "14f12056-2941-5b39-8b1e-d7555da55b98",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "e5ff1dd6-45b0-58da-93d6-f853d8b312a5",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "08ea6ec4-3b0f-5818-8179-be03c0d1d2db",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "45469b80-7846-516d-9276-0cbf4be7844f",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "3f966ec1-b0cd-51b5-9790-d69ac85ee616",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "0a4600e9-d8ea-5260-b4ac-5528bbe48c34",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "aab42dfd-04fb-5192-8c1a-9cee49cf0fab",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "d9cec7df-52bb-578d-9481-eb76d0e7ce97",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "1708977e-b9e8-5a0d-ac5a-ec13fca9e1f8",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "490c72af-fa8b-5edd-be54-e4aa228c0b6c",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "deba9124-f60e-5146-b70c-e2d9b2932a6b",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "ae080a1b-c23e-5b43-8fcf-618e741b27ee",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "ffe32991-5311-5264-8632-81131606b8e3",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "432146fa-78ae-5912-923f-390bb91dfbc8",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "e941657c-8235-5e00-b1de-b0d4600a6f32",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "ffde65cc-82fa-5a18-916f-02e9ba58dd85",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "575b37f9-eb4f-589e-ba6d-bd4fbe0ed456",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "11d8d16a-e445-5ef6-a749-17c1f8625a48",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "9c6da003-527f-56cc-8999-968c60843601",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "dc21c616-00c6-5f9f-81b1-56c2e2e1498e",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1d4b1a42-6677-5f71-a030-38126e3bcf02",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3900f571-0e50-5437-8fba-8abfc495fc26",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "645531b2-cd73-5886-a71f-4d9fb16f6997",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c990258b-4c3b-58e5-b629-810849715f54",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "ddb6755e-df68-5772-a188-7e124909f958",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "70ed6761-28cc-5c69-9d98-5874f1b278ae",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c00c8d69-2c31-508b-9ff9-97574fd41822",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "93cd1413-4411-5cdf-af93-d7ad5ed5ef24",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "513c869b-4bf2-5e24-bbfb-6e3b356ef4d9",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1da818d6-e123-50d2-b22b-6dc3aafa5864",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8872ae18-38e7-5a3d-b5f3-164d7e98ab62",
+          "type": "uses"
+        }
+      ],
+      "uuid": "8fc81e30-3d2c-5704-a2c5-6de388d3641b",
+      "value": "CE-01 · Asterin CERT"
+    },
+    {
+      "description": "The national response desk for Velkar Republic registers local incidents, coordinates with sector teams and tracks changes to attribution.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Velkar Republic",
+        "entity-type": [
+          "national-cert"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "e4cd09cc-7be7-46ef-8989-5b9a812b49fe"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response-id": [
+          "CE-02"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "940a07c2-9019-579e-8d61-032585fa94f5",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "0e178b31-3fe1-5c2f-a94f-c5cb6e105e3c",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "ff039c99-113e-5ec8-af6a-133d7ae602ee",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "75f43227-b6e3-5a42-a978-e6f6e493a511",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "f02047de-e298-512c-9f10-1c890a5cbc4d",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "6921241c-aabc-5631-aad7-eb0b6b5d2e6e",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "1c950737-4b2a-5ba3-ad5c-2de67df0adf6",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "b4796d4d-472e-5da4-be8e-e248983c9c3b",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "17df9c5a-d985-59dd-a7d1-5fb244d51404",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "133f2705-a3fa-5073-a427-e84c5a0cb727",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "4f5732d0-c956-5c22-8748-d9774c720393",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "9a9d2def-256d-57a1-88e7-50febddcd073",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "deba9124-f60e-5146-b70c-e2d9b2932a6b",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "ae080a1b-c23e-5b43-8fcf-618e741b27ee",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "432146fa-78ae-5912-923f-390bb91dfbc8",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "639d2e21-6675-569c-9fad-9a961740fb81",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "e941657c-8235-5e00-b1de-b0d4600a6f32",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "651ccd3a-a6e5-5c1f-b274-0a7fbb269225",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "9465c3fd-1cf9-56e2-bf3a-9055fe8066f2",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b12702b8-3697-55c5-a217-2fada7e6adf3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "89881dd5-d36f-5434-985e-a505beb4bee9",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "abd46e07-b79c-566e-aff4-f1e0feb96248",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "356bb3a5-5186-5095-b1d3-e8d28ba87bb4",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "9cdddc78-a220-5cab-b059-58fe2443aa3b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "04ff0ec1-d9e6-5369-935f-0fd17435072a",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "616bced9-5238-54e1-a121-ab21661a2450",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "312bc140-bf2c-570b-b4c2-1c2d83102722",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2f903f0b-7b0c-553a-a1af-33252ad3901f",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "5060a24e-1e5b-5b81-91ae-7aa782ee8e67",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "5e771eea-8adb-5ec7-90b1-93ea045f2813",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "ca21e553-7dc3-5d97-844f-a637d45d7b22",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "504e6b2b-0f2f-551e-b64c-ec883ffcade5",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "7ed120aa-9582-5691-9878-5b0320a204fd",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "6831e78f-f211-5044-b365-494ae960e0ec",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "9d184ae4-68ac-508c-b05a-af3f6b2171b1",
+          "type": "uses"
+        }
+      ],
+      "uuid": "9a34b0dc-e619-5575-917f-fcfe3539bc71",
+      "value": "CE-02 · Velkar CERT"
+    },
+    {
+      "description": "The national response desk for Orinthia registers local incidents, coordinates with sector teams and tracks changes to attribution.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Orinthia",
+        "entity-type": [
+          "national-cert"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "74d2286a-1b87-4984-8dd1-c5bd466ecca5"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response-id": [
+          "CE-03"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "2de9940b-9d23-55a4-b064-0c4187e0e1cf",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "11838516-2cb4-526d-9635-9514eb01ae89",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "c542c871-ade7-526f-99e2-f6eccd301c39",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "c1d918f5-bca9-54af-8c7c-8060a2f354ea",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "b6fa82d9-5904-5872-9b0a-a81506067bc7",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "b3b0ef58-0969-56c3-855b-7608eba06b94",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "ab446b76-edbe-52d5-9541-f28bad3e14eb",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "a6363e8f-412e-58b3-aedb-5af41f1e795d",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "cf4bcafc-6f49-5df7-86ba-125e5db236c0",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "68b44bdc-14a8-5bac-b8b8-c655d57e2b89",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "889b9eed-481e-5cdf-bb63-66901721fe3f",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "fb17d117-83e3-5ff3-a83c-52cbb6a04ae5",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "490c72af-fa8b-5edd-be54-e4aa228c0b6c",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "deba9124-f60e-5146-b70c-e2d9b2932a6b",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "cb4a20b4-8258-5198-bbab-bb2ad4cd3f09",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "ffe32991-5311-5264-8632-81131606b8e3",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "639d2e21-6675-569c-9fad-9a961740fb81",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "3b064ba3-edd7-598e-a82f-c30eac1f4e51",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "711d38ec-a6ea-52df-bd10-4dfb70493f73",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8572a4f8-4e34-5d31-b15d-12a07098ddfc",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3d733d44-fe17-5c75-b0c1-e2dc4659d579",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f29894bb-5ab5-5f25-90ca-0ae07e4bfbc1",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f0bb2641-5101-57af-bc85-31a26a28e642",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "cd92d567-4b01-53f7-95a5-7ac68320e28e",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "7965a7f4-b74f-5fa9-95f1-afdc73053743",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "014b9256-bead-5cd7-84ee-2fe35c12ec8f",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "7d137650-7687-5e41-b116-011a9f20faa1",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1a68faa2-32e9-538e-8069-d2a1e30ee160",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "db8751e4-ae6d-50f3-b4e3-d2c1148eeb36",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "47b4121c-26e8-59ee-98d6-e962b1093007",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3cd85a7b-6994-5eb7-8df5-441b05351e46",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0a5c4bc4-e873-543c-a9e6-23b3530e9aa0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b10f6e88-6038-59d2-928e-6441024576d7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "9ec4ec8e-0ff7-57ea-9526-99a52677f240",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "92bd9a01-a48b-5e04-87fe-80d5032db5e5",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "5beaa3a0-c003-535e-83a4-4f0bd8f1e263",
+          "type": "uses"
+        }
+      ],
+      "uuid": "269a0093-43dd-5e27-ba50-0e92c287ddc3",
+      "value": "CE-03 · Orinthia CERT"
+    },
+    {
+      "description": "The national response desk for Caelum Protectorate registers local incidents, coordinates with sector teams and tracks changes to attribution.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Caelum Protectorate",
+        "entity-type": [
+          "national-cert"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "4a600b9f-b843-446f-a234-415aded47e1b"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response-id": [
+          "CE-04"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4d91f0b1-ec86-5e86-9369-61d6e8e16e12",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "a3a920da-3a75-53cf-ba53-4355086bd3e7",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "4219d5ee-4509-5483-a741-383e706d8c63",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "0e29add5-de2a-5654-9e2b-5d603b81d379",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "f5084a4b-3f5f-5933-81a8-e452dc7b39a6",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "733d818d-906f-5307-bb37-5261517ec9e1",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "54d9a94f-c7dd-5cd2-85cb-ef8ba58d063c",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "472b7c24-0831-54db-bcca-fc64d9183e40",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "e97f344d-bc80-54bf-9f29-57cdc4651e38",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "e6f7c44c-5dfc-5d24-9c33-203f120f29be",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "432146fa-78ae-5912-923f-390bb91dfbc8",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "639d2e21-6675-569c-9fad-9a961740fb81",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "6fb32b88-ef7e-51e7-b39e-553bdb4d390b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "6fd0668d-d2c2-571d-a46d-74eab3bb865f",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "637219fb-c9e0-5ecd-82bc-cecee9c11440",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "a9fbad6d-d28b-511a-96ed-b93c8a91867e",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "d74acefa-8291-5b6e-8a53-d79cab653ab7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "cf642c0e-b6ce-53d6-a230-b3f83dc5fa1a",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "7c1b4f2d-ac56-5f89-8de0-bfecb83b1d1d",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "addc1997-c834-5561-a8b1-451ed6fa1639",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "82ca10cd-df88-5d49-a11a-693eb7f62188",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "7274a191-c678-548c-9708-6dc8ad5ae016",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "6f37e716-50fb-5d8b-a3b0-f84d3b38582e",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2e660c65-e010-5219-b155-696c1305973e",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "a4329260-31f9-5980-aba3-b518eb874ba0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3952d00d-251a-5886-a6a1-98d4035b9914",
+          "type": "uses"
+        }
+      ],
+      "uuid": "7c3d8883-0793-5e7a-a543-4f65242a1a28",
+      "value": "CE-04 · Caelum CERT"
+    },
+    {
+      "description": "The national response desk for Neruva Federation registers local incidents, coordinates with sector teams and tracks changes to attribution.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Neruva Federation",
+        "entity-type": [
+          "national-cert"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cfe1b22e-38b5-4077-bb90-b2bc5fedb965"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response-id": [
+          "CE-05"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74afe23e-a69a-5981-9112-2d8f1e2e70bb",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "594c4c33-9090-5f1d-be95-cca18caa2005",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "7af2f54a-507e-5925-a5a6-760eb4f7b6bc",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "df0df9e9-8a44-5957-aa92-e8c6a5d6d247",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "2d836e67-e639-5e51-8a69-8b37dc9a6cde",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "32e7fba5-b854-5be8-a568-1185e916e6bb",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "cbd9eeed-ce2f-54e7-a97e-a640376d5562",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "334e2b6c-31c4-5966-9c04-f59a2145ef83",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "a90c9b2e-fba5-5462-9854-16386c50da0e",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "c4c1bd65-3229-5662-bf7a-36e02494e5cd",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "2f2d488a-6974-5820-a998-c307f5cdf775",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "e6ff2cfc-d3f5-5419-a693-b941a83c4716",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "490c72af-fa8b-5edd-be54-e4aa228c0b6c",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "deba9124-f60e-5146-b70c-e2d9b2932a6b",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "ffe32991-5311-5264-8632-81131606b8e3",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "432146fa-78ae-5912-923f-390bb91dfbc8",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "639d2e21-6675-569c-9fad-9a961740fb81",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "6ad8a789-c182-5171-895b-45cc588d720b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "16d4a266-958d-5b46-8ac7-a047fbbb8cb7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "89a33592-839d-54df-8b75-7963ec0dc680",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "57b5067c-0d75-58af-a3f0-5d0dba3a8ae4",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "58d84df1-1056-572d-9ee5-203b1543fe41",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "357576f7-54b0-5c29-93e7-696e5b393469",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b8738c05-c8ab-553e-aca8-487f0cc57796",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "06b60c6e-0a88-578f-8065-fbf445ab022c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "fbb6a1c4-d34d-51a0-a71d-c0fe30f4547d",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b16719f5-c60b-5ff8-aeb4-66500773b93e",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "5584ae1c-4c5b-5671-b4a9-33cf15fce8a1",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "7a7f857a-fba0-56c0-9ccb-c202b3fe45a5",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "30e663c1-2890-5df5-b1ab-501ae218e4ef",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "a9205ad8-5c09-5b4a-b0f2-484d1623fcac",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f1f7afec-a4ea-581b-a0c3-938d85b663ea",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0eed2110-98db-56a5-99cb-734548c64f01",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "9ba7f065-51ea-5b21-b9d8-c889918c24ea",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f839c0a5-0a7c-5950-9719-1a487da054ba",
+          "type": "uses"
+        }
+      ],
+      "uuid": "0d6d379c-ef61-5e4c-aa8b-ea12c5534c98",
+      "value": "CE-05 · Neruva CERT"
+    },
+    {
+      "description": "The national response desk for Thyros Commonwealth registers local incidents, coordinates with sector teams and tracks changes to attribution.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Thyros Commonwealth",
+        "entity-type": [
+          "national-cert"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "970fd807-b09e-4379-9a44-bebc5d0b9869"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response-id": [
+          "CE-06"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "768654af-3359-5eca-a585-86ed5396b3a8",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "eef3d26d-9293-5af7-baea-171a652ead47",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "18b09dc2-2a24-5b08-92c6-b02016b2ea7c",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "30932bb8-ca0e-526a-9d4d-5ffdb00f8db4",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "a6930606-52aa-540f-9a13-9dda442a1dc5",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "fa4978b5-ea14-5f2a-889b-bb536a0bf5dd",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "132bf108-5f44-5ac1-8d9c-557e833d77df",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "bc79653f-b7b1-5dd2-ae16-6e4288581d67",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "deba9124-f60e-5146-b70c-e2d9b2932a6b",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "432146fa-78ae-5912-923f-390bb91dfbc8",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "639d2e21-6675-569c-9fad-9a961740fb81",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "a5f86378-134f-5dc5-962a-f98fa40d6a14",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "09fdd9c5-e203-591e-ae8e-dd07f1e72ea9",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "e7659d63-03ed-52b9-9079-e5fcfda56a29",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f13dc0fc-b3cf-5f35-b990-2d87e522e1f4",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "4561e869-0be4-562d-814c-d3e98289869e",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "749377d4-fe7b-5212-b940-d733d8a144ae",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0b7c1da7-c355-5e65-a99c-0e88e28d5f5a",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "217a1e30-cae9-5abb-b0d4-496489d473aa",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "d540edaa-5184-59fa-8139-d832036a0fcc",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "473146c1-b3a6-59c9-ae20-61ea124679d3",
+          "type": "uses"
+        }
+      ],
+      "uuid": "89d5bc5d-c39f-515e-9869-64d0408ffbc1",
+      "value": "CE-06 · Thyros CERT"
+    },
+    {
+      "description": "The national response desk for Ilyndor registers local incidents, coordinates with sector teams and tracks changes to attribution.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Ilyndor",
+        "entity-type": [
+          "national-cert"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "1e875520-fb3e-4d26-a982-44a5fb7f9375"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response-id": [
+          "CE-07"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9926b263-8509-530f-88cb-c056d5115a11",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "d654fdf7-f226-5b1f-adcf-f63f2203855e",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "b51e1d83-db38-500a-bc5e-103fdc39bf9d",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "aac5e5fe-0b13-54ad-bb84-897d67364472",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "f95482d0-f57a-5a57-a304-c63f6064393c",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "f79b1450-c7bd-5e92-bbd1-6d9ad2f9f4f0",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "2a85fa70-1c65-56fc-ab39-048096462342",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "9da95dcd-c888-5824-ac60-44f8be10aec4",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "f254b112-2e57-5ccc-836a-d1ca0f36c919",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "86767be6-0f0e-5686-a50e-339a9834a51b",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "2df651bd-7ffc-5722-8ad5-8db725ab9561",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "2fc069a1-ec57-5ac2-9457-7edcaafcc68c",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "490c72af-fa8b-5edd-be54-e4aa228c0b6c",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "deba9124-f60e-5146-b70c-e2d9b2932a6b",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "ae080a1b-c23e-5b43-8fcf-618e741b27ee",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "ffe32991-5311-5264-8632-81131606b8e3",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "639d2e21-6675-569c-9fad-9a961740fb81",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "e941657c-8235-5e00-b1de-b0d4600a6f32",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "d15e2c35-e5a4-53cb-abaa-a368838a6f1d",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0e5c3208-e7ac-59af-8699-4f62d45e0939",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "6317f2d5-3042-5a75-8d91-a71aa425705d",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1419e51b-d6f6-5b5e-a72a-bc1d0110277f",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "768b8960-1769-5a06-9708-58a827755784",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "a5195d5e-d7a3-5acb-a6ce-bf6d6d7a92f2",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "a3aa092f-29b2-5de2-9b9f-cd6af20ba710",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "38d3ab39-9a8e-580c-b60e-026e8123b87d",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2ce69ed6-5be1-59e1-9005-75c8c592f986",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "5f581674-daab-5a96-8079-dd62c6d3904d",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f78aca6c-09df-5f4f-8180-db6d74cf533f",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "e4252ded-a6b2-5aa5-aaa4-cd8647323386",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "a2f09ae9-a444-53bc-a870-99e77df87e88",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "6f310a44-b960-59d1-ab1f-820f183074c7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "390a2f2d-5a8a-560d-99b9-d1b85a757d88",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "308434ca-4bb4-5223-8262-d0c63a206680",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "feefb486-07d4-515c-aff9-ba4f40b9334b",
+          "type": "uses"
+        }
+      ],
+      "uuid": "8e6329f3-ecd7-5d80-a4c0-52016ebfd02a",
+      "value": "CE-07 · Ilyndor CERT"
+    },
+    {
+      "description": "The national response desk for Brinax Collective registers local incidents, coordinates with sector teams and tracks changes to attribution.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Brinax Collective",
+        "entity-type": [
+          "national-cert"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "91f273f8-66c0-446f-bdb2-4233fd0c55ef"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response-id": [
+          "CE-08"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "93142c55-38ab-5bc3-9eed-dabd0bd0867e",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "b16924a5-6d35-5497-9523-89ab5d65ec65",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "c10d88e6-ae2c-5709-bab4-ad09fbd14d0c",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "967df3e9-4335-5a2c-9950-e94394b8357a",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "c30e4b1d-74ce-59de-a251-6e73b45d9201",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "34ab0634-5d7e-5084-bc97-4fc4a1895e79",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "e564bd69-bf54-54db-9eaa-9b41252f16da",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "6ec81128-ca80-535f-ae88-f78732d9ef7c",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "7477207a-90e2-5225-aefb-7c410743d17d",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "3aae66ac-e569-576b-b59c-a2f6509f93d9",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "deba9124-f60e-5146-b70c-e2d9b2932a6b",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "ae080a1b-c23e-5b43-8fcf-618e741b27ee",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "cb4a20b4-8258-5198-bbab-bb2ad4cd3f09",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "639d2e21-6675-569c-9fad-9a961740fb81",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "e941657c-8235-5e00-b1de-b0d4600a6f32",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "3b064ba3-edd7-598e-a82f-c30eac1f4e51",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "dd0a6d7d-fce0-5c98-8fc9-e3b6ea7707ea",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b2c9c174-8bd8-5246-8698-50d8e4e0b0be",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "85f07aa5-87b3-55cb-99c1-bdab54b631b0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3bdafc45-f1cf-5119-b364-2c26056a9b32",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "e9b3f852-10aa-51f6-a7bc-cfce130f114b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "80fbde5a-709a-5f6d-83e5-d7a4400db536",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "23ff60d5-b84d-5a8c-88d9-a21c496414f7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8caeb624-ea64-59dd-855e-9be1a8cfab25",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c172dae6-d695-511c-8f05-f1a35e3630f3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "40d6fc32-b60d-5b60-a167-0d7cdc3f081e",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "191d5132-18e7-5d14-922e-6564f5c96ec2",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "04b78b52-5a2b-5fd5-b939-bc49a0f900fc",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c8dda0e1-f3ed-55b3-b795-d09adbadc414",
+          "type": "uses"
+        }
+      ],
+      "uuid": "147c9def-3f11-5b4f-a836-070f06798a62",
+      "value": "CE-08 · Brinax CERT"
+    },
+    {
+      "description": "The national response desk for Soreth Dominion registers local incidents, coordinates with sector teams and tracks changes to attribution.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Soreth Dominion",
+        "entity-type": [
+          "national-cert"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "c4be7f53-6d08-4472-8480-49ccb7946e78"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response-id": [
+          "CE-09"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "af30f6d4-489a-579a-ba3c-04b5dc21da44",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "ab81e589-0a88-5eb0-aafe-68c103820278",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "f670dc91-b5df-5915-b163-c60dafab530c",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "e88bfe9f-ee02-5a3e-b1d1-571b77eaa51d",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "e7af7adc-c350-5009-a04f-a6d515057526",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "4e77c024-188a-58f0-9e93-bbdfc86f6470",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "73729c9e-63d1-54d9-a9eb-fff2f4d9c5df",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "b1811d4c-ef7f-5489-8848-0a46d9a6b77e",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "f289df84-9828-5ab5-bf0b-7df68c00594e",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "94074069-a328-5ff7-af01-b96728b7a5d7",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "3da2c4dd-dd7d-5e3a-9782-b6a2f0f66367",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "51182ff2-700e-55ee-bcad-05eb12785bec",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "deba9124-f60e-5146-b70c-e2d9b2932a6b",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "ae080a1b-c23e-5b43-8fcf-618e741b27ee",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "432146fa-78ae-5912-923f-390bb91dfbc8",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "e941657c-8235-5e00-b1de-b0d4600a6f32",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "657229d3-a6aa-56af-92e8-c22a2e46559d",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "af52ab76-a2c6-545c-86ac-640c6266bcd0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "a8270e46-56e4-5e46-842f-f8976b25dfc3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "cf97096b-b7b3-5c41-8f4f-71d969116f74",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "be9cda24-cb50-5d07-8227-32e652fe8e13",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "31034fe9-72c9-5b1c-8204-d3b579e50101",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "e6dc09c6-21d7-582c-9f0d-76ea456e4cff",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8cbe7d74-fc2b-5892-9897-46c1bb6b19cc",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b9bbf12e-b3f8-5c1f-8e39-8c6ef826259b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2f50573d-bfe6-53bd-8e1a-ba9e960b2797",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "41e459df-f4ac-57ea-976a-08535ee0e312",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "fb17bbeb-82df-51ee-b511-cc1669109ad8",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "22d9a014-92fd-5fdf-b592-27a2520c980d",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "cac6c93d-b64f-5db9-8e01-537f126a6cb8",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8da2c040-8d5c-5b33-bf33-e2421c43be4b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "02163366-3c17-5f70-9305-4326f43e6c3d",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8db1206a-f527-5d19-b089-074fd5c61227",
+          "type": "uses"
+        }
+      ],
+      "uuid": "dfbfcf47-a48a-5af8-bd0d-1a6ad4450c32",
+      "value": "CE-09 · Soreth CERT"
+    },
+    {
+      "description": "The national response desk for Quenari League registers local incidents, coordinates with sector teams and tracks changes to attribution.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "country": "Quenari League",
+        "entity-type": [
+          "national-cert"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "54670ad5-49fe-4d0c-8a81-84b06a8b5050"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response-id": [
+          "CE-10"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f5f0e030-aa99-5ec3-b8d2-43cae32caf9f",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "ede22be5-ffd9-5bc5-bddb-2dd5c575db36",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "c600dc7c-1654-5eb8-b1f2-3d823ebf35c2",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "ce193504-b579-58b4-aa36-cdce440614aa",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "bf8101ce-9378-5153-ac6f-0e9d16c32ecc",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "54b4b3c5-a586-50a6-aff5-6b3c6bd8363e",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "8cc33242-1253-536e-b831-5e367653bc36",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "f7ac135e-8ac6-5964-ad81-5332e84866a4",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "871d1438-accc-5436-9b85-c206c97054d8",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "cf32bcb0-67cd-5030-98b6-41409620ef8a",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "4b40ae52-abb4-56da-ba79-29d746756464",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "1c3e80f3-39ad-525a-9682-77751550bb75",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "deba9124-f60e-5146-b70c-e2d9b2932a6b",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "cb4a20b4-8258-5198-bbab-bb2ad4cd3f09",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "432146fa-78ae-5912-923f-390bb91dfbc8",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "639d2e21-6675-569c-9fad-9a961740fb81",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "3b064ba3-edd7-598e-a82f-c30eac1f4e51",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "40421124-50df-5f15-95a4-fd38513235c1",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "5601a671-4437-516f-aa59-b870f76a86b6",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "ee8a1d30-5a91-5042-ae8e-703439a61e1b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "60dc5b92-a327-5c3b-98ec-1780cd4e335f",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b0247946-287b-537c-b62f-50233eb53f89",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "249c4219-0de8-5b14-8c80-2cc4b658198a",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c48e35d4-9177-5488-9604-215b20015770",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "30266225-8fc9-5067-82b8-b489103c7d15",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "664effaf-8b27-536e-80ae-8f722325fd1c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "402b7a17-cacf-5fb2-a0c7-89cbd38c0a6a",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "23f33026-408c-5737-832c-abbb0df5772c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "a6ab92b3-2989-582f-9464-19520dcf2533",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2074e729-2f96-5362-a1be-d0780216a0e8",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c31647c9-7ac6-5065-871f-5932347bc481",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "4d9450bf-209b-5e8f-85c5-b3389ecff2f5",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "626978bc-c41e-5617-b757-ed5ae39fc6f0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "83564d33-4cc6-507e-93b8-f3fd0398a96d",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "867fc88e-d896-5fd5-95b6-c4994ad3b586",
+          "type": "uses"
+        }
+      ],
+      "uuid": "53d6badc-fd64-5c22-8283-ee5a57cccc35",
+      "value": "CE-10 · Quenari CERT"
+    },
+    {
+      "description": "Coordinates incidents affecting satellite services spanning several countries. A named ground facility stays with its national CERT.",
+      "meta": {
+        "entity-type": [
+          "cross-border-cert"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response-id": [
+          "CE-11"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f2b44346-0b51-5f41-ac36-bbbf572ce8ed",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "81b35ca3-bec3-5d91-966c-3c79a1fe435a",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "180dfb29-fef2-5c70-a808-23a189b1059f",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "4725f89e-5580-52cc-af91-9894e76e0816",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "79ee5ace-ec65-577d-983e-ad42b4b0776e",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "d434bf19-ec56-57e6-8259-f99fe7027a1b",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "25688d78-0064-5af4-8e06-b23d50c58414",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "f1c4729e-386d-56dc-abd6-f7d45794c9fd",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "eee3bda5-e865-5d70-8321-ad6735f638f9",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "432146fa-78ae-5912-923f-390bb91dfbc8",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "1fe5f010-ce1b-5b68-97e4-1f4162c6fff4",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0caf6f5d-47f6-5e14-86ed-bbd071b3feef",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "59de4e10-421f-5d90-b60f-db201a2ec4e8",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "613f65c6-0cb8-5c97-9d8b-fb8423e055e1",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "24cfbe0f-a3ed-5007-9a52-ef58548a783a",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "415a96cc-7dc0-573d-9dcc-88b79dbda3df",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "71e2156b-e393-5217-bc04-72717c495c82",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "9dd4a269-5c36-5f53-9705-07bd17a91c5f",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "278370ed-aaf5-5a01-b807-a3bd9ec2469b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "7586e35a-2ffb-5747-b0fe-d47a3720c3c4",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c9d5a076-97dc-5f50-8f63-dbe21a7b5e7e",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f3916a38-b317-5040-b4d7-699a3b6931ad",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "ceb47d7d-11ce-564a-a5c7-97a616e7e814",
+          "type": "uses"
+        }
+      ],
+      "uuid": "9fb562f1-4605-5c66-80c4-779a3e77a0fb",
+      "value": "CE-11 · Orbital CERT"
+    },
+    {
+      "description": "The sector team compares publications about generation notices, district bulletins and service accounts. It checks the original citations with the assigned CERT.",
+      "meta": {
+        "entity-type": [
+          "sector-csirt"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response-id": [
+          "SC-01"
+        ],
+        "sector-extension": [
+          "electricity",
+          "water-supply"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "675c849f-48e1-5c85-93c7-a8ca7bed96ec",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "08ea6ec4-3b0f-5818-8179-be03c0d1d2db",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "9da95dcd-c888-5824-ac60-44f8be10aec4",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "68b44bdc-14a8-5bac-b8b8-c655d57e2b89",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "fb17d117-83e3-5ff3-a83c-52cbb6a04ae5",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "e6ff2cfc-d3f5-5419-a693-b941a83c4716",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "8fc81e30-3d2c-5704-a2c5-6de388d3641b",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "269a0093-43dd-5e27-ba50-0e92c287ddc3",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "0d6d379c-ef61-5e4c-aa8b-ea12c5534c98",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "8e6329f3-ecd7-5d80-a4c0-52016ebfd02a",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "ffe32991-5311-5264-8632-81131606b8e3",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "ffe32991-5311-5264-8632-81131606b8e3",
+          "type": "operator-of"
+        },
+        {
+          "dest-uuid": "4d40709b-e571-5754-9dd5-280a10dfd6cf",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "97f0d7c2-61de-5fa6-a885-d9c18bc401a9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a5c2b200-4cb7-54d8-a286-75172bd023af",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "64427c54-57b1-521e-9fef-9c7faaff4770",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "f23dd070-e3a8-531c-bf3b-f7e6efa45672",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "66a02689-cd19-5a3d-8a4e-90db7fb15c7d",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8a224530-512a-5ead-b1a8-0a7316d0f142",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "03e6533b-94e9-561a-bfe0-42ca0b444ee4",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "37f3124d-de1a-5e2e-ac60-0016841c41c7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "98b3b5ee-7f83-5ddd-8464-01d1b86cec94",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f7f36a79-e867-5b84-8daf-cb10bc324ef7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "75b732ec-2ee2-59d1-bc2e-de534b38ae83",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "fff5120f-3ee4-57a8-9e92-3e9efb3c2b56",
+          "type": "uses"
+        }
+      ],
+      "uuid": "490c72af-fa8b-5edd-be54-e4aa228c0b6c",
+      "value": "SC-01 · Utilities CSIRT"
+    },
+    {
+      "description": "Member teams exchange assessment summaries concerning generation notices, district bulletins and service accounts. The assigned pair keeps working notes and raw reports.",
+      "meta": {
+        "audience": [
+          "member teams"
+        ],
+        "community-type": [
+          "sector ISAC"
+        ],
+        "entity-type": [
+          "sharing-community"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response-id": [
+          "IX-01"
+        ],
+        "sharing-status": [
+          "aligned",
+          "retained",
+          "revised"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "490c72af-fa8b-5edd-be54-e4aa228c0b6c",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "4d40709b-e571-5754-9dd5-280a10dfd6cf",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a5c2b200-4cb7-54d8-a286-75172bd023af",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "64427c54-57b1-521e-9fef-9c7faaff4770",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "f23dd070-e3a8-531c-bf3b-f7e6efa45672",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "675c849f-48e1-5c85-93c7-a8ca7bed96ec",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "08ea6ec4-3b0f-5818-8179-be03c0d1d2db",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "68b44bdc-14a8-5bac-b8b8-c655d57e2b89",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "66a02689-cd19-5a3d-8a4e-90db7fb15c7d",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "8a224530-512a-5ead-b1a8-0a7316d0f142",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "03e6533b-94e9-561a-bfe0-42ca0b444ee4",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "37f3124d-de1a-5e2e-ac60-0016841c41c7",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "f7f36a79-e867-5b84-8daf-cb10bc324ef7",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "75b732ec-2ee2-59d1-bc2e-de534b38ae83",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "9c6da003-527f-56cc-8999-968c60843601",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "645531b2-cd73-5886-a71f-4d9fb16f6997",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "9ec4ec8e-0ff7-57ea-9526-99a52677f240",
+          "type": "shares"
+        }
+      ],
+      "uuid": "ffe32991-5311-5264-8632-81131606b8e3",
+      "value": "IX-01 · Grid and Water ISAC"
+    },
+    {
+      "description": "The sector team compares publications about carrier reports and shared satellite services. It checks the original citations with the assigned CERT.",
+      "meta": {
+        "entity-type": [
+          "sector-csirt"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response-id": [
+          "SC-02"
+        ],
+        "sector-extension": [
+          "telecom",
+          "satellite-communications",
+          "satellite-navigation"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4d91f0b1-ec86-5e86-9369-61d6e8e16e12",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "ede22be5-ffd9-5bc5-bddb-2dd5c575db36",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "f2b44346-0b51-5f41-ac36-bbbf572ce8ed",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "c600dc7c-1654-5eb8-b1f2-3d823ebf35c2",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "81b35ca3-bec3-5d91-966c-3c79a1fe435a",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "2d836e67-e639-5e51-8a69-8b37dc9a6cde",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "0e178b31-3fe1-5c2f-a94f-c5cb6e105e3c",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "a3a920da-3a75-53cf-ba53-4355086bd3e7",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "75f43227-b6e3-5a42-a978-e6f6e493a511",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "f02047de-e298-512c-9f10-1c890a5cbc4d",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "4219d5ee-4509-5483-a741-383e706d8c63",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "bf8101ce-9378-5153-ac6f-0e9d16c32ecc",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "6921241c-aabc-5631-aad7-eb0b6b5d2e6e",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "0e29add5-de2a-5654-9e2b-5d603b81d379",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "54b4b3c5-a586-50a6-aff5-6b3c6bd8363e",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "3f966ec1-b0cd-51b5-9790-d69ac85ee616",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "334e2b6c-31c4-5966-9c04-f59a2145ef83",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "aab42dfd-04fb-5192-8c1a-9cee49cf0fab",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "bc79653f-b7b1-5dd2-ae16-6e4288581d67",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "180dfb29-fef2-5c70-a808-23a189b1059f",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "4725f89e-5580-52cc-af91-9894e76e0816",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "79ee5ace-ec65-577d-983e-ad42b4b0776e",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "d434bf19-ec56-57e6-8259-f99fe7027a1b",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "3da2c4dd-dd7d-5e3a-9782-b6a2f0f66367",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "25688d78-0064-5af4-8e06-b23d50c58414",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "f1c4729e-386d-56dc-abd6-f7d45794c9fd",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "eee3bda5-e865-5d70-8321-ad6735f638f9",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "8fc81e30-3d2c-5704-a2c5-6de388d3641b",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "9a34b0dc-e619-5575-917f-fcfe3539bc71",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "7c3d8883-0793-5e7a-a543-4f65242a1a28",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "0d6d379c-ef61-5e4c-aa8b-ea12c5534c98",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "89d5bc5d-c39f-515e-9869-64d0408ffbc1",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "dfbfcf47-a48a-5af8-bd0d-1a6ad4450c32",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "53d6badc-fd64-5c22-8283-ee5a57cccc35",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "9fb562f1-4605-5c66-80c4-779a3e77a0fb",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "432146fa-78ae-5912-923f-390bb91dfbc8",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "432146fa-78ae-5912-923f-390bb91dfbc8",
+          "type": "operator-of"
+        },
+        {
+          "dest-uuid": "4d40709b-e571-5754-9dd5-280a10dfd6cf",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "9bff3a88-1238-5f63-bea1-9c2ecaeb43d4",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "97f0d7c2-61de-5fa6-a885-d9c18bc401a9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a8a8d521-0014-5998-9e90-185e8ac7e795",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a5c2b200-4cb7-54d8-a286-75172bd023af",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "64427c54-57b1-521e-9fef-9c7faaff4770",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "f23dd070-e3a8-531c-bf3b-f7e6efa45672",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "3596b9ba-d3ba-5545-a248-1e2f82db08c9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "1f1f9f68-1d1b-52dd-bac1-b2d008257798",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8e24ab4d-9213-57ac-be92-cd9fb9b09b94",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "dc00bf98-3aaf-5c40-94bf-c54241687886",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0a819492-4f25-5bc7-8100-7fc856e3b87e",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "173d62c3-20e2-5404-8a0c-01c9cc18b183",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "96f72e58-eabf-5973-a4a9-3521e3d641df",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3c695601-1279-582e-b334-f5cd6b4f3d8d",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8cfc05a5-7a44-52e3-98ab-7c939db82caf",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "08e7b5d6-d90a-5981-aca7-f296ff688f80",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f519f388-69ea-5233-878a-c47e68c63e0e",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "925db41d-2cbd-56a1-839a-d3b841a8f155",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "55c4ea70-2f5c-57f3-9174-1e4fb0ab5a63",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "7615d7ae-ab6a-5515-af3b-93f5e01e4ed7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "e3a532df-bd7e-5257-a4d2-932b248e5024",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "55008329-ec39-51ad-8a34-e0acaa5ec230",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "a83cc037-90b7-5554-9157-3a85a9617d9a",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "9610ffa1-bef4-57c6-adcb-5d3cfb0816c5",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "012329de-1b59-5dae-8dab-a4cc3ba080bc",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "cc730874-403b-5d3b-9cf8-1f37a33fbc15",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "fff5120f-3ee4-57a8-9e92-3e9efb3c2b56",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "4dc1de8e-3fc8-549a-8999-1f0467949151",
+          "type": "uses"
+        }
+      ],
+      "uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+      "value": "SC-02 · Connectivity CSIRT"
+    },
+    {
+      "description": "Member teams exchange assessment summaries concerning carrier reports and shared satellite services. The assigned pair keeps working notes and raw reports.",
+      "meta": {
+        "audience": [
+          "member teams"
+        ],
+        "community-type": [
+          "MISP sharing group"
+        ],
+        "entity-type": [
+          "sharing-community"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response-id": [
+          "IX-02"
+        ],
+        "sharing-status": [
+          "aligned",
+          "retained",
+          "revised"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "9bff3a88-1238-5f63-bea1-9c2ecaeb43d4",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "97f0d7c2-61de-5fa6-a885-d9c18bc401a9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a8a8d521-0014-5998-9e90-185e8ac7e795",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a5c2b200-4cb7-54d8-a286-75172bd023af",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "64427c54-57b1-521e-9fef-9c7faaff4770",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "f23dd070-e3a8-531c-bf3b-f7e6efa45672",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "3596b9ba-d3ba-5545-a248-1e2f82db08c9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "4d91f0b1-ec86-5e86-9369-61d6e8e16e12",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "2d836e67-e639-5e51-8a69-8b37dc9a6cde",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a3a920da-3a75-53cf-ba53-4355086bd3e7",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "3f966ec1-b0cd-51b5-9790-d69ac85ee616",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "180dfb29-fef2-5c70-a808-23a189b1059f",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "4725f89e-5580-52cc-af91-9894e76e0816",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "1f1f9f68-1d1b-52dd-bac1-b2d008257798",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "dc00bf98-3aaf-5c40-94bf-c54241687886",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "0a819492-4f25-5bc7-8100-7fc856e3b87e",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "173d62c3-20e2-5404-8a0c-01c9cc18b183",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "96f72e58-eabf-5973-a4a9-3521e3d641df",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "08e7b5d6-d90a-5981-aca7-f296ff688f80",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "925db41d-2cbd-56a1-839a-d3b841a8f155",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "7615d7ae-ab6a-5515-af3b-93f5e01e4ed7",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "e3a532df-bd7e-5257-a4d2-932b248e5024",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "55008329-ec39-51ad-8a34-e0acaa5ec230",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "9610ffa1-bef4-57c6-adcb-5d3cfb0816c5",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "fff5120f-3ee4-57a8-9e92-3e9efb3c2b56",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "6fd0668d-d2c2-571d-a46d-74eab3bb865f",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "06b60c6e-0a88-578f-8065-fbf445ab022c",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "a9fbad6d-d28b-511a-96ed-b93c8a91867e",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "70ed6761-28cc-5c69-9d98-5874f1b278ae",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "613f65c6-0cb8-5c97-9d8b-fb8423e055e1",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "415a96cc-7dc0-573d-9dcc-88b79dbda3df",
+          "type": "shares"
+        }
+      ],
+      "uuid": "432146fa-78ae-5912-923f-390bb91dfbc8",
+      "value": "IX-02 · Signal Exchange"
+    },
+    {
+      "description": "The sector team compares publications about airport notices, maritime reporting and freight records. It checks the original citations with the assigned CERT.",
+      "meta": {
+        "entity-type": [
+          "sector-csirt"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response-id": [
+          "SC-03"
+        ],
+        "sector-extension": [
+          "aviation",
+          "transport",
+          "coast-guard"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74afe23e-a69a-5981-9112-2d8f1e2e70bb",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "594c4c33-9090-5f1d-be95-cca18caa2005",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "14f12056-2941-5b39-8b1e-d7555da55b98",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "7af2f54a-507e-5925-a5a6-760eb4f7b6bc",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "df0df9e9-8a44-5957-aa92-e8c6a5d6d247",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "45469b80-7846-516d-9276-0cbf4be7844f",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "eef3d26d-9293-5af7-baea-171a652ead47",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "30932bb8-ca0e-526a-9d4d-5ffdb00f8db4",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "32e7fba5-b854-5be8-a568-1185e916e6bb",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "a6930606-52aa-540f-9a13-9dda442a1dc5",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "b16924a5-6d35-5497-9523-89ab5d65ec65",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "c10d88e6-ae2c-5709-bab4-ad09fbd14d0c",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "fa4978b5-ea14-5f2a-889b-bb536a0bf5dd",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "967df3e9-4335-5a2c-9950-e94394b8357a",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "c30e4b1d-74ce-59de-a251-6e73b45d9201",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "34ab0634-5d7e-5084-bc97-4fc4a1895e79",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "2a85fa70-1c65-56fc-ab39-048096462342",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "1c950737-4b2a-5ba3-ad5c-2de67df0adf6",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "ab446b76-edbe-52d5-9541-f28bad3e14eb",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "132bf108-5f44-5ac1-8d9c-557e833d77df",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "cf4bcafc-6f49-5df7-86ba-125e5db236c0",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "f254b112-2e57-5ccc-836a-d1ca0f36c919",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "73729c9e-63d1-54d9-a9eb-fff2f4d9c5df",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "f7ac135e-8ac6-5964-ad81-5332e84866a4",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "a90c9b2e-fba5-5462-9854-16386c50da0e",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "2df651bd-7ffc-5722-8ad5-8db725ab9561",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "0a4600e9-d8ea-5260-b4ac-5528bbe48c34",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "871d1438-accc-5436-9b85-c206c97054d8",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "2f2d488a-6974-5820-a998-c307f5cdf775",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "cf32bcb0-67cd-5030-98b6-41409620ef8a",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "f289df84-9828-5ab5-bf0b-7df68c00594e",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "2fc069a1-ec57-5ac2-9457-7edcaafcc68c",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "133f2705-a3fa-5073-a427-e84c5a0cb727",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "d9cec7df-52bb-578d-9481-eb76d0e7ce97",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "889b9eed-481e-5cdf-bb63-66901721fe3f",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "94074069-a328-5ff7-af01-b96728b7a5d7",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "1708977e-b9e8-5a0d-ac5a-ec13fca9e1f8",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "51182ff2-700e-55ee-bcad-05eb12785bec",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "8fc81e30-3d2c-5704-a2c5-6de388d3641b",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "9a34b0dc-e619-5575-917f-fcfe3539bc71",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "269a0093-43dd-5e27-ba50-0e92c287ddc3",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "0d6d379c-ef61-5e4c-aa8b-ea12c5534c98",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "89d5bc5d-c39f-515e-9869-64d0408ffbc1",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "8e6329f3-ecd7-5d80-a4c0-52016ebfd02a",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "147c9def-3f11-5b4f-a836-070f06798a62",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "dfbfcf47-a48a-5af8-bd0d-1a6ad4450c32",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "53d6badc-fd64-5c22-8283-ee5a57cccc35",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
+          "type": "operator-of"
+        },
+        {
+          "dest-uuid": "4d40709b-e571-5754-9dd5-280a10dfd6cf",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "9bff3a88-1238-5f63-bea1-9c2ecaeb43d4",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "97f0d7c2-61de-5fa6-a885-d9c18bc401a9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a8a8d521-0014-5998-9e90-185e8ac7e795",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a5c2b200-4cb7-54d8-a286-75172bd023af",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "64427c54-57b1-521e-9fef-9c7faaff4770",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "f23dd070-e3a8-531c-bf3b-f7e6efa45672",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "3596b9ba-d3ba-5545-a248-1e2f82db08c9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "4994385c-aa0c-5828-a149-0e061db81418",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "5704d0d2-6dbe-51b1-8b04-5351ee9aefd7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "37f3124d-de1a-5e2e-ac60-0016841c41c7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1cbe57b0-4c86-5386-a9ce-1661772b982e",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "96f72e58-eabf-5973-a4a9-3521e3d641df",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "87598e9f-06f8-58b8-8e12-e71be8ab6305",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "41dbd21a-da3a-541f-b1f9-f2f9a315e77d",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "043ec035-48cc-59ae-94b5-672f31a1574c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "59683ce5-1b79-515a-aaa0-8bfcec29b671",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b344b43e-ca89-5ef8-b21d-9f207e110cd2",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "194a33be-9ef3-5f11-91b0-ff8bbf06c1a2",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "7ccd9ab2-3604-53ae-92ee-48e38b9040b0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "600ff689-ae2e-56f1-b7e9-dd1250703494",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8832ea35-35c2-54e7-be79-32249cdae6ca",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "ca64f5f6-de8b-51ae-a276-3553fc063a9a",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "98b3b5ee-7f83-5ddd-8464-01d1b86cec94",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "20537c43-835f-5759-b7ce-8c7ef758c3bb",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "debfe6e4-65f6-534e-9694-df48457a1f0b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "ddb3e8af-dcfe-57e3-9b54-c85c8ba78b5f",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "caa748b0-2ca4-5877-afcd-bf99dc55d66f",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "fc86b12f-6afd-5733-9564-1966c8ae1aed",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "7615d7ae-ab6a-5515-af3b-93f5e01e4ed7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0acd1e84-8fa6-5a3b-8797-bfcece70f0da",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "4c042413-5f01-51b8-ba1a-c78a3f2dfb4f",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c668f7a1-9383-5586-8c6e-9e3db214f3c9",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "09a8e5ac-58db-5c7f-af81-9ab2a104d6af",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "75b732ec-2ee2-59d1-bc2e-de534b38ae83",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "012329de-1b59-5dae-8dab-a4cc3ba080bc",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b9c2878b-203b-5829-9dd3-73380fb3d30a",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "4dc1de8e-3fc8-549a-8999-1f0467949151",
+          "type": "uses"
+        }
+      ],
+      "uuid": "deba9124-f60e-5146-b70c-e2d9b2932a6b",
+      "value": "SC-03 · Transport CSIRT"
+    },
+    {
+      "description": "Member teams exchange assessment summaries concerning airport notices, maritime reporting and freight records. The assigned pair keeps working notes and raw reports.",
+      "meta": {
+        "audience": [
+          "member teams"
+        ],
+        "community-type": [
+          "sector ISAC"
+        ],
+        "entity-type": [
+          "sharing-community"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response-id": [
+          "IX-03"
+        ],
+        "sharing-status": [
+          "aligned",
+          "retained",
+          "revised"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "deba9124-f60e-5146-b70c-e2d9b2932a6b",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "4d40709b-e571-5754-9dd5-280a10dfd6cf",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "9bff3a88-1238-5f63-bea1-9c2ecaeb43d4",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "97f0d7c2-61de-5fa6-a885-d9c18bc401a9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a8a8d521-0014-5998-9e90-185e8ac7e795",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a5c2b200-4cb7-54d8-a286-75172bd023af",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "64427c54-57b1-521e-9fef-9c7faaff4770",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "f23dd070-e3a8-531c-bf3b-f7e6efa45672",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "3596b9ba-d3ba-5545-a248-1e2f82db08c9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "594c4c33-9090-5f1d-be95-cca18caa2005",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "b16924a5-6d35-5497-9523-89ab5d65ec65",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "2a85fa70-1c65-56fc-ab39-048096462342",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "ab446b76-edbe-52d5-9541-f28bad3e14eb",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "f254b112-2e57-5ccc-836a-d1ca0f36c919",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "73729c9e-63d1-54d9-a9eb-fff2f4d9c5df",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "f7ac135e-8ac6-5964-ad81-5332e84866a4",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a90c9b2e-fba5-5462-9854-16386c50da0e",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "d9cec7df-52bb-578d-9481-eb76d0e7ce97",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "94074069-a328-5ff7-af01-b96728b7a5d7",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "4994385c-aa0c-5828-a149-0e061db81418",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "5704d0d2-6dbe-51b1-8b04-5351ee9aefd7",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "87598e9f-06f8-58b8-8e12-e71be8ab6305",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "59683ce5-1b79-515a-aaa0-8bfcec29b671",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "b344b43e-ca89-5ef8-b21d-9f207e110cd2",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "194a33be-9ef3-5f11-91b0-ff8bbf06c1a2",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "7ccd9ab2-3604-53ae-92ee-48e38b9040b0",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "600ff689-ae2e-56f1-b7e9-dd1250703494",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "8832ea35-35c2-54e7-be79-32249cdae6ca",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "98b3b5ee-7f83-5ddd-8464-01d1b86cec94",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "20537c43-835f-5759-b7ce-8c7ef758c3bb",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "debfe6e4-65f6-534e-9694-df48457a1f0b",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "ddb3e8af-dcfe-57e3-9b54-c85c8ba78b5f",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "caa748b0-2ca4-5877-afcd-bf99dc55d66f",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "fc86b12f-6afd-5733-9564-1966c8ae1aed",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "0acd1e84-8fa6-5a3b-8797-bfcece70f0da",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "4c042413-5f01-51b8-ba1a-c78a3f2dfb4f",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "c668f7a1-9383-5586-8c6e-9e3db214f3c9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "012329de-1b59-5dae-8dab-a4cc3ba080bc",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "4dc1de8e-3fc8-549a-8999-1f0467949151",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "57b5067c-0d75-58af-a3f0-5d0dba3a8ae4",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "3bdafc45-f1cf-5119-b364-2c26056a9b32",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "f78aca6c-09df-5f4f-8180-db6d74cf533f",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "47b4121c-26e8-59ee-98d6-e962b1093007",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "6f310a44-b960-59d1-ab1f-820f183074c7",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "41e459df-f4ac-57ea-976a-08535ee0e312",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "a6ab92b3-2989-582f-9464-19520dcf2533",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "f1f7afec-a4ea-581b-a0c3-938d85b663ea",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "1da818d6-e123-50d2-b22b-6dc3aafa5864",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "8da2c040-8d5c-5b33-bf33-e2421c43be4b",
+          "type": "shares"
+        }
+      ],
+      "uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
+      "value": "IX-03 · Transit ISAC"
+    },
+    {
+      "description": "The sector team compares publications about hosting operations, hardware orders and engineering records. It checks the original citations with the assigned CERT.",
+      "meta": {
+        "entity-type": [
+          "sector-csirt"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response-id": [
+          "SC-04"
+        ],
+        "sector-extension": [
+          "datacenters",
+          "microelectronics"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9926b263-8509-530f-88cb-c056d5115a11",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "f5f0e030-aa99-5ec3-b8d2-43cae32caf9f",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "d654fdf7-f226-5b1f-adcf-f63f2203855e",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "b51e1d83-db38-500a-bc5e-103fdc39bf9d",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "c542c871-ade7-526f-99e2-f6eccd301c39",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "768654af-3359-5eca-a585-86ed5396b3a8",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "aac5e5fe-0b13-54ad-bb84-897d67364472",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "b6fa82d9-5904-5872-9b0a-a81506067bc7",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "940a07c2-9019-579e-8d61-032585fa94f5",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "18b09dc2-2a24-5b08-92c6-b02016b2ea7c",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "f95482d0-f57a-5a57-a304-c63f6064393c",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "ff039c99-113e-5ec8-af6a-133d7ae602ee",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "f79b1450-c7bd-5e92-bbd1-6d9ad2f9f4f0",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "93142c55-38ab-5bc3-9eed-dabd0bd0867e",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "ce193504-b579-58b4-aa36-cdce440614aa",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "f5084a4b-3f5f-5933-81a8-e452dc7b39a6",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "733d818d-906f-5307-bb37-5261517ec9e1",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "cbd9eeed-ce2f-54e7-a97e-a640376d5562",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "54d9a94f-c7dd-5cd2-85cb-ef8ba58d063c",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "c4c1bd65-3229-5662-bf7a-36e02494e5cd",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "472b7c24-0831-54db-bcca-fc64d9183e40",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "e97f344d-bc80-54bf-9f29-57cdc4651e38",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "e6f7c44c-5dfc-5d24-9c33-203f120f29be",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "4f5732d0-c956-5c22-8748-d9774c720393",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "9a9d2def-256d-57a1-88e7-50febddcd073",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "7477207a-90e2-5225-aefb-7c410743d17d",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "3aae66ac-e569-576b-b59c-a2f6509f93d9",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "9a34b0dc-e619-5575-917f-fcfe3539bc71",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "269a0093-43dd-5e27-ba50-0e92c287ddc3",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "7c3d8883-0793-5e7a-a543-4f65242a1a28",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "0d6d379c-ef61-5e4c-aa8b-ea12c5534c98",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "89d5bc5d-c39f-515e-9869-64d0408ffbc1",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "8e6329f3-ecd7-5d80-a4c0-52016ebfd02a",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "147c9def-3f11-5b4f-a836-070f06798a62",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "53d6badc-fd64-5c22-8283-ee5a57cccc35",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "639d2e21-6675-569c-9fad-9a961740fb81",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "639d2e21-6675-569c-9fad-9a961740fb81",
+          "type": "operator-of"
+        },
+        {
+          "dest-uuid": "4d40709b-e571-5754-9dd5-280a10dfd6cf",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "9bff3a88-1238-5f63-bea1-9c2ecaeb43d4",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "97f0d7c2-61de-5fa6-a885-d9c18bc401a9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a8a8d521-0014-5998-9e90-185e8ac7e795",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a5c2b200-4cb7-54d8-a286-75172bd023af",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "64427c54-57b1-521e-9fef-9c7faaff4770",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "f23dd070-e3a8-531c-bf3b-f7e6efa45672",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "3596b9ba-d3ba-5545-a248-1e2f82db08c9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "041d954d-4a73-5e93-bce5-152a7a8e32c8",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "7fd5c7a4-2b12-5fb5-bba0-520472ec3b9c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8e24ab4d-9213-57ac-be92-cd9fb9b09b94",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "af1da4bb-3dc6-5705-9eeb-05c8b1102598",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "57c1771e-2a1a-57ea-a36d-842ee94a8d34",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8253fee2-0e29-508e-afc0-72d0f0871720",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3a97f990-0cae-5d4e-ba94-571af7e7c061",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "65a96aca-78c4-5d21-8862-f1f33d9a4e62",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "129c480e-df55-55c1-bf55-f4622799bd95",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "ecfe1c47-a644-50e2-b926-80f694dd7e16",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "60d24085-71ef-54f5-a6fd-69b72328ad91",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "606e933d-1dc8-5ce6-99a9-88c3deae4d99",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "6cc9b2cc-2bf4-59db-b0e2-a74b2c762b41",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1cbe57b0-4c86-5386-a9ce-1661772b982e",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "ef2a7993-0d73-5e0a-b2fd-e3119a2ee01d",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "33d7c024-ba64-521b-92e2-b64c8ca2c977",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8cf2b1cd-9a36-5d30-a69d-0f3fadbb47d3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3c695601-1279-582e-b334-f5cd6b4f3d8d",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "41dbd21a-da3a-541f-b1f9-f2f9a315e77d",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8cfc05a5-7a44-52e3-98ab-7c939db82caf",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f519f388-69ea-5233-878a-c47e68c63e0e",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "043ec035-48cc-59ae-94b5-672f31a1574c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "cd192c1d-88c4-5f24-a850-51abeb3b8f55",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "d61921b8-0158-5db8-90f7-cc18b1476084",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "324dfe2f-8ccf-558c-b7c4-9e65230bd0bf",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "55c4ea70-2f5c-57f3-9174-1e4fb0ab5a63",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "00bcea6d-6091-5817-8ce1-b15e811b2329",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8b688d3c-5039-5ef4-825c-010dadf16e7f",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0923a04e-6fb3-5366-9031-8c8aa35c9984",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b9c2878b-203b-5829-9dd3-73380fb3d30a",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "cdf0cad7-9f47-595a-b4f5-f3d1f2756305",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8d970d39-e373-544b-ac3c-df2a303ccb13",
+          "type": "uses"
+        }
+      ],
+      "uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
+      "value": "SC-04 · Computing CSIRT"
+    },
+    {
+      "description": "Member teams exchange assessment summaries concerning hosting operations, hardware orders and engineering records. The assigned pair keeps working notes and raw reports.",
+      "meta": {
+        "audience": [
+          "member teams"
+        ],
+        "community-type": [
+          "MISP sharing group"
+        ],
+        "entity-type": [
+          "sharing-community"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response-id": [
+          "IX-04"
+        ],
+        "sharing-status": [
+          "aligned",
+          "retained",
+          "revised"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "4d40709b-e571-5754-9dd5-280a10dfd6cf",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "9bff3a88-1238-5f63-bea1-9c2ecaeb43d4",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "97f0d7c2-61de-5fa6-a885-d9c18bc401a9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a8a8d521-0014-5998-9e90-185e8ac7e795",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a5c2b200-4cb7-54d8-a286-75172bd023af",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "64427c54-57b1-521e-9fef-9c7faaff4770",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "f23dd070-e3a8-531c-bf3b-f7e6efa45672",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "3596b9ba-d3ba-5545-a248-1e2f82db08c9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "f5f0e030-aa99-5ec3-b8d2-43cae32caf9f",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "d654fdf7-f226-5b1f-adcf-f63f2203855e",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "c542c871-ade7-526f-99e2-f6eccd301c39",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "768654af-3359-5eca-a585-86ed5396b3a8",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "b6fa82d9-5904-5872-9b0a-a81506067bc7",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "940a07c2-9019-579e-8d61-032585fa94f5",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "18b09dc2-2a24-5b08-92c6-b02016b2ea7c",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "f95482d0-f57a-5a57-a304-c63f6064393c",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "ff039c99-113e-5ec8-af6a-133d7ae602ee",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "93142c55-38ab-5bc3-9eed-dabd0bd0867e",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "ce193504-b579-58b4-aa36-cdce440614aa",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "733d818d-906f-5307-bb37-5261517ec9e1",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "cbd9eeed-ce2f-54e7-a97e-a640376d5562",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "e97f344d-bc80-54bf-9f29-57cdc4651e38",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "4f5732d0-c956-5c22-8748-d9774c720393",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "7477207a-90e2-5225-aefb-7c410743d17d",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "041d954d-4a73-5e93-bce5-152a7a8e32c8",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "7fd5c7a4-2b12-5fb5-bba0-520472ec3b9c",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "8e24ab4d-9213-57ac-be92-cd9fb9b09b94",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "af1da4bb-3dc6-5705-9eeb-05c8b1102598",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "57c1771e-2a1a-57ea-a36d-842ee94a8d34",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "8253fee2-0e29-508e-afc0-72d0f0871720",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "3a97f990-0cae-5d4e-ba94-571af7e7c061",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "65a96aca-78c4-5d21-8862-f1f33d9a4e62",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "129c480e-df55-55c1-bf55-f4622799bd95",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "ecfe1c47-a644-50e2-b926-80f694dd7e16",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "60d24085-71ef-54f5-a6fd-69b72328ad91",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "606e933d-1dc8-5ce6-99a9-88c3deae4d99",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "6cc9b2cc-2bf4-59db-b0e2-a74b2c762b41",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "1cbe57b0-4c86-5386-a9ce-1661772b982e",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "ef2a7993-0d73-5e0a-b2fd-e3119a2ee01d",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "33d7c024-ba64-521b-92e2-b64c8ca2c977",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "8cf2b1cd-9a36-5d30-a69d-0f3fadbb47d3",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "3c695601-1279-582e-b334-f5cd6b4f3d8d",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "41dbd21a-da3a-541f-b1f9-f2f9a315e77d",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "8cfc05a5-7a44-52e3-98ab-7c939db82caf",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "f519f388-69ea-5233-878a-c47e68c63e0e",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "043ec035-48cc-59ae-94b5-672f31a1574c",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "cd192c1d-88c4-5f24-a850-51abeb3b8f55",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "d61921b8-0158-5db8-90f7-cc18b1476084",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "324dfe2f-8ccf-558c-b7c4-9e65230bd0bf",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "55c4ea70-2f5c-57f3-9174-1e4fb0ab5a63",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "00bcea6d-6091-5817-8ce1-b15e811b2329",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "8b688d3c-5039-5ef4-825c-010dadf16e7f",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "0923a04e-6fb3-5366-9031-8c8aa35c9984",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "b9c2878b-203b-5829-9dd3-73380fb3d30a",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "cdf0cad7-9f47-595a-b4f5-f3d1f2756305",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "8d970d39-e373-544b-ac3c-df2a303ccb13",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "5601a671-4437-516f-aa59-b870f76a86b6",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "1419e51b-d6f6-5b5e-a72a-bc1d0110277f",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "f0bb2641-5101-57af-bc85-31a26a28e642",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "09fdd9c5-e203-591e-ae8e-dd07f1e72ea9",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "7d137650-7687-5e41-b116-011a9f20faa1",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "9465c3fd-1cf9-56e2-bf3a-9055fe8066f2",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "4561e869-0be4-562d-814c-d3e98289869e",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "38d3ab39-9a8e-580c-b60e-026e8123b87d",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "abd46e07-b79c-566e-aff4-f1e0feb96248",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "b2c9c174-8bd8-5246-8698-50d8e4e0b0be",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "249c4219-0de8-5b14-8c80-2cc4b658198a",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "82ca10cd-df88-5d49-a11a-693eb7f62188",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "5584ae1c-4c5b-5671-b4a9-33cf15fce8a1",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "a4329260-31f9-5980-aba3-b518eb874ba0",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "6831e78f-f211-5044-b365-494ae960e0ec",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "04b78b52-5a2b-5fd5-b939-bc49a0f900fc",
+          "type": "shares"
+        }
+      ],
+      "uuid": "639d2e21-6675-569c-9fad-9a961740fb81",
+      "value": "IX-04 · Compute Exchange"
+    },
+    {
+      "description": "The sector team compares publications about production records, commodity statements and packing studies. It checks the original citations with the assigned CERT.",
+      "meta": {
+        "entity-type": [
+          "sector-csirt"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response-id": [
+          "SC-05"
+        ],
+        "sector-extension": [
+          "agriculture",
+          "chemical-industry",
+          "oil-refining"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3e0e667d-7680-563d-9b00-46fc070df039",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "af30f6d4-489a-579a-ba3c-04b5dc21da44",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "ab81e589-0a88-5eb0-aafe-68c103820278",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "e5ff1dd6-45b0-58da-93d6-f853d8b312a5",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "f670dc91-b5df-5915-b163-c60dafab530c",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "e88bfe9f-ee02-5a3e-b1d1-571b77eaa51d",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "e7af7adc-c350-5009-a04f-a6d515057526",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "4e77c024-188a-58f0-9e93-bbdfc86f6470",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "b4796d4d-472e-5da4-be8e-e248983c9c3b",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "17df9c5a-d985-59dd-a7d1-5fb244d51404",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "86767be6-0f0e-5686-a50e-339a9834a51b",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "b1811d4c-ef7f-5489-8848-0a46d9a6b77e",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "6ec81128-ca80-535f-ae88-f78732d9ef7c",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "8fc81e30-3d2c-5704-a2c5-6de388d3641b",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "9a34b0dc-e619-5575-917f-fcfe3539bc71",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "8e6329f3-ecd7-5d80-a4c0-52016ebfd02a",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "147c9def-3f11-5b4f-a836-070f06798a62",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "dfbfcf47-a48a-5af8-bd0d-1a6ad4450c32",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "e941657c-8235-5e00-b1de-b0d4600a6f32",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "e941657c-8235-5e00-b1de-b0d4600a6f32",
+          "type": "operator-of"
+        },
+        {
+          "dest-uuid": "4d40709b-e571-5754-9dd5-280a10dfd6cf",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "9bff3a88-1238-5f63-bea1-9c2ecaeb43d4",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a8a8d521-0014-5998-9e90-185e8ac7e795",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a5c2b200-4cb7-54d8-a286-75172bd023af",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "64427c54-57b1-521e-9fef-9c7faaff4770",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "f23dd070-e3a8-531c-bf3b-f7e6efa45672",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "3596b9ba-d3ba-5545-a248-1e2f82db08c9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "8a224530-512a-5ead-b1a8-0a7316d0f142",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "75442ab5-6a57-5285-b2ff-a2330b5a93a9",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "5d3bfc3f-4694-543d-af6a-514f14672548",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "cef819a6-3290-5a09-8ec0-19058c644476",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "31ff6794-c324-59a0-a720-a2d1be692465",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1af1859e-d063-5ddb-a8fa-c377934e64a4",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "ca64f5f6-de8b-51ae-a276-3553fc063a9a",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "ddb3e8af-dcfe-57e3-9b54-c85c8ba78b5f",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "fc86b12f-6afd-5733-9564-1966c8ae1aed",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8d970d39-e373-544b-ac3c-df2a303ccb13",
+          "type": "uses"
+        }
+      ],
+      "uuid": "ae080a1b-c23e-5b43-8fcf-618e741b27ee",
+      "value": "SC-05 · Industry CSIRT"
+    },
+    {
+      "description": "Member teams exchange assessment summaries concerning production records, commodity statements and packing studies. The assigned pair keeps working notes and raw reports.",
+      "meta": {
+        "audience": [
+          "member teams"
+        ],
+        "community-type": [
+          "sector ISAC"
+        ],
+        "entity-type": [
+          "sharing-community"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response-id": [
+          "IX-05"
+        ],
+        "sharing-status": [
+          "aligned",
+          "retained",
+          "revised"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "ae080a1b-c23e-5b43-8fcf-618e741b27ee",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "4d40709b-e571-5754-9dd5-280a10dfd6cf",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "9bff3a88-1238-5f63-bea1-9c2ecaeb43d4",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a5c2b200-4cb7-54d8-a286-75172bd023af",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "64427c54-57b1-521e-9fef-9c7faaff4770",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "3596b9ba-d3ba-5545-a248-1e2f82db08c9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "f670dc91-b5df-5915-b163-c60dafab530c",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "e88bfe9f-ee02-5a3e-b1d1-571b77eaa51d",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "b4796d4d-472e-5da4-be8e-e248983c9c3b",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "75442ab5-6a57-5285-b2ff-a2330b5a93a9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "5d3bfc3f-4694-543d-af6a-514f14672548",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "cef819a6-3290-5a09-8ec0-19058c644476",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "31ff6794-c324-59a0-a720-a2d1be692465",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "1af1859e-d063-5ddb-a8fa-c377934e64a4",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "ca64f5f6-de8b-51ae-a276-3553fc063a9a",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "be9cda24-cb50-5d07-8227-32e652fe8e13",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "e6dc09c6-21d7-582c-9f0d-76ea456e4cff",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "5060a24e-1e5b-5b81-91ae-7aa782ee8e67",
+          "type": "shares"
+        }
+      ],
+      "uuid": "e941657c-8235-5e00-b1de-b0d4600a6f32",
+      "value": "IX-05 · Supply ISAC"
+    },
+    {
+      "description": "The sector team compares publications about health, education, relief and medicine distribution. It checks the original citations with the assigned CERT.",
+      "meta": {
+        "entity-type": [
+          "sector-csirt"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response-id": [
+          "SC-06"
+        ],
+        "sector-extension": [
+          "civil-humanitarian",
+          "licit-drugs"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "2de9940b-9d23-55a4-b064-0c4187e0e1cf",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "11838516-2cb4-526d-9635-9514eb01ae89",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "c1d918f5-bca9-54af-8c7c-8060a2f354ea",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "b3b0ef58-0969-56c3-855b-7608eba06b94",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "8cc33242-1253-536e-b831-5e367653bc36",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "a6363e8f-412e-58b3-aedb-5af41f1e795d",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "e564bd69-bf54-54db-9eaa-9b41252f16da",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "4b40ae52-abb4-56da-ba79-29d746756464",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "1c3e80f3-39ad-525a-9682-77751550bb75",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "269a0093-43dd-5e27-ba50-0e92c287ddc3",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "147c9def-3f11-5b4f-a836-070f06798a62",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "53d6badc-fd64-5c22-8283-ee5a57cccc35",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "3b064ba3-edd7-598e-a82f-c30eac1f4e51",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "3b064ba3-edd7-598e-a82f-c30eac1f4e51",
+          "type": "operator-of"
+        },
+        {
+          "dest-uuid": "4d40709b-e571-5754-9dd5-280a10dfd6cf",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a8a8d521-0014-5998-9e90-185e8ac7e795",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a5c2b200-4cb7-54d8-a286-75172bd023af",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "64427c54-57b1-521e-9fef-9c7faaff4770",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "f23dd070-e3a8-531c-bf3b-f7e6efa45672",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "3a97f990-0cae-5d4e-ba94-571af7e7c061",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "606e933d-1dc8-5ce6-99a9-88c3deae4d99",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8832ea35-35c2-54e7-be79-32249cdae6ca",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "20537c43-835f-5759-b7ce-8c7ef758c3bb",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "549bdd8d-03c9-5d70-96cc-8a799fb6e90c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "09a8e5ac-58db-5c7f-af81-9ab2a104d6af",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "9610ffa1-bef4-57c6-adcb-5d3cfb0816c5",
+          "type": "uses"
+        }
+      ],
+      "uuid": "cb4a20b4-8258-5198-bbab-bb2ad4cd3f09",
+      "value": "SC-06 · Care CSIRT"
+    },
+    {
+      "description": "Member teams exchange assessment summaries concerning health, education, relief and medicine distribution. The assigned pair keeps working notes and raw reports.",
+      "meta": {
+        "audience": [
+          "member teams"
+        ],
+        "community-type": [
+          "MISP sharing group"
+        ],
+        "entity-type": [
+          "sharing-community"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response-id": [
+          "IX-06"
+        ],
+        "sharing-status": [
+          "aligned",
+          "retained",
+          "revised"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb4a20b4-8258-5198-bbab-bb2ad4cd3f09",
+          "type": "operated-by"
+        }
+      ],
+      "uuid": "3b064ba3-edd7-598e-a82f-c30eac1f4e51",
+      "value": "IX-06 · Civic Exchange"
+    }
+  ],
+  "version": 1
+}
