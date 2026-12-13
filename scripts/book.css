@@ -1,0 +1,11 @@
+/* Scroll wide reference tables independently of the rest of the page. */
+main table.table {
+  display: block;
+  overflow-x: auto;
+}
+
+/* Allow long inline URLs and identifiers to wrap on narrow screens. */
+main :not(pre) > code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

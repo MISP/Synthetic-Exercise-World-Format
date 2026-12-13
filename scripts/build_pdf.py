@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the Synthetic Exercise World PDF from the repository's Markdown guides."""
+"""Build the Synthetic Exercise World PDF and optional GitHub Pages site from the repository's Markdown guides."""
 
 import argparse
 import html
@@ -18,6 +18,7 @@ REPOSITORY = "https://github.com/MISP/Synthetic-Exercise-World-Format"
 RAW_IMAGES = "https://raw.githubusercontent.com/MISP/Synthetic-Exercise-World-Format/refs/heads/main/"
 MISP_BOOK_REVISION = "b675fdc9e3926490bd104a3280e2344c10269b8f"
 MISP_BOOK_SOURCE = f"https://raw.githubusercontent.com/MISP/misp-book/{MISP_BOOK_REVISION}"
+PAGES = "https://misp.github.io/Synthetic-Exercise-World-Format/"
 PDF_NAME = "synthetic-exercise-world.pdf"
 PANDOC_READER = "markdown+gfm_auto_identifiers+autolink_bare_uris-blank_before_header"
 
@@ -57,7 +58,8 @@ def nodes(tree):
             yield from nodes(item)
 
 
-def prepare_chapters(work, readme, revision):
+def prepare_chapters(work, readme, revision, *, resources=None):
+    website = resources is not None
     source_root = "README.md"
     atlas = "geography/README.md"
     relationships = "relationships/README.md"
@@ -78,6 +80,10 @@ def prepare_chapters(work, readme, revision):
         **{guide: f'extension-{Path(guide).parent.name}' for guide in guides},
         acknowledgements: "acknowledgements",
     }
+    # Keep the existing Pages paths and per-page anchors. The single PDF
+    # instead needs a unique identifier for each section across the book.
+    if website:
+        chapters = {source: source.removesuffix(".md").replace("README", "index") for source in chapters}
     documents = {}
     section_ids = {}
     for source, slug in chapters.items():
@@ -89,9 +95,9 @@ def prepare_chapters(work, readme, revision):
         for index, header in enumerate(headers):
             attributes = header["c"][1]
             original = attributes[0]
-            identifier = slug if index == 0 else f"{slug}-{original}"
-            section_ids[source, original] = identifier
-            attributes[0] = identifier
+            if not website:
+                attributes[0] = slug if index == 0 else f"{slug}-{original}"
+            section_ids[source, original] = attributes[0]
         if source == source_root:
             headers[0]["c"][2] = [
                 {"t": "Str", "c": "Project"}, {"t": "Space"}, {"t": "Str", "c": "overview"},
@@ -99,6 +105,8 @@ def prepare_chapters(work, readme, revision):
         documents[source] = document
 
     def resolve(source, target, image):
+        if website and target in {PAGES, PAGES + PDF_NAME}:
+            return posixpath.relpath(target.removeprefix(PAGES) or "index.html", posixpath.dirname(source))
         if target.startswith(RAW_IMAGES):
             target = "/" + target.removeprefix(RAW_IMAGES)
         url = urlsplit(target)
@@ -113,19 +121,25 @@ def prepare_chapters(work, readme, revision):
         resource = ROOT / path
         if not resource.is_file() or not resource.resolve().is_relative_to(ROOT):
             raise ValueError(f"{source} links to missing repository file {target}")
+        if path in chapters:
+            identifier = section_ids.get((path, unquote(url.fragment))) if url.fragment else chapters[path]
+            if not identifier:
+                raise ValueError(f"{source} links to missing section {target}")
+            if website:
+                page = posixpath.relpath(chapters[path] + ".html", posixpath.dirname(source))
+                return url._replace(path=page).geturl()
+            return f"#{identifier}"
+        # Keep GitHub line references on the revision they describe.
+        if website and path in resources and not url.fragment:
+            return url._replace(path=posixpath.relpath(path, posixpath.dirname(source))).geturl()
         if image:
             destination = work / path
             destination.parent.mkdir(parents=True, exist_ok=True)
             if not destination.exists():
                 shutil.copyfile(resource, destination)
-            return path
+            return posixpath.relpath(path, posixpath.dirname(source)) if website else path
         if path == "relationships/explorer.html":
-            return f"https://misp.github.io/Synthetic-Exercise-World-Format/{path}"
-        if path in chapters:
-            identifier = section_ids.get((path, unquote(url.fragment))) if url.fragment else chapters[path]
-            if not identifier:
-                raise ValueError(f"{source} links to missing section {target}")
-            return f"#{identifier}"
+            return PAGES + path
         fragment = f"#{url.fragment}" if url.fragment else ""
         query = f"?{url.query}" if url.query else ""
         return f"{REPOSITORY}/blob/{quote(revision, safe='')}/{quote(path, safe='/')}{query}{fragment}"
@@ -137,22 +151,23 @@ def prepare_chapters(work, readme, revision):
             if kind in {"Image", "Link"}:
                 target = node["c"][2]
                 target[0] = resolve(source, target[0], image=kind == "Image")
-            elif kind == "RawInline" and node["c"] in (["html", "<br>"], ["html", "<br/>"], ["html", "<br />"]):
+            elif not website and kind == "RawInline" and node["c"] in (
+                ["html", "<br>"], ["html", "<br/>"], ["html", "<br />"],
+            ):
                 node["t"] = "Space"
                 del node["c"]
-        (work / f"{slug}.qmd").write_text(
+        chapter = work / f"{slug}.qmd"
+        chapter.parent.mkdir(parents=True, exist_ok=True)
+        chapter.write_text(
             pandoc(json.dumps(document), "json", "markdown"), encoding="utf-8",
         )
+    introduction = [source_root, atlas, exercise, telecom_exercise, invoice_exercise]
     return [
-        "index.qmd",
-        "geographic-atlas.qmd",
-        "misp-exercise.qmd",
-        "telecom-defence.qmd",
-        "invoice-investigation.qmd",
+        *[f"{chapters[source]}.qmd" for source in introduction],
         {"part": "World extensions", "chapters": [
             f"{chapters[guide]}.qmd" for guide in [relationships, *guides]
         ]},
-        "acknowledgements.qmd",
+        f"{chapters[acknowledgements]}.qmd",
     ]
 
 
@@ -191,12 +206,49 @@ def stage_template(work):
     template.write_text(text, encoding="utf-8")
 
 
+def build_site(work, readme, revision, title, subtitle, pdf):
+    # Include standalone viewers and downloadable data as well as embedded images.
+    patterns = [
+        "images/*", "extensions/**/*.svg", "extensions/**/*.json", "clusters/*.json",
+        "galaxies/*.json", "misp-exercise/examples/*", "misp-exercise/figures/*",
+        "geography/atlas.html", "geography/nacre.geojson", "relationships/overview.svg",
+        "relationships/explorer.html", "relationships/base.json",
+    ]
+    resources = sorted(path.relative_to(ROOT).as_posix() for pattern in patterns
+                       for path in ROOT.glob(pattern) if path.is_file())
+    for path in resources:
+        (work / path).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(ROOT / path, work / path)
+    chapters = prepare_chapters(work, readme, revision, resources=resources)
+    shutil.copyfile(ROOT / "scripts/book.css", work / "book.css")
+    shutil.copyfile(pdf, work / PDF_NAME)
+    config = {
+        "project": {"type": "book", "output-dir": "_site", "resources": [*resources, PDF_NAME]},
+        "book": {
+            "title": title, "subtitle": subtitle, "chapters": chapters,
+            "sidebar": {"tools": [
+                {"icon": "file-pdf", "text": "Download PDF", "href": PDF_NAME},
+                {"icon": "github", "text": "GitHub", "href": REPOSITORY},
+            ]},
+        },
+        "execute": {"enabled": False},
+        "format": {"html": {
+            "number-sections": False, "toc": True, "css": "book.css",
+        }},
+    }
+    (work / "_quarto.yml").write_text(json.dumps(config, indent=2), encoding="utf-8")
+    subprocess.run(["quarto", "render", "--to", "html"], cwd=work, check=True)
+    shutil.copytree(work / "_site", ROOT / "_site", dirs_exist_ok=True)
+    print(f"Site written to {ROOT / '_site'}")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=ROOT / "_book" / PDF_NAME,
                         help="PDF path (default: _book/synthetic-exercise-world.pdf)")
     parser.add_argument("--revision", default="main",
                         help="GitHub source revision used for links to repository files")
+    parser.add_argument("--site", action="store_true", help="Also build the Quarto HTML book in _site/")
     args = parser.parse_args()
     if not shutil.which("quarto"):
         parser.error("Quarto 1.9.38 must be installed and on PATH")
@@ -234,6 +286,9 @@ def main():
         args.output.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(generated, args.output)
     print(f"PDF written to {args.output.resolve()}")
+    if args.site:
+        with tempfile.TemporaryDirectory(prefix="sewf-html-") as temp:
+            build_site(Path(temp), readme, args.revision, title, subtitle, args.output)
 
 
 if __name__ == "__main__":
