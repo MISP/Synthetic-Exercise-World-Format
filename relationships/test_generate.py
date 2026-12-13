@@ -108,6 +108,46 @@ class RelationshipTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "inconsistent version"):
             generate.audit(self.root, self.base)
 
+    def test_focus_chart_counts_directions_and_scopes(self):
+        data, _ = generate.audit(self.root, self.base)
+        _, pairs = generate.cross_links(data)
+        key = "exercise-world-left"
+        svg = ElementTree.fromstring(generate.focus_chart(data, key, pairs))
+        controls = {(g.get("data-scope"), g.get("data-source"), g.get("data-target")):
+                    g.find("{*}title").text for g in svg.findall(".//*[@data-source]")}
+        self.assertEqual(controls["cross", key, ""], "Outgoing · 2")
+        self.assertEqual(controls["cross", "", key], "Incoming · 1")
+        self.assertEqual(controls["within", key, key], "Internal · 2")
+        self.assertEqual(controls["base", key, generate.BASE], "To base world · 1")
+        self.assertIn("owns × 1, uses × 1", controls["cross", key, "exercise-world-right"])
+        self.assertIn("Right → Left", controls["cross", "exercise-world-right", key])
+        isolated = generate.focus_chart(data, "exercise-world-isolated", pairs)
+        self.assertEqual(isolated.count("No references in this direction"), 2)
+
+    def test_inventory_and_chart_links(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        groups, _ = generate.cross_links(data)
+        rows = {key: [data["groups"][key]["records"], 0, 0, 0, 0] for key in groups}
+        for source, _, target in data["edges"]:
+            a, b = data["nodes"][source]["group"], data["nodes"][target]["group"]
+            if a not in groups:
+                continue
+            if a == b:
+                rows[a][1] += 1
+            elif b == generate.BASE:
+                rows[a][2] += 1
+            elif b in groups:
+                rows[a][3] += 1
+                rows[b][4] += 1
+
+        guide = (generate.HERE / "README.md").read_text(encoding="utf-8")
+        files = generate.render(data)
+        for key, counts in rows.items():
+            slug = key.removeprefix(generate.PREFIX)
+            self.assertIn(f'(explorer.html?extension={slug}) | ' + ' | '.join(map(str, counts)) + ' |', guide)
+            self.assertIn(f'<template data-group="{key}">', files["explorer.html"])
+        self.assertIn(files["microelectronics.svg"], files["explorer.html"])
+
     def test_all_published_outputs(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
         for filename, body in generate.render(data).items():

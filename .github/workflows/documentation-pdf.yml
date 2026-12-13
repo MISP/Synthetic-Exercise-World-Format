@@ -32,7 +32,9 @@ jobs:
         run: python3 geography/validate.py
 
       - name: Check relationship graph and explorer
-        run: python3 relationships/generate.py --check
+        run: |
+          python3 relationships/generate.py --check
+          python3 -B -m unittest relationships.test_generate
 
       - name: Build PDF and GitHub Pages site
         run: python3 scripts/build_pdf.py --site --revision "$GITHUB_SHA"
@@ -58,6 +60,8 @@ jobs:
           grep -Fq 'id="relationship-review"' _site/relationships/index.html
           grep -Fq 'href="explorer.html"' _site/relationships/index.html
           cmp relationships/overview.svg _site/relationships/overview.svg
+          cmp relationships/microelectronics.svg _site/relationships/microelectronics.svg
+          grep -Fq 'explorer.html?extension=microelectronics' _site/relationships/index.html
           cmp relationships/explorer.html _site/relationships/explorer.html
           grep -Fq 'href="atlas.html"' _site/geography/index.html
           cmp images/planet_nacre_rotation.mp4 _site/images/planet_nacre_rotation.mp4

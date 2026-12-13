@@ -220,13 +220,14 @@ def overview(data):
     text(32, 38, "Nacre  /  Extension relationships", 26, 700)
     text(32, 73, f"{len(extensions)} extensions    ·    {len(pairs)} directed pairs    ·    "
          f"{sum(counts.values())} references between extensions", 16, 400, "#445f74")
-    for x, title in [(32, "SOURCE"), (280, "LINKS"), (728, "DESTINATION"), (947, "TOTAL")]:
+    for x, title in [(32, "SOURCE"), (228, "OUT"), (277, "PAIR"), (728, "DESTINATION"), (974, "IN")]:
         text(x, 109, title, 13, 700, "#51677a")
     for a, center in centers.items():
         midpoints = [pos for (src, _), pos in ports.items() if src == a]
         first, last = min(midpoints), max(midpoints)
         svg.append(f'<rect x="21" y="{first-15}" width="300" height="{last-first+30}" rx="7" fill="#eaf0f5"/>')
-        text(32, center, label(a), 16, 600)
+        text(32, center, label(a), 13 if len(label(a)) > 23 else 15, 600)
+        text(244, center, sum(counts.get((a, b), 0) for b in right), 16, 700, "#162f46", "middle")
 
     for n, b in enumerate(right):
         end = 129 + (n + .5) * (y - 157) / len(right)
@@ -242,7 +243,7 @@ def overview(data):
             svg.append(f'<path d="M325 {start} C480 {start} 530 {end:g} 690 {end:g}" '
                        f'fill="none" stroke="{color}" stroke-width="{1.3+count**.5:.2f}" opacity=".82"/></g>')
         svg.append(f'<path d="M690 {end-6:g} l13 6 -13 6 Z" fill="{color}"/>')
-        text(728, end, label(b), 16, 600)
+        text(728, end, label(b), 15, 600)
         text(995, end, sum(counts[a, b] for a in incoming), 18, 700, color, "end")
     svg.append(f'<path d="M32 {y-5} H1008" stroke="#cad6de"/>')
     for n, a in enumerate(isolated):
@@ -251,15 +252,105 @@ def overview(data):
     return "\n".join([*svg, "</svg>", ""])
 
 
+def focus_chart(data, group, pairs):
+    """Show both directions for one extension, with internal and base totals kept separate."""
+    outbound = {b: roles for (a, b), roles in pairs.items() if a == group}
+    inbound = {a: roles for (a, b), roles in pairs.items() if b == group}
+    sources = Counter(data["nodes"][dst]["group"] for src, _, dst in data["edges"]
+                      if data["nodes"][src]["group"] == group)
+    outgoing = sum(sum(roles.values()) for roles in outbound.values())
+    incoming = sum(sum(roles.values()) for roles in inbound.values())
+    maximum = max((sum(roles.values()) for rows in (outbound, inbound) for roles in rows.values()), default=1)
+    teal, blue, ink, muted = "#097669", "#465bb0", "#162f46", "#465f74"
+    svg = []
+
+    def text(x, y, value, size=17, weight=400, color=ink, anchor="start"):
+        svg.append(f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" '
+                   f'fill="{color}" text-anchor="{anchor}">{escape(str(value))}</text>')
+
+    text(32, 38, "NACRE   /   EXTENSION RELATIONSHIPS", 15, 700, teal)
+    text(32, 83, label(group), 32, 700)
+    text(1008, 81, f'{data["groups"][group]["records"]} records', 21, 600, muted, "end")
+    metrics = [
+        ("Outgoing", outgoing, teal, "cross", group, ""),
+        ("Incoming", incoming, blue, "cross", "", group),
+        ("Internal", sources[group], ink, "within", group, group),
+        ("To base world", sources[BASE], ink, "base", group, BASE),
+    ]
+    for j, (name, count, color, scope, source, target) in enumerate(metrics):
+        x = 32 + j * 248
+        if j == 2:
+            svg.append('<g class="secondary">')
+        if count:
+            svg.append(f'<g data-source="{escape(source)}" data-target="{escape(target)}" '
+                       f'data-scope="{scope}"><title>{name} · {count}</title>')
+        svg.append(f'<rect x="{x}" y="108" width="232" height="96" rx="9" fill="#eaf0f5"/>')
+        text(x+18, 139, name, 17, 600, muted)
+        text(x+18, 185, count, 35, 700, color)
+        if count:
+            svg.append('</g>')
+
+    svg.extend(['</g>', '<g class="breakdown">'])
+    y = 247
+    for heading, rows, color in [("Outgoing to", outbound, teal), ("Incoming from", inbound, blue)]:
+        text(32, y, heading, 20, 700, color)
+        text(534, y, "Links", 16, 600, muted, "end")
+        text(569, y, "Relationship type", 16, 600, muted)
+        y += 14
+        if not rows:
+            text(32, y+31, "No references in this direction", 17, 400, muted)
+            y += 46
+        for other, roles in sorted(rows.items(), key=lambda item: (-sum(item[1].values()), item[0])):
+            a, b = (group, other) if rows is outbound else (other, group)
+            count = sum(roles.values())
+            details = [f"{role} × {n}" for role, n in sorted(roles.items(), key=lambda x: (-x[1], x[0]))]
+            height = 48 + 23 * (len(details)-1)
+            mid = y + height // 2
+            svg.extend([
+                f'<g data-source="{escape(a)}" data-target="{escape(b)}" data-scope="cross">',
+                f'<title>{escape(label(a))} → {escape(label(b))} · {escape(", ".join(details))}</title>',
+                f'<rect x="25" y="{y}" width="990" height="{height}" fill="#f8fafc"/>',
+                f'<path d="M32 {y}h976" stroke="#d6e1ea"/>',
+                f'<rect x="303" y="{mid-7}" width="172" height="14" rx="3" fill="#e0e9f0"/>',
+                f'<rect x="303" y="{mid-7}" width="{172*count/maximum:.2f}" height="14" rx="3" fill="{color}"/>',
+            ])
+            text(32, mid+6, label(other), 17, 600)
+            text(534, mid+7, count, 20, 700, color, "end")
+            for index, detail in enumerate(details):
+                text(569, y+30+23*index, detail, 17, 400, muted)
+            svg.append('</g>')
+            y += height
+        y += 40
+    text(32, y, "Bars count direct links between extensions.", 16, 400, muted)
+    svg.append('</g>')
+    y += 25
+    return "\n".join([
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="{y}" viewBox="0 0 1040 {y}" '
+        'font-family="DejaVu Sans, sans-serif">',
+        f'<title>{escape(label(group))} relationships on Nacre</title>',
+        f'<desc>{outgoing} outgoing and {incoming} incoming cross-extension links. '
+        f'{sources[group]} internal links and {sources[BASE]} references to the base world.</desc>',
+        '<rect width="100%" height="100%" fill="#f8fafc"/>',
+        *svg, '</svg>', ''
+    ])
+
+
 def render(data):
     svg = overview(data)
+    extensions, pairs = cross_links(data)
+    charts = {group: focus_chart(data, group, pairs) for group in sorted(extensions)}
+    views = "".join(f'<template data-group="{escape(group)}">{chart}</template>\n'
+                    for group, chart in charts.items())
     template = (HERE / "template.html").read_text(encoding="utf-8")
     payload = json.dumps(data, ensure_ascii=False, sort_keys=True).replace("<", r"\u003c")
-    html = template.replace("<!-- GRAPH -->", svg).replace("<!-- DATA -->", payload)
+    html = template.replace("<!-- GRAPH -->", svg).replace("<!-- VIEWS -->", views).replace("<!-- DATA -->", payload)
     base = {"type": BASE, "values": [
         {"uuid": uid, "value": v["value"]} for uid, v in sorted(data["nodes"].items()) if v["group"] == BASE
     ]}
-    return {"overview.svg": svg, "explorer.html": html, "base.json": json.dumps(base, indent=2) + "\n"}
+    files = {"overview.svg": svg, "explorer.html": html, "base.json": json.dumps(base, indent=2) + "\n"}
+    if PREFIX + "microelectronics" in charts:
+        files["microelectronics.svg"] = charts[PREFIX + "microelectronics"]
+    return files
 
 
 def main():

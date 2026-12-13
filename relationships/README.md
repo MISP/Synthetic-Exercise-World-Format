@@ -1,10 +1,28 @@
 # Nacre extension relationships
 
-[Open the interactive explorer](explorer.html) or [view the full graph](overview.svg). Select a count or line to see the records behind it. The filters also cover links within each extension, references to the base world, and the separate Veyra collection. Search by name, UUID, or relationship type.
+[Open the interactive explorer](explorer.html) · [View the full graph](overview.svg) · [Browse the inventory](#inventory)
 
-[![Directed relationships between Nacre extensions, with counts for each pair and totals for each destination](overview.svg)](overview.svg)
+Choose an extension to see its relationships in both directions. Select a total or a bar to list the matching records, then search by name, UUID or relationship type. **Reset** clears the filters for that extension. Choose **All extensions** to return to the full graph.
 
-Read left to right. An extension appears on both sides when it both sends and receives references. Line width increases with the number of references. Each color groups lines arriving at the same destination. The graph counts one link per source UUID, relationship type and destination UUID in `values[].related[]`. Shared countries, matching names, map features and indirect paths add no edges.
+## Microelectronics
+
+[Explore the 287 links involving microelectronics](explorer.html?extension=microelectronics) or [read the manufacturing guide](../extensions/microelectronics/README.md). The 51 records describe six companies, 20 facilities and 25 products. They have 203 internal links, 31 references to base countries and companies, and 52 outgoing links to six extensions. One more link comes from the Nacre Almanac.
+
+[![Microelectronics sends 20 references to electricity, 16 to transport, seven each to telecom and water supply, and one each to civil services and data centers](microelectronics.svg)](microelectronics.svg)
+
+**Trace a graphics card.** Select **Internal**, choose `contains` and search for `Prism G2 graphics card`. The Lantern W4 workstation contains the card. The card in turn contains a GPU, graphics memory and a bare board. The Beacon S4 server has no discrete card in its configuration.
+
+**Check deliveries.** Select **Outgoing** and choose `supplies`. Lantern Systems supplies Corridor Technical School. Beacon Systems supplies Corridor Exchange Hall. Select the **Transport** bar to see a different kind of link. Ten references identify staging terminals and six identify freight routes.
+
+**Read the incoming link.** Select **Incoming**. The Almanac’s `has-index-entry` link lists the Lantern W4 workstation in the general index. It records an editorial reference only.
+
+## All extensions
+
+[![Directed relationships between Nacre extensions, with outgoing and incoming totals and counts for each pair](overview.svg)](overview.svg)
+
+Read left to right. **Out** totals the references sent by each source. **Pair** counts the links along one line. **In** totals the references received by each destination. Line width increases with the count and color groups lines arriving at the same destination.
+
+The graph counts one link per source UUID, relationship type and destination UUID in `values[].related[]`. Shared countries, matching names, map features and indirect paths add no edges.
 
 ## Relationship review
 
@@ -22,40 +40,40 @@ The 24 extension galaxy and cluster pairs contain **437 records and 1,651 direct
 
 ### Inventory
 
-“Out” and “In” count only direct links between distinct extensions. Each appears once in each total. “Base” includes 288 country references and 18 company references.
+Select a name to open its chart in the explorer. “Out” and “In” count only direct links between distinct extensions. Each appears once in each total. “Base” includes 288 country references and 18 company references.
 
 | Extension | Records | Internal | Base | Out | In |
 |---|---:|---:|---:|---:|---:|
-| Agriculture | 12 | 16 | 15 | 28 | 1 |
-| Air force | 5 | 2 | 5 | 11 | 2 |
-| Army | 5 | 2 | 5 | 7 | 2 |
-| Arms manufacturers | 12 | 18 | 12 | 5 | 1 |
-| Aviation | 37 | 147 | 10 | 0 | 23 |
-| Civil and humanitarian | 13 | 2 | 12 | 41 | 16 |
-| Coast guard | 4 | 2 | 4 | 8 | 2 |
-| Communities | 11 | 0 | 50 | 0 | 1 |
-| Country flags | 10 | 0 | 10 | 0 | 10 |
-| Data centers | 34 | 51 | 19 | 52 | 3 |
-| Electricity | 40 | 80 | 10 | 0 | 68 |
-| Marines | 3 | 0 | 3 | 9 | 1 |
-| Microelectronics | 51 | 203 | 31 | 52 | 1 |
-| Military aviation | 19 | 48 | 10 | 12 | 5 |
-| Navy | 4 | 2 | 4 | 4 | 5 |
-| Nuclear arsenals | 11 | 10 | 10 | 32 | 0 |
-| Oil refining | 34 | 68 | 23 | 7 | 1 |
-| Satellite communications | 31 | 121 | 7 | 9 | 1 |
-| Satellite navigation | 19 | 120 | 10 | 10 | 7 |
-| Seismic | 14 | 15 | 14 | 4 | 1 |
-| Space force | 3 | 2 | 3 | 7 | 1 |
-| Telecom | 20 | 40 | 11 | 0 | 76 |
-| Transport | 24 | 56 | 10 | 0 | 52 |
-| Water supply | 21 | 36 | 18 | 6 | 24 |
+| [Agriculture](explorer.html?extension=agriculture) | 12 | 16 | 15 | 28 | 1 |
+| [Air force](explorer.html?extension=air-force) | 5 | 2 | 5 | 11 | 2 |
+| [Army](explorer.html?extension=army) | 5 | 2 | 5 | 7 | 2 |
+| [Arms manufacturers](explorer.html?extension=arms-manufacturers) | 12 | 18 | 12 | 5 | 1 |
+| [Aviation](explorer.html?extension=aviation) | 37 | 147 | 10 | 0 | 23 |
+| [Civil and humanitarian](explorer.html?extension=civil-humanitarian) | 13 | 2 | 12 | 41 | 16 |
+| [Coast guard](explorer.html?extension=coast-guard) | 4 | 2 | 4 | 8 | 2 |
+| [Communities](explorer.html?extension=communities) | 11 | 0 | 50 | 0 | 1 |
+| [Country flags](explorer.html?extension=country-flags) | 10 | 0 | 10 | 0 | 10 |
+| [Data centers](explorer.html?extension=datacenters) | 34 | 51 | 19 | 52 | 3 |
+| [Electricity](explorer.html?extension=electricity) | 40 | 80 | 10 | 0 | 68 |
+| [Marines](explorer.html?extension=marines) | 3 | 0 | 3 | 9 | 1 |
+| [Microelectronics](explorer.html?extension=microelectronics) | 51 | 203 | 31 | 52 | 1 |
+| [Military aviation](explorer.html?extension=military-aviation) | 19 | 48 | 10 | 12 | 5 |
+| [Navy](explorer.html?extension=navy) | 4 | 2 | 4 | 4 | 5 |
+| [Nuclear arsenals](explorer.html?extension=nuclear-arsenals) | 11 | 10 | 10 | 32 | 0 |
+| [Oil refining](explorer.html?extension=oil-refining) | 34 | 68 | 23 | 7 | 1 |
+| [Satellite communications](explorer.html?extension=satellite-communications) | 31 | 121 | 7 | 9 | 1 |
+| [Satellite navigation](explorer.html?extension=satellite-navigation) | 19 | 120 | 10 | 10 | 7 |
+| [Seismic](explorer.html?extension=seismic) | 14 | 15 | 14 | 4 | 1 |
+| [Space force](explorer.html?extension=space-force) | 3 | 2 | 3 | 7 | 1 |
+| [Telecom](explorer.html?extension=telecom) | 20 | 40 | 11 | 0 | 76 |
+| [Transport](explorer.html?extension=transport) | 24 | 56 | 10 | 0 | 52 |
+| [Water supply](explorer.html?extension=water-supply) | 21 | 36 | 18 | 6 | 24 |
 | **Total** | **437** | **1041** | **306** | **304** | **304** |
 
 ### Checks performed
 
 - All 24 extension pairs and Veyra passed the pinned MISP galaxy and cluster schemas. Each local pair agrees on type, name, description and version. Galaxy, collection and record UUIDs are distinct. All local relationship destinations resolve to records. No self-links or repeated source/type/destination triples were found.
-- Each of the 66 cross-extension pairs has a link to the destination guide in the source README. The reviewed inverse roles, including route endpoints, satellite visibility, facility feeds and seismic observations, match in both directions. Cross-extension references are directional. No reverse references were inferred.
+- Each of the 66 cross-extension pairs has a link to the destination guide in the source README. The reviewed inverse roles, including microelectronics product inputs and outputs, route endpoints, satellite visibility, facility feeds and seismic observations, match in both directions. Cross-extension references are directional. No reverse references were inferred.
 - All 13 data center circuits with backbone routes match the linked carrier endpoints and service states. C13 uses local fiber. The 10 power feeds resolve to distribution areas in the corresponding facility countries. The humanitarian supply arrangement uses a route connecting its two staging terminals. The [geography validator](../geography/validate.py) passed with the pinned base cluster.
 
 ## Regenerate and verify
@@ -68,9 +86,9 @@ python3 relationships/generate.py --check
 python3 -B -m unittest relationships.test_generate
 ```
 
-The first command writes `overview.svg`, `explorer.html` and the referenced UUID/name subset in `base.json` beside the script. Edit `template.html` for explorer changes. Use `--output-dir DIR` to write the three files elsewhere. The review and inventory above are a snapshot. Revisit them when the data changes.
+The first command writes the full graph in `overview.svg`, the featured chart in `microelectronics.svg`, the standalone explorer in `explorer.html` and the referenced UUID/name subset in `base.json`. The explorer embeds a chart for each extension. To link directly to one, append `?extension=` and its directory name. Edit `template.html` for explorer changes. Use `--output-dir DIR` to write the files elsewhere. The review and inventory above are a snapshot. Revisit them when the data changes.
 
-The generator discovers both halves of each local pair, indexes records by UUID, and checks destinations after loading all collections. Missing pairs, inconsistent metadata, duplicate or invalid UUIDs, malformed links, unresolved targets, self-links, duplicate triples and missing inverses for the roles listed in `INVERSES` fail the run. One-way internal `coordinates-with` links produce review notes. `--check` also fails on stale generated files without writing. Schema validation, guide comparisons, the geography validator and the scenario-specific checks above were separate review steps.
+The generator discovers both halves of each local pair, indexes records by UUID, and checks destinations after loading all collections. Missing pairs, inconsistent metadata, duplicate or invalid UUIDs, malformed links, unresolved targets, self-links, duplicate triples and missing inverses for the roles listed in `INVERSES` and the microelectronics-specific `PRODUCT_INVERSES` fail the run. One-way internal `coordinates-with` links produce review notes. `--check` also fails on stale generated files without writing. Schema validation, guide comparisons, the geography validator and the scenario-specific checks above were separate review steps.
 
 To verify against the complete base world, supply the pinned upstream cluster. To reference a new upstream record, run the first command below without `--check` to refresh the subset. Keep the revision and attribution here current.
 
