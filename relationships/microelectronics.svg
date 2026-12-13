@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="787" viewBox="0 0 1040 787" font-family="DejaVu Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="835" viewBox="0 0 1040 835" font-family="DejaVu Sans, sans-serif">
 <title>Microelectronics relationships on Nacre</title>
-<desc>52 outgoing and 2 incoming cross-extension links. 203 internal links and 31 references to the base world.</desc>
+<desc>52 outgoing and 7 incoming cross-extension links. 203 internal links and 31 references to the base world.</desc>
 <rect width="100%" height="100%" fill="#f8fafc"/>
 <text x="32" y="38" font-size="15" font-weight="700" fill="#097669" text-anchor="start">NACRE   /   EXTENSION RELATIONSHIPS</text>
 <text x="32" y="83" font-size="32" font-weight="700" fill="#162f46" text-anchor="start">Microelectronics</text>
@@ -10,10 +10,10 @@
 <text x="50" y="139" font-size="17" font-weight="600" fill="#465f74" text-anchor="start">Outgoing</text>
 <text x="50" y="185" font-size="35" font-weight="700" fill="#097669" text-anchor="start">52</text>
 </g>
-<g data-source="" data-target="exercise-world-microelectronics" data-scope="cross"><title>Incoming · 2</title>
+<g data-source="" data-target="exercise-world-microelectronics" data-scope="cross"><title>Incoming · 7</title>
 <rect x="280" y="108" width="232" height="96" rx="9" fill="#eaf0f5"/>
 <text x="298" y="139" font-size="17" font-weight="600" fill="#465f74" text-anchor="start">Incoming</text>
-<text x="298" y="185" font-size="35" font-weight="700" fill="#465bb0" text-anchor="start">2</text>
+<text x="298" y="185" font-size="35" font-weight="700" fill="#465bb0" text-anchor="start">7</text>
 </g>
 <g class="secondary">
 <g data-source="exercise-world-microelectronics" data-target="exercise-world-microelectronics" data-scope="within"><title>Internal · 203</title>
@@ -95,26 +95,36 @@
 <text x="32" y="612" font-size="20" font-weight="700" fill="#465bb0" text-anchor="start">Incoming from</text>
 <text x="534" y="612" font-size="16" font-weight="600" fill="#465f74" text-anchor="end">Links</text>
 <text x="569" y="612" font-size="16" font-weight="600" fill="#465f74" text-anchor="start">Relationship type</text>
-<g data-source="exercise-world-chemical-industry" data-target="exercise-world-microelectronics" data-scope="cross">
-<title>Chemical industry → Microelectronics · supplies × 1</title>
+<g data-source="exercise-world-threat-actors" data-target="exercise-world-microelectronics" data-scope="cross">
+<title>Threat actors → Microelectronics · targets × 5</title>
 <rect x="25" y="626" width="990" height="48" fill="#f8fafc"/>
 <path d="M32 626h976" stroke="#d6e1ea"/>
 <rect x="303" y="643" width="172" height="14" rx="3" fill="#e0e9f0"/>
-<rect x="303" y="643" width="8.60" height="14" rx="3" fill="#465bb0"/>
-<text x="32" y="656" font-size="17" font-weight="600" fill="#162f46" text-anchor="start">Chemical industry</text>
-<text x="534" y="657" font-size="20" font-weight="700" fill="#465bb0" text-anchor="end">1</text>
-<text x="569" y="656" font-size="17" font-weight="400" fill="#465f74" text-anchor="start">supplies × 1</text>
+<rect x="303" y="643" width="43.00" height="14" rx="3" fill="#465bb0"/>
+<text x="32" y="656" font-size="17" font-weight="600" fill="#162f46" text-anchor="start">Threat actors</text>
+<text x="534" y="657" font-size="20" font-weight="700" fill="#465bb0" text-anchor="end">5</text>
+<text x="569" y="656" font-size="17" font-weight="400" fill="#465f74" text-anchor="start">targets × 5</text>
 </g>
-<g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-microelectronics" data-scope="cross">
-<title>Nuclear arsenals → Microelectronics · has-index-entry × 1</title>
+<g data-source="exercise-world-chemical-industry" data-target="exercise-world-microelectronics" data-scope="cross">
+<title>Chemical industry → Microelectronics · supplies × 1</title>
 <rect x="25" y="674" width="990" height="48" fill="#f8fafc"/>
 <path d="M32 674h976" stroke="#d6e1ea"/>
 <rect x="303" y="691" width="172" height="14" rx="3" fill="#e0e9f0"/>
 <rect x="303" y="691" width="8.60" height="14" rx="3" fill="#465bb0"/>
-<text x="32" y="704" font-size="17" font-weight="600" fill="#162f46" text-anchor="start">Nuclear arsenals</text>
+<text x="32" y="704" font-size="17" font-weight="600" fill="#162f46" text-anchor="start">Chemical industry</text>
 <text x="534" y="705" font-size="20" font-weight="700" fill="#465bb0" text-anchor="end">1</text>
-<text x="569" y="704" font-size="17" font-weight="400" fill="#465f74" text-anchor="start">has-index-entry × 1</text>
+<text x="569" y="704" font-size="17" font-weight="400" fill="#465f74" text-anchor="start">supplies × 1</text>
 </g>
-<text x="32" y="762" font-size="16" font-weight="400" fill="#465f74" text-anchor="start">Bars count direct links between extensions.</text>
+<g data-source="exercise-world-nuclear-arsenals" data-target="exercise-world-microelectronics" data-scope="cross">
+<title>Nuclear arsenals → Microelectronics · has-index-entry × 1</title>
+<rect x="25" y="722" width="990" height="48" fill="#f8fafc"/>
+<path d="M32 722h976" stroke="#d6e1ea"/>
+<rect x="303" y="739" width="172" height="14" rx="3" fill="#e0e9f0"/>
+<rect x="303" y="739" width="8.60" height="14" rx="3" fill="#465bb0"/>
+<text x="32" y="752" font-size="17" font-weight="600" fill="#162f46" text-anchor="start">Nuclear arsenals</text>
+<text x="534" y="753" font-size="20" font-weight="700" fill="#465bb0" text-anchor="end">1</text>
+<text x="569" y="752" font-size="17" font-weight="400" fill="#465f74" text-anchor="start">has-index-entry × 1</text>
+</g>
+<text x="32" y="810" font-size="16" font-weight="400" fill="#465f74" text-anchor="start">Bars count direct links between extensions.</text>
 </g>
 </svg>

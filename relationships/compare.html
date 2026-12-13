@@ -40,14 +40,25 @@ td:last-child{width:5ch;text-align:center}
 .tag{display:inline-block;margin:2px;padding:2px 6px;border-radius:4px;background:#e8eef3;font-variant-numeric:tabular-nums;font-size:.85rem}
 .chosen{color:#fff;background:#166e64;font-weight:600}
 footer{margin-top:20px;font-size:.85rem;color:#536777}
-@media(max-width:850px){main{grid-template-columns:minmax(0,1fr)}#people{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));max-height:200px}section,aside{padding:12px}td,th{padding:8px 3px}td:first-child{width:44%}.tag{font-size:.76rem}td label{font-size:.83rem}}
+@media(max-width:1130px){main{grid-template-columns:minmax(0,1fr)}#people{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));max-height:200px}section,aside{padding:12px}td,th{padding:8px 3px}td:first-child{width:44%}.tag{font-size:.76rem}td label{font-size:.83rem}}
+.views{display:flex;gap:6px;margin-bottom:16px;border-bottom:1px solid #c6d6df}
+.views button{border:0;border-bottom:4px solid transparent;border-radius:4px 4px 0 0;padding:10px 14px}
+.views button[aria-pressed=true]{color:#075b50;border-color:#087764;background:#e1f4ef;font-weight:700}
+summary{cursor:pointer;color:#07695e;font-weight:600}
+details{margin-bottom:16px}
+#matrix{overflow:auto;margin-top:8px;border-radius:6px}
+#matrix svg{display:block;width:100%;min-width:720px}
+#matrix g[data-actor]{cursor:pointer}
+#matrix g[data-actor]:is(:focus,:hover) rect{stroke:white;stroke-width:3}
+#extension{width:100%;margin-bottom:12px}
+#clues button{overflow-wrap:anywhere}
 </style>
 </head>
 <body>
 <header>
 <p>NACRE &nbsp; / &nbsp; CTI EXERCISES</p>
 <h1>Compare threat actors</h1>
-<p>Explore fictional assignments of MITRE ATT&amp;CK techniques. A match alone cannot establish attribution.</p>
+<p>Compare fictional targets and MITRE ATT&amp;CK assignments. A match alone cannot establish attribution.</p>
 </header>
 <main>
 <aside>
@@ -56,6 +67,520 @@ footer{margin-top:20px;font-size:.85rem;color:#536777}
 <div id="people"></div>
 </aside>
 <section>
+<div class="views" aria-label="Compare by">
+<button id="techniques" aria-pressed="true">Techniques</button>
+<button id="targets" aria-pressed="false">Targets</button>
+</div>
+<details id="overview" open hidden>
+<summary>Targets by extension</summary>
+<p class="hint">Select a filled cell to see the records for one actor and extension. The matrix always shows all profiles.</p>
+<div id="matrix"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1182 769" font-family="DejaVu Sans, sans-serif" fill="#eef6fa">
+<title>Nacre · Fictional targets by actor and extension</title>
+<desc>Columns show TA numbers. Each U marks a record unique to one actor. Each S marks a record shared with at least one other actor.</desc>
+<rect width="100%" height="100%" fill="#101d28"/>
+<text x="26" y="46" font-weight="700" font-size="30">Nacre · Targets by actor and extension</text>
+<text x="26" y="81" font-size="17">80 fictional assignments across 57 records</text>
+<text x="610" y="81" font-size="17" fill="#8fe6d2">U   Unique record</text>
+<text x="825" y="81" font-size="17" fill="#ffd18c">S   Shared record</text>
+<g font-size="15" font-weight="700" text-anchor="middle">
+<text x="26" y="123" text-anchor="start">EXTENSION</text>
+<text x="293" y="123">LINKS</text>
+<text x="351" y="123"><title>TA-700 Obsidian Jackal</title>700</text>
+<text x="392" y="123"><title>TA-701 Silver Mantis</title>701</text>
+<text x="433" y="123"><title>TA-702 Crimson Rook</title>702</text>
+<text x="474" y="123"><title>TA-703 Violet Hydra</title>703</text>
+<text x="515" y="123"><title>TA-704 Amber Drift</title>704</text>
+<text x="556" y="123"><title>TA-705 Cobalt Jackal</title>705</text>
+<text x="597" y="123"><title>TA-706 Onyx Mantis</title>706</text>
+<text x="638" y="123"><title>TA-707 Ivory Rook</title>707</text>
+<text x="679" y="123"><title>TA-708 Sable Hydra</title>708</text>
+<text x="720" y="123"><title>TA-709 Copper Drift</title>709</text>
+<text x="761" y="123"><title>TA-710 Obsidian Jackal</title>710</text>
+<text x="802" y="123"><title>TA-711 Silver Mantis</title>711</text>
+<text x="843" y="123"><title>TA-712 Crimson Rook</title>712</text>
+<text x="884" y="123"><title>TA-713 Violet Hydra</title>713</text>
+<text x="925" y="123"><title>TA-714 Amber Drift</title>714</text>
+<text x="966" y="123"><title>TA-715 Cobalt Jackal</title>715</text>
+<text x="1007" y="123"><title>TA-716 Onyx Mantis</title>716</text>
+<text x="1048" y="123"><title>TA-717 Ivory Rook</title>717</text>
+<text x="1089" y="123"><title>TA-718 Sable Hydra</title>718</text>
+<text x="1130" y="123"><title>TA-719 Copper Drift</title>719</text>
+<text x="26" y="160" text-anchor="start">Data centers</text><text x="293" y="160">15</text>
+<rect x="333" y="138" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-701 Silver Mantis" data-group="exercise-world-datacenters"><title>TA-701 Silver Mantis · Basin Compute Campus</title><rect x="374" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="392" y="160" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-702 Crimson Rook" data-group="exercise-world-datacenters"><title>TA-702 Crimson Rook · Sound Research Vault</title><rect x="415" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="433" y="160" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-703 Violet Hydra" data-group="exercise-world-datacenters"><title>TA-703 Violet Hydra · Plateau Colocation</title><rect x="456" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="474" y="160" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-704 Amber Drift" data-group="exercise-world-datacenters"><title>TA-704 Amber Drift · Delta Cloud Campus</title><rect x="497" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="515" y="160" fill="#8fe6d2">U</text>
+</g>
+<g data-actor="TA-705 Cobalt Jackal" data-group="exercise-world-datacenters"><title>TA-705 Cobalt Jackal · Steppe Edge Room</title><rect x="538" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="556" y="160" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-706 Onyx Mantis" data-group="exercise-world-datacenters"><title>TA-706 Onyx Mantis · Corridor Exchange Hall</title><rect x="579" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="597" y="160" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-707 Ivory Rook" data-group="exercise-world-datacenters"><title>TA-707 Ivory Rook · Tideport Colocation</title><rect x="620" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="638" y="160" fill="#ffd18c">S</text>
+</g>
+<rect x="661" y="138" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-709 Copper Drift" data-group="exercise-world-datacenters"><title>TA-709 Copper Drift · Equator Media Vault</title><rect x="702" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="720" y="160" fill="#ffd18c">S</text>
+</g>
+<rect x="743" y="138" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-711 Silver Mantis" data-group="exercise-world-datacenters"><title>TA-711 Silver Mantis · Basin Compute Campus</title><rect x="784" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="802" y="160" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-712 Crimson Rook" data-group="exercise-world-datacenters"><title>TA-712 Crimson Rook · Sound Research Vault</title><rect x="825" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="843" y="160" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-713 Violet Hydra" data-group="exercise-world-datacenters"><title>TA-713 Violet Hydra · Plateau Colocation</title><rect x="866" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="884" y="160" fill="#ffd18c">S</text>
+</g>
+<rect x="907" y="138" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-715 Cobalt Jackal" data-group="exercise-world-datacenters"><title>TA-715 Cobalt Jackal · Steppe Edge Room</title><rect x="948" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="966" y="160" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-716 Onyx Mantis" data-group="exercise-world-datacenters"><title>TA-716 Onyx Mantis · Corridor Exchange Hall</title><rect x="989" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1007" y="160" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-717 Ivory Rook" data-group="exercise-world-datacenters"><title>TA-717 Ivory Rook · Tideport Colocation</title><rect x="1030" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1048" y="160" fill="#ffd18c">S</text>
+</g>
+<rect x="1071" y="138" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-719 Copper Drift" data-group="exercise-world-datacenters"><title>TA-719 Copper Drift · Equator Media Vault</title><rect x="1112" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1130" y="160" fill="#ffd18c">S</text>
+</g>
+<text x="26" y="197" text-anchor="start">Transport</text><text x="293" y="197">15</text>
+<g data-actor="TA-700 Obsidian Jackal" data-group="exercise-world-transport"><title>TA-700 Obsidian Jackal · North Gate Terminal</title><rect x="333" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="351" y="197" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-701 Silver Mantis" data-group="exercise-world-transport"><title>TA-701 Silver Mantis · Basin Junction</title><rect x="374" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="392" y="197" fill="#8fe6d2">U</text>
+</g>
+<rect x="415" y="175" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="456" y="175" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-704 Amber Drift" data-group="exercise-world-transport"><title>TA-704 Amber Drift · Delta Port</title><rect x="497" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="515" y="197" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-705 Cobalt Jackal" data-group="exercise-world-transport"><title>TA-705 Cobalt Jackal · Steppe Yard</title><rect x="538" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="556" y="197" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-706 Onyx Mantis" data-group="exercise-world-transport"><title>TA-706 Onyx Mantis · Corridor Interchange</title><rect x="579" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="597" y="197" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-707 Ivory Rook" data-group="exercise-world-transport"><title>TA-707 Ivory Rook · Coast Terminal</title><rect x="620" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="638" y="197" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-708 Sable Hydra" data-group="exercise-world-transport"><title>TA-708 Sable Hydra · North Quay</title><rect x="661" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="679" y="197" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-709 Copper Drift" data-group="exercise-world-transport"><title>TA-709 Copper Drift · Orchard Market Terminal</title><rect x="702" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="720" y="197" fill="#8fe6d2">U</text>
+</g>
+<g data-actor="TA-710 Obsidian Jackal" data-group="exercise-world-transport"><title>TA-710 Obsidian Jackal · North Gate Terminal</title><rect x="743" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="761" y="197" fill="#ffd18c">S</text>
+</g>
+<rect x="784" y="175" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-712 Crimson Rook" data-group="exercise-world-transport"><title>TA-712 Crimson Rook · Sound Harbor</title><rect x="825" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="843" y="197" fill="#8fe6d2">U</text>
+</g>
+<rect x="866" y="175" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="907" y="175" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-715 Cobalt Jackal" data-group="exercise-world-transport"><title>TA-715 Cobalt Jackal · Delta Port, Steppe Yard</title><rect x="948" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="959" y="197" fill="#ffd18c">S</text>
+<text x="973" y="197" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-716 Onyx Mantis" data-group="exercise-world-transport"><title>TA-716 Onyx Mantis · Corridor Interchange</title><rect x="989" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1007" y="197" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-717 Ivory Rook" data-group="exercise-world-transport"><title>TA-717 Ivory Rook · Coast Terminal</title><rect x="1030" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1048" y="197" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-718 Sable Hydra" data-group="exercise-world-transport"><title>TA-718 Sable Hydra · North Quay</title><rect x="1071" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1089" y="197" fill="#ffd18c">S</text>
+</g>
+<rect x="1112" y="175" width="37" height="33" rx="4" fill="#203444"/>
+<text x="26" y="234" text-anchor="start">Telecom</text><text x="293" y="234">11</text>
+<g data-actor="TA-700 Obsidian Jackal" data-group="exercise-world-telecom"><title>TA-700 Obsidian Jackal · Northspan Fiber</title><rect x="333" y="212" width="37" height="33" rx="4" fill="#385163"/>
+<text x="351" y="234" fill="#8fe6d2">U</text>
+</g>
+<g data-actor="TA-701 Silver Mantis" data-group="exercise-world-telecom"><title>TA-701 Silver Mantis · BasinLink</title><rect x="374" y="212" width="37" height="33" rx="4" fill="#385163"/>
+<text x="392" y="234" fill="#ffd18c">S</text>
+</g>
+<rect x="415" y="212" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-703 Violet Hydra" data-group="exercise-world-telecom"><title>TA-703 Violet Hydra · BlueBridge Networks</title><rect x="456" y="212" width="37" height="33" rx="4" fill="#385163"/>
+<text x="474" y="234" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-704 Amber Drift" data-group="exercise-world-telecom"><title>TA-704 Amber Drift · DeltaReach</title><rect x="497" y="212" width="37" height="33" rx="4" fill="#385163"/>
+<text x="515" y="234" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-705 Cobalt Jackal" data-group="exercise-world-telecom"><title>TA-705 Cobalt Jackal · SteppeWave</title><rect x="538" y="212" width="37" height="33" rx="4" fill="#385163"/>
+<text x="556" y="234" fill="#8fe6d2">U</text>
+</g>
+<rect x="579" y="212" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="620" y="212" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="661" y="212" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-709 Copper Drift" data-group="exercise-world-telecom"><title>TA-709 Copper Drift · Equator Air</title><rect x="702" y="212" width="37" height="33" rx="4" fill="#385163"/>
+<text x="720" y="234" fill="#ffd18c">S</text>
+</g>
+<rect x="743" y="212" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-711 Silver Mantis" data-group="exercise-world-telecom"><title>TA-711 Silver Mantis · BasinLink</title><rect x="784" y="212" width="37" height="33" rx="4" fill="#385163"/>
+<text x="802" y="234" fill="#ffd18c">S</text>
+</g>
+<rect x="825" y="212" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-713 Violet Hydra" data-group="exercise-world-telecom"><title>TA-713 Violet Hydra · BlueBridge Networks</title><rect x="866" y="212" width="37" height="33" rx="4" fill="#385163"/>
+<text x="884" y="234" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-714 Amber Drift" data-group="exercise-world-telecom"><title>TA-714 Amber Drift · DeltaReach</title><rect x="907" y="212" width="37" height="33" rx="4" fill="#385163"/>
+<text x="925" y="234" fill="#ffd18c">S</text>
+</g>
+<rect x="948" y="212" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="989" y="212" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1030" y="212" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-718 Sable Hydra" data-group="exercise-world-telecom"><title>TA-718 Sable Hydra · Polar Relay</title><rect x="1071" y="212" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1089" y="234" fill="#8fe6d2">U</text>
+</g>
+<g data-actor="TA-719 Copper Drift" data-group="exercise-world-telecom"><title>TA-719 Copper Drift · Equator Air</title><rect x="1112" y="212" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1130" y="234" fill="#ffd18c">S</text>
+</g>
+<text x="26" y="271" text-anchor="start">Aviation</text><text x="293" y="271">7</text>
+<rect x="333" y="249" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="374" y="249" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-702 Crimson Rook" data-group="exercise-world-aviation"><title>TA-702 Crimson Rook · Sound Airport</title><rect x="415" y="249" width="37" height="33" rx="4" fill="#385163"/>
+<text x="433" y="271" fill="#8fe6d2">U</text>
+</g>
+<rect x="456" y="249" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-704 Amber Drift" data-group="exercise-world-aviation"><title>TA-704 Amber Drift · Delta Gateway</title><rect x="497" y="249" width="37" height="33" rx="4" fill="#385163"/>
+<text x="515" y="271" fill="#ffd18c">S</text>
+</g>
+<rect x="538" y="249" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="579" y="249" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="620" y="249" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="661" y="249" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="702" y="249" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-710 Obsidian Jackal" data-group="exercise-world-aviation"><title>TA-710 Obsidian Jackal · Northreach Airport</title><rect x="743" y="249" width="37" height="33" rx="4" fill="#385163"/>
+<text x="761" y="271" fill="#8fe6d2">U</text>
+</g>
+<g data-actor="TA-711 Silver Mantis" data-group="exercise-world-aviation"><title>TA-711 Silver Mantis · Basin Airport</title><rect x="784" y="249" width="37" height="33" rx="4" fill="#385163"/>
+<text x="802" y="271" fill="#8fe6d2">U</text>
+</g>
+<rect x="825" y="249" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="866" y="249" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-714 Amber Drift" data-group="exercise-world-aviation"><title>TA-714 Amber Drift · Delta Gateway</title><rect x="907" y="249" width="37" height="33" rx="4" fill="#385163"/>
+<text x="925" y="271" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-715 Cobalt Jackal" data-group="exercise-world-aviation"><title>TA-715 Cobalt Jackal · Steppe Airport</title><rect x="948" y="249" width="37" height="33" rx="4" fill="#385163"/>
+<text x="966" y="271" fill="#8fe6d2">U</text>
+</g>
+<rect x="989" y="249" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1030" y="249" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1071" y="249" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-719 Copper Drift" data-group="exercise-world-aviation"><title>TA-719 Copper Drift · Equator Airport</title><rect x="1112" y="249" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1130" y="271" fill="#8fe6d2">U</text>
+</g>
+<text x="26" y="308" text-anchor="start">Microelectronics</text><text x="293" y="308">5</text>
+<rect x="333" y="286" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-701 Silver Mantis" data-group="exercise-world-microelectronics"><title>TA-701 Silver Mantis · Arbor Power Works</title><rect x="374" y="286" width="37" height="33" rx="4" fill="#385163"/>
+<text x="392" y="308" fill="#8fe6d2">U</text>
+</g>
+<rect x="415" y="286" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-703 Violet Hydra" data-group="exercise-world-microelectronics"><title>TA-703 Violet Hydra · Mesa Semiconductor</title><rect x="456" y="286" width="37" height="33" rx="4" fill="#385163"/>
+<text x="474" y="308" fill="#8fe6d2">U</text>
+</g>
+<rect x="497" y="286" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="538" y="286" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-706 Onyx Mantis" data-group="exercise-world-microelectronics"><title>TA-706 Onyx Mantis · Lantern Systems</title><rect x="579" y="286" width="37" height="33" rx="4" fill="#385163"/>
+<text x="597" y="308" fill="#8fe6d2">U</text>
+</g>
+<rect x="620" y="286" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="661" y="286" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="702" y="286" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="743" y="286" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="784" y="286" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="825" y="286" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-713 Violet Hydra" data-group="exercise-world-microelectronics"><title>TA-713 Violet Hydra · Crest Wafer Works</title><rect x="866" y="286" width="37" height="33" rx="4" fill="#385163"/>
+<text x="884" y="308" fill="#8fe6d2">U</text>
+</g>
+<rect x="907" y="286" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="948" y="286" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-716 Onyx Mantis" data-group="exercise-world-microelectronics"><title>TA-716 Onyx Mantis · Beacon Systems</title><rect x="989" y="286" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1007" y="308" fill="#8fe6d2">U</text>
+</g>
+<rect x="1030" y="286" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1071" y="286" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1112" y="286" width="37" height="33" rx="4" fill="#203444"/>
+<text x="26" y="345" text-anchor="start">Agriculture</text><text x="293" y="345">4</text>
+<rect x="333" y="323" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="374" y="323" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="415" y="323" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="456" y="323" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="497" y="323" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="538" y="323" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="579" y="323" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="620" y="323" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-708 Sable Hydra" data-group="exercise-world-agriculture"><title>TA-708 Sable Hydra · Aurora Cold Store, Frostleaf Packing Hall</title><rect x="661" y="323" width="37" height="33" rx="4" fill="#385163"/>
+<text x="672" y="345" fill="#ffd18c">S</text>
+<text x="686" y="345" fill="#8fe6d2">U</text>
+</g>
+<rect x="702" y="323" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="743" y="323" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="784" y="323" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="825" y="323" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="866" y="323" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="907" y="323" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="948" y="323" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="989" y="323" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1030" y="323" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-718 Sable Hydra" data-group="exercise-world-agriculture"><title>TA-718 Sable Hydra · Aurora Cold Store, Longlight Glasshouses</title><rect x="1071" y="323" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1082" y="345" fill="#ffd18c">S</text>
+<text x="1096" y="345" fill="#8fe6d2">U</text>
+</g>
+<rect x="1112" y="323" width="37" height="33" rx="4" fill="#203444"/>
+<text x="26" y="382" text-anchor="start">Civil &amp; humanitarian</text><text x="293" y="382">4</text>
+<rect x="333" y="360" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="374" y="360" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-702 Crimson Rook" data-group="exercise-world-civil-humanitarian"><title>TA-702 Crimson Rook · Sound Community Hospital</title><rect x="415" y="360" width="37" height="33" rx="4" fill="#385163"/>
+<text x="433" y="382" fill="#ffd18c">S</text>
+</g>
+<rect x="456" y="360" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="497" y="360" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="538" y="360" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="579" y="360" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="620" y="360" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="661" y="360" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-709 Copper Drift" data-group="exercise-world-civil-humanitarian"><title>TA-709 Copper Drift · Orchard Learning Center</title><rect x="702" y="360" width="37" height="33" rx="4" fill="#385163"/>
+<text x="720" y="382" fill="#8fe6d2">U</text>
+</g>
+<rect x="743" y="360" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="784" y="360" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-712 Crimson Rook" data-group="exercise-world-civil-humanitarian"><title>TA-712 Crimson Rook · Sound Community Hospital</title><rect x="825" y="360" width="37" height="33" rx="4" fill="#385163"/>
+<text x="843" y="382" fill="#ffd18c">S</text>
+</g>
+<rect x="866" y="360" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="907" y="360" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="948" y="360" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="989" y="360" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1030" y="360" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1071" y="360" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-719 Copper Drift" data-group="exercise-world-civil-humanitarian"><title>TA-719 Copper Drift · Quenari Relief Store</title><rect x="1112" y="360" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1130" y="382" fill="#8fe6d2">U</text>
+</g>
+<text x="26" y="419" text-anchor="start">Chemical industry</text><text x="293" y="419">3</text>
+<rect x="333" y="397" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="374" y="397" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="415" y="397" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="456" y="397" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="497" y="397" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="538" y="397" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-706 Onyx Mantis" data-group="exercise-world-chemical-industry"><title>TA-706 Onyx Mantis · Corridor Film Works</title><rect x="579" y="397" width="37" height="33" rx="4" fill="#385163"/>
+<text x="597" y="419" fill="#8fe6d2">U</text>
+</g>
+<g data-actor="TA-707 Ivory Rook" data-group="exercise-world-chemical-industry"><title>TA-707 Ivory Rook · Brinax Coatings</title><rect x="620" y="397" width="37" height="33" rx="4" fill="#385163"/>
+<text x="638" y="419" fill="#8fe6d2">U</text>
+</g>
+<g data-actor="TA-708 Sable Hydra" data-group="exercise-world-chemical-industry"><title>TA-708 Sable Hydra · Polar Service Oils</title><rect x="661" y="397" width="37" height="33" rx="4" fill="#385163"/>
+<text x="679" y="419" fill="#8fe6d2">U</text>
+</g>
+<rect x="702" y="397" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="743" y="397" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="784" y="397" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="825" y="397" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="866" y="397" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="907" y="397" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="948" y="397" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="989" y="397" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1030" y="397" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1071" y="397" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1112" y="397" width="37" height="33" rx="4" fill="#203444"/>
+<text x="26" y="456" text-anchor="start">Satellite communications</text><text x="293" y="456">3</text>
+<rect x="333" y="434" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="374" y="434" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="415" y="434" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-703 Violet Hydra" data-group="exercise-world-satellite-communications"><title>TA-703 Violet Hydra · Caelum MEO Gateway</title><rect x="456" y="434" width="37" height="33" rx="4" fill="#385163"/>
+<text x="474" y="456" fill="#8fe6d2">U</text>
+</g>
+<rect x="497" y="434" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="538" y="434" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="579" y="434" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="620" y="434" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="661" y="434" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="702" y="434" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-710 Obsidian Jackal" data-group="exercise-world-satellite-communications"><title>TA-710 Obsidian Jackal · Anchor GEO VSAT</title><rect x="743" y="434" width="37" height="33" rx="4" fill="#385163"/>
+<text x="761" y="456" fill="#8fe6d2">U</text>
+</g>
+<rect x="784" y="434" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="825" y="434" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-713 Violet Hydra" data-group="exercise-world-satellite-communications"><title>TA-713 Violet Hydra · Swift LEO Mesh</title><rect x="866" y="434" width="37" height="33" rx="4" fill="#385163"/>
+<text x="884" y="456" fill="#8fe6d2">U</text>
+</g>
+<rect x="907" y="434" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="948" y="434" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="989" y="434" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1030" y="434" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1071" y="434" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1112" y="434" width="37" height="33" rx="4" fill="#203444"/>
+<text x="26" y="493" text-anchor="start">Satellite navigation</text><text x="293" y="493">3</text>
+<rect x="333" y="471" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="374" y="471" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="415" y="471" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="456" y="471" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="497" y="471" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-705 Cobalt Jackal" data-group="exercise-world-satellite-navigation"><title>TA-705 Cobalt Jackal · Waymark Navigation Service</title><rect x="538" y="471" width="37" height="33" rx="4" fill="#385163"/>
+<text x="556" y="493" fill="#ffd18c">S</text>
+</g>
+<rect x="579" y="471" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="620" y="471" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="661" y="471" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="702" y="471" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="743" y="471" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="784" y="471" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="825" y="471" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="866" y="471" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-714 Amber Drift" data-group="exercise-world-satellite-navigation"><title>TA-714 Amber Drift · Waymark Navigation Service</title><rect x="907" y="471" width="37" height="33" rx="4" fill="#385163"/>
+<text x="925" y="493" fill="#ffd18c">S</text>
+</g>
+<rect x="948" y="471" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="989" y="471" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-717 Ivory Rook" data-group="exercise-world-satellite-navigation"><title>TA-717 Ivory Rook · Waymark Navigation Service</title><rect x="1030" y="471" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1048" y="493" fill="#ffd18c">S</text>
+</g>
+<rect x="1071" y="471" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1112" y="471" width="37" height="33" rx="4" fill="#203444"/>
+<text x="26" y="530" text-anchor="start">Water supply</text><text x="293" y="530">3</text>
+<rect x="333" y="508" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="374" y="508" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="415" y="508" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="456" y="508" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="497" y="508" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="538" y="508" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="579" y="508" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="620" y="508" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="661" y="508" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="702" y="508" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="743" y="508" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="784" y="508" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-712 Crimson Rook" data-group="exercise-world-water-supply"><title>TA-712 Crimson Rook · Orinthia Water District</title><rect x="825" y="508" width="37" height="33" rx="4" fill="#385163"/>
+<text x="843" y="530" fill="#8fe6d2">U</text>
+</g>
+<rect x="866" y="508" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-714 Amber Drift" data-group="exercise-world-water-supply"><title>TA-714 Amber Drift · Neruva Water District</title><rect x="907" y="508" width="37" height="33" rx="4" fill="#385163"/>
+<text x="925" y="530" fill="#8fe6d2">U</text>
+</g>
+<rect x="948" y="508" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-716 Onyx Mantis" data-group="exercise-world-water-supply"><title>TA-716 Onyx Mantis · Ilyndor Water District</title><rect x="989" y="508" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1007" y="530" fill="#8fe6d2">U</text>
+</g>
+<rect x="1030" y="508" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1071" y="508" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1112" y="508" width="37" height="33" rx="4" fill="#203444"/>
+<text x="26" y="567" text-anchor="start">Electricity</text><text x="293" y="567">2</text>
+<g data-actor="TA-700 Obsidian Jackal" data-group="exercise-world-electricity"><title>TA-700 Obsidian Jackal · Northwind Farms</title><rect x="333" y="545" width="37" height="33" rx="4" fill="#385163"/>
+<text x="351" y="567" fill="#ffd18c">S</text>
+</g>
+<rect x="374" y="545" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="415" y="545" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="456" y="545" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="497" y="545" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="538" y="545" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="579" y="545" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="620" y="545" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="661" y="545" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="702" y="545" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-710 Obsidian Jackal" data-group="exercise-world-electricity"><title>TA-710 Obsidian Jackal · Northwind Farms</title><rect x="743" y="545" width="37" height="33" rx="4" fill="#385163"/>
+<text x="761" y="567" fill="#ffd18c">S</text>
+</g>
+<rect x="784" y="545" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="825" y="545" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="866" y="545" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="907" y="545" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="948" y="545" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="989" y="545" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1030" y="545" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1071" y="545" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1112" y="545" width="37" height="33" rx="4" fill="#203444"/>
+<text x="26" y="604" text-anchor="start">Licit drugs</text><text x="293" y="604">2</text>
+<rect x="333" y="582" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="374" y="582" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-702 Crimson Rook" data-group="exercise-world-licit-drugs"><title>TA-702 Crimson Rook · Aster Bay Therapeutics</title><rect x="415" y="582" width="37" height="33" rx="4" fill="#385163"/>
+<text x="433" y="604" fill="#8fe6d2">U</text>
+</g>
+<rect x="456" y="582" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="497" y="582" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="538" y="582" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="579" y="582" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="620" y="582" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="661" y="582" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="702" y="582" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="743" y="582" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="784" y="582" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="825" y="582" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="866" y="582" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="907" y="582" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="948" y="582" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="989" y="582" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-717 Ivory Rook" data-group="exercise-world-licit-drugs"><title>TA-717 Ivory Rook · Tidewell Medicines</title><rect x="1030" y="582" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1048" y="604" fill="#8fe6d2">U</text>
+</g>
+<rect x="1071" y="582" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1112" y="582" width="37" height="33" rx="4" fill="#203444"/>
+<text x="26" y="641" text-anchor="start">Oil refining</text><text x="293" y="641">2</text>
+<g data-actor="TA-700 Obsidian Jackal" data-group="exercise-world-oil-refining"><title>TA-700 Obsidian Jackal · Northhaven Refinery</title><rect x="333" y="619" width="37" height="33" rx="4" fill="#385163"/>
+<text x="351" y="641" fill="#8fe6d2">U</text>
+</g>
+<rect x="374" y="619" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="415" y="619" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="456" y="619" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="497" y="619" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="538" y="619" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="579" y="619" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="620" y="619" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="661" y="619" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="702" y="619" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="743" y="619" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-711 Silver Mantis" data-group="exercise-world-oil-refining"><title>TA-711 Silver Mantis · Basin Refinery</title><rect x="784" y="619" width="37" height="33" rx="4" fill="#385163"/>
+<text x="802" y="641" fill="#8fe6d2">U</text>
+</g>
+<rect x="825" y="619" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="866" y="619" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="907" y="619" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="948" y="619" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="989" y="619" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1030" y="619" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1071" y="619" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1112" y="619" width="37" height="33" rx="4" fill="#203444"/>
+<text x="26" y="678" text-anchor="start">Coast guard</text><text x="293" y="678">1</text>
+<rect x="333" y="656" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="374" y="656" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="415" y="656" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="456" y="656" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="497" y="656" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="538" y="656" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="579" y="656" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-707 Ivory Rook" data-group="exercise-world-coast-guard"><title>TA-707 Ivory Rook · Brinax Maritime Safety Guard</title><rect x="620" y="656" width="37" height="33" rx="4" fill="#385163"/>
+<text x="638" y="678" fill="#8fe6d2">U</text>
+</g>
+<rect x="661" y="656" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="702" y="656" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="743" y="656" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="784" y="656" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="825" y="656" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="866" y="656" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="907" y="656" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="948" y="656" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="989" y="656" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1030" y="656" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1071" y="656" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1112" y="656" width="37" height="33" rx="4" fill="#203444"/>
+</g><text x="26" y="743" font-size="16">Columns show TA numbers. Each letter represents one record. Blank cells have no assignment.</text>
+</svg>
+</div>
+</details>
 <div class="bar"><h2 id="count" aria-live="polite"></h2><button id="export">Download CSV</button></div>
 <div class="filters">
 <select id="mode" aria-label="Technique filter">
@@ -66,22 +591,38 @@ footer{margin-top:20px;font-size:.85rem;color:#536777}
 </select>
 <input type="search" id="search" placeholder="Technique name, ID or UUID" aria-label="Find a technique">
 </div>
-<p class="hint">Green tags show selected actors. The count includes all Nacre profiles. Tick technique IDs to test a set of exercise clues.</p>
+<select id="extension" hidden aria-label="Target extension"><option value="">All target extensions</option></select>
+<p class="hint">Green tags show selected actors. The count includes all Nacre profiles. Tick clues in either view to combine targets and techniques.</p>
 <div id="matches">
 <div class="bar"><strong id="summary" aria-live="polite"></strong><button id="reset">Clear clues</button></div>
 <div id="clues"></div><p id="candidates"></p>
 </div>
 <table>
-<thead><tr><th>Technique</th><th>All matching actors</th><th>Total</th></tr></thead>
+<thead><tr><th id="kind">Technique</th><th>All matching actors</th><th>Total</th></tr></thead>
 <tbody></tbody>
 </table>
-<footer>Source · MISP Galaxy 779b780 · MITRE ATT&amp;CK® for Enterprise. Exact IDs only. The CSV includes all matches for visible techniques and marks selected actors.</footer>
+<footer>Sources · Nacre extensions and MISP Galaxy 779b780 · MITRE ATT&amp;CK® for Enterprise. Exact target UUIDs and technique IDs only. The CSV includes all matches for visible rows and marks selected actors.</footer>
 </section>
 </main>
-<script type="application/json" id="data">[{"id": "T1005", "name": "Data from Local System", "uuid": "3c4a2599-71ee-4405-ba1e-0e28414b4bc5", "actors": ["TA-700 Obsidian Jackal", "TA-703 Violet Hydra", "TA-705 Cobalt Jackal", "TA-708 Sable Hydra", "TA-715 Cobalt Jackal", "TA-718 Sable Hydra"]}, {"id": "T1025", "name": "Data from Removable Media", "uuid": "1b7ba276-eedc-4951-a762-0ceea2c030ec", "actors": ["TA-708 Sable Hydra"]}, {"id": "T1039", "name": "Data from Network Shared Drive", "uuid": "ae676644-d2d2-41b7-af7e-9bed1b55898c", "actors": ["TA-700 Obsidian Jackal", "TA-703 Violet Hydra", "TA-708 Sable Hydra", "TA-710 Obsidian Jackal", "TA-713 Violet Hydra", "TA-718 Sable Hydra"]}, {"id": "T1113", "name": "Screen Capture", "uuid": "0259baeb-9f63-4c69-bf10-eb038c390688", "actors": ["TA-700 Obsidian Jackal", "TA-702 Crimson Rook", "TA-704 Amber Drift", "TA-705 Cobalt Jackal", "TA-708 Sable Hydra", "TA-713 Violet Hydra", "TA-714 Amber Drift", "TA-715 Cobalt Jackal", "TA-717 Ivory Rook"]}, {"id": "T1114.001", "name": "Local Email Collection", "uuid": "1e9eb839-294b-48cc-b0d3-c45555a2a004", "actors": ["TA-700 Obsidian Jackal"]}, {"id": "T1114.002", "name": "Remote Email Collection", "uuid": "b4694861-542c-48ea-9eb1-10d356e7140a", "actors": ["TA-710 Obsidian Jackal"]}, {"id": "T1119", "name": "Automated Collection", "uuid": "30208d3e-0d6b-43c8-883e-44462a514619", "actors": ["TA-703 Violet Hydra", "TA-705 Cobalt Jackal", "TA-708 Sable Hydra", "TA-710 Obsidian Jackal", "TA-711 Silver Mantis", "TA-713 Violet Hydra", "TA-715 Cobalt Jackal", "TA-718 Sable Hydra", "TA-719 Copper Drift"]}, {"id": "T1123", "name": "Audio Capture", "uuid": "1035cdf2-3e5f-446f-a7a7-e8f6d7925967", "actors": ["TA-705 Cobalt Jackal"]}, {"id": "T1125", "name": "Video Capture", "uuid": "6faf650d-bf31-4eb4-802d-1000cf38efaf", "actors": ["TA-715 Cobalt Jackal"]}, {"id": "T1213.001", "name": "Confluence", "uuid": "7ad38ef1-381a-406d-872a-38b136eb5ecc", "actors": ["TA-713 Violet Hydra"]}, {"id": "T1213.003", "name": "Code Repositories", "uuid": "cff94884-3b1c-4987-a70b-6d5643c621c3", "actors": ["TA-703 Violet Hydra"]}, {"id": "T1213.004", "name": "Customer Relationship Management Software", "uuid": "bbfbb096-6561-4d7d-aa2c-a5ee8e44c696", "actors": ["TA-719 Copper Drift"]}, {"id": "T1213.005", "name": "Messaging Applications", "uuid": "fb75213f-cfb0-40bf-a02f-3bad93d6601e", "actors": ["TA-704 Amber Drift"]}, {"id": "T1213.006", "name": "Databases", "uuid": "248d3fe1-7fe1-4d71-91c7-8bb7ef35cad3", "actors": ["TA-718 Sable Hydra"]}, {"id": "T1489", "name": "Service Stop", "uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b", "actors": ["TA-701 Silver Mantis", "TA-702 Crimson Rook", "TA-706 Onyx Mantis", "TA-707 Ivory Rook", "TA-711 Silver Mantis", "TA-716 Onyx Mantis", "TA-717 Ivory Rook"]}, {"id": "T1491.001", "name": "Internal Defacement", "uuid": "8c41090b-aa47-4331-986b-8c9a51a91103", "actors": ["TA-702 Crimson Rook", "TA-706 Onyx Mantis", "TA-709 Copper Drift", "TA-712 Crimson Rook", "TA-716 Onyx Mantis", "TA-717 Ivory Rook"]}, {"id": "T1491.002", "name": "External Defacement", "uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3", "actors": ["TA-701 Silver Mantis", "TA-702 Crimson Rook", "TA-704 Amber Drift", "TA-707 Ivory Rook", "TA-709 Copper Drift", "TA-712 Crimson Rook", "TA-714 Amber Drift", "TA-717 Ivory Rook", "TA-719 Copper Drift"]}, {"id": "T1496.001", "name": "Compute Hijacking", "uuid": "a718a0c8-5768-41a1-9958-a1cc3f995e99", "actors": ["TA-711 Silver Mantis"]}, {"id": "T1496.002", "name": "Bandwidth Hijacking", "uuid": "718cb208-6446-4572-a2f0-9c799c60091e", "actors": ["TA-716 Onyx Mantis"]}, {"id": "T1498", "name": "Network Denial of Service", "uuid": "d74c4a7e-ffbf-432f-9365-7ebf1f787cab", "actors": ["TA-702 Crimson Rook"]}, {"id": "T1499", "name": "Endpoint Denial of Service", "uuid": "c675646d-e204-4aa8-978d-e3d6d65885c4", "actors": ["TA-707 Ivory Rook"]}, {"id": "T1529", "name": "System Shutdown/Reboot", "uuid": "ff73aa03-0090-4464-83ac-f89e233c02bc", "actors": ["TA-706 Onyx Mantis"]}, {"id": "T1530", "name": "Data from Cloud Storage", "uuid": "3298ce88-1628-43b1-87d9-0b5336b193d7", "actors": ["TA-703 Violet Hydra", "TA-705 Cobalt Jackal", "TA-709 Copper Drift", "TA-710 Obsidian Jackal", "TA-711 Silver Mantis", "TA-713 Violet Hydra", "TA-715 Cobalt Jackal", "TA-716 Onyx Mantis", "TA-718 Sable Hydra"]}, {"id": "T1531", "name": "Account Access Removal", "uuid": "b24e2a20-3b3d-4bf0-823b-1ed765398fb0", "actors": ["TA-701 Silver Mantis", "TA-706 Onyx Mantis", "TA-707 Ivory Rook", "TA-711 Silver Mantis", "TA-712 Crimson Rook", "TA-714 Amber Drift", "TA-716 Onyx Mantis"]}, {"id": "T1560.001", "name": "Archive via Utility", "uuid": "00f90846-cbd1-4fc5-9233-df5c2bf2a662", "actors": ["TA-700 Obsidian Jackal", "TA-703 Violet Hydra", "TA-705 Cobalt Jackal", "TA-708 Sable Hydra", "TA-710 Obsidian Jackal", "TA-713 Violet Hydra", "TA-718 Sable Hydra"]}, {"id": "T1565.001", "name": "Stored Data Manipulation", "uuid": "1cfcb312-b8d7-47a4-b560-4b16cc677292", "actors": ["TA-701 Silver Mantis", "TA-704 Amber Drift", "TA-706 Onyx Mantis", "TA-709 Copper Drift", "TA-711 Silver Mantis", "TA-712 Crimson Rook", "TA-714 Amber Drift", "TA-716 Onyx Mantis", "TA-719 Copper Drift"]}, {"id": "T1565.002", "name": "Transmitted Data Manipulation", "uuid": "d0613359-5781-4fd2-b5be-c269270be1f6", "actors": ["TA-709 Copper Drift"]}, {"id": "T1565.003", "name": "Runtime Data Manipulation", "uuid": "32ad5c86-2bcf-47d8-8fdc-d7f3d79a7490", "actors": ["TA-717 Ivory Rook"]}, {"id": "T1566.001", "name": "Spearphishing Attachment", "uuid": "2e34237d-8574-43f6-aace-ae2915de8597", "actors": ["TA-700 Obsidian Jackal", "TA-705 Cobalt Jackal", "TA-706 Onyx Mantis", "TA-708 Sable Hydra", "TA-710 Obsidian Jackal", "TA-711 Silver Mantis", "TA-713 Violet Hydra"]}, {"id": "T1566.002", "name": "Spearphishing Link", "uuid": "2b742742-28c3-4e1b-bab7-8350d6300fa7", "actors": ["TA-701 Silver Mantis", "TA-703 Violet Hydra", "TA-704 Amber Drift", "TA-707 Ivory Rook", "TA-715 Cobalt Jackal", "TA-716 Onyx Mantis", "TA-717 Ivory Rook", "TA-719 Copper Drift"]}, {"id": "T1566.003", "name": "Spearphishing via Service", "uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317", "actors": ["TA-702 Crimson Rook", "TA-704 Amber Drift", "TA-707 Ivory Rook", "TA-709 Copper Drift", "TA-712 Crimson Rook", "TA-714 Amber Drift", "TA-717 Ivory Rook", "TA-718 Sable Hydra", "TA-719 Copper Drift"]}, {"id": "T1566.004", "name": "Spearphishing Voice", "uuid": "bb5e59c4-abe7-40c7-8196-e373cb1e5974", "actors": ["TA-714 Amber Drift"]}, {"id": "T1656", "name": "Impersonation", "uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada", "actors": ["TA-700 Obsidian Jackal", "TA-701 Silver Mantis", "TA-702 Crimson Rook", "TA-704 Amber Drift", "TA-706 Onyx Mantis", "TA-707 Ivory Rook", "TA-709 Copper Drift", "TA-710 Obsidian Jackal", "TA-712 Crimson Rook", "TA-714 Amber Drift", "TA-715 Cobalt Jackal", "TA-719 Copper Drift"]}, {"id": "T1657", "name": "Financial Theft", "uuid": "851e071f-208d-4c79-adc6-5974c85c78f3", "actors": ["TA-701 Silver Mantis"]}, {"id": "T1667", "name": "Email Bombing", "uuid": "bed81616-3dde-4685-be6e-ba9820f9a7ed", "actors": ["TA-712 Crimson Rook"]}]</script>
+<script type="application/json" id="data">{"techniques": [{"id": "T1005", "name": "Data from Local System", "uuid": "3c4a2599-71ee-4405-ba1e-0e28414b4bc5", "actors": ["TA-700 Obsidian Jackal", "TA-703 Violet Hydra", "TA-705 Cobalt Jackal", "TA-708 Sable Hydra", "TA-715 Cobalt Jackal", "TA-718 Sable Hydra"]}, {"id": "T1025", "name": "Data from Removable Media", "uuid": "1b7ba276-eedc-4951-a762-0ceea2c030ec", "actors": ["TA-708 Sable Hydra"]}, {"id": "T1039", "name": "Data from Network Shared Drive", "uuid": "ae676644-d2d2-41b7-af7e-9bed1b55898c", "actors": ["TA-700 Obsidian Jackal", "TA-703 Violet Hydra", "TA-708 Sable Hydra", "TA-710 Obsidian Jackal", "TA-713 Violet Hydra", "TA-718 Sable Hydra"]}, {"id": "T1113", "name": "Screen Capture", "uuid": "0259baeb-9f63-4c69-bf10-eb038c390688", "actors": ["TA-700 Obsidian Jackal", "TA-702 Crimson Rook", "TA-704 Amber Drift", "TA-705 Cobalt Jackal", "TA-708 Sable Hydra", "TA-713 Violet Hydra", "TA-714 Amber Drift", "TA-715 Cobalt Jackal", "TA-717 Ivory Rook"]}, {"id": "T1114.001", "name": "Local Email Collection", "uuid": "1e9eb839-294b-48cc-b0d3-c45555a2a004", "actors": ["TA-700 Obsidian Jackal"]}, {"id": "T1114.002", "name": "Remote Email Collection", "uuid": "b4694861-542c-48ea-9eb1-10d356e7140a", "actors": ["TA-710 Obsidian Jackal"]}, {"id": "T1119", "name": "Automated Collection", "uuid": "30208d3e-0d6b-43c8-883e-44462a514619", "actors": ["TA-703 Violet Hydra", "TA-705 Cobalt Jackal", "TA-708 Sable Hydra", "TA-710 Obsidian Jackal", "TA-711 Silver Mantis", "TA-713 Violet Hydra", "TA-715 Cobalt Jackal", "TA-718 Sable Hydra", "TA-719 Copper Drift"]}, {"id": "T1123", "name": "Audio Capture", "uuid": "1035cdf2-3e5f-446f-a7a7-e8f6d7925967", "actors": ["TA-705 Cobalt Jackal"]}, {"id": "T1125", "name": "Video Capture", "uuid": "6faf650d-bf31-4eb4-802d-1000cf38efaf", "actors": ["TA-715 Cobalt Jackal"]}, {"id": "T1213.001", "name": "Confluence", "uuid": "7ad38ef1-381a-406d-872a-38b136eb5ecc", "actors": ["TA-713 Violet Hydra"]}, {"id": "T1213.003", "name": "Code Repositories", "uuid": "cff94884-3b1c-4987-a70b-6d5643c621c3", "actors": ["TA-703 Violet Hydra"]}, {"id": "T1213.004", "name": "Customer Relationship Management Software", "uuid": "bbfbb096-6561-4d7d-aa2c-a5ee8e44c696", "actors": ["TA-719 Copper Drift"]}, {"id": "T1213.005", "name": "Messaging Applications", "uuid": "fb75213f-cfb0-40bf-a02f-3bad93d6601e", "actors": ["TA-704 Amber Drift"]}, {"id": "T1213.006", "name": "Databases", "uuid": "248d3fe1-7fe1-4d71-91c7-8bb7ef35cad3", "actors": ["TA-718 Sable Hydra"]}, {"id": "T1489", "name": "Service Stop", "uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b", "actors": ["TA-701 Silver Mantis", "TA-702 Crimson Rook", "TA-706 Onyx Mantis", "TA-707 Ivory Rook", "TA-711 Silver Mantis", "TA-716 Onyx Mantis", "TA-717 Ivory Rook"]}, {"id": "T1491.001", "name": "Internal Defacement", "uuid": "8c41090b-aa47-4331-986b-8c9a51a91103", "actors": ["TA-702 Crimson Rook", "TA-706 Onyx Mantis", "TA-709 Copper Drift", "TA-712 Crimson Rook", "TA-716 Onyx Mantis", "TA-717 Ivory Rook"]}, {"id": "T1491.002", "name": "External Defacement", "uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3", "actors": ["TA-701 Silver Mantis", "TA-702 Crimson Rook", "TA-704 Amber Drift", "TA-707 Ivory Rook", "TA-709 Copper Drift", "TA-712 Crimson Rook", "TA-714 Amber Drift", "TA-717 Ivory Rook", "TA-719 Copper Drift"]}, {"id": "T1496.001", "name": "Compute Hijacking", "uuid": "a718a0c8-5768-41a1-9958-a1cc3f995e99", "actors": ["TA-711 Silver Mantis"]}, {"id": "T1496.002", "name": "Bandwidth Hijacking", "uuid": "718cb208-6446-4572-a2f0-9c799c60091e", "actors": ["TA-716 Onyx Mantis"]}, {"id": "T1498", "name": "Network Denial of Service", "uuid": "d74c4a7e-ffbf-432f-9365-7ebf1f787cab", "actors": ["TA-702 Crimson Rook"]}, {"id": "T1499", "name": "Endpoint Denial of Service", "uuid": "c675646d-e204-4aa8-978d-e3d6d65885c4", "actors": ["TA-707 Ivory Rook"]}, {"id": "T1529", "name": "System Shutdown/Reboot", "uuid": "ff73aa03-0090-4464-83ac-f89e233c02bc", "actors": ["TA-706 Onyx Mantis"]}, {"id": "T1530", "name": "Data from Cloud Storage", "uuid": "3298ce88-1628-43b1-87d9-0b5336b193d7", "actors": ["TA-703 Violet Hydra", "TA-705 Cobalt Jackal", "TA-709 Copper Drift", "TA-710 Obsidian Jackal", "TA-711 Silver Mantis", "TA-713 Violet Hydra", "TA-715 Cobalt Jackal", "TA-716 Onyx Mantis", "TA-718 Sable Hydra"]}, {"id": "T1531", "name": "Account Access Removal", "uuid": "b24e2a20-3b3d-4bf0-823b-1ed765398fb0", "actors": ["TA-701 Silver Mantis", "TA-706 Onyx Mantis", "TA-707 Ivory Rook", "TA-711 Silver Mantis", "TA-712 Crimson Rook", "TA-714 Amber Drift", "TA-716 Onyx Mantis"]}, {"id": "T1560.001", "name": "Archive via Utility", "uuid": "00f90846-cbd1-4fc5-9233-df5c2bf2a662", "actors": ["TA-700 Obsidian Jackal", "TA-703 Violet Hydra", "TA-705 Cobalt Jackal", "TA-708 Sable Hydra", "TA-710 Obsidian Jackal", "TA-713 Violet Hydra", "TA-718 Sable Hydra"]}, {"id": "T1565.001", "name": "Stored Data Manipulation", "uuid": "1cfcb312-b8d7-47a4-b560-4b16cc677292", "actors": ["TA-701 Silver Mantis", "TA-704 Amber Drift", "TA-706 Onyx Mantis", "TA-709 Copper Drift", "TA-711 Silver Mantis", "TA-712 Crimson Rook", "TA-714 Amber Drift", "TA-716 Onyx Mantis", "TA-719 Copper Drift"]}, {"id": "T1565.002", "name": "Transmitted Data Manipulation", "uuid": "d0613359-5781-4fd2-b5be-c269270be1f6", "actors": ["TA-709 Copper Drift"]}, {"id": "T1565.003", "name": "Runtime Data Manipulation", "uuid": "32ad5c86-2bcf-47d8-8fdc-d7f3d79a7490", "actors": ["TA-717 Ivory Rook"]}, {"id": "T1566.001", "name": "Spearphishing Attachment", "uuid": "2e34237d-8574-43f6-aace-ae2915de8597", "actors": ["TA-700 Obsidian Jackal", "TA-705 Cobalt Jackal", "TA-706 Onyx Mantis", "TA-708 Sable Hydra", "TA-710 Obsidian Jackal", "TA-711 Silver Mantis", "TA-713 Violet Hydra"]}, {"id": "T1566.002", "name": "Spearphishing Link", "uuid": "2b742742-28c3-4e1b-bab7-8350d6300fa7", "actors": ["TA-701 Silver Mantis", "TA-703 Violet Hydra", "TA-704 Amber Drift", "TA-707 Ivory Rook", "TA-715 Cobalt Jackal", "TA-716 Onyx Mantis", "TA-717 Ivory Rook", "TA-719 Copper Drift"]}, {"id": "T1566.003", "name": "Spearphishing via Service", "uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317", "actors": ["TA-702 Crimson Rook", "TA-704 Amber Drift", "TA-707 Ivory Rook", "TA-709 Copper Drift", "TA-712 Crimson Rook", "TA-714 Amber Drift", "TA-717 Ivory Rook", "TA-718 Sable Hydra", "TA-719 Copper Drift"]}, {"id": "T1566.004", "name": "Spearphishing Voice", "uuid": "bb5e59c4-abe7-40c7-8196-e373cb1e5974", "actors": ["TA-714 Amber Drift"]}, {"id": "T1656", "name": "Impersonation", "uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada", "actors": ["TA-700 Obsidian Jackal", "TA-701 Silver Mantis", "TA-702 Crimson Rook", "TA-704 Amber Drift", "TA-706 Onyx Mantis", "TA-707 Ivory Rook", "TA-709 Copper Drift", "TA-710 Obsidian Jackal", "TA-712 Crimson Rook", "TA-714 Amber Drift", "TA-715 Cobalt Jackal", "TA-719 Copper Drift"]}, {"id": "T1657", "name": "Financial Theft", "uuid": "851e071f-208d-4c79-adc6-5974c85c78f3", "actors": ["TA-701 Silver Mantis"]}, {"id": "T1667", "name": "Email Bombing", "uuid": "bed81616-3dde-4685-be6e-ba9820f9a7ed", "actors": ["TA-712 Crimson Rook"]}], "targets": [{"uuid": "47526923-16b7-5aaa-ad02-9535a14187f7", "name": "Aurora Cold Store", "group": "exercise-world-agriculture", "extension": "Agriculture", "actors": ["TA-708 Sable Hydra", "TA-718 Sable Hydra"]}, {"uuid": "650ffbb1-f82b-54cd-8e6e-4ad93d889a76", "name": "Frostleaf Packing Hall", "group": "exercise-world-agriculture", "extension": "Agriculture", "actors": ["TA-708 Sable Hydra"]}, {"uuid": "e57438f7-cd55-5755-9b90-0d1b7293aa22", "name": "Longlight Glasshouses", "group": "exercise-world-agriculture", "extension": "Agriculture", "actors": ["TA-718 Sable Hydra"]}, {"uuid": "7d25284c-266d-586d-b450-7c10b8bc2621", "name": "Basin Airport", "group": "exercise-world-aviation", "extension": "Aviation", "actors": ["TA-711 Silver Mantis"]}, {"uuid": "394252c7-1651-5a3a-86b0-75cc07a89819", "name": "Delta Gateway", "group": "exercise-world-aviation", "extension": "Aviation", "actors": ["TA-704 Amber Drift", "TA-714 Amber Drift"]}, {"uuid": "fc9a633d-9390-5609-81e7-134fb2d85054", "name": "Equator Airport", "group": "exercise-world-aviation", "extension": "Aviation", "actors": ["TA-719 Copper Drift"]}, {"uuid": "1d4fe652-d202-5cc3-a501-9feca5d26a6a", "name": "Northreach Airport", "group": "exercise-world-aviation", "extension": "Aviation", "actors": ["TA-710 Obsidian Jackal"]}, {"uuid": "227f9efe-a050-5e5a-948f-2c19c29d29ff", "name": "Sound Airport", "group": "exercise-world-aviation", "extension": "Aviation", "actors": ["TA-702 Crimson Rook"]}, {"uuid": "1e653f40-3e70-5b8b-88e9-ee1959a3e838", "name": "Steppe Airport", "group": "exercise-world-aviation", "extension": "Aviation", "actors": ["TA-715 Cobalt Jackal"]}, {"uuid": "017651c7-78d0-5ed8-bddf-13771aa01491", "name": "Brinax Coatings", "group": "exercise-world-chemical-industry", "extension": "Chemical industry", "actors": ["TA-707 Ivory Rook"]}, {"uuid": "e9bcd432-f264-57d3-99a1-cfe82505ae53", "name": "Corridor Film Works", "group": "exercise-world-chemical-industry", "extension": "Chemical industry", "actors": ["TA-706 Onyx Mantis"]}, {"uuid": "daeca253-6188-59b2-8111-6bf9b4bff821", "name": "Polar Service Oils", "group": "exercise-world-chemical-industry", "extension": "Chemical industry", "actors": ["TA-708 Sable Hydra"]}, {"uuid": "ee87470d-5286-52b6-a2f1-fa5362e6b698", "name": "Orchard Learning Center", "group": "exercise-world-civil-humanitarian", "extension": "Civil & humanitarian", "actors": ["TA-709 Copper Drift"]}, {"uuid": "3fd35d50-0700-54a8-bf6a-018e6107c290", "name": "Quenari Relief Store", "group": "exercise-world-civil-humanitarian", "extension": "Civil & humanitarian", "actors": ["TA-719 Copper Drift"]}, {"uuid": "624d469d-f640-58c5-a4e4-58496d97aa03", "name": "Sound Community Hospital", "group": "exercise-world-civil-humanitarian", "extension": "Civil & humanitarian", "actors": ["TA-702 Crimson Rook", "TA-712 Crimson Rook"]}, {"uuid": "7f120bd9-1eb2-59f6-a8d8-f91b7048fa74", "name": "Brinax Maritime Safety Guard", "group": "exercise-world-coast-guard", "extension": "Coast guard", "actors": ["TA-707 Ivory Rook"]}, {"uuid": "30b4cbe6-10ed-5f00-a81b-4de48a1b659c", "name": "Basin Compute Campus", "group": "exercise-world-datacenters", "extension": "Data centers", "actors": ["TA-701 Silver Mantis", "TA-711 Silver Mantis"]}, {"uuid": "c64864e0-14cb-5172-b05a-8a2b4489b1a6", "name": "Corridor Exchange Hall", "group": "exercise-world-datacenters", "extension": "Data centers", "actors": ["TA-706 Onyx Mantis", "TA-716 Onyx Mantis"]}, {"uuid": "21f8d527-4458-516b-944e-810cbe6ef162", "name": "Delta Cloud Campus", "group": "exercise-world-datacenters", "extension": "Data centers", "actors": ["TA-704 Amber Drift"]}, {"uuid": "164729da-0b44-54b4-a6bf-f600310ea300", "name": "Equator Media Vault", "group": "exercise-world-datacenters", "extension": "Data centers", "actors": ["TA-709 Copper Drift", "TA-719 Copper Drift"]}, {"uuid": "6e951297-c83c-5a5b-9ecf-ab1e49a4acbe", "name": "Plateau Colocation", "group": "exercise-world-datacenters", "extension": "Data centers", "actors": ["TA-703 Violet Hydra", "TA-713 Violet Hydra"]}, {"uuid": "fad0947b-941a-56e0-b9e4-6f950ad406cb", "name": "Sound Research Vault", "group": "exercise-world-datacenters", "extension": "Data centers", "actors": ["TA-702 Crimson Rook", "TA-712 Crimson Rook"]}, {"uuid": "8a94d3fe-7486-5c4f-94cc-f54650c78f9e", "name": "Steppe Edge Room", "group": "exercise-world-datacenters", "extension": "Data centers", "actors": ["TA-705 Cobalt Jackal", "TA-715 Cobalt Jackal"]}, {"uuid": "229f3561-e7ee-52cc-a3b0-3636b8719213", "name": "Tideport Colocation", "group": "exercise-world-datacenters", "extension": "Data centers", "actors": ["TA-707 Ivory Rook", "TA-717 Ivory Rook"]}, {"uuid": "d7fbf9c8-d94c-5d85-a23b-7b7cc81a2362", "name": "Northwind Farms", "group": "exercise-world-electricity", "extension": "Electricity", "actors": ["TA-700 Obsidian Jackal", "TA-710 Obsidian Jackal"]}, {"uuid": "4df5b550-55b6-5e6d-bbdb-041605546a78", "name": "Aster Bay Therapeutics", "group": "exercise-world-licit-drugs", "extension": "Licit drugs", "actors": ["TA-702 Crimson Rook"]}, {"uuid": "2fce0634-1b04-5687-885d-aa3783933ce3", "name": "Tidewell Medicines", "group": "exercise-world-licit-drugs", "extension": "Licit drugs", "actors": ["TA-717 Ivory Rook"]}, {"uuid": "eae9ccf9-785c-5df2-b2d6-fe51bc501072", "name": "Arbor Power Works", "group": "exercise-world-microelectronics", "extension": "Microelectronics", "actors": ["TA-701 Silver Mantis"]}, {"uuid": "c7e2e93f-4674-5e35-a41b-0e8108f14328", "name": "Beacon Systems", "group": "exercise-world-microelectronics", "extension": "Microelectronics", "actors": ["TA-716 Onyx Mantis"]}, {"uuid": "7287bc04-3f05-5514-be2a-0d17990e1a58", "name": "Crest Wafer Works", "group": "exercise-world-microelectronics", "extension": "Microelectronics", "actors": ["TA-713 Violet Hydra"]}, {"uuid": "c1dde40e-5838-5b05-bb82-c07e0eaa5df4", "name": "Lantern Systems", "group": "exercise-world-microelectronics", "extension": "Microelectronics", "actors": ["TA-706 Onyx Mantis"]}, {"uuid": "4f4962b4-fd49-5d26-ae91-2474a0120f5d", "name": "Mesa Semiconductor", "group": "exercise-world-microelectronics", "extension": "Microelectronics", "actors": ["TA-703 Violet Hydra"]}, {"uuid": "f5033e86-9c17-54ea-953c-110d45cc0f03", "name": "Basin Refinery", "group": "exercise-world-oil-refining", "extension": "Oil refining", "actors": ["TA-711 Silver Mantis"]}, {"uuid": "b2808252-399f-5d62-8817-22978603eca8", "name": "Northhaven Refinery", "group": "exercise-world-oil-refining", "extension": "Oil refining", "actors": ["TA-700 Obsidian Jackal"]}, {"uuid": "ea139803-dd7b-59fa-a3bd-58f8f05b1fe1", "name": "Anchor GEO VSAT", "group": "exercise-world-satellite-communications", "extension": "Satellite communications", "actors": ["TA-710 Obsidian Jackal"]}, {"uuid": "a03e6843-a202-51cb-9f33-411c663ca1ef", "name": "Caelum MEO Gateway", "group": "exercise-world-satellite-communications", "extension": "Satellite communications", "actors": ["TA-703 Violet Hydra"]}, {"uuid": "b623a0c7-77e5-52a2-8e6b-65053c3e54cc", "name": "Swift LEO Mesh", "group": "exercise-world-satellite-communications", "extension": "Satellite communications", "actors": ["TA-713 Violet Hydra"]}, {"uuid": "dbb7f07f-235b-5790-846b-ec27510d542e", "name": "Waymark Navigation Service", "group": "exercise-world-satellite-navigation", "extension": "Satellite navigation", "actors": ["TA-705 Cobalt Jackal", "TA-714 Amber Drift", "TA-717 Ivory Rook"]}, {"uuid": "7bf88fa9-be22-5b6a-bcd1-40879dd64602", "name": "BasinLink", "group": "exercise-world-telecom", "extension": "Telecom", "actors": ["TA-701 Silver Mantis", "TA-711 Silver Mantis"]}, {"uuid": "9547d310-1b5d-554f-95d7-1c1e2b223adb", "name": "BlueBridge Networks", "group": "exercise-world-telecom", "extension": "Telecom", "actors": ["TA-703 Violet Hydra", "TA-713 Violet Hydra"]}, {"uuid": "a8a57b75-e769-5ba1-b6b2-fdff1caa2b30", "name": "DeltaReach", "group": "exercise-world-telecom", "extension": "Telecom", "actors": ["TA-704 Amber Drift", "TA-714 Amber Drift"]}, {"uuid": "1747fb93-72b2-54dd-add1-8852bb420adb", "name": "Equator Air", "group": "exercise-world-telecom", "extension": "Telecom", "actors": ["TA-709 Copper Drift", "TA-719 Copper Drift"]}, {"uuid": "3d83a50d-7976-5da1-b751-203087492f8a", "name": "Northspan Fiber", "group": "exercise-world-telecom", "extension": "Telecom", "actors": ["TA-700 Obsidian Jackal"]}, {"uuid": "8f31b6a5-fa95-5e4b-bdc0-7e2c7ba3d6d6", "name": "Polar Relay", "group": "exercise-world-telecom", "extension": "Telecom", "actors": ["TA-718 Sable Hydra"]}, {"uuid": "4bf278fc-f88d-5335-bd29-a1aa6326adff", "name": "SteppeWave", "group": "exercise-world-telecom", "extension": "Telecom", "actors": ["TA-705 Cobalt Jackal"]}, {"uuid": "4a93ab65-0a43-5658-9486-b9afa7ce4533", "name": "Basin Junction", "group": "exercise-world-transport", "extension": "Transport", "actors": ["TA-701 Silver Mantis"]}, {"uuid": "a6a29bca-7989-509d-a8dc-d112e18747e6", "name": "Coast Terminal", "group": "exercise-world-transport", "extension": "Transport", "actors": ["TA-707 Ivory Rook", "TA-717 Ivory Rook"]}, {"uuid": "0dbdda68-7b32-5cd8-866f-298ec948c46f", "name": "Corridor Interchange", "group": "exercise-world-transport", "extension": "Transport", "actors": ["TA-706 Onyx Mantis", "TA-716 Onyx Mantis"]}, {"uuid": "7bd507fe-b88c-59b9-a4d1-d290020147f6", "name": "Delta Port", "group": "exercise-world-transport", "extension": "Transport", "actors": ["TA-704 Amber Drift", "TA-715 Cobalt Jackal"]}, {"uuid": "e0f89568-0d0e-5036-b6bd-d764e9e30055", "name": "North Gate Terminal", "group": "exercise-world-transport", "extension": "Transport", "actors": ["TA-700 Obsidian Jackal", "TA-710 Obsidian Jackal"]}, {"uuid": "7dc0c17e-8526-5503-a94b-faf0973d49a1", "name": "North Quay", "group": "exercise-world-transport", "extension": "Transport", "actors": ["TA-708 Sable Hydra", "TA-718 Sable Hydra"]}, {"uuid": "a4788601-2f69-5810-ae59-aa6df5d19041", "name": "Orchard Market Terminal", "group": "exercise-world-transport", "extension": "Transport", "actors": ["TA-709 Copper Drift"]}, {"uuid": "bf7e40db-7e91-5671-8a6e-af8e49c7d32d", "name": "Sound Harbor", "group": "exercise-world-transport", "extension": "Transport", "actors": ["TA-712 Crimson Rook"]}, {"uuid": "f0c047c4-b145-59cc-83f8-f2e15a7cb74d", "name": "Steppe Yard", "group": "exercise-world-transport", "extension": "Transport", "actors": ["TA-705 Cobalt Jackal", "TA-715 Cobalt Jackal"]}, {"uuid": "31c6340b-f548-53a8-b107-20a6ea249021", "name": "Ilyndor Water District", "group": "exercise-world-water-supply", "extension": "Water supply", "actors": ["TA-716 Onyx Mantis"]}, {"uuid": "fd510da1-f942-5112-bbdf-888da49b8b0b", "name": "Neruva Water District", "group": "exercise-world-water-supply", "extension": "Water supply", "actors": ["TA-714 Amber Drift"]}, {"uuid": "73ca00e7-02ce-5b60-8832-dec02c43b624", "name": "Orinthia Water District", "group": "exercise-world-water-supply", "extension": "Water supply", "actors": ["TA-712 Crimson Rook"]}]}</script>
 <script>
 const el = id => document.getElementById(id);
-const rows = JSON.parse(el('data').textContent);
+const {techniques, targets} = JSON.parse(el('data').textContent);
+const rows = [...techniques, ...targets];
+const extensions = new Map(targets.map(r => [r.group, r.extension]));
+for (const [group, name] of extensions) el('extension').add(new Option(name, group));
+let showingTargets = false;
+function switchView(on) {
+  showingTargets = on;
+  el('overview').hidden = el('extension').hidden = !on;
+  el('techniques').setAttribute('aria-pressed', String(!on));
+  el('targets').setAttribute('aria-pressed', String(on));
+  el('kind').textContent = on ? 'Target record' : 'Technique';
+  el('search').value = '';
+  el('search').placeholder = on ? 'Target, extension or UUID' : 'Technique name, ID or UUID';
+  el('search').setAttribute('aria-label', el('search').placeholder);
+  render();
+}
 const actors = [...new Set(rows.flatMap(r => r.actors))].sort();
 const selected = new Set(actors);
 const clues = new Set();
@@ -98,26 +639,32 @@ function checkbox(label, text, checked, onChange) {
   box.checked = checked;
   box.onchange = () => onChange(box.checked);
   label.append(text);
+  return box;
 }
 function showCandidates() {
-  const matches = actors.filter(a => rows.every(r => !clues.has(r.id) || r.actors.includes(a)));
+  const matches = actors.filter(a => rows.every(r => !clues.has(r) || r.actors.includes(a)));
   el('summary').textContent = clues.size ? matches.length + ' of ' + actors.length + ' match all clues' : 'No clues selected';
   el('candidates').textContent = clues.size ? matches.join(' · ') : 'Clues are compared against every profile, even when filters change.';
   el('reset').disabled = !clues.size;
   el('clues').replaceChildren();
-  for (const id of clues) add(el('clues'), 'button', id+' ×').onclick = () => {clues.delete(id); render();};
+  for (const r of clues) {
+    const name = r.id || r.name + ' · ' + r.extension;
+    add(el('clues'), 'button', name+' ×').onclick = () => {clues.delete(r); render();};
+  }
 }
 function render() {
   const mode = el('mode').value;
   const query = el('search').value.toLowerCase().trim();
-  visible = rows.filter(r => {
+  visible = (showingTargets ? targets : techniques).filter(r => {
+    if (showingTargets && el('extension').value && el('extension').value !== r.group) return false;
     const n = r.actors.filter(a => selected.has(a)).length;
     return n && (mode !== 'every' || n === selected.size) &&
       (mode !== 'unique' || r.actors.length === 1) && (mode !== 'shared' || r.actors.length > 1) &&
-      [r.name,r.id,r.uuid].some(v => v.toLowerCase().includes(query));
+      [r.name,r.id || r.extension,r.uuid].some(v => v.toLowerCase().includes(query));
   });
   el('selected').textContent = '('+selected.size+')';
-  el('count').textContent = visible.length + (visible.length === 1 ? ' technique' : ' techniques');
+  const noun = showingTargets ? ' target' : ' technique';
+  el('count').textContent = visible.length + noun + (visible.length === 1 ? '' : 's');
   el('export').disabled = !visible.length;
   const table = document.querySelector('tbody');
   table.replaceChildren();
@@ -126,11 +673,11 @@ function render() {
     const tr = add(table, 'tr');
     const td = add(tr, 'td');
     td.title = r.uuid;
-    checkbox(add(td,'label'), r.id, clues.has(r.id), checked => {
-      if (checked) clues.add(r.id); else clues.delete(r.id);
+    checkbox(add(td,'label'), r.id || r.name, clues.has(r), checked => {
+      if (checked) clues.add(r); else clues.delete(r);
       showCandidates();
     });
-    td.append(r.name);
+    td.append(r.extension || r.name);
     const list = add(tr,'td');
     for (const a of r.actors) {
       const tag = add(list,'span',a.split(' ')[0]);
@@ -144,30 +691,54 @@ function render() {
 for (const a of actors) checkbox(add(el('people'),'label'),a,true,checked => {
   if (checked) selected.add(a); else selected.delete(a);
   render();
-});
+}).value = a;
 function selectAll(on) {
   for (const box of el('people').querySelectorAll('input')) box.checked = on;
   selected.clear();
   if (on) for (const a of actors) selected.add(a);
   render();
 }
-el('all').onclick = () => selectAll(true);
+for (const cell of document.querySelectorAll('#matrix g[data-actor]')) {
+  cell.setAttribute('role','button');
+  cell.setAttribute('tabindex','0');
+  cell.setAttribute('aria-label',cell.querySelector('title').textContent);
+  cell.onclick = () => {
+    const actor = cell.dataset.actor;
+    selected.clear();
+    selected.add(actor);
+    for (const box of el('people').querySelectorAll('input')) box.checked = box.value === actor;
+    el('mode').value = 'any';
+    el('search').value = '';
+    el('extension').value = cell.dataset.group;
+    render();
+    el('extension').focus();
+    el('count').scrollIntoView({block:'start'});
+  };
+  cell.onkeydown = e => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); cell.onclick(); }
+  };
+}
+el('targets').onclick = () => switchView(true);
+el('techniques').onclick = () => switchView(false);
+el('extension').onchange = render;
+el('all').onclick = () => {el('extension').value = ''; selectAll(true);};
 el('clear').onclick = () => selectAll(false);
 el('reset').onclick = () => {clues.clear(); render();};
 el('search').oninput = render;
 el('mode').onchange = render;
 el('export').onclick = () => {
-  const lines = [['actor','technique_id','technique','technique_uuid','actor_count','selected_actor','clue','mapping']];
+  const fields = showingTargets ? ['extension','target','target_uuid'] : ['technique_id','technique','technique_uuid'];
+  const lines = [['actor',...fields,'actor_count','selected_actor','clue','mapping']];
   for (const r of visible) for (const a of r.actors)
-    lines.push([a,r.id,r.name,r.uuid,r.actors.length,selected.has(a),clues.has(r.id),'synthetic']);
+    lines.push([a,r.group || r.id,r.name,r.uuid,r.actors.length,selected.has(a),clues.has(r),'synthetic']);
   const csv = lines.map(row => row.map(v => '"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n');
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
-  a.download = 'nacre-actor-techniques.csv';
+  a.download = showingTargets ? 'nacre-actor-targets.csv' : 'nacre-actor-techniques.csv';
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href),1000);
 };
-render();
+switchView(new URLSearchParams(location.search).get('view') === 'targets');
 </script>
 </body>
 </html>

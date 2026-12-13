@@ -175,6 +175,12 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
         if group == ACTORS:
             check_profiles(values, actors, patterns)
 
+    if ACTORS in groups:
+        targeting = {src for src, role, _ in edges if role == "targets"}
+        for uid, record in records.items():
+            if record["group"] == ACTORS and uid not in targeting:
+                raise ValueError(f"{record['value']}: missing extension targets")
+
     if not any(group["scope"] == "extension" for group in groups.values()):
         raise ValueError("No extension collections found")
 
@@ -185,7 +191,11 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
         if dst not in records:
             errors.append(f"{context}: unresolved {role} → {dst}")
             continue
-        if group != records[dst]["group"]:
+        destination = records[dst]["group"]
+        if group == ACTORS and role == "targets":
+            if destination == ACTORS or groups.get(destination, {}).get("scope") != "extension":
+                errors.append(f"{context}: expected a target in another extension")
+        if group != destination:
             continue
         inverse = INVERSES.get(role)
         if group in {"exercise-world-microelectronics", "exercise-world-chemical-industry"}:
@@ -386,22 +396,83 @@ def focus_chart(data, group, pairs):
     ])
 
 
+def target_matrix(names, targets):
+    """One symbol per target UUID. Sharing is measured across the full roster."""
+    cells = defaultdict(list)
+    totals = Counter()
+    for row in targets:
+        for actor in row["actors"]:
+            cells[row["group"], actor].append(row)
+            totals[row["group"]] += 1
+    width, height = 362 + 41 * len(names), 214 + 37 * len(totals)
+    svg = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" '
+        'font-family="DejaVu Sans, sans-serif" fill="#eef6fa">',
+        '<title>Nacre · Fictional targets by actor and extension</title>',
+        '<desc>Columns show TA numbers. Each U marks a record unique to one actor. '
+        'Each S marks a record shared with at least one other actor.</desc>',
+        '<rect width="100%" height="100%" fill="#101d28"/>',
+        '<text x="26" y="46" font-weight="700" font-size="30">Nacre · Targets by actor and extension</text>',
+        f'<text x="26" y="81" font-size="17">{sum(totals.values())} fictional assignments across '
+        f'{len(targets)} records</text>',
+        '<text x="610" y="81" font-size="17" fill="#8fe6d2">U   Unique record</text>',
+        '<text x="825" y="81" font-size="17" fill="#ffd18c">S   Shared record</text>',
+        '<g font-size="15" font-weight="700" text-anchor="middle">',
+        '<text x="26" y="123" text-anchor="start">EXTENSION</text>',
+        '<text x="293" y="123">LINKS</text>',
+    ]
+    for j, name in enumerate(names):
+        code = name.split()[0].removeprefix("TA-")
+        svg.append(f'<text x="{351+j*41}" y="123"><title>{escape(name)}</title>{escape(code)}</text>')
+    for i, group in enumerate(sorted(totals, key=lambda g: (-totals[g], g))):
+        y = 138 + 37*i
+        svg.append(f'<text x="26" y="{y+22}" text-anchor="start">{escape(label(group))}</text>'
+                   f'<text x="293" y="{y+22}">{totals[group]}</text>')
+        for j, name in enumerate(names):
+            x = 333 + j*41
+            records = cells[group, name]
+            if not records:
+                svg.append(f'<rect x="{x}" y="{y}" width="37" height="33" rx="4" fill="#203444"/>')
+                continue
+            title = name + " · " + ", ".join(r["name"] for r in records)
+            svg.append(f'<g data-actor="{escape(name)}" data-group="{escape(group)}">'
+                       f'<title>{escape(title)}</title>'
+                       f'<rect x="{x}" y="{y}" width="37" height="33" rx="4" fill="#385163"/>')
+            for n, record in enumerate(records):
+                symbol, color = ("U", "#8fe6d2") if len(record["actors"]) == 1 else ("S", "#ffd18c")
+                cx = x + 18 + (2*n - len(records) + 1)*7
+                svg.append(f'<text x="{cx}" y="{y+22}" fill="{color}">{symbol}</text>')
+            svg.append("</g>")
+    svg.append(f'</g><text x="26" y="{height-26}" font-size="16">'
+               'Columns show TA numbers. Each letter represents one record. Blank cells have no assignment.</text>')
+    return "\n".join([*svg, "</svg>", ""])
+
+
 def actor_views(data, techniques):
-    """Build the static pair matrix and the offline comparison from the same uses edges."""
+    """Generate both matrices and the comparison from direct profile relationships."""
     nodes = data["nodes"]
     actors = {src: nodes[dst]["value"] for src, role, dst in data["edges"]
               if nodes[src]["group"] == ACTORS and role == "models-role-of"}
     profiles = defaultdict(set)
+    assignments = defaultdict(list)
     for src, role, dst in data["edges"]:
         if src in actors and role == "uses":
             profiles[actors[src]].add(nodes[dst]["external_id"])
+        if src in actors and role == "targets":
+            assignments[dst].append(actors[src])
     names = sorted(profiles)
     rows = [{"id": t["meta"]["external_id"], "name": t["value"].rsplit(" - ", 1)[0],
              "uuid": t["uuid"], "actors": [a for a in names if t["meta"]["external_id"] in profiles[a]]}
             for t in techniques]
-    payload = json.dumps(rows, ensure_ascii=False).replace("<", r"\u003c")
+    targets = [{"uuid": uid, "name": nodes[uid]["value"], "group": nodes[uid]["group"],
+                "extension": label(nodes[uid]["group"]), "actors": sorted(assigned)}
+               for uid, assigned in assignments.items()]
+    targets.sort(key=lambda t: (t["extension"], t["name"], t["uuid"]))
+    matrix = target_matrix(names, targets)
+    payload = json.dumps({"techniques": rows, "targets": targets}, ensure_ascii=False).replace("<", r"\u003c")
     html = (HERE / "compare-template.html").read_text(encoding="utf-8").replace("<!-- DATA -->", payload)
 
+    html = html.replace("<!-- TARGETS -->", matrix)
     width, height = 346 + 41 * len(names), 210 + 37 * len(names)
     svg = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" '
@@ -426,7 +497,7 @@ def actor_views(data, techniques):
                        f'<rect x="{x}" y="{y}" width="38" height="34" rx="4" fill="{fill}"/>'
                        f'<text x="{x+19}" y="{y+23}" text-anchor="middle" fill="{ink}" font-size="17">{n}</text></g>')
     svg.append(f'<text x="30" y="{height-24}" font-size="16">Diagonal = profile size. Counts reflect fictional assignments only.</text>')
-    return {"compare.html": html, "actor-overlap.svg": "\n".join([*svg, "</svg>", ""])}
+    return {"compare.html": html, "actor-targets.svg": matrix, "actor-overlap.svg": "\n".join([*svg, "</svg>", ""])}
 
 
 def render(data):
