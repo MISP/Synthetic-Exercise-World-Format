@@ -2,11 +2,30 @@
 
 The atlas registers country boundaries, capitals, and extension features to the latitude and longitude grid printed on the clear Nacre map. The [GeoJSON](nacre.geojson) covers 323 features across 20 layers. Open the [standalone atlas](atlas.html) in a browser to filter layers, search for a feature, and inspect its coordinates or endpoints. Browsers that require HTTP can load the atlas through `python3 -m http.server --directory geography` from the repository root.
 
+## Rotating Nacre
+
+[Watch one rotation of Nacre](../images/planet_nacre_rotation.mp4) (MP4, 16 seconds). The renderer treats the [unlabelled painting](../images/planet_nacre.png) as a 2:1 map covering 360° of longitude and 180° of latitude. It projects the full image onto a sphere. Features appear narrower near the edge as they turn away from the viewer.
+
+To regenerate the video, install Python 3.9 or later, NumPy, Pillow and FFmpeg with the libx264 encoder. Run these commands from the repository root.
+
+```sh
+python3 -m pip install numpy Pillow
+python3 scripts/rotate_nacre.py --output images/planet_nacre_rotation.mp4
+```
+
+For a looping GIF, run `python3 scripts/rotate_nacre.py --output nacre.gif --size 320 --seconds 12 --fps 10`. The default video is 768 × 768 pixels at 24 frames per second. Use `--tilt 0` to keep north upright. The default 10° tilt and the rotation speed are presentation choices.
+
 ## Coordinate reference
 
 `nacre-atlas-v1` is a fictional latitude and longitude grid on Nacre. GeoJSON positions use `[longitude, latitude]` in decimal degrees, with east and north positive. Veyra depths are separate properties in kilometres below the local surface. The coordinate convention is familiar to GIS tools. The basemap and positions belong to Nacre.
 
 The clear SVG atlas is the reference artwork. Its zero meridian and equator are at SVG coordinates `x = 455.351786` and `y = 351.565714`. One degree is `3.587142857` SVG units along either axis. The painted planet map and Veyra cutaway are illustrations with their own framing. [Clear atlas](../images/synthetic_exercise_world_clear_map.svg)
+
+## Elevation
+
+Select a capital in the atlas to see its ground elevation. The ten capital points store `elevation_m` in whole metres above Nacre mean sea level. The values are fictional exercise data. For example, Neruva Prime sits 6 m above sea level in the delta, while Caelum Prime sits at 2,180 m on the plateau. Mount Vireth uses the same reference for its existing `summit_elevation_m` of 2,480 m.
+
+These point values do not define a continuous terrain surface. The globe keeps a spherical outline. A missing elevation means unknown, and the GeoJSON coordinate pairs remain two-dimensional. Veyra depths are measured from local ground level and earthquake depth from the seafloor.
 
 ## What the geometries represent
 

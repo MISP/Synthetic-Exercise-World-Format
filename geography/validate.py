@@ -103,6 +103,8 @@ def check_seismic(feature, countries, features, records):
                     assert not any(segments_intersect(a, b, c, d)
                                    for a, b in zip(coordinates, coordinates[1:])
                                    for c, d in zip(ring, ring[1:])), props
+    if props["kind"] == "volcano":
+        assert props["summit_elevation_m"] == int(meta["summit-elevation-m"][0]), record
     if props["kind"] == "exercise-earthquake":
         source_id, = targets(record, "models-source-on")
         source = features[source_id]
@@ -157,6 +159,7 @@ def main():
     reference = data["coordinate_reference"]
     assert data["type"] == "FeatureCollection"
     assert reference["body"] == "Nacre" and reference["axis_order"] == ["longitude", "latitude"]
+    assert reference["elevation_units"] == "metres above Nacre mean sea level"
     features = {}
     countries = {}
     for feature in data["features"]:
@@ -223,6 +226,7 @@ def main():
                 assert contains(countries[country]["geometry"], coordinates), props
         if props["kind"] == "capital":
             assert country not in capitals, props
+            assert type(props.get("elevation_m")) is int, props
             assert props["name"] == countries[country]["properties"]["capital"], props
             assert props["country_id"] == countries[country]["id"], props
             capitals[country] = feature
