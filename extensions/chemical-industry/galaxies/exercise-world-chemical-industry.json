@@ -1,0 +1,9 @@
+{
+  "description": "Fictional chemical plants, products and deliveries connecting Nacre’s oil, transport, utility and manufacturing networks.",
+  "icon": "flask",
+  "name": "Synthetic Exercise World - Chemical Industry",
+  "namespace": "misp",
+  "type": "exercise-world-chemical-industry",
+  "uuid": "f6007628-93e4-5e22-856c-f0e2c4ba7359",
+  "version": 1
+}

@@ -14,7 +14,7 @@ DATA_START = '<script id="atlas-data" type="application/json">\n'
 DATA_END = "\n</script>"
 NON_GEOGRAPHIC = {
     "almanac-edition", "aircraft-type", "facility-company", "fictional-ethnicity", "fictional-religion",
-    "drug-product", "illicit-drug-producer",
+    "chemical-product", "chemical-tanker", "drug-product", "illicit-drug-producer",
     "microelectronics-product", "military-aircraft-type", "navigation-coverage-snapshot", "navigation-interference-exercise",
     "satellite-link", "satellite-navigation-service", "satellite-service",
 }
@@ -105,6 +105,73 @@ def check_agriculture(feature, countries, features, records):
         transport = features[route]["properties"]
         assert "freight" in transport["services"], props
         assert {origin, terminal} == set(transport["endpoint_ids"]), props
+
+
+def check_chemical_industry(feature, countries, features, records):
+    ident = feature["id"]
+    props = feature["properties"]
+    record = records[ident]
+    meta = record["meta"]
+    assert props["name"] == record["value"], props
+    if props["kind"] == "chemical-facility":
+        country = props["country"]
+        assert country == meta["country"] and targets(record, "located-in") == [countries[country]["id"]], props
+        assert meta["facility-id"] == [props["map_id"]] and meta["facility-type"] == [props["facility_type"]], props
+        for role, field in (("supplies", "recipient_ids"), ("supplied-by", "supplier_ids"),
+                            ("sends-via", "outbound_ids"), ("receives-via", "inbound_ids")):
+            assert targets(record, role) == props[field], props
+        products = [records[key] for key in targets(record, "manufactures")]
+        assert [p["value"] for p in products] == meta["product"] == props["products"], props
+        assert all(targets(p, "manufactured-by") == [ident] for p in products), props
+        for role in ("draws-power-from", "receives-water-from"):
+            for utility in targets(record, role):
+                assert features[utility]["properties"]["country"] == country, props
+        return
+
+    start, end = props["endpoint_ids"]
+    assert props["direction"] == "one-way", props
+    assert targets(record, "originates-at") == [start] and targets(record, "delivers-to") == [end], props
+    assert ident in targets(records[start], "sends-via") and ident in targets(records[end], "receives-via"), props
+    assert start in targets(records[end], "supplied-by"), props
+    for field in ("route_id", "commodity", "transport_mode"):
+        assert meta[field.replace("_", "-")] == [props[field]], props
+    if features[start]["properties"]["layer"] == "oil-refining":
+        assert props["commodity"] in records[start]["meta"]["produces"], props
+    else:
+        assert end in targets(records[start], "supplies"), props
+        product, = targets(records[end], "uses")
+        assert product in targets(records[start], "manufactures"), props
+        assert records[product]["value"] == props["commodity"] and end in targets(records[product], "used-by"), props
+
+    # A delivery follows a freight corridor in dispatch order, even when the
+    # underlying bidirectional route is stored in the opposite direction.
+    mode = props["transport_mode"]
+    terminals = props.get("terminal_ids", [])
+    assert targets(record, "uses-site") == terminals, props
+    assert len(terminals) == (0 if mode == "pipeline" else 2), props
+    for terminal, site in zip(terminals, (start, end)):
+        assert mode in records[terminal]["meta"]["freight-modes"], props
+        assert features[terminal]["properties"]["country"] == features[site]["properties"]["country"], props
+    coords = feature["geometry"]["coordinates"]
+    if terminals:
+        assert [coords[1], coords[-2]] == [features[k]["geometry"]["coordinates"] for k in terminals], props
+        assert meta["vehicle"] == [props["vehicle"]], props
+    corridors = targets(record, "uses-transport-route")
+    assert corridors == ([props["corridor_id"]] if "corridor_id" in props else []), props
+    if corridors:
+        assert mode != "pipeline", props
+        route = features[corridors[0]]
+        service = route["properties"]
+        assert mode == service["transport_mode"] and "freight" in service["services"], props
+        path = route["geometry"]["coordinates"]
+        if terminals != service["endpoint_ids"]:
+            assert service["direction"] == "bidirectional" and terminals == service["endpoint_ids"][::-1], props
+            path = path[::-1]
+        assert coords[1:-1] == path, props
+    elif mode != "pipeline":
+        tanker, = targets(record, "uses")
+        assert mode == "sea" and records[tanker]["value"] == props["vessel"], props
+        assert targets(records[tanker], "used-by") == [ident], props
 
 
 def check_drug_register(feature, countries, features, records):
@@ -394,6 +461,8 @@ def main():
             assert coordinates == features[props["host_id"]]["geometry"]["coordinates"], props
         if props["layer"] in {"licit-drugs", "illicit-drugs"}:
             check_drug_register(feature, countries, features, records)
+        if props["layer"] == "chemical-industry":
+            check_chemical_industry(feature, countries, features, records)
         if props["layer"] == "agriculture":
             check_agriculture(feature, countries, features, records)
         if props["layer"] == "arms-manufacturers":

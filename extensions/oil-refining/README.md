@@ -27,7 +27,7 @@ The editable SVG separates country capabilities, sites, routes, and electrical d
 | Corridor Refinery | Ilyndor | Refines crude and supplies diesel |
 | Delta Shoal Platform | Neruva Federation | Offshore crude and associated natural gas production |
 | Tidebank Platform | Brinax Collective | Offshore crude production |
-| Delta Refinery | Neruva Federation | Refines crude and supplies diesel |
+| Delta Refinery | Neruva Federation | Supplies diesel, polymer feedstock and base oil |
 | Plateau Fuel Depot | Caelum Protectorate | Receives refined diesel |
 | Sound Fuel Depot | Orinthia | Receives refined diesel |
 | Orchard Fuel Depot | Quenari League | Receives refined diesel |
@@ -51,6 +51,8 @@ Crude reaches the refineries by pipeline. The refined diesel routes include pipe
 | M02 · Polar Product Tanker Route | Northhaven Refinery → Polar Stores Depot | Diesel | Tanker service |
 | G01 · Delta Associated Gas Feed | Delta Shoal Platform → Delta Gas Station | Conditioned natural gas | Gas feed |
 
+Delta Refinery also dispatches polymer feedstock through CX01 to Delta Polymer Works and base oil on the coastal tanker CX02 to Sound Lubricants. These two delivery records belong to the [chemical industry](../chemical-industry/README.md#deliveries-and-handoffs). The M01 diesel service remains separate.
+
 ## Links to the electricity grid
 
 G01 represents delivery of conditioned associated natural gas from Delta Shoal Platform to the existing **Delta Gas Station**. The gas feed includes the conditioning handoff. The generator's electricity record identifies natural gas as its fuel.
@@ -69,7 +71,7 @@ Delta Refinery has 18 units of finished diesel cleared for dispatch in the exerc
 
 ## MISP Galaxy
 
-Load the base world and the [electricity Galaxy files](../electricity/README.md#misp-galaxy). Then import the [Galaxy definition](galaxies/exercise-world-oil-refining.json) and [cluster collection](clusters/exercise-world-oil-refining.json). Use galaxy type `exercise-world-oil-refining`.
+Load the base world and the [electricity Galaxy files](../electricity/README.md#misp-galaxy). Then import the [Galaxy definition](galaxies/exercise-world-oil-refining.json) and [cluster collection](clusters/exercise-world-oil-refining.json). Use galaxy type `exercise-world-oil-refining`. Load [chemical industry](../chemical-industry/README.md#misp-galaxy) alongside this collection to resolve Delta Refinery’s two additional `sends-via` references.
 
 | `meta.entity-type` | Relationships and fields |
 |---|---|
