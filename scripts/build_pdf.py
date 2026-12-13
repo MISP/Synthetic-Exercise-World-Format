@@ -18,6 +18,7 @@ REPOSITORY = "https://github.com/MISP/Synthetic-Exercise-World-Format"
 RAW_IMAGES = "https://raw.githubusercontent.com/MISP/Synthetic-Exercise-World-Format/refs/heads/main/"
 MISP_BOOK_REVISION = "b675fdc9e3926490bd104a3280e2344c10269b8f"
 MISP_BOOK_SOURCE = f"https://raw.githubusercontent.com/MISP/misp-book/{MISP_BOOK_REVISION}"
+MISP_LOGO = "assets/misp-2-verti.png"
 PAGES = "https://misp.github.io/Synthetic-Exercise-World-Format/"
 PDF_NAME = "synthetic-exercise-world.pdf"
 PANDOC_READER = "markdown+gfm_auto_identifiers+autolink_bare_uris-blank_before_header"
@@ -171,6 +172,15 @@ def prepare_chapters(work, readme, revision, *, resources=None):
     ]
 
 
+def stage_assets(work, assets):
+    print(f"Loading the MISP Book template at {MISP_BOOK_REVISION[:7]}", flush=True)
+    for asset in assets:
+        destination = work / asset
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        with urlopen(f"{MISP_BOOK_SOURCE}/{asset}", timeout=30) as response:
+            destination.write_bytes(response.read())
+
+
 def stage_template(work):
     fonts = [
         "SourceSans3-Regular.otf", "SourceSans3-Semibold.otf", "SourceSans3-Bold.otf",
@@ -178,16 +188,11 @@ def stage_template(work):
         "source-sans-LICENSE.md", "source-code-pro-LICENSE.md",
     ]
     assets = [
-        "assets/misp-2-verti.png", "assets/pdf/misp-book.typ",
+        MISP_LOGO, "assets/pdf/misp-book.typ",
         "assets/pdf/typst-show.typ", "assets/pdf/pdf-layout.lua",
         *(f"assets/pdf/fonts/{font}" for font in fonts),
     ]
-    print(f"Loading the MISP Book template at {MISP_BOOK_REVISION[:7]}", flush=True)
-    for asset in assets:
-        destination = work / asset
-        destination.parent.mkdir(parents=True, exist_ok=True)
-        with urlopen(f"{MISP_BOOK_SOURCE}/{asset}", timeout=30) as response:
-            destination.write_bytes(response.read())
+    stage_assets(work, assets)
 
     # Reuse the layout, palette, logo and fonts. Give the running text and cover
     # link this book's identity.
@@ -219,21 +224,40 @@ def build_site(work, readme, revision, title, subtitle, pdf):
     for path in resources:
         (work / path).parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(ROOT / path, work / path)
-    chapters = prepare_chapters(work, readme, revision, resources=resources)
+    # Replace the GitHub navigation paragraph with MISP Book's home layout.
+    heading, navigation, body = readme.split("\n\n", 2)
+    if f"]({PAGES})" not in navigation:
+        raise ValueError("Expected the README navigation paragraph after the title")
+    intro = (ROOT / "scripts/book-intro.qmd").read_text(encoding="utf-8")
+    chapters = prepare_chapters(work, f"{heading}\n\n{intro}\n{body}", revision, resources=resources)
     shutil.copyfile(ROOT / "scripts/book.css", work / "book.css")
     shutil.copyfile(pdf, work / PDF_NAME)
     config = {
         "project": {"type": "book", "output-dir": "_site", "resources": [*resources, PDF_NAME]},
         "book": {
             "title": title, "subtitle": subtitle, "chapters": chapters,
-            "sidebar": {"tools": [
-                {"icon": "file-pdf", "text": "Download PDF", "href": PDF_NAME},
-                {"icon": "github", "text": "GitHub", "href": REPOSITORY},
-            ]},
+            "author": "The MISP Project & Contributors", "date": "today",
+            "site-url": PAGES, "favicon": MISP_LOGO, "search": True,
+            "repo-url": REPOSITORY, "repo-branch": "main", "repo-actions": ["issue"],
+            "sidebar": {
+                "logo": MISP_LOGO, "style": "docked", "collapse-level": 1,
+                "tools": [{"icon": "file-pdf", "text": "Download PDF", "href": PDF_NAME}],
+            },
+            "page-footer": {
+                "left": f"{title} — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)",
+                "right": "Built with [Quarto](https://quarto.org)",
+            },
         },
         "execute": {"enabled": False},
         "format": {"html": {
-            "number-sections": False, "toc": True, "css": "book.css",
+            "grid": {"sidebar-width": "260px", "body-width": "850px", "margin-width": "220px"},
+            "theme": {
+                "light": ["cosmo", "assets/misp.scss"],
+                "dark": ["darkly", "assets/misp.scss"],
+            },
+            "toc": True, "toc-depth": 3, "number-sections": False,
+            "code-copy": True, "code-overflow": "wrap", "code-block-bg": True,
+            "link-external-newwindow": True, "css": "book.css",
         }},
     }
     (work / "_quarto.yml").write_text(json.dumps(config, indent=2), encoding="utf-8")
@@ -285,10 +309,13 @@ def main():
         generated = work / "_book" / PDF_NAME
         args.output.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(generated, args.output)
-    print(f"PDF written to {args.output.resolve()}")
-    if args.site:
-        with tempfile.TemporaryDirectory(prefix="sewf-html-") as temp:
-            build_site(Path(temp), readme, args.revision, title, subtitle, args.output)
+        print(f"PDF written to {args.output.resolve()}")
+        if args.site:
+            with tempfile.TemporaryDirectory(prefix="sewf-html-") as site_temp:
+                site = Path(site_temp)
+                stage_assets(site, ["assets/misp.scss"])
+                shutil.copyfile(work / MISP_LOGO, site / MISP_LOGO)
+                build_site(site, readme, args.revision, title, subtitle, args.output)
 
 
 if __name__ == "__main__":

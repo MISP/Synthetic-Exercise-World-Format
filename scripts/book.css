@@ -10,6 +10,7 @@ main :not(pre) > code {
   overflow-wrap: anywhere;
 }
 
+main h1 .chapter-title,
 main a,
 .pagination-link {
   overflow-wrap: anywhere;

@@ -1,0 +1,15 @@
+::: {.misp-home}
+::: {.guide-lead}
+Explore Nacre, a fictional world where exercise teams can share threat intelligence and practice responding to incidents without naming real countries or organizations.
+:::
+
+::: {.guide-links}
+[**Explore the atlas** Find countries, infrastructure and routes on the interactive map.](geography/atlas.html){.guide-link}
+
+[**Browse the extensions** See the maps and guides for each sector.](#world-extensions){.guide-link}
+
+[**Run a MISP exercise** Set up a training environment and practice sharing events.](misp-exercise/README.md){.guide-link}
+:::
+
+[Extension relationships](relationships/README.md) · [Download the documentation PDF](https://misp.github.io/Synthetic-Exercise-World-Format/synthetic-exercise-world.pdf) · [Acknowledgements](acknowledgements/README.md)
+:::
