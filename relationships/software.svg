@@ -1,0 +1,621 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1270 1210" font-family="DejaVu Sans, sans-serif" fill="#eef6fa">
+<title>Nacre · Malware families and tools by actor</title>
+<desc>Columns identify actor profiles. Numbers in each cell identify the campaigns reporting that software. ATT&amp;CK IDs cover the whole row.</desc>
+<rect width="100%" height="100%" fill="#102334"/>
+<text x="24" y="46" font-size="31" font-weight="700">Nacre · Malware families and tools</text>
+<text x="24" y="80" font-size="17">Read down an actor column for campaign numbers (NC). Read across to compare profiles. ATT&amp;CK IDs cover the whole row.</text>
+<text x="24" y="120" font-size="15" font-weight="700">SOFTWARE  /  ACTOR (TA)</text>
+<text x="990" y="120" font-size="15" font-weight="700">MITRE ATT&amp;CK</text>
+<text x="268" y="120" font-size="14" text-anchor="middle"><title>TA-700 Obsidian Jackal</title>700</text>
+<text x="304" y="120" font-size="14" text-anchor="middle"><title>TA-701 Silver Mantis</title>701</text>
+<text x="340" y="120" font-size="14" text-anchor="middle"><title>TA-702 Crimson Rook</title>702</text>
+<text x="376" y="120" font-size="14" text-anchor="middle"><title>TA-703 Violet Hydra</title>703</text>
+<text x="412" y="120" font-size="14" text-anchor="middle"><title>TA-704 Amber Drift</title>704</text>
+<text x="448" y="120" font-size="14" text-anchor="middle"><title>TA-705 Cobalt Jackal</title>705</text>
+<text x="484" y="120" font-size="14" text-anchor="middle"><title>TA-706 Onyx Mantis</title>706</text>
+<text x="520" y="120" font-size="14" text-anchor="middle"><title>TA-707 Ivory Rook</title>707</text>
+<text x="556" y="120" font-size="14" text-anchor="middle"><title>TA-708 Sable Hydra</title>708</text>
+<text x="592" y="120" font-size="14" text-anchor="middle"><title>TA-709 Copper Drift</title>709</text>
+<text x="628" y="120" font-size="14" text-anchor="middle"><title>TA-710 Obsidian Jackal</title>710</text>
+<text x="664" y="120" font-size="14" text-anchor="middle"><title>TA-711 Silver Mantis</title>711</text>
+<text x="700" y="120" font-size="14" text-anchor="middle"><title>TA-712 Crimson Rook</title>712</text>
+<text x="736" y="120" font-size="14" text-anchor="middle"><title>TA-713 Violet Hydra</title>713</text>
+<text x="772" y="120" font-size="14" text-anchor="middle"><title>TA-714 Amber Drift</title>714</text>
+<text x="808" y="120" font-size="14" text-anchor="middle"><title>TA-715 Cobalt Jackal</title>715</text>
+<text x="844" y="120" font-size="14" text-anchor="middle"><title>TA-716 Onyx Mantis</title>716</text>
+<text x="880" y="120" font-size="14" text-anchor="middle"><title>TA-717 Ivory Rook</title>717</text>
+<text x="916" y="120" font-size="14" text-anchor="middle"><title>TA-718 Sable Hydra</title>718</text>
+<text x="952" y="120" font-size="14" text-anchor="middle"><title>TA-719 Copper Drift</title>719</text>
+<text x="24" y="152" fill="#89e3cc" font-weight="700" font-size="16">State-sponsored · malware families</text>
+<g data-software="b17984c3-2290-5ac8-aa59-dd64dece14c2"><rect x="14" y="162" width="1242" height="36" fill="#1d3547"/><text x="24" y="185" font-size="16">MF01 · Vellum Tide</text><text x="990" y="185" font-size="15">T1039 · T1560.001</text>
+<rect x="251" y="163" width="34" height="34" rx="4" fill="#89e3cc"/>
+<text x="268" y="185" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-700 Obsidian Jackal · NC-01</title>01</text>
+<rect x="287" y="163" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="323" y="163" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="359" y="163" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="395" y="163" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="431" y="163" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="467" y="163" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="503" y="163" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="539" y="163" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="575" y="163" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="611" y="163" width="34" height="34" rx="4" fill="#89e3cc"/>
+<text x="628" y="185" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-710 Obsidian Jackal · NC-11</title>11</text>
+<rect x="647" y="163" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="683" y="163" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="719" y="163" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="755" y="163" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="791" y="163" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="827" y="163" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="863" y="163" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="899" y="163" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="935" y="163" width="34" height="34" rx="4" fill="#142b3c"/>
+</g>
+<g data-software="4b5e2647-efc7-5d42-92d4-889d67fef590"><rect x="14" y="200" width="1242" height="36" fill="#1d3547"/><text x="24" y="223" font-size="16">MF02 · Mica Crest</text><text x="990" y="223" font-size="15">T1491.001 · T1491.002</text>
+<rect x="251" y="201" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="287" y="201" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="323" y="201" width="34" height="34" rx="4" fill="#89e3cc"/>
+<text x="340" y="215" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-702 Crimson Rook · NC-03</title>03</text>
+<text x="340" y="230" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-702 Crimson Rook · NC-23</title>23</text>
+<rect x="359" y="201" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="395" y="201" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="431" y="201" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="467" y="201" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="503" y="201" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="539" y="201" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="575" y="201" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="611" y="201" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="647" y="201" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="683" y="201" width="34" height="34" rx="4" fill="#89e3cc"/>
+<text x="700" y="215" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-712 Crimson Rook · NC-13</title>13</text>
+<text x="700" y="230" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-712 Crimson Rook · NC-33</title>33</text>
+<rect x="719" y="201" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="755" y="201" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="791" y="201" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="827" y="201" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="863" y="201" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="899" y="201" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="935" y="201" width="34" height="34" rx="4" fill="#142b3c"/>
+</g>
+<g data-software="38d5f08a-5cd6-550f-94b2-42d34e7b9fa1"><rect x="14" y="238" width="1242" height="36" fill="#1d3547"/><text x="24" y="261" font-size="16">MF03 · Lilac Folio</text><text x="990" y="261" font-size="15">T1119 · T1530</text>
+<rect x="251" y="239" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="287" y="239" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="323" y="239" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="359" y="239" width="34" height="34" rx="4" fill="#89e3cc"/>
+<text x="376" y="253" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-703 Violet Hydra · NC-04</title>04</text>
+<text x="376" y="268" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-703 Violet Hydra · NC-24</title>24</text>
+<rect x="395" y="239" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="431" y="239" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="467" y="239" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="503" y="239" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="539" y="239" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="575" y="239" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="611" y="239" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="647" y="239" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="683" y="239" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="719" y="239" width="34" height="34" rx="4" fill="#89e3cc"/>
+<text x="736" y="253" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-713 Violet Hydra · NC-14</title>14</text>
+<text x="736" y="268" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-713 Violet Hydra · NC-34</title>34</text>
+<rect x="755" y="239" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="791" y="239" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="827" y="239" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="863" y="239" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="899" y="239" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="935" y="239" width="34" height="34" rx="4" fill="#142b3c"/>
+</g>
+<g data-software="1f520945-e182-5c45-9303-d03844a7759b"><rect x="14" y="276" width="1242" height="36" fill="#1d3547"/><text x="24" y="299" font-size="16">MF04 · Ochre Bell</text><text x="990" y="299" font-size="15">T1566.003 · T1656</text>
+<rect x="251" y="277" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="287" y="277" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="323" y="277" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="359" y="277" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="395" y="277" width="34" height="34" rx="4" fill="#89e3cc"/>
+<text x="412" y="291" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-704 Amber Drift · NC-05</title>05</text>
+<text x="412" y="306" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-704 Amber Drift · NC-25</title>25</text>
+<rect x="431" y="277" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="467" y="277" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="503" y="277" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="539" y="277" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="575" y="277" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="611" y="277" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="647" y="277" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="683" y="277" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="719" y="277" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="755" y="277" width="34" height="34" rx="4" fill="#89e3cc"/>
+<text x="772" y="291" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-714 Amber Drift · NC-15</title>15</text>
+<text x="772" y="306" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-714 Amber Drift · NC-35</title>35</text>
+<rect x="791" y="277" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="827" y="277" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="863" y="277" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="899" y="277" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="935" y="277" width="34" height="34" rx="4" fill="#142b3c"/>
+</g>
+<g data-software="11eb6379-efcb-55ee-8fb8-6d28b87adb1c"><rect x="14" y="314" width="1242" height="36" fill="#1d3547"/><text x="24" y="337" font-size="16">MF05 · Kite Ember</text><text x="990" y="337" font-size="15">T1489 · T1491.002</text>
+<rect x="251" y="315" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="287" y="315" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="323" y="315" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="359" y="315" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="395" y="315" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="431" y="315" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="467" y="315" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="503" y="315" width="34" height="34" rx="4" fill="#89e3cc"/>
+<text x="520" y="329" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-707 Ivory Rook · NC-08</title>08</text>
+<text x="520" y="344" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-707 Ivory Rook · NC-28</title>28</text>
+<rect x="539" y="315" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="575" y="315" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="611" y="315" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="647" y="315" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="683" y="315" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="719" y="315" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="755" y="315" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="791" y="315" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="827" y="315" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="863" y="315" width="34" height="34" rx="4" fill="#89e3cc"/>
+<text x="880" y="329" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-717 Ivory Rook · NC-18</title>18</text>
+<text x="880" y="344" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-717 Ivory Rook · NC-38</title>38</text>
+<rect x="899" y="315" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="935" y="315" width="34" height="34" rx="4" fill="#142b3c"/>
+</g>
+<g data-software="76dc4c25-191f-5754-97a5-d4127cf61eca"><rect x="14" y="352" width="1242" height="36" fill="#1d3547"/><text x="24" y="375" font-size="16">MF06 · Morrow Ink</text><text x="990" y="375" font-size="15">T1113 · T1114.001</text>
+<rect x="251" y="353" width="34" height="34" rx="4" fill="#89e3cc"/>
+<text x="268" y="375" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-700 Obsidian Jackal · NC-21</title>21</text>
+<rect x="287" y="353" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="323" y="353" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="359" y="353" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="395" y="353" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="431" y="353" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="467" y="353" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="503" y="353" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="539" y="353" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="575" y="353" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="611" y="353" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="647" y="353" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="683" y="353" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="719" y="353" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="755" y="353" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="791" y="353" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="827" y="353" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="863" y="353" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="899" y="353" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="935" y="353" width="34" height="34" rx="4" fill="#142b3c"/>
+</g>
+<g data-software="d085a5da-cacf-5015-876e-312f5c2a7381"><rect x="14" y="390" width="1242" height="36" fill="#1d3547"/><text x="24" y="413" font-size="16">MF07 · Evening Silt</text><text x="990" y="413" font-size="15">T1039 · T1114.002</text>
+<rect x="251" y="391" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="287" y="391" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="323" y="391" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="359" y="391" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="395" y="391" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="431" y="391" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="467" y="391" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="503" y="391" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="539" y="391" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="575" y="391" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="611" y="391" width="34" height="34" rx="4" fill="#89e3cc"/>
+<text x="628" y="413" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-710 Obsidian Jackal · NC-31</title>31</text>
+<rect x="647" y="391" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="683" y="391" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="719" y="391" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="755" y="391" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="791" y="391" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="827" y="391" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="863" y="391" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="899" y="391" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="935" y="391" width="34" height="34" rx="4" fill="#142b3c"/>
+</g>
+<text x="24" y="450" fill="#89e3cc" font-weight="700" font-size="16">Surveillance vendor · SV01 · Selvic Instruments</text>
+<g data-software="e4781fb3-1ea6-5e42-9a87-4e51cff0191e"><rect x="14" y="460" width="1242" height="36" fill="#1d3547"/><text x="24" y="483" font-size="16">MF08 · Cirrus Reed</text><text x="990" y="483" font-size="15">T1005 · T1113</text>
+<rect x="251" y="461" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="287" y="461" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="323" y="461" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="359" y="461" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="395" y="461" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="431" y="461" width="34" height="34" rx="4" fill="#89e3cc"/>
+<text x="448" y="483" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-705 Cobalt Jackal · NC-06</title>06</text>
+<rect x="467" y="461" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="503" y="461" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="539" y="461" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="575" y="461" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="611" y="461" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="647" y="461" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="683" y="461" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="719" y="461" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="755" y="461" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="791" y="461" width="34" height="34" rx="4" fill="#89e3cc"/>
+<text x="808" y="483" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-715 Cobalt Jackal · NC-16</title>16</text>
+<rect x="827" y="461" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="863" y="461" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="899" y="461" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="935" y="461" width="34" height="34" rx="4" fill="#142b3c"/>
+</g>
+<g data-software="ea923cce-a873-542b-8625-c89a88af34a7"><rect x="14" y="498" width="1242" height="36" fill="#1d3547"/><text x="24" y="521" font-size="16">MF09 · Cobalt Iris</text><text x="990" y="521" font-size="15">T1119 · T1123 · T1125</text>
+<rect x="251" y="499" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="287" y="499" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="323" y="499" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="359" y="499" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="395" y="499" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="431" y="499" width="34" height="34" rx="4" fill="#89e3cc"/>
+<text x="448" y="521" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-705 Cobalt Jackal · NC-26</title>26</text>
+<rect x="467" y="499" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="503" y="499" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="539" y="499" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="575" y="499" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="611" y="499" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="647" y="499" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="683" y="499" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="719" y="499" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="755" y="499" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="791" y="499" width="34" height="34" rx="4" fill="#89e3cc"/>
+<text x="808" y="521" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-715 Cobalt Jackal · NC-36</title>36</text>
+<rect x="827" y="499" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="863" y="499" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="899" y="499" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="935" y="499" width="34" height="34" rx="4" fill="#142b3c"/>
+</g>
+<text x="24" y="558" fill="#89e3cc" font-weight="700" font-size="16">Surveillance vendor · SV02 · Oris Vale Analytics</text>
+<g data-software="4cbb4836-7997-5081-8eef-76b5229335d2"><rect x="14" y="568" width="1242" height="36" fill="#1d3547"/><text x="24" y="591" font-size="16">MF10 · Plume Dial</text><text x="990" y="591" font-size="15">T1005 · T1119</text>
+<rect x="251" y="569" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="287" y="569" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="323" y="569" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="359" y="569" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="395" y="569" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="431" y="569" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="467" y="569" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="503" y="569" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="539" y="569" width="34" height="34" rx="4" fill="#89e3cc"/>
+<text x="556" y="591" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-708 Sable Hydra · NC-09</title>09</text>
+<rect x="575" y="569" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="611" y="569" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="647" y="569" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="683" y="569" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="719" y="569" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="755" y="569" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="791" y="569" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="827" y="569" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="863" y="569" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="899" y="569" width="34" height="34" rx="4" fill="#89e3cc"/>
+<text x="916" y="591" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-718 Sable Hydra · NC-19</title>19</text>
+<rect x="935" y="569" width="34" height="34" rx="4" fill="#142b3c"/>
+</g>
+<g data-software="66363f67-8979-51a2-9c2a-6f56be92fc95"><rect x="14" y="606" width="1242" height="36" fill="#1d3547"/><text x="24" y="629" font-size="16">MF11 · Chalk Swell</text><text x="990" y="629" font-size="15">T1039 · T1560.001</text>
+<rect x="251" y="607" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="287" y="607" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="323" y="607" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="359" y="607" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="395" y="607" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="431" y="607" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="467" y="607" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="503" y="607" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="539" y="607" width="34" height="34" rx="4" fill="#89e3cc"/>
+<text x="556" y="629" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-708 Sable Hydra · NC-29</title>29</text>
+<rect x="575" y="607" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="611" y="607" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="647" y="607" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="683" y="607" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="719" y="607" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="755" y="607" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="791" y="607" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="827" y="607" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="863" y="607" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="899" y="607" width="34" height="34" rx="4" fill="#89e3cc"/>
+<text x="916" y="629" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-718 Sable Hydra · NC-39</title>39</text>
+<rect x="935" y="607" width="34" height="34" rx="4" fill="#142b3c"/>
+</g>
+<text x="24" y="666" fill="#89e3cc" font-weight="700" font-size="16">Cybercriminal · malware families</text>
+<g data-software="dcdc2af5-e810-515b-bccb-f489bf57cd32"><rect x="14" y="676" width="1242" height="36" fill="#1d3547"/><text x="24" y="699" font-size="16">MF12 · Mint Quarry</text><text x="990" y="699" font-size="15">T1531 · T1657</text>
+<rect x="251" y="677" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="287" y="677" width="34" height="34" rx="4" fill="#89e3cc"/>
+<text x="304" y="691" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-701 Silver Mantis · NC-02</title>02</text>
+<text x="304" y="706" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-701 Silver Mantis · NC-22</title>22</text>
+<rect x="323" y="677" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="359" y="677" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="395" y="677" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="431" y="677" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="467" y="677" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="503" y="677" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="539" y="677" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="575" y="677" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="611" y="677" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="647" y="677" width="34" height="34" rx="4" fill="#89e3cc"/>
+<text x="664" y="691" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-711 Silver Mantis · NC-12</title>12</text>
+<text x="664" y="706" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-711 Silver Mantis · NC-32</title>32</text>
+<rect x="683" y="677" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="719" y="677" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="755" y="677" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="791" y="677" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="827" y="677" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="863" y="677" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="899" y="677" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="935" y="677" width="34" height="34" rx="4" fill="#142b3c"/>
+</g>
+<g data-software="4c5b87d7-ccce-52ad-88ba-bcb7a7c85c4e"><rect x="14" y="714" width="1242" height="36" fill="#1d3547"/><text x="24" y="737" font-size="16">MF13 · Garnet Due</text><text x="990" y="737" font-size="15">T1489 · T1565.001</text>
+<rect x="251" y="715" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="287" y="715" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="323" y="715" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="359" y="715" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="395" y="715" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="431" y="715" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="467" y="715" width="34" height="34" rx="4" fill="#89e3cc"/>
+<text x="484" y="729" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-706 Onyx Mantis · NC-07</title>07</text>
+<text x="484" y="744" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-706 Onyx Mantis · NC-27</title>27</text>
+<rect x="503" y="715" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="539" y="715" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="575" y="715" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="611" y="715" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="647" y="715" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="683" y="715" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="719" y="715" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="755" y="715" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="791" y="715" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="827" y="715" width="34" height="34" rx="4" fill="#89e3cc"/>
+<text x="844" y="729" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-716 Onyx Mantis · NC-17</title>17</text>
+<text x="844" y="744" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-716 Onyx Mantis · NC-37</title>37</text>
+<rect x="863" y="715" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="899" y="715" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="935" y="715" width="34" height="34" rx="4" fill="#142b3c"/>
+</g>
+<g data-software="48dba443-1816-5785-8d68-f9f8de235ede"><rect x="14" y="752" width="1242" height="36" fill="#1d3547"/><text x="24" y="775" font-size="16">MF14 · Paper Rook</text><text x="990" y="775" font-size="15">T1565.001 · T1656</text>
+<rect x="251" y="753" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="287" y="753" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="323" y="753" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="359" y="753" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="395" y="753" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="431" y="753" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="467" y="753" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="503" y="753" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="539" y="753" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="575" y="753" width="34" height="34" rx="4" fill="#89e3cc"/>
+<text x="592" y="767" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-709 Copper Drift · NC-10</title>10</text>
+<text x="592" y="782" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-709 Copper Drift · NC-30</title>30</text>
+<rect x="611" y="753" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="647" y="753" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="683" y="753" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="719" y="753" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="755" y="753" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="791" y="753" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="827" y="753" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="863" y="753" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="899" y="753" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="935" y="753" width="34" height="34" rx="4" fill="#89e3cc"/>
+<text x="952" y="767" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-719 Copper Drift · NC-20</title>20</text>
+<text x="952" y="782" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-719 Copper Drift · NC-40</title>40</text>
+</g>
+<text x="24" y="812" fill="#ffcb81" font-weight="700" font-size="16">Dual-use tools</text>
+<g data-software="cd6d0859-6b54-5981-873a-6ca9afbedf33"><rect x="14" y="822" width="1242" height="36" fill="#1d3547"/><text x="24" y="845" font-size="16">TL01 · Larch Index</text><text x="990" y="845" font-size="15">T1005</text>
+<rect x="251" y="823" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="268" y="845" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-700 Obsidian Jackal · NC-01</title>01</text>
+<rect x="287" y="823" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="323" y="823" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="359" y="823" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="376" y="845" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-703 Violet Hydra · NC-04</title>04</text>
+<rect x="395" y="823" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="431" y="823" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="448" y="845" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-705 Cobalt Jackal · NC-06</title>06</text>
+<rect x="467" y="823" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="503" y="823" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="539" y="823" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="556" y="845" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-708 Sable Hydra · NC-09</title>09</text>
+<rect x="575" y="823" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="611" y="823" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="647" y="823" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="683" y="823" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="719" y="823" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="755" y="823" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="791" y="823" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="808" y="845" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-715 Cobalt Jackal · NC-16</title>16</text>
+<rect x="827" y="823" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="863" y="823" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="899" y="823" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="916" y="845" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-718 Sable Hydra · NC-19</title>19</text>
+<rect x="935" y="823" width="34" height="34" rx="4" fill="#142b3c"/>
+</g>
+<g data-software="9dcb62d9-f303-5807-841f-fc75154dfe92"><rect x="14" y="860" width="1242" height="36" fill="#1d3547"/><text x="24" y="883" font-size="16">TL02 · Quay Bundle</text><text x="990" y="883" font-size="15">T1560.001</text>
+<rect x="251" y="861" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="287" y="861" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="323" y="861" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="359" y="861" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="376" y="883" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-703 Violet Hydra · NC-24</title>24</text>
+<rect x="395" y="861" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="431" y="861" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="448" y="883" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-705 Cobalt Jackal · NC-26</title>26</text>
+<rect x="467" y="861" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="503" y="861" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="539" y="861" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="556" y="883" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-708 Sable Hydra · NC-29</title>29</text>
+<rect x="575" y="861" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="611" y="861" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="628" y="883" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-710 Obsidian Jackal · NC-11</title>11</text>
+<rect x="647" y="861" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="683" y="861" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="719" y="861" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="736" y="883" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-713 Violet Hydra · NC-34</title>34</text>
+<rect x="755" y="861" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="791" y="861" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="827" y="861" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="863" y="861" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="899" y="861" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="916" y="883" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-718 Sable Hydra · NC-39</title>39</text>
+<rect x="935" y="861" width="34" height="34" rx="4" fill="#142b3c"/>
+</g>
+<g data-software="4a60f3f0-33f8-5881-a285-f15f3eac29ea"><rect x="14" y="898" width="1242" height="36" fill="#1d3547"/><text x="24" y="921" font-size="16">TL03 · Tally Fern</text><text x="990" y="921" font-size="15">T1565.001</text>
+<rect x="251" y="899" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="287" y="899" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="304" y="921" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-701 Silver Mantis · NC-02</title>02</text>
+<rect x="323" y="899" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="359" y="899" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="395" y="899" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="412" y="921" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-704 Amber Drift · NC-05</title>05</text>
+<rect x="431" y="899" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="467" y="899" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="484" y="921" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-706 Onyx Mantis · NC-07</title>07</text>
+<rect x="503" y="899" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="539" y="899" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="575" y="899" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="592" y="921" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-709 Copper Drift · NC-30</title>30</text>
+<rect x="611" y="899" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="647" y="899" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="664" y="921" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-711 Silver Mantis · NC-32</title>32</text>
+<rect x="683" y="899" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="719" y="899" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="755" y="899" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="791" y="899" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="827" y="899" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="844" y="913" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-716 Onyx Mantis · NC-17</title>17</text>
+<text x="844" y="928" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-716 Onyx Mantis · NC-37</title>37</text>
+<rect x="863" y="899" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="899" y="899" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="935" y="899" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="952" y="921" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-719 Copper Drift · NC-20</title>20</text>
+</g>
+<g data-software="d4e42b40-7142-5561-8bc0-58e46893c3e7"><rect x="14" y="936" width="1242" height="36" fill="#1d3547"/><text x="24" y="959" font-size="16">TL04 · Gull Proof</text><text x="990" y="959" font-size="15">T1656</text>
+<rect x="251" y="937" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="287" y="937" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="323" y="937" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="340" y="959" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-702 Crimson Rook · NC-03</title>03</text>
+<rect x="359" y="937" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="395" y="937" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="412" y="959" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-704 Amber Drift · NC-25</title>25</text>
+<rect x="431" y="937" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="467" y="937" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="503" y="937" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="520" y="959" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-707 Ivory Rook · NC-08</title>08</text>
+<rect x="539" y="937" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="575" y="937" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="592" y="959" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-709 Copper Drift · NC-10</title>10</text>
+<rect x="611" y="937" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="647" y="937" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="683" y="937" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="700" y="959" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-712 Crimson Rook · NC-13</title>13</text>
+<rect x="719" y="937" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="755" y="937" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="772" y="959" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-714 Amber Drift · NC-15</title>15</text>
+<rect x="791" y="937" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="827" y="937" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="863" y="937" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="899" y="937" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="935" y="937" width="34" height="34" rx="4" fill="#142b3c"/>
+</g>
+<g data-software="35f86fc5-eda9-5eef-ada3-473e0aea7954"><rect x="14" y="974" width="1242" height="36" fill="#1d3547"/><text x="24" y="997" font-size="16">TL05 · Fjord Shelf</text><text x="990" y="997" font-size="15">T1530</text>
+<rect x="251" y="975" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="287" y="975" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="323" y="975" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="359" y="975" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="395" y="975" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="431" y="975" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="467" y="975" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="503" y="975" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="539" y="975" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="575" y="975" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="611" y="975" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="628" y="997" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-710 Obsidian Jackal · NC-31</title>31</text>
+<rect x="647" y="975" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="664" y="997" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-711 Silver Mantis · NC-12</title>12</text>
+<rect x="683" y="975" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="719" y="975" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="736" y="997" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-713 Violet Hydra · NC-14</title>14</text>
+<rect x="755" y="975" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="791" y="975" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="827" y="975" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="863" y="975" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="899" y="975" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="935" y="975" width="34" height="34" rx="4" fill="#142b3c"/>
+</g>
+<g data-software="4f01c56c-4b31-5ecc-b99f-cbb676ee6fb6"><rect x="14" y="1012" width="1242" height="36" fill="#1d3547"/><text x="24" y="1035" font-size="16">TL06 · Orchard Frame</text><text x="990" y="1035" font-size="15">T1113</text>
+<rect x="251" y="1013" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="268" y="1035" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-700 Obsidian Jackal · NC-21</title>21</text>
+<rect x="287" y="1013" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="323" y="1013" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="359" y="1013" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="395" y="1013" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="431" y="1013" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="467" y="1013" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="503" y="1013" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="539" y="1013" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="575" y="1013" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="611" y="1013" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="647" y="1013" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="683" y="1013" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="719" y="1013" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="755" y="1013" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="791" y="1013" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="808" y="1035" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-715 Cobalt Jackal · NC-36</title>36</text>
+<rect x="827" y="1013" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="863" y="1013" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="880" y="1035" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-717 Ivory Rook · NC-18</title>18</text>
+<rect x="899" y="1013" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="935" y="1013" width="34" height="34" rx="4" fill="#142b3c"/>
+</g>
+<g data-software="386ed772-591b-5024-941e-19b72de912da"><rect x="14" y="1050" width="1242" height="36" fill="#1d3547"/><text x="24" y="1073" font-size="16">TL07 · Bracken Post</text><text x="990" y="1073" font-size="15">T1566.003</text>
+<rect x="251" y="1051" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="287" y="1051" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="323" y="1051" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="340" y="1073" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-702 Crimson Rook · NC-23</title>23</text>
+<rect x="359" y="1051" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="395" y="1051" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="431" y="1051" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="467" y="1051" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="503" y="1051" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="520" y="1073" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-707 Ivory Rook · NC-28</title>28</text>
+<rect x="539" y="1051" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="575" y="1051" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="611" y="1051" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="647" y="1051" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="683" y="1051" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="700" y="1073" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-712 Crimson Rook · NC-33</title>33</text>
+<rect x="719" y="1051" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="755" y="1051" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="772" y="1073" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-714 Amber Drift · NC-35</title>35</text>
+<rect x="791" y="1051" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="827" y="1051" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="863" y="1051" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="899" y="1051" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="935" y="1051" width="34" height="34" rx="4" fill="#142b3c"/>
+</g>
+<g data-software="579c1365-1b8c-5380-a7f3-88d36a270b4d"><rect x="14" y="1088" width="1242" height="36" fill="#1d3547"/><text x="24" y="1111" font-size="16">TL08 · Moss Bulletin</text><text x="990" y="1111" font-size="15">T1566.002</text>
+<rect x="251" y="1089" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="287" y="1089" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="304" y="1111" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-701 Silver Mantis · NC-22</title>22</text>
+<rect x="323" y="1089" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="359" y="1089" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="395" y="1089" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="431" y="1089" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="467" y="1089" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="503" y="1089" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="539" y="1089" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="575" y="1089" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="611" y="1089" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="647" y="1089" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="683" y="1089" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="719" y="1089" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="755" y="1089" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="791" y="1089" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="827" y="1089" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="863" y="1089" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="880" y="1111" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-717 Ivory Rook · NC-38</title>38</text>
+<rect x="899" y="1089" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="935" y="1089" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="952" y="1111" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-719 Copper Drift · NC-40</title>40</text>
+</g>
+<g data-software="559a7c68-8b3a-5f4d-b816-2e118562d681"><rect x="14" y="1126" width="1242" height="36" fill="#1d3547"/><text x="24" y="1149" font-size="16">TL09 · Jasper Desk</text><text x="990" y="1149" font-size="15">T1529</text>
+<rect x="251" y="1127" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="287" y="1127" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="323" y="1127" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="359" y="1127" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="395" y="1127" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="431" y="1127" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="467" y="1127" width="34" height="34" rx="4" fill="#ffcb81"/>
+<text x="484" y="1149" text-anchor="middle" fill="#102334" font-size="14" font-weight="700"><title>TA-706 Onyx Mantis · NC-27</title>27</text>
+<rect x="503" y="1127" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="539" y="1127" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="575" y="1127" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="611" y="1127" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="647" y="1127" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="683" y="1127" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="719" y="1127" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="755" y="1127" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="791" y="1127" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="827" y="1127" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="863" y="1127" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="899" y="1127" width="34" height="34" rx="4" fill="#142b3c"/>
+<rect x="935" y="1127" width="34" height="34" rx="4" fill="#142b3c"/>
+</g>
+<text x="24" y="1192" font-size="16">Fictional exercise reports. Shared software alone cannot establish attribution.</text>
+</svg>

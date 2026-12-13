@@ -287,6 +287,50 @@ class RelationshipTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, message):
                     generate.check_campaigns([changed], data["nodes"], data["edges"])
 
+    def test_software_matrix(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        nodes = data["nodes"]
+        software = {uid: node for uid, node in nodes.items() if node["group"] == generate.SOFTWARE}
+        self.assertEqual(Counter(node.get("context") for node in software.values()),
+                         {"State-sponsored": 7, "Surveillance vendor": 4, "Cybercriminal": 3,
+                          "Dual-use tool": 9, None: 2})
+        reports = defaultdict(list)
+        for src, role, dst in data["edges"]:
+            if src in software and nodes[dst]["group"] == generate.CAMPAIGNS:
+                self.assertEqual(role, "used-by")
+                reports[src].append(nodes[dst]["code"])
+        self.assertEqual(sum(map(len, reports.values())), 80)
+        files = generate.render(data)
+        matrix = ElementTree.fromstring(files["software.svg"])
+        rows = matrix.findall(".//*[@data-software]")
+        self.assertCountEqual([row.get("data-software") for row in rows], reports.keys())
+        for row in rows:
+            codes = [t.text.rsplit(" · ", 1)[1] for t in row.findall(".//{*}title")]
+            self.assertCountEqual(codes, reports[row.get("data-software")])
+        self.assertIn(files["software.svg"], files["campaigns.html"])
+
+    def test_software_validation(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        entries = generate.read(generate.ROOT / "extensions/malware-tools/clusters/exercise-world-malware-tools.json")["values"]
+        nodes = data["nodes"]
+        for role, group, message in [("used-by", generate.ACTORS, "inconsistent campaign"),
+                                     ("creates", generate.SOFTWARE, "inconsistent vendor"),
+                                     ("uses", generate.ATTACK, "technique ID and UUID mismatch")]:
+            with self.subTest(role=role):
+                edges = data["edges"].copy()
+                edges.remove(next(e for e in edges if nodes[e[0]]["group"] == generate.SOFTWARE
+                                  and e[1] == role and nodes[e[2]]["group"] == group))
+                with self.assertRaisesRegex(ValueError, message):
+                    generate.check_software(entries, nodes, edges)
+        without_tools = [v for v in entries if v["meta"]["entity-type"] != ["exercise-tool"]]
+        with self.assertRaisesRegex(ValueError, "one family and one tool"):
+            generate.check_software(without_tools, nodes, data["edges"])
+        family = entries[0]
+        pattern = next(k for k, v in nodes.items() if v.get("external_id") == "T1123")
+        family["meta"]["technique-id"].append("T1123")
+        with self.assertRaisesRegex(ValueError, "technique missing from related campaigns"):
+            generate.check_software(entries, nodes, data["edges"] + [(family["uuid"], "uses", pattern)])
+
     def test_all_published_outputs(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
         for filename, body in generate.render(data).items():

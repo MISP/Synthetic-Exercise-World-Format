@@ -26,7 +26,10 @@ button:disabled{opacity:.55;cursor:default}
 .primary:hover{background:#05544d}
 .bar{align-items:center;justify-content:space-between;margin:18px 0 10px}
 .layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(325px,28%);gap:16px;align-items:start}
-#timeline{overflow:auto;border-radius:12px;background:#102334}
+#matrix g[data-software]{cursor:pointer}
+#matrix g[data-software]:is(:focus,:hover,[aria-pressed=true])>rect:first-child{stroke:white;stroke-width:2}
+#matrix g[aria-pressed=true]>rect:first-child{fill:#385568}
+#matrix,#timeline{overflow:auto;border-radius:12px;background:#102334}
 svg{display:block;width:100%;min-width:880px}
 g[data-code]{cursor:pointer}
 g[data-code]:is(:focus,:hover,[aria-pressed=true]) rect{stroke:white;stroke-width:4}
@@ -50,23 +53,28 @@ small{display:block;color:#4a6477}
 <body>
 <header>
 <b>Nacre &nbsp; / &nbsp; CTI exercises</b>
-<h1>Campaign timeline</h1>
-<p>Filter fictional reports and select a bar to inspect its actor, targets and ATT&amp;CK assignments.</p>
+<h1 id="heading">Campaign timeline</h1>
+<p id="intro">Filter fictional reports and select a campaign to inspect its actor, targets, software and ATT&amp;CK assignments.</p>
 </header>
 <main>
 <form id="filters">
 <label>Actor<select id="actor"><option value="">All actors</option></select></label>
 <label>Target record<select id="target"><option value="">All targets</option></select></label>
 <label>ATT&amp;CK technique<select id="technique"><option value="">All techniques</option></select></label>
+<label>Family or tool<select id="software"><option value="">All software</option></select></label>
 <label>Reported on<input id="when" type="date"></label>
 <label>Campaign<input id="query" type="search" placeholder="ID or name"></label>
 <button type="reset">Reset</button>
 </form>
-<div class="bar"><span id="count" role="status"></span><button class="primary" id="export">Download CSV</button></div>
+<div class="bar"><span id="count" role="status"></span><button id="switchView" aria-controls="softwareView timeline">Show software matrix</button><button class="primary" id="export">Download CSV</button></div>
 <div class="layout">
 <div>
+<section id="softwareView" hidden>
+<div id="matrix"><!-- MATRIX --></div>
+<p class="note">The matrix shows all reports. Select a row to filter by family or tool. Select it again to clear that filter. Numbers identify campaigns. The details list only the software technique IDs shared with the selected campaign.</p>
+</section>
 <div id="timeline"><!-- TIMELINE --></div>
-<p class="note">Select a campaign and pin it. Choose a second campaign to compare exact records, technique IDs and dates. Filters apply to the same campaign. A pinned campaign stays available when you change filters.</p>
+<p class="note">Select a campaign under <b>Matching campaigns</b> and pin it. Choose a second campaign to compare exact records, software, technique IDs and dates. Filters apply to the same campaign. A pinned campaign stays available when you change filters.</p>
 </div>
 <aside>
 <label>Matching campaigns<select id="choice"></select></label>
@@ -96,6 +104,36 @@ function options(field,pairs) {
 options('actor', rows.map(r => [r.actor_uuid,r.actor]));
 options('target', rows.flatMap(r => r.targets.map(t => [t.uuid,t.name+' · '+t.extension])));
 options('technique', rows.flatMap(r => r.techniques.map(t => [t.uuid,t.id+' · '+t.name])));
+options('software', rows.flatMap(r => r.software.map(s => [s.uuid,s.value+' · '+(s.vendor || s.context)])));
+const softwareRows = document.querySelectorAll('g[data-software]');
+const timelineIntro = el('intro').textContent;
+function setView(matrix) {
+  el('heading').textContent = matrix ? 'Software by actor and campaign' : 'Campaign timeline';
+  document.title = 'Nacre · '+el('heading').textContent;
+  el('intro').textContent = matrix ? 'Select a row to filter the reports, then choose a matching campaign to inspect shared ATT&CK IDs.' : timelineIntro;
+  el('softwareView').hidden = !matrix;
+  el('timeline').hidden = matrix;
+  el('switchView').textContent = matrix ? 'Show campaign timeline' : 'Show software matrix';
+}
+el('switchView').onclick = () => setView(el('softwareView').hidden);
+el('switchView').hidden = !softwareRows.length;
+setView(softwareRows.length && new URLSearchParams(location.search).get('view') === 'software');
+for (const row of softwareRows) {
+  row.setAttribute('role','button');
+  row.setAttribute('tabindex','0');
+  row.setAttribute('aria-label','Filter by '+row.querySelector('text').textContent);
+  row.onclick = () => {
+    const field = el('software');
+    field.value = field.value === row.dataset.software ? '' : row.dataset.software;
+    filter();
+  };
+  row.onkeydown = e => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); row.onclick(); }
+  };
+}
+function matches(report, software) {
+  return software.techniques.filter(id => report.techniques.some(t => t.id === id)).join(', ');
+}
 function compare() {
   const box = el('comparison');
   box.replaceChildren();
@@ -115,6 +153,7 @@ function compare() {
   add(box,'p',pinned.actor_uuid === selected.actor_uuid ? 'Same actor' : 'Different actors');
   add(box,'p','Shared targets · '+common('targets','name'));
   add(box,'p','Shared techniques · '+common('techniques','id'));
+  add(box,'p','Shared software · '+common('software','value'));
   add(box,'p','Overlap · '+(start <= end ? start+' to '+end : 'None'));
 }
 function select(code) {
@@ -135,6 +174,14 @@ function select(code) {
       row.title = t.uuid;
       add(row,'small',t.extension);
     }
+    add(box,'h3','Software in this report');
+    const software = add(box,'ul','');
+    for (const s of selected.software) {
+      const row = add(software,'li',s.value);
+      row.title = s.uuid;
+      add(row,'small',s.context+(s.vendor ? ' · '+s.vendor : ''));
+      add(row,'small','Shared IDs · '+matches(selected,s));
+    }
     add(box,'h3','MITRE ATT&CK');
     const techniques = add(box,'ul','');
     for (const t of selected.techniques) add(techniques,'li',t.id+' · '+t.name).title = t.uuid;
@@ -143,8 +190,10 @@ function select(code) {
 }
 function filter() {
   const date = el('when').value, q = el('query').value.trim().toLowerCase();
+  for (const row of softwareRows) row.setAttribute('aria-pressed',String(row.dataset.software === el('software').value));
   visible = rows.filter(r =>
     (!el('actor').value || r.actor_uuid === el('actor').value) &&
+    (!el('software').value || r.software.some(s => s.uuid === el('software').value)) &&
     (!el('target').value || r.targets.some(t => t.uuid === el('target').value)) &&
     (!el('technique').value || r.techniques.some(t => t.uuid === el('technique').value)) &&
     (!date || (r.start <= date && date <= r.end)) && r.value.toLowerCase().includes(q));
@@ -177,10 +226,13 @@ el('filters').oninput = filter;
 el('filters').onsubmit = e => e.preventDefault();
 el('filters').onreset = () => {selected = pinned = null; setTimeout(filter,0);};
 el('export').onclick = () => {
-  const lines = [['campaign','campaign_uuid','actor','actor_uuid','first_seen','last_seen','targets','target_uuids','techniques','technique_uuids','mapping']];
+  const lines = [['campaign','campaign_uuid','actor','actor_uuid','first_seen','last_seen','targets','target_uuids','techniques','technique_uuids','mapping',
+    'software','software_uuids','software_shared_techniques','vendor']];
   for (const r of visible) lines.push([r.value,r.uuid,r.actor,r.actor_uuid,r.start,r.end,
     r.targets.map(t => t.name).join(' | '),r.targets.map(t => t.uuid).join(' | '),
-    r.techniques.map(t => t.id).join(' | '),r.techniques.map(t => t.uuid).join(' | '),'synthetic']);
+    r.techniques.map(t => t.id).join(' | '),r.techniques.map(t => t.uuid).join(' | '),'synthetic',
+    r.software.map(s => s.value).join(' | '),r.software.map(s => s.uuid).join(' | '),
+    r.software.map(s => s.code+' · '+matches(r,s)).join(' | '),r.software.find(s => s.vendor)?.vendor || '']);
   const csv = lines.map(row => row.map(v => '"'+v.replaceAll('"','""')+'"').join(',')).join('\r\n');
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));

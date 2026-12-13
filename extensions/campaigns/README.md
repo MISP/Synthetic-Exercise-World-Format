@@ -14,7 +14,9 @@ Each row shows one actor. The first and last reported dates are inclusive. A bar
 
 1. Select a bar or choose a record under **Matching campaigns**. The panel shows the actor, report summary, targets and technique IDs.
 2. Select **Pin for comparison**, then choose another campaign. The comparison checks exact target and technique UUIDs and the overlap between reporting windows. You can change filters while keeping the first campaign pinned.
-3. Filter by actor, target, technique, date or campaign name. All conditions must match one campaign. **Download CSV** exports one row per match with the source and destination UUIDs. **Reset** clears the filters and pin.
+3. Filter by actor, target, technique, software, date or campaign name. All conditions must match one campaign. **Download CSV** exports one row per match with the source and destination UUIDs. **Reset** clears the filters and pin.
+
+Open the [software matrix](../../relationships/campaigns.html?view=software) to compare [malware families and tools](../malware-tools/README.md) by campaign. Each software record links back to the reporting campaigns and their attributed profiles.
 
 The [actor comparison](../../relationships/compare.html?view=targets) combines clues across an actor’s whole profile. The campaign view keeps separate reports apart. For example, TA-700 has both Northwind Farms and T1114.001 in its profile. NC-01 names the target and NC-21 lists the technique. Filtering for both together returns no campaign.
 
