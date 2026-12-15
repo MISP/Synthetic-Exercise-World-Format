@@ -19,6 +19,7 @@ NON_GEOGRAPHIC = {
     "threat-actor-profile", "threat-actor-campaign", "cyber-incident",
     "malware-family", "exercise-tool", "surveillance-vendor",
     "cti-provider", "intelligence-report", "attribution-assessment",
+    "software-vulnerability", "hardware-vulnerability",
     "cross-border-cert", "sector-csirt", "sharing-community",
     "satellite-link", "satellite-navigation-service", "satellite-service",
 }

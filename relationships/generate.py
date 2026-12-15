@@ -3,6 +3,7 @@
 
 import argparse
 import json
+import re
 from collections import Counter, defaultdict
 from datetime import date, timedelta
 from html import escape
@@ -20,6 +21,7 @@ INCIDENTS = PREFIX + "cyber-incidents"
 REPORTS = PREFIX + "cti-reports"
 ASSESSMENTS = PREFIX + "attribution-assessments"
 RESPONSE = PREFIX + "response-teams"
+VULNERABILITIES = PREFIX + "vulnerabilities"
 ATTACK = "mitre-attack-pattern"
 
 # These roles have a specific inverse in the local model. Generic roles such
@@ -512,6 +514,60 @@ def check_response_teams(entries, records, edges, metadata):
                 raise ValueError(f"{entry['value']}: inconsistent {role} links")
 
 
+def check_vulnerabilities(entries, records, edges, metadata):
+    """Keep the advisory's actor and campaign context tied to its cited cases."""
+    links = defaultdict(lambda: defaultdict(set))
+    for src, role, dst in edges:
+        links[src][role].add(dst)
+    seen = set()
+    for entry in entries:
+        uid, meta = entry["uuid"], entry["meta"]
+        code, = meta["gcve-id"]
+        published, = meta["published-date"]
+        year = date.fromisoformat(published).year
+        product, = meta["product"]
+        if (not re.fullmatch(rf"GCVE-65534-{year}-[0-9]{{5}}", code) or code in seen
+                or not product.strip() or entry["value"] != code + " · " + product):
+            raise ValueError(f"{code}: invalid or duplicate GCVE ID or product label")
+        seen.add(code)
+        entity, = meta["entity-type"]
+        if (entity not in {"software-vulnerability", "hardware-vulnerability"}
+                or meta["mapping-status"] != ["synthetic"]):
+            raise ValueError(f"{code}: expected a synthetic software or hardware vulnerability")
+        affected, = meta["affected-version"]
+        fixed, = meta["fixed-version"]
+        impact, = meta["security-impact"]
+        severity, = meta["severity"]
+        if (not affected.strip() or not fixed.strip() or affected == fixed
+                or impact not in {"confidentiality", "integrity", "availability"}
+                or severity not in {"low", "moderate", "high", "critical"}):
+            raise ValueError(f"{code}: invalid versions, impact or severity")
+
+        refs = links[uid]
+        cases = refs.get("references", set())
+        if not cases or any(records[c]["group"] != INCIDENTS for c in cases):
+            raise ValueError(f"{code}: expected incident references")
+        if any(records[c]["reported"] > published for c in cases):
+            raise ValueError(f"{code}: advisory precedes incident report")
+        expected = {"references": cases,
+                    "mentions": {a for c in cases for a in links[c]["attributed-to"]},
+                    "associated-with": {p for c in cases for p in links[c]["part-of"]}}
+        if entity == "hardware-vulnerability":
+            targets = refs.get("affects", set())
+            if len(targets) != 1 or any(
+                records[t]["group"] != PREFIX + "microelectronics"
+                or metadata[t]["entity-type"] != ["microelectronics-product"]
+                or records[t]["value"] != product for t in targets
+            ):
+                raise ValueError(f"{code}: expected matching microelectronics product")
+            expected["affects"] = targets
+        if refs != expected:
+            raise ValueError(f"{code}: inconsistent advisory relationships")
+        records[uid].update(code=code, kind=entity.removesuffix("-vulnerability"), product=product,
+                            affected=affected, fixed=fixed, published=published, impact=impact,
+                            severity=severity, summary=required(entry, "description", code))
+
+
 def audit(root, base_path, attack_path=HERE / "attack.json"):
     records, groups, owners = {}, {}, {}
     edges = set()
@@ -541,6 +597,7 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
     campaigns = []
     software = []
     incidents = []
+    vulnerabilities = []
     reports = []
     assessments = []
     response, metadata = [], {}
@@ -591,6 +648,8 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
             software = values
         if group == INCIDENTS:
             incidents = values
+        if group == VULNERABILITIES:
+            vulnerabilities = values
         if group == REPORTS:
             reports = values
         if group == ASSESSMENTS:
@@ -636,6 +695,8 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
         check_software(software, records, edges)
     if incidents:
         check_incidents(incidents, records, edges)
+    if vulnerabilities:
+        check_vulnerabilities(vulnerabilities, records, edges, metadata)
     if reports:
         check_reports(reports, records, edges, read(HERE / "report-discrepancies.json"))
 
@@ -1405,6 +1466,71 @@ def sharing_views(data):
             "sharing.html": html.replace("<!-- MATRIX -->", matrix).replace("<!-- DATA -->", payload)}
 
 
+def vulnerability_views(data):
+    """Render a printable catalogue and case-level drill-down from the same UUIDs."""
+    nodes = data["nodes"]
+    links = defaultdict(lambda: defaultdict(list))
+    for src, role, dst in data["edges"]:
+        if nodes[src]["group"] in {VULNERABILITIES, INCIDENTS}:
+            links[src][role].append(dst)
+    rows = []
+    for uid, node in nodes.items():
+        if node["group"] != VULNERABILITIES:
+            continue
+        cases = []
+        for case in links[uid]["references"]:
+            actor, = links[case]["attributed-to"]
+            campaign, = links[case]["part-of"]
+            target, = links[case]["affects"]
+            cases.append({"uuid": case, "code": nodes[case]["code"], "value": nodes[case]["value"],
+                          "actor": nodes[actor]["value"].split(" · ")[0], "actor_uuid": actor,
+                          "campaign": nodes[campaign]["value"], "campaign_uuid": campaign,
+                          "target": nodes[target]["value"], "confidence": nodes[case]["confidence"],
+                          "status": nodes[case]["status"]})
+        rows.append({**node, "uuid": uid, "product_uuid": next(iter(links[uid]["affects"]), ""),
+                     "cases": sorted(cases, key=lambda case: case["code"])})
+    rows.sort(key=lambda row: (row["kind"] != "software", row["code"]))
+
+    height = 136 + 44*len(rows) + 48*len({row["kind"] for row in rows})
+    svg = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 {height}" '
+        'font-family="DejaVu Sans, sans-serif" fill="#eef6fa">',
+        '<title>Nacre · Software and hardware vulnerabilities</title>',
+        '<desc>Fictional GCVE advisories with version changes and related incident numbers.</desc>',
+        '<rect width="100%" height="100%" fill="#102334"/>',
+        '<text x="24" y="46" font-weight="700" font-size="30">Nacre · Vulnerability register</text>',
+        '<text x="1136" y="44" text-anchor="end" fill="#89e3cc">GNA 65534   /   EXERCISE ONLY</text>',
+    ]
+    columns = (24, 288, 532, 705, 880, 1000)
+    for x, title in zip(columns, ["GCVE ID", "PRODUCT", "AFFECTED → FIXED", "IMPACT", "SEVERITY", "INC-2025-…"]):
+        svg.append(f'<text x="{x}" y="90" font-size="14" font-weight="700" fill="#b3cadb">{title}</text>')
+    y, kind = 102, None
+    for i, row in enumerate(rows):
+        if row["kind"] != kind:
+            kind = row["kind"]
+            svg.append(f'<text x="24" y="{y+32}" font-size="19" font-weight="700" '
+                       f'fill="#89e3cc">{escape(kind.title())}</text>')
+            y += 48
+        code = escape(row["code"])
+        bg = "#203b51" if i % 2 == 0 else "#193247"
+        svg.extend([f'<g data-gcve="{code}"><title>{escape(row["value"])}</title>',
+                    f'<rect x="12" y="{y}" width="1136" height="42" rx="4" fill="{bg}"/>'])
+        cells = [row["code"], row["product"], row["affected"] + " → " + row["fixed"],
+                 row["impact"].title(), row["severity"].title(),
+                 " · ".join(case["code"].split("-")[-1] for case in row["cases"])]
+        for x, value in zip(columns, cells):
+            color = "#ffab94" if value in ("High", "Critical") else "#eef6fa"
+            svg.append(f'<text x="{x}" y="{y+27}" font-size="17" fill="{color}">{escape(value)}</text>')
+        svg.append('</g>')
+        y += 44
+    svg.append('</svg>')
+    chart = "\n".join(svg) + "\n"
+    payload = json.dumps(rows, ensure_ascii=False, sort_keys=True).replace("<", r"\u003c")
+    html = (HERE / "vulnerabilities-template.html").read_text(encoding="utf-8")
+    return {"vulnerabilities.svg": chart,
+            "vulnerabilities.html": html.replace("<!-- REGISTER -->", chart).replace("<!-- DATA -->", payload)}
+
+
 def render(data):
     svg = overview(data)
     extensions, pairs = cross_links(data)
@@ -1436,6 +1562,8 @@ def render(data):
         files.update(assessment_views(data))
     if RESPONSE in charts:
         files.update(sharing_views(data))
+    if VULNERABILITIES in charts:
+        files.update(vulnerability_views(data))
     return files
 
 

@@ -54,6 +54,8 @@ Strand builds memory modules (DIMMs) from DRAM and solid-state drives (SSDs) fro
 | Prism G2 graphics card | 1 | 0 |
 | Customer | Corridor Technical School | Corridor Exchange Hall |
 
+The [vulnerability register](../../relationships/vulnerabilities.html) identifies six of these products by UUID. Check the [hardware advisories](../vulnerabilities/README.md) for affected revisions before deciding which deliveries need review.
+
 ## Freight and utilities
 
 | Freight | Route | Handoff |
