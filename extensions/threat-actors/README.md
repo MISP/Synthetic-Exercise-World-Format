@@ -14,6 +14,8 @@ The [software matrix](../../relationships/campaigns.html?view=software) shows wh
 
 Each profile has six [incident assessments](../cyber-incidents/README.md). Filter the [incident timeline](../../relationships/incidents.html) by actor to compare impact severity with attribution confidence.
 
+The [vulnerability register](../../relationships/vulnerabilities.html) lets you compare the actor profiles named in the incidents behind each [GCVE advisory](../vulnerabilities/README.md). Keep the confidence and investigation status of each report with its attribution.
+
 The [CTI report matrix](../../relationships/reports.html) groups [published claims](../cti-reports/README.md) by named actor. Verify the actor UUID against the cited incident before treating a mention as an attribution.
 
 Use the [attribution history](../../relationships/attribution.html) to compare [competing actor assessments](../attribution-assessments/README.md) that cite the same incident.

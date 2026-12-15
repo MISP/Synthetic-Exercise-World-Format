@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 760" font-family="DejaVu Sans, sans-serif" fill="#eef6fa">
+<title>Nacre · Software and hardware vulnerabilities</title>
+<desc>Fictional GCVE advisories with version changes and related incident numbers.</desc>
+<rect width="100%" height="100%" fill="#102334"/>
+<text x="24" y="46" font-weight="700" font-size="30">Nacre · Vulnerability register</text>
+<text x="1136" y="44" text-anchor="end" fill="#89e3cc">GNA 65534   /   EXERCISE ONLY</text>
+<text x="24" y="90" font-size="14" font-weight="700" fill="#b3cadb">GCVE ID</text>
+<text x="288" y="90" font-size="14" font-weight="700" fill="#b3cadb">PRODUCT</text>
+<text x="532" y="90" font-size="14" font-weight="700" fill="#b3cadb">AFFECTED → FIXED</text>
+<text x="705" y="90" font-size="14" font-weight="700" fill="#b3cadb">IMPACT</text>
+<text x="880" y="90" font-size="14" font-weight="700" fill="#b3cadb">SEVERITY</text>
+<text x="1000" y="90" font-size="14" font-weight="700" fill="#b3cadb">INC-2025-…</text>
+<text x="24" y="134" font-size="19" font-weight="700" fill="#89e3cc">Software</text>
+<g data-gcve="GCVE-65534-2025-00001"><title>GCVE-65534-2025-00001 · Reedcut Archive</title>
+<rect x="12" y="150" width="1136" height="42" rx="4" fill="#203b51"/>
+<text x="24" y="177" font-size="17" fill="#eef6fa">GCVE-65534-2025-00001</text>
+<text x="288" y="177" font-size="17" fill="#eef6fa">Reedcut Archive</text>
+<text x="532" y="177" font-size="17" fill="#eef6fa">3.2.0 → 3.2.1</text>
+<text x="705" y="177" font-size="17" fill="#eef6fa">Confidentiality</text>
+<text x="880" y="177" font-size="17" fill="#ffab94">High</text>
+<text x="1000" y="177" font-size="17" fill="#eef6fa">0002 · 0048</text>
+</g>
+<g data-gcve="GCVE-65534-2025-00002"><title>GCVE-65534-2025-00002 · Quillbank Studies</title>
+<rect x="12" y="194" width="1136" height="42" rx="4" fill="#193247"/>
+<text x="24" y="221" font-size="17" fill="#eef6fa">GCVE-65534-2025-00002</text>
+<text x="288" y="221" font-size="17" fill="#eef6fa">Quillbank Studies</text>
+<text x="532" y="221" font-size="17" fill="#eef6fa">2.7.4 → 2.7.5</text>
+<text x="705" y="221" font-size="17" fill="#eef6fa">Integrity</text>
+<text x="880" y="221" font-size="17" fill="#eef6fa">Moderate</text>
+<text x="1000" y="221" font-size="17" fill="#eef6fa">0025 · 0030</text>
+</g>
+<g data-gcve="GCVE-65534-2025-00003"><title>GCVE-65534-2025-00003 · Tallywake Billing</title>
+<rect x="12" y="238" width="1136" height="42" rx="4" fill="#203b51"/>
+<text x="24" y="265" font-size="17" fill="#eef6fa">GCVE-65534-2025-00003</text>
+<text x="288" y="265" font-size="17" fill="#eef6fa">Tallywake Billing</text>
+<text x="532" y="265" font-size="17" fill="#eef6fa">5.1.2 → 5.1.3</text>
+<text x="705" y="265" font-size="17" fill="#eef6fa">Integrity</text>
+<text x="880" y="265" font-size="17" fill="#ffab94">High</text>
+<text x="1000" y="265" font-size="17" fill="#eef6fa">0047 · 0077</text>
+</g>
+<g data-gcve="GCVE-65534-2025-00004"><title>GCVE-65534-2025-00004 · Tidemark Calendar</title>
+<rect x="12" y="282" width="1136" height="42" rx="4" fill="#193247"/>
+<text x="24" y="309" font-size="17" fill="#eef6fa">GCVE-65534-2025-00004</text>
+<text x="288" y="309" font-size="17" fill="#eef6fa">Tidemark Calendar</text>
+<text x="532" y="309" font-size="17" fill="#eef6fa">1.8.0 → 1.8.2</text>
+<text x="705" y="309" font-size="17" fill="#eef6fa">Integrity</text>
+<text x="880" y="309" font-size="17" fill="#eef6fa">Moderate</text>
+<text x="1000" y="309" font-size="17" fill="#eef6fa">0052 · 0091</text>
+</g>
+<g data-gcve="GCVE-65534-2025-00005"><title>GCVE-65534-2025-00005 · Cargoleaf Dispatch</title>
+<rect x="12" y="326" width="1136" height="42" rx="4" fill="#203b51"/>
+<text x="24" y="353" font-size="17" fill="#eef6fa">GCVE-65534-2025-00005</text>
+<text x="288" y="353" font-size="17" fill="#eef6fa">Cargoleaf Dispatch</text>
+<text x="532" y="353" font-size="17" fill="#eef6fa">4.0.6 → 4.1.0</text>
+<text x="705" y="353" font-size="17" fill="#eef6fa">Confidentiality</text>
+<text x="880" y="353" font-size="17" fill="#ffab94">High</text>
+<text x="1000" y="353" font-size="17" fill="#eef6fa">0068 · 0079</text>
+</g>
+<g data-gcve="GCVE-65534-2025-00006"><title>GCVE-65534-2025-00006 · Sunfoil Notices</title>
+<rect x="12" y="370" width="1136" height="42" rx="4" fill="#193247"/>
+<text x="24" y="397" font-size="17" fill="#eef6fa">GCVE-65534-2025-00006</text>
+<text x="288" y="397" font-size="17" fill="#eef6fa">Sunfoil Notices</text>
+<text x="532" y="397" font-size="17" fill="#eef6fa">6.3.1 → 6.3.2</text>
+<text x="705" y="397" font-size="17" fill="#eef6fa">Integrity</text>
+<text x="880" y="397" font-size="17" fill="#eef6fa">Moderate</text>
+<text x="1000" y="397" font-size="17" fill="#eef6fa">0078 · 0102</text>
+</g>
+<text x="24" y="446" font-size="19" font-weight="700" fill="#89e3cc">Hardware</text>
+<g data-gcve="GCVE-65534-2025-00007"><title>GCVE-65534-2025-00007 · Beacon S4 server</title>
+<rect x="12" y="462" width="1136" height="42" rx="4" fill="#203b51"/>
+<text x="24" y="489" font-size="17" fill="#eef6fa">GCVE-65534-2025-00007</text>
+<text x="288" y="489" font-size="17" fill="#eef6fa">Beacon S4 server</text>
+<text x="532" y="489" font-size="17" fill="#eef6fa">B1 → B2</text>
+<text x="705" y="489" font-size="17" fill="#eef6fa">Confidentiality</text>
+<text x="880" y="489" font-size="17" fill="#ffab94">High</text>
+<text x="1000" y="489" font-size="17" fill="#eef6fa">0014 · 0035</text>
+</g>
+<g data-gcve="GCVE-65534-2025-00008"><title>GCVE-65534-2025-00008 · Strand 1 TB SSD</title>
+<rect x="12" y="506" width="1136" height="42" rx="4" fill="#193247"/>
+<text x="24" y="533" font-size="17" fill="#eef6fa">GCVE-65534-2025-00008</text>
+<text x="288" y="533" font-size="17" fill="#eef6fa">Strand 1 TB SSD</text>
+<text x="532" y="533" font-size="17" fill="#eef6fa">D2 → D3</text>
+<text x="705" y="533" font-size="17" fill="#eef6fa">Availability</text>
+<text x="880" y="533" font-size="17" fill="#ffab94">High</text>
+<text x="1000" y="533" font-size="17" fill="#eef6fa">0033 · 0046</text>
+</g>
+<g data-gcve="GCVE-65534-2025-00009"><title>GCVE-65534-2025-00009 · Lumen L4 CPU</title>
+<rect x="12" y="550" width="1136" height="42" rx="4" fill="#203b51"/>
+<text x="24" y="577" font-size="17" fill="#eef6fa">GCVE-65534-2025-00009</text>
+<text x="288" y="577" font-size="17" fill="#eef6fa">Lumen L4 CPU</text>
+<text x="532" y="577" font-size="17" fill="#eef6fa">A2 → B1</text>
+<text x="705" y="577" font-size="17" fill="#eef6fa">Integrity</text>
+<text x="880" y="577" font-size="17" fill="#ffab94">High</text>
+<text x="1000" y="577" font-size="17" fill="#eef6fa">0032 · 0042</text>
+</g>
+<g data-gcve="GCVE-65534-2025-00010"><title>GCVE-65534-2025-00010 · Reef R4 mainboard</title>
+<rect x="12" y="594" width="1136" height="42" rx="4" fill="#193247"/>
+<text x="24" y="621" font-size="17" fill="#eef6fa">GCVE-65534-2025-00010</text>
+<text x="288" y="621" font-size="17" fill="#eef6fa">Reef R4 mainboard</text>
+<text x="532" y="621" font-size="17" fill="#eef6fa">C1 → C2</text>
+<text x="705" y="621" font-size="17" fill="#eef6fa">Availability</text>
+<text x="880" y="621" font-size="17" fill="#eef6fa">Moderate</text>
+<text x="1000" y="621" font-size="17" fill="#eef6fa">0040 · 0080</text>
+</g>
+<g data-gcve="GCVE-65534-2025-00011"><title>GCVE-65534-2025-00011 · Shore 16 GB DIMM</title>
+<rect x="12" y="638" width="1136" height="42" rx="4" fill="#203b51"/>
+<text x="24" y="665" font-size="17" fill="#eef6fa">GCVE-65534-2025-00011</text>
+<text x="288" y="665" font-size="17" fill="#eef6fa">Shore 16 GB DIMM</text>
+<text x="532" y="665" font-size="17" fill="#eef6fa">M3 → M4</text>
+<text x="705" y="665" font-size="17" fill="#eef6fa">Integrity</text>
+<text x="880" y="665" font-size="17" fill="#ffab94">High</text>
+<text x="1000" y="665" font-size="17" fill="#eef6fa">0061 · 0101</text>
+</g>
+<g data-gcve="GCVE-65534-2025-00012"><title>GCVE-65534-2025-00012 · Lantern W4 workstation</title>
+<rect x="12" y="682" width="1136" height="42" rx="4" fill="#193247"/>
+<text x="24" y="709" font-size="17" fill="#eef6fa">GCVE-65534-2025-00012</text>
+<text x="288" y="709" font-size="17" fill="#eef6fa">Lantern W4 workstation</text>
+<text x="532" y="709" font-size="17" fill="#eef6fa">W1 → W2</text>
+<text x="705" y="709" font-size="17" fill="#eef6fa">Confidentiality</text>
+<text x="880" y="709" font-size="17" fill="#eef6fa">Moderate</text>
+<text x="1000" y="709" font-size="17" fill="#eef6fa">0097 · 0116</text>
+</g>
+</svg>

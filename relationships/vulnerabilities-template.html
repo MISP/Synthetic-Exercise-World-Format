@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nacre · Vulnerability register</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#163248;background:#f0f5f8;font:16px/1.45 system-ui,sans-serif}
+header{background:#102334;color:#f5fbff;padding:22px max(3%,(100% - 1640px)/2)}
+h1,h2,p{margin:0}
+h1{font-size:clamp(1.7rem,3vw,2.1rem);margin:.2em 0}
+h2{font-size:1.2rem}
+header b,dt{letter-spacing:.08em;font-size:.8rem;text-transform:uppercase;font-weight:700}
+header b{color:#89e3cc}
+main{width:min(94%,1640px);margin:18px auto 36px}
+form{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px 14px}
+label{min-width:0;font-size:.9rem;font-weight:600}
+input,select,button{padding:.52rem .6rem;border:1px solid #9aafbd;border-radius:6px;color:inherit;background:white;font:inherit;font-weight:400;max-width:100%}
+input,select{display:block;width:100%;margin-top:4px;min-height:42px}
+button,select{cursor:pointer}
+button:hover{background:#e2faf3}
+button:disabled{opacity:.55;cursor:default}
+.primary{color:white;background:#096a61;border-color:#096a61}
+.primary:hover{background:#05544d}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 10px}
+#counts{margin-right:auto}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(325px,28%);gap:16px;align-items:start}
+#register{overflow:auto;border-radius:12px;background:#102334}
+svg{display:block;width:100%;min-width:970px}
+g[data-gcve]{cursor:pointer}
+g[data-gcve]:is(:focus,:hover,[aria-pressed=true]) rect{stroke:white;stroke-width:4}
+g[aria-disabled=true]{opacity:.09;cursor:default;pointer-events:none}
+aside{background:white;border:1px solid #d5e0e6;border-radius:12px;padding:17px;overflow-wrap:anywhere}
+aside label{display:block;margin-bottom:14px}
+aside p{margin:8px 0}
+dl{margin-bottom:0}
+dt{color:#496479;margin-top:12px}
+dd{margin:2px 0}
+.note{font-size:.92rem;color:#486277;margin-top:12px}
+a{color:#096a61}
+@media(max-width:1270px){.layout{grid-template-columns:minmax(0,1fr)}#register{max-height:52vh}form{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){header{padding:15px}main{width:93%}form{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}label{font-size:.82rem}button{font-size:.9rem}aside{padding:14px}}
+</style>
+</head>
+<body>
+<header>
+<b>Nacre &nbsp; / &nbsp; CTI exercises</b>
+<h1>Vulnerability register</h1>
+<p>Select an advisory to check the affected version, review the correction and compare the cited incidents.</p>
+</header>
+<main>
+<form id="filters">
+<label>Product or GCVE ID<input id="query" type="search" placeholder="Search advisories"></label>
+<label>Type<select id="kind"><option value="">All types</option></select></label>
+<label>Severity<select id="severity"><option value="">All severities</option></select></label>
+<label>Incident actor<select id="actor"><option value="">All actors</option></select></label>
+<label>Published through<input id="until" type="date"></label>
+</form>
+<div class="bar"><strong id="counts" role="status"></strong>
+<button type="reset" form="filters">Reset</button><button class="primary" id="export">Download CSV</button></div>
+<div class="layout">
+<div>
+<div id="register"><!-- REGISTER --></div>
+<p class="note">Faded rows fall outside the filters. An actor filter selects advisories and keeps all their cited incidents together. A citation shows why the desk reviewed a product. It does not confirm exploitation.</p>
+<p class="note"><a href="incidents.html">Incident register</a> · <a href="explorer.html?extension=vulnerabilities">Relationship explorer</a> · <a href="https://gcve.eu/gna/65534/">GNA 65534</a></p>
+</div>
+<aside>
+<label>Matching advisories<select id="choice"></select></label>
+<div id="details" aria-live="polite"></div>
+</aside>
+</div>
+</main>
+<script type="application/json" id="data"><!-- DATA --></script>
+<script>
+const el = id => document.getElementById(id);
+const rows = JSON.parse(el('data').textContent);
+const markers = document.querySelectorAll('g[data-gcve]');
+let visible;
+for (const field of ['kind','severity']) {
+  for (const value of [...new Set(rows.map(r => r[field]))].sort())
+    el(field).add(new Option(value[0].toUpperCase()+value.slice(1),value));
+}
+const actors = new Map(rows.flatMap(r => r.cases).map(c => [c.actor_uuid,c.actor]));
+for (const [id,label] of [...actors].sort((a,b) => a[1].localeCompare(b[1])))
+  el('actor').add(new Option(label,id));
+
+function select(code) {
+  const row = visible.find(r => r.code === code);
+  el('choice').value = code || '';
+  for (const marker of markers) marker.setAttribute('aria-pressed',String(marker.dataset.gcve === code));
+  const panel = el('details');
+  panel.replaceChildren();
+  if (!row) {
+    panel.textContent = 'No matching advisories. Change a filter or choose Reset.';
+    return;
+  }
+  function add(tag,text) {
+    const item = document.createElement(tag);
+    item.textContent = text;
+    panel.append(item);
+    return item;
+  }
+  add('h2',row.product);
+  add('p',row.code+' · '+row.published);
+  add('p',row.kind+' · '+row.severity+' severity · '+row.impact);
+  add('strong','Affected '+row.affected+' → Fixed '+row.fixed);
+  add('p',row.summary);
+  add('h2','Incident context');
+  for (const c of row.cases) {
+    add('a',c.value).href = 'incidents.html?incident='+encodeURIComponent(c.code);
+    add('p',c.target+' · '+c.campaign);
+    add('p',c.actor+' · '+c.confidence+' confidence · '+c.status).className = 'note';
+  }
+}
+function filter() {
+  const q = el('query').value.trim().toLowerCase();
+  visible = rows.filter(r => r.value.toLowerCase().includes(q) &&
+    ['kind','severity'].every(k => !el(k).value || el(k).value === r[k]) &&
+    (!el('actor').value || r.cases.some(c => c.actor_uuid === el('actor').value)) &&
+    (!el('until').value || r.published <= el('until').value));
+  const codes = new Set(visible.map(r => r.code));
+  el('counts').textContent = visible.length+' of '+rows.length+' advisories';
+  const previous = el('choice').value;
+  el('choice').replaceChildren();
+  for (const r of visible) el('choice').add(new Option(r.value,r.code));
+  el('choice').disabled = el('export').disabled = !visible.length;
+  for (const marker of markers) {
+    const active = codes.has(marker.dataset.gcve);
+    marker.setAttribute('aria-disabled',String(!active));
+    marker.setAttribute('tabindex',active ? '0' : '-1');
+  }
+  select(codes.has(previous) ? previous : visible[0]?.code);
+}
+for (const marker of markers) {
+  marker.setAttribute('role','button');
+  marker.setAttribute('aria-label',marker.querySelector('title').textContent);
+  marker.onclick = () => {
+    if (marker.getAttribute('aria-disabled') === 'true') return;
+    select(marker.dataset.gcve);
+    if (matchMedia('(max-width:1270px)').matches) el('choice').scrollIntoView({block:'start'});
+  };
+  marker.onkeydown = e => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); marker.onclick(); }
+  };
+}
+el('choice').onchange = () => select(el('choice').value);
+el('filters').oninput = filter;
+el('filters').onsubmit = e => e.preventDefault();
+el('filters').onreset = () => setTimeout(filter,0);
+el('export').onclick = () => {
+  const lines = [['gcve_id','uuid','type','product','product_uuid','affected','fixed','published','impact',
+    'severity','incident','incident_uuid','actor','actor_uuid','confidence','status','campaign','campaign_uuid','summary','mapping']];
+  for (const r of visible) for (const c of r.cases) {
+    lines.push([r.code,r.uuid,r.kind,r.product,r.product_uuid,r.affected,r.fixed,r.published,r.impact,
+      r.severity,c.code,c.uuid,c.actor,c.actor_uuid,c.confidence,c.status,c.campaign,c.campaign_uuid,r.summary,'synthetic']);
+  }
+  const csv = lines.map(row => row.map(v => '"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+  a.download = 'nacre-vulnerabilities.csv';
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href),1000);
+};
+filter();
+</script>
+</body>
+</html>

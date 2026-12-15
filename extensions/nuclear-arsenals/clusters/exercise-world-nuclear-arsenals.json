@@ -572,6 +572,10 @@
           "type": "has-index-entry"
         },
         {
+          "dest-uuid": "1f322c7f-abee-5e50-8ada-6b5b16aed6d7",
+          "type": "has-index-entry"
+        },
+        {
           "dest-uuid": "38bc0273-5b09-5f11-a263-ab83ce549fe2",
           "type": "has-index-entry"
         }
@@ -580,5 +584,5 @@
       "value": "Nacre Almanac · Edition 1"
     }
   ],
-  "version": 13
+  "version": 14
 }

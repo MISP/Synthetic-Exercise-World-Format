@@ -1,0 +1,9 @@
+{
+  "description": "Fictional Nacre software and hardware advisories under GCVE GNA 65534 with affected and corrected versions, incident references, actor profiles and campaign context.",
+  "icon": "bug",
+  "name": "Synthetic Exercise World - Software and Hardware Vulnerabilities",
+  "namespace": "misp",
+  "type": "exercise-world-vulnerabilities",
+  "uuid": "caf51eff-35b6-5999-a344-8896716a6533",
+  "version": 1
+}

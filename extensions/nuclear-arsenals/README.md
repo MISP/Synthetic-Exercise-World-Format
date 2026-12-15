@@ -81,6 +81,7 @@ The `almanac-edition` record lists one example from each remaining extension. Th
 | [Telecommunications](../telecom/README.md#misp-galaxy) | BlueBridge Networks |
 | [Threat actors](../threat-actors/README.md#misp-galaxy) | TA-700 Obsidian Jackal · exercise profile |
 | [Transport](../transport/README.md#misp-galaxy) | Brinax Island Ferry |
+| [Vulnerabilities](../vulnerabilities/README.md#misp-galaxy) | GCVE-65534-2025-00001 · Reedcut Archive |
 | [Water supply](../water-supply/README.md#misp-galaxy) | Quenari Water District |
 
 The map adapts the Nacre atlas and the flag artwork under [CC BY 4.0](../../LICENSE).

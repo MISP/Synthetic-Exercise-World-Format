@@ -543,6 +543,54 @@ class RelationshipTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "inconsistent shares"):
                     generate.check_response_teams(entries, nodes, edges + [extra], metadata)
 
+    def test_vulnerability_register(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        nodes = data["nodes"]
+        advisories = {u: n for u, n in nodes.items() if n["group"] == generate.VULNERABILITIES}
+        self.assertEqual(Counter(n["kind"] for n in advisories.values()), {"software": 6, "hardware": 6})
+        refs = defaultdict(set)
+        for src, role, dst in data["edges"]:
+            if src in advisories:
+                refs[role].add(dst)
+        self.assertEqual(refs["mentions"], {u for u, n in nodes.items() if n["group"] == generate.ACTORS})
+        self.assertEqual(len(refs["references"]), 24)
+        self.assertEqual(len(refs["affects"]), 6)
+        files = generate.vulnerability_views(data)
+        chart = ElementTree.fromstring(files["vulnerabilities.svg"])
+        self.assertCountEqual([row.get("data-gcve") for row in chart.findall(".//*[@data-gcve]")],
+                              [n["code"] for n in advisories.values()])
+        self.assertIn(files["vulnerabilities.svg"], files["vulnerabilities.html"])
+
+    def test_vulnerability_errors(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        nodes, edges = data["nodes"], data["edges"]
+        metadata = {}
+        for group, _, _, cluster in generate.collections(generate.ROOT):
+            if group == generate.VULNERABILITIES:
+                entries = cluster["values"]
+            metadata.update({v["uuid"]: v["meta"] for v in cluster["values"] if "meta" in v})
+        first = entries[0]
+        for field, value, error in [
+            ("gcve-id", "GCVE-0-2025-00001", "GCVE ID"),
+            ("gcve-id", "GCVE-65534-2024-00001", "GCVE ID"),
+            ("published-date", "2025-01-01", "precedes incident"),
+            ("fixed-version", first["meta"]["affected-version"][0], "invalid versions"),
+        ]:
+            with self.subTest(field=field, value=value):
+                changed = dict(first, meta={**first["meta"], field: [value]})
+                if field == "gcve-id":
+                    changed["value"] = value + " · " + first["meta"]["product"][0]
+                with self.assertRaisesRegex(ValueError, error):
+                    generate.check_vulnerabilities([changed], nodes, edges, metadata)
+        with self.assertRaisesRegex(ValueError, "duplicate GCVE"):
+            generate.check_vulnerabilities([first, first], nodes, edges, metadata)
+        for role, error in [("references", "incident references"), ("mentions", "advisory relationships"),
+                            ("associated-with", "advisory relationships"), ("affects", "microelectronics product")]:
+            with self.subTest(role=role):
+                changed = [e for e in edges if nodes[e[0]]["group"] != generate.VULNERABILITIES or e[1] != role]
+                with self.assertRaisesRegex(ValueError, error):
+                    generate.check_vulnerabilities(entries, nodes, changed, metadata)
+
     def test_all_published_outputs(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
         for filename, body in generate.render(data).items():

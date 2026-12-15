@@ -71,6 +71,8 @@ jobs:
           cmp relationships/attribution.svg _site/relationships/attribution.svg
           cmp relationships/sharing.html _site/relationships/sharing.html
           cmp relationships/sharing.svg _site/relationships/sharing.svg
+          cmp relationships/vulnerabilities.html _site/relationships/vulnerabilities.html
+          cmp relationships/vulnerabilities.svg _site/relationships/vulnerabilities.svg
           cmp relationships/software.svg _site/relationships/software.svg
           cmp relationships/compare.html _site/relationships/compare.html
           cmp relationships/actor-targets.svg _site/relationships/actor-targets.svg
