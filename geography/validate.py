@@ -4,6 +4,7 @@
 import argparse
 import json
 import math
+import re
 from pathlib import Path
 from uuid import UUID
 
@@ -355,23 +356,61 @@ def validate_geometry(geometry):
                 assert (area > 0 if index == 0 else area < 0), geometry
 
 
-def check_atlas(data, write_atlas):
+def country_codes(countries, records):
+    """Check Nacre's user-assigned codes and join flag metadata by country UUID."""
+    fields = ("alpha2", "alpha3", "numeric")
+    by_id = {}
+    seen = {key: set() for key in fields}
+    for name, feature in countries.items():
+        props = feature["properties"]
+        uid = feature["id"]
+        assert props["country"] == name, props
+        assert props["alpha2"] == "X" + name[0].upper(), props
+        assert props["alpha3"] == "X" + name[:2].upper(), props
+        assert re.fullmatch(r"X[A-Z]{2}", props["alpha3"]), props
+        assert re.fullmatch(r"9[0-9]{2}", props["numeric"]), props
+        row = {"name": name, "uuid": uid}
+        for key in fields:
+            value = props[key]
+            assert value not in seen[key], f"{name}: duplicate {key} code {value}"
+            seen[key].add(value)
+            row[key] = value
+        by_id[uid] = row
+
+    flags = set()
+    for entry in records.values():
+        meta = entry["meta"]
+        if meta["entity-type"] != ["country-flag"]:
+            continue
+        uid, = targets(entry, "represents")
+        assert uid in by_id and uid not in flags, entry
+        flags.add(uid)
+        for key in fields:
+            assert meta["country-" + key] == [by_id[uid][key]], entry
+    assert flags == by_id.keys(), "Expected one flag for each country"
+    return sorted(by_id.values(), key=lambda row: row["numeric"])
+
+
+def check_atlas(data, codes, write_atlas):
+    lookup = HERE / "country-codes.json"
     atlas = HERE / "atlas.html"
     source = atlas.read_text(encoding="utf-8")
     before, marker, rest = source.partition(DATA_START)
     embedded, end, after = rest.partition(DATA_END)
     assert marker and end, "Atlas data block is missing"
     if write_atlas:
+        lookup.write_text(json.dumps(codes, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         packed = (HERE / "nacre.geojson").read_text(encoding="utf-8").strip().replace("<", r"\u003c")
         atlas.write_text(before + marker + packed + end + after, encoding="utf-8")
     else:
+        assert load(lookup) == codes, "Run geography/validate.py --write-atlas"
         assert json.loads(embedded) == data, "Run geography/validate.py --write-atlas"
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--base-cluster", type=Path, help="Optional pinned upstream exercise-world.json for country UUID checks")
-    parser.add_argument("--write-atlas", action="store_true", help="Refresh the standalone atlas from nacre.geojson after validation")
+    parser.add_argument("--write-atlas", action="store_true", help="Refresh the standalone atlas and country code lookup after validation")
     args = parser.parse_args()
 
     data = load(HERE / "nacre.geojson")
@@ -516,7 +555,7 @@ def main():
         if props["layer"] != "world" and ident not in records:
             assert props["layer"] == "veyra" and props["placement"] == "cutaway-surface-projection", props
     assert capitals.keys() == countries.keys()
-    check_atlas(data, args.write_atlas)
+    check_atlas(data, country_codes(countries, records), args.write_atlas)
     print(f"Validated {len(features)} geographic features across {len(data['layers'])} layers.")
 
 

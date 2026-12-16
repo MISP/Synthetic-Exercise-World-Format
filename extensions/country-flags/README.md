@@ -29,6 +29,8 @@ Give participants a few status cards labeled only with these flags. Ask them to 
 
 Load the base Synthetic Exercise World, then import the [Galaxy definition](galaxies/exercise-world-country-flags.json) and [cluster collection](clusters/exercise-world-country-flags.json). Use galaxy type `exercise-world-country-flags`. Each `country-flag` cluster uses a `represents` relationship to the existing country UUID. Resolve `meta.flag-path` from the root of the repository at the revision your exercise uses. The canonical country records use the standard `meta.refs` array for published reference URLs.
 
+Each flag carries the [synthetic country codes](../../README.md#synthetic-country-codes) of the country it represents. Read `meta.country-alpha2[0]`, `meta.country-alpha3[0]` and `meta.country-numeric[0]` as strings. For example, the flag of Orinthia carries `XO`, `XOR` and `904`. Join the [JSON lookup](../../geography/country-codes.json) using the `represents` destination UUID.
+
 Country names, capitals, and UUIDs were verified against the original Nacre country records. [MISP Galaxy revision `779b780`](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json)
 
 The flags and atlas adaptation are licensed under CC BY 4.0. [Original atlas](../../images/synthetic_exercise_world_clear_map.svg) · [License](../../LICENSE)

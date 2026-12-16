@@ -221,7 +221,7 @@ def build_site(work, readme, revision, title, subtitle, pdf):
     patterns = [
         "images/*", "extensions/**/*.svg", "extensions/**/*.json", "clusters/*.json",
         "galaxies/*.json", "misp-exercise/examples/*", "misp-exercise/figures/*",
-        "geography/atlas.html", "geography/nacre.geojson", "relationships/*.svg",
+        "geography/atlas.html", "geography/nacre.geojson", "geography/country-codes.json", "relationships/*.svg",
         *RELATIONSHIP_PAGES,
         "relationships/base.json", "relationships/attack.json", "relationships/report-discrepancies.json",
     ]
