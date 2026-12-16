@@ -351,6 +351,10 @@ Select a preview to open its full-size SVG. Each extension guide includes a tabl
 
 The [documentation workflow](https://github.com/MISP/Synthetic-Exercise-World-Format/actions/workflows/documentation-pdf.yml) builds both formats on pull requests and publishes from `main` to GitHub Pages. Each build uploads the PDF as `synthetic-exercise-world-pdf` and the complete site as `github-pages`.
 
+**Publishing setup.** In [Settings → Pages](https://github.com/MISP/Synthetic-Exercise-World-Format/settings/pages), under **Build and deployment**, set **Source** to **GitHub Actions**. Selecting **Deploy from a branch** also starts GitHub’s built-in `pages build and deployment` workflow. Its Jekyll output can replace the Quarto book and PDF.
+
+If both workflows ran for the same commit, check the Quarto workflow’s `deploy` job. If its live site and PDF checks passed and the book is current, no retry is needed. To restore the book after correcting the source, run **Build Quarto HTML and PDF documentation** on `main` from the Actions tab.
+
 To build both formats locally, install Python 3.9 or later and Quarto 1.9.38, then run these commands from the repository root.
 
 ```sh
