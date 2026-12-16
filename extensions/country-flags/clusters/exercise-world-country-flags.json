@@ -18,6 +18,15 @@
         "coordinate-reference": [
           "nacre-atlas-v1"
         ],
+        "country-alpha2": [
+          "XA"
+        ],
+        "country-alpha3": [
+          "XAS"
+        ],
+        "country-numeric": [
+          "901"
+        ],
         "entity-type": [
           "country-flag"
         ],
@@ -48,6 +57,15 @@
         ],
         "coordinate-reference": [
           "nacre-atlas-v1"
+        ],
+        "country-alpha2": [
+          "XV"
+        ],
+        "country-alpha3": [
+          "XVE"
+        ],
+        "country-numeric": [
+          "905"
         ],
         "entity-type": [
           "country-flag"
@@ -80,6 +98,15 @@
         "coordinate-reference": [
           "nacre-atlas-v1"
         ],
+        "country-alpha2": [
+          "XO"
+        ],
+        "country-alpha3": [
+          "XOR"
+        ],
+        "country-numeric": [
+          "904"
+        ],
         "entity-type": [
           "country-flag"
         ],
@@ -110,6 +137,15 @@
         ],
         "coordinate-reference": [
           "nacre-atlas-v1"
+        ],
+        "country-alpha2": [
+          "XC"
+        ],
+        "country-alpha3": [
+          "XCA"
+        ],
+        "country-numeric": [
+          "903"
         ],
         "entity-type": [
           "country-flag"
@@ -142,6 +178,15 @@
         "coordinate-reference": [
           "nacre-atlas-v1"
         ],
+        "country-alpha2": [
+          "XN"
+        ],
+        "country-alpha3": [
+          "XNE"
+        ],
+        "country-numeric": [
+          "908"
+        ],
         "entity-type": [
           "country-flag"
         ],
@@ -172,6 +217,15 @@
         ],
         "coordinate-reference": [
           "nacre-atlas-v1"
+        ],
+        "country-alpha2": [
+          "XT"
+        ],
+        "country-alpha3": [
+          "XTH"
+        ],
+        "country-numeric": [
+          "906"
         ],
         "entity-type": [
           "country-flag"
@@ -204,6 +258,15 @@
         "coordinate-reference": [
           "nacre-atlas-v1"
         ],
+        "country-alpha2": [
+          "XI"
+        ],
+        "country-alpha3": [
+          "XIL"
+        ],
+        "country-numeric": [
+          "907"
+        ],
         "entity-type": [
           "country-flag"
         ],
@@ -234,6 +297,15 @@
         ],
         "coordinate-reference": [
           "nacre-atlas-v1"
+        ],
+        "country-alpha2": [
+          "XB"
+        ],
+        "country-alpha3": [
+          "XBR"
+        ],
+        "country-numeric": [
+          "909"
         ],
         "entity-type": [
           "country-flag"
@@ -266,6 +338,15 @@
         "coordinate-reference": [
           "nacre-atlas-v1"
         ],
+        "country-alpha2": [
+          "XS"
+        ],
+        "country-alpha3": [
+          "XSO"
+        ],
+        "country-numeric": [
+          "902"
+        ],
         "entity-type": [
           "country-flag"
         ],
@@ -297,6 +378,15 @@
         "coordinate-reference": [
           "nacre-atlas-v1"
         ],
+        "country-alpha2": [
+          "XQ"
+        ],
+        "country-alpha3": [
+          "XQU"
+        ],
+        "country-numeric": [
+          "910"
+        ],
         "entity-type": [
           "country-flag"
         ],
@@ -320,5 +410,5 @@
       "value": "Flag of Quenari League"
     }
   ],
-  "version": 2
+  "version": 3
 }

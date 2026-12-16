@@ -57,6 +57,25 @@ This means a tool can group companies and threat actors by fictional country wit
 | Soreth Dominion | Soreth Prime | Polar logistics nation | Food | 3 | 2 |
 | Quenari League | Quenari Prime | Equatorial agri-tech alliance | Media | 3 | 2 |
 
+## Synthetic country codes
+
+Nacre uses the three ISO 3166-1 formats for its ten countries. These are local exercise codes from the [ISO user-assigned ranges](https://www.iso.org/glossary-for-iso-3166.html). ISO does not assign them to Nacre. Exchange the [country code table](geography/country-codes.json) with participants because other projects may reuse the same codes.
+
+| Country | Alpha-2 | Alpha-3 | Numeric |
+|---|---|---|---|
+| Asterin Union | XA | XAS | 901 |
+| Soreth Dominion | XS | XSO | 902 |
+| Caelum Protectorate | XC | XCA | 903 |
+| Orinthia | XO | XOR | 904 |
+| Velkar Republic | XV | XVE | 905 |
+| Thyros Commonwealth | XT | XTH | 906 |
+| Ilyndor | XI | XIL | 907 |
+| Neruva Federation | XN | XNE | 908 |
+| Brinax Collective | XB | XBR | 909 |
+| Quenari League | XQ | XQU | 910 |
+
+The letters after `X` come from the start of the country name. Numeric codes follow the [map index](#country-index), starting at `901`. Keep the codes as strings and use the country UUID to join the table to the base MISP Galaxy. For example, an exercise report with `XIL` identifies Ilyndor. Search for `XI`, `XIL` or `907` in the [atlas](geography/atlas.html) to find its capital and sites.
+
 ## Synthetic Exercise World Format JSON
 
 The JSON format follows the standard MISP galaxy structure, making it directly compatible with tools and platforms that already support [MISP galaxy](https://misp-galaxy.org/) definitions. This allows the Synthetic Exercise World data to be loaded, shared, and reused without requiring a custom parser or dedicated data model. As a result, countries, companies, and threat actors from the synthetic dataset can be integrated into existing MISP-compatible workflows for exercises, documentation, testing, and training.

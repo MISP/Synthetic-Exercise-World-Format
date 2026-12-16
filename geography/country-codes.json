@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Asterin Union",
+    "uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+    "alpha2": "XA",
+    "alpha3": "XAS",
+    "numeric": "901"
+  },
+  {
+    "name": "Soreth Dominion",
+    "uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+    "alpha2": "XS",
+    "alpha3": "XSO",
+    "numeric": "902"
+  },
+  {
+    "name": "Caelum Protectorate",
+    "uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+    "alpha2": "XC",
+    "alpha3": "XCA",
+    "numeric": "903"
+  },
+  {
+    "name": "Orinthia",
+    "uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+    "alpha2": "XO",
+    "alpha3": "XOR",
+    "numeric": "904"
+  },
+  {
+    "name": "Velkar Republic",
+    "uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+    "alpha2": "XV",
+    "alpha3": "XVE",
+    "numeric": "905"
+  },
+  {
+    "name": "Thyros Commonwealth",
+    "uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+    "alpha2": "XT",
+    "alpha3": "XTH",
+    "numeric": "906"
+  },
+  {
+    "name": "Ilyndor",
+    "uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+    "alpha2": "XI",
+    "alpha3": "XIL",
+    "numeric": "907"
+  },
+  {
+    "name": "Neruva Federation",
+    "uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+    "alpha2": "XN",
+    "alpha3": "XNE",
+    "numeric": "908"
+  },
+  {
+    "name": "Brinax Collective",
+    "uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+    "alpha2": "XB",
+    "alpha3": "XBR",
+    "numeric": "909"
+  },
+  {
+    "name": "Quenari League",
+    "uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+    "alpha2": "XQ",
+    "alpha3": "XQU",
+    "numeric": "910"
+  }
+]

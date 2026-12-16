@@ -2,6 +2,12 @@
 
 The atlas registers country boundaries, capitals, and extension features to the latitude and longitude grid printed on the clear Nacre map. The [GeoJSON](nacre.geojson) covers 386 features across 26 layers. Open the [standalone atlas](atlas.html) in a browser to filter layers, search for a feature, and inspect its coordinates or endpoints. Browsers that require HTTP can load the atlas through `python3 -m http.server --directory geography` from the repository root.
 
+## Country codes
+
+Search for a complete [synthetic country code](../README.md#synthetic-country-codes) to list that country, its capital and features registered there. For example, `XA`, `XAS` and `901` all select Asterin Union. Letter case is ignored. The details panel shows the three codes in alpha-2, alpha-3 and numeric order.
+
+The [JSON lookup](country-codes.json) lists each country's `name`, `uuid`, `alpha2`, `alpha3` and `numeric`. Its UUID matches the country polygon’s `Feature.id` and the base MISP country record. The three code strings live on the polygon in `properties`. Other features inherit them in the viewer through `properties.country`. Offshore features that only name a nearby country have no assigned codes.
+
 ## Rotating Nacre
 
 [Watch one rotation of Nacre](../images/planet_nacre_rotation.mp4) (MP4, 16 seconds). The renderer treats the [unlabelled painting](../images/planet_nacre.png) as a 2:1 map covering 360° of longitude and 180° of latitude. It projects the full image onto a sphere. Features appear narrower near the edge as they turn away from the viewer.
@@ -55,7 +61,7 @@ The local base layer gives upstream country records their geometry through the e
 
 ## Updating the atlas
 
-Edit the GeoJSON and any affected Galaxy metadata together. Run these commands from the repository root to check the geometry, UUIDs, endpoints, and metadata, then refresh the standalone browser copy.
+Edit the GeoJSON and any affected Galaxy metadata together. Run these commands from the repository root to check the geometry, UUIDs, endpoints, and metadata, then refresh the standalone browser copy and country code lookup.
 
 ```sh
 python3 geography/validate.py --write-atlas

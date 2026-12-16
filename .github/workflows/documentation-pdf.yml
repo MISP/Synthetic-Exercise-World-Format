@@ -31,7 +31,9 @@ jobs:
           tinytex: false
 
       - name: Check geographic data and standalone atlas
-        run: python3 geography/validate.py
+        run: |
+          python3 geography/validate.py
+          python3 -B -m unittest geography.test_validate
 
       - name: Check relationship graph and explorer
         run: |
@@ -85,6 +87,7 @@ jobs:
           cmp images/planet_nacre_rotation.mp4 _site/images/planet_nacre_rotation.mp4
           cmp geography/atlas.html _site/geography/atlas.html
           cmp geography/nacre.geojson _site/geography/nacre.geojson
+          cmp geography/country-codes.json _site/geography/country-codes.json
 
       - name: Record the relationship graph checksum
         id: overview
