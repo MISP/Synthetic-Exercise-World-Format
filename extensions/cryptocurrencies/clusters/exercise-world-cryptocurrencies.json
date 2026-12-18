@@ -1,0 +1,1529 @@
+{
+  "authors": [
+    "MISP Project"
+  ],
+  "category": "context",
+  "description": "Fictional cryptocurrencies, exchanges, wallets and ransomware payment records for Nacre. Compare payment evidence and actor attribution with separate money laundering reviews.",
+  "name": "Synthetic Exercise World - Cryptocurrencies",
+  "source": "https://github.com/MISP/Synthetic-Exercise-World-Format",
+  "type": "exercise-world-cryptocurrencies",
+  "uuid": "477c7efc-f972-52fd-8bb2-53cf488bf60f",
+  "values": [
+    {
+      "description": "A digital currency used by island cooperatives to settle member invoices.",
+      "meta": {
+        "crypto-id": [
+          "CC-01"
+        ],
+        "entity-type": [
+          "cryptocurrency"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "symbol": [
+          "NSHG"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "2cec0b6a-0172-5804-8fe0-0e2642c86f70",
+          "type": "supported-by"
+        },
+        {
+          "dest-uuid": "053978fe-1712-5167-9f68-310659c55aa6",
+          "type": "supported-by"
+        },
+        {
+          "dest-uuid": "c6ee77dc-9223-5fb2-928a-13b32d40100a",
+          "type": "supported-by"
+        },
+        {
+          "dest-uuid": "fd4dea8b-dc8d-5991-a3df-61ebd3987828",
+          "type": "supported-by"
+        }
+      ],
+      "uuid": "f8a8223e-0d9c-5a8f-bb2d-aba5c10d7673",
+      "value": "CC-01 · Shoreglass"
+    },
+    {
+      "description": "A digital token for subscription and archive services in Nacre.",
+      "meta": {
+        "crypto-id": [
+          "CC-02"
+        ],
+        "entity-type": [
+          "cryptocurrency"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "symbol": [
+          "NKLF"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "2cec0b6a-0172-5804-8fe0-0e2642c86f70",
+          "type": "supported-by"
+        },
+        {
+          "dest-uuid": "053978fe-1712-5167-9f68-310659c55aa6",
+          "type": "supported-by"
+        },
+        {
+          "dest-uuid": "5c6ca889-b7d7-57f5-9f63-46ec4836e8ee",
+          "type": "supported-by"
+        },
+        {
+          "dest-uuid": "32320777-9ea6-5d8a-be34-5f27a700fc4b",
+          "type": "supported-by"
+        }
+      ],
+      "uuid": "09fde6aa-80dc-5ad3-8162-2acb0b199615",
+      "value": "CC-02 · Kiteleaf"
+    },
+    {
+      "description": "An accounting token used by merchants in the river ports.",
+      "meta": {
+        "crypto-id": [
+          "CC-03"
+        ],
+        "entity-type": [
+          "cryptocurrency"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "symbol": [
+          "NRLS"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "5c6ca889-b7d7-57f5-9f63-46ec4836e8ee",
+          "type": "supported-by"
+        },
+        {
+          "dest-uuid": "32320777-9ea6-5d8a-be34-5f27a700fc4b",
+          "type": "supported-by"
+        },
+        {
+          "dest-uuid": "c6ee77dc-9223-5fb2-928a-13b32d40100a",
+          "type": "supported-by"
+        },
+        {
+          "dest-uuid": "fd4dea8b-dc8d-5991-a3df-61ebd3987828",
+          "type": "supported-by"
+        }
+      ],
+      "uuid": "79724bb5-48f4-5ce6-9e8a-696c4591f096",
+      "value": "CC-03 · Rillstone"
+    },
+    {
+      "description": "Serves orchard cooperatives and their members.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Quenari League",
+        "crypto-id": [
+          "EX-01"
+        ],
+        "entity-type": [
+          "cryptocurrency-exchange"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "54670ad5-49fe-4d0c-8a81-84b06a8b5050"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "da0a406f-7ce7-5aac-b2f8-5a6f06b05844",
+          "type": "business-relations"
+        },
+        {
+          "dest-uuid": "2db87a43-32bf-5e76-8b32-f880457a2a7a",
+          "type": "regulated-by"
+        },
+        {
+          "dest-uuid": "f8a8223e-0d9c-5a8f-bb2d-aba5c10d7673",
+          "type": "supports"
+        },
+        {
+          "dest-uuid": "09fde6aa-80dc-5ad3-8162-2acb0b199615",
+          "type": "supports"
+        },
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "operates-from"
+        }
+      ],
+      "uuid": "2cec0b6a-0172-5804-8fe0-0e2642c86f70",
+      "value": "EX-01 · Canopy Market"
+    },
+    {
+      "description": "Exercise ledger reference for a custodial wallet at Canopy Market. The identifier cannot receive funds.",
+      "meta": {
+        "crypto-id": [
+          "CW-01"
+        ],
+        "custody": [
+          "exchange"
+        ],
+        "entity-type": [
+          "cryptocurrency-wallet"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f8a8223e-0d9c-5a8f-bb2d-aba5c10d7673",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2cec0b6a-0172-5804-8fe0-0e2642c86f70",
+          "type": "hosted-by"
+        }
+      ],
+      "uuid": "f6d70126-ab5d-5dfa-9550-2ebd50963940",
+      "value": "CW-01 · Glass Ledger destination"
+    },
+    {
+      "description": "The cooperative supplied a receipt for its ransomware payment. A separate tribunal finding attributes the demand to TA-701.",
+      "meta": {
+        "attribution": [
+          "confirmed"
+        ],
+        "crypto-id": [
+          "RD-01"
+        ],
+        "demand-date": [
+          "2025-10-02"
+        ],
+        "entity-type": [
+          "ransomware-demand"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "payment-status": [
+          "paid"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "requested-units": [
+          "84"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f6d70126-ab5d-5dfa-9550-2ebd50963940",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "80b3aebd-cb37-534b-ae17-7c6f196a045a",
+          "type": "attributed-to"
+        }
+      ],
+      "uuid": "1a1ce09a-fcef-534e-8633-33a77e8097fe",
+      "value": "RD-01 · Glass Ledger"
+    },
+    {
+      "description": "Exercise ledger reference for a self-custodied payer wallet. The identifier cannot receive funds.",
+      "meta": {
+        "crypto-id": [
+          "CW-10"
+        ],
+        "custody": [
+          "self"
+        ],
+        "entity-type": [
+          "cryptocurrency-wallet"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f8a8223e-0d9c-5a8f-bb2d-aba5c10d7673",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "561ad56b-10e2-59e3-9ba9-4da70caf9ae3",
+          "type": "sends"
+        }
+      ],
+      "uuid": "725f0bb9-e8b9-59df-9c68-c1d2f78b930d",
+      "value": "CW-10 · Glass Ledger payer"
+    },
+    {
+      "description": "The payer and custodian independently confirmed the credit against the demand. The receipt establishes the transfer only.",
+      "meta": {
+        "crypto-id": [
+          "RP-01"
+        ],
+        "entity-type": [
+          "ransomware-payment"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "settled-units": [
+          "84"
+        ],
+        "settlement-date": [
+          "2025-10-03"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f6d70126-ab5d-5dfa-9550-2ebd50963940",
+          "type": "sends-to"
+        },
+        {
+          "dest-uuid": "f8a8223e-0d9c-5a8f-bb2d-aba5c10d7673",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1a1ce09a-fcef-534e-8633-33a77e8097fe",
+          "type": "references"
+        }
+      ],
+      "uuid": "561ad56b-10e2-59e3-9ba9-4da70caf9ae3",
+      "value": "RP-01 · Glass Ledger receipt"
+    },
+    {
+      "description": "The confiscation schedule includes this wallet among the assets in the Copper Loom Circle finding. The schedule does not identify which credits were proceeds.",
+      "meta": {
+        "audience": [
+          "bank and regulator"
+        ],
+        "crypto-id": [
+          "WR-01"
+        ],
+        "entity-type": [
+          "wallet-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "confirmed"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-11-21"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f6d70126-ab5d-5dfa-9550-2ebd50963940",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "563e25fd-1898-552f-9974-a2c4020097b6",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "c38dd7d5-46e8-5283-94fd-4422905ca9cf",
+          "type": "identifies"
+        }
+      ],
+      "uuid": "246079ca-416b-5bd6-a81b-0b3e2079cdcd",
+      "value": "WR-01 · Canopy Market wallet review"
+    },
+    {
+      "description": "Handles custody for independent publishers.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Ilyndor",
+        "crypto-id": [
+          "EX-02"
+        ],
+        "entity-type": [
+          "cryptocurrency-exchange"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "1e875520-fb3e-4d26-a982-44a5fb7f9375"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "5e201bd3-e311-51c0-9a47-ead2ad755c2f",
+          "type": "business-relations"
+        },
+        {
+          "dest-uuid": "21067771-24c4-5816-8707-d7862a751966",
+          "type": "regulated-by"
+        },
+        {
+          "dest-uuid": "f8a8223e-0d9c-5a8f-bb2d-aba5c10d7673",
+          "type": "supports"
+        },
+        {
+          "dest-uuid": "09fde6aa-80dc-5ad3-8162-2acb0b199615",
+          "type": "supports"
+        },
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "operates-from"
+        }
+      ],
+      "uuid": "053978fe-1712-5167-9f68-310659c55aa6",
+      "value": "EX-02 · Meridian Desk"
+    },
+    {
+      "description": "Exercise ledger reference for a custodial wallet at Meridian Desk. The identifier cannot receive funds.",
+      "meta": {
+        "crypto-id": [
+          "CW-02"
+        ],
+        "custody": [
+          "exchange"
+        ],
+        "entity-type": [
+          "cryptocurrency-wallet"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f8a8223e-0d9c-5a8f-bb2d-aba5c10d7673",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "053978fe-1712-5167-9f68-310659c55aa6",
+          "type": "hosted-by"
+        }
+      ],
+      "uuid": "95cff4e7-19e8-5f38-b953-fe14213e0ab6",
+      "value": "CW-02 · Winter Catalogue destination"
+    },
+    {
+      "description": "Exercise ledger reference for a custodial wallet at Meridian Desk. The identifier cannot receive funds.",
+      "meta": {
+        "crypto-id": [
+          "CW-07"
+        ],
+        "custody": [
+          "exchange"
+        ],
+        "entity-type": [
+          "cryptocurrency-wallet"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f8a8223e-0d9c-5a8f-bb2d-aba5c10d7673",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "053978fe-1712-5167-9f68-310659c55aa6",
+          "type": "hosted-by"
+        }
+      ],
+      "uuid": "0de9b3bc-ea68-591e-b023-8de4715e5a94",
+      "value": "CW-07 · Meridian Desk review wallet"
+    },
+    {
+      "description": "The publisher declined the ransomware demand. An unverified statement names TA-711. The signature alone reads Silver Mantis.",
+      "meta": {
+        "attribution": [
+          "unresolved"
+        ],
+        "crypto-id": [
+          "RD-02"
+        ],
+        "demand-date": [
+          "2025-10-04"
+        ],
+        "entity-type": [
+          "ransomware-demand"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "payment-status": [
+          "unpaid"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "requested-units": [
+          "50"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "95cff4e7-19e8-5f38-b953-fe14213e0ab6",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "270cb30a-a47a-5f06-bcdc-e96fdb166643",
+          "type": "suspected-link"
+        }
+      ],
+      "uuid": "3557ef79-7b48-592e-8146-24f599364294",
+      "value": "RD-02 · Winter Catalogue"
+    },
+    {
+      "description": "The declarations in the Fenmark Ring inquiry cite a different wallet at the exchange. Its beneficial owner remains unverified.",
+      "meta": {
+        "audience": [
+          "bank and regulator"
+        ],
+        "crypto-id": [
+          "WR-02"
+        ],
+        "entity-type": [
+          "wallet-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "under review"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-11-22"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "0de9b3bc-ea68-591e-b023-8de4715e5a94",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "240ac12c-e505-5369-a6e9-53d62d33955a",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "06c01c41-1225-521f-af62-94decfe29e05",
+          "type": "suspected-link"
+        }
+      ],
+      "uuid": "426de672-a18a-5646-9189-0b32e9a0c839",
+      "value": "WR-02 · Meridian Desk wallet review"
+    },
+    {
+      "description": "Maintains a market for island merchants.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Orinthia",
+        "crypto-id": [
+          "EX-03"
+        ],
+        "entity-type": [
+          "cryptocurrency-exchange"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "74d2286a-1b87-4984-8dd1-c5bd466ecca5"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "464c8f67-aab2-5d1b-9c9c-97e72e46ddd5",
+          "type": "business-relations"
+        },
+        {
+          "dest-uuid": "0ebac4d7-1758-5def-95d6-1233f12fa5c1",
+          "type": "regulated-by"
+        },
+        {
+          "dest-uuid": "09fde6aa-80dc-5ad3-8162-2acb0b199615",
+          "type": "supports"
+        },
+        {
+          "dest-uuid": "79724bb5-48f4-5ce6-9e8a-696c4591f096",
+          "type": "supports"
+        },
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "operates-from"
+        }
+      ],
+      "uuid": "5c6ca889-b7d7-57f5-9f63-46ec4836e8ee",
+      "value": "EX-03 · Bell Shoal"
+    },
+    {
+      "description": "Exercise ledger reference for a custodial wallet at Bell Shoal. The identifier cannot receive funds.",
+      "meta": {
+        "crypto-id": [
+          "CW-03"
+        ],
+        "custody": [
+          "exchange"
+        ],
+        "entity-type": [
+          "cryptocurrency-wallet"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "09fde6aa-80dc-5ad3-8162-2acb0b199615",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "5c6ca889-b7d7-57f5-9f63-46ec4836e8ee",
+          "type": "hosted-by"
+        }
+      ],
+      "uuid": "922c1ccd-e80f-541c-a336-2df2186fd090",
+      "value": "CW-03 · Bell Archive destination"
+    },
+    {
+      "description": "An archive supplied its payment receipt. The adjudicator attributed the ransomware demand to TA-706 after reviewing the correspondence.",
+      "meta": {
+        "attribution": [
+          "confirmed"
+        ],
+        "crypto-id": [
+          "RD-03"
+        ],
+        "demand-date": [
+          "2025-10-06"
+        ],
+        "entity-type": [
+          "ransomware-demand"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "payment-status": [
+          "paid"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "requested-units": [
+          "120"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "922c1ccd-e80f-541c-a336-2df2186fd090",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "dd3440e2-e19e-5529-8aee-a8e59c4180d8",
+          "type": "attributed-to"
+        }
+      ],
+      "uuid": "1065226e-cd26-5359-9059-cd770942b950",
+      "value": "RD-03 · Bell Archive"
+    },
+    {
+      "description": "Exercise ledger reference for a self-custodied payer wallet. The identifier cannot receive funds.",
+      "meta": {
+        "crypto-id": [
+          "CW-11"
+        ],
+        "custody": [
+          "self"
+        ],
+        "entity-type": [
+          "cryptocurrency-wallet"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "09fde6aa-80dc-5ad3-8162-2acb0b199615",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "e5433cf6-1304-5433-a716-19e194b72525",
+          "type": "sends"
+        }
+      ],
+      "uuid": "8842b547-35de-5db2-82fd-d2b6c3220e3f",
+      "value": "CW-11 · Bell Archive payer"
+    },
+    {
+      "description": "The payer and custodian independently confirmed the credit against the demand. The receipt establishes the transfer only.",
+      "meta": {
+        "crypto-id": [
+          "RP-03"
+        ],
+        "entity-type": [
+          "ransomware-payment"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "settled-units": [
+          "120"
+        ],
+        "settlement-date": [
+          "2025-10-07"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "922c1ccd-e80f-541c-a336-2df2186fd090",
+          "type": "sends-to"
+        },
+        {
+          "dest-uuid": "09fde6aa-80dc-5ad3-8162-2acb0b199615",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1065226e-cd26-5359-9059-cd770942b950",
+          "type": "references"
+        }
+      ],
+      "uuid": "e5433cf6-1304-5433-a716-19e194b72525",
+      "value": "RP-03 · Bell Archive receipt"
+    },
+    {
+      "description": "The court schedule for the Lacquer Finch ruling names this wallet. It leaves the source of each individual credit open.",
+      "meta": {
+        "audience": [
+          "bank and regulator"
+        ],
+        "crypto-id": [
+          "WR-03"
+        ],
+        "entity-type": [
+          "wallet-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "confirmed"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-11-23"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "922c1ccd-e80f-541c-a336-2df2186fd090",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "d2382c54-f5cf-50bc-a401-7a5ecb11c027",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "a2846720-c1de-58f1-a3ff-347c1443af91",
+          "type": "identifies"
+        }
+      ],
+      "uuid": "c90c2dc1-6be5-55f9-9f82-ee630e835af1",
+      "value": "WR-03 · Bell Shoal wallet review"
+    },
+    {
+      "description": "Provides custody for plateau trading societies.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Caelum Protectorate",
+        "crypto-id": [
+          "EX-04"
+        ],
+        "entity-type": [
+          "cryptocurrency-exchange"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "4a600b9f-b843-446f-a234-415aded47e1b"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "40e99bc0-1cb0-5b97-b709-e1bf997df588",
+          "type": "business-relations"
+        },
+        {
+          "dest-uuid": "7708628d-72f4-50b7-8bbc-37db0e7aaf4e",
+          "type": "regulated-by"
+        },
+        {
+          "dest-uuid": "09fde6aa-80dc-5ad3-8162-2acb0b199615",
+          "type": "supports"
+        },
+        {
+          "dest-uuid": "79724bb5-48f4-5ce6-9e8a-696c4591f096",
+          "type": "supports"
+        },
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "operates-from"
+        }
+      ],
+      "uuid": "32320777-9ea6-5d8a-be34-5f27a700fc4b",
+      "value": "EX-04 · Summit Register"
+    },
+    {
+      "description": "Exercise ledger reference for a custodial wallet at Summit Register. The identifier cannot receive funds.",
+      "meta": {
+        "crypto-id": [
+          "CW-04"
+        ],
+        "custody": [
+          "exchange"
+        ],
+        "entity-type": [
+          "cryptocurrency-wallet"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "09fde6aa-80dc-5ad3-8162-2acb0b199615",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "32320777-9ea6-5d8a-be34-5f27a700fc4b",
+          "type": "hosted-by"
+        }
+      ],
+      "uuid": "213b006b-0472-5e41-a80c-0e6ecc4ed816",
+      "value": "CW-04 · Cloud Lease destination"
+    },
+    {
+      "description": "Exercise ledger reference for a custodial wallet at Summit Register. The identifier cannot receive funds.",
+      "meta": {
+        "crypto-id": [
+          "CW-08"
+        ],
+        "custody": [
+          "exchange"
+        ],
+        "entity-type": [
+          "cryptocurrency-wallet"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "09fde6aa-80dc-5ad3-8162-2acb0b199615",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "32320777-9ea6-5d8a-be34-5f27a700fc4b",
+          "type": "hosted-by"
+        }
+      ],
+      "uuid": "3b53559a-b4bb-5f14-bd7a-cdc92a8a7508",
+      "value": "CW-08 · Summit Register review wallet"
+    },
+    {
+      "description": "A tenant supplied an image of a purported ransomware receipt. The exchange could not confirm the credit. A tentative attribution to TA-716 remains unverified.",
+      "meta": {
+        "attribution": [
+          "unresolved"
+        ],
+        "crypto-id": [
+          "RD-04"
+        ],
+        "demand-date": [
+          "2025-10-08"
+        ],
+        "entity-type": [
+          "ransomware-demand"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "payment-status": [
+          "disputed"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "requested-units": [
+          "120"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "213b006b-0472-5e41-a80c-0e6ecc4ed816",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "4411fb6c-cfeb-5a92-a28d-1f00cfbb1a5f",
+          "type": "suspected-link"
+        }
+      ],
+      "uuid": "3e3bd07f-ea5d-5fa4-aae1-c427a9794ed3",
+      "value": "RD-04 · Cloud Lease"
+    },
+    {
+      "description": "A correction removed Basalt Choir from the wallet file after a copied identity was discovered.",
+      "meta": {
+        "audience": [
+          "bank and regulator"
+        ],
+        "crypto-id": [
+          "WR-04"
+        ],
+        "entity-type": [
+          "wallet-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "excluded"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-11-24"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3b53559a-b4bb-5f14-bd7a-cdc92a8a7508",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "87d0871f-f501-5cec-9382-a96d0940f3cb",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "aa5f6512-e920-516c-8878-fbb1a1673128",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "f051a093-d1a3-59d6-a3f7-1c27afa83858",
+      "value": "WR-04 · Summit Register wallet review"
+    },
+    {
+      "description": "Serves river merchants and local broadcasters.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Neruva Federation",
+        "crypto-id": [
+          "EX-05"
+        ],
+        "entity-type": [
+          "cryptocurrency-exchange"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cfe1b22e-38b5-4077-bb90-b2bc5fedb965"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4fe6cd0f-6340-5cd4-9f7d-f9b60ed9f781",
+          "type": "business-relations"
+        },
+        {
+          "dest-uuid": "0c76e163-2b3a-5cc0-b1be-4da0099b576b",
+          "type": "regulated-by"
+        },
+        {
+          "dest-uuid": "79724bb5-48f4-5ce6-9e8a-696c4591f096",
+          "type": "supports"
+        },
+        {
+          "dest-uuid": "f8a8223e-0d9c-5a8f-bb2d-aba5c10d7673",
+          "type": "supports"
+        },
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "operates-from"
+        }
+      ],
+      "uuid": "c6ee77dc-9223-5fb2-928a-13b32d40100a",
+      "value": "EX-05 · Silt Quay"
+    },
+    {
+      "description": "Exercise ledger reference for a custodial wallet at Silt Quay. The identifier cannot receive funds.",
+      "meta": {
+        "crypto-id": [
+          "CW-05"
+        ],
+        "custody": [
+          "exchange"
+        ],
+        "entity-type": [
+          "cryptocurrency-wallet"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "79724bb5-48f4-5ce6-9e8a-696c4591f096",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c6ee77dc-9223-5fb2-928a-13b32d40100a",
+          "type": "hosted-by"
+        }
+      ],
+      "uuid": "f2094132-3efc-54cb-ba71-3f6cb0b8830e",
+      "value": "CW-05 · Harbour Reel destination"
+    },
+    {
+      "description": "A broadcaster rejected a ransomware demand. A witness retracted the identification and an independent review ruled out TA-709.",
+      "meta": {
+        "attribution": [
+          "excluded"
+        ],
+        "crypto-id": [
+          "RD-05"
+        ],
+        "demand-date": [
+          "2025-10-10"
+        ],
+        "entity-type": [
+          "ransomware-demand"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "payment-status": [
+          "unpaid"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "requested-units": [
+          "35"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f2094132-3efc-54cb-ba71-3f6cb0b8830e",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "49bde2da-ab2d-5ee6-86c2-6128345c5b4a",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "e118c3dd-3f6a-51ff-95db-0df53ee15bd4",
+      "value": "RD-05 · Harbour Reel"
+    },
+    {
+      "description": "The endorsement dispute names the wallet. The bank has yet to resolve the Mirror Wharf ownership claim.",
+      "meta": {
+        "audience": [
+          "bank and regulator"
+        ],
+        "crypto-id": [
+          "WR-05"
+        ],
+        "entity-type": [
+          "wallet-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "under review"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-11-25"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f2094132-3efc-54cb-ba71-3f6cb0b8830e",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "20fb8f1e-a742-5858-95ae-fbd1bc2f55b7",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "777a2493-44ba-5da5-83b7-be2a7df8de53",
+          "type": "suspected-link"
+        }
+      ],
+      "uuid": "0ad5bb0e-b64f-5043-b050-7f0396ed1adf",
+      "value": "WR-05 · Silt Quay wallet review"
+    },
+    {
+      "description": "Provides conversion and custody for independent studios.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Velkar Republic",
+        "crypto-id": [
+          "EX-06"
+        ],
+        "entity-type": [
+          "cryptocurrency-exchange"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "e4cd09cc-7be7-46ef-8989-5b9a812b49fe"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "0d20588a-330e-5287-b034-1bf679b552b4",
+          "type": "business-relations"
+        },
+        {
+          "dest-uuid": "ac6055a0-c665-53cd-b787-d875f50f8977",
+          "type": "regulated-by"
+        },
+        {
+          "dest-uuid": "79724bb5-48f4-5ce6-9e8a-696c4591f096",
+          "type": "supports"
+        },
+        {
+          "dest-uuid": "f8a8223e-0d9c-5a8f-bb2d-aba5c10d7673",
+          "type": "supports"
+        },
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "operates-from"
+        }
+      ],
+      "uuid": "fd4dea8b-dc8d-5991-a3df-61ebd3987828",
+      "value": "EX-06 · Spindle Exchange"
+    },
+    {
+      "description": "Exercise ledger reference for a custodial wallet at Spindle Exchange. The identifier cannot receive funds.",
+      "meta": {
+        "crypto-id": [
+          "CW-06"
+        ],
+        "custody": [
+          "exchange"
+        ],
+        "entity-type": [
+          "cryptocurrency-wallet"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "79724bb5-48f4-5ce6-9e8a-696c4591f096",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "fd4dea8b-dc8d-5991-a3df-61ebd3987828",
+          "type": "hosted-by"
+        }
+      ],
+      "uuid": "3ab99895-0427-5f24-83bd-e77b21550f21",
+      "value": "CW-06 · Loom Studio destination"
+    },
+    {
+      "description": "Exercise ledger reference for a custodial wallet at Spindle Exchange. The identifier cannot receive funds.",
+      "meta": {
+        "crypto-id": [
+          "CW-09"
+        ],
+        "custody": [
+          "exchange"
+        ],
+        "entity-type": [
+          "cryptocurrency-wallet"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "79724bb5-48f4-5ce6-9e8a-696c4591f096",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "fd4dea8b-dc8d-5991-a3df-61ebd3987828",
+          "type": "hosted-by"
+        }
+      ],
+      "uuid": "b34cd523-4445-500c-9316-cb053caf779b",
+      "value": "CW-09 · Spindle Exchange review wallet"
+    },
+    {
+      "description": "The studio confirmed a ransomware payment. A later ruling excluded TA-719 as the author of the demand despite the use of the name Copper Drift.",
+      "meta": {
+        "attribution": [
+          "excluded"
+        ],
+        "crypto-id": [
+          "RD-06"
+        ],
+        "demand-date": [
+          "2025-10-12"
+        ],
+        "entity-type": [
+          "ransomware-demand"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "payment-status": [
+          "paid"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "requested-units": [
+          "72"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3ab99895-0427-5f24-83bd-e77b21550f21",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "fb17aaeb-c9b6-5d9c-9b6a-33ddea5b2639",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "99747963-a9ce-5cba-aa69-c02b85ed093c",
+      "value": "RD-06 · Loom Studio"
+    },
+    {
+      "description": "Exercise ledger reference for a self-custodied payer wallet. The identifier cannot receive funds.",
+      "meta": {
+        "crypto-id": [
+          "CW-12"
+        ],
+        "custody": [
+          "self"
+        ],
+        "entity-type": [
+          "cryptocurrency-wallet"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "79724bb5-48f4-5ce6-9e8a-696c4591f096",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "40a716b2-733f-5197-9664-944ec9172abb",
+          "type": "sends"
+        }
+      ],
+      "uuid": "915c4ca2-1183-5ad0-8fe4-3cc0c4b55407",
+      "value": "CW-12 · Loom Studio payer"
+    },
+    {
+      "description": "The payer and custodian independently confirmed the credit against the demand. The receipt establishes the transfer only.",
+      "meta": {
+        "crypto-id": [
+          "RP-06"
+        ],
+        "entity-type": [
+          "ransomware-payment"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "settled-units": [
+          "72"
+        ],
+        "settlement-date": [
+          "2025-10-13"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3ab99895-0427-5f24-83bd-e77b21550f21",
+          "type": "sends-to"
+        },
+        {
+          "dest-uuid": "79724bb5-48f4-5ce6-9e8a-696c4591f096",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "99747963-a9ce-5cba-aa69-c02b85ed093c",
+          "type": "references"
+        }
+      ],
+      "uuid": "40a716b2-733f-5197-9664-944ec9172abb",
+      "value": "RP-06 · Loom Studio receipt"
+    },
+    {
+      "description": "A name check cleared Saffron Bench in the wallet inquiry. The exchange holds a separate wallet cited by the studio.",
+      "meta": {
+        "audience": [
+          "bank and regulator"
+        ],
+        "crypto-id": [
+          "WR-06"
+        ],
+        "entity-type": [
+          "wallet-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "excluded"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-11-26"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "b34cd523-4445-500c-9316-cb053caf779b",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a9cbc636-1d19-5381-b521-a575f3f02b1b",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "bfd28bf8-0107-56cb-bf71-3b4fe7bfe366",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "8b3db9ec-9256-5bb7-af2a-8e7ccb88cb66",
+      "value": "WR-06 · Spindle Exchange wallet review"
+    }
+  ],
+  "version": 1
+}

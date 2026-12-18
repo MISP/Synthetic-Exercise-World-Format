@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="814" viewBox="0 0 1360 814" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Nacre wallet comparisons</title>
+<desc id="desc">Ransomware demands and independent bank reviews grouped by exchange. Compare the two wallet identifiers and read attribution and laundering findings separately.</desc>
+<rect width="100%" height="100%" fill="#f3f6f7"/>
+<text x="30" y="47" font-size="33" font-weight="700" fill="#163448">Nacre  /  One exchange, two files</text>
+<text x="30" y="81" font-size="20" font-weight="400" fill="#163448">Read each row across. A shared wallet alone cannot establish the source of funds or the author of a demand.</text>
+<text x="30" y="125" font-size="16" font-weight="700" fill="#51677a">RANSOMWARE DEMAND</text>
+<text x="295" y="125" font-size="16" font-weight="700" fill="#51677a">ACTOR FINDING</text>
+<text x="569" y="125" font-size="16" font-weight="700" fill="#51677a">WALLET COMPARISON</text>
+<text x="840" y="125" font-size="16" font-weight="700" fill="#51677a">BANK REVIEW</text>
+<text x="1085" y="125" font-size="16" font-weight="700" fill="#51677a">GROUP FINDING</text>
+<rect x="18" y="140" width="1324" height="96" fill="white"/>
+<rect x="548" y="140" width="270" height="96" fill="#10695f"/>
+<text x="30" y="176" font-size="17" font-weight="700" fill="#163448">RD-01 · Glass Ledger</text>
+<text x="30" y="209" font-size="17" font-weight="400" fill="#163448">Paid · 84 NSHG asked</text>
+<text x="295" y="176" font-size="17" font-weight="700" fill="#163448">TA-701 Silver Mantis</text>
+<text x="295" y="209" font-size="17" font-weight="400" fill="#163448">Confirmed</text>
+<text x="569" y="176" font-size="17" font-weight="700" fill="white">Canopy Market</text>
+<text x="569" y="209" font-size="19" font-weight="700" fill="white">CW-01 = CW-01</text>
+<text x="840" y="176" font-size="17" font-weight="700" fill="#163448">Orchard Bank</text>
+<text x="840" y="209" font-size="17" font-weight="400" fill="#163448">WR-01 · AM-01</text>
+<text x="1085" y="176" font-size="16" font-weight="700" fill="#163448">CG-01 · Copper Loom Circle</text>
+<text x="1085" y="209" font-size="17" font-weight="400" fill="#163448">Confirmed</text>
+<rect x="18" y="244" width="1324" height="96" fill="white"/>
+<rect x="548" y="244" width="270" height="96" fill="#475e70"/>
+<text x="30" y="280" font-size="17" font-weight="700" fill="#163448">RD-02 · Winter Catalogue</text>
+<text x="30" y="313" font-size="17" font-weight="400" fill="#163448">Unpaid · 50 NSHG asked</text>
+<text x="295" y="280" font-size="17" font-weight="700" fill="#163448">TA-711 Silver Mantis</text>
+<text x="295" y="313" font-size="17" font-weight="400" fill="#163448">Unresolved</text>
+<text x="569" y="280" font-size="17" font-weight="700" fill="white">Meridian Desk</text>
+<text x="569" y="313" font-size="19" font-weight="700" fill="white">CW-02 ≠ CW-07</text>
+<text x="840" y="280" font-size="17" font-weight="700" fill="#163448">Corridor Trust</text>
+<text x="840" y="313" font-size="17" font-weight="400" fill="#163448">WR-02 · AM-02</text>
+<text x="1085" y="280" font-size="16" font-weight="700" fill="#163448">CG-02 · Fenmark Ring</text>
+<text x="1085" y="313" font-size="17" font-weight="400" fill="#163448">Under review</text>
+<rect x="18" y="348" width="1324" height="96" fill="white"/>
+<rect x="548" y="348" width="270" height="96" fill="#10695f"/>
+<text x="30" y="384" font-size="17" font-weight="700" fill="#163448">RD-03 · Bell Archive</text>
+<text x="30" y="417" font-size="17" font-weight="400" fill="#163448">Paid · 120 NKLF asked</text>
+<text x="295" y="384" font-size="17" font-weight="700" fill="#163448">TA-706 Onyx Mantis</text>
+<text x="295" y="417" font-size="17" font-weight="400" fill="#163448">Confirmed</text>
+<text x="569" y="384" font-size="17" font-weight="700" fill="white">Bell Shoal</text>
+<text x="569" y="417" font-size="19" font-weight="700" fill="white">CW-03 = CW-03</text>
+<text x="840" y="384" font-size="17" font-weight="700" fill="#163448">Sound Bank</text>
+<text x="840" y="417" font-size="17" font-weight="400" fill="#163448">WR-03 · AM-03</text>
+<text x="1085" y="384" font-size="16" font-weight="700" fill="#163448">CG-03 · Lacquer Finch</text>
+<text x="1085" y="417" font-size="17" font-weight="400" fill="#163448">Confirmed</text>
+<rect x="18" y="452" width="1324" height="96" fill="white"/>
+<rect x="548" y="452" width="270" height="96" fill="#475e70"/>
+<text x="30" y="488" font-size="17" font-weight="700" fill="#163448">RD-04 · Cloud Lease</text>
+<text x="30" y="521" font-size="17" font-weight="400" fill="#163448">Disputed · 120 NKLF asked</text>
+<text x="295" y="488" font-size="17" font-weight="700" fill="#163448">TA-716 Onyx Mantis</text>
+<text x="295" y="521" font-size="17" font-weight="400" fill="#163448">Unresolved</text>
+<text x="569" y="488" font-size="17" font-weight="700" fill="white">Summit Register</text>
+<text x="569" y="521" font-size="19" font-weight="700" fill="white">CW-04 ≠ CW-08</text>
+<text x="840" y="488" font-size="17" font-weight="700" fill="#163448">Plateau Custody Bank</text>
+<text x="840" y="521" font-size="17" font-weight="400" fill="#163448">WR-04 · AM-04</text>
+<text x="1085" y="488" font-size="16" font-weight="700" fill="#163448">CG-04 · Basalt Choir</text>
+<text x="1085" y="521" font-size="17" font-weight="400" fill="#163448">Excluded</text>
+<rect x="18" y="556" width="1324" height="96" fill="white"/>
+<rect x="548" y="556" width="270" height="96" fill="#10695f"/>
+<text x="30" y="592" font-size="17" font-weight="700" fill="#163448">RD-05 · Harbour Reel</text>
+<text x="30" y="625" font-size="17" font-weight="400" fill="#163448">Unpaid · 35 NRLS asked</text>
+<text x="295" y="592" font-size="17" font-weight="700" fill="#163448">TA-709 Copper Drift</text>
+<text x="295" y="625" font-size="17" font-weight="400" fill="#163448">Excluded</text>
+<text x="569" y="592" font-size="17" font-weight="700" fill="white">Silt Quay</text>
+<text x="569" y="625" font-size="19" font-weight="700" fill="white">CW-05 = CW-05</text>
+<text x="840" y="592" font-size="17" font-weight="700" fill="#163448">Delta Cooperative Bank</text>
+<text x="840" y="625" font-size="17" font-weight="400" fill="#163448">WR-05 · AM-05</text>
+<text x="1085" y="592" font-size="16" font-weight="700" fill="#163448">CG-05 · Mirror Wharf</text>
+<text x="1085" y="625" font-size="17" font-weight="400" fill="#163448">Under review</text>
+<rect x="18" y="660" width="1324" height="96" fill="white"/>
+<rect x="548" y="660" width="270" height="96" fill="#475e70"/>
+<text x="30" y="696" font-size="17" font-weight="700" fill="#163448">RD-06 · Loom Studio</text>
+<text x="30" y="729" font-size="17" font-weight="400" fill="#163448">Paid · 72 NRLS asked</text>
+<text x="295" y="696" font-size="17" font-weight="700" fill="#163448">TA-719 Copper Drift</text>
+<text x="295" y="729" font-size="17" font-weight="400" fill="#163448">Excluded</text>
+<text x="569" y="696" font-size="17" font-weight="700" fill="white">Spindle Exchange</text>
+<text x="569" y="729" font-size="19" font-weight="700" fill="white">CW-06 ≠ CW-09</text>
+<text x="840" y="696" font-size="17" font-weight="700" fill="#163448">HelixCore Bank</text>
+<text x="840" y="729" font-size="17" font-weight="400" fill="#163448">WR-06 · AM-06</text>
+<text x="1085" y="696" font-size="16" font-weight="700" fill="#163448">CG-06 · Saffron Bench</text>
+<text x="1085" y="729" font-size="17" font-weight="400" fill="#163448">Excluded</text>
+<text x="30" y="789" font-size="18" font-weight="400" fill="#163448">Only paid demands have settlement records. Amounts use fictional currencies and cannot be added across symbols.</text>
+</svg>

@@ -21,6 +21,7 @@ INCIDENTS = PREFIX + "cyber-incidents"
 REPORTS = PREFIX + "cti-reports"
 ASSESSMENTS = PREFIX + "attribution-assessments"
 RESPONSE = PREFIX + "response-teams"
+CRYPTO = PREFIX + "cryptocurrencies"
 FINANCE = PREFIX + "financial-institutions"
 CRIME = PREFIX + "criminal-groups"
 POSTS = PREFIX + "social-posts"
@@ -1057,6 +1058,138 @@ def check_finance(entries, records, edges, metadata):
         node.update(finding=finding, date=date.fromisoformat(reviewed).isoformat())
 
 
+def check_crypto(entries, records, edges, metadata):
+    """Check custody, settlement and the two independent findings before joining by exchange."""
+    links = defaultdict(lambda: defaultdict(set))
+    for src, role, dst in edges:
+        links[src][role].add(dst)
+
+    kinds = defaultdict(set)
+    codes = set()
+    for entry in entries:
+        uid, meta = entry["uuid"], entry["meta"]
+        code, = meta["crypto-id"]
+        kind, = meta["entity-type"]
+        if not code or code in codes or not entry["value"].startswith(code + " · ") or meta["mapping-status"] != ["synthetic"]:
+            raise ValueError(f"{code}: invalid cryptocurrency record")
+        kinds[kind].add(uid)
+        codes.add(code)
+        records[uid].update(code=code, kind=kind, summary=entry["description"])
+    if set(kinds) != {"cryptocurrency", "cryptocurrency-exchange", "cryptocurrency-wallet",
+                      "ransomware-demand", "ransomware-payment", "wallet-review"}:
+        raise ValueError("Unexpected cryptocurrency record types")
+
+    def field(uid, key):
+        value, = metadata[uid][key]
+        return value
+
+    def one(uid, role, group=CRYPTO, kind=None):
+        targets = links[uid].get(role, set())
+        if len(targets) == 1:
+            dst, = targets
+            if records[dst]["group"] == group and (not kind or records[dst].get("kind") == kind):
+                return dst
+        raise ValueError(f"{records[uid]['code']}: expected one {role} link to {kind or group}")
+
+    def roles(uid, *expected):
+        if set(links[uid]) != set(expected):
+            raise ValueError(f"{records[uid]['code']}: unexpected relationships")
+
+    coins, exchanges = kinds["cryptocurrency"], kinds["cryptocurrency-exchange"]
+    symbols = set()
+    for uid in coins:
+        roles(uid, "supported-by")
+        symbol = field(uid, "symbol")
+        if not links[uid]["supported-by"] <= exchanges or not symbol or symbol in symbols:
+            raise ValueError(f"Invalid currency or exchange listing for {symbol}")
+        records[uid]["symbol"] = symbol
+        symbols.add(symbol)
+    for uid in exchanges:
+        roles(uid, "supports", "business-relations", "regulated-by", "operates-from")
+        bank = one(uid, "business-relations", FINANCE, "bank")
+        authority = one(uid, "regulated-by", FINANCE, "financial-regulator")
+        country = one(uid, "operates-from", BASE)
+        if (links[bank]["regulated-by"] != {authority} or links[bank]["operates-from"] != {country}
+                or metadata[uid]["country"] != records[country]["value"] or not links[uid]["supports"] <= coins):
+            raise ValueError(f"{records[uid]['code']}: inconsistent jurisdiction or listing")
+        records[uid].update(bank=bank, authority=authority, country=records[country]["value"],
+                            listings=sorted(links[uid]["supports"]))
+
+    senders = defaultdict(set)
+    for uid in kinds["cryptocurrency-wallet"]:
+        asset = one(uid, "uses", kind="cryptocurrency")
+        custody = field(uid, "custody")
+        if custody == "exchange":
+            roles(uid, "uses", "hosted-by")
+            host = one(uid, "hosted-by", kind="cryptocurrency-exchange")
+            if asset not in links[host]["supports"]:
+                raise ValueError(f"{records[uid]['code']}: currency unavailable at exchange")
+        elif custody == "self":
+            roles(uid, "uses", "sends")
+            host = None
+            senders[one(uid, "sends", kind="ransomware-payment")].add(uid)
+        else:
+            raise ValueError("Unknown wallet custody")
+        records[uid].update(asset=asset, host=host)
+
+    payments = {}
+    for uid in kinds["ransomware-payment"]:
+        roles(uid, "uses", "references", "sends-to")
+        demand = one(uid, "references", kind="ransomware-demand")
+        dest = one(uid, "sends-to", kind="cryptocurrency-wallet")
+        asset = one(uid, "uses", kind="cryptocurrency")
+        settled = date.fromisoformat(field(uid, "settlement-date"))
+        amount = field(uid, "settled-units")
+        if (demand in payments or len(senders[uid]) != 1 or links[demand]["references"] != {dest}
+                or asset != records[dest]["asset"] or amount != field(demand, "requested-units")
+                or settled < date.fromisoformat(field(demand, "demand-date"))):
+            raise ValueError(f"{records[uid]['code']}: inconsistent settlement evidence")
+        sender, = senders[uid]
+        if records[sender]["asset"] != asset:
+            raise ValueError(f"{records[uid]['code']}: payer currency mismatch")
+        records[uid].update(sender=sender, date=settled.isoformat(), amount=amount)
+        payments[demand] = uid
+
+    # Each exchange supplies a comparison. Only identical wallet UUIDs establish overlap.
+    attribution = {"confirmed": "attributed-to", "unresolved": "suspected-link", "excluded": "mentions"}
+    findings = {"confirmed": "identifies", "under review": "suspected-link", "excluded": "mentions"}
+    for kind, key in (("ransomware-demand", "demand"), ("wallet-review", "review")):
+        seen = set()
+        for uid in kinds[kind]:
+            node = records[uid]
+            wallet = one(uid, "references", kind="cryptocurrency-wallet")
+            exchange = records[wallet]["host"]
+            if not exchange or exchange in seen:
+                raise ValueError(f"{node['code']}: expected a distinct exchange for each {kind}")
+            seen.add(exchange)
+            records[exchange][key] = uid
+            node["wallet"] = wallet
+            if key == "demand":
+                state, verdict = field(uid, "payment-status"), field(uid, "attribution")
+                amount = field(uid, "requested-units")
+                if (verdict not in attribution or state not in {"paid", "unpaid", "disputed"}
+                        or (state == "paid") != (uid in payments) or not re.fullmatch("[1-9][0-9]*", amount)):
+                    raise ValueError(f"{node['code']}: invalid demand or payment status")
+                roles(uid, "references", attribution[verdict])
+                node.update(actor=one(uid, attribution[verdict], ACTORS), verdict=verdict, state=state,
+                            date=date.fromisoformat(field(uid, "demand-date")).isoformat(),
+                            amount=amount, payment=payments.get(uid))
+            else:
+                review = one(uid, "based-on", FINANCE, "aml-review")
+                finding = records[review]["finding"]
+                role = findings[finding]
+                roles(uid, "references", "based-on", role)
+                subject = one(uid, role, CRIME, "criminal-group")
+                reviewed = date.fromisoformat(field(uid, "review-date"))
+                if (links[review][role] != {subject} or links[review]["authored-by"] != {records[exchange]["bank"]}
+                        or field(uid, "finding") != finding or field(uid, "audience") != "bank and regulator"
+                        or reviewed < date.fromisoformat(records[review]["date"])):
+                    raise ValueError(f"{node['code']}: inconsistent bank review")
+                node.update(review=review, subject=subject, finding=finding, date=reviewed.isoformat())
+        if seen != exchanges:
+            raise ValueError(f"Missing exchange {key}")
+
+
 def audit(root, base_path, attack_path=HERE / "attack.json"):
     records, groups, owners = {}, {}, {}
     edges = set()
@@ -1086,6 +1219,7 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
     campaigns = []
     software = []
     incidents = []
+    crypto = []
     finance = []
     criminal_groups = []
     posts = []
@@ -1146,6 +1280,8 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
             media = values
         if group == SOCIAL:
             social = values
+        if group == CRYPTO:
+            crypto = values
         if group == FINANCE:
             finance = values
         if group == CRIME:
@@ -1223,6 +1359,9 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
 
     if finance:
         check_finance(finance, records, edges, metadata)
+
+    if crypto:
+        check_crypto(crypto, records, edges, metadata)
 
     # Keep every local record, but only referenced upstream records.
     targets = {dst for _, _, dst in edges}
@@ -2456,6 +2595,79 @@ def finance_chart(directory):
     return "\n".join([*svg, "</svg>"]) + "\n"
 
 
+def crypto_views(data):
+    """Compare cases by custodian, preserving wallet identity and separate findings."""
+    nodes = data["nodes"]
+
+    def name(uid):
+        return nodes[uid]["value"]
+
+    def wallet(uid):
+        asset = nodes[nodes[uid]["asset"]]
+        return dict(name=name(uid), code=nodes[uid]["code"], currency=asset["value"], symbol=asset["symbol"])
+
+    rows = []
+    exchanges = [n for n in nodes.values() if n["group"] == CRYPTO and n["kind"] == "cryptocurrency-exchange"]
+    for exchange in sorted(exchanges, key=lambda n: n["code"]):
+        demand, review = nodes[exchange["demand"]], nodes[exchange["review"]]
+        payment = nodes.get(demand["payment"])
+        receipt = None
+        if payment:
+            receipt = dict(name=payment["value"], date=payment["date"], amount=payment["amount"],
+                           sender=name(payment["sender"]))
+        rows.append(dict(exchange=exchange["value"], country=exchange["country"], bank=name(exchange["bank"]),
+                         authority=name(exchange["authority"]), listings=sorted(map(name, exchange["listings"])),
+                         demand=demand["value"], date=demand["date"], requested=demand["amount"],
+                         destination=wallet(demand["wallet"]), actor=name(demand["actor"]).split(" · ")[0],
+                         attribution=demand["verdict"], state=demand["state"], evidence=demand["summary"],
+                         receipt=receipt, review=review["value"], reviewed=review["date"], finding=review["finding"],
+                         bankFile=name(review["review"]), group=name(review["subject"]), notes=review["summary"],
+                         reviewedWallet=wallet(review["wallet"]), same=demand["wallet"] == review["wallet"]))
+    template = (HERE / "crypto-template.html").read_text(encoding="utf-8")
+    payload = json.dumps(rows, sort_keys=True, ensure_ascii=False).replace("<", r"\u003c")
+    return {"crypto.html": template.replace("<!-- DATA -->", payload), "crypto.svg": crypto_chart(rows)}
+
+
+def crypto_chart(rows):
+    """Print the two wallet IDs side by side so the join is visible without colour."""
+    height = 190 + 104 * len(rows)
+    svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="{height}" viewBox="0 0 1360 {height}" '
+           'font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="title desc">',
+           '<title id="title">Nacre wallet comparisons</title>',
+           '<desc id="desc">Ransomware demands and independent bank reviews grouped by exchange. '
+           'Compare the two wallet identifiers and read attribution and laundering findings separately.</desc>',
+           '<rect width="100%" height="100%" fill="#f3f6f7"/>']
+
+    def label(x, y, value, size=17, weight=400, color="#163448"):
+        svg.append(f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" '
+                   f'fill="{color}">{escape(value)}</text>')
+
+    label(30, 47, "Nacre  /  One exchange, two files", 33, 700)
+    label(30, 81, "Read each row across. A shared wallet alone cannot establish the source of funds or the author of a demand.", 20)
+    for x, title in zip((30, 295, 569, 840, 1085),
+                        ("RANSOMWARE DEMAND", "ACTOR FINDING", "WALLET COMPARISON", "BANK REVIEW", "GROUP FINDING")):
+        label(x, 125, title, 16, 700, "#51677a")
+    top = 140
+    for r in rows:
+        svg.append(f'<rect x="18" y="{top}" width="1324" height="96" fill="white"/>')
+        color = "#10695f" if r["same"] else "#475e70"
+        svg.append(f'<rect x="548" y="{top}" width="270" height="96" fill="{color}"/>')
+        label(30, top + 36, r["demand"], 17, 700)
+        label(30, top + 69, f'{r["state"].capitalize()} · {r["requested"]} {r["destination"]["symbol"]} asked')
+        label(295, top + 36, r["actor"], 17, 700)
+        label(295, top + 69, r["attribution"].capitalize())
+        label(569, top + 36, r["exchange"].split(" · ")[1], 17, 700, "white")
+        pair = r["destination"]["code"] + (" = " if r["same"] else " ≠ ") + r["reviewedWallet"]["code"]
+        label(569, top + 69, pair, 19, 700, "white")
+        label(840, top + 36, r["bank"].split(" · ")[1], 17, 700)
+        label(840, top + 69, r["review"].split(" · ")[0] + " · " + r["bankFile"].split(" · ")[0])
+        label(1085, top + 36, r["group"], 16, 700)
+        label(1085, top + 69, r["finding"].capitalize())
+        top += 104
+    label(30, top + 25, "Only paid demands have settlement records. Amounts use fictional currencies and cannot be added across symbols.", 18)
+    return "\n".join([*svg, "</svg>"]) + "\n"
+
+
 def pivotick_index(data):
     """Point the browser at the same collections that Quarto publishes, including the full base."""
     world = read(HERE / "world.json")
@@ -2532,6 +2744,8 @@ def render(data):
         files.update(media_views(data))
     if SOCIAL in charts:
         files.update(social_views(data))
+    if CRYPTO in charts:
+        files.update(crypto_views(data))
     if FINANCE in charts:
         files.update(finance_views(data))
     if CRIME in charts:

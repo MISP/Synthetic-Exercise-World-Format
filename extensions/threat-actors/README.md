@@ -152,6 +152,8 @@ A partner asks whether the two observations **T1566.001** and **T1560.001** in t
 
 The [criminal group register](../criminal-groups/README.md#group-register) distinguishes the two Silver Mantis, Onyx Mantis and Copper Drift profiles by their documented partners.
 
+The [cryptocurrency casebook](../cryptocurrencies/README.md) distinguishes six profiles across three shared actor names. Compare the evidence for the two Silver Mantis profiles before attributing a ransomware demand.
+
 ## MISP Galaxy
 
 Load the [base world](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json) and the [MITRE ATT&CK pattern collection](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/mitre-attack-pattern.json) from the same pinned MISP Galaxy revision. Import the [Galaxy definition](galaxies/exercise-world-threat-actors.json) and [cluster collection](clusters/exercise-world-threat-actors.json) under type `exercise-world-threat-actors`.

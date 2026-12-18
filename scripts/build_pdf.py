@@ -24,7 +24,8 @@ RELATIONSHIP_PAGES = (
     "relationships/explorer.html", "relationships/compare.html", "relationships/campaigns.html",
     "relationships/incidents.html", "relationships/reports.html", "relationships/attribution.html", "relationships/sharing.html",
     "relationships/vulnerabilities.html", "relationships/media.html", "relationships/social.html",
-    "relationships/posts.html", "relationships/finance.html", "relationships/pivotick.html",
+    "relationships/posts.html", "relationships/finance.html", "relationships/crypto.html",
+    "relationships/pivotick.html",
 )
 PDF_NAME = "synthetic-exercise-world.pdf"
 PANDOC_READER = "markdown+gfm_auto_identifiers+autolink_bare_uris-blank_before_header"
