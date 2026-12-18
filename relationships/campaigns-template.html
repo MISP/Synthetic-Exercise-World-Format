@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nacre · Campaign timeline</title>
+<link rel="stylesheet" href="../scripts/browser-footer.css">
 <style>
 *{box-sizing:border-box}
 body{margin:0;color:#163248;background:#f0f5f8;font:16px/1.45 system-ui,sans-serif}
@@ -85,6 +86,18 @@ small{display:block;color:#4a6477}
 </div>
 <p class="note">Exercise data only. Campaign assignments do not establish which techniques were used against individual targets. Dates refer to the fictional exercise calendar. Technique names and IDs come from MITRE ATT&amp;CK® for Enterprise via MISP Galaxy 779b780.</p>
 </main>
+<footer class="nacre-footer">
+  <div class="nacre-context">
+    <strong>Campaigns and software</strong>
+    <span>Follow a campaign from its timeline to the software matrix to see which tools appeared together.</span>
+    <a data-book="extensions/campaigns/index.html" href="https://misp.github.io/Synthetic-Exercise-World-Format/extensions/campaigns/index.html">Read the guide</a>
+  </div>
+  <div class="nacre-project">
+    <a href="https://github.com/MISP/Synthetic-Exercise-World-Format">Synthetic Exercise World on GitHub</a>
+    <span>Fictional exercise data · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>
+  </div>
+</footer>
+<script src="../scripts/browser-footer.js"></script>
 <script type="application/json" id="data"><!-- DATA --></script>
 <script>
 const el = id => document.getElementById(id);

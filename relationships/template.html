@@ -3,6 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nacre · Extension relationships</title>
+<link rel="stylesheet" href="../scripts/browser-footer.css">
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#e8eef3;color:#162f46;font:15px/1.45 system-ui,sans-serif}
@@ -76,6 +77,18 @@ strong{display:inline-block;color:#10685f;background:#e1f4ef;border-radius:4px;p
 <ol></ol>
 </section>
 </main>
+<footer class="nacre-footer">
+  <div class="nacre-context">
+    <strong>Relationship explorer</strong>
+    <span>Follow a link between extensions to see the records and the direction of the relationship.</span>
+    <a data-book="relationships/index.html" href="https://misp.github.io/Synthetic-Exercise-World-Format/relationships/index.html">Read the guide</a>
+  </div>
+  <div class="nacre-project">
+    <a href="https://github.com/MISP/Synthetic-Exercise-World-Format">Synthetic Exercise World on GitHub</a>
+    <span>Fictional exercise data · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>
+  </div>
+</footer>
+<script src="../scripts/browser-footer.js"></script>
 <script type="application/json" id="records"><!-- DATA --></script>
 <script>
 const {nodes, edges, groups} = JSON.parse(document.querySelector('#records').textContent);

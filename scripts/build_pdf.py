@@ -230,7 +230,7 @@ def build_site(work, readme, revision, title, subtitle, pdf):
         "images/*", "extensions/**/*.svg", "extensions/**/*.json", "clusters/*.json",
         "galaxies/*.json", "misp-exercise/examples/*", "misp-exercise/figures/*",
         "geography/atlas.html", "geography/nacre.geojson", "geography/country-codes.json", "relationships/*.svg",
-        *RELATIONSHIP_PAGES,
+        *RELATIONSHIP_PAGES, "scripts/browser-footer.css", "scripts/browser-footer.js",
         "relationships/pivotick.js", "relationships/pivotick-index.json", "relationships/world.json",
         "relationships/vendor/pivotick/*",
         "relationships/base.json", "relationships/attack.json", "relationships/report-discrepancies.json",
@@ -240,6 +240,9 @@ def build_site(work, readme, revision, title, subtitle, pdf):
     for path in resources:
         (work / path).parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(ROOT / path, work / path)
+    # The source checkout has no rendered chapters. Use the local book in built copies.
+    footer = work / "scripts/browser-footer.js"
+    footer.write_text(footer.read_text(encoding="utf-8").replace(PAGES, "../"), encoding="utf-8")
     # Replace the GitHub navigation paragraph with MISP Book's home layout.
     heading, navigation, body = readme.split("\n\n", 2)
     if f"]({PAGES})" not in navigation:
@@ -260,7 +263,14 @@ def build_site(work, readme, revision, title, subtitle, pdf):
                 "tools": [{"icon": "file-pdf", "text": "Download PDF", "href": PDF_NAME}],
             },
             "page-footer": {
-                "left": f"{title} — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)",
+                "left": f"[{title} on GitHub]({REPOSITORY}) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)",
+                "center": [
+                    {"text": "Book home", "href": "index.qmd"},
+                    {"text": "Atlas", "href": "geography/atlas.html"},
+                    {"text": "Explorer", "href": "relationships/explorer.html"},
+                    {"text": "Pivotick", "href": "relationships/pivotick.html"},
+                    {"text": "Download PDF", "href": PDF_NAME},
+                ],
                 "right": "Built with [Quarto](https://quarto.org)",
             },
         },

@@ -1,6 +1,12 @@
 # Nacre geographic atlas
 
-The atlas registers country boundaries, capitals, and extension features to the latitude and longitude grid printed on the clear Nacre map. The [GeoJSON](nacre.geojson) covers 386 features across 26 layers. Open the [standalone atlas](atlas.html) in a browser to filter layers, search for a feature, and inspect its coordinates or endpoints. Browsers that require HTTP can load the atlas through `python3 -m http.server --directory geography` from the repository root.
+The atlas registers country boundaries, capitals, and extension features to the latitude and longitude grid printed on the clear Nacre map. The [GeoJSON](nacre.geojson) covers 386 features across 26 layers. Open the [standalone atlas](atlas.html) in a browser to filter layers, search for a feature, and inspect its coordinates or endpoints. Browsers that require HTTP can load the atlas through `python3 -m http.server --bind 127.0.0.1` from the repository root and open `/geography/atlas.html`.
+
+## Official map overlay
+
+Turn on **Official Nacre map** above the atlas to see the [labelled political map](../images/planet_nacre_official_map.png) beneath the interactive features. Adjust **Opacity** to compare borders. At 50% and above the painted names and grid replace the atlas labels and grid. The overlay starts off and loads only when selected.
+
+The painting spans the full 360° × 180° world at its original 2:1 proportions. The artist’s borders and printed grid differ from the reference geometry. Use the atlas for coordinates and feature selection. Switching the overlay preserves a zoomed or panned view. **Reset view** fits the current map.
 
 ## Country codes
 

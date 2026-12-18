@@ -3,6 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nacre · Post trails</title>
+<link rel="stylesheet" href="../scripts/browser-footer.css">
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#eff4f7;color:#163248;font:16px/1.5 system-ui,sans-serif}
@@ -74,6 +75,18 @@ aside p,.eyebrow{margin-bottom:.4rem}
 <p>All records are fictional. A share preserves the source text. A citation may challenge it. Neither establishes endorsement.</p>
 <p>This page and linked registers include the answer key. For a blind exercise, leave findings off and distribute the CSV.</p>
 </main>
+<footer class="nacre-footer">
+  <div class="nacre-context">
+    <strong>Social posts</strong>
+    <span>Trace a claim across platforms and compare the paths taken by the original post and its correction.</span>
+    <a data-book="extensions/social-posts/index.html" href="https://misp.github.io/Synthetic-Exercise-World-Format/extensions/social-posts/index.html">Read the guide</a>
+  </div>
+  <div class="nacre-project">
+    <a href="https://github.com/MISP/Synthetic-Exercise-World-Format">Synthetic Exercise World on GitHub</a>
+    <span>Fictional exercise data · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>
+  </div>
+</footer>
+<script src="../scripts/browser-footer.js"></script>
 <script type="application/json" id="data"><!-- DATA --></script>
 <script>
 const el = id => document.getElementById(id);

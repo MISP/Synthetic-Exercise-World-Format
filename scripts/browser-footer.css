@@ -1,0 +1,44 @@
+/* Scoped to the page footer. Some tools have a separate source note or dialog footer. */
+footer.nacre-footer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 12px 40px;
+  padding: 22px max(4%, (100% - 1440px)/2);
+  margin: 0;
+  background: #102939;
+  border-top: 3px solid #289688;
+  font: 14px/1.55 system-ui, sans-serif;
+  color: #d3e2ea;
+}
+.nacre-footer strong { display: block; color: white; font-size: 16px; }
+.nacre-footer a {
+  color: #9debd9;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+.nacre-footer a:hover, .nacre-footer a:focus-visible { color: white; }
+.nacre-footer a:focus-visible { outline: 2px solid #ffcc78; outline-offset: 3px; }
+.nacre-footer .nacre-context { max-width: 90ch; }
+.nacre-footer .nacre-context a { margin-left: .35em; display: inline-block; }
+.nacre-footer .nacre-project { grid-area: 1/2; text-align: right; }
+.nacre-footer .nacre-project span { display: block; }
+.nacre-footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  grid-column: 1/-1;
+  gap: 4px 22px;
+  background: transparent;
+  padding: 10px 0 0;
+  border: 0;
+  border-top: 1px solid #355263;
+}
+.nacre-footer nav a { display: inline-block; padding: 4px 0; }
+.nacre-footer nav [aria-current] { color: white; text-decoration: none; }
+@media (max-width: 800px) {
+  footer.nacre-footer { grid-template-columns: minmax(0,1fr); gap: 14px; padding: 18px 16px; }
+  .nacre-footer .nacre-project { grid-area: auto; text-align: left; }
+  .nacre-footer nav { gap: 4px 18px; }
+}
