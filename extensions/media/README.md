@@ -8,6 +8,8 @@ The 2025 exercise includes **12 companies operating 12 outlets across all ten co
 
 The [social media exercise](../social-media/README.md) pairs each lead with an account on a fictional platform. [Compare the H17 accounts](../../relationships/social.html?case=SR-04) to see when the investigators can link a profile to a campaign and when they can name an operator.
 
+Each review also has a [post trail](../social-posts/README.md). Compare when the newsroom reached its finding with when a correction appeared on each platform.
+
 ## Work the desk
 
 Start with **Show facilitator findings** cleared. Search for a case, phrase, receipt or incident. Select a lead to inspect the newsroom observation, original incident, available CTI report and company relationships. The supply contracts and cultural features are background shared throughout the exercise.

@@ -14,6 +14,7 @@ ROOT = HERE.parent
 DATA_START = '<script id="atlas-data" type="application/json">\n'
 DATA_END = "\n</script>"
 NON_GEOGRAPHIC = {
+    "social-post", "social-narrative",
     "social-platform", "influencer", "registered-account", "reviewed-account",
     "media-outlet", "media-review", "disinformation-campaign",
     "almanac-edition", "aircraft-type", "facility-company", "fictional-ethnicity", "fictional-religion",

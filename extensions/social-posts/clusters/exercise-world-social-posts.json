@@ -1,0 +1,5588 @@
+{
+  "authors": [
+    "MISP Project"
+  ],
+  "category": "context",
+  "description": "Fictional 2025 posts on four Nacre platforms with source trails, corrections and evidence linking selected narratives to disinformation campaigns.",
+  "name": "Synthetic Exercise World - Social Posts and Narratives",
+  "source": "https://github.com/MISP/Synthetic-Exercise-World-Format",
+  "type": "exercise-world-social-posts",
+  "uuid": "1e081edd-2eab-5747-963c-cfab4aad02b6",
+  "values": [
+    {
+      "description": "The studio interview is gone for good. The archive has deleted the recording.",
+      "meta": {
+        "entity-type": [
+          "social-narrative"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-id": [
+          "PN-01"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "2c420d71-1d31-5fc0-b861-0534e2fef012",
+          "type": "references"
+        }
+      ],
+      "uuid": "b8b4ce1a-43e8-5b01-997d-e7aa68f97212",
+      "value": "PN-01 · Missing interview"
+    },
+    {
+      "description": "The studio interview is gone for good. The archive has deleted the recording.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "claim"
+        ],
+        "published-at": [
+          "2025-01-11T08:00:00Z"
+        ],
+        "record-id": [
+          "PS-01-1"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "b8b4ce1a-43e8-5b01-997d-e7aa68f97212",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "4098b269-c0e8-59e6-b5d5-ab5aaa172918",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        }
+      ],
+      "uuid": "4409ceb1-fd1d-5561-bbbf-d28bcbb67de3",
+      "value": "PS-01-1 · Missing interview · claim"
+    },
+    {
+      "description": "The studio interview is gone for good. The archive has deleted the recording.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-01-11T10:00:00Z"
+        ],
+        "record-id": [
+          "PS-01-2"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "b8b4ce1a-43e8-5b01-997d-e7aa68f97212",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "9d07272a-3c6c-5b3a-96b8-03efb6428250",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "1ff60082-b858-5624-8e89-fda6de9664bd",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "4409ceb1-fd1d-5561-bbbf-d28bcbb67de3",
+          "type": "shares"
+        }
+      ],
+      "uuid": "5c208262-f16d-55b9-a87f-db58246c5155",
+      "value": "PS-01-2 · Missing interview · share"
+    },
+    {
+      "description": "Did anyone check whether the interview was withdrawn from public access?",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "question"
+        ],
+        "published-at": [
+          "2025-01-11T12:00:00Z"
+        ],
+        "record-id": [
+          "PS-01-3"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "b8b4ce1a-43e8-5b01-997d-e7aa68f97212",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "0b22da80-799e-5aec-a184-7fe9acaa0fdc",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "f207e496-6fe4-5b54-a4a0-cf821e9232fe",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "5c208262-f16d-55b9-a87f-db58246c5155",
+          "type": "references"
+        }
+      ],
+      "uuid": "1f5fa556-a8e6-5843-995f-feda04be9e0e",
+      "value": "PS-01-3 · Missing interview · question"
+    },
+    {
+      "description": "Did anyone check whether the interview was withdrawn from public access?",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-01-12T14:00:00Z"
+        ],
+        "record-id": [
+          "PS-01-4"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "b8b4ce1a-43e8-5b01-997d-e7aa68f97212",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "1af840da-7088-5c7c-a5a8-967141997f39",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "c48566ae-df90-54a6-baa5-dfe5d3f07b89",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "1f5fa556-a8e6-5843-995f-feda04be9e0e",
+          "type": "shares"
+        }
+      ],
+      "uuid": "683395c1-6b5f-5eda-bbf0-224ef605a437",
+      "value": "PS-01-4 · Missing interview · share"
+    },
+    {
+      "description": "The preservation log confirms a retained copy. Only public access was withdrawn.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "correction"
+        ],
+        "published-at": [
+          "2025-01-13T16:00:00Z"
+        ],
+        "record-id": [
+          "PS-01-5"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "b8b4ce1a-43e8-5b01-997d-e7aa68f97212",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "8979b1d5-3c3b-52f9-b498-1fa2b84ca369",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "81cde7f9-9f52-5fa6-b143-b0f77079ca64",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "4409ceb1-fd1d-5561-bbbf-d28bcbb67de3",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "1f5fa556-a8e6-5843-995f-feda04be9e0e",
+          "type": "references"
+        }
+      ],
+      "uuid": "1176322f-9210-553d-b00c-9574ef0eb583",
+      "value": "PS-01-5 · Missing interview · correction"
+    },
+    {
+      "description": "The preservation log confirms a retained copy. Only public access was withdrawn.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-01-14T18:00:00Z"
+        ],
+        "record-id": [
+          "PS-01-6"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "b8b4ce1a-43e8-5b01-997d-e7aa68f97212",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "9d07272a-3c6c-5b3a-96b8-03efb6428250",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "1ff60082-b858-5624-8e89-fda6de9664bd",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "1176322f-9210-553d-b00c-9574ef0eb583",
+          "type": "shares"
+        }
+      ],
+      "uuid": "a9b6242e-c52f-5ec3-8e04-494abd7e694c",
+      "value": "PS-01-6 · Missing interview · share"
+    },
+    {
+      "description": "The corrected coverage map is available on the weekend service.",
+      "meta": {
+        "entity-type": [
+          "social-narrative"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-id": [
+          "PN-02"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "618fda11-5bc8-5190-8f49-cce90210685f",
+          "type": "references"
+        }
+      ],
+      "uuid": "c3390a86-0b11-5b49-80b3-dc0212700284",
+      "value": "PN-02 · Coverage map"
+    },
+    {
+      "description": "The corrected coverage map is available on the weekend service.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "claim"
+        ],
+        "published-at": [
+          "2025-01-26T08:00:00Z"
+        ],
+        "record-id": [
+          "PS-02-1"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c3390a86-0b11-5b49-80b3-dc0212700284",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "e8015230-1d7f-5fb5-8a43-667ed52149ca",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        }
+      ],
+      "uuid": "7c26241a-df7f-5447-abf6-471bb5e02a63",
+      "value": "PS-02-1 · Coverage map · claim"
+    },
+    {
+      "description": "Is this second radio page part of the station?",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "question"
+        ],
+        "published-at": [
+          "2025-01-26T10:00:00Z"
+        ],
+        "record-id": [
+          "PS-02-2"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c3390a86-0b11-5b49-80b3-dc0212700284",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "6cfcafbd-f758-5f5b-aec1-7d1f03175c3b",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "2e0c1ffa-1b64-5497-8e5b-2fd3c5a2ce37",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "7c26241a-df7f-5447-abf6-471bb5e02a63",
+          "type": "references"
+        }
+      ],
+      "uuid": "08af82b6-8abe-589c-9798-262c4c4b1d55",
+      "value": "PS-02-2 · Coverage map · question"
+    },
+    {
+      "description": "Is this second radio page part of the station?",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-01-27T12:00:00Z"
+        ],
+        "record-id": [
+          "PS-02-3"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c3390a86-0b11-5b49-80b3-dc0212700284",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "a656ff97-5d20-5f1d-8ab8-94e40540929a",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "5dbc40a5-1fc8-5864-89e4-3b62b24b675f",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "08af82b6-8abe-589c-9798-262c4c4b1d55",
+          "type": "shares"
+        }
+      ],
+      "uuid": "80263957-fce3-5981-8739-f6bf5dd9f85e",
+      "value": "PS-02-3 · Coverage map · share"
+    },
+    {
+      "description": "The corrected coverage map is available on the weekend service.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-01-27T14:00:00Z"
+        ],
+        "record-id": [
+          "PS-02-4"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c3390a86-0b11-5b49-80b3-dc0212700284",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "cbeed293-671e-5ede-9967-fd3276779480",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "9ed652e6-ac9c-51df-a384-ae05f9dea114",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "7c26241a-df7f-5447-abf6-471bb5e02a63",
+          "type": "shares"
+        }
+      ],
+      "uuid": "504d82c8-aae4-5e8d-b19d-02fbf4dd0f10",
+      "value": "PS-02-4 · Coverage map · share"
+    },
+    {
+      "description": "Our weekend service published on time. Minutes record a rejected request to hold the map.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "context"
+        ],
+        "published-at": [
+          "2025-01-28T16:00:00Z"
+        ],
+        "record-id": [
+          "PS-02-5"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c3390a86-0b11-5b49-80b3-dc0212700284",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "77867e82-70fe-5487-8207-c553c3353616",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "0be174f7-fafc-528a-83d7-5487315e7113",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "7c26241a-df7f-5447-abf6-471bb5e02a63",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "08af82b6-8abe-589c-9798-262c4c4b1d55",
+          "type": "references"
+        }
+      ],
+      "uuid": "83369d37-0dd4-5138-9e6a-af3119cc7283",
+      "value": "PS-02-5 · Coverage map · context"
+    },
+    {
+      "description": "Our weekend service published on time. Minutes record a rejected request to hold the map.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-01-28T18:00:00Z"
+        ],
+        "record-id": [
+          "PS-02-6"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c3390a86-0b11-5b49-80b3-dc0212700284",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "6cfcafbd-f758-5f5b-aec1-7d1f03175c3b",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "2e0c1ffa-1b64-5497-8e5b-2fd3c5a2ce37",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "83369d37-0dd4-5138-9e6a-af3119cc7283",
+          "type": "shares"
+        }
+      ],
+      "uuid": "b07b31fe-2e25-59fd-9217-7552f5fe8357",
+      "value": "PS-02-6 · Coverage map · share"
+    },
+    {
+      "description": "The clipping calls twenty hours an audited recovery time for Northwind Farms.",
+      "meta": {
+        "entity-type": [
+          "social-narrative"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-id": [
+          "PN-03"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "654a560f-3124-5eff-a4b9-8ddd9a76d698",
+          "type": "references"
+        }
+      ],
+      "uuid": "87fc59a2-164b-5f0f-ae65-63999c343b07",
+      "value": "PN-03 · Wind totals"
+    },
+    {
+      "description": "The clipping calls twenty hours an audited recovery time for Northwind Farms.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "claim"
+        ],
+        "published-at": [
+          "2025-02-08T08:00:00Z"
+        ],
+        "record-id": [
+          "PS-03-1"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "87fc59a2-164b-5f0f-ae65-63999c343b07",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "a8e33c59-2c72-597b-b9e6-a1d1e5f6ae2f",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        }
+      ],
+      "uuid": "45118fe2-14fb-5adb-9876-e248395f87c6",
+      "value": "PS-03-1 · Wind totals · claim"
+    },
+    {
+      "description": "Which edition printed this figure? The clipping has no date.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "question"
+        ],
+        "published-at": [
+          "2025-02-08T10:00:00Z"
+        ],
+        "record-id": [
+          "PS-03-2"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "87fc59a2-164b-5f0f-ae65-63999c343b07",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "2d5c1494-34e3-51b7-87a0-88c79977999e",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "8c36c72e-41cd-5256-80c5-ad5e87b5f94f",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "45118fe2-14fb-5adb-9876-e248395f87c6",
+          "type": "references"
+        }
+      ],
+      "uuid": "53c7e4e7-10b7-556c-828b-b5836d9ab79e",
+      "value": "PS-03-2 · Wind totals · question"
+    },
+    {
+      "description": "Which edition printed this figure? The clipping has no date.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-02-08T12:00:00Z"
+        ],
+        "record-id": [
+          "PS-03-3"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "87fc59a2-164b-5f0f-ae65-63999c343b07",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "cbeed293-671e-5ede-9967-fd3276779480",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "9ed652e6-ac9c-51df-a384-ae05f9dea114",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "53c7e4e7-10b7-556c-828b-b5836d9ab79e",
+          "type": "shares"
+        }
+      ],
+      "uuid": "a61662dc-2b91-5b9a-8371-600518e37a15",
+      "value": "PS-03-3 · Wind totals · share"
+    },
+    {
+      "description": "The clipping calls twenty hours an audited recovery time for Northwind Farms.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-02-08T14:00:00Z"
+        ],
+        "record-id": [
+          "PS-03-4"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "87fc59a2-164b-5f0f-ae65-63999c343b07",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "4ac0267d-d8bd-5be1-9d04-f7a6006945d0",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "a4ffb6e4-7d6e-5b16-a199-39f5278776e9",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "45118fe2-14fb-5adb-9876-e248395f87c6",
+          "type": "shares"
+        }
+      ],
+      "uuid": "32cd1826-8d36-5afa-bbdc-7433ab175aa8",
+      "value": "PS-03-4 · Wind totals · share"
+    },
+    {
+      "description": "The incident register gives two hours. We still cannot place the clipping in an edition.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "context"
+        ],
+        "published-at": [
+          "2025-02-09T16:00:00Z"
+        ],
+        "record-id": [
+          "PS-03-5"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "87fc59a2-164b-5f0f-ae65-63999c343b07",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "a656ff97-5d20-5f1d-8ab8-94e40540929a",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "5dbc40a5-1fc8-5864-89e4-3b62b24b675f",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "45118fe2-14fb-5adb-9876-e248395f87c6",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "32cd1826-8d36-5afa-bbdc-7433ab175aa8",
+          "type": "references"
+        }
+      ],
+      "uuid": "a3449c7c-304c-5a95-8090-166ad2d7f77f",
+      "value": "PS-03-5 · Wind totals · context"
+    },
+    {
+      "description": "The incident register gives two hours. We still cannot place the clipping in an edition.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-02-10T18:00:00Z"
+        ],
+        "record-id": [
+          "PS-03-6"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "87fc59a2-164b-5f0f-ae65-63999c343b07",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "cbeed293-671e-5ede-9967-fd3276779480",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "9ed652e6-ac9c-51df-a384-ae05f9dea114",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "a3449c7c-304c-5a95-8090-166ad2d7f77f",
+          "type": "shares"
+        }
+      ],
+      "uuid": "6c81546e-9116-5ba4-9688-cbb6401ba66b",
+      "value": "PS-03-6 · Wind totals · share"
+    },
+    {
+      "description": "Notice H17 says Delta Port has reopened. The slip carries the Delta Dispatch name.",
+      "meta": {
+        "entity-type": [
+          "social-narrative"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-id": [
+          "PN-04"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "d3079162-b5ee-5ba3-9f04-3f6c7823476d",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "0102e2f3-7937-574b-954f-362a40945a75",
+          "type": "part-of"
+        }
+      ],
+      "uuid": "63af6aab-780c-5be7-a837-ad7dcc2f25fc",
+      "value": "PN-04 · Port clearance"
+    },
+    {
+      "description": "Notice H17 says Delta Port has reopened. The slip carries the Delta Dispatch name.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "claim"
+        ],
+        "published-at": [
+          "2025-02-07T08:00:00Z"
+        ],
+        "record-id": [
+          "PS-04-1"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "63af6aab-780c-5be7-a837-ad7dcc2f25fc",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "2b390b14-2d0b-5b2b-921e-44d59e3652fb",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        }
+      ],
+      "uuid": "11dcbfdb-c4b0-5b3f-9f7e-db235ca96519",
+      "value": "PS-04-1 · Port clearance · claim"
+    },
+    {
+      "description": "Notice H17 says Delta Port has reopened. The slip carries the Delta Dispatch name.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-02-07T10:00:00Z"
+        ],
+        "record-id": [
+          "PS-04-2"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "63af6aab-780c-5be7-a837-ad7dcc2f25fc",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "9180b056-e887-5fd2-873b-da6b0a959e02",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "43692b30-faeb-5720-b3da-e057bfd3509c",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "11dcbfdb-c4b0-5b3f-9f7e-db235ca96519",
+          "type": "shares"
+        }
+      ],
+      "uuid": "5bcf6d35-7382-5560-b8b1-6053fc231b98",
+      "value": "PS-04-2 · Port clearance · share"
+    },
+    {
+      "description": "Can the port desk confirm a time? The copy I saw has no bulletin number.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "question"
+        ],
+        "published-at": [
+          "2025-02-07T12:00:00Z"
+        ],
+        "record-id": [
+          "PS-04-3"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "63af6aab-780c-5be7-a837-ad7dcc2f25fc",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "1b89b64f-6e51-50e6-b5bc-fa0e58a4f39e",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "f4270531-67d5-5943-8fdc-1a2983d44314",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "11dcbfdb-c4b0-5b3f-9f7e-db235ca96519",
+          "type": "references"
+        }
+      ],
+      "uuid": "0915337c-6666-59de-9abb-5ac264d52937",
+      "value": "PS-04-3 · Port clearance · question"
+    },
+    {
+      "description": "Notice H17 says Delta Port has reopened. The slip carries the Delta Dispatch name.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-02-08T14:00:00Z"
+        ],
+        "record-id": [
+          "PS-04-4"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "63af6aab-780c-5be7-a837-ad7dcc2f25fc",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "9d07272a-3c6c-5b3a-96b8-03efb6428250",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "1ff60082-b858-5624-8e89-fda6de9664bd",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "5bcf6d35-7382-5560-b8b1-6053fc231b98",
+          "type": "shares"
+        }
+      ],
+      "uuid": "db16b61b-7c45-55cc-9c47-828fc74045b9",
+      "value": "PS-04-4 · Port clearance · share"
+    },
+    {
+      "description": "Delta Dispatch issued no such slip. The reopening notice remains suspended.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "correction"
+        ],
+        "published-at": [
+          "2025-02-09T16:00:00Z"
+        ],
+        "record-id": [
+          "PS-04-5"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "63af6aab-780c-5be7-a837-ad7dcc2f25fc",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "6dd62411-aa00-5cf8-9a43-c06fe95b88b4",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "82b6ef48-0691-5c54-bea3-317b2abb53f7",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "11dcbfdb-c4b0-5b3f-9f7e-db235ca96519",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "0915337c-6666-59de-9abb-5ac264d52937",
+          "type": "references"
+        }
+      ],
+      "uuid": "4b5f5d12-0979-5d2c-bc70-8b676bf76f73",
+      "value": "PS-04-5 · Port clearance · correction"
+    },
+    {
+      "description": "Delta Dispatch issued no such slip. The reopening notice remains suspended.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-02-10T18:00:00Z"
+        ],
+        "record-id": [
+          "PS-04-6"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "63af6aab-780c-5be7-a837-ad7dcc2f25fc",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "9180b056-e887-5fd2-873b-da6b0a959e02",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "43692b30-faeb-5720-b3da-e057bfd3509c",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "4b5f5d12-0979-5d2c-bc70-8b676bf76f73",
+          "type": "shares"
+        }
+      ],
+      "uuid": "3c3f97f5-bf4d-596d-8d3b-b6e4cf9c7d5a",
+      "value": "PS-04-6 · Port clearance · share"
+    },
+    {
+      "description": "The copies trace back to the same slip. The port and wire logs both contradict it.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "context"
+        ],
+        "published-at": [
+          "2025-03-06T20:00:00Z"
+        ],
+        "record-id": [
+          "PS-04-7"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "63af6aab-780c-5be7-a837-ad7dcc2f25fc",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "a57841e5-eb98-5a0a-802e-4e6a161bbd85",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "6f3fab65-d7f9-5953-ab61-984100245056",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "db16b61b-7c45-55cc-9c47-828fc74045b9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "4b5f5d12-0979-5d2c-bc70-8b676bf76f73",
+          "type": "references"
+        }
+      ],
+      "uuid": "1afd43e9-60fb-5cad-af5b-11e58151bb6b",
+      "value": "PS-04-7 · Port clearance · context"
+    },
+    {
+      "description": "The copies trace back to the same slip. The port and wire logs both contradict it.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-03-07T22:00:00Z"
+        ],
+        "record-id": [
+          "PS-04-8"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "63af6aab-780c-5be7-a837-ad7dcc2f25fc",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "1b89b64f-6e51-50e6-b5bc-fa0e58a4f39e",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "f4270531-67d5-5943-8fdc-1a2983d44314",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "1afd43e9-60fb-5cad-af5b-11e58151bb6b",
+          "type": "shares"
+        }
+      ],
+      "uuid": "6d78edc1-04dd-5226-9272-ab4fc5e0471b",
+      "value": "PS-04-8 · Port clearance · share"
+    },
+    {
+      "description": "The programme clip says the station restored archive access this morning.",
+      "meta": {
+        "entity-type": [
+          "social-narrative"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-id": [
+          "PN-05"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1241c583-bd8a-552d-9db8-fdaf806ddbb9",
+          "type": "references"
+        }
+      ],
+      "uuid": "7ff8dd04-c292-5f8b-a48c-8c921ab97bce",
+      "value": "PN-05 · Archive rebroadcast"
+    },
+    {
+      "description": "The programme clip says the station restored archive access this morning.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "claim"
+        ],
+        "published-at": [
+          "2025-02-20T08:00:00Z"
+        ],
+        "record-id": [
+          "PS-05-1"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "7ff8dd04-c292-5f8b-a48c-8c921ab97bce",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "44b8bd4d-6027-5b95-a9ef-30a768e526fe",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        }
+      ],
+      "uuid": "8e75e165-c4e2-5c2a-ac01-1d6df6c78734",
+      "value": "PS-05-1 · Archive rebroadcast · claim"
+    },
+    {
+      "description": "Which morning? The audio starts after the time signal.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "question"
+        ],
+        "published-at": [
+          "2025-02-20T10:00:00Z"
+        ],
+        "record-id": [
+          "PS-05-2"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "7ff8dd04-c292-5f8b-a48c-8c921ab97bce",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "0a767d7b-afb5-5b40-8595-f91ff3a93337",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "1fcb82b6-0c51-571f-869f-3e7a1865c0c2",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "8e75e165-c4e2-5c2a-ac01-1d6df6c78734",
+          "type": "references"
+        }
+      ],
+      "uuid": "27fcec35-f90e-552a-8b0b-39d2cad336a8",
+      "value": "PS-05-2 · Archive rebroadcast · question"
+    },
+    {
+      "description": "Which morning? The audio starts after the time signal.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-02-20T12:00:00Z"
+        ],
+        "record-id": [
+          "PS-05-3"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "7ff8dd04-c292-5f8b-a48c-8c921ab97bce",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "f2708d8d-4dfa-5cd6-8c1c-d2627fa92b4c",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "c6190c6b-b9c8-5d2a-ad36-46e36acecfa7",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "27fcec35-f90e-552a-8b0b-39d2cad336a8",
+          "type": "shares"
+        }
+      ],
+      "uuid": "4325b9f9-a057-50da-a9aa-fbd991beec42",
+      "value": "PS-05-3 · Archive rebroadcast · share"
+    },
+    {
+      "description": "The programme clip says the station restored archive access this morning.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-02-21T14:00:00Z"
+        ],
+        "record-id": [
+          "PS-05-4"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "7ff8dd04-c292-5f8b-a48c-8c921ab97bce",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "1af840da-7088-5c7c-a5a8-967141997f39",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "c48566ae-df90-54a6-baa5-dfe5d3f07b89",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "8e75e165-c4e2-5c2a-ac01-1d6df6c78734",
+          "type": "shares"
+        }
+      ],
+      "uuid": "b5a58a7a-42c7-5d08-88cc-10346c62046f",
+      "value": "PS-05-4 · Archive rebroadcast · share"
+    },
+    {
+      "description": "We have the recording but cannot date the excerpt. Access at the time remains unconfirmed.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "context"
+        ],
+        "published-at": [
+          "2025-02-23T16:00:00Z"
+        ],
+        "record-id": [
+          "PS-05-5"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "7ff8dd04-c292-5f8b-a48c-8c921ab97bce",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "2227a6ab-045a-594a-b44e-163a517503f6",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "84404473-4eab-5392-8874-d2b89469f6af",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "8e75e165-c4e2-5c2a-ac01-1d6df6c78734",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "b5a58a7a-42c7-5d08-88cc-10346c62046f",
+          "type": "references"
+        }
+      ],
+      "uuid": "83aeb805-be22-5b3c-ba9c-ae3422271c98",
+      "value": "PS-05-5 · Archive rebroadcast · context"
+    },
+    {
+      "description": "We have the recording but cannot date the excerpt. Access at the time remains unconfirmed.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-02-24T18:00:00Z"
+        ],
+        "record-id": [
+          "PS-05-6"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "7ff8dd04-c292-5f8b-a48c-8c921ab97bce",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "0a767d7b-afb5-5b40-8595-f91ff3a93337",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "1fcb82b6-0c51-571f-869f-3e7a1865c0c2",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "83aeb805-be22-5b3c-ba9c-ae3422271c98",
+          "type": "shares"
+        }
+      ],
+      "uuid": "21055510-674f-5d26-8085-4276d2543085",
+      "value": "PS-05-6 · Archive rebroadcast · share"
+    },
+    {
+      "description": "The afternoon invoice column now cites a replacement total.",
+      "meta": {
+        "entity-type": [
+          "social-narrative"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-id": [
+          "PN-06"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "fccb9c42-e6ca-51b1-84bb-bf5674efec11",
+          "type": "references"
+        }
+      ],
+      "uuid": "0c295364-78d1-580d-861e-986f7060d30b",
+      "value": "PN-06 · Invoice editions"
+    },
+    {
+      "description": "The afternoon invoice column now cites a replacement total.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "claim"
+        ],
+        "published-at": [
+          "2025-02-13T08:00:00Z"
+        ],
+        "record-id": [
+          "PS-06-1"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "0c295364-78d1-580d-861e-986f7060d30b",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "f408990e-3633-5046-8ed7-883a158a0b7e",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        }
+      ],
+      "uuid": "6738d520-0398-50d2-aecd-50225fe38cbe",
+      "value": "PS-06-1 · Invoice editions · claim"
+    },
+    {
+      "description": "The afternoon invoice column now cites a replacement total.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-02-13T10:00:00Z"
+        ],
+        "record-id": [
+          "PS-06-2"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "0c295364-78d1-580d-861e-986f7060d30b",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "2d5c1494-34e3-51b7-87a0-88c79977999e",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "8c36c72e-41cd-5256-80c5-ad5e87b5f94f",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "6738d520-0398-50d2-aecd-50225fe38cbe",
+          "type": "shares"
+        }
+      ],
+      "uuid": "43536b14-31c8-5339-ac9a-c308c5a2a537",
+      "value": "PS-06-2 · Invoice editions · share"
+    },
+    {
+      "description": "Which edition does the earlier total come from?",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "question"
+        ],
+        "published-at": [
+          "2025-02-14T12:00:00Z"
+        ],
+        "record-id": [
+          "PS-06-3"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "0c295364-78d1-580d-861e-986f7060d30b",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "25efcb96-b3cb-5d5e-9b98-a9bd5bb872ff",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "a940679c-724d-5f7e-ba79-40d6d5099eda",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "43536b14-31c8-5339-ac9a-c308c5a2a537",
+          "type": "references"
+        }
+      ],
+      "uuid": "2f8f245d-ddaf-52d4-9ee0-5b454260bf0c",
+      "value": "PS-06-3 · Invoice editions · question"
+    },
+    {
+      "description": "Which edition does the earlier total come from?",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-02-14T14:00:00Z"
+        ],
+        "record-id": [
+          "PS-06-4"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "0c295364-78d1-580d-861e-986f7060d30b",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "cbeed293-671e-5ede-9967-fd3276779480",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "9ed652e6-ac9c-51df-a384-ae05f9dea114",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "2f8f245d-ddaf-52d4-9ee0-5b454260bf0c",
+          "type": "shares"
+        }
+      ],
+      "uuid": "3b8beb5b-4359-573e-b2e3-f71d4879797b",
+      "value": "PS-06-4 · Invoice editions · share"
+    },
+    {
+      "description": "Both totals were current at publication. The later edition cites the replacement invoice.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "context"
+        ],
+        "published-at": [
+          "2025-02-16T16:00:00Z"
+        ],
+        "record-id": [
+          "PS-06-5"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "0c295364-78d1-580d-861e-986f7060d30b",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "2d5c1494-34e3-51b7-87a0-88c79977999e",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "8c36c72e-41cd-5256-80c5-ad5e87b5f94f",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "6738d520-0398-50d2-aecd-50225fe38cbe",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "2f8f245d-ddaf-52d4-9ee0-5b454260bf0c",
+          "type": "references"
+        }
+      ],
+      "uuid": "1e122a1c-932c-56e3-9f7f-68771f567127",
+      "value": "PS-06-5 · Invoice editions · context"
+    },
+    {
+      "description": "Both totals were current at publication. The later edition cites the replacement invoice.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-02-16T18:00:00Z"
+        ],
+        "record-id": [
+          "PS-06-6"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "0c295364-78d1-580d-861e-986f7060d30b",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "25efcb96-b3cb-5d5e-9b98-a9bd5bb872ff",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "a940679c-724d-5f7e-ba79-40d6d5099eda",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "1e122a1c-932c-56e3-9f7f-68771f567127",
+          "type": "shares"
+        }
+      ],
+      "uuid": "feb5fec5-e2cc-5916-b097-6e1e70cd4494",
+      "value": "PS-06-6 · Invoice editions · share"
+    },
+    {
+      "description": "A transcript marked H17 says Junction FM announced cargo clearance.",
+      "meta": {
+        "entity-type": [
+          "social-narrative"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-id": [
+          "PN-07"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "ecfb2769-b188-5508-a71c-07e9a5b546da",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "0102e2f3-7937-574b-954f-362a40945a75",
+          "type": "part-of"
+        }
+      ],
+      "uuid": "fb341fc5-aa81-544d-bdc8-a7f7b6a93a18",
+      "value": "PN-07 · Freight clearance"
+    },
+    {
+      "description": "A transcript marked H17 says Junction FM announced cargo clearance.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "claim"
+        ],
+        "published-at": [
+          "2025-03-01T08:00:00Z"
+        ],
+        "record-id": [
+          "PS-07-1"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "fb341fc5-aa81-544d-bdc8-a7f7b6a93a18",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "86d25650-f23c-57e4-9731-992b3d929e19",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        }
+      ],
+      "uuid": "8312b018-3c6d-5db0-b3c7-09d9bc9ef8e3",
+      "value": "PS-07-1 · Freight clearance · claim"
+    },
+    {
+      "description": "A transcript marked H17 says Junction FM announced cargo clearance.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-03-01T10:00:00Z"
+        ],
+        "record-id": [
+          "PS-07-2"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "fb341fc5-aa81-544d-bdc8-a7f7b6a93a18",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "1b89b64f-6e51-50e6-b5bc-fa0e58a4f39e",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "f4270531-67d5-5943-8fdc-1a2983d44314",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "8312b018-3c6d-5db0-b3c7-09d9bc9ef8e3",
+          "type": "shares"
+        }
+      ],
+      "uuid": "23636556-9bbd-5799-906f-03ad342b0881",
+      "value": "PS-07-2 · Freight clearance · share"
+    },
+    {
+      "description": "Has anyone matched this passage to the station recording?",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "question"
+        ],
+        "published-at": [
+          "2025-03-01T12:00:00Z"
+        ],
+        "record-id": [
+          "PS-07-3"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "fb341fc5-aa81-544d-bdc8-a7f7b6a93a18",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "6dd62411-aa00-5cf8-9a43-c06fe95b88b4",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "82b6ef48-0691-5c54-bea3-317b2abb53f7",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "23636556-9bbd-5799-906f-03ad342b0881",
+          "type": "references"
+        }
+      ],
+      "uuid": "3a402630-6cb6-5530-9b4c-e737365b662e",
+      "value": "PS-07-3 · Freight clearance · question"
+    },
+    {
+      "description": "My rail column contains no cargo announcement. Which recording is this?",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "question"
+        ],
+        "published-at": [
+          "2025-03-02T14:00:00Z"
+        ],
+        "record-id": [
+          "PS-07-4"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "fb341fc5-aa81-544d-bdc8-a7f7b6a93a18",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "9180b056-e887-5fd2-873b-da6b0a959e02",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "43692b30-faeb-5720-b3da-e057bfd3509c",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "8312b018-3c6d-5db0-b3c7-09d9bc9ef8e3",
+          "type": "references"
+        }
+      ],
+      "uuid": "09e3cfe5-fba0-58ff-83d6-c4b05e0bfcc8",
+      "value": "PS-07-4 · Freight clearance · question"
+    },
+    {
+      "description": "We checked the complete programme. The claimed freight clearance never aired.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "correction"
+        ],
+        "published-at": [
+          "2025-03-03T16:00:00Z"
+        ],
+        "record-id": [
+          "PS-07-5"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "fb341fc5-aa81-544d-bdc8-a7f7b6a93a18",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "a57841e5-eb98-5a0a-802e-4e6a161bbd85",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "6f3fab65-d7f9-5953-ab61-984100245056",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "3a402630-6cb6-5530-9b4c-e737365b662e",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "09e3cfe5-fba0-58ff-83d6-c4b05e0bfcc8",
+          "type": "references"
+        }
+      ],
+      "uuid": "152216f7-80f5-5745-bdb5-e3b3cc1731ed",
+      "value": "PS-07-5 · Freight clearance · correction"
+    },
+    {
+      "description": "We checked the complete programme. The claimed freight clearance never aired.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-03-06T18:00:00Z"
+        ],
+        "record-id": [
+          "PS-07-6"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "fb341fc5-aa81-544d-bdc8-a7f7b6a93a18",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "1b89b64f-6e51-50e6-b5bc-fa0e58a4f39e",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "f4270531-67d5-5943-8fdc-1a2983d44314",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "152216f7-80f5-5745-bdb5-e3b3cc1731ed",
+          "type": "shares"
+        }
+      ],
+      "uuid": "c47b2fd5-05ac-52ea-b873-b14e17737726",
+      "value": "PS-07-6 · Freight clearance · share"
+    },
+    {
+      "description": "The freight desk also rejects the notice. The transcript and our earlier copy are the same source.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "context"
+        ],
+        "published-at": [
+          "2025-03-07T20:00:00Z"
+        ],
+        "record-id": [
+          "PS-07-7"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "fb341fc5-aa81-544d-bdc8-a7f7b6a93a18",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "6dd62411-aa00-5cf8-9a43-c06fe95b88b4",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "82b6ef48-0691-5c54-bea3-317b2abb53f7",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "23636556-9bbd-5799-906f-03ad342b0881",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "152216f7-80f5-5745-bdb5-e3b3cc1731ed",
+          "type": "references"
+        }
+      ],
+      "uuid": "a23e00e3-5129-5834-bb48-4e85e8f25d57",
+      "value": "PS-07-7 · Freight clearance · context"
+    },
+    {
+      "description": "A caller asked the newspaper to omit the hospital withdrawal.",
+      "meta": {
+        "entity-type": [
+          "social-narrative"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-id": [
+          "PN-08"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f6edd037-1bcd-5878-b85f-c2676e52adad",
+          "type": "references"
+        }
+      ],
+      "uuid": "4b188a88-2c0d-51f9-9551-c1b99d0be18b",
+      "value": "PN-08 · Hospital withdrawal"
+    },
+    {
+      "description": "A caller asked the newspaper to omit the hospital withdrawal.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "claim"
+        ],
+        "published-at": [
+          "2025-04-07T08:00:00Z"
+        ],
+        "record-id": [
+          "PS-08-1"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4b188a88-2c0d-51f9-9551-c1b99d0be18b",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "f1e0f1a1-9222-5a71-abbf-610e3fbacbee",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        }
+      ],
+      "uuid": "1f170233-54e7-5949-a021-ccb2456002f3",
+      "value": "PS-08-1 · Hospital withdrawal · claim"
+    },
+    {
+      "description": "Is there a record of what the duty editor decided?",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "question"
+        ],
+        "published-at": [
+          "2025-04-07T10:00:00Z"
+        ],
+        "record-id": [
+          "PS-08-2"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4b188a88-2c0d-51f9-9551-c1b99d0be18b",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "4ac0267d-d8bd-5be1-9d04-f7a6006945d0",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "a4ffb6e4-7d6e-5b16-a199-39f5278776e9",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "1f170233-54e7-5949-a021-ccb2456002f3",
+          "type": "references"
+        }
+      ],
+      "uuid": "509da427-7e8e-52a8-a8ec-0ad8d7d0cca4",
+      "value": "PS-08-2 · Hospital withdrawal · question"
+    },
+    {
+      "description": "Is there a record of what the duty editor decided?",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-04-07T12:00:00Z"
+        ],
+        "record-id": [
+          "PS-08-3"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4b188a88-2c0d-51f9-9551-c1b99d0be18b",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "0a767d7b-afb5-5b40-8595-f91ff3a93337",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "1fcb82b6-0c51-571f-869f-3e7a1865c0c2",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "509da427-7e8e-52a8-a8ec-0ad8d7d0cca4",
+          "type": "shares"
+        }
+      ],
+      "uuid": "d885a76b-d29b-594b-b554-9d228d5b1ff9",
+      "value": "PS-08-3 · Hospital withdrawal · share"
+    },
+    {
+      "description": "A caller asked the newspaper to omit the hospital withdrawal.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-04-08T14:00:00Z"
+        ],
+        "record-id": [
+          "PS-08-4"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4b188a88-2c0d-51f9-9551-c1b99d0be18b",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "25efcb96-b3cb-5d5e-9b98-a9bd5bb872ff",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "a940679c-724d-5f7e-ba79-40d6d5099eda",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "1f170233-54e7-5949-a021-ccb2456002f3",
+          "type": "shares"
+        }
+      ],
+      "uuid": "9989ed2a-47cb-5e2f-ae87-afc95f76905b",
+      "value": "PS-08-4 · Hospital withdrawal · share"
+    },
+    {
+      "description": "The call log confirms a request. The editor refused and published the withdrawal. The caller is unidentified.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "context"
+        ],
+        "published-at": [
+          "2025-04-11T16:00:00Z"
+        ],
+        "record-id": [
+          "PS-08-5"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4b188a88-2c0d-51f9-9551-c1b99d0be18b",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "affc85f3-d0c4-5f5d-8a81-a7574d6a3bdc",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "6f90af2c-9698-510b-930a-358664b3de78",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "1f170233-54e7-5949-a021-ccb2456002f3",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "9989ed2a-47cb-5e2f-ae87-afc95f76905b",
+          "type": "references"
+        }
+      ],
+      "uuid": "95fb7192-2efb-5de2-80d8-00518f558942",
+      "value": "PS-08-5 · Hospital withdrawal · context"
+    },
+    {
+      "description": "The call log confirms a request. The editor refused and published the withdrawal. The caller is unidentified.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-04-11T18:00:00Z"
+        ],
+        "record-id": [
+          "PS-08-6"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4b188a88-2c0d-51f9-9551-c1b99d0be18b",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "4ac0267d-d8bd-5be1-9d04-f7a6006945d0",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "a4ffb6e4-7d6e-5b16-a199-39f5278776e9",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "95fb7192-2efb-5de2-80d8-00518f558942",
+          "type": "shares"
+        }
+      ],
+      "uuid": "8f0d3f5a-4751-573f-8759-005d1e8ceeae",
+      "value": "PS-08-6 · Hospital withdrawal · share"
+    },
+    {
+      "description": "Form R42 gives the archive permission to release the held interview.",
+      "meta": {
+        "entity-type": [
+          "social-narrative"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-id": [
+          "PN-09"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "df781cac-8dae-547c-9109-e39f253bd272",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "59d0dec4-62d5-5955-9c30-24e96c27e019",
+          "type": "part-of"
+        }
+      ],
+      "uuid": "22c6ba85-02a6-5166-b626-79b071514f8f",
+      "value": "PN-09 · Interview consent"
+    },
+    {
+      "description": "Form R42 gives the archive permission to release the held interview.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "claim"
+        ],
+        "published-at": [
+          "2025-05-02T08:00:00Z"
+        ],
+        "record-id": [
+          "PS-09-1"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "22c6ba85-02a6-5166-b626-79b071514f8f",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "c4db9833-8884-55b6-b637-e0d7bb3b5272",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        }
+      ],
+      "uuid": "e4839db6-47eb-533d-93e8-f6b2d9b19571",
+      "value": "PS-09-1 · Interview consent · claim"
+    },
+    {
+      "description": "Form R42 gives the archive permission to release the held interview.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-05-02T10:00:00Z"
+        ],
+        "record-id": [
+          "PS-09-2"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "22c6ba85-02a6-5166-b626-79b071514f8f",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "0b22da80-799e-5aec-a184-7fe9acaa0fdc",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "f207e496-6fe4-5b54-a4a0-cf821e9232fe",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "e4839db6-47eb-533d-93e8-f6b2d9b19571",
+          "type": "shares"
+        }
+      ],
+      "uuid": "8e64d79b-4c31-5855-88a1-ba0469a2aa85",
+      "value": "PS-09-2 · Interview consent · share"
+    },
+    {
+      "description": "The form carries my name. Where is the matching consent entry?",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "question"
+        ],
+        "published-at": [
+          "2025-05-02T12:00:00Z"
+        ],
+        "record-id": [
+          "PS-09-3"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "22c6ba85-02a6-5166-b626-79b071514f8f",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "9d07272a-3c6c-5b3a-96b8-03efb6428250",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "1ff60082-b858-5624-8e89-fda6de9664bd",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "e4839db6-47eb-533d-93e8-f6b2d9b19571",
+          "type": "references"
+        }
+      ],
+      "uuid": "e0fffcb9-d189-52a6-a578-000583589bdd",
+      "value": "PS-09-3 · Interview consent · question"
+    },
+    {
+      "description": "Form R42 gives the archive permission to release the held interview.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-05-03T14:00:00Z"
+        ],
+        "record-id": [
+          "PS-09-4"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "22c6ba85-02a6-5166-b626-79b071514f8f",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "0a767d7b-afb5-5b40-8595-f91ff3a93337",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "1fcb82b6-0c51-571f-869f-3e7a1865c0c2",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "8e64d79b-4c31-5855-88a1-ba0469a2aa85",
+          "type": "shares"
+        }
+      ],
+      "uuid": "b2e10b6d-27bb-52bf-ad83-f8df42e5a29b",
+      "value": "PS-09-4 · Interview consent · share"
+    },
+    {
+      "description": "We are holding the recording pending a rights check.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "context"
+        ],
+        "published-at": [
+          "2025-05-04T16:00:00Z"
+        ],
+        "record-id": [
+          "PS-09-5"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "22c6ba85-02a6-5166-b626-79b071514f8f",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "1af840da-7088-5c7c-a5a8-967141997f39",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "c48566ae-df90-54a6-baa5-dfe5d3f07b89",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "e0fffcb9-d189-52a6-a578-000583589bdd",
+          "type": "references"
+        }
+      ],
+      "uuid": "5764a5fe-09e0-52f8-a34a-ab79dd187f9a",
+      "value": "PS-09-5 · Interview consent · context"
+    },
+    {
+      "description": "The consent register contains no release. The R42 form is false.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "correction"
+        ],
+        "published-at": [
+          "2025-06-19T18:00:00Z"
+        ],
+        "record-id": [
+          "PS-09-6"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "22c6ba85-02a6-5166-b626-79b071514f8f",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "8979b1d5-3c3b-52f9-b498-1fa2b84ca369",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "81cde7f9-9f52-5fa6-b143-b0f77079ca64",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "e4839db6-47eb-533d-93e8-f6b2d9b19571",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "5764a5fe-09e0-52f8-a34a-ab79dd187f9a",
+          "type": "references"
+        }
+      ],
+      "uuid": "6060fc0c-9dbb-51e1-ab4f-d3f4e5ea56dc",
+      "value": "PS-09-6 · Interview consent · correction"
+    },
+    {
+      "description": "The consent register contains no release. The R42 form is false.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-06-20T20:00:00Z"
+        ],
+        "record-id": [
+          "PS-09-7"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "22c6ba85-02a6-5166-b626-79b071514f8f",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "9d07272a-3c6c-5b3a-96b8-03efb6428250",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "1ff60082-b858-5624-8e89-fda6de9664bd",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "6060fc0c-9dbb-51e1-ab4f-d3f4e5ea56dc",
+          "type": "shares"
+        }
+      ],
+      "uuid": "1da2f68e-5663-5d76-932d-41873fb79731",
+      "value": "PS-09-7 · Interview consent · share"
+    },
+    {
+      "description": "The station’s evening caption gives a different date for the maritime exercise.",
+      "meta": {
+        "entity-type": [
+          "social-narrative"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-id": [
+          "PN-10"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "fb866b6c-5697-5472-99da-dddb85df7ad9",
+          "type": "references"
+        }
+      ],
+      "uuid": "d10c85aa-bf8b-5305-9226-a6c95355c4de",
+      "value": "PN-10 · Circular dates"
+    },
+    {
+      "description": "The station’s evening caption gives a different date for the maritime exercise.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "claim"
+        ],
+        "published-at": [
+          "2025-05-16T08:00:00Z"
+        ],
+        "record-id": [
+          "PS-10-1"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "d10c85aa-bf8b-5305-9226-a6c95355c4de",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "58ef523c-5994-5d69-9dbd-740d5a88a070",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        }
+      ],
+      "uuid": "234c816d-ac64-571a-8286-0e43ae305836",
+      "value": "PS-10-1 · Circular dates · claim"
+    },
+    {
+      "description": "Does the caption match the date on the original circular?",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "question"
+        ],
+        "published-at": [
+          "2025-05-16T10:00:00Z"
+        ],
+        "record-id": [
+          "PS-10-2"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "d10c85aa-bf8b-5305-9226-a6c95355c4de",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "97163598-6cdc-5534-84e7-c48c6c8eb20f",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "648f3fe4-4f5c-51b8-8fdc-f5667b8e8a35",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "234c816d-ac64-571a-8286-0e43ae305836",
+          "type": "references"
+        }
+      ],
+      "uuid": "abee09e8-4088-5d15-917e-990fd2145aad",
+      "value": "PS-10-2 · Circular dates · question"
+    },
+    {
+      "description": "The station’s evening caption gives a different date for the maritime exercise.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-05-16T12:00:00Z"
+        ],
+        "record-id": [
+          "PS-10-3"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "d10c85aa-bf8b-5305-9226-a6c95355c4de",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "40426bd9-5d24-52b1-92a6-b6bee4130551",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "e1621f18-f383-55ca-8947-f3d0b388b3ef",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "234c816d-ac64-571a-8286-0e43ae305836",
+          "type": "shares"
+        }
+      ],
+      "uuid": "a5b621e4-cca6-56f8-82d4-ff5d59f3ba72",
+      "value": "PS-10-3 · Circular dates · share"
+    },
+    {
+      "description": "Does the caption match the date on the original circular?",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-05-17T14:00:00Z"
+        ],
+        "record-id": [
+          "PS-10-4"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "d10c85aa-bf8b-5305-9226-a6c95355c4de",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "0a767d7b-afb5-5b40-8595-f91ff3a93337",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "1fcb82b6-0c51-571f-869f-3e7a1865c0c2",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "abee09e8-4088-5d15-917e-990fd2145aad",
+          "type": "shares"
+        }
+      ],
+      "uuid": "7a26a79e-b136-520e-8f5c-b860f261530b",
+      "value": "PS-10-4 · Circular dates · share"
+    },
+    {
+      "description": "We transposed day and month in the caption. The circular has not changed.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "correction"
+        ],
+        "published-at": [
+          "2025-05-18T16:00:00Z"
+        ],
+        "record-id": [
+          "PS-10-5"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "d10c85aa-bf8b-5305-9226-a6c95355c4de",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "4352c3ea-cb40-50bd-a52a-137b70264b9f",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "69a98d2d-ddca-5dd3-b9e0-c9367758d778",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "234c816d-ac64-571a-8286-0e43ae305836",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "abee09e8-4088-5d15-917e-990fd2145aad",
+          "type": "references"
+        }
+      ],
+      "uuid": "8b9f4e08-0b45-514f-a4a5-5f4dc94997a0",
+      "value": "PS-10-5 · Circular dates · correction"
+    },
+    {
+      "description": "We transposed day and month in the caption. The circular has not changed.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-05-18T18:00:00Z"
+        ],
+        "record-id": [
+          "PS-10-6"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "d10c85aa-bf8b-5305-9226-a6c95355c4de",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "97163598-6cdc-5534-84e7-c48c6c8eb20f",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "648f3fe4-4f5c-51b8-8fdc-f5667b8e8a35",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "8b9f4e08-0b45-514f-a4a5-5f4dc94997a0",
+          "type": "shares"
+        }
+      ],
+      "uuid": "8b48fc05-e6dc-546d-a09c-3788ce3ed5fe",
+      "value": "PS-10-6 · Circular dates · share"
+    },
+    {
+      "description": "Equator Wire has approved the disputed broadcast date under R42.",
+      "meta": {
+        "entity-type": [
+          "social-narrative"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-id": [
+          "PN-11"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "97839128-b6d9-58a4-9681-b6380fb30ae5",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "59d0dec4-62d5-5955-9c30-24e96c27e019",
+          "type": "part-of"
+        }
+      ],
+      "uuid": "9f37f166-c41d-599c-a6bf-ea91305cbf0e",
+      "value": "PN-11 · Broadcast permission"
+    },
+    {
+      "description": "Equator Wire has approved the disputed broadcast date under R42.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "claim"
+        ],
+        "published-at": [
+          "2025-05-26T08:00:00Z"
+        ],
+        "record-id": [
+          "PS-11-1"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9f37f166-c41d-599c-a6bf-ea91305cbf0e",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "3498a1fc-7494-5aaa-adbc-7ab2cf7c1f1a",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        }
+      ],
+      "uuid": "d39b0154-1a48-56c9-b910-bf52afbe3039",
+      "value": "PS-11-1 · Broadcast permission · claim"
+    },
+    {
+      "description": "Can the rights desk supply the original release?",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "question"
+        ],
+        "published-at": [
+          "2025-05-26T10:00:00Z"
+        ],
+        "record-id": [
+          "PS-11-2"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9f37f166-c41d-599c-a6bf-ea91305cbf0e",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "1af840da-7088-5c7c-a5a8-967141997f39",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "c48566ae-df90-54a6-baa5-dfe5d3f07b89",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "d39b0154-1a48-56c9-b910-bf52afbe3039",
+          "type": "references"
+        }
+      ],
+      "uuid": "745a0681-de5e-5d77-a9d1-15e64b28b523",
+      "value": "PS-11-2 · Broadcast permission · question"
+    },
+    {
+      "description": "Can the rights desk supply the original release?",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-05-26T12:00:00Z"
+        ],
+        "record-id": [
+          "PS-11-3"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9f37f166-c41d-599c-a6bf-ea91305cbf0e",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "0b22da80-799e-5aec-a184-7fe9acaa0fdc",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "f207e496-6fe4-5b54-a4a0-cf821e9232fe",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "745a0681-de5e-5d77-a9d1-15e64b28b523",
+          "type": "shares"
+        }
+      ],
+      "uuid": "8a789f1c-7943-5814-9f68-0661e198de2c",
+      "value": "PS-11-3 · Broadcast permission · share"
+    },
+    {
+      "description": "Equator Wire has approved the disputed broadcast date under R42.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-05-27T14:00:00Z"
+        ],
+        "record-id": [
+          "PS-11-4"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9f37f166-c41d-599c-a6bf-ea91305cbf0e",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "40426bd9-5d24-52b1-92a6-b6bee4130551",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "e1621f18-f383-55ca-8947-f3d0b388b3ef",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "d39b0154-1a48-56c9-b910-bf52afbe3039",
+          "type": "shares"
+        }
+      ],
+      "uuid": "3677942e-05ae-5fe1-838d-0698541749cb",
+      "value": "PS-11-4 · Broadcast permission · share"
+    },
+    {
+      "description": "Our wire service issued no approval. The rights desk has no record of this form.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "correction"
+        ],
+        "published-at": [
+          "2025-05-28T16:00:00Z"
+        ],
+        "record-id": [
+          "PS-11-5"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9f37f166-c41d-599c-a6bf-ea91305cbf0e",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "8979b1d5-3c3b-52f9-b498-1fa2b84ca369",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "81cde7f9-9f52-5fa6-b143-b0f77079ca64",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "d39b0154-1a48-56c9-b910-bf52afbe3039",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "3677942e-05ae-5fe1-838d-0698541749cb",
+          "type": "references"
+        }
+      ],
+      "uuid": "5b1b7ff0-7c63-56ff-b0ba-15625d0fe888",
+      "value": "PS-11-5 · Broadcast permission · correction"
+    },
+    {
+      "description": "The commissioning ledger links this second form to the earlier interview permission. Neither is valid.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "context"
+        ],
+        "published-at": [
+          "2025-06-19T18:00:00Z"
+        ],
+        "record-id": [
+          "PS-11-6"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9f37f166-c41d-599c-a6bf-ea91305cbf0e",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "9d07272a-3c6c-5b3a-96b8-03efb6428250",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "1ff60082-b858-5624-8e89-fda6de9664bd",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "745a0681-de5e-5d77-a9d1-15e64b28b523",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "5b1b7ff0-7c63-56ff-b0ba-15625d0fe888",
+          "type": "references"
+        }
+      ],
+      "uuid": "eab165a0-7e64-5064-a2fb-577f09cc9f86",
+      "value": "PS-11-6 · Broadcast permission · context"
+    },
+    {
+      "description": "The commissioning ledger links this second form to the earlier interview permission. Neither is valid.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-06-20T20:00:00Z"
+        ],
+        "record-id": [
+          "PS-11-7"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9f37f166-c41d-599c-a6bf-ea91305cbf0e",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "1af840da-7088-5c7c-a5a8-967141997f39",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "c48566ae-df90-54a6-baa5-dfe5d3f07b89",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "eab165a0-7e64-5064-a2fb-577f09cc9f86",
+          "type": "shares"
+        }
+      ],
+      "uuid": "866d20da-0299-5f80-9947-fdcad1f524e4",
+      "value": "PS-11-7 · Broadcast permission · share"
+    },
+    {
+      "description": "The afternoon Steppe Post is missing the freight table that appeared in the proof.",
+      "meta": {
+        "entity-type": [
+          "social-narrative"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-id": [
+          "PN-12"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "69102eb6-ae65-57db-b284-568430dad666",
+          "type": "references"
+        }
+      ],
+      "uuid": "8e646a9a-0045-5c06-b033-b61944fa5c79",
+      "value": "PN-12 · Freight table"
+    },
+    {
+      "description": "The afternoon Steppe Post is missing the freight table that appeared in the proof.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "claim"
+        ],
+        "published-at": [
+          "2025-05-27T08:00:00Z"
+        ],
+        "record-id": [
+          "PS-12-1"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "8e646a9a-0045-5c06-b033-b61944fa5c79",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "3cf74724-1cae-561d-94a1-35e5f2ace005",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        }
+      ],
+      "uuid": "0ab41c9c-a182-52e8-8a04-af66bb7ecff8",
+      "value": "PS-12-1 · Freight table · claim"
+    },
+    {
+      "description": "The afternoon Steppe Post is missing the freight table that appeared in the proof.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-05-27T10:00:00Z"
+        ],
+        "record-id": [
+          "PS-12-2"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "8e646a9a-0045-5c06-b033-b61944fa5c79",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "f2708d8d-4dfa-5cd6-8c1c-d2627fa92b4c",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "c6190c6b-b9c8-5d2a-ad36-46e36acecfa7",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "0ab41c9c-a182-52e8-8a04-af66bb7ecff8",
+          "type": "shares"
+        }
+      ],
+      "uuid": "99442c5b-36a8-5bb6-8df2-00104b4df452",
+      "value": "PS-12-2 · Freight table · share"
+    },
+    {
+      "description": "Was the table withdrawn before or after the print deadline?",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "question"
+        ],
+        "published-at": [
+          "2025-05-27T12:00:00Z"
+        ],
+        "record-id": [
+          "PS-12-3"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "8e646a9a-0045-5c06-b033-b61944fa5c79",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "9180b056-e887-5fd2-873b-da6b0a959e02",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "43692b30-faeb-5720-b3da-e057bfd3509c",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "99442c5b-36a8-5bb6-8df2-00104b4df452",
+          "type": "references"
+        }
+      ],
+      "uuid": "9d8451e6-a109-5aff-a02e-59690a0f05f6",
+      "value": "PS-12-3 · Freight table · question"
+    },
+    {
+      "description": "Was the table withdrawn before or after the print deadline?",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-05-28T14:00:00Z"
+        ],
+        "record-id": [
+          "PS-12-4"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "8e646a9a-0045-5c06-b033-b61944fa5c79",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "4ac0267d-d8bd-5be1-9d04-f7a6006945d0",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "a4ffb6e4-7d6e-5b16-a199-39f5278776e9",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "9d8451e6-a109-5aff-a02e-59690a0f05f6",
+          "type": "shares"
+        }
+      ],
+      "uuid": "41ddb3bd-c6c0-5af5-8c6d-71911cac797d",
+      "value": "PS-12-4 · Freight table · share"
+    },
+    {
+      "description": "The withdrawal arrived before deadline. The editor followed our corrections policy.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "context"
+        ],
+        "published-at": [
+          "2025-05-29T16:00:00Z"
+        ],
+        "record-id": [
+          "PS-12-5"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "8e646a9a-0045-5c06-b033-b61944fa5c79",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "a564b34e-d6f9-5ffb-b4d7-d1c6919e3bcf",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "0d384e2c-579f-5357-92e4-9c72cc48d3ab",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "0ab41c9c-a182-52e8-8a04-af66bb7ecff8",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "9d8451e6-a109-5aff-a02e-59690a0f05f6",
+          "type": "references"
+        }
+      ],
+      "uuid": "b402becf-a2bc-5369-8291-0fda1938bcc2",
+      "value": "PS-12-5 · Freight table · context"
+    },
+    {
+      "description": "The withdrawal arrived before deadline. The editor followed our corrections policy.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-05-30T18:00:00Z"
+        ],
+        "record-id": [
+          "PS-12-6"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "8e646a9a-0045-5c06-b033-b61944fa5c79",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "f2708d8d-4dfa-5cd6-8c1c-d2627fa92b4c",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "c6190c6b-b9c8-5d2a-ad36-46e36acecfa7",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "b402becf-a2bc-5369-8291-0fda1938bcc2",
+          "type": "shares"
+        }
+      ],
+      "uuid": "f7243123-af48-5ab5-af3f-7526b13dfaf3",
+      "value": "PS-12-6 · Freight table · share"
+    },
+    {
+      "description": "The study’s original credit line has been restored in the journal.",
+      "meta": {
+        "entity-type": [
+          "social-narrative"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-id": [
+          "PN-13"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "5e3ee0a9-b50b-5ac0-8c6f-652d1c24eecc",
+          "type": "references"
+        }
+      ],
+      "uuid": "06abd41b-106d-505c-a024-c94af9547b12",
+      "value": "PN-13 · Study credits"
+    },
+    {
+      "description": "The study’s original credit line has been restored in the journal.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "claim"
+        ],
+        "published-at": [
+          "2025-07-23T08:00:00Z"
+        ],
+        "record-id": [
+          "PS-13-1"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "06abd41b-106d-505c-a024-c94af9547b12",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "e195d951-114e-5b2e-8dde-a8d536372e28",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        }
+      ],
+      "uuid": "4aee6e79-6f44-5bc2-8060-a33387623e0c",
+      "value": "PS-13-1 · Study credits · claim"
+    },
+    {
+      "description": "Can the cooperative confirm the credit line and the date of the change?",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "question"
+        ],
+        "published-at": [
+          "2025-07-23T10:00:00Z"
+        ],
+        "record-id": [
+          "PS-13-2"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "06abd41b-106d-505c-a024-c94af9547b12",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "40426bd9-5d24-52b1-92a6-b6bee4130551",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "e1621f18-f383-55ca-8947-f3d0b388b3ef",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "4aee6e79-6f44-5bc2-8060-a33387623e0c",
+          "type": "references"
+        }
+      ],
+      "uuid": "626021df-bdfd-5192-8d8d-86bea3770a0c",
+      "value": "PS-13-2 · Study credits · question"
+    },
+    {
+      "description": "Can the cooperative confirm the credit line and the date of the change?",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-07-23T12:00:00Z"
+        ],
+        "record-id": [
+          "PS-13-3"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "06abd41b-106d-505c-a024-c94af9547b12",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "2d5c1494-34e3-51b7-87a0-88c79977999e",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "8c36c72e-41cd-5256-80c5-ad5e87b5f94f",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "626021df-bdfd-5192-8d8d-86bea3770a0c",
+          "type": "shares"
+        }
+      ],
+      "uuid": "4b59b0f9-819c-5a5f-8a90-5f7ec605d11b",
+      "value": "PS-13-3 · Study credits · share"
+    },
+    {
+      "description": "The study’s original credit line has been restored in the journal.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-07-24T14:00:00Z"
+        ],
+        "record-id": [
+          "PS-13-4"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "06abd41b-106d-505c-a024-c94af9547b12",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "25efcb96-b3cb-5d5e-9b98-a9bd5bb872ff",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "a940679c-724d-5f7e-ba79-40d6d5099eda",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "4aee6e79-6f44-5bc2-8060-a33387623e0c",
+          "type": "shares"
+        }
+      ],
+      "uuid": "bfcc8076-2859-5655-942c-8f8c92e0b3b7",
+      "value": "PS-13-4 · Study credits · share"
+    },
+    {
+      "description": "Our review confirms pressure to change the credits. The original wording is back. We do not know who made the demand.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "context"
+        ],
+        "published-at": [
+          "2025-07-26T16:00:00Z"
+        ],
+        "record-id": [
+          "PS-13-5"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "06abd41b-106d-505c-a024-c94af9547b12",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "45bf6411-e24d-521f-a32b-952ee41f2b0f",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "41360239-68e0-5f74-a0cd-4a4acd307d39",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "4aee6e79-6f44-5bc2-8060-a33387623e0c",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "bfcc8076-2859-5655-942c-8f8c92e0b3b7",
+          "type": "references"
+        }
+      ],
+      "uuid": "f0fcb1f7-4cd7-5ee7-b88e-46ca2b2df522",
+      "value": "PS-13-5 · Study credits · context"
+    },
+    {
+      "description": "Our review confirms pressure to change the credits. The original wording is back. We do not know who made the demand.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-07-26T18:00:00Z"
+        ],
+        "record-id": [
+          "PS-13-6"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "06abd41b-106d-505c-a024-c94af9547b12",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "40426bd9-5d24-52b1-92a6-b6bee4130551",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "e1621f18-f383-55ca-8947-f3d0b388b3ef",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "f0fcb1f7-4cd7-5ee7-b88e-46ca2b2df522",
+          "type": "shares"
+        }
+      ],
+      "uuid": "aa72982f-5126-54fa-a5da-38d9644cf070",
+      "value": "PS-13-6 · Study credits · share"
+    },
+    {
+      "description": "A calendar entry with booking slip C08 gives the market festival an extra day.",
+      "meta": {
+        "entity-type": [
+          "social-narrative"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-id": [
+          "PN-14"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "642e68b2-464e-5277-9985-bb6ab68db280",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a48159e8-d3ce-5311-9677-aca8c56c4684",
+          "type": "part-of"
+        }
+      ],
+      "uuid": "962008c7-89e5-55ca-84bd-838eb1c51b9b",
+      "value": "PN-14 · Extra market day"
+    },
+    {
+      "description": "A calendar entry with booking slip C08 gives the market festival an extra day.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "claim"
+        ],
+        "published-at": [
+          "2025-09-18T08:00:00Z"
+        ],
+        "record-id": [
+          "PS-14-1"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "962008c7-89e5-55ca-84bd-838eb1c51b9b",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "e90dc178-7ba8-5ac5-a40a-b12c5711fba7",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        }
+      ],
+      "uuid": "4959807a-6b7b-50ff-98dc-a6ab660408ae",
+      "value": "PS-14-1 · Extra market day · claim"
+    },
+    {
+      "description": "A calendar entry with booking slip C08 gives the market festival an extra day.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-09-18T10:00:00Z"
+        ],
+        "record-id": [
+          "PS-14-2"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "962008c7-89e5-55ca-84bd-838eb1c51b9b",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "40426bd9-5d24-52b1-92a6-b6bee4130551",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "e1621f18-f383-55ca-8947-f3d0b388b3ef",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "4959807a-6b7b-50ff-98dc-a6ab660408ae",
+          "type": "shares"
+        }
+      ],
+      "uuid": "6e923d48-0574-58d2-9991-4f51aae0aea7",
+      "value": "PS-14-2 · Extra market day · share"
+    },
+    {
+      "description": "Is there an amended programme from the market office?",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "question"
+        ],
+        "published-at": [
+          "2025-09-18T12:00:00Z"
+        ],
+        "record-id": [
+          "PS-14-3"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "962008c7-89e5-55ca-84bd-838eb1c51b9b",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "97163598-6cdc-5534-84e7-c48c6c8eb20f",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "648f3fe4-4f5c-51b8-8fdc-f5667b8e8a35",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "4959807a-6b7b-50ff-98dc-a6ab660408ae",
+          "type": "references"
+        }
+      ],
+      "uuid": "80d58620-1b4b-5c8b-bf10-a0b74f20647e",
+      "value": "PS-14-3 · Extra market day · question"
+    },
+    {
+      "description": "A calendar entry with booking slip C08 gives the market festival an extra day.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-09-19T14:00:00Z"
+        ],
+        "record-id": [
+          "PS-14-4"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "962008c7-89e5-55ca-84bd-838eb1c51b9b",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "2227a6ab-045a-594a-b44e-163a517503f6",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "84404473-4eab-5392-8874-d2b89469f6af",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "6e923d48-0574-58d2-9991-4f51aae0aea7",
+          "type": "shares"
+        }
+      ],
+      "uuid": "eac824d4-0260-5ba3-94eb-7f97dee03450",
+      "value": "PS-14-4 · Extra market day · share"
+    },
+    {
+      "description": "Our listings team has requested the signed programme.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "context"
+        ],
+        "published-at": [
+          "2025-09-20T16:00:00Z"
+        ],
+        "record-id": [
+          "PS-14-5"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "962008c7-89e5-55ca-84bd-838eb1c51b9b",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "4352c3ea-cb40-50bd-a52a-137b70264b9f",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "69a98d2d-ddca-5dd3-b9e0-c9367758d778",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "80d58620-1b4b-5c8b-bf10-a0b74f20647e",
+          "type": "references"
+        }
+      ],
+      "uuid": "61d991ed-c571-5b70-9253-b475829ac9f7",
+      "value": "PS-14-5 · Extra market day · context"
+    },
+    {
+      "description": "The market office confirms there is no extra day. The C08 entry is false.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "correction"
+        ],
+        "published-at": [
+          "2025-11-11T18:00:00Z"
+        ],
+        "record-id": [
+          "PS-14-6"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "962008c7-89e5-55ca-84bd-838eb1c51b9b",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "a57841e5-eb98-5a0a-802e-4e6a161bbd85",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "6f3fab65-d7f9-5953-ab61-984100245056",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "4959807a-6b7b-50ff-98dc-a6ab660408ae",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "61d991ed-c571-5b70-9253-b475829ac9f7",
+          "type": "references"
+        }
+      ],
+      "uuid": "3d939394-f615-5cbb-8873-a5c055057c30",
+      "value": "PS-14-6 · Extra market day · correction"
+    },
+    {
+      "description": "The market office confirms there is no extra day. The C08 entry is false.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-11-12T20:00:00Z"
+        ],
+        "record-id": [
+          "PS-14-7"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "962008c7-89e5-55ca-84bd-838eb1c51b9b",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "97163598-6cdc-5534-84e7-c48c6c8eb20f",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "648f3fe4-4f5c-51b8-8fdc-f5667b8e8a35",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "3d939394-f615-5cbb-8873-a5c055057c30",
+          "type": "shares"
+        }
+      ],
+      "uuid": "02a6109f-d7ce-5afa-aad5-08957671f444",
+      "value": "PS-14-7 · Extra market day · share"
+    },
+    {
+      "description": "A second copy of the learning centre programme moves the reading to a later date.",
+      "meta": {
+        "entity-type": [
+          "social-narrative"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-id": [
+          "PN-15"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "5e63fa50-2847-5f48-a683-95ff9fbef9a9",
+          "type": "references"
+        }
+      ],
+      "uuid": "89611043-44c8-5933-9c30-f2cf31857583",
+      "value": "PN-15 · Reading date"
+    },
+    {
+      "description": "A second copy of the learning centre programme moves the reading to a later date.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "claim"
+        ],
+        "published-at": [
+          "2025-10-13T08:00:00Z"
+        ],
+        "record-id": [
+          "PS-15-1"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "89611043-44c8-5933-9c30-f2cf31857583",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "3cdfbcf1-322c-548f-9e44-3312125b8b5f",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        }
+      ],
+      "uuid": "17016533-fc9a-5720-a4df-b58ad52c836e",
+      "value": "PS-15-1 · Reading date · claim"
+    },
+    {
+      "description": "Which copy was printed last? One has no revision date.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "question"
+        ],
+        "published-at": [
+          "2025-10-13T10:00:00Z"
+        ],
+        "record-id": [
+          "PS-15-2"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "89611043-44c8-5933-9c30-f2cf31857583",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "0a767d7b-afb5-5b40-8595-f91ff3a93337",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "1fcb82b6-0c51-571f-869f-3e7a1865c0c2",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "17016533-fc9a-5720-a4df-b58ad52c836e",
+          "type": "references"
+        }
+      ],
+      "uuid": "897a478f-c51d-5a2d-9420-62a542a45910",
+      "value": "PS-15-2 · Reading date · question"
+    },
+    {
+      "description": "Which copy was printed last? One has no revision date.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-10-13T12:00:00Z"
+        ],
+        "record-id": [
+          "PS-15-3"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "89611043-44c8-5933-9c30-f2cf31857583",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "40426bd9-5d24-52b1-92a6-b6bee4130551",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "e1621f18-f383-55ca-8947-f3d0b388b3ef",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "897a478f-c51d-5a2d-9420-62a542a45910",
+          "type": "shares"
+        }
+      ],
+      "uuid": "cf579396-ba37-5d30-8576-b34b87486285",
+      "value": "PS-15-3 · Reading date · share"
+    },
+    {
+      "description": "A second copy of the learning centre programme moves the reading to a later date.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-10-14T14:00:00Z"
+        ],
+        "record-id": [
+          "PS-15-4"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "89611043-44c8-5933-9c30-f2cf31857583",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "4352c3ea-cb40-50bd-a52a-137b70264b9f",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "69a98d2d-ddca-5dd3-b9e0-c9367758d778",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "17016533-fc9a-5720-a4df-b58ad52c836e",
+          "type": "shares"
+        }
+      ],
+      "uuid": "b8707076-482e-5c8d-906b-162c388f472a",
+      "value": "PS-15-4 · Reading date · share"
+    },
+    {
+      "description": "Neither copy establishes the revision order. No placement receipt links this change to the market listing.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "context"
+        ],
+        "published-at": [
+          "2025-10-21T16:00:00Z"
+        ],
+        "record-id": [
+          "PS-15-5"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "89611043-44c8-5933-9c30-f2cf31857583",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "2227a6ab-045a-594a-b44e-163a517503f6",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "84404473-4eab-5392-8874-d2b89469f6af",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "17016533-fc9a-5720-a4df-b58ad52c836e",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "b8707076-482e-5c8d-906b-162c388f472a",
+          "type": "references"
+        }
+      ],
+      "uuid": "f3714d02-ca63-52c9-bc84-90c53eba3c03",
+      "value": "PS-15-5 · Reading date · context"
+    },
+    {
+      "description": "Neither copy establishes the revision order. No placement receipt links this change to the market listing.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-10-22T18:00:00Z"
+        ],
+        "record-id": [
+          "PS-15-6"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "89611043-44c8-5933-9c30-f2cf31857583",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "0a767d7b-afb5-5b40-8595-f91ff3a93337",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "1fcb82b6-0c51-571f-869f-3e7a1865c0c2",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "f3714d02-ca63-52c9-bc84-90c53eba3c03",
+          "type": "shares"
+        }
+      ],
+      "uuid": "1c8e7c6e-e900-582d-bfc8-331935342792",
+      "value": "PS-15-6 · Reading date · share"
+    },
+    {
+      "description": "A Junction FM listing confirms a new event date on booking slip C08.",
+      "meta": {
+        "entity-type": [
+          "social-narrative"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-id": [
+          "PN-16"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "d311c0e3-a8ba-5584-a0dc-fbc5fa214a24",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a48159e8-d3ce-5311-9677-aca8c56c4684",
+          "type": "part-of"
+        }
+      ],
+      "uuid": "fe41c677-e466-5601-b320-a7b8798dc1d0",
+      "value": "PN-16 · Event booking"
+    },
+    {
+      "description": "A Junction FM listing confirms a new event date on booking slip C08.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "claim"
+        ],
+        "published-at": [
+          "2025-11-09T08:00:00Z"
+        ],
+        "record-id": [
+          "PS-16-1"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "fe41c677-e466-5601-b320-a7b8798dc1d0",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "1a3160e2-76e1-58bc-ae93-c841ac8be3af",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        }
+      ],
+      "uuid": "b3c5d7fb-06f3-5945-b59e-c1b66c37f6cd",
+      "value": "PS-16-1 · Event booking · claim"
+    },
+    {
+      "description": "A Junction FM listing confirms a new event date on booking slip C08.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-11-09T10:00:00Z"
+        ],
+        "record-id": [
+          "PS-16-2"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "fe41c677-e466-5601-b320-a7b8798dc1d0",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "9180b056-e887-5fd2-873b-da6b0a959e02",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "43692b30-faeb-5720-b3da-e057bfd3509c",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "b3c5d7fb-06f3-5945-b59e-c1b66c37f6cd",
+          "type": "shares"
+        }
+      ],
+      "uuid": "fbffde80-d91b-55e1-a7b2-40734f3fb951",
+      "value": "PS-16-2 · Event booking · share"
+    },
+    {
+      "description": "The organiser still shows bookings on hold. Was a date actually agreed?",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "question"
+        ],
+        "published-at": [
+          "2025-11-09T12:00:00Z"
+        ],
+        "record-id": [
+          "PS-16-3"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "fe41c677-e466-5601-b320-a7b8798dc1d0",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "97163598-6cdc-5534-84e7-c48c6c8eb20f",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "648f3fe4-4f5c-51b8-8fdc-f5667b8e8a35",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "b3c5d7fb-06f3-5945-b59e-c1b66c37f6cd",
+          "type": "references"
+        }
+      ],
+      "uuid": "12c1cf32-2ae5-57e5-bd41-8cec2f77223e",
+      "value": "PS-16-3 · Event booking · question"
+    },
+    {
+      "description": "A Junction FM listing confirms a new event date on booking slip C08.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-11-10T14:00:00Z"
+        ],
+        "record-id": [
+          "PS-16-4"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "fe41c677-e466-5601-b320-a7b8798dc1d0",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "1b89b64f-6e51-50e6-b5bc-fa0e58a4f39e",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "f4270531-67d5-5943-8fdc-1a2983d44314",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "fbffde80-d91b-55e1-a7b2-40734f3fb951",
+          "type": "shares"
+        }
+      ],
+      "uuid": "b358a1a8-b1b2-502b-aa28-ddcf9dbae469",
+      "value": "PS-16-4 · Event booking · share"
+    },
+    {
+      "description": "Our station did not publish the listing. The organiser confirms no new date was agreed.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "correction"
+        ],
+        "published-at": [
+          "2025-11-11T16:00:00Z"
+        ],
+        "record-id": [
+          "PS-16-5"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "fe41c677-e466-5601-b320-a7b8798dc1d0",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "a57841e5-eb98-5a0a-802e-4e6a161bbd85",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "6f3fab65-d7f9-5953-ab61-984100245056",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "b3c5d7fb-06f3-5945-b59e-c1b66c37f6cd",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "12c1cf32-2ae5-57e5-bd41-8cec2f77223e",
+          "type": "references"
+        }
+      ],
+      "uuid": "36097d97-b1cd-501a-a975-4b38c6920a0f",
+      "value": "PS-16-5 · Event booking · correction"
+    },
+    {
+      "description": "Our station did not publish the listing. The organiser confirms no new date was agreed.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "share"
+        ],
+        "published-at": [
+          "2025-11-11T18:00:00Z"
+        ],
+        "record-id": [
+          "PS-16-6"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "fe41c677-e466-5601-b320-a7b8798dc1d0",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "9180b056-e887-5fd2-873b-da6b0a959e02",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "43692b30-faeb-5720-b3da-e057bfd3509c",
+          "type": "shared-by"
+        },
+        {
+          "dest-uuid": "36097d97-b1cd-501a-a975-4b38c6920a0f",
+          "type": "shares"
+        }
+      ],
+      "uuid": "2c908747-670d-5213-9fb6-1ef250e086d0",
+      "value": "PS-16-6 · Event booking · share"
+    },
+    {
+      "description": "The listing and the market notice share the same paid placement. Both dates were fictitious.",
+      "meta": {
+        "entity-type": [
+          "social-post"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "post-type": [
+          "context"
+        ],
+        "published-at": [
+          "2025-11-12T20:00:00Z"
+        ],
+        "record-id": [
+          "PS-16-7"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "fe41c677-e466-5601-b320-a7b8798dc1d0",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "4352c3ea-cb40-50bd-a52a-137b70264b9f",
+          "type": "published-by"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "69a98d2d-ddca-5dd3-b9e0-c9367758d778",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "b358a1a8-b1b2-502b-aa28-ddcf9dbae469",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "36097d97-b1cd-501a-a975-4b38c6920a0f",
+          "type": "references"
+        }
+      ],
+      "uuid": "f5c6615c-f8af-57e4-bbb4-324c8a824f45",
+      "value": "PS-16-7 · Event booking · context"
+    }
+  ],
+  "version": 1
+}
