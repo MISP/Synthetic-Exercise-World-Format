@@ -67,6 +67,7 @@ def nodes(tree):
 def prepare_chapters(work, readme, revision, *, resources=None):
     website = resources is not None
     source_root = "README.md"
+    rationale = "why-nacre/README.md"
     atlas = "geography/README.md"
     relationships = "relationships/README.md"
     exercise = "misp-exercise/README.md"
@@ -78,6 +79,7 @@ def prepare_chapters(work, readme, revision, *, resources=None):
     guides = [*ordered, *sorted(available - ordered.keys())]
     chapters = {
         source_root: "index",
+        rationale: "why-nacre",
         atlas: "geographic-atlas",
         relationships: "extension-relationships",
         exercise: "misp-exercise",
@@ -167,7 +169,7 @@ def prepare_chapters(work, readme, revision, *, resources=None):
         chapter.write_text(
             pandoc(json.dumps(document), "json", "markdown"), encoding="utf-8",
         )
-    introduction = [source_root, atlas, exercise, telecom_exercise, invoice_exercise]
+    introduction = [source_root, rationale, atlas, exercise, telecom_exercise, invoice_exercise]
     return [
         *[f"{chapters[source]}.qmd" for source in introduction],
         {"part": "World extensions", "chapters": [
