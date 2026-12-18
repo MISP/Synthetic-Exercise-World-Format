@@ -80,6 +80,51 @@ class NavigationTests(unittest.TestCase):
         page.wait_for_function("document.querySelector('#choice').length === 40")
         self.assertEqual(page.locator("#target option").count(), 123)
 
+    def test_sharing_refusals_and_member_export(self):
+        page = self.page
+        page.goto(self.root + "relationships/sharing.html?audience=GovCERT")
+        self.assertEqual(page.locator("#choice option").count(), 4)
+        page.select_option("#audience", "Ministry")
+        self.assertEqual(page.locator("#choice option").count(), 2)
+        self.assertIn("GM-08", page.inner_text(".refused"))
+        page.select_option("#audience", "")
+        page.select_option("#extension", "government")
+        self.assertEqual(page.locator("#choice option").count(), 16)
+        page.select_option("#role", "primary")
+        self.assertTrue(page.is_disabled("#export"))
+        page.select_option("#role", "secondary")
+        page.select_option("#extension", "financial-institutions")
+        self.assertEqual(page.locator("#choice option").count(), 15)
+        page.select_option("#record", label="BK-01 · North Gate Bank")
+        page.fill("#cutoff", "2025-09-29")
+        self.assertIn("Team pair only", page.inner_text(".status"))
+        self.assertNotIn("consent", page.inner_text("#details"))
+        page.fill("#cutoff", "2025-09-30")
+        self.assertIn("GovCERT", page.inner_text(".refused"))
+        self.assertIn("consent", page.inner_text(".refused"))
+        page.select_option("#community", label="IX-02 · Signal Exchange")
+        self.assertTrue(page.is_disabled("#members"))
+        with page.expect_download() as download:
+            page.click("#export")
+        with download.value.path().open(encoding="utf-8", newline="") as stream:
+            row, = csv.DictReader(stream)
+        self.assertEqual(row["withheld_assessment"], "AA-0077-2")
+        self.assertEqual(row["decision_date"], "2025-09-30")
+        self.assertEqual(row["member_bulletin"], "")
+        page.click('button[type="reset"]')
+        page.wait_for_function("document.querySelector('#choice').length === 120")
+        self.assertTrue(page.is_disabled("#members"))
+        page.select_option("#community", label="IX-02 · Signal Exchange")
+        with page.expect_download() as download:
+            page.click("#members")
+        with download.value.path().open(encoding="utf-8", newline="") as stream:
+            members = list(csv.DictReader(stream))
+        self.assertEqual(len(members), 4)
+        self.assertEqual({r["community"] for r in members}, {"IX-02 · Signal Exchange"})
+        self.assertTrue({"INC-2025-0077", "INC-2025-0036"}.isdisjoint(r["incident"] for r in members))
+        self.assertNotIn("refusal_reason", members[0])
+        self.assertNotIn("reports", members[0])
+
     def test_attribution_coverage_by_date(self):
         page = self.page
         page.goto(self.root + "relationships/attribution.html?extension=financial-institutions")

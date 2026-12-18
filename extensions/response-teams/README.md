@@ -14,11 +14,14 @@ Read across a row to see a CERT’s partners. Each cell gives the number of inci
 
 Select a cell and choose a matching incident. Expand **members** to see the community roster. Follow a source report or an assessment to inspect the evidence. **Clear teams** removes the team and community selections. **Reset** clears all filters.
 
-The **As of** date includes the selected day. A case enters the matrix on its incident reporting date. Assessment revisions and their sources appear as they become available. Source filters must match the same publication. The matrix keeps the other teams visible for comparison when a pair is selected. **Download CSV** exports one row per matching incident with the team, community, evidence and bulletin identifiers available by the cutoff.
+The **As of** date includes the selected day. A case enters the matrix on its incident reporting date. Assessment revisions and their sources appear as they become available. Source filters must match the same publication. The matrix keeps the other teams visible for comparison when a pair is selected. Use **Affected extension**, **Impact role** and **Affected record** together to match the same record.
+
+- **Facilitator CSV** exports one row per matching incident with both impacts, sources, bulletin status and any refusal visible by the cutoff. Keep this file with the exercise desk.
+- **Member CSV** requires one selected community and at least one approved bulletin. It contains the community, issue date, incident ID, affected records, finding, assessed identifiers and confidence. It omits team notes, refusal reasons and source citations. The active date and case filters still apply.
 
 ## Coordination desks
 
-National CERTs follow the country of the primary campaign target, regardless of the attributed actor’s origin. A named satellite ground facility stays with its country. The Orbital CERT coordinates the three services without a single national location, Swift LEO Mesh, Anchor GEO VSAT and Waymark Navigation Service.
+Each of the ten national CERTs also acts as the government response desk (**GovCERT**) for its country. These are functions of the existing desks. National CERTs follow the country of the primary campaign target, regardless of the attributed actor’s origin. A named satellite ground facility stays with its country. The Orbital CERT coordinates the three services without a single national location, Swift LEO Mesh, Anchor GEO VSAT and Waymark Navigation Service.
 
 | ID | CERT | Constituency | Incidents |
 |---|---|---|---:|
@@ -36,16 +39,18 @@ National CERTs follow the country of the primary campaign target, regardless of 
 
 ## Sector teams and communities
 
-Six CSIRTs cover the 15 extensions containing the primary targets. Secondary impacts in the [incident register](../cyber-incidents/README.md) leave the original assignments and bulletin audiences unchanged. Each operates one community. Three are information sharing and analysis centers (ISACs). The other three represent fictional MISP sharing groups. Each roster includes its sector CSIRT and every CERT that works with it during the exercise year.
+Six CSIRTs cover the 15 extensions containing the primary targets. Both assigned teams track secondary impacts in the [incident register](../cyber-incidents/README.md) without reassigning the case. Each operates one community. Three are information sharing and analysis centers (ISACs). The other three represent fictional MISP sharing groups. Each roster includes its sector CSIRT and every CERT that works with it during the exercise year.
 
 | CSIRT | Constituency | Community | Cases | Bulletins |
 |---|---|---|---:|---:|
 | SC-01 · Utilities | Electricity and water | IX-01 · Grid and Water ISAC | 6 | 3 |
-| SC-02 · Connectivity | Telecom, satellite communications and navigation | IX-02 · Signal Exchange | 27 | 6 |
-| SC-03 · Transport | Aviation, transport and coast guard | IX-03 · Transit ISAC | 38 | 10 |
-| SC-04 · Computing | Data centers and microelectronics | IX-04 · Compute Exchange | 27 | 16 |
+| SC-02 · Connectivity | Telecom, satellite communications and navigation | IX-02 · Signal Exchange | 27 | 4 |
+| SC-03 · Transport | Aviation, transport and coast guard | IX-03 · Transit ISAC | 38 | 9 |
+| SC-04 · Computing | Data centers and microelectronics | IX-04 · Compute Exchange | 27 | 13 |
 | SC-05 · Industry | Agriculture, chemicals and oil refining | IX-05 · Supply ISAC | 13 | 3 |
 | SC-06 · Care | Civil and humanitarian services and licit drugs | IX-06 · Civic Exchange | 9 | 0 |
+
+Each community has a ministry contact and a finance contact for preparedness exercises. Expand **Exercise contacts** to see the partners. For example, Civic Exchange rehearses reimbursement and patient travel scenarios with the Orinthia Ministry of Island Affairs and the Orinthia Financial Authority. These contacts receive no membership or case access through that relationship.
 
 The [financial institutions](../financial-institutions/README.md) extension adds Finance CSIRT and the Nacre Financial ISAC. Use the [finance desk](../../relationships/finance.html) to see their downstream service notices. The original matrix retains the team assigned to each incident.
 
@@ -55,9 +60,62 @@ The [intelligence organisations](../intelligence-organisations/README.md) add 24
 
 - **Awaiting assessment.** The assigned teams have the incident and no assessment yet.
 - **Team pair only.** Provisional, contested and unresolved findings stay with the two assigned teams.
-- **Member bulletin.** The community circulates a summary of an aligned, revised or retained finding on its assessment date. The bulletin cites its sources. Original reports and working notes stay with the pair.
+- **Sharing refused.** A GovCERT or ministry explicitly declines to release an otherwise eligible assessment. Only the assigned pair retains the finding. A request to reconsider requires a fresh decision.
+- **Member bulletin.** The community circulates a summary of an aligned, revised or retained finding on its assessment date if the responsible authority permits release. The bulletin cites its sources. Original reports and working notes stay with the pair.
 
-The year ends with **38 member bulletins** and **82 cases held by the assigned teams**. Membership alone never triggers a bulletin. A reference records provenance and does not imply distribution or agreement with a publisher. These synthetic handling rules do not configure MISP permissions or send data. The view and CSV are facilitator resources containing case-level information, including material withheld from community members. Linked registers and the page source contain the full exercise year.
+Of 38 eligible findings, **32 became member bulletins** and **six were refused**. The other 82 cases never met the eligibility rule. In total 88 cases stayed with their assigned teams. Membership alone never triggers a bulletin. A reference records provenance and does not imply distribution or agreement with a publisher. These synthetic handling rules do not configure MISP permissions or send data. The interactive page and facilitator export contain material withheld from members. Linked registers and the page source contain the full exercise year.
+
+## When the government declines to share
+
+Select [GovCERT refusals](../../relationships/sharing.html?audience=GovCERT) or [ministry refusals](../../relationships/sharing.html?audience=Ministry) under **Circulation**. These six fictional decisions apply to the requested sector bulletin. The assessment stays on record with its original confidence and findings. An agreement for exchanging a particular public service notice does not automatically authorize distribution of an attribution assessment.
+
+| Decision date | Case | Decision maker | Reason for refusal |
+|---|---|---|---|
+| 15 March | [0006](../../relationships/sharing.html?incident=INC-2025-0006) | Ilyndor GovCERT | The server order could identify a unit in a confidential procurement review. |
+| 30 April | [0036](../../relationships/sharing.html?incident=INC-2025-0036) | Neruva ministry (GM-08) | Publishing disputed contact instructions could misdirect travel pass applicants. |
+| 5 June | [0042](../../relationships/sharing.html?incident=INC-2025-0042) | Velkar GovCERT | Dates and rebate calculations could identify applicants even after names were removed. |
+| 22 June | [0046](../../relationships/sharing.html?incident=INC-2025-0046) | Brinax ministry (GM-09) | A hearing summary may contain protected testimony. |
+| 25 September | [0076](../../relationships/sharing.html?incident=INC-2025-0076) | Quenari GovCERT | A withdrawn arrival date could reveal a small group’s travel plans. |
+| 30 September | [0077](../../relationships/sharing.html?incident=INC-2025-0077) | Asterin GovCERT | North Gate Bank supplied invoice details for bilateral reconciliation only. |
+
+**Participant task.** Open [the bank case](../../relationships/sharing.html?incident=INC-2025-0077). Compare 29 and 30 September 2025. Decide whether Signal Exchange may distribute an aligned finding. Draft a request for permission that specifies which details the bank can exclude.
+
+**Facilitator check.** The first assessment remains provisional on 29 September. The next day, two publishers agree, but Asterin GovCERT refuses wider distribution. Only written permission for a reduced summary would allow reconsideration. No later approval appears in the exercise. Compare [case 0005](../../relationships/sharing.html?incident=INC-2025-0005), where an aligned finding about a map recall and RidgePay did reach Signal Exchange.
+
+## Coverage by extension
+
+The assigned desks cover **147 affected records across 28 extensions**. The [government filter](../../relationships/sharing.html?extension=government) returns 16 incidents and the [finance filter](../../relationships/sharing.html?extension=financial-institutions) returns 15. The last two columns count bulletins and explicit refusals for cases involving each extension. Each incident appears in two rows, once per impact.
+
+| Extension | Primary | Secondary | Bulletins | Refusals |
+|---|---:|---:|---:|---:|
+| [Agriculture](../agriculture/README.md) | 6 | 0 | 2 | 0 |
+| [Air force](../air-force/README.md) | 0 | 6 | 1 | 0 |
+| [Army](../army/README.md) | 0 | 8 | 0 | 1 |
+| [Arms manufacturers](../arms-manufacturers/README.md) | 0 | 8 | 3 | 0 |
+| [Aviation](../aviation/README.md) | 12 | 0 | 1 | 1 |
+| [Chemical industry](../chemical-industry/README.md) | 3 | 0 | 0 | 0 |
+| [Civil and humanitarian](../civil-humanitarian/README.md) | 7 | 5 | 0 | 0 |
+| [Coast guard](../coast-guard/README.md) | 1 | 0 | 1 | 0 |
+| [Data centers](../datacenters/README.md) | 19 | 0 | 11 | 2 |
+| [Electricity](../electricity/README.md) | 2 | 0 | 2 | 0 |
+| [Financial institutions](../financial-institutions/README.md) | 0 | 15 | 4 | 1 |
+| [Government](../government/README.md) | 0 | 16 | 2 | 4 |
+| [Intelligence organisations](../intelligence-organisations/README.md) | 0 | 18 | 6 | 0 |
+| [Licit drugs](../licit-drugs/README.md) | 2 | 0 | 0 | 0 |
+| [Marines](../marines/README.md) | 0 | 4 | 1 | 0 |
+| [Media](../media/README.md) | 0 | 18 | 9 | 0 |
+| [Microelectronics](../microelectronics/README.md) | 8 | 0 | 2 | 1 |
+| [Military aviation](../military-aviation/README.md) | 0 | 4 | 1 | 0 |
+| [Navy](../navy/README.md) | 0 | 5 | 1 | 0 |
+| [Oil refining](../oil-refining/README.md) | 4 | 0 | 1 | 0 |
+| [Satellite communications](../satellite-communications/README.md) | 5 | 0 | 0 | 0 |
+| [Satellite navigation](../satellite-navigation/README.md) | 6 | 0 | 2 | 0 |
+| [Seismic](../seismic/README.md) | 0 | 3 | 1 | 0 |
+| [Social media](../social-media/README.md) | 0 | 4 | 1 | 0 |
+| [Space force](../space-force/README.md) | 0 | 5 | 2 | 0 |
+| [Telecom](../telecom/README.md) | 16 | 0 | 2 | 2 |
+| [Transport](../transport/README.md) | 25 | 1 | 7 | 0 |
+| [Water supply](../water-supply/README.md) | 4 | 0 | 1 | 0 |
 
 ## Exercise · When can we share?
 
@@ -67,12 +125,16 @@ The year ends with **38 member bulletins** and **82 cases held by the assigned t
 
 ## MISP Galaxy
 
-Load the [base world](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json), [cyber incidents](../cyber-incidents/README.md#misp-galaxy), [CTI providers and intelligence reports](../cti-reports/README.md#misp-galaxy), [attribution assessments](../attribution-assessments/README.md#misp-galaxy) and their dependencies. Import the [Galaxy definition](galaxies/exercise-world-response-teams.json) and [cluster collection](clusters/exercise-world-response-teams.json).
+Version 3 preserves all 23 record UUIDs, assignments and memberships. Load the [covered collections](#coverage-by-extension), the [base world](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json), [cyber incidents](../cyber-incidents/README.md#misp-galaxy), [CTI providers and intelligence reports](../cti-reports/README.md#misp-galaxy), [attribution assessments](../attribution-assessments/README.md#misp-galaxy) and their dependencies. Import the [Galaxy definition](galaxies/exercise-world-response-teams.json) and [cluster collection](clusters/exercise-world-response-teams.json).
 
 | Source | Relationship | Destination |
 |---|---|---|
 | National CERT | `operates-in` | Base country and matching atlas polygon |
 | CERT and CSIRT | `assigned` | Incident handled by the pair |
+| CERT, CSIRT and community | `covers` | Distinct affected records in assigned cases for teams or approved bulletins for communities |
+| National CERT | `withholds` | Eligible assessment refused on its assessment date |
+| National CERT | `consults` | Ministry responsible for the affected portal or municipal office when the ministry decides |
+| Community | `liaises-with` | One government and one finance exercise contact |
 | CERT and CSIRT | `coordinates-with` | Partner team in both directions |
 | CERT and CSIRT | `member-of` | Sector community |
 | CSIRT and community | `operator-of`, `operated-by` | Reciprocal governance links |
@@ -80,6 +142,8 @@ Load the [base world](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d
 | CSIRT | `uses`, `references` | Reports used and providers cited |
 | Community | `shares` | Assessment summarized for members |
 | Community | `references` | Incident, reports and providers behind a member bulletin |
+
+The six desks with a refusal each identify one assessment through `withheld-assessment-id` and `withholds`. The `refusal-authority` names the GovCERT role or the ministry ID. Read `refusal-reason` and `reconsideration` for the decision and the conditions for review. The community receives no `shares` link or citations from a refused case. An organization can appear in another approved bulletin, so check the exact assessment UUID.
 
 Join records by UUID. The `response-id` labels identify the teams and communities. The `sector-extension` list defines a CSIRT’s remit. Community records specify `community-type`, `audience` and `sharing-status`. To reconstruct a single bulletin, follow `shares` to the assessment and use its incident and source links. The community’s references combine all its bulletins and count a shared source only once.
 
