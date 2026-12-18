@@ -22,11 +22,25 @@ The [sharing matrix](../../relationships/sharing.html) shows which findings the 
 
 Each assessment covers the primary and secondary impacts of **one incident**. A campaign review may discuss three cases. The desk keeps the impacts of the other two cases in their own histories. A revision can also include the two other targets named in a campaign review once the desk has cited it.
 
-1. Choose an **Extension** and a **Covered record**. Use **Coverage** to separate the primary impact, the secondary impact and records named in the campaign only.
+1. Choose an **Extension** and a **Covered record**. Use **Coverage** to separate the primary impact, the secondary impact, DNS evidence and records named in the campaign only.
 2. Select a dated assessment. **Coverage at this stage** lists the report IDs behind each record. A campaign-only reference establishes neither an incident at that organization nor an attribution decision.
 3. Combine the record with a **Source report** or provider. The same publication must support both filters. The result count separates matching assessments from earlier revisions kept for comparison.
 
 In the history CSV, read `covered_records`, `covered_uuids`, `extensions`, `coverage_roles` and `coverage_reports` in parallel. A vertical bar separates records and a comma separates reports about the same record. The `matches_evidence_filters` column marks revisions that match the source and coverage filters. Earlier revisions keep only the evidence available on their own dates.
+
+### Assess DNS evidence
+
+[Filter the history by DNS](../../relationships/attribution.html?extension=dns) and select **DNS observation**. Each revision examines the [DNS infrastructure record](../dns/README.md) from its own incident. The incident supplies the observation. The desk adds an interpretation based on the reports available at that date. Repeated citations of one observation count as one observation.
+
+| Observation | Incidents | Assessments | What the desk can establish |
+|---|---:|---:|---|
+| Normal | 45 | 58 | The observed service behaved as expected at that time. A valid answer cannot authenticate a notice or identify its author. |
+| Degraded | 38 | 56 | The observer recorded a delay, a failure or a late update. Check its location and time before widening the finding. |
+| Inconclusive | 37 | 58 | The record lacks evidence such as a timestamp, a site identifier or a signed version. Keep the missing fact open. |
+
+Replay [AA-0008-1](../../relationships/attribution.html?assessment=AA-0008-1) through 7 February, 3 March and 10 March 2025. The newsroom reached Union Window while a wind total was missing. The first publication named TA-710. The second disputed that attribution. The desk eventually selected TA-700 from the generation record. Ask which new evidence justified the change and why the same normal lookup appears in all three revisions.
+
+The CSV columns `dns_status`, `dns_observation` and `dns_assessment` separate the service condition, the incident evidence and the dated desk judgement. Find the DNS UUID and the supporting reports at the `dns` position in the coverage columns.
 
 ### Exercise · A map recall and a ministry
 
@@ -36,7 +50,7 @@ In the history CSV, read `covered_records`, `covered_uuids`, `extensions`, `cove
 
 ### Coverage by extension
 
-Across the year the desk discusses **184 records in 29 extensions**. The [government histories](../../relationships/attribution.html?extension=government) include 92 matching assessments for 72 incidents. The [financial histories](../../relationships/attribution.html?extension=financial-institutions) include 76 for 68 incidents. Each column counts distinct assessments. A revision can include both an affected record and a separate campaign-only record in the same extension. The total counts that revision once.
+Across the year the desk discusses **218 records in 30 extensions**. The [government histories](../../relationships/attribution.html?extension=government) include 92 matching assessments for 72 incidents. The [financial histories](../../relationships/attribution.html?extension=financial-institutions) include 76 for 68 incidents. The table below counts the three non-DNS roles. Each column counts distinct assessments. A revision can include both an affected record and a separate campaign-only record in the same extension. The total counts that revision once.
 
 | Extension | Primary | Secondary | Campaign only | Total |
 |---|---:|---:|---:|---:|
@@ -95,7 +109,7 @@ The chart compares actor and campaign identifiers. Use the [CTI report matrix](.
 
 ## MISP Galaxy
 
-Version 2 preserves the 172 assessment UUIDs, dates, source citations, decisions and confidence levels. Load the [CTI providers and intelligence reports](../cti-reports/README.md#misp-galaxy) version 2, [cyber incidents](../cyber-incidents/README.md#misp-galaxy), [campaigns](../campaigns/README.md#misp-galaxy) and [threat actor profiles](../threat-actors/README.md#misp-galaxy) with their dependencies and the [covered collections](#coverage-by-extension). Import the [Galaxy definition](galaxies/exercise-world-attribution-assessments.json) and [cluster collection](clusters/exercise-world-attribution-assessments.json).
+Version 3 preserves the 172 assessment UUIDs, dates, source citations, decisions and confidence levels. Load the [CTI providers and intelligence reports](../cti-reports/README.md#misp-galaxy) version 3, [cyber incidents](../cyber-incidents/README.md#misp-galaxy), [campaigns](../campaigns/README.md#misp-galaxy) and [threat actor profiles](../threat-actors/README.md#misp-galaxy) with their dependencies and the [covered collections](#coverage-by-extension). Import the [Galaxy definition](galaxies/exercise-world-attribution-assessments.json) and [cluster collection](clusters/exercise-world-attribution-assessments.json).
 
 | Relationship | Links | Destination |
 |---|---:|---|
@@ -103,9 +117,12 @@ Version 2 preserves the 172 assessment UUIDs, dates, source citations, decisions
 | `based-on` | 224 | Reports available to the desk for this incident at this revision |
 | `references` | 224 | CTI providers that published those reports |
 | `mentions` | 376 | All actor and campaign candidates in the cited reports, including disputed alternatives |
+| `examines` | 172 | The DNS record examined by the documented incident and every cited publication |
 | `covers` | 344 | Both records affected in this assessment’s incident |
 | `related-to` | 272 | Additional targets from campaign reviews cited by this revision |
 | `supersedes` | 52 | The immediately preceding assessment of the same incident |
+
+For `examines`, match `meta.dns-status` to the incident and read `meta.dns-assessment` for the revision’s interpretation. DNS status has no effect on confidence or the attribution rules.
 
 Match `covers` to the documented incident’s `affects` links and use the incident’s `secondary-record-uuid` to identify the secondary impact. For `related-to`, follow `based-on` to the review and check that review’s `references` links. At the assessment level, `references` remains reserved for providers.
 

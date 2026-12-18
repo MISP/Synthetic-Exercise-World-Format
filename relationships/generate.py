@@ -413,6 +413,13 @@ def check_reports(entries, records, edges, expected):
             raise ValueError(f"{code}: discrepancies differ from the facilitator key")
 
 
+def single_note(meta, field, code):
+    values = meta.get(field)
+    if not isinstance(values, list) or len(values) != 1 or not isinstance(values[0], str) or not values[0].strip():
+        raise ValueError(f"{code}: expected one {field} note")
+    return values[0]
+
+
 def check_assessments(entries, records, edges):
     """Reconstruct evidence as it became available, without treating mentions as findings."""
     links, publications = defaultdict(lambda: defaultdict(set)), defaultdict(list)
@@ -450,9 +457,13 @@ def check_assessments(entries, records, edges):
             uid, meta = entry["uuid"], entry["meta"]
             code, = meta["assessment-id"]
             evidence = reports[:revision]
+            if (meta.get("dns-status") != [incident["dns_status"]]
+                    or any(links[r]["examines"] != {incident["dns_target"]} for r in evidence)):
+                raise ValueError(f"{code}: inconsistent DNS evidence")
             expected = {
                 "documents": {case}, "based-on": set(evidence),
                 "covers": {incident["primary"], incident["secondary"]},
+                "examines": {incident["dns_target"]},
                 "references": {p for report in evidence for p in links[report]["published-by"]},
                 "mentions": {m for report in evidence for m in links[report]["mentions"]},
             }
@@ -490,6 +501,7 @@ def check_assessments(entries, records, edges):
                     raise ValueError(f"{code}: unsupported {field} decision")
             records[uid].update(code=code, revision=revision, assessed=day.isoformat(), status=status,
                                 confidence=confidence, disputed=disputed, decision=decision,
+                                dns_note=single_note(meta, "dns-assessment", code),
                                 summary=required(entry, "description", code))
             previous = uid
 
@@ -520,7 +532,8 @@ def check_response_teams(entries, records, edges, metadata):
         codes.add(code)
         if meta["mapping-status"] != ["synthetic"]:
             raise ValueError(f"{code}: expected synthetic response record")
-        records[uid].update(code=code, kind=kind, summary=entry["description"])
+        records[uid].update(code=code, kind=kind, summary=entry["description"],
+                            dns_duty=single_note(meta, "dns-duty", code))
         if any(field in meta for field in decision_fields):
             if kind != "national-cert" or any(
                 not isinstance(meta.get(k), list) or len(meta[k]) != 1
@@ -552,6 +565,11 @@ def check_response_teams(entries, records, edges, metadata):
             operator, = refs[uid]["operated-by"]
             if operator in forums or set(meta["sharing-status"]) != SHAREABLE or meta["audience"] != ["member teams"]:
                 raise ValueError(f"{code}: invalid community operator or audience policy")
+            # A training scenario is independent of permission to circulate a finding.
+            drills = refs[uid]["uses"]
+            if len(drills) != 1 or records[next(iter(drills))].get("kind") != "dns-exercise":
+                raise ValueError(f"{code}: inconsistent uses links, expected one DNS exercise")
+            expected[uid]["uses"].update(drills)
             forums[operator] = uid
             records[uid].update(category=meta["community-type"][0])
             expected[uid]["operated-by"].add(operator)
@@ -584,6 +602,7 @@ def check_response_teams(entries, records, edges, metadata):
         forum = forums[team]
         for desk, partner in ((cert, team), (team, cert)):
             expected[desk]["assigned"].add(case)
+            expected[desk]["examines"].add(node["dns_target"])
             expected[desk]["covers"].update((target, node["secondary"]))
             expected[desk]["coordinates-with"].add(partner)
             expected[desk]["member-of"].add(forum)
@@ -615,6 +634,7 @@ def check_response_teams(entries, records, edges, metadata):
                 records[cert]["refusal"] = {"issuer": issuer, "reason": reason, "review": review}
             elif eligible:
                 expected[forum]["shares"].add(finding)
+                expected[forum]["examines"].add(node["dns_target"])
                 expected[forum]["covers"].update((target, node["secondary"]))
                 expected[forum]["references"].update({case} | reports | providers)
     if refusals:
@@ -2179,7 +2199,7 @@ def assessment_views(data):
 
     def subject(uid, role, sources):
         group = nodes[uid]["group"]
-        report_role = "references" if role == "context" else "covers"
+        report_role = {"context": "references", "dns": "examines"}.get(role, "covers")
         return {"uuid": uid, "name": nodes[uid]["value"], "role": role, "extension": label(group),
                 "slug": group.removeprefix(PREFIX),
                 "reports": [s["code"] for s in sources if uid in refs[s["uuid"]][report_role]]}
@@ -2190,10 +2210,13 @@ def assessment_views(data):
             incident, = refs[uid]["documents"]
             sources = sorted(map(publication, refs[uid]["based-on"]), key=lambda p: (p["published"], p["code"]))
             coverage = [subject(nodes[incident][role], role, sources) for role in ("primary", "secondary")]
+            dns, = refs[uid]["examines"]
+            coverage.append(subject(dns, "dns", sources))
             coverage.extend(subject(k, "context", sources)
                             for k in sorted(refs[uid]["related-to"], key=lambda u: nodes[u]["value"]))
             histories[incident].append({**node, "uuid": uid, "sources": sources, "coverage": coverage})
     cases = [{"uuid": k, "name": nodes[k]["value"], "code": nodes[k]["code"],
+              "dns_status": nodes[k]["dns_status"], "observation": nodes[k]["observation"],
               "history": sorted(v, key=lambda row: row["revision"])} for k, v in histories.items()]
     cases.sort(key=lambda c: c["code"])
     disputed = [case for case in cases if case["history"][-1]["disputed"]]
@@ -2267,8 +2290,10 @@ def sharing_views(data):
     forums = {}
     for team in teams:
         forum, = refs[team]["operator-of"]
+        drill, = refs[forum]["uses"]
         directory.update({uid: nodes[uid] for uid in members[forum]})
         forums[team] = {"uuid": forum, "members": sorted(members[forum], key=lambda k: nodes[k]["code"]),
+                        "drill": {"code": nodes[drill]["code"], "name": nodes[drill]["value"]},
                         "contacts": sorted(nodes[k]["value"] for k in refs[forum]["liaises-with"])}
 
     def impact(uid, role):
@@ -2307,6 +2332,8 @@ def sharing_views(data):
         cases.append({"uuid": case, "code": nodes[case]["code"], "name": nodes[case]["value"],
                       "target": nodes[target]["value"], "reported": nodes[case]["reported"],
                       "impacts": [impact(target, "primary"), impact(nodes[case]["secondary"], "secondary")],
+                      "dns": impact(nodes[case]["dns_target"], "dns"),
+                      "dns_status": nodes[case]["dns_status"], "observation": nodes[case]["observation"],
                       "consequence": nodes[case]["consequence"],
                       "cert": cert, "team": team, "history": history})
 

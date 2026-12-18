@@ -108,6 +108,9 @@ class NavigationTests(unittest.TestCase):
             page.click("#export")
         with download.value.path().open(encoding="utf-8", newline="") as stream:
             row, = csv.DictReader(stream)
+        self.assertIn("bank.asterin.test.", row["dns_record"])
+        self.assertEqual(row["dns_status"], "normal")
+        self.assertTrue(row["dns_observation"])
         self.assertEqual(row["withheld_assessment"], "AA-0077-2")
         self.assertEqual(row["decision_date"], "2025-09-30")
         self.assertEqual(row["member_bulletin"], "")
@@ -124,6 +127,35 @@ class NavigationTests(unittest.TestCase):
         self.assertTrue({"INC-2025-0077", "INC-2025-0036"}.isdisjoint(r["incident"] for r in members))
         self.assertNotIn("refusal_reason", members[0])
         self.assertNotIn("reports", members[0])
+        self.assertFalse({"dns_observation", "dns_assessment", "dns_uuid"} & members[0].keys())
+        approved = next(r for r in members if r["incident"] == "INC-2025-0005")
+        self.assertIn("NS-03-B", approved["dns_record"])
+        self.assertEqual(approved["dns_status"], "degraded")
+
+    def test_dns_assessments_and_community_training(self):
+        page = self.page
+        page.goto(self.root + "relationships/attribution.html?extension=dns")
+        self.assertEqual(page.locator("#record option").count(), 35)
+        page.select_option("#dnsStatus", "normal")
+        self.assertIn("45 incidents · 58 assessments", page.inner_text("#counts"))
+        page.fill("#query", "0008")
+        page.fill("#cutoff", "2025-02-07")
+        self.assertIn("DNS evidence · normal · IR-003", page.inner_text(".subject.match"))
+        self.assertNotIn("IR-007", page.inner_text("#detail"))
+        page.fill("#cutoff", "2025-03-10")
+        self.assertIn("IR-003, IR-007", page.inner_text(".subject.match"))
+        self.assertIn("generation record", page.inner_text(".subject.match"))
+        page.goto(self.root + "relationships/sharing.html?extension=dns")
+        page.select_option("#dnsStatus", "degraded")
+        self.assertIn("38 incidents · 13 member bulletins · 3 refusals", page.inner_text("#counts"))
+        page.select_option("#dnsStatus", "")
+        page.select_option("#community", label="IX-06 · Civic Exchange")
+        self.assertEqual(page.locator("#choice option").count(), 9)
+        self.assertTrue(page.is_disabled("#members"))
+        page.get_by_text("Community DNS exercise").click()
+        page.get_by_text("DX-04 · One island, two answers").click()
+        self.assertEqual(page.input_value("#choice"), "DX-04")
+        self.assertTrue(page.is_hidden("#answer"))
 
     def test_attribution_coverage_by_date(self):
         page = self.page
@@ -147,7 +179,11 @@ class NavigationTests(unittest.TestCase):
         with download.value.path().open(encoding="utf-8", newline="") as stream:
             early, later = csv.DictReader(stream)
         self.assertEqual(early["matches_evidence_filters"], "no")
-        self.assertEqual(early["coverage_roles"], "primary | secondary")
+        self.assertEqual(early["coverage_roles"], "primary | secondary | dns")
+        self.assertEqual(early["dns_status"], "degraded")
+        self.assertIn("earlier version", early["dns_assessment"])
+        self.assertNotEqual(early["dns_assessment"], later["dns_assessment"])
+        self.assertEqual(early["dns_observation"], later["dns_observation"])
         self.assertNotIn("IR-008", early["coverage_reports"])
         self.assertEqual(later["matches_evidence_filters"], "yes")
         pos = later["covered_uuids"].split(" | ").index(page.input_value("#record"))
@@ -158,7 +194,7 @@ class NavigationTests(unittest.TestCase):
         self.assertTrue(page.is_disabled("#export"))
         page.click('button[type="reset"]')
         page.wait_for_function("document.querySelectorAll('.step').length === 172")
-        self.assertEqual(page.locator("#record option").count(), 185)
+        self.assertEqual(page.locator("#record option").count(), 219)
 
     def test_report_coverage(self):
         page = self.page

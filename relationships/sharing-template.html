@@ -48,7 +48,6 @@ a{color:#096a61}
 .route span+span::before{content:'→';padding-right:12px;color:#57778b}
 .status{background:#fff0dc;border-left:4px solid #995708;padding:9px 12px}
 .refused{background:#ffede7;border-color:#ab3a1c;color:#792711}
-#recordLabel{grid-column:span 2}
 .shared{background:#e2f6ec;border-color:#096a61}
 dt{margin-top:14px}
 dd a{display:block}
@@ -72,10 +71,11 @@ summary{cursor:pointer;color:#096a61}
 <label>CTI provider<select id="provider"><option value="">All providers</option></select></label>
 <label>Source report<select id="report"><option value="">All reports</option></select></label>
 <label>As of (inclusive)<input id="cutoff" type="date"></label>
-<label>Incident or affected record<input type="search" id="query" placeholder="ID, title or name"></label>
-<label>Affected extension<select id="extension"><option value="">All extensions</option></select></label>
-<label>Impact role<select id="role"><option value="">Either impact</option><option value="primary">Primary impact</option><option value="secondary">Secondary impact</option></select></label>
-<label id="recordLabel">Affected record<select id="record"><option value="">All records</option></select></label>
+<label>Incident or record<input type="search" id="query" placeholder="ID, title or name"></label>
+<label>Extension<select id="extension"><option value="">All extensions</option></select></label>
+<label>Record role<select id="role"><option value="">All roles</option><option value="primary">Primary impact</option><option value="secondary">Secondary impact</option><option value="dns">DNS evidence</option></select></label>
+<label>DNS observation<select id="dnsStatus"><option value="">All observations</option><option value="normal">Normal</option><option value="degraded">Degraded</option><option value="inconclusive">Inconclusive</option></select></label>
+<label>Record<select id="record"><option value="">All records</option></select></label>
 </form>
 <div class="bar"><strong id="counts" role="status"></strong>
 <button id="clear">Clear teams</button>
@@ -122,6 +122,7 @@ function inScope(t) {
   return (!el('extension').value || t.slug === el('extension').value) &&
     (!el('role').value || t.role === el('role').value);
 }
+const subjects = c => [...c.impacts,c.dns];
 const bulletins = list => list.filter(c => circulation(c)==='shared').length;
 let visible;
 function add(parent,tag,text) {
@@ -145,7 +146,7 @@ function options(field,pairs) {
 for (const k of ['cert','team']) options(k,cases.map(c => [c[k],nameOf(c[k])]));
 options('community',Object.values(forums).map(f => [f.uuid,nameOf(f.uuid)]));
 const params = new URLSearchParams(location.search);
-options('extension',cases.flatMap(c => c.impacts.map(t => [t.slug,t.extension])));
+options('extension',cases.flatMap(subjects).map(t => [t.slug,t.extension]));
 for (const field of ['extension','audience']) {
   if ([...el(field).options].some(o => o.value === params.get(field))) el(field).value = params.get(field);
 }
@@ -185,6 +186,15 @@ function select(code) {
     add(list,'dd',t.name).title = t.uuid;
   }
   add(list,'dd',c.consequence);
+  add(list,'dt','DNS evidence · '+c.dns_status);
+  add(list,'dd',c.dns.name).title = c.dns.uuid;
+  add(list,'dd',c.observation);
+  const duties = add(add(list,'dd',''),'details','');
+  add(duties,'summary','DNS checks for the assigned pair');
+  for (const id of [c.cert,c.team]) {
+    add(duties,'strong',nameOf(id));
+    add(duties,'p',directory[id].dns_duty);
+  }
   add(list,'dt','Assigned teams');
   for (const uid of [c.cert,c.team]) add(list,'dd',nameOf(uid)).title = uid;
   add(list,'dt','Sharing community');
@@ -198,6 +208,12 @@ function select(code) {
   for (const name of forum.contacts) add(contacts,'div',name);
   add(contacts,'p',directory[forum.uuid].summary);
   add(contacts,'p','Liaison alone gives no access to this case or its bulletin.');
+  const drill = add(box,'details','');
+  add(drill,'summary','Community DNS exercise');
+  add(drill,'p',directory[forum.uuid].dns_duty);
+  const exercise = link(drill,'dns','case',forum.drill.code,forum.drill.name);
+  exercise.hash = 'exercise';
+  add(drill,'small','Independent tabletop. Participation grants no access to incident records.');
   const history = add(box,'dl','');
   add(history,'dt','Assessment history');
   if (!c.history.length) add(history,'dd','No assessment available on this date.');
@@ -216,19 +232,20 @@ function select(code) {
 }
 function filter() {
   const date = el('cutoff').value, q = el('query').value.trim().toLowerCase();
-  const available = cases.filter(c => !date || c.reported <= date)
+  const available = cases.filter(c => (!date || c.reported <= date) &&
+      (!el('dnsStatus').value || c.dns_status === el('dnsStatus').value))
     .map(c => ({...c,history:c.history.filter(h => !date || h.date <= date)}));
-  const impacts = available.flatMap(c => c.impacts).filter(inScope);
-  options('record',impacts.map(t => [t.uuid,t.name]));
+  const records = available.flatMap(subjects).filter(inScope);
+  options('record',records.map(t => [t.uuid,t.name]));
   const ids = available.flatMap(sources);
   options('report',ids.map(id => [id,reports[id].name]));
   options('provider',ids.map(id => [reports[id].provider_uuid,reports[id].provider]));
   const provider = el('provider').value, report = el('report').value;
   const matches = available.filter(c =>
     (!el('audience').value || circulation(c) === el('audience').value || refusal(c)?.authority === el('audience').value) &&
-    c.impacts.some(t => inScope(t) && (!el('record').value || t.uuid === el('record').value)) &&
+    subjects(c).some(t => inScope(t) && (!el('record').value || t.uuid === el('record').value)) &&
     (!provider && !report || sources(c).some(id => (!provider || provider===reports[id].provider_uuid) && (!report || id===report))) &&
-    (c.name+' '+c.impacts.map(t => t.name).join(' ')).toLowerCase().includes(q));
+    (c.name+' '+subjects(c).map(t => t.name).join(' ')).toLowerCase().includes(q));
   visible = matches.filter(c => (!el('cert').value || c.cert===el('cert').value) &&
     (!el('team').value || c.team===el('team').value) && (!el('community').value || groupOf(c)===el('community').value));
   const counts = list => list.length+' incidents · '+bulletins(list)+' member bulletins';
@@ -286,7 +303,8 @@ el('export').onclick = () => {
     'community','community_uuid','circulation','member_bulletin','assessments','assessment_uuids',
     'reports','report_uuids','providers','provider_uuids','primary_uuid','primary_extension',
     'secondary_record','secondary_uuid','secondary_extension','secondary_impact','withheld_assessment',
-    'decision_date','refusal_authority','authority_name','authority_uuid','refusal_reason','reconsideration']];
+    'decision_date','refusal_authority','authority_name','authority_uuid','refusal_reason','reconsideration',
+    'dns_record','dns_uuid','dns_status','dns_observation']];
   for (const c of visible) {
     const ids = sources(c), providers = new Map(ids.map(id => [reports[id].provider_uuid,reports[id].provider]));
     const [primary,secondary] = c.impacts, held = c.history.find(h => h.refusal), decision = held?.refusal;
@@ -297,17 +315,19 @@ el('export').onclick = () => {
       [...providers.values()].join(' | '),[...providers.keys()].join(' | '),
       primary.uuid,primary.slug,secondary.name,secondary.uuid,secondary.slug,c.consequence,
       held?.code || '',held?.date || '',decision?.authority || '',decision?.name || '',decision?.issuer || '',
-      decision?.reason || '',decision?.review || '']);
+      decision?.reason || '',decision?.review || '',c.dns.name,c.dns.uuid,c.dns_status,c.observation]);
   }
   download(lines,'nacre-sharing.csv');
 };
 el('members').onclick = () => {
   const forum = el('community').value;
-  const lines = [['community','issued','incident','primary_record','secondary_record','finding','actor','campaign','confidence']];
+  const lines = [['community','issued','incident','primary_record','secondary_record','finding','actor','campaign','confidence',
+    'dns_record','dns_status']];
   for (const c of visible) {
     if (groupOf(c) !== forum || circulation(c) !== 'shared') continue;
     const h = c.history.find(h => h.shared);
-    lines.push([nameOf(forum),h.date,c.code,c.target,c.impacts[1].name,h.status,h.decision.actor,h.decision.campaign,h.confidence]);
+    lines.push([nameOf(forum),h.date,c.code,c.target,c.impacts[1].name,h.status,h.decision.actor,h.decision.campaign,h.confidence,
+      c.dns.name,c.dns_status]);
   }
   if (lines.length > 1) download(lines,'nacre-'+directory[forum].code+'-bulletins.csv');
 };

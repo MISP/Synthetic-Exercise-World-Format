@@ -14,10 +14,10 @@ Read across a row to see a CERT’s partners. Each cell gives the number of inci
 
 Select a cell and choose a matching incident. Expand **members** to see the community roster. Follow a source report or an assessment to inspect the evidence. **Clear teams** removes the team and community selections. **Reset** clears all filters.
 
-The **As of** date includes the selected day. A case enters the matrix on its incident reporting date. Assessment revisions and their sources appear as they become available. Source filters must match the same publication. The matrix keeps the other teams visible for comparison when a pair is selected. Use **Affected extension**, **Impact role** and **Affected record** together to match the same record.
+The **As of** date includes the selected day. A case enters the matrix on its incident reporting date. Assessment revisions and their sources appear as they become available. Source filters must match the same publication. The matrix keeps the other teams visible for comparison when a pair is selected. Use **Extension**, **Record role** and **Record** together to match the same record.
 
-- **Facilitator CSV** exports one row per matching incident with both impacts, sources, bulletin status and any refusal visible by the cutoff. Keep this file with the exercise desk.
-- **Member CSV** requires one selected community and at least one approved bulletin. It contains the community, issue date, incident ID, affected records, finding, assessed identifiers and confidence. It omits team notes, refusal reasons and source citations. The active date and case filters still apply.
+- **Facilitator CSV** exports one row per matching incident with both impacts, DNS evidence and its UUID, sources, bulletin status and any refusal visible by the cutoff. Keep this file with the exercise desk.
+- **Member CSV** requires one selected community and at least one approved bulletin. It contains the community, issue date, incident ID, affected records, DNS subject and status, finding, assessed identifiers and confidence. It omits detailed observations, team notes, refusal reasons and source citations. The active date and case filters still apply.
 
 ## Coordination desks
 
@@ -55,6 +55,29 @@ Each community has a ministry contact and a finance contact for preparedness exe
 The [financial institutions](../financial-institutions/README.md) extension adds Finance CSIRT and the Nacre Financial ISAC. Use the [finance desk](../../relationships/finance.html) to see their downstream service notices. The original matrix retains the team assigned to each incident.
 
 The [intelligence organisations](../intelligence-organisations/README.md) add 24 memberships across these six communities. Their liaison contacts can coordinate with a team. Only members receive its approved bulletins. The assigned teams retain their original cases and working notes.
+
+## DNS checks and community exercises
+
+[Trace the DNS evidence](../../relationships/sharing.html?extension=dns) for any case from its reporting date. The assigned pair checks the [DNS component](../dns/README.md) named by the incident. Open **DNS checks for the assigned pair** to compare the CERT’s local questions with the sector team’s checks. DNS evidence leaves the original case ownership and release policy intact.
+
+| DNS observation | Cases | Member bulletins | Explicit refusals |
+|---|---:|---:|---:|
+| Normal | 45 | 6 | 3 |
+| Degraded | 38 | 13 | 3 |
+| Inconclusive | 37 | 13 | 0 |
+
+Compare [the BlueBridge map recall](../../relationships/sharing.html?incident=INC-2025-0005) and [the DeltaReach correction](../../relationships/sharing.html?incident=INC-2025-0036). Both involve degraded DNS service. Signal Exchange can summarize the carrier authority delay in the first case. Neruva’s ministry refused circulation in the second. A technical symptom alone cannot determine what a community may receive.
+
+Select a community and expand **Community DNS exercise** to open its independent tabletop. The six exercises are available for preparedness regardless of bulletin eligibility. Civic Exchange has no approved incident bulletin and can still practise the bank example.
+
+| Community | Tabletop | Decision to practise |
+|---|---|---|
+| Grid and Water ISAC | [DX-01](../../relationships/dns.html?case=DX-01#exercise) | Limit a service notice to the observed region. |
+| Signal Exchange | [DX-03](../../relationships/dns.html?case=DX-03#exercise) | Explain a delegation problem while GovCERT withholds the change log. |
+| Transit ISAC | [DX-07](../../relationships/dns.html?case=DX-07#exercise) | Distinguish an anycast site change from a freight delay. |
+| Compute Exchange | [DX-08](../../relationships/dns.html?case=DX-08#exercise) | Check common facilities before attributing simultaneous failures. |
+| Supply ISAC | [DX-02](../../relationships/dns.html?case=DX-02#exercise) | Separate an expired local copy from a payment dispute. |
+| Civic Exchange | [DX-04](../../relationships/dns.html?case=DX-04#exercise) | Discuss cached answers without disclosing patient details. |
 
 ## Circulation rules
 
@@ -125,13 +148,15 @@ The assigned desks cover **147 affected records across 28 extensions**. The [gov
 
 ## MISP Galaxy
 
-Version 3 preserves all 23 record UUIDs, assignments and memberships. Load the [covered collections](#coverage-by-extension), the [base world](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json), [cyber incidents](../cyber-incidents/README.md#misp-galaxy), [CTI providers and intelligence reports](../cti-reports/README.md#misp-galaxy), [attribution assessments](../attribution-assessments/README.md#misp-galaxy) and their dependencies. Import the [Galaxy definition](galaxies/exercise-world-response-teams.json) and [cluster collection](clusters/exercise-world-response-teams.json).
+Version 4 preserves all 23 record UUIDs, assignments and memberships. Load the [covered collections](#coverage-by-extension), the [base world](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json), [cyber incidents](../cyber-incidents/README.md#misp-galaxy), [CTI providers and intelligence reports](../cti-reports/README.md#misp-galaxy), [attribution assessments](../attribution-assessments/README.md#misp-galaxy) and their dependencies. Import the [Galaxy definition](galaxies/exercise-world-response-teams.json) and [cluster collection](clusters/exercise-world-response-teams.json).
 
 | Source | Relationship | Destination |
 |---|---|---|
 | National CERT | `operates-in` | Base country and matching atlas polygon |
 | CERT and CSIRT | `assigned` | Incident handled by the pair |
 | CERT, CSIRT and community | `covers` | Distinct affected records in assigned cases for teams or approved bulletins for communities |
+| CERT, CSIRT and community | `examines` | Distinct DNS subjects in assigned cases for teams or approved bulletins for communities |
+| Community | `uses` | One independent DNS tabletop exercise |
 | National CERT | `withholds` | Eligible assessment refused on its assessment date |
 | National CERT | `consults` | Ministry responsible for the affected portal or municipal office when the ministry decides |
 | Community | `liaises-with` | One government and one finance exercise contact |
@@ -142,6 +167,8 @@ Version 3 preserves all 23 record UUIDs, assignments and memberships. Load the [
 | CSIRT | `uses`, `references` | Reports used and providers cited |
 | Community | `shares` | Assessment summarized for members |
 | Community | `references` | Incident, reports and providers behind a member bulletin |
+
+Read `meta.dns-duty` for each desk’s remit or the community’s exercise prompt. The 136 `examines` links comprise 40 CERT links, 64 CSIRT links and 32 community links. The six tabletop links grant no access to the underlying cases.
 
 The six desks with a refusal each identify one assessment through `withheld-assessment-id` and `withholds`. The `refusal-authority` names the GovCERT role or the ministry ID. Read `refusal-reason` and `reconsideration` for the decision and the conditions for review. The community receives no `shares` link or citations from a refused case. An organization can appear in another approved bulletin, so check the exact assessment UUID.
 
