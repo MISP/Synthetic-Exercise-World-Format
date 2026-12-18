@@ -702,6 +702,56 @@ class RelationshipTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, reason):
                     generate.check_social(entries, nodes, edges, changed)
 
+    def test_post_trails(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        files = generate.post_views(data)
+        stories = json.loads(files["posts.html"].split('id="data">')[1].split('</script>')[0])
+        posts = {p["code"]: p for story in stories for p in story["posts"]}
+        self.assertEqual(len({s["review"]["uuid"] for s in stories}), 16)
+        self.assertEqual(Counter(s["campaign"]["code"] for s in stories if s["campaign"]),
+                         {"MD-01": 2, "MD-02": 2, "MD-03": 2})
+        self.assertEqual(Counter(p["form"] for p in posts.values()),
+                         {"claim": 16, "share": 48, "question": 17, "context": 14, "correction": 8})
+        self.assertEqual(len({p["account"]["uuid"] for p in posts.values()}), 40)
+        self.assertEqual(len({p["operator"]["uuid"] for p in posts.values() if p["operator"]}), 24)
+        self.assertIsNone(posts["PS-04-1"]["operator"])
+        self.assertEqual(posts["PS-04-5"]["operator"]["name"], "Estuary Bulletin Co")
+        self.assertEqual(posts["PS-04-6"]["sources"], ["PS-04-5"])
+        crossings = 0
+        for story in stories:
+            chart = ElementTree.fromstring(story["chart"])
+            rows = story["posts"]
+            self.assertEqual([g.get("data-post") for g in chart.findall(".//*[@data-post]")],
+                             [p["code"] for p in rows])
+            paths = [(src, p["code"]) for p in rows for src in p["sources"]]
+            self.assertCountEqual([(e.get("data-from"), e.get("data-to")) for e in chart.findall(".//*[@data-to]")],
+                                  paths)
+            crossings += sum(posts[a]["platform"] != posts[b]["platform"] for a, b in paths)
+            if story["code"] == "PN-04":
+                self.assertEqual(story["chart"], files["posts.svg"])
+        self.assertEqual(crossings, 90)
+
+    def test_post_provenance(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        nodes, edges = data["nodes"], data["edges"]
+        entries = next(cluster["values"] for group, _, _, cluster in generate.collections(generate.ROOT)
+                       if group == generate.POSTS)
+        ids = {v["code"]: k for k, v in nodes.items() if "code" in v}
+        for source, role, target, reason in [
+            ("PN-04", "part-of", "MD-02", "campaign does not match"),
+            ("PS-04-1", "authored-by", "MC-10", "unexpected post"),
+            ("PS-04-1", "hosted-by", "SP-01", "platform does not host"),
+            ("PS-04-2", "shared-by", "SI-01", "operator mismatch"),
+            ("PS-04-2", "shares", "PS-04-4", "earlier post"),
+            ("PS-04-3", "references", "PS-01-1", "same narrative"),
+            ("PS-04-6", "shares", "PS-04-1", "share changed source text"),
+        ]:
+            with self.subTest(source=source, role=role):
+                changed = [e for e in edges if e[:2] != (ids[source], role)]
+                changed.append((ids[source], role, ids[target]))
+                with self.assertRaisesRegex(ValueError, reason):
+                    generate.check_posts(entries, nodes, changed)
+
     def test_all_published_outputs(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
         for filename, body in generate.render(data).items():

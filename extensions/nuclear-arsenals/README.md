@@ -79,6 +79,7 @@ The `almanac-edition` record lists one example from each remaining extension. Th
 | [Satellite navigation](../satellite-navigation/README.md#misp-galaxy) | Waymark Navigation Service |
 | [Seismic hazards](../seismic/README.md#misp-galaxy) | Mount Vireth |
 | [Social media](../social-media/README.md#misp-galaxy) | SP-01 · Tidefolio |
+| [Social posts](../social-posts/README.md#misp-galaxy) | PN-01 · Missing interview |
 | [Space force](../space-force/README.md#misp-galaxy) | Velkar Orbital Liaison Office |
 | [Telecommunications](../telecom/README.md#misp-galaxy) | BlueBridge Networks |
 | [Threat actors](../threat-actors/README.md#misp-galaxy) | TA-700 Obsidian Jackal · exercise profile |

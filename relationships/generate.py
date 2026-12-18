@@ -5,7 +5,7 @@ import argparse
 import json
 import re
 from collections import Counter, defaultdict
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from html import escape
 from pathlib import Path
 from uuid import UUID
@@ -21,6 +21,7 @@ INCIDENTS = PREFIX + "cyber-incidents"
 REPORTS = PREFIX + "cti-reports"
 ASSESSMENTS = PREFIX + "attribution-assessments"
 RESPONSE = PREFIX + "response-teams"
+POSTS = PREFIX + "social-posts"
 SOCIAL = PREFIX + "social-media"
 MEDIA = PREFIX + "media"
 VULNERABILITIES = PREFIX + "vulnerabilities"
@@ -770,6 +771,95 @@ def check_social(entries, records, edges, metadata):
             node[field] = value
 
 
+def check_posts(entries, records, edges):
+    """Validate publication provenance without assigning a byline to a copied identity."""
+    links = defaultdict(lambda: defaultdict(set))
+    for src, role, dst in edges:
+        if records[src]["group"] in {POSTS, SOCIAL, MEDIA}:
+            links[src][role].add(dst)
+
+    def one(src, role, group, kinds):
+        targets = links[src].get(role, set())
+        if len(targets) != 1:
+            raise ValueError(f"{records[src]['value']}: expected one {role} link")
+        dst, = targets
+        if records[dst]["group"] != group or records[dst]["kind"] not in kinds:
+            raise ValueError(f"{records[src]['value']}: invalid {role} destination")
+        return dst
+
+    seen, stories, times = set(), {}, {}
+    for entry in entries:
+        uid, meta = entry["uuid"], entry["meta"]
+        node = records[uid]
+        code, = meta["record-id"]
+        kind, = meta["entity-type"]
+        if not code or code in seen or not entry["value"].startswith(code + " · "):
+            raise ValueError(f"{code}: invalid or duplicate post or narrative ID")
+        seen.add(code)
+        if meta["mapping-status"] != ["synthetic"]:
+            raise ValueError(f"{code}: expected synthetic record")
+        node.update(code=code, kind=kind, summary=required(entry, "description", code))
+        if kind == "social-narrative":
+            review = one(uid, "references", MEDIA, {"media-review"})
+            stories[uid] = review
+            expected = {"references": {review}}
+            if "part-of" in links[review]:
+                expected["part-of"] = links[review]["part-of"]
+            if links[uid] != expected:
+                raise ValueError(f"{code}: campaign does not match newsroom review")
+        elif kind == "social-post":
+            form, = meta["post-type"]
+            stamp, = meta["published-at"]
+            times[uid] = datetime.strptime(stamp, "%Y-%m-%dT%H:%M:%SZ")
+            if times[uid].strftime("%Y-%m-%dT%H:%M:%SZ") != stamp:
+                raise ValueError(f"{code}: expected canonical UTC publication time")
+            node.update(form=form, published=stamp)
+        else:
+            raise ValueError(f"{code}: invalid post record")
+
+    roots = Counter()
+    for uid, moment in times.items():
+        node, refs = records[uid], links[uid]
+        code, form = node["code"], node["form"]
+        story = one(uid, "mentions", POSTS, {"social-narrative"})
+        account = one(uid, "published-by", SOCIAL, {"registered-account", "reviewed-account"})
+        platform = one(uid, "hosted-by", SOCIAL, {"social-platform"})
+        if links[account]["hosted-by"] != {platform}:
+            raise ValueError(f"{code}: platform does not host account")
+        roles = {"mentions", "published-by", "hosted-by"}
+        if records[account]["kind"] == "reviewed-account":
+            if (links[account]["references"] != {stories[story]} or
+                    moment.date() < date.fromisoformat(records[account]["first-seen"])):
+                raise ValueError(f"{code}: wrong account review or publication date")
+        else:
+            operator_role = "shared-by" if form == "share" else "authored-by"
+            roles.add(operator_role)
+            if refs.get(operator_role) != links[account]["operated-by"]:
+                raise ValueError(f"{code}: operator mismatch")
+        if form == "claim":
+            roots[story] += 1
+            if node["summary"] != records[story]["summary"]:
+                raise ValueError(f"{code}: initial claim mismatch")
+        elif form in {"share", "question", "correction", "context"}:
+            role = "shares" if form == "share" else "references"
+            roles.add(role)
+            if not refs.get(role):
+                raise ValueError(f"{code}: missing source post")
+            for parent in refs[role]:
+                if parent not in times or links[parent]["mentions"] != {story} or times[parent] >= moment:
+                    raise ValueError(f"{code}: expected an earlier post in the same narrative")
+            if form == "share":
+                source, = refs[role]
+                if records[source]["summary"] != node["summary"]:
+                    raise ValueError(f"{code}: share changed source text")
+        else:
+            raise ValueError(f"{code}: unsupported post type")
+        if set(refs) != roles:
+            raise ValueError(f"{code}: unexpected post relationships")
+    if any(roots[story] != 1 for story in stories):
+        raise ValueError("Each narrative needs one first observed claim")
+
+
 def audit(root, base_path, attack_path=HERE / "attack.json"):
     records, groups, owners = {}, {}, {}
     edges = set()
@@ -799,6 +889,7 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
     campaigns = []
     software = []
     incidents = []
+    posts = []
     social = []
     media = []
     vulnerabilities = []
@@ -856,6 +947,8 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
             media = values
         if group == SOCIAL:
             social = values
+        if group == POSTS:
+            posts = values
         if group == VULNERABILITIES:
             vulnerabilities = values
         if group == REPORTS:
@@ -918,6 +1011,9 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
 
     if social:
         check_social(social, records, edges, metadata)
+
+    if posts:
+        check_posts(posts, records, edges)
 
     # Keep every local record, but only referenced upstream records.
     targets = {dst for _, _, dst in edges}
@@ -1880,6 +1976,114 @@ def social_views(data):
     return {"social.svg": "\n".join(svg + ["</svg>"]) + "\n", "social.html": html.replace("<!-- DATA -->", payload)}
 
 
+def post_chart(story, platforms):
+    """Lay out platforms in lanes and route citations between publication columns."""
+    rows = story["posts"]
+    width = 186 + 140 * len(rows)
+    height = 220 + 100 * len(platforms)
+    lanes = {p["uuid"]: 180 + i * 100 for i, p in enumerate(platforms)}
+    points = {p["code"]: (230 + i * 140, lanes[p["platform"]["uuid"]]) for i, p in enumerate(rows)}
+    palette = {"claim": "#ffb386", "share": "#81d8fe", "question": "#ffe294",
+               "correction": "#82e6bf", "context": "#d2bbff"}
+    svg = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" '
+        'font-family="DejaVu Sans, sans-serif" fill="#eff8fb">',
+        f'<title>Nacre · {escape(story["title"])} · Post trail</title>',
+        '<desc>Read from left to right in publication order. Arrows run from an earlier post '
+        'to a share or response. The four horizontal lanes represent platforms.</desc>',
+        '<defs><marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">'
+        '<path d="M0 0 L6 3 L0 6Z" fill="#9dbacd"/></marker></defs>',
+        f'<rect width="{width}" height="{height}" rx="10" fill="#102334"/>',
+        f'<text x="22" y="41" font-size="26" font-weight="bold">{escape(story["code"])}  /  {escape(story["title"])}</text>',
+        '<text x="22" y="76" font-size="16" fill="#b3d5e7">2025 UTC   ·   Publication order, spaced equally'
+        '   ·   Solid arrows show shares, dashed arrows show citations</text>',
+    ]
+    for p in platforms:
+        y = lanes[p["uuid"]]
+        svg.append(f'<rect x="14" y="{y-47}" width="{width-28}" height="94" rx="6" fill="#193449"/>'
+                   f'<text x="30" y="{y+5}" font-size="18" font-weight="600">{escape(p["name"])}</text>')
+    tracks = defaultdict(list)
+    for row in rows:
+        code = escape(row["code"])
+        x, y = points[row["code"]]
+        style = '' if row["form"] == "share" else ' stroke-dasharray="6 4"'
+        for i, source in enumerate(row["sources"]):
+            a, b = points[source]
+            end = y + 18 * (i - (len(row["sources"]) - 1) / 2)
+            if x - a > 140:
+                # Allocate separate tracks so overlapping citations stay distinguishable.
+                gutter = b + (50 if y >= b else -50)
+                track = next((k for k, last in enumerate(tracks[gutter]) if last < a), len(tracks[gutter]))
+                if track == len(tracks[gutter]):
+                    tracks[gutter].append(x)
+                tracks[gutter][track] = x
+                bend = gutter - 14 + 10 * track
+                corner = x - 68 - i * 8
+                path = f'M{a+track*9} {b} V{bend} H{corner} V{end} H{x-55}'
+            else:
+                path = f'M{a+51} {b} C{a+84} {b} {x-84} {end} {x-55} {end}'
+            svg.append(f'<path data-to="{code}" data-from="{escape(source)}" d="{path}" stroke="#9dbacd"'
+                       f' stroke-width="2.1" fill="none" marker-end="url(#tip)"{style}/>')
+    for i, row in enumerate(rows, 1):
+        x, y = points[row["code"]]
+        code = escape(row["code"])
+        color = palette[row["form"]]
+        svg.append(f'<g data-post="{code}" text-anchor="middle"><title>{code} · {escape(row["text"])}</title>'
+                   f'<text x="{x}" y="116" font-size="16" fill="#c1d9e8">{row["published"][5:10]}  {row["published"][11:16]}</text>'
+                   f'<rect x="{x-51}" y="{y-26}" width="102" height="52" rx="9" fill="{color}"/>'
+                   f'<text x="{x}" y="{y-4}" font-size="16" font-weight="bold" fill="#102334">{i} · {escape(row["account"]["code"])}</text>'
+                   f'<text x="{x}" y="{y+16}" font-size="15" fill="#102334">{row["form"].capitalize()}</text></g>')
+    svg.append(f'<text x="24" y="{height-24}" font-size="16" fill="#b3d5e7">'
+               'SR  Reviewed account   ·   SC  Creator   ·   SN  Newsroom   ·   Dates use month-day</text></svg>')
+    return "\n".join(svg) + "\n"
+
+
+def post_views(data):
+    nodes = data["nodes"]
+    refs = defaultdict(lambda: defaultdict(list))
+    for src, role, dst in data["edges"]:
+        if nodes[src]["group"] == POSTS:
+            refs[src][role].append(dst)
+
+    def item(uid):
+        node = nodes[uid]
+        return dict(uuid=uid, code=node["code"], name=node["value"].split(" · ")[-1])
+
+    stories = {}
+    for uid in refs:
+        node = nodes[uid]
+        if node["kind"] == "social-narrative":
+            review, = refs[uid]["references"]
+            stories[uid] = dict(uuid=uid, title=item(uid)["name"], code=node["code"], review=item(review),
+                                reviewed=nodes[review]["review-date"], finding=nodes[review]["finding"],
+                                campaign=item(refs[uid]["part-of"][0]) if "part-of" in refs[uid] else None, posts=[])
+    for uid, links in refs.items():
+        node = nodes[uid]
+        if node["kind"] != "social-post":
+            continue
+        account, = links["published-by"]
+        platform, = links["hosted-by"]
+        story, = links["mentions"]
+        person = links.get("authored-by") or links.get("shared-by")
+        record = nodes[account]
+        sources = links.get("shares") or links.get("references", [])
+        stories[story]["posts"].append(dict(
+            uuid=uid, code=node["code"], text=node["summary"], form=node["form"], published=node["published"],
+            account=item(account), platform=item(platform), operator=item(person[0]) if person else None,
+            decision=record.get("decision-date"), status=record.get("authenticity", "registered"),
+            sources=sorted(nodes[k]["code"] for k in sources)))
+    platforms = sorted((item(k) for k, v in nodes.items() if v["group"] == SOCIAL and v["kind"] == "social-platform"),
+                       key=lambda p: p["code"])
+    ordered = sorted(stories.values(), key=lambda s: s["code"])
+    for story in ordered:
+        story["posts"].sort(key=lambda row: (row["published"], row["code"]))
+        story["chart"] = post_chart(story, platforms)
+    featured = next((s for s in ordered if s["code"] == "PN-04"), ordered[0])
+    payload = json.dumps(ordered, ensure_ascii=False, sort_keys=True).replace("<", r"\u003c")
+    html = (HERE / "posts-template.html").read_text(encoding="utf-8")
+    return {"posts.svg": featured["chart"], "posts.html": html.replace("<!-- DATA -->", payload)}
+
+
 def render(data):
     svg = overview(data)
     extensions, pairs = cross_links(data)
@@ -1917,6 +2121,8 @@ def render(data):
         files.update(media_views(data))
     if SOCIAL in charts:
         files.update(social_views(data))
+    if POSTS in charts:
+        files.update(post_views(data))
     return files
 
 

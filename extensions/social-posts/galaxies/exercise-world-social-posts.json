@@ -1,0 +1,9 @@
+{
+  "description": "Fictional 2025 posts on four Nacre platforms with source trails, corrections and evidence linking selected narratives to disinformation campaigns.",
+  "icon": "share-alt",
+  "name": "Synthetic Exercise World - Social Posts and Narratives",
+  "namespace": "misp",
+  "type": "exercise-world-social-posts",
+  "uuid": "d4002b99-2882-5f49-8422-64d4d42169a3",
+  "version": 1
+}

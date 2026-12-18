@@ -19,6 +19,8 @@ Choose **Registered accounts** to check a platform and operator. Each newsroom a
 
 For example, Crossway Audio commissioned Fenn Ori to cover rail journeys. The feature mentions Dresquelli. The mention describes the subject of the work. It tells us nothing about the identity or beliefs of the contributor, the audience or the operator of another account.
 
+The [social posts and narratives exercise](../social-posts/README.md) follows all 40 accounts across the four platforms. Trace a claim through a creator’s share and compare the path of a newsroom correction.
+
 ## Run a comparison
 
 In **Account reviews**, select a case to compare the platform, display name and account IDs. Open the linked newsroom review to follow the evidence back to the original incident. A directory match gives investigators a point of comparison. The same person can operate two legitimate channels.

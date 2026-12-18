@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nacre · Post trails</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#eff4f7;color:#163248;font:16px/1.5 system-ui,sans-serif}
+header{background:#102334;color:white;padding:1.55rem max(4%,(100% - 1440px)/2)}
+header b,dt,.eyebrow{font-size:.77rem;letter-spacing:.09em;text-transform:uppercase;font-weight:700;color:#09675e}
+header b,header a{color:#92e5d3}
+h1,h2,p,dd{margin:0}
+h1{font-size:clamp(1.7rem,3vw,2.25rem)}
+h2{font-size:1.25rem}
+a{color:#075b86}
+main{width:min(92%,1440px);margin:1.25rem auto 3rem}
+form{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.8rem;margin-bottom:.75rem}
+label{font-weight:600;font-size:.9rem;min-width:0}
+select,input,button{background:white;border:1px solid #91aabb;border-radius:6px;color:inherit;font:inherit;padding:.48rem .6rem}
+select,input:not([type=checkbox]){width:100%;margin-top:.25rem;display:block;min-height:42px}
+button,select{cursor:pointer}
+button:hover{background:#ddf6f1}
+:focus-visible{outline:3px solid #d47900;outline-offset:2px}
+.bar{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;margin:1rem 0}
+.bar label{margin-right:auto}
+form{grid-template-columns:2fr 1fr auto auto;align-items:end}
+form label:has(input[type=checkbox]){padding:.6rem 0}
+#export{background:#09675e;color:white}
+button:disabled{opacity:.55;cursor:default}
+#chart{overflow:auto;border-radius:10px}
+svg{display:block;width:100%;min-width:860px}
+[data-post]{cursor:pointer}
+[data-post]:is([aria-pressed=true],:hover,:focus) rect{stroke:white;stroke-width:4}
+#details{display:grid;grid-template-columns:3fr 2fr;gap:1rem;margin:1rem 0}
+article,aside{background:white;border:1px solid #d6e1ea;padding:1.15rem;border-radius:10px}
+blockquote{border-left:4px solid #17ac99;padding-left:1rem;margin:1rem 0;font-size:1.2rem}
+#links button{margin:.25rem .4rem .25rem 0;font-size:.92rem}
+aside p,.eyebrow{margin-bottom:.4rem}
+#summary{margin-right:auto;font-weight:600}
+@media(max-width:750px){form{grid-template-columns:1fr 1fr}#details{grid-template-columns:1fr}form label:first-child,#summary{grid-column:1/-1;width:100%}}
+@media(max-width:490px){form{grid-template-columns:1fr}form label:has(input[type=checkbox]){padding:0}}
+</style>
+<header>
+<b>Nacre · Exercise world</b>
+<h1>Social posts and narratives</h1>
+<p>Follow a claim from one platform to the next. Select a post to read its text and trace its sources.</p>
+</header>
+<main>
+<form onsubmit="return false">
+<label>Narrative<select id="story"></select></label>
+<label>Through date (UTC)<input type="date" id="day"></label>
+<label><input type="checkbox" id="reveal"> Show findings</label>
+<button id="export" type="button">Export CSV</button>
+</form>
+<div class="bar"><span id="summary" aria-live="polite"></span>
+<button id="all">All dates</button><button id="prev">← Earlier</button><button id="next">Later →</button></div>
+<div id="chart"></div>
+<div id="details" aria-live="polite">
+<article>
+<p id="info" class="eyebrow"></p>
+<h2 id="byline"></h2>
+<blockquote id="quote"></blockquote>
+<p id="operator"></p>
+<div id="links"></div>
+</article>
+<aside>
+<h2>Review desk</h2>
+<p id="account"></p>
+<p id="finding"></p>
+<p id="registers"></p>
+<a href="explorer.html?extension=social-posts">Explore all relationships</a>
+</aside>
+</div>
+<p>All records are fictional. A share preserves the source text. A citation may challenge it. Neither establishes endorsement.</p>
+<p>This page and linked registers include the answer key. For a blind exercise, leave findings off and distribute the CSV.</p>
+</main>
+<script type="application/json" id="data"><!-- DATA --></script>
+<script>
+const el = id => document.getElementById(id);
+const stories = JSON.parse(el('data').textContent);
+const query = new URLSearchParams(location.search);
+const label = item => item.code + ' · ' + item.name;
+const lookup = code => story.posts.find(p => p.code === code);
+const count = (n, name) => n + ' ' + name + (n === 1 ? '' : 's');
+const disclosed = day => el('reveal').checked && (!el('day').value || day <= el('day').value);
+let story, rows, current;
+for (const s of stories) el('story').add(new Option(s.code + ' · ' + s.title, s.code));
+function load(s, post) {
+  story = s;
+  el('story').value = s.code;
+  el('day').value = '';
+  el('chart').innerHTML = s.chart;
+  el('chart').scrollLeft = 0;
+  for (const g of el('chart').querySelectorAll('[data-post]')) {
+    g.setAttribute('role','button');
+    g.setAttribute('tabindex','0');
+    g.setAttribute('aria-label', g.querySelector('title').textContent);
+    g.onclick = () => select(lookup(g.dataset.post));
+    g.onkeydown = event => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        g.onclick();
+      }
+    };
+  }
+  current = lookup(post);
+  filter();
+}
+function filter() {
+  const cutoff = el('day').value;
+  rows = story.posts.filter(p => !cutoff || p.published.slice(0,10) <= cutoff);
+  const codes = new Set(rows.map(p => p.code));
+  for (const g of el('chart').querySelectorAll('[data-post],[data-to]')) {
+    g.style.display = codes.has(g.dataset.post || g.dataset.to) ? '' : 'none';
+  }
+  const crossings = rows.reduce((n,p) => n + p.sources.filter(src => lookup(src).platform.uuid !== p.platform.uuid).length, 0);
+  el('summary').textContent = [count(rows.length,'post'), count(new Set(rows.map(p => p.platform.uuid)).size,'platform'),
+    count(crossings,'cross-platform link')].join(' · ');
+  el('export').disabled = !rows.length;
+  el('all').disabled = !cutoff;
+  select(rows.includes(current) ? current : rows[0]);
+}
+function register(page, item) {
+  const a = document.createElement('a');
+  a.href = page + '.html?case=' + encodeURIComponent(item.code);
+  a.textContent = item.code + ' review';
+  el('registers').append(a, '  ');
+}
+function related(title, posts) {
+  if (!posts.length) return;
+  const line = document.createElement('div');
+  line.append(title + '  ');
+  for (const post of posts) {
+    const button = document.createElement('button');
+    button.textContent = post.code + ' · ' + post.form + ' · ' + post.platform.name;
+    button.onclick = () => select(post);
+    line.append(button);
+  }
+  el('links').append(line);
+}
+function select(p) {
+  current = p;
+  const index = rows.indexOf(p);
+  el('prev').disabled = index < 1;
+  el('next').disabled = index >= rows.length - 1;
+  el('details').hidden = !p;
+  el('details').style.display = p ? '' : 'none';
+  if (!p) return;
+  for (const g of el('chart').querySelectorAll('[data-post]')) {
+    const active = g.dataset.post === p.code;
+    g.setAttribute('aria-pressed',String(active));
+    if (active) {
+      const area = el('chart').getBoundingClientRect(), box = g.getBoundingClientRect();
+      if (box.left < area.left || box.right > area.right) el('chart').scrollLeft += box.left-area.left-area.width/2+box.width/2;
+    }
+  }
+  el('info').textContent = [p.code,p.form,p.published.slice(0,16).replace('T',' ')+' UTC',p.platform.name].join(' · ');
+  el('byline').textContent = label(p.account);
+  el('quote').textContent = p.text;
+  el('operator').textContent = p.operator ? (p.form === 'share' ? 'Shared by ' : 'Authored by ') + label(p.operator)
+    : 'Display name only. Check the account against the directory.';
+  el('links').replaceChildren();
+  related(p.form === 'share' ? 'Shares' : 'Cites', p.sources.map(lookup));
+  related('Followed by', rows.filter(r => r.sources.includes(p.code)));
+  const origin = rows[0];
+  el('account').textContent = 'First account · ' + label(origin.account) +
+    (disclosed(origin.decision) ? ' · ' + origin.status + ' (' + origin.decision + ')' : ' · Finding hidden or pending');
+  el('finding').textContent = disclosed(story.reviewed) ? story.reviewed + ' · ' + story.finding +
+    (story.campaign ? ' · ' + label(story.campaign) : ' · No campaign link') : 'Newsroom finding hidden or pending';
+  el('registers').replaceChildren();
+  register('social',origin.account);
+  register('media',story.review);
+}
+el('export').onclick = () => {
+  const reviewed = disclosed(story.reviewed);
+  const campaign = reviewed && story.campaign;
+  const table = [['narrative','narrative_uuid','title','post','post_uuid','published_utc','form','text','platform','platform_uuid',
+    'account','account_uuid','operator_role','operator','operator_uuid','source_posts','source_uuids','identity_status','decision_date',
+    'review','review_date','finding','campaign','campaign_uuid']];
+  for (const p of rows) {
+    const known = p.decision && disclosed(p.decision);
+    table.push([story.code,story.uuid,story.title,p.code,p.uuid,p.published,p.form,p.text,label(p.platform),p.platform.uuid,
+      label(p.account),p.account.uuid,p.operator ? (p.form === 'share' ? 'shared-by' : 'authored-by') : '',
+      p.operator ? label(p.operator) : '',p.operator?.uuid,p.sources.join('|'),p.sources.map(src => lookup(src).uuid).join('|'),
+      known ? p.status : '',known ? p.decision : '',story.review.code,reviewed ? story.reviewed : '',reviewed ? story.finding : '',
+      campaign ? label(campaign) : '',campaign ? campaign.uuid : '']);
+  }
+  const quote = value => '"' + String(value ?? '').replaceAll('"','""') + '"';
+  const csv = table.map(row => row.map(quote).join(',')).join('\r\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+  a.download = story.code + (el('reveal').checked ? '-review' : '-posts') + '.csv';
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href),1000);
+};
+el('story').onchange = () => load(stories[el('story').selectedIndex]);
+el('day').oninput = filter;
+el('all').onclick = () => { el('day').value = ''; filter(); };
+el('reveal').onchange = filter;
+el('prev').onclick = () => select(rows[rows.indexOf(current)-1]);
+el('next').onclick = () => select(rows[rows.indexOf(current)+1]);
+load(stories.find(s => s.posts.some(p => p.code === query.get('post'))) ||
+     stories.find(s => s.code === (query.get('narrative') || 'PN-04')) || stories[0], query.get('post'));
+</script>
+</html>
