@@ -318,6 +318,8 @@ Each guide includes a tabletop case, a Galaxy definition and a cluster collectio
 
 [Read the searchable Quarto book](https://misp.github.io/Synthetic-Exercise-World-Format/) or [download the PDF](https://misp.github.io/Synthetic-Exercise-World-Format/synthetic-exercise-world.pdf). Both editions explain [why we use a synthetic world](why-nacre/README.md) and include the atlas, exercises, relationship and extension guides, and [acknowledgements](acknowledgements/README.md).
 
+The PDF, web chapters and published interactive tools show the same generation date in their footers. The build records the UTC date once at startup.
+
 ### Build locally
 
 To build both formats locally, install Python 3.9 or later and Quarto 1.9.38, then run these commands from the repository root.
