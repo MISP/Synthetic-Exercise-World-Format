@@ -11,3 +11,11 @@ Thanks to the OASIS Cyber Threat Intelligence Technical Committee for [the discu
 Thanks to Koen Van Impe for the MISP user training that formed the basis of NACRE-03. [cudeso.be](https://cudeso.be/) · [NACRE-03 exercise](../misp-exercise/invoice-investigation.md)
 
 Thank you to everyone who took part in earlier CTI exercises, gave feedback, and shared clever ideas. Their contributions helped shape the project.
+
+## Funding
+
+We thank [CIRCL](https://www.circl.lu/), the [MISP Project](https://www.misp-project.org/) and the [FETTA project](https://www.circl.lu/pub/press/20240131/) for funding the Synthetic Exercise World Format.
+
+The European Union co-funds FETTA (Federated European Team for Threat Analysis) through the European Cybersecurity Competence Centre (ECCC).
+
+[![Co-funded by the European Union · European Cybersecurity Competence Centre (ECCC)](../images/eu-eccc.png)](https://www.circl.lu/pub/press/20240131/)
