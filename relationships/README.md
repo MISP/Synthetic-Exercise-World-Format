@@ -6,7 +6,7 @@ Choose an extension to see its relationships in both directions. Select a total 
 
 ## Explore Nacre with Pivotick
 
-[Open the whole world](pivotick.html) or [start with social posts](pivotick.html?extension=social-posts). The opening view groups 1,490 records by collection. It includes all 42 extensions, Veyra, the 60 [base records](world.json) and 35 referenced ATT&CK techniques. The 7,558 directed relationships include the 80 base-world links that the extension explorer leaves out. The [base collection](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json) comes from MISP Galaxy revision `779b780`.
+[Open the whole world](pivotick.html) or [start with social posts](pivotick.html?extension=social-posts). The opening view groups 1,490 records by collection. It includes all 42 extensions, Veyra, the 60 [base records](world.json) and 35 referenced ATT&CK techniques. The 7,718 directed relationships include the 80 base-world links that the extension explorer leaves out. The [base collection](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json) comes from MISP Galaxy revision `779b780`.
 
 1. Choose one or more collections. **Include neighbours** keeps every selected record and its direct links in both directions. **Within selection** keeps links between the chosen records. **Incoming only** and **Outgoing only** show links crossing the selection boundary. Bookmark the URL to reuse this scope.
 2. The selected collections group records by type and the surrounding collections group by name. Select a group for the member list. Double-click to open it. Use **Simplify** to try shared neighbours, chains, degree, core or community grouping. Use **Filter Graph** to isolate a relationship type. The table, legend, search and sidebar work on the same records.
@@ -22,7 +22,7 @@ For a local copy, serve the repository root with `python3 -m http.server --bind 
 
 [Compare the 20 actor profiles](compare.html) or open the [threat actor guide](../extensions/threat-actors/README.md). In the [actor chart](explorer.html?extension=threat-actors), select **ATT&CK** to see 140 fictional `uses` links to 35 upstream patterns. Select **To base world** for the 20 original actor identities. Search for a full TA number to distinguish actors with the same codename.
 
-[Explore targets](compare.html?view=targets) to combine target and technique clues. The [actor chart](explorer.html?extension=threat-actors) has 80 outgoing `targets` links to 57 records across 15 extensions. In the full graph, select a line from **Threat actors** to inspect the assignments in that extension. The original base companies stay outside these totals.
+[Explore targets](compare.html?view=targets) to combine target and technique clues. The [actor chart](explorer.html?extension=threat-actors) has 160 outgoing `targets` links to 122 records across 29 extensions. In the full graph, select a line from **Threat actors** to inspect the assignments in that extension. The original base companies stay outside these totals.
 
 [![Target counts and shared or unique records by extension and actor](actor-targets.svg)](actor-targets.svg)
 
@@ -30,7 +30,9 @@ The [overlap matrix](actor-overlap.svg) counts exact IDs held in common by each 
 
 ## Campaigns
 
-[Open the campaign timeline](campaigns.html) or [read the exercise guide](../extensions/campaigns/README.md). The [campaign chart](explorer.html?extension=campaigns) shows 40 `attributed-to` links to the actor profiles and 80 `targets` links to 15 extensions. Select **ATT&CK** to see 160 `uses` links to the upstream pattern collection.
+[Open the campaign timeline](campaigns.html) or [read the exercise guide](../extensions/campaigns/README.md). The [campaign chart](explorer.html?extension=campaigns) shows 40 `attributed-to` links to the actor profiles and 160 `targets` links to 29 extensions. Select **ATT&CK** to see 160 `uses` links to the upstream pattern collection.
+
+Filter the timeline by [government](campaigns.html?extension=government) or [finance](campaigns.html?extension=financial-institutions) to find 20 campaigns in each sector. Each campaign names four targets. The timeline counts primary incidents for each target within that campaign and labels the two with no incidents **Reported only**.
 
 Profile and campaign links have different sources. The profile register summarizes the actor’s assignments across the year. Each campaign records a subset during one reporting window. A target named by both the actor and a campaign contributes two links to the graph and one target UUID to the comparison.
 
@@ -166,9 +168,9 @@ The graph counts one link per source UUID, relationship type and destination UUI
 
 ## Relationship review
 
-The 42 extension galaxy and cluster pairs contain **1,388 records and 7,464 directed relationships**. Of these, 2,353 stay within their own extension, 592 point to the base world, 338 point to MITRE ATT&CK and 4,181 cross between extensions. Those 4,181 links cover 206 ordered extension pairs, 4,174 distinct ordered record pairs and 54 relationship types.
+The 42 extension galaxy and cluster pairs contain **1,388 records and 7,624 directed relationships**. Of these, 2,353 stay within their own extension, 592 point to the base world, 338 point to MITRE ATT&CK and 4,341 cross between extensions. Those 4,341 links cover 234 ordered extension pairs, 4,334 distinct ordered record pairs and 54 relationship types.
 
-**Publication links.** The [Nacre Almanac](../extensions/nuclear-arsenals/README.md) accounts for 50 cross-extension links. Ten declarations reference their country flags through `illustrated-by`. The edition’s 40 `has-index-entry` references identify other subjects in the publication. Of the remaining 4,131 links, 996 originate in [attribution assessments](../extensions/attribution-assessments/README.md), 745 in [response teams](../extensions/response-teams/README.md), 640 in [cyber incidents](../extensions/cyber-incidents/README.md) and 320 in [CTI reports](../extensions/cti-reports/README.md). [Social posts](../extensions/social-posts/README.md) add 315 links. Other sources include [malware families and tools](../extensions/malware-tools/README.md) with 145 links, [campaigns](../extensions/campaigns/README.md) with 120, [threat actors](../extensions/threat-actors/README.md) with 80 and [vulnerabilities](../extensions/vulnerabilities/README.md) with 78. [Social media](../extensions/social-media/README.md) contributes 83 and [media](../extensions/media/README.md) contributes 68. The [microelectronics](../extensions/microelectronics/README.md) extension has 52 outgoing links and [agriculture and food production](../extensions/agriculture/README.md) has 28.
+**Publication links.** The [Nacre Almanac](../extensions/nuclear-arsenals/README.md) accounts for 50 cross-extension links. Ten declarations reference their country flags through `illustrated-by`. The edition’s 40 `has-index-entry` references identify other subjects in the publication. Of the remaining 4,291 links, 996 originate in [attribution assessments](../extensions/attribution-assessments/README.md), 745 in [response teams](../extensions/response-teams/README.md), 640 in [cyber incidents](../extensions/cyber-incidents/README.md) and 320 in [CTI reports](../extensions/cti-reports/README.md). [Social posts](../extensions/social-posts/README.md) add 315 links. Other sources include [malware families and tools](../extensions/malware-tools/README.md) with 145 links, [campaigns](../extensions/campaigns/README.md) with 200, [threat actors](../extensions/threat-actors/README.md) with 160 and [vulnerabilities](../extensions/vulnerabilities/README.md) with 78. [Social media](../extensions/social-media/README.md) contributes 83 and [media](../extensions/media/README.md) contributes 68. The [microelectronics](../extensions/microelectronics/README.md) extension has 52 outgoing links and [agriculture and food production](../extensions/agriculture/README.md) has 28.
 
 **One pattern needs a decision.** In [Space Force](../extensions/space-force/clusters/exercise-world-space-force.json#L57-L64), Asterin Orbital Service has outgoing `coordinates-with` links to Caelum Space Coordination Wing and Velkar Orbital Liaison Office. Neither has a return link. The other 51 within-collection pairs using this role are recorded in both directions. An outgoing-only lookup from Caelum or Velkar will miss Asterin. If the desks are peers, add both return links and bump the galaxy and cluster versions together. If Asterin is the designated reporting lead, document the direction in the [guide](../extensions/space-force/README.md#misp-galaxy). The graph preserves the two original links.
 
@@ -176,7 +178,7 @@ The 42 extension galaxy and cluster pairs contain **1,388 records and 7,464 dire
 
 **A reference does not guarantee available service.** Telecom receives 138 references, including 42 from data centers. For example, Tideport Colocation circuit C12 points to the unlit F08 reserve. Check service state and access policy before interpreting a path as usable. The [data center guide](../extensions/datacenters/README.md#telecom-and-fiber-access) describes the distinction.
 
-**Coverage.** All 42 extensions form one connected group when ignoring direction. Communities and Country flags receive links from the almanac extension and still point only to the base world. Twelve media outlets and 12 influencers also mention community examples. The root [Veyra collection](../clusters/exercise-world-veyra.json) adds seven records, 11 internal links and three surface country links. It sits outside `extensions/` and is counted separately. The explorer therefore contains 7,478 links originating in this repository. It omits relationships originating in either upstream collection.
+**Coverage.** All 42 extensions form one connected group when ignoring direction. Communities and Country flags receive links from the almanac extension and still point only to the base world. Twelve media outlets and 12 influencers also mention community examples. The root [Veyra collection](../clusters/exercise-world-veyra.json) adds seven records, 11 internal links and three surface country links. It sits outside `extensions/` and is counted separately. The explorer therefore contains 7,638 links originating in this repository. It omits relationships originating in either upstream collection.
 
 ### Inventory
 
@@ -185,12 +187,12 @@ Select a name to open its chart in the explorer. “Out” and “In” count on
 | Extension | Records | Internal | Base | Out | In |
 |---|---:|---:|---:|---:|---:|
 | [Agriculture](explorer.html?extension=agriculture) | 12 | 16 | 15 | 28 | 17 |
-| [Air force](explorer.html?extension=air-force) | 5 | 2 | 5 | 11 | 9 |
-| [Army](explorer.html?extension=army) | 5 | 2 | 5 | 7 | 14 |
-| [Arms manufacturers](explorer.html?extension=arms-manufacturers) | 12 | 18 | 12 | 5 | 9 |
+| [Air force](explorer.html?extension=air-force) | 5 | 2 | 5 | 11 | 13 |
+| [Army](explorer.html?extension=army) | 5 | 2 | 5 | 7 | 20 |
+| [Arms manufacturers](explorer.html?extension=arms-manufacturers) | 12 | 18 | 12 | 5 | 17 |
 | [Attribution assessments](explorer.html?extension=attribution-assessments) | 172 | 52 | 0 | 996 | 214 |
 | [Aviation](explorer.html?extension=aviation) | 37 | 147 | 10 | 0 | 49 |
-| [Campaigns](explorer.html?extension=campaigns) | 40 | 0 | 0 | 120 | 499 |
+| [Campaigns](explorer.html?extension=campaigns) | 40 | 0 | 0 | 200 | 499 |
 | [Chemical industry](explorer.html?extension=chemical-industry) | 20 | 52 | 6 | 34 | 12 |
 | [Civil and humanitarian](explorer.html?extension=civil-humanitarian) | 13 | 2 | 12 | 41 | 40 |
 | [Coast guard](explorer.html?extension=coast-guard) | 4 | 2 | 4 | 8 | 5 |
@@ -201,37 +203,37 @@ Select a name to open its chart in the explorer. “Out” and “In” count on
 | [Cyber incidents](explorer.html?extension=cyber-incidents) | 120 | 0 | 0 | 640 | 660 |
 | [Data centers](explorer.html?extension=datacenters) | 34 | 51 | 19 | 52 | 59 |
 | [Electricity](explorer.html?extension=electricity) | 40 | 80 | 10 | 0 | 80 |
-| [Financial institutions](explorer.html?extension=financial-institutions) | 36 | 101 | 27 | 45 | 20 |
-| [Government](explorer.html?extension=government) | 85 | 244 | 130 | 20 | 17 |
+| [Financial institutions](explorer.html?extension=financial-institutions) | 36 | 101 | 27 | 45 | 60 |
+| [Government](explorer.html?extension=government) | 85 | 244 | 130 | 20 | 57 |
 | [Illicit drugs](explorer.html?extension=illicit-drugs) | 12 | 20 | 4 | 16 | 23 |
-| [Intelligence organisations](explorer.html?extension=intelligence-organisations) | 52 | 188 | 68 | 90 | 19 |
+| [Intelligence organisations](explorer.html?extension=intelligence-organisations) | 52 | 188 | 68 | 90 | 29 |
 | [Licit drugs](explorer.html?extension=licit-drugs) | 12 | 16 | 6 | 10 | 28 |
 | [Malware families and tools](explorer.html?extension=malware-tools) | 25 | 16 | 0 | 145 | 167 |
-| [Marines](explorer.html?extension=marines) | 3 | 0 | 3 | 9 | 5 |
-| [Media](explorer.html?extension=media) | 43 | 40 | 15 | 68 | 140 |
+| [Marines](explorer.html?extension=marines) | 3 | 0 | 3 | 9 | 7 |
+| [Media](explorer.html?extension=media) | 43 | 40 | 15 | 68 | 152 |
 | [Microelectronics](explorer.html?extension=microelectronics) | 51 | 203 | 31 | 52 | 32 |
-| [Military aviation](explorer.html?extension=military-aviation) | 19 | 48 | 10 | 12 | 9 |
-| [Navy](explorer.html?extension=navy) | 4 | 2 | 4 | 4 | 14 |
+| [Military aviation](explorer.html?extension=military-aviation) | 19 | 48 | 10 | 12 | 11 |
+| [Navy](explorer.html?extension=navy) | 4 | 2 | 4 | 4 | 18 |
 | [Nuclear arsenals](explorer.html?extension=nuclear-arsenals) | 11 | 10 | 10 | 50 | 0 |
 | [Oil refining](explorer.html?extension=oil-refining) | 34 | 68 | 23 | 9 | 13 |
-| [Response teams](explorer.html?extension=response-teams) | 23 | 129 | 10 | 745 | 113 |
+| [Response teams](explorer.html?extension=response-teams) | 23 | 129 | 10 | 745 | 129 |
 | [Satellite communications](explorer.html?extension=satellite-communications) | 31 | 121 | 7 | 9 | 12 |
 | [Satellite navigation](explorer.html?extension=satellite-navigation) | 19 | 120 | 10 | 10 | 19 |
-| [Seismic](explorer.html?extension=seismic) | 14 | 15 | 14 | 4 | 4 |
-| [Social media](explorer.html?extension=social-media) | 56 | 74 | 0 | 83 | 268 |
+| [Seismic](explorer.html?extension=seismic) | 14 | 15 | 14 | 4 | 8 |
+| [Social media](explorer.html?extension=social-media) | 56 | 74 | 0 | 83 | 276 |
 | [Social posts](explorer.html?extension=social-posts) | 119 | 210 | 0 | 315 | 1 |
-| [Space force](explorer.html?extension=space-force) | 3 | 2 | 3 | 7 | 7 |
+| [Space force](explorer.html?extension=space-force) | 3 | 2 | 3 | 7 | 11 |
 | [Telecom](explorer.html?extension=telecom) | 20 | 40 | 11 | 0 | 138 |
-| [Threat actors](explorer.html?extension=threat-actors) | 20 | 0 | 20 | 80 | 528 |
+| [Threat actors](explorer.html?extension=threat-actors) | 20 | 0 | 20 | 160 | 528 |
 | [Transport](explorer.html?extension=transport) | 24 | 56 | 10 | 0 | 123 |
 | [Vulnerabilities](explorer.html?extension=vulnerabilities) | 12 | 0 | 0 | 78 | 1 |
 | [Water supply](explorer.html?extension=water-supply) | 21 | 36 | 18 | 6 | 39 |
-| **Total** | **1388** | **2353** | **592** | **4181** | **4181** |
+| **Total** | **1388** | **2353** | **592** | **4341** | **4341** |
 
 ### Checks performed
 
 - All 42 extension pairs and Veyra passed the pinned MISP galaxy and cluster schemas. Each local pair agrees on type, name, description and version. Galaxy, collection and record UUIDs are distinct. All local relationship destinations resolve to records. No self-links or repeated source/type/destination triples were found.
-- Each of the 206 cross-extension pairs has a link to the destination guide in the source README. The reviewed inverse roles, including chemical industry and microelectronics product inputs and outputs, route endpoints, satellite visibility, facility feeds and seismic observations, match in both directions. Cross-extension references are directional. No reverse references were inferred.
+- Each of the 234 cross-extension pairs has a link to the destination guide in the source README. The reviewed inverse roles, including chemical industry and microelectronics product inputs and outputs, route endpoints, satellite visibility, facility feeds and seismic observations, match in both directions. Cross-extension references are directional. No reverse references were inferred.
 - All 13 data center circuits with backbone routes match the linked carrier endpoints and service states. C13 uses local fiber. The 10 power feeds resolve to distribution areas in the corresponding facility countries. The humanitarian supply arrangement uses a route connecting its two staging terminals. The [geography validator](../geography/validate.py) passed with the pinned base cluster.
 
 ## Regenerate and verify

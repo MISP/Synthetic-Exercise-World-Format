@@ -10,7 +10,7 @@
   "uuid": "64651726-8986-5e21-a17b-2074a2cc54aa",
   "values": [
     {
-      "description": "Fictional campaign attributed to TA-700. A regional energy audit groups conflicting generation and refinery statements.",
+      "description": "Fictional campaign attributed to TA-700. A regional energy audit groups conflicting generation and refinery statements. The report also names Asterin Ministry of Union Services and Utilities CSIRT because the ministry requested a comparison of the two energy statements.",
       "meta": {
         "actor-id": [
           "TA-700"
@@ -60,6 +60,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "893f6744-bafa-5e4f-9732-66f5939eb9e3",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "490c72af-fa8b-5edd-be54-e4aa228c0b6c",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "3c4a2599-71ee-4405-ba1e-0e28414b4bc5",
           "type": "uses"
         },
@@ -80,7 +88,7 @@
       "value": "NC-01 · Slate Almanac"
     },
     {
-      "description": "Fictional campaign attributed to TA-701. A finance desk disputes credits in two service statements.",
+      "description": "Fictional campaign attributed to TA-701. A finance desk disputes credits in two service statements. The report also names Velkar Financial Authority and Computing CSIRT because the regulator asked for a review of the disputed service credits.",
       "meta": {
         "actor-id": [
           "TA-701"
@@ -130,6 +138,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "ac6055a0-c665-53cd-b787-d875f50f8977",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b",
           "type": "uses"
         },
@@ -150,7 +166,7 @@
       "value": "NC-02 · Blue Receipt"
     },
     {
-      "description": "Fictional campaign attributed to TA-702. A medical research notice circulates with two different publication dates.",
+      "description": "Fictional campaign attributed to TA-702. A medical research notice circulates with two different publication dates. The report also names Orinthia Ministry of Island Affairs and Island Record because the ministry and newspaper kept different editions of the research notice.",
       "meta": {
         "actor-id": [
           "TA-702"
@@ -200,6 +216,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "9d41fdc9-9599-583a-86af-454297def702",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "abb4d69b-68b3-58c6-935f-27355ddbcbfc",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "0259baeb-9f63-4c69-bf10-eb038c390688",
           "type": "uses"
         },
@@ -220,7 +244,7 @@
       "value": "NC-03 · Glass Petition"
     },
     {
-      "description": "Fictional campaign attributed to TA-703. Two network operators report conflicting authorship of a service design.",
+      "description": "Fictional campaign attributed to TA-703. Two network operators report conflicting authorship of a service design. The report also names Caelum Financial Authority and Plateau Information Office because the design appears in both a regulatory filing and a regional technology brief.",
       "meta": {
         "actor-id": [
           "TA-703"
@@ -270,6 +294,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "7708628d-72f4-50b7-8bbc-37db0e7aaf4e",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "938a67ad-cb87-53bd-ad84-a31ed09627b3",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "3c4a2599-71ee-4405-ba1e-0e28414b4bc5",
           "type": "uses"
         },
@@ -290,7 +322,7 @@
       "value": "NC-04 · Pale Relay"
     },
     {
-      "description": "Fictional campaign attributed to TA-704. Two public notices disagree about the date of a freight reopening.",
+      "description": "Fictional campaign attributed to TA-704. Two public notices disagree about the date of a freight reopening. The report also names Delta Gateway Services and Neruva Delta Navy because the public portal and the navy carried different reopening dates.",
       "meta": {
         "actor-id": [
           "TA-704"
@@ -340,6 +372,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "3025e64c-9f3a-5b56-97dd-0f5a84f2c1b4",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "74800ce5-12f6-58bd-ad38-9b3892b76b47",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "0259baeb-9f63-4c69-bf10-eb038c390688",
           "type": "uses"
         },
@@ -360,7 +400,7 @@
       "value": "NC-05 · Delta Chorus"
     },
     {
-      "description": "Fictional campaign attributed to TA-705. A freight audit finds inconsistent references to a shipment archive.",
+      "description": "Fictional campaign attributed to TA-705. A freight audit finds inconsistent references to a shipment archive. The report also names Thyros Commonwealth Ministry of Public Services and Tavren Manufacturing because the ministry and supplier retained separate copies of the shipment index.",
       "meta": {
         "actor-id": [
           "TA-705"
@@ -410,6 +450,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "55a56174-5e03-5037-8aec-f22860ab01cc",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "8f41f162-8465-567e-8dcd-1479fc746b46",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "3c4a2599-71ee-4405-ba1e-0e28414b4bc5",
           "type": "uses"
         },
@@ -430,7 +478,7 @@
       "value": "NC-06 · Winter Ledger"
     },
     {
-      "description": "Fictional campaign attributed to TA-706. A procurement panel reconciles two versions of a hardware invoice.",
+      "description": "Fictional campaign attributed to TA-706. A procurement panel reconciles two versions of a hardware invoice. The report also names RidgePay and Computing CSIRT because the panel compared a payment reference with the hardware order in a sector bulletin.",
       "meta": {
         "actor-id": [
           "TA-706"
@@ -480,6 +528,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "cb2cbafc-40d3-5903-a80f-734699810f9b",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b",
           "type": "uses"
         },
@@ -500,7 +556,7 @@
       "value": "NC-07 · Bronze Balance"
     },
     {
-      "description": "Fictional campaign attributed to TA-707. Two maritime offices disagree over the wording of a public exercise notice.",
+      "description": "Fictional campaign attributed to TA-707. Two maritime offices disagree over the wording of a public exercise notice. The report also names Tidefront Online and Breakwater Studios because the portal and studio published different versions of the exercise announcement.",
       "meta": {
         "actor-id": [
           "TA-707"
@@ -550,6 +606,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "4e60586d-d81e-530b-aacf-37ab830d4063",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "69a98d2d-ddca-5dd3-b9e0-c9367758d778",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b",
           "type": "uses"
         },
@@ -570,7 +634,7 @@
       "value": "NC-08 · Harbor Lantern"
     },
     {
-      "description": "Fictional campaign attributed to TA-708. Two food handlers dispute the ownership of a packing study.",
+      "description": "Fictional campaign attributed to TA-708. Two food handlers dispute the ownership of a packing study. The report also names Soreth Dominion Ministry of Local Affairs and Supply ISAC because the ministry and industry members cited the packing study in a winter provisions review.",
       "meta": {
         "actor-id": [
           "TA-708"
@@ -620,6 +684,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "a8ee73e6-9546-51f6-b622-488729c087e3",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "e941657c-8235-5e00-b1de-b0d4600a6f32",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "3c4a2599-71ee-4405-ba1e-0e28414b4bc5",
           "type": "uses"
         },
@@ -640,7 +712,7 @@
       "value": "NC-09 · Frost Ledger"
     },
     {
-      "description": "Fictional campaign attributed to TA-709. A broadcaster challenges the provenance of a regional interview.",
+      "description": "Fictional campaign attributed to TA-709. A broadcaster challenges the provenance of a regional interview. The report also names Orchard Bank and LumaLoop because the bank sponsored the interview and the platform carried a disputed excerpt.",
       "meta": {
         "actor-id": [
           "TA-709"
@@ -690,6 +762,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "da0a406f-7ce7-5aac-b2f8-5a6f06b05844",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "8c41090b-aa47-4331-986b-8c9a51a91103",
           "type": "uses"
         },
@@ -710,7 +790,7 @@
       "value": "NC-10 · Orchard Echo"
     },
     {
-      "description": "Fictional campaign attributed to TA-710. An airport planning review cites an unpublished wind survey.",
+      "description": "Fictional campaign attributed to TA-710. An airport planning review cites an unpublished wind survey. The report also names North Gate Bank and Northern Defence Analysis Office because the project lender and the analysis office both cited the wind study.",
       "meta": {
         "actor-id": [
           "TA-710"
@@ -760,6 +840,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "c1395682-afd9-5e4e-a945-447e2ba38ef2",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "2fac3a1a-7e86-5c52-a334-2b78c885f1a7",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "ae676644-d2d2-41b7-af7e-9bed1b55898c",
           "type": "uses"
         },
@@ -780,7 +868,7 @@
       "value": "NC-11 · North Window"
     },
     {
-      "description": "Fictional campaign attributed to TA-711. A clearing house disputes the duration of a service credit.",
+      "description": "Fictional campaign attributed to TA-711. A clearing house disputes the duration of a service credit. The report also names HelixForge Settlement and Connectivity CSIRT because the clearing record and the service bulletin give different credit periods.",
       "meta": {
         "actor-id": [
           "TA-711"
@@ -830,6 +918,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "a07e7ca1-8fa4-54bf-80cc-7b6644228379",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "30208d3e-0d6b-43c8-883e-44462a514619",
           "type": "uses"
         },
@@ -850,7 +946,7 @@
       "value": "NC-12 · Basin Ledger"
     },
     {
-      "description": "Fictional campaign attributed to TA-712. Health researchers dispute a public statement on the release of a study.",
+      "description": "Fictional campaign attributed to TA-712. Health researchers dispute a public statement on the release of a study. The report also names Orinthia Ministry of Island Affairs and Sound House Media because the ministry and broadcaster distributed the health statement to island communities.",
       "meta": {
         "actor-id": [
           "TA-712"
@@ -900,6 +996,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "9d41fdc9-9599-583a-86af-454297def702",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "6f90af2c-9698-510b-930a-358664b3de78",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "8c41090b-aa47-4331-986b-8c9a51a91103",
           "type": "uses"
         },
@@ -920,7 +1024,7 @@
       "value": "NC-13 · Island Banner"
     },
     {
-      "description": "Fictional campaign attributed to TA-713. Two communications providers dispute ownership of a coverage study.",
+      "description": "Fictional campaign attributed to TA-713. Two communications providers dispute ownership of a coverage study. The report also names Caelum Ministry of Plateau Administration and Plateau Information Office because both published maps based on the disputed coverage study.",
       "meta": {
         "actor-id": [
           "TA-713"
@@ -970,6 +1074,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "83f8e242-d046-5b87-bce9-9bf05e11946a",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "938a67ad-cb87-53bd-ad84-a31ed09627b3",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "ae676644-d2d2-41b7-af7e-9bed1b55898c",
           "type": "uses"
         },
@@ -990,7 +1102,7 @@
       "value": "NC-14 · Cloud Loom"
     },
     {
-      "description": "Fictional campaign attributed to TA-714. A flight information bulletin appears under two different publishers.",
+      "description": "Fictional campaign attributed to TA-714. A flight information bulletin appears under two different publishers. The report also names Estuary Switch and Delta Dispatch because the payment receipt for the bulletin names a different publisher from the newspaper.",
       "meta": {
         "actor-id": [
           "TA-714"
@@ -1040,6 +1152,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "2f7e3dbc-06d8-59d9-932e-42411bc584f3",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "0d51b18c-cce0-5200-ad6f-20928c896b88",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "0259baeb-9f63-4c69-bf10-eb038c390688",
           "type": "uses"
         },
@@ -1060,7 +1180,7 @@
       "value": "NC-15 · April Dispatch"
     },
     {
-      "description": "Fictional campaign attributed to TA-715. Two freight records cite different revisions of a trade forecast.",
+      "description": "Fictional campaign attributed to TA-715. Two freight records cite different revisions of a trade forecast. The report also names Steppe Credit Bank and Thyros Field Service because the bank and the field service used different forecasts for freight costs.",
       "meta": {
         "actor-id": [
           "TA-715"
@@ -1110,6 +1230,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "5d4556dd-ee8d-5d2f-9a8e-a06a7a335fc1",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "8140a4c5-7cff-54d0-a6d6-d0bccf74831f",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "3c4a2599-71ee-4405-ba1e-0e28414b4bc5",
           "type": "uses"
         },
@@ -1130,7 +1258,7 @@
       "value": "NC-16 · Grass Calendar"
     },
     {
-      "description": "Fictional campaign attributed to TA-716. A customer disputes the quantity on a batch of computer orders.",
+      "description": "Fictional campaign attributed to TA-716. A customer disputes the quantity on a batch of computer orders. The report also names Corridor Connect and Tavren Manufacturing because the order on the public portal and the supplier schedule disagree on the number of computers.",
       "meta": {
         "actor-id": [
           "TA-716"
@@ -1180,6 +1308,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "b70ec96e-ec79-5124-9b16-5439cd8484cf",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "8f41f162-8465-567e-8dcd-1479fc746b46",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b",
           "type": "uses"
         },
@@ -1200,7 +1336,7 @@
       "value": "NC-17 · Violet Tally"
     },
     {
-      "description": "Fictional campaign attributed to TA-717. The port and its records custodian issue conflicting statements about a public hearing.",
+      "description": "Fictional campaign attributed to TA-717. The port and its records custodian issue conflicting statements about a public hearing. The report also names Brinax Ministry of Cooperative Services and Breakwater Studios because the ministry filed minutes and the studio held a recording of the hearing.",
       "meta": {
         "actor-id": [
           "TA-717"
@@ -1250,6 +1386,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "e58341c7-df25-5c37-855e-c4574b432f35",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "69a98d2d-ddca-5dd3-b9e0-c9367758d778",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "0259baeb-9f63-4c69-bf10-eb038c390688",
           "type": "uses"
         },
@@ -1270,7 +1414,7 @@
       "value": "NC-18 · Tidal Ribbon"
     },
     {
-      "description": "Fictional campaign attributed to TA-718. A food research review disputes ownership of an unpublished storage study.",
+      "description": "Fictional campaign attributed to TA-718. A food research review disputes ownership of an unpublished storage study. The report also names Soreth Financial Authority and Polar Civil Assessment Service because both reviews cited the storage study when valuing cold storage assets.",
       "meta": {
         "actor-id": [
           "TA-718"
@@ -1320,6 +1464,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "6bc575b3-a468-5dc3-9b14-0bd000b8e636",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "de286783-3ac2-50e3-8a46-48edf138c84c",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "3c4a2599-71ee-4405-ba1e-0e28414b4bc5",
           "type": "uses"
         },
@@ -1340,7 +1492,7 @@
       "value": "NC-19 · Snow Glass"
     },
     {
-      "description": "Fictional campaign attributed to TA-719. A media review finds inconsistent release dates on a public interview.",
+      "description": "Fictional campaign attributed to TA-719. A media review finds inconsistent release dates on a public interview. The report also names Quenari League Ministry of Civic Administration and Reedcast because the ministry and the platform give different dates for the first broadcast.",
       "meta": {
         "actor-id": [
           "TA-719"
@@ -1390,6 +1542,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "3690857b-3998-53ef-8e29-9f2ad67a1d97",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "30208d3e-0d6b-43c8-883e-44462a514619",
           "type": "uses"
         },
@@ -1410,7 +1570,7 @@
       "value": "NC-20 · Equator Edition"
     },
     {
-      "description": "Fictional campaign attributed to TA-700. A carrier invoice and a freight receipt cite the same disputed billing period.",
+      "description": "Fictional campaign attributed to TA-700. A carrier invoice and a freight receipt cite the same disputed billing period. The report also names Asterin Financial Authority and Transit ISAC because the regulator and transport members received different summaries of the billing dispute.",
       "meta": {
         "actor-id": [
           "TA-700"
@@ -1460,6 +1620,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "cfe290dc-a628-578d-abc7-0f4a1ad5fc74",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "ae676644-d2d2-41b7-af7e-9bed1b55898c",
           "type": "uses"
         },
@@ -1480,7 +1648,7 @@
       "value": "NC-21 · Quiet Turnstile"
     },
     {
-      "description": "Fictional campaign attributed to TA-701. A reconciliation board reviews duplicate charges for equipment in transit.",
+      "description": "Fictional campaign attributed to TA-701. A reconciliation board reviews duplicate charges for equipment in transit. The report also names Velkar Ministry of Civic Affairs and Velkar Land Service because the ministry approved one delivery while the receiving unit recorded two charges.",
       "meta": {
         "actor-id": [
           "TA-701"
@@ -1530,6 +1698,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "66484b4a-966f-55be-bffb-1e00d6394b94",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "3fcabad6-8095-5429-beb9-0c8260090ae2",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3",
           "type": "uses"
         },
@@ -1550,7 +1726,7 @@
       "value": "NC-22 · Copper Fare"
     },
     {
-      "description": "Fictional campaign attributed to TA-702. An airport bulletin and a medicine supplier disagree on a public delivery notice.",
+      "description": "Fictional campaign attributed to TA-702. An airport bulletin and a medicine supplier disagree on a public delivery notice. The report also names Orinthia Financial Authority and Sound Marines Group because the regulator’s funding review and the relief crew’s schedule give different delivery dates.",
       "meta": {
         "actor-id": [
           "TA-702"
@@ -1600,6 +1776,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "0ebac4d7-1758-5def-95d6-1233f12fa5c1",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "a573cbcc-489f-5aeb-a913-69fb0449c7f6",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b",
           "type": "uses"
         },
@@ -1620,7 +1804,7 @@
       "value": "NC-23 · Amber Passage"
     },
     {
-      "description": "Fictional campaign attributed to TA-703. An engineering archive contains two versions of a supplier review.",
+      "description": "Fictional campaign attributed to TA-703. An engineering archive contains two versions of a supplier review. The report also names Caelum Ministry of Plateau Administration and High Mesa Air Base because the ministry and airfield submitted conflicting supplier assessments to the archive.",
       "meta": {
         "actor-id": [
           "TA-703"
@@ -1670,6 +1854,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "83f8e242-d046-5b87-bce9-9bf05e11946a",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "41711bf5-d46a-5e6c-8c53-9a3fe972f690",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "ae676644-d2d2-41b7-af7e-9bed1b55898c",
           "type": "uses"
         },
@@ -1690,7 +1882,7 @@
       "value": "NC-24 · Folded Silicon"
     },
     {
-      "description": "Fictional campaign attributed to TA-704. Cloud and carrier press offices dispute a service announcement.",
+      "description": "Fictional campaign attributed to TA-704. Cloud and carrier press offices dispute a service announcement. The report also names Neruva Financial Authority and Inkrelay because the regulator quoted a service announcement that differs from the version shared online.",
       "meta": {
         "actor-id": [
           "TA-704"
@@ -1740,6 +1932,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "0c76e163-2b3a-5cc0-b1be-4da0099b576b",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "fb75213f-cfb0-40bf-a02f-3bad93d6601e",
           "type": "uses"
         },
@@ -1760,7 +1960,7 @@
       "value": "NC-25 · Paper Kite"
     },
     {
-      "description": "Fictional campaign attributed to TA-705. A coverage review cites an unpublished logistics survey.",
+      "description": "Fictional campaign attributed to TA-705. A coverage review cites an unpublished logistics survey. The report also names Thyros Financial Authority and Asterin Orbital Service because the regulator and the orbital service cited the survey in separate coverage reviews.",
       "meta": {
         "actor-id": [
           "TA-705"
@@ -1810,6 +2010,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "9e28efca-acb7-560f-9337-b3d9b4c6bed4",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "12571858-c6d1-564e-9795-8feb519cd599",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "3c4a2599-71ee-4405-ba1e-0e28414b4bc5",
           "type": "uses"
         },
@@ -1830,7 +2038,7 @@
       "value": "NC-26 · Far Meridian"
     },
     {
-      "description": "Fictional campaign attributed to TA-706. A packaging order and a freight docket show different settlement dates.",
+      "description": "Fictional campaign attributed to TA-706. A packaging order and a freight docket show different settlement dates. The report also names Ilyndor Ministry of Municipal Affairs and Ilyndor Territorial Reserve because the ministry and the receiving unit recorded different dates for the packaging order.",
       "meta": {
         "actor-id": [
           "TA-706"
@@ -1880,6 +2088,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "006f0383-9f80-5265-b593-54e6fa09a321",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "98a2e790-c5c4-54aa-8709-492d7df2d0a7",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b",
           "type": "uses"
         },
@@ -1900,7 +2116,7 @@
       "value": "NC-27 · Linen Mark"
     },
     {
-      "description": "Fictional campaign attributed to TA-707. A supplier disputes the date on an archived trade announcement.",
+      "description": "Fictional campaign attributed to TA-707. A supplier disputes the date on an archived trade announcement. The report also names Brinax Financial Authority and Cindrel Industries because the regulator and manufacturer retained dated copies of the same trade circular.",
       "meta": {
         "actor-id": [
           "TA-707"
@@ -1950,6 +2166,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "e763f7ad-1625-5bcc-b427-eaa1dd5e1662",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "1b0e9004-bc20-580f-ac0f-4c36c6b0336d",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3",
           "type": "uses"
         },
@@ -1970,7 +2194,7 @@
       "value": "NC-28 · Salt Print"
     },
     {
-      "description": "Fictional campaign attributed to TA-708. A quay manifest and a supplier report disagree about a machinery trial.",
+      "description": "Fictional campaign attributed to TA-708. A quay manifest and a supplier report disagree about a machinery trial. The report also names RidgePay and Northern Fleet Intelligence Desk because a trial payment and a fleet assessment refer to different machines on the manifest.",
       "meta": {
         "actor-id": [
           "TA-708"
@@ -2020,6 +2244,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "cb2cbafc-40d3-5903-a80f-734699810f9b",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "ff8048f6-be96-52c1-bddc-ad5e5a71afc7",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "1b7ba276-eedc-4951-a762-0ceea2c030ec",
           "type": "uses"
         },
@@ -2040,7 +2272,7 @@
       "value": "NC-29 · White Parcel"
     },
     {
-      "description": "Fictional campaign attributed to TA-709. Two versions of a community festival programme reach different audiences.",
+      "description": "Fictional campaign attributed to TA-709. Two versions of a community festival programme reach different audiences. The report also names Quenari Prime Municipal Office and Southlight TV because the municipal calendar and television listings disagree on the opening event.",
       "meta": {
         "actor-id": [
           "TA-709"
@@ -2090,6 +2322,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "38fff364-fe24-5174-83df-1044f97ad6e1",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "af2d8033-bdce-5f89-8f3b-40f68dcec1c3",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3",
           "type": "uses"
         },
@@ -2110,7 +2350,7 @@
       "value": "NC-30 · Green Poster"
     },
     {
-      "description": "Fictional campaign attributed to TA-710. A logistics review and a satellite service report cite the same disputed contract.",
+      "description": "Fictional campaign attributed to TA-710. A logistics review and a satellite service report cite the same disputed contract. The report also names Asterin Ministry of Union Services and Asterin Orbital Service because the ministry and orbital service both certified copies of the logistics contract.",
       "meta": {
         "actor-id": [
           "TA-710"
@@ -2160,6 +2400,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "893f6744-bafa-5e4f-9732-66f5939eb9e3",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "12571858-c6d1-564e-9795-8feb519cd599",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "ae676644-d2d2-41b7-af7e-9bed1b55898c",
           "type": "uses"
         },
@@ -2180,7 +2428,7 @@
       "value": "NC-31 · Still Orbit"
     },
     {
-      "description": "Fictional campaign attributed to TA-711. A fuel payment dispute involves an airport and its supplier.",
+      "description": "Fictional campaign attributed to TA-711. A fuel payment dispute involves an airport and its supplier. The report also names Velkar Ministry of Civic Affairs and Caelum Air Service because the ministry’s invoice and a visiting flight crew’s fuel receipt list different totals.",
       "meta": {
         "actor-id": [
           "TA-711"
@@ -2230,6 +2478,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "66484b4a-966f-55be-bffb-1e00d6394b94",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "2c7594b9-296b-5325-93bb-bd30bf0a4e7f",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b",
           "type": "uses"
         },
@@ -2250,7 +2506,7 @@
       "value": "NC-32 · Apron Stamp"
     },
     {
-      "description": "Fictional campaign attributed to TA-712. A harbour notice and a district water bulletin give conflicting event dates.",
+      "description": "Fictional campaign attributed to TA-712. A harbour notice and a district water bulletin give conflicting event dates. The report also names Sound Bank and Sound Harbor Tide Gauge because a bank notice on branch closures cites a different high tide from the harbour log.",
       "meta": {
         "actor-id": [
           "TA-712"
@@ -2300,6 +2556,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "464c8f67-aab2-5d1b-9c9c-97e72e46ddd5",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "dbc4713d-f416-597d-b0b1-ff1ac3cd104d",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "8c41090b-aa47-4331-986b-8c9a51a91103",
           "type": "uses"
         },
@@ -2320,7 +2584,7 @@
       "value": "NC-33 · Rain Signal"
     },
     {
-      "description": "Fictional campaign attributed to TA-713. A design review lists two custodians for a wafer research archive.",
+      "description": "Fictional campaign attributed to TA-713. A design review lists two custodians for a wafer research archive. The report also names Plateau Custody Bank and Glassfold Works because the financing agreement and the manufacturer’s inventory name different archive custodians.",
       "meta": {
         "actor-id": [
           "TA-713"
@@ -2370,6 +2634,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "40e99bc0-1cb0-5b97-b709-e1bf997df588",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "9e8f89c5-62b2-54e7-92ec-104eddc7f276",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "0259baeb-9f63-4c69-bf10-eb038c390688",
           "type": "uses"
         },
@@ -2390,7 +2662,7 @@
       "value": "NC-34 · Mesa Folio"
     },
     {
-      "description": "Fictional campaign attributed to TA-714. An emergency information review compares conflicting public service notices.",
+      "description": "Fictional campaign attributed to TA-714. An emergency information review compares conflicting public service notices. The report also names Neruva Federal Ministry of Public Administration and Delta Shelf Seismometer because the ministry’s emergency notice quotes a different event time from the station bulletin.",
       "meta": {
         "actor-id": [
           "TA-714"
@@ -2440,6 +2712,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "7c72dd74-2355-5f81-ac9e-0ba1c36f68c9",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "b4ae1fa3-4dbc-5a74-baca-2c7e6f83e4c7",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "0cfe31a7-81fc-472c-bc45-e2808d1066a3",
           "type": "uses"
         },
@@ -2460,7 +2740,7 @@
       "value": "NC-35 · Silver Rain"
     },
     {
-      "description": "Fictional campaign attributed to TA-715. A cargo review links two disputed copies of a shipping register.",
+      "description": "Fictional campaign attributed to TA-715. A cargo review links two disputed copies of a shipping register. The report also names Thyros Commonwealth Ministry of Public Services and Transit ISAC because the ministry and transport members each submitted a copy of the cargo register.",
       "meta": {
         "actor-id": [
           "TA-715"
@@ -2510,6 +2790,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "55a56174-5e03-5037-8aec-f22860ab01cc",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "0259baeb-9f63-4c69-bf10-eb038c390688",
           "type": "uses"
         },
@@ -2530,7 +2818,7 @@
       "value": "NC-36 · Twin Manifest"
     },
     {
-      "description": "Fictional campaign attributed to TA-716. A settlement review questions two different service balances.",
+      "description": "Fictional campaign attributed to TA-716. A settlement review questions two different service balances. The report also names RidgePay and Utilities CSIRT because the payment statement and the sector review disagree on the water service balance.",
       "meta": {
         "actor-id": [
           "TA-716"
@@ -2580,6 +2868,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "cb2cbafc-40d3-5903-a80f-734699810f9b",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "490c72af-fa8b-5edd-be54-e4aa228c0b6c",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "8c41090b-aa47-4331-986b-8c9a51a91103",
           "type": "uses"
         },
@@ -2600,7 +2896,7 @@
       "value": "NC-37 · Blue Meter"
     },
     {
-      "description": "Fictional campaign attributed to TA-717. A delivery announcement cites a disputed navigation service notice.",
+      "description": "Fictional campaign attributed to TA-717. A delivery announcement cites a disputed navigation service notice. The report also names Tideport Savings and Copper Coast Air Service because the lender and the air carrier relied on different versions of the delivery timetable.",
       "meta": {
         "actor-id": [
           "TA-717"
@@ -2650,6 +2946,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "a1e358f9-9aab-5aec-bfbe-40b7b4bcc226",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "61293b1e-c3b0-59b8-b7f5-72114d17da00",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "20fb2507-d71c-455d-9b6d-6104461cf26b",
           "type": "uses"
         },
@@ -2670,7 +2974,7 @@
       "value": "NC-38 · Round Compass"
     },
     {
-      "description": "Fictional campaign attributed to TA-718. A logistics survey lists two conflicting owners of its communications appendix.",
+      "description": "Fictional campaign attributed to TA-718. A logistics survey lists two conflicting owners of its communications appendix. The report also names Soreth Prime Municipal Office and Soreth Northern Fleet because the municipal office and the fleet each claimed authorship of the survey appendix.",
       "meta": {
         "actor-id": [
           "TA-718"
@@ -2720,6 +3024,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "2ffab42a-a8f6-5be7-9956-9955d3742a41",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "61f36f5a-ea92-57c1-bc31-a8dddadf6586",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "ae676644-d2d2-41b7-af7e-9bed1b55898c",
           "type": "uses"
         },
@@ -2740,7 +3052,7 @@
       "value": "NC-39 · Polar Margin"
     },
     {
-      "description": "Fictional campaign attributed to TA-719. A relief announcement names two different arrival dates for the same consignment.",
+      "description": "Fictional campaign attributed to TA-719. A relief announcement names two different arrival dates for the same consignment. The report also names Orchard Bank and Tidefolio because the relief fund’s bank and the platform hosting the appeal published different arrival dates.",
       "meta": {
         "actor-id": [
           "TA-719"
@@ -2790,6 +3102,14 @@
           "type": "targets"
         },
         {
+          "dest-uuid": "da0a406f-7ce7-5aac-b2f8-5a6f06b05844",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "targets"
+        },
+        {
           "dest-uuid": "bbfbb096-6561-4d7d-aa2c-a5ee8e44c696",
           "type": "uses"
         },
@@ -2810,5 +3130,5 @@
       "value": "NC-40 · Citrus Press"
     }
   ],
-  "version": 1
+  "version": 2
 }

@@ -16,8 +16,9 @@ header b, h3{letter-spacing:.1em;font-size:.81rem;text-transform:uppercase}
 header b{color:#89e3cc}
 h3{margin:18px 0 4px;color:#496479}
 main{width:min(94%,1540px);margin:18px auto 36px}
-form,.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
-label{flex:1 1 155px;min-width:0;font-size:.9rem;font-weight:600}
+form{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:end}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+label{min-width:0;font-size:.9rem;font-weight:600}
 input,select,button{padding:.52rem .6rem;border:1px solid #9aafbd;border-radius:6px;color:inherit;background:white;font:inherit;font-weight:400;max-width:100%}
 input,select{display:block;width:100%;margin-top:4px;min-height:42px}
 button,select{cursor:pointer}
@@ -47,7 +48,7 @@ small{display:block;color:#4a6477}
 #comparison p{margin:5px 0}
 #count{font-weight:700}
 .note{font-size:.9rem;color:#486277;margin-top:12px}
-@media(max-width:1050px){.layout{grid-template-columns:minmax(0,1fr)}#timeline{max-height:54vh}label{flex-basis:40%}}
+@media(max-width:1050px){form{grid-template-columns:repeat(2,minmax(0,1fr))}.layout{grid-template-columns:minmax(0,1fr)}#timeline{max-height:54vh}}
 @media(max-width:520px){header{padding:15px}main{width:93%}form{gap:8px}label{font-size:.82rem}button{font-size:.9rem}aside{padding:14px}}
 </style>
 </head>
@@ -60,14 +61,15 @@ small{display:block;color:#4a6477}
 <main>
 <form id="filters">
 <label>Actor<select id="actor"><option value="">All actors</option></select></label>
+<label>Target extension<select id="extension"><option value="">All extensions</option></select></label>
+<label>Incident coverage<select id="coverage"><option value="">All targets</option><option value="affected">With incidents</option><option value="reported">Reported only</option></select></label>
 <label>Target record<select id="target"><option value="">All targets</option></select></label>
 <label>ATT&amp;CK technique<select id="technique"><option value="">All techniques</option></select></label>
 <label>Family or tool<select id="software"><option value="">All software</option></select></label>
 <label>Reported on<input id="when" type="date"></label>
 <label>Campaign<input id="query" type="search" placeholder="ID or name"></label>
-<button type="reset">Reset</button>
 </form>
-<div class="bar"><span id="count" role="status"></span><button id="switchView" aria-controls="softwareView timeline">Show software matrix</button><button class="primary" id="export">Download CSV</button></div>
+<div class="bar"><button type="reset" form="filters">Reset</button><span id="count" role="status"></span><button id="switchView" aria-controls="softwareView timeline">Show software matrix</button><button class="primary" id="export">Download CSV</button></div>
 <div class="layout">
 <div>
 <section id="softwareView" hidden>
@@ -84,7 +86,7 @@ small{display:block;color:#4a6477}
 <div id="comparison" aria-live="polite" hidden></div>
 </aside>
 </div>
-<p class="note">Exercise data only. Campaign assignments do not establish which techniques were used against individual targets. Dates refer to the fictional exercise calendar. Technique names and IDs come from MITRE ATT&amp;CK® for Enterprise via MISP Galaxy 779b780.</p>
+<p class="note">Exercise data only. “Reported only” means that none of the incidents in this campaign lists the record as its primary target. Campaign assignments do not establish which techniques were used against individual targets. Dates refer to the fictional exercise calendar. Technique names and IDs come from MITRE ATT&amp;CK® for Enterprise via MISP Galaxy 779b780.</p>
 </main>
 <footer class="nacre-footer">
   <div class="nacre-context">
@@ -115,7 +117,24 @@ function options(field,pairs) {
   for (const [id,label] of values) el(field).add(new Option(label,id));
 }
 options('actor', rows.map(r => [r.actor_uuid,r.actor]));
-options('target', rows.flatMap(r => r.targets.map(t => [t.uuid,t.name+' · '+t.extension])));
+const targets = rows.flatMap(r => r.targets);
+options('extension', targets.map(t => [t.slug,t.extension]));
+const extension = new URLSearchParams(location.search).get('extension');
+if (targets.some(t => t.slug === extension)) el('extension').value = extension;
+function matchesTarget(t) {
+  const coverage = el('coverage').value;
+  return (!el('extension').value || el('extension').value === t.slug) &&
+    (!coverage || (coverage === 'affected' ? t.incidents > 0 : t.incidents === 0));
+}
+function updateTargets() {
+  const field = el('target'), previous = field.value;
+  const records = targets.filter(matchesTarget);
+  field.replaceChildren(new Option('All targets',''));
+  options('target', records.map(t => [t.uuid,t.name+' · '+t.extension]));
+  if (records.some(t => t.uuid === previous)) field.value = previous;
+}
+updateTargets();
+el('extension').oninput = el('coverage').oninput = updateTargets;
 options('technique', rows.flatMap(r => r.techniques.map(t => [t.uuid,t.id+' · '+t.name])));
 options('software', rows.flatMap(r => r.software.map(s => [s.uuid,s.value+' · '+(s.vendor || s.context)])));
 const softwareRows = document.querySelectorAll('g[data-software]');
@@ -185,7 +204,8 @@ function select(code) {
     for (const t of selected.targets) {
       const row = add(targets,'li',t.name);
       row.title = t.uuid;
-      add(row,'small',t.extension);
+      const coverage = t.incidents ? t.incidents+' incident'+(t.incidents === 1 ? '' : 's') : 'Reported only';
+      add(row,'small',t.extension+' · '+coverage);
     }
     add(box,'h3','Software in this report');
     const software = add(box,'ul','');
@@ -207,7 +227,7 @@ function filter() {
   visible = rows.filter(r =>
     (!el('actor').value || r.actor_uuid === el('actor').value) &&
     (!el('software').value || r.software.some(s => s.uuid === el('software').value)) &&
-    (!el('target').value || r.targets.some(t => t.uuid === el('target').value)) &&
+    r.targets.some(t => matchesTarget(t) && (!el('target').value || t.uuid === el('target').value)) &&
     (!el('technique').value || r.techniques.some(t => t.uuid === el('technique').value)) &&
     (!date || (r.start <= date && date <= r.end)) && r.value.toLowerCase().includes(q));
   el('count').textContent = visible.length+' of '+rows.length+' campaigns';
@@ -237,15 +257,16 @@ el('choice').onchange = () => select(el('choice').value);
 el('pin').onclick = () => {pinned = pinned ? null : selected; compare();};
 el('filters').oninput = filter;
 el('filters').onsubmit = e => e.preventDefault();
-el('filters').onreset = () => {selected = pinned = null; setTimeout(filter,0);};
+el('filters').onreset = () => {selected = pinned = null; setTimeout(() => {updateTargets(); filter();},0);};
 el('export').onclick = () => {
   const lines = [['campaign','campaign_uuid','actor','actor_uuid','first_seen','last_seen','targets','target_uuids','techniques','technique_uuids','mapping',
-    'software','software_uuids','software_shared_techniques','vendor']];
+    'software','software_uuids','software_shared_techniques','vendor','target_extensions','target_incident_counts']];
   for (const r of visible) lines.push([r.value,r.uuid,r.actor,r.actor_uuid,r.start,r.end,
     r.targets.map(t => t.name).join(' | '),r.targets.map(t => t.uuid).join(' | '),
     r.techniques.map(t => t.id).join(' | '),r.techniques.map(t => t.uuid).join(' | '),'synthetic',
     r.software.map(s => s.value).join(' | '),r.software.map(s => s.uuid).join(' | '),
-    r.software.map(s => s.code+' · '+matches(r,s)).join(' | '),r.software.find(s => s.vendor)?.vendor || '']);
+    r.software.map(s => s.code+' · '+matches(r,s)).join(' | '),r.software.find(s => s.vendor)?.vendor || '',
+    r.targets.map(t => t.slug).join(' | '),r.targets.map(t => t.incidents).join(' | ')]);
   const csv = lines.map(row => row.map(v => '"'+v.replaceAll('"','""')+'"').join(',')).join('\r\n');
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));

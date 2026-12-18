@@ -180,11 +180,12 @@ class RelationshipTests(unittest.TestCase):
             if src in profiles and role == "targets":
                 profiles[src].add(dst)
         counts = Counter(dst for ids in profiles.values() for dst in ids)
-        self.assertEqual(len(counts), 57)
-        self.assertEqual(sum(n == 1 for n in counts.values()), 35)
-        self.assertEqual(len({nodes[dst]["group"] for dst in counts}), 15)
+        self.assertEqual(len(counts), 122)
+        self.assertEqual(sum(n == 1 for n in counts.values()), 86)
+        self.assertEqual(len({nodes[dst]["group"] for dst in counts}), 29)
         for ids in profiles.values():
-            self.assertEqual(len(ids), 4)
+            self.assertEqual(len(ids), 8)
+            self.assertTrue({generate.GOVERNMENT, generate.FINANCE} <= {nodes[dst]["group"] for dst in ids})
             self.assertTrue(any(counts[dst] == 1 for dst in ids))
             self.assertTrue(any(counts[dst] > 1 for dst in ids))
 
@@ -252,12 +253,13 @@ class RelationshipTests(unittest.TestCase):
             codes.add(node["code"])
             actor, = links[uid]["attributed-to"]
             roster[actor].append(uid)
-            self.assertEqual(len(links[uid]["targets"]), 2)
+            self.assertEqual(len(links[uid]["targets"]), 4)
             self.assertEqual(len(links[uid]["uses"]), 4)
         self.assertEqual(len(roster), 20)
         for actor, pair in roster.items():
             first, second = sorted(pair, key=lambda uid: data["nodes"][uid]["start"])
             self.assertLess(data["nodes"][first]["end"], data["nodes"][second]["start"])
+            self.assertTrue(links[first]["targets"].isdisjoint(links[second]["targets"]))
             for role in ("targets", "uses"):
                 self.assertEqual(links[first][role] | links[second][role], links[actor][role])
             self.assertEqual(len(links[first]["uses"] & links[second]["uses"]), 1)
@@ -266,6 +268,14 @@ class RelationshipTests(unittest.TestCase):
         bars = [el.get("data-code") for el in timeline.findall(".//*[@data-code]")]
         self.assertCountEqual(bars, codes)
         self.assertIn(files["campaigns.svg"], files["campaigns.html"])
+
+        rows = json.loads(files["campaigns.html"].split('id="data">')[1].split('</script>')[0])
+        cases = Counter((dst, data["nodes"][src]["primary"]) for src, role, dst in data["edges"]
+                        if role == "part-of" and data["nodes"][src]["group"] == generate.INCIDENTS)
+        for row in rows:
+            self.assertEqual(sorted(t["incidents"] for t in row["targets"]), [0, 0, 1, 2])
+            for target in row["targets"]:
+                self.assertEqual(target["incidents"], cases[row["uuid"], target["uuid"]])
 
     def test_campaign_validation(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
@@ -279,6 +289,13 @@ class RelationshipTests(unittest.TestCase):
                          for src, relation, dst in data["edges"]]
                 with self.assertRaisesRegex(ValueError, message):
                     generate.check_campaigns(campaigns, data["nodes"], edges)
+        actor = next(dst for src, role, dst in data["edges"]
+                     if src == campaign["uuid"] and role == "attributed-to")
+        edge = next(e for e in data["edges"] if e[:2] == (campaign["uuid"], "targets"))
+        with self.assertRaisesRegex(ValueError, "four targets"):
+            generate.check_campaigns(campaigns, data["nodes"], set(data["edges"]) - {edge})
+        with self.assertRaisesRegex(ValueError, "profile targets missing"):
+            generate.check_campaigns(campaigns, data["nodes"], set(data["edges"]) | {(actor, "targets", uid(99))})
         for field, value, message in [("first-seen", "2026-01-01", "reversed date"),
                                       ("technique-id", "T0000", "technique ID and UUID mismatch"),
                                       ("actor-id", "TA-710", "actor ID and UUID mismatch")]:
@@ -399,7 +416,8 @@ class RelationshipTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "different extension"):
             generate.check_incidents([changed], nodes, edges | {(uid, "affects", same_group)})
         campaign, = (dst for src, role, dst in edges if src == uid and role == "part-of")
-        second, = (dst for src, role, dst in edges if src == campaign and role == "targets" and dst != case["primary"])
+        second = next(dst for src, role, dst in edges
+                      if src == campaign and role == "targets" and dst != case["primary"])
         with self.assertRaisesRegex(ValueError, "ambiguous target"):
             generate.check_incidents(entries, nodes, edges | {(uid, "affects", second)})
         with self.assertRaisesRegex(ValueError, "three incidents"):

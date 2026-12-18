@@ -113,7 +113,7 @@ Load the [campaigns](../campaigns/README.md#misp-galaxy), [threat actor profiles
 | `affects` | 240 | One campaign target and one record with a secondary impact per incident |
 | `associated-with` | 160 | A family, a tool or both from the campaign’s software register |
 
-Version 2 preserves the original 120 incident UUIDs and adds a second `affects` link to each case. Match `meta.secondary-record-uuid` to the destination UUID and read `meta.secondary-impact` for the operational consequence. The other destination is the sole affected record in the campaign’s `targets`. Link order has no meaning.
+Version 2 preserves the original 120 incident UUIDs and adds a second `affects` link to each case. Match `meta.secondary-record-uuid` to the destination UUID and read `meta.secondary-impact` for the operational consequence. The other destination is the sole affected record in the campaign’s `targets`. Link order has no meaning. Together, the three incidents for a campaign cover two of its four targets. The [other two targets](../campaigns/README.md#reported-targets-without-incidents) appear only in campaign reporting for that window.
 
 The original target determines the assigned CERT and sector CSIRT. A secondary impact alone gives no basis to assign a second team, attribute a second compromise or infer access to a sharing community. Count incident UUIDs when grouping results by sector.
 

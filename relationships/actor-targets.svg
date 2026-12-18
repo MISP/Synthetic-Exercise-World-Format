@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1182 769" font-family="DejaVu Sans, sans-serif" fill="#eef6fa">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1182 1287" font-family="DejaVu Sans, sans-serif" fill="#eef6fa">
 <title>Nacre · Fictional targets by actor and extension</title>
 <desc>Columns show TA numbers. Each U marks a record unique to one actor. Each S marks a record shared with at least one other actor.</desc>
 <rect width="100%" height="100%" fill="#101d28"/>
 <text x="26" y="46" font-weight="700" font-size="30">Nacre · Targets by actor and extension</text>
-<text x="26" y="81" font-size="17">80 fictional assignments across 57 records</text>
+<text x="26" y="81" font-size="17">160 fictional assignments across 122 records</text>
 <text x="610" y="81" font-size="17" fill="#8fe6d2">U   Unique record</text>
 <text x="825" y="81" font-size="17" fill="#ffd18c">S   Shared record</text>
 <g font-size="15" font-weight="700" text-anchor="middle">
@@ -29,354 +29,439 @@
 <text x="1048" y="123"><title>TA-717 Ivory Rook</title>717</text>
 <text x="1089" y="123"><title>TA-718 Sable Hydra</title>718</text>
 <text x="1130" y="123"><title>TA-719 Copper Drift</title>719</text>
-<text x="26" y="160" text-anchor="start">Data centers</text><text x="293" y="160">15</text>
-<rect x="333" y="138" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-701 Silver Mantis" data-group="exercise-world-datacenters"><title>TA-701 Silver Mantis · Basin Compute Campus</title><rect x="374" y="138" width="37" height="33" rx="4" fill="#385163"/>
-<text x="392" y="160" fill="#ffd18c">S</text>
+<text x="26" y="160" text-anchor="start">Finance</text><text x="293" y="160">20</text>
+<g data-actor="TA-700 Obsidian Jackal" data-group="exercise-world-financial-institutions"><title>TA-700 Obsidian Jackal · FR-01 · Asterin Financial Authority</title><rect x="333" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="351" y="160" fill="#8fe6d2">U</text>
 </g>
-<g data-actor="TA-702 Crimson Rook" data-group="exercise-world-datacenters"><title>TA-702 Crimson Rook · Sound Research Vault</title><rect x="415" y="138" width="37" height="33" rx="4" fill="#385163"/>
-<text x="433" y="160" fill="#ffd18c">S</text>
+<g data-actor="TA-701 Silver Mantis" data-group="exercise-world-financial-institutions"><title>TA-701 Silver Mantis · FR-05 · Velkar Financial Authority</title><rect x="374" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="392" y="160" fill="#8fe6d2">U</text>
 </g>
-<g data-actor="TA-703 Violet Hydra" data-group="exercise-world-datacenters"><title>TA-703 Violet Hydra · Plateau Colocation</title><rect x="456" y="138" width="37" height="33" rx="4" fill="#385163"/>
-<text x="474" y="160" fill="#ffd18c">S</text>
+<g data-actor="TA-702 Crimson Rook" data-group="exercise-world-financial-institutions"><title>TA-702 Crimson Rook · FR-04 · Orinthia Financial Authority</title><rect x="415" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="433" y="160" fill="#8fe6d2">U</text>
 </g>
-<g data-actor="TA-704 Amber Drift" data-group="exercise-world-datacenters"><title>TA-704 Amber Drift · Delta Cloud Campus</title><rect x="497" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<g data-actor="TA-703 Violet Hydra" data-group="exercise-world-financial-institutions"><title>TA-703 Violet Hydra · FR-03 · Caelum Financial Authority</title><rect x="456" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="474" y="160" fill="#8fe6d2">U</text>
+</g>
+<g data-actor="TA-704 Amber Drift" data-group="exercise-world-financial-institutions"><title>TA-704 Amber Drift · FR-08 · Neruva Financial Authority</title><rect x="497" y="138" width="37" height="33" rx="4" fill="#385163"/>
 <text x="515" y="160" fill="#8fe6d2">U</text>
 </g>
-<g data-actor="TA-705 Cobalt Jackal" data-group="exercise-world-datacenters"><title>TA-705 Cobalt Jackal · Steppe Edge Room</title><rect x="538" y="138" width="37" height="33" rx="4" fill="#385163"/>
-<text x="556" y="160" fill="#ffd18c">S</text>
+<g data-actor="TA-705 Cobalt Jackal" data-group="exercise-world-financial-institutions"><title>TA-705 Cobalt Jackal · FR-06 · Thyros Financial Authority</title><rect x="538" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="556" y="160" fill="#8fe6d2">U</text>
 </g>
-<g data-actor="TA-706 Onyx Mantis" data-group="exercise-world-datacenters"><title>TA-706 Onyx Mantis · Corridor Exchange Hall</title><rect x="579" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<g data-actor="TA-706 Onyx Mantis" data-group="exercise-world-financial-institutions"><title>TA-706 Onyx Mantis · PP-02 · RidgePay</title><rect x="579" y="138" width="37" height="33" rx="4" fill="#385163"/>
 <text x="597" y="160" fill="#ffd18c">S</text>
 </g>
-<g data-actor="TA-707 Ivory Rook" data-group="exercise-world-datacenters"><title>TA-707 Ivory Rook · Tideport Colocation</title><rect x="620" y="138" width="37" height="33" rx="4" fill="#385163"/>
-<text x="638" y="160" fill="#ffd18c">S</text>
+<g data-actor="TA-707 Ivory Rook" data-group="exercise-world-financial-institutions"><title>TA-707 Ivory Rook · FR-09 · Brinax Financial Authority</title><rect x="620" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="638" y="160" fill="#8fe6d2">U</text>
 </g>
-<rect x="661" y="138" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-709 Copper Drift" data-group="exercise-world-datacenters"><title>TA-709 Copper Drift · Equator Media Vault</title><rect x="702" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<g data-actor="TA-708 Sable Hydra" data-group="exercise-world-financial-institutions"><title>TA-708 Sable Hydra · PP-02 · RidgePay</title><rect x="661" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="679" y="160" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-709 Copper Drift" data-group="exercise-world-financial-institutions"><title>TA-709 Copper Drift · BK-10 · Orchard Bank</title><rect x="702" y="138" width="37" height="33" rx="4" fill="#385163"/>
 <text x="720" y="160" fill="#ffd18c">S</text>
 </g>
-<rect x="743" y="138" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-711 Silver Mantis" data-group="exercise-world-datacenters"><title>TA-711 Silver Mantis · Basin Compute Campus</title><rect x="784" y="138" width="37" height="33" rx="4" fill="#385163"/>
-<text x="802" y="160" fill="#ffd18c">S</text>
+<g data-actor="TA-710 Obsidian Jackal" data-group="exercise-world-financial-institutions"><title>TA-710 Obsidian Jackal · BK-01 · North Gate Bank</title><rect x="743" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="761" y="160" fill="#8fe6d2">U</text>
 </g>
-<g data-actor="TA-712 Crimson Rook" data-group="exercise-world-datacenters"><title>TA-712 Crimson Rook · Sound Research Vault</title><rect x="825" y="138" width="37" height="33" rx="4" fill="#385163"/>
-<text x="843" y="160" fill="#ffd18c">S</text>
+<g data-actor="TA-711 Silver Mantis" data-group="exercise-world-financial-institutions"><title>TA-711 Silver Mantis · ST-01 · HelixForge Settlement</title><rect x="784" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="802" y="160" fill="#8fe6d2">U</text>
 </g>
-<g data-actor="TA-713 Violet Hydra" data-group="exercise-world-datacenters"><title>TA-713 Violet Hydra · Plateau Colocation</title><rect x="866" y="138" width="37" height="33" rx="4" fill="#385163"/>
-<text x="884" y="160" fill="#ffd18c">S</text>
+<g data-actor="TA-712 Crimson Rook" data-group="exercise-world-financial-institutions"><title>TA-712 Crimson Rook · BK-04 · Sound Bank</title><rect x="825" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="843" y="160" fill="#8fe6d2">U</text>
 </g>
-<rect x="907" y="138" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-715 Cobalt Jackal" data-group="exercise-world-datacenters"><title>TA-715 Cobalt Jackal · Steppe Edge Room</title><rect x="948" y="138" width="37" height="33" rx="4" fill="#385163"/>
-<text x="966" y="160" fill="#ffd18c">S</text>
+<g data-actor="TA-713 Violet Hydra" data-group="exercise-world-financial-institutions"><title>TA-713 Violet Hydra · BK-03 · Plateau Custody Bank</title><rect x="866" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="884" y="160" fill="#8fe6d2">U</text>
 </g>
-<g data-actor="TA-716 Onyx Mantis" data-group="exercise-world-datacenters"><title>TA-716 Onyx Mantis · Corridor Exchange Hall</title><rect x="989" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<g data-actor="TA-714 Amber Drift" data-group="exercise-world-financial-institutions"><title>TA-714 Amber Drift · PP-03 · Estuary Switch</title><rect x="907" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="925" y="160" fill="#8fe6d2">U</text>
+</g>
+<g data-actor="TA-715 Cobalt Jackal" data-group="exercise-world-financial-institutions"><title>TA-715 Cobalt Jackal · BK-06 · Steppe Credit Bank</title><rect x="948" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="966" y="160" fill="#8fe6d2">U</text>
+</g>
+<g data-actor="TA-716 Onyx Mantis" data-group="exercise-world-financial-institutions"><title>TA-716 Onyx Mantis · PP-02 · RidgePay</title><rect x="989" y="138" width="37" height="33" rx="4" fill="#385163"/>
 <text x="1007" y="160" fill="#ffd18c">S</text>
 </g>
-<g data-actor="TA-717 Ivory Rook" data-group="exercise-world-datacenters"><title>TA-717 Ivory Rook · Tideport Colocation</title><rect x="1030" y="138" width="37" height="33" rx="4" fill="#385163"/>
-<text x="1048" y="160" fill="#ffd18c">S</text>
+<g data-actor="TA-717 Ivory Rook" data-group="exercise-world-financial-institutions"><title>TA-717 Ivory Rook · BK-09 · Tideport Savings</title><rect x="1030" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1048" y="160" fill="#8fe6d2">U</text>
 </g>
-<rect x="1071" y="138" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-719 Copper Drift" data-group="exercise-world-datacenters"><title>TA-719 Copper Drift · Equator Media Vault</title><rect x="1112" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<g data-actor="TA-718 Sable Hydra" data-group="exercise-world-financial-institutions"><title>TA-718 Sable Hydra · FR-02 · Soreth Financial Authority</title><rect x="1071" y="138" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1089" y="160" fill="#8fe6d2">U</text>
+</g>
+<g data-actor="TA-719 Copper Drift" data-group="exercise-world-financial-institutions"><title>TA-719 Copper Drift · BK-10 · Orchard Bank</title><rect x="1112" y="138" width="37" height="33" rx="4" fill="#385163"/>
 <text x="1130" y="160" fill="#ffd18c">S</text>
 </g>
-<text x="26" y="197" text-anchor="start">Transport</text><text x="293" y="197">15</text>
-<g data-actor="TA-700 Obsidian Jackal" data-group="exercise-world-transport"><title>TA-700 Obsidian Jackal · North Gate Terminal</title><rect x="333" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="26" y="197" text-anchor="start">Government</text><text x="293" y="197">20</text>
+<g data-actor="TA-700 Obsidian Jackal" data-group="exercise-world-government"><title>TA-700 Obsidian Jackal · GM-01 · Asterin Ministry of Union Services</title><rect x="333" y="175" width="37" height="33" rx="4" fill="#385163"/>
 <text x="351" y="197" fill="#ffd18c">S</text>
 </g>
-<g data-actor="TA-701 Silver Mantis" data-group="exercise-world-transport"><title>TA-701 Silver Mantis · Basin Junction</title><rect x="374" y="175" width="37" height="33" rx="4" fill="#385163"/>
-<text x="392" y="197" fill="#8fe6d2">U</text>
+<g data-actor="TA-701 Silver Mantis" data-group="exercise-world-government"><title>TA-701 Silver Mantis · GM-05 · Velkar Ministry of Civic Affairs</title><rect x="374" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="392" y="197" fill="#ffd18c">S</text>
 </g>
-<rect x="415" y="175" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="456" y="175" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-704 Amber Drift" data-group="exercise-world-transport"><title>TA-704 Amber Drift · Delta Port</title><rect x="497" y="175" width="37" height="33" rx="4" fill="#385163"/>
-<text x="515" y="197" fill="#ffd18c">S</text>
+<g data-actor="TA-702 Crimson Rook" data-group="exercise-world-government"><title>TA-702 Crimson Rook · GM-04 · Orinthia Ministry of Island Affairs</title><rect x="415" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="433" y="197" fill="#ffd18c">S</text>
 </g>
-<g data-actor="TA-705 Cobalt Jackal" data-group="exercise-world-transport"><title>TA-705 Cobalt Jackal · Steppe Yard</title><rect x="538" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<g data-actor="TA-703 Violet Hydra" data-group="exercise-world-government"><title>TA-703 Violet Hydra · GM-03 · Caelum Ministry of Plateau Administration</title><rect x="456" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="474" y="197" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-704 Amber Drift" data-group="exercise-world-government"><title>TA-704 Amber Drift · GP-08 · Delta Gateway Services</title><rect x="497" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="515" y="197" fill="#8fe6d2">U</text>
+</g>
+<g data-actor="TA-705 Cobalt Jackal" data-group="exercise-world-government"><title>TA-705 Cobalt Jackal · GM-06 · Thyros Commonwealth Ministry of Public Services</title><rect x="538" y="175" width="37" height="33" rx="4" fill="#385163"/>
 <text x="556" y="197" fill="#ffd18c">S</text>
 </g>
-<g data-actor="TA-706 Onyx Mantis" data-group="exercise-world-transport"><title>TA-706 Onyx Mantis · Corridor Interchange</title><rect x="579" y="175" width="37" height="33" rx="4" fill="#385163"/>
-<text x="597" y="197" fill="#ffd18c">S</text>
+<g data-actor="TA-706 Onyx Mantis" data-group="exercise-world-government"><title>TA-706 Onyx Mantis · GM-07 · Ilyndor Ministry of Municipal Affairs</title><rect x="579" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="597" y="197" fill="#8fe6d2">U</text>
 </g>
-<g data-actor="TA-707 Ivory Rook" data-group="exercise-world-transport"><title>TA-707 Ivory Rook · Coast Terminal</title><rect x="620" y="175" width="37" height="33" rx="4" fill="#385163"/>
-<text x="638" y="197" fill="#ffd18c">S</text>
+<g data-actor="TA-707 Ivory Rook" data-group="exercise-world-government"><title>TA-707 Ivory Rook · GP-09 · Tidefront Online</title><rect x="620" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="638" y="197" fill="#8fe6d2">U</text>
 </g>
-<g data-actor="TA-708 Sable Hydra" data-group="exercise-world-transport"><title>TA-708 Sable Hydra · North Quay</title><rect x="661" y="175" width="37" height="33" rx="4" fill="#385163"/>
-<text x="679" y="197" fill="#ffd18c">S</text>
+<g data-actor="TA-708 Sable Hydra" data-group="exercise-world-government"><title>TA-708 Sable Hydra · GM-02 · Soreth Dominion Ministry of Local Affairs</title><rect x="661" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="679" y="197" fill="#8fe6d2">U</text>
 </g>
-<g data-actor="TA-709 Copper Drift" data-group="exercise-world-transport"><title>TA-709 Copper Drift · Orchard Market Terminal</title><rect x="702" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<g data-actor="TA-709 Copper Drift" data-group="exercise-world-government"><title>TA-709 Copper Drift · MO-10 · Quenari Prime Municipal Office</title><rect x="702" y="175" width="37" height="33" rx="4" fill="#385163"/>
 <text x="720" y="197" fill="#8fe6d2">U</text>
 </g>
-<g data-actor="TA-710 Obsidian Jackal" data-group="exercise-world-transport"><title>TA-710 Obsidian Jackal · North Gate Terminal</title><rect x="743" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<g data-actor="TA-710 Obsidian Jackal" data-group="exercise-world-government"><title>TA-710 Obsidian Jackal · GM-01 · Asterin Ministry of Union Services</title><rect x="743" y="175" width="37" height="33" rx="4" fill="#385163"/>
 <text x="761" y="197" fill="#ffd18c">S</text>
 </g>
-<rect x="784" y="175" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-712 Crimson Rook" data-group="exercise-world-transport"><title>TA-712 Crimson Rook · Sound Harbor</title><rect x="825" y="175" width="37" height="33" rx="4" fill="#385163"/>
-<text x="843" y="197" fill="#8fe6d2">U</text>
+<g data-actor="TA-711 Silver Mantis" data-group="exercise-world-government"><title>TA-711 Silver Mantis · GM-05 · Velkar Ministry of Civic Affairs</title><rect x="784" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="802" y="197" fill="#ffd18c">S</text>
 </g>
-<rect x="866" y="175" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="907" y="175" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-715 Cobalt Jackal" data-group="exercise-world-transport"><title>TA-715 Cobalt Jackal · Delta Port, Steppe Yard</title><rect x="948" y="175" width="37" height="33" rx="4" fill="#385163"/>
-<text x="959" y="197" fill="#ffd18c">S</text>
-<text x="973" y="197" fill="#ffd18c">S</text>
+<g data-actor="TA-712 Crimson Rook" data-group="exercise-world-government"><title>TA-712 Crimson Rook · GM-04 · Orinthia Ministry of Island Affairs</title><rect x="825" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="843" y="197" fill="#ffd18c">S</text>
 </g>
-<g data-actor="TA-716 Onyx Mantis" data-group="exercise-world-transport"><title>TA-716 Onyx Mantis · Corridor Interchange</title><rect x="989" y="175" width="37" height="33" rx="4" fill="#385163"/>
-<text x="1007" y="197" fill="#ffd18c">S</text>
+<g data-actor="TA-713 Violet Hydra" data-group="exercise-world-government"><title>TA-713 Violet Hydra · GM-03 · Caelum Ministry of Plateau Administration</title><rect x="866" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="884" y="197" fill="#ffd18c">S</text>
 </g>
-<g data-actor="TA-717 Ivory Rook" data-group="exercise-world-transport"><title>TA-717 Ivory Rook · Coast Terminal</title><rect x="1030" y="175" width="37" height="33" rx="4" fill="#385163"/>
-<text x="1048" y="197" fill="#ffd18c">S</text>
+<g data-actor="TA-714 Amber Drift" data-group="exercise-world-government"><title>TA-714 Amber Drift · GM-08 · Neruva Federal Ministry of Public Administration</title><rect x="907" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="925" y="197" fill="#8fe6d2">U</text>
 </g>
-<g data-actor="TA-718 Sable Hydra" data-group="exercise-world-transport"><title>TA-718 Sable Hydra · North Quay</title><rect x="1071" y="175" width="37" height="33" rx="4" fill="#385163"/>
-<text x="1089" y="197" fill="#ffd18c">S</text>
+<g data-actor="TA-715 Cobalt Jackal" data-group="exercise-world-government"><title>TA-715 Cobalt Jackal · GM-06 · Thyros Commonwealth Ministry of Public Services</title><rect x="948" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="966" y="197" fill="#ffd18c">S</text>
 </g>
-<rect x="1112" y="175" width="37" height="33" rx="4" fill="#203444"/>
-<text x="26" y="234" text-anchor="start">Telecom</text><text x="293" y="234">11</text>
-<g data-actor="TA-700 Obsidian Jackal" data-group="exercise-world-telecom"><title>TA-700 Obsidian Jackal · Northspan Fiber</title><rect x="333" y="212" width="37" height="33" rx="4" fill="#385163"/>
-<text x="351" y="234" fill="#8fe6d2">U</text>
+<g data-actor="TA-716 Onyx Mantis" data-group="exercise-world-government"><title>TA-716 Onyx Mantis · GP-07 · Corridor Connect</title><rect x="989" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1007" y="197" fill="#8fe6d2">U</text>
 </g>
-<g data-actor="TA-701 Silver Mantis" data-group="exercise-world-telecom"><title>TA-701 Silver Mantis · BasinLink</title><rect x="374" y="212" width="37" height="33" rx="4" fill="#385163"/>
+<g data-actor="TA-717 Ivory Rook" data-group="exercise-world-government"><title>TA-717 Ivory Rook · GM-09 · Brinax Ministry of Cooperative Services</title><rect x="1030" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1048" y="197" fill="#8fe6d2">U</text>
+</g>
+<g data-actor="TA-718 Sable Hydra" data-group="exercise-world-government"><title>TA-718 Sable Hydra · MO-02 · Soreth Prime Municipal Office</title><rect x="1071" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1089" y="197" fill="#8fe6d2">U</text>
+</g>
+<g data-actor="TA-719 Copper Drift" data-group="exercise-world-government"><title>TA-719 Copper Drift · GM-10 · Quenari League Ministry of Civic Administration</title><rect x="1112" y="175" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1130" y="197" fill="#8fe6d2">U</text>
+</g>
+<text x="26" y="234" text-anchor="start">Data centers</text><text x="293" y="234">15</text>
+<rect x="333" y="212" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-701 Silver Mantis" data-group="exercise-world-datacenters"><title>TA-701 Silver Mantis · Basin Compute Campus</title><rect x="374" y="212" width="37" height="33" rx="4" fill="#385163"/>
 <text x="392" y="234" fill="#ffd18c">S</text>
 </g>
-<rect x="415" y="212" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-703 Violet Hydra" data-group="exercise-world-telecom"><title>TA-703 Violet Hydra · BlueBridge Networks</title><rect x="456" y="212" width="37" height="33" rx="4" fill="#385163"/>
+<g data-actor="TA-702 Crimson Rook" data-group="exercise-world-datacenters"><title>TA-702 Crimson Rook · Sound Research Vault</title><rect x="415" y="212" width="37" height="33" rx="4" fill="#385163"/>
+<text x="433" y="234" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-703 Violet Hydra" data-group="exercise-world-datacenters"><title>TA-703 Violet Hydra · Plateau Colocation</title><rect x="456" y="212" width="37" height="33" rx="4" fill="#385163"/>
 <text x="474" y="234" fill="#ffd18c">S</text>
 </g>
-<g data-actor="TA-704 Amber Drift" data-group="exercise-world-telecom"><title>TA-704 Amber Drift · DeltaReach</title><rect x="497" y="212" width="37" height="33" rx="4" fill="#385163"/>
-<text x="515" y="234" fill="#ffd18c">S</text>
+<g data-actor="TA-704 Amber Drift" data-group="exercise-world-datacenters"><title>TA-704 Amber Drift · Delta Cloud Campus</title><rect x="497" y="212" width="37" height="33" rx="4" fill="#385163"/>
+<text x="515" y="234" fill="#8fe6d2">U</text>
 </g>
-<g data-actor="TA-705 Cobalt Jackal" data-group="exercise-world-telecom"><title>TA-705 Cobalt Jackal · SteppeWave</title><rect x="538" y="212" width="37" height="33" rx="4" fill="#385163"/>
-<text x="556" y="234" fill="#8fe6d2">U</text>
+<g data-actor="TA-705 Cobalt Jackal" data-group="exercise-world-datacenters"><title>TA-705 Cobalt Jackal · Steppe Edge Room</title><rect x="538" y="212" width="37" height="33" rx="4" fill="#385163"/>
+<text x="556" y="234" fill="#ffd18c">S</text>
 </g>
-<rect x="579" y="212" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="620" y="212" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-706 Onyx Mantis" data-group="exercise-world-datacenters"><title>TA-706 Onyx Mantis · Corridor Exchange Hall</title><rect x="579" y="212" width="37" height="33" rx="4" fill="#385163"/>
+<text x="597" y="234" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-707 Ivory Rook" data-group="exercise-world-datacenters"><title>TA-707 Ivory Rook · Tideport Colocation</title><rect x="620" y="212" width="37" height="33" rx="4" fill="#385163"/>
+<text x="638" y="234" fill="#ffd18c">S</text>
+</g>
 <rect x="661" y="212" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-709 Copper Drift" data-group="exercise-world-telecom"><title>TA-709 Copper Drift · Equator Air</title><rect x="702" y="212" width="37" height="33" rx="4" fill="#385163"/>
+<g data-actor="TA-709 Copper Drift" data-group="exercise-world-datacenters"><title>TA-709 Copper Drift · Equator Media Vault</title><rect x="702" y="212" width="37" height="33" rx="4" fill="#385163"/>
 <text x="720" y="234" fill="#ffd18c">S</text>
 </g>
 <rect x="743" y="212" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-711 Silver Mantis" data-group="exercise-world-telecom"><title>TA-711 Silver Mantis · BasinLink</title><rect x="784" y="212" width="37" height="33" rx="4" fill="#385163"/>
+<g data-actor="TA-711 Silver Mantis" data-group="exercise-world-datacenters"><title>TA-711 Silver Mantis · Basin Compute Campus</title><rect x="784" y="212" width="37" height="33" rx="4" fill="#385163"/>
 <text x="802" y="234" fill="#ffd18c">S</text>
 </g>
-<rect x="825" y="212" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-713 Violet Hydra" data-group="exercise-world-telecom"><title>TA-713 Violet Hydra · BlueBridge Networks</title><rect x="866" y="212" width="37" height="33" rx="4" fill="#385163"/>
+<g data-actor="TA-712 Crimson Rook" data-group="exercise-world-datacenters"><title>TA-712 Crimson Rook · Sound Research Vault</title><rect x="825" y="212" width="37" height="33" rx="4" fill="#385163"/>
+<text x="843" y="234" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-713 Violet Hydra" data-group="exercise-world-datacenters"><title>TA-713 Violet Hydra · Plateau Colocation</title><rect x="866" y="212" width="37" height="33" rx="4" fill="#385163"/>
 <text x="884" y="234" fill="#ffd18c">S</text>
 </g>
-<g data-actor="TA-714 Amber Drift" data-group="exercise-world-telecom"><title>TA-714 Amber Drift · DeltaReach</title><rect x="907" y="212" width="37" height="33" rx="4" fill="#385163"/>
-<text x="925" y="234" fill="#ffd18c">S</text>
+<rect x="907" y="212" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-715 Cobalt Jackal" data-group="exercise-world-datacenters"><title>TA-715 Cobalt Jackal · Steppe Edge Room</title><rect x="948" y="212" width="37" height="33" rx="4" fill="#385163"/>
+<text x="966" y="234" fill="#ffd18c">S</text>
 </g>
-<rect x="948" y="212" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="989" y="212" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="1030" y="212" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-718 Sable Hydra" data-group="exercise-world-telecom"><title>TA-718 Sable Hydra · Polar Relay</title><rect x="1071" y="212" width="37" height="33" rx="4" fill="#385163"/>
-<text x="1089" y="234" fill="#8fe6d2">U</text>
+<g data-actor="TA-716 Onyx Mantis" data-group="exercise-world-datacenters"><title>TA-716 Onyx Mantis · Corridor Exchange Hall</title><rect x="989" y="212" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1007" y="234" fill="#ffd18c">S</text>
 </g>
-<g data-actor="TA-719 Copper Drift" data-group="exercise-world-telecom"><title>TA-719 Copper Drift · Equator Air</title><rect x="1112" y="212" width="37" height="33" rx="4" fill="#385163"/>
+<g data-actor="TA-717 Ivory Rook" data-group="exercise-world-datacenters"><title>TA-717 Ivory Rook · Tideport Colocation</title><rect x="1030" y="212" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1048" y="234" fill="#ffd18c">S</text>
+</g>
+<rect x="1071" y="212" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-719 Copper Drift" data-group="exercise-world-datacenters"><title>TA-719 Copper Drift · Equator Media Vault</title><rect x="1112" y="212" width="37" height="33" rx="4" fill="#385163"/>
 <text x="1130" y="234" fill="#ffd18c">S</text>
 </g>
-<text x="26" y="271" text-anchor="start">Aviation</text><text x="293" y="271">7</text>
-<rect x="333" y="249" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="374" y="249" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-702 Crimson Rook" data-group="exercise-world-aviation"><title>TA-702 Crimson Rook · Sound Airport</title><rect x="415" y="249" width="37" height="33" rx="4" fill="#385163"/>
-<text x="433" y="271" fill="#8fe6d2">U</text>
+<text x="26" y="271" text-anchor="start">Transport</text><text x="293" y="271">15</text>
+<g data-actor="TA-700 Obsidian Jackal" data-group="exercise-world-transport"><title>TA-700 Obsidian Jackal · North Gate Terminal</title><rect x="333" y="249" width="37" height="33" rx="4" fill="#385163"/>
+<text x="351" y="271" fill="#ffd18c">S</text>
 </g>
+<g data-actor="TA-701 Silver Mantis" data-group="exercise-world-transport"><title>TA-701 Silver Mantis · Basin Junction</title><rect x="374" y="249" width="37" height="33" rx="4" fill="#385163"/>
+<text x="392" y="271" fill="#8fe6d2">U</text>
+</g>
+<rect x="415" y="249" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="456" y="249" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-704 Amber Drift" data-group="exercise-world-aviation"><title>TA-704 Amber Drift · Delta Gateway</title><rect x="497" y="249" width="37" height="33" rx="4" fill="#385163"/>
+<g data-actor="TA-704 Amber Drift" data-group="exercise-world-transport"><title>TA-704 Amber Drift · Delta Port</title><rect x="497" y="249" width="37" height="33" rx="4" fill="#385163"/>
 <text x="515" y="271" fill="#ffd18c">S</text>
 </g>
-<rect x="538" y="249" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="579" y="249" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="620" y="249" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="661" y="249" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="702" y="249" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-710 Obsidian Jackal" data-group="exercise-world-aviation"><title>TA-710 Obsidian Jackal · Northreach Airport</title><rect x="743" y="249" width="37" height="33" rx="4" fill="#385163"/>
-<text x="761" y="271" fill="#8fe6d2">U</text>
+<g data-actor="TA-705 Cobalt Jackal" data-group="exercise-world-transport"><title>TA-705 Cobalt Jackal · Steppe Yard</title><rect x="538" y="249" width="37" height="33" rx="4" fill="#385163"/>
+<text x="556" y="271" fill="#ffd18c">S</text>
 </g>
-<g data-actor="TA-711 Silver Mantis" data-group="exercise-world-aviation"><title>TA-711 Silver Mantis · Basin Airport</title><rect x="784" y="249" width="37" height="33" rx="4" fill="#385163"/>
-<text x="802" y="271" fill="#8fe6d2">U</text>
+<g data-actor="TA-706 Onyx Mantis" data-group="exercise-world-transport"><title>TA-706 Onyx Mantis · Corridor Interchange</title><rect x="579" y="249" width="37" height="33" rx="4" fill="#385163"/>
+<text x="597" y="271" fill="#ffd18c">S</text>
 </g>
-<rect x="825" y="249" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-707 Ivory Rook" data-group="exercise-world-transport"><title>TA-707 Ivory Rook · Coast Terminal</title><rect x="620" y="249" width="37" height="33" rx="4" fill="#385163"/>
+<text x="638" y="271" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-708 Sable Hydra" data-group="exercise-world-transport"><title>TA-708 Sable Hydra · North Quay</title><rect x="661" y="249" width="37" height="33" rx="4" fill="#385163"/>
+<text x="679" y="271" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-709 Copper Drift" data-group="exercise-world-transport"><title>TA-709 Copper Drift · Orchard Market Terminal</title><rect x="702" y="249" width="37" height="33" rx="4" fill="#385163"/>
+<text x="720" y="271" fill="#8fe6d2">U</text>
+</g>
+<g data-actor="TA-710 Obsidian Jackal" data-group="exercise-world-transport"><title>TA-710 Obsidian Jackal · North Gate Terminal</title><rect x="743" y="249" width="37" height="33" rx="4" fill="#385163"/>
+<text x="761" y="271" fill="#ffd18c">S</text>
+</g>
+<rect x="784" y="249" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-712 Crimson Rook" data-group="exercise-world-transport"><title>TA-712 Crimson Rook · Sound Harbor</title><rect x="825" y="249" width="37" height="33" rx="4" fill="#385163"/>
+<text x="843" y="271" fill="#8fe6d2">U</text>
+</g>
 <rect x="866" y="249" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-714 Amber Drift" data-group="exercise-world-aviation"><title>TA-714 Amber Drift · Delta Gateway</title><rect x="907" y="249" width="37" height="33" rx="4" fill="#385163"/>
-<text x="925" y="271" fill="#ffd18c">S</text>
+<rect x="907" y="249" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-715 Cobalt Jackal" data-group="exercise-world-transport"><title>TA-715 Cobalt Jackal · Delta Port, Steppe Yard</title><rect x="948" y="249" width="37" height="33" rx="4" fill="#385163"/>
+<text x="959" y="271" fill="#ffd18c">S</text>
+<text x="973" y="271" fill="#ffd18c">S</text>
 </g>
-<g data-actor="TA-715 Cobalt Jackal" data-group="exercise-world-aviation"><title>TA-715 Cobalt Jackal · Steppe Airport</title><rect x="948" y="249" width="37" height="33" rx="4" fill="#385163"/>
-<text x="966" y="271" fill="#8fe6d2">U</text>
+<g data-actor="TA-716 Onyx Mantis" data-group="exercise-world-transport"><title>TA-716 Onyx Mantis · Corridor Interchange</title><rect x="989" y="249" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1007" y="271" fill="#ffd18c">S</text>
 </g>
-<rect x="989" y="249" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="1030" y="249" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="1071" y="249" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-719 Copper Drift" data-group="exercise-world-aviation"><title>TA-719 Copper Drift · Equator Airport</title><rect x="1112" y="249" width="37" height="33" rx="4" fill="#385163"/>
-<text x="1130" y="271" fill="#8fe6d2">U</text>
+<g data-actor="TA-717 Ivory Rook" data-group="exercise-world-transport"><title>TA-717 Ivory Rook · Coast Terminal</title><rect x="1030" y="249" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1048" y="271" fill="#ffd18c">S</text>
 </g>
-<text x="26" y="308" text-anchor="start">Microelectronics</text><text x="293" y="308">5</text>
-<rect x="333" y="286" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-701 Silver Mantis" data-group="exercise-world-microelectronics"><title>TA-701 Silver Mantis · Arbor Power Works</title><rect x="374" y="286" width="37" height="33" rx="4" fill="#385163"/>
-<text x="392" y="308" fill="#8fe6d2">U</text>
+<g data-actor="TA-718 Sable Hydra" data-group="exercise-world-transport"><title>TA-718 Sable Hydra · North Quay</title><rect x="1071" y="249" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1089" y="271" fill="#ffd18c">S</text>
+</g>
+<rect x="1112" y="249" width="37" height="33" rx="4" fill="#203444"/>
+<text x="26" y="308" text-anchor="start">Telecom</text><text x="293" y="308">11</text>
+<g data-actor="TA-700 Obsidian Jackal" data-group="exercise-world-telecom"><title>TA-700 Obsidian Jackal · Northspan Fiber</title><rect x="333" y="286" width="37" height="33" rx="4" fill="#385163"/>
+<text x="351" y="308" fill="#8fe6d2">U</text>
+</g>
+<g data-actor="TA-701 Silver Mantis" data-group="exercise-world-telecom"><title>TA-701 Silver Mantis · BasinLink</title><rect x="374" y="286" width="37" height="33" rx="4" fill="#385163"/>
+<text x="392" y="308" fill="#ffd18c">S</text>
 </g>
 <rect x="415" y="286" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-703 Violet Hydra" data-group="exercise-world-microelectronics"><title>TA-703 Violet Hydra · Mesa Semiconductor</title><rect x="456" y="286" width="37" height="33" rx="4" fill="#385163"/>
-<text x="474" y="308" fill="#8fe6d2">U</text>
+<g data-actor="TA-703 Violet Hydra" data-group="exercise-world-telecom"><title>TA-703 Violet Hydra · BlueBridge Networks</title><rect x="456" y="286" width="37" height="33" rx="4" fill="#385163"/>
+<text x="474" y="308" fill="#ffd18c">S</text>
 </g>
-<rect x="497" y="286" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="538" y="286" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-706 Onyx Mantis" data-group="exercise-world-microelectronics"><title>TA-706 Onyx Mantis · Lantern Systems</title><rect x="579" y="286" width="37" height="33" rx="4" fill="#385163"/>
-<text x="597" y="308" fill="#8fe6d2">U</text>
+<g data-actor="TA-704 Amber Drift" data-group="exercise-world-telecom"><title>TA-704 Amber Drift · DeltaReach</title><rect x="497" y="286" width="37" height="33" rx="4" fill="#385163"/>
+<text x="515" y="308" fill="#ffd18c">S</text>
 </g>
+<g data-actor="TA-705 Cobalt Jackal" data-group="exercise-world-telecom"><title>TA-705 Cobalt Jackal · SteppeWave</title><rect x="538" y="286" width="37" height="33" rx="4" fill="#385163"/>
+<text x="556" y="308" fill="#8fe6d2">U</text>
+</g>
+<rect x="579" y="286" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="620" y="286" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="661" y="286" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="702" y="286" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-709 Copper Drift" data-group="exercise-world-telecom"><title>TA-709 Copper Drift · Equator Air</title><rect x="702" y="286" width="37" height="33" rx="4" fill="#385163"/>
+<text x="720" y="308" fill="#ffd18c">S</text>
+</g>
 <rect x="743" y="286" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="784" y="286" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-711 Silver Mantis" data-group="exercise-world-telecom"><title>TA-711 Silver Mantis · BasinLink</title><rect x="784" y="286" width="37" height="33" rx="4" fill="#385163"/>
+<text x="802" y="308" fill="#ffd18c">S</text>
+</g>
 <rect x="825" y="286" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-713 Violet Hydra" data-group="exercise-world-microelectronics"><title>TA-713 Violet Hydra · Crest Wafer Works</title><rect x="866" y="286" width="37" height="33" rx="4" fill="#385163"/>
-<text x="884" y="308" fill="#8fe6d2">U</text>
+<g data-actor="TA-713 Violet Hydra" data-group="exercise-world-telecom"><title>TA-713 Violet Hydra · BlueBridge Networks</title><rect x="866" y="286" width="37" height="33" rx="4" fill="#385163"/>
+<text x="884" y="308" fill="#ffd18c">S</text>
 </g>
-<rect x="907" y="286" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-714 Amber Drift" data-group="exercise-world-telecom"><title>TA-714 Amber Drift · DeltaReach</title><rect x="907" y="286" width="37" height="33" rx="4" fill="#385163"/>
+<text x="925" y="308" fill="#ffd18c">S</text>
+</g>
 <rect x="948" y="286" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-716 Onyx Mantis" data-group="exercise-world-microelectronics"><title>TA-716 Onyx Mantis · Beacon Systems</title><rect x="989" y="286" width="37" height="33" rx="4" fill="#385163"/>
-<text x="1007" y="308" fill="#8fe6d2">U</text>
-</g>
+<rect x="989" y="286" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="1030" y="286" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="1071" y="286" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="1112" y="286" width="37" height="33" rx="4" fill="#203444"/>
-<text x="26" y="345" text-anchor="start">Agriculture</text><text x="293" y="345">4</text>
-<rect x="333" y="323" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="374" y="323" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-718 Sable Hydra" data-group="exercise-world-telecom"><title>TA-718 Sable Hydra · Polar Relay</title><rect x="1071" y="286" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1089" y="308" fill="#8fe6d2">U</text>
+</g>
+<g data-actor="TA-719 Copper Drift" data-group="exercise-world-telecom"><title>TA-719 Copper Drift · Equator Air</title><rect x="1112" y="286" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1130" y="308" fill="#ffd18c">S</text>
+</g>
+<text x="26" y="345" text-anchor="start">Response teams</text><text x="293" y="345">8</text>
+<g data-actor="TA-700 Obsidian Jackal" data-group="exercise-world-response-teams"><title>TA-700 Obsidian Jackal · IX-03 · Transit ISAC, SC-01 · Utilities CSIRT</title><rect x="333" y="323" width="37" height="33" rx="4" fill="#385163"/>
+<text x="344" y="345" fill="#ffd18c">S</text>
+<text x="358" y="345" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-701 Silver Mantis" data-group="exercise-world-response-teams"><title>TA-701 Silver Mantis · SC-04 · Computing CSIRT</title><rect x="374" y="323" width="37" height="33" rx="4" fill="#385163"/>
+<text x="392" y="345" fill="#ffd18c">S</text>
+</g>
 <rect x="415" y="323" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="456" y="323" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="497" y="323" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="538" y="323" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="579" y="323" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-706 Onyx Mantis" data-group="exercise-world-response-teams"><title>TA-706 Onyx Mantis · SC-04 · Computing CSIRT</title><rect x="579" y="323" width="37" height="33" rx="4" fill="#385163"/>
+<text x="597" y="345" fill="#ffd18c">S</text>
+</g>
 <rect x="620" y="323" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-708 Sable Hydra" data-group="exercise-world-agriculture"><title>TA-708 Sable Hydra · Aurora Cold Store, Frostleaf Packing Hall</title><rect x="661" y="323" width="37" height="33" rx="4" fill="#385163"/>
-<text x="672" y="345" fill="#ffd18c">S</text>
-<text x="686" y="345" fill="#8fe6d2">U</text>
+<g data-actor="TA-708 Sable Hydra" data-group="exercise-world-response-teams"><title>TA-708 Sable Hydra · IX-05 · Supply ISAC</title><rect x="661" y="323" width="37" height="33" rx="4" fill="#385163"/>
+<text x="679" y="345" fill="#8fe6d2">U</text>
 </g>
 <rect x="702" y="323" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="743" y="323" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="784" y="323" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-711 Silver Mantis" data-group="exercise-world-response-teams"><title>TA-711 Silver Mantis · SC-02 · Connectivity CSIRT</title><rect x="784" y="323" width="37" height="33" rx="4" fill="#385163"/>
+<text x="802" y="345" fill="#8fe6d2">U</text>
+</g>
 <rect x="825" y="323" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="866" y="323" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="907" y="323" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="948" y="323" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="989" y="323" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="1030" y="323" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-718 Sable Hydra" data-group="exercise-world-agriculture"><title>TA-718 Sable Hydra · Aurora Cold Store, Longlight Glasshouses</title><rect x="1071" y="323" width="37" height="33" rx="4" fill="#385163"/>
-<text x="1082" y="345" fill="#ffd18c">S</text>
-<text x="1096" y="345" fill="#8fe6d2">U</text>
+<g data-actor="TA-715 Cobalt Jackal" data-group="exercise-world-response-teams"><title>TA-715 Cobalt Jackal · IX-03 · Transit ISAC</title><rect x="948" y="323" width="37" height="33" rx="4" fill="#385163"/>
+<text x="966" y="345" fill="#ffd18c">S</text>
 </g>
+<g data-actor="TA-716 Onyx Mantis" data-group="exercise-world-response-teams"><title>TA-716 Onyx Mantis · SC-01 · Utilities CSIRT</title><rect x="989" y="323" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1007" y="345" fill="#ffd18c">S</text>
+</g>
+<rect x="1030" y="323" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1071" y="323" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="1112" y="323" width="37" height="33" rx="4" fill="#203444"/>
-<text x="26" y="382" text-anchor="start">Civil &amp; humanitarian</text><text x="293" y="382">4</text>
+<text x="26" y="382" text-anchor="start">Aviation</text><text x="293" y="382">7</text>
 <rect x="333" y="360" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="374" y="360" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-702 Crimson Rook" data-group="exercise-world-civil-humanitarian"><title>TA-702 Crimson Rook · Sound Community Hospital</title><rect x="415" y="360" width="37" height="33" rx="4" fill="#385163"/>
-<text x="433" y="382" fill="#ffd18c">S</text>
+<g data-actor="TA-702 Crimson Rook" data-group="exercise-world-aviation"><title>TA-702 Crimson Rook · Sound Airport</title><rect x="415" y="360" width="37" height="33" rx="4" fill="#385163"/>
+<text x="433" y="382" fill="#8fe6d2">U</text>
 </g>
 <rect x="456" y="360" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="497" y="360" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-704 Amber Drift" data-group="exercise-world-aviation"><title>TA-704 Amber Drift · Delta Gateway</title><rect x="497" y="360" width="37" height="33" rx="4" fill="#385163"/>
+<text x="515" y="382" fill="#ffd18c">S</text>
+</g>
 <rect x="538" y="360" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="579" y="360" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="620" y="360" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="661" y="360" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-709 Copper Drift" data-group="exercise-world-civil-humanitarian"><title>TA-709 Copper Drift · Orchard Learning Center</title><rect x="702" y="360" width="37" height="33" rx="4" fill="#385163"/>
-<text x="720" y="382" fill="#8fe6d2">U</text>
+<rect x="702" y="360" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-710 Obsidian Jackal" data-group="exercise-world-aviation"><title>TA-710 Obsidian Jackal · Northreach Airport</title><rect x="743" y="360" width="37" height="33" rx="4" fill="#385163"/>
+<text x="761" y="382" fill="#8fe6d2">U</text>
 </g>
-<rect x="743" y="360" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="784" y="360" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-712 Crimson Rook" data-group="exercise-world-civil-humanitarian"><title>TA-712 Crimson Rook · Sound Community Hospital</title><rect x="825" y="360" width="37" height="33" rx="4" fill="#385163"/>
-<text x="843" y="382" fill="#ffd18c">S</text>
+<g data-actor="TA-711 Silver Mantis" data-group="exercise-world-aviation"><title>TA-711 Silver Mantis · Basin Airport</title><rect x="784" y="360" width="37" height="33" rx="4" fill="#385163"/>
+<text x="802" y="382" fill="#8fe6d2">U</text>
 </g>
+<rect x="825" y="360" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="866" y="360" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="907" y="360" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="948" y="360" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-714 Amber Drift" data-group="exercise-world-aviation"><title>TA-714 Amber Drift · Delta Gateway</title><rect x="907" y="360" width="37" height="33" rx="4" fill="#385163"/>
+<text x="925" y="382" fill="#ffd18c">S</text>
+</g>
+<g data-actor="TA-715 Cobalt Jackal" data-group="exercise-world-aviation"><title>TA-715 Cobalt Jackal · Steppe Airport</title><rect x="948" y="360" width="37" height="33" rx="4" fill="#385163"/>
+<text x="966" y="382" fill="#8fe6d2">U</text>
+</g>
 <rect x="989" y="360" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="1030" y="360" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="1071" y="360" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-719 Copper Drift" data-group="exercise-world-civil-humanitarian"><title>TA-719 Copper Drift · Quenari Relief Store</title><rect x="1112" y="360" width="37" height="33" rx="4" fill="#385163"/>
+<g data-actor="TA-719 Copper Drift" data-group="exercise-world-aviation"><title>TA-719 Copper Drift · Equator Airport</title><rect x="1112" y="360" width="37" height="33" rx="4" fill="#385163"/>
 <text x="1130" y="382" fill="#8fe6d2">U</text>
 </g>
-<text x="26" y="419" text-anchor="start">Chemical industry</text><text x="293" y="419">3</text>
+<text x="26" y="419" text-anchor="start">Media</text><text x="293" y="419">6</text>
 <rect x="333" y="397" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="374" y="397" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="415" y="397" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-702 Crimson Rook" data-group="exercise-world-media"><title>TA-702 Crimson Rook · MO-07 · Island Record</title><rect x="415" y="397" width="37" height="33" rx="4" fill="#385163"/>
+<text x="433" y="419" fill="#8fe6d2">U</text>
+</g>
 <rect x="456" y="397" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="497" y="397" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="538" y="397" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-706 Onyx Mantis" data-group="exercise-world-chemical-industry"><title>TA-706 Onyx Mantis · Corridor Film Works</title><rect x="579" y="397" width="37" height="33" rx="4" fill="#385163"/>
-<text x="597" y="419" fill="#8fe6d2">U</text>
+<rect x="579" y="397" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-707 Ivory Rook" data-group="exercise-world-media"><title>TA-707 Ivory Rook · MC-11 · Breakwater Studios</title><rect x="620" y="397" width="37" height="33" rx="4" fill="#385163"/>
+<text x="638" y="419" fill="#ffd18c">S</text>
 </g>
-<g data-actor="TA-707 Ivory Rook" data-group="exercise-world-chemical-industry"><title>TA-707 Ivory Rook · Brinax Coatings</title><rect x="620" y="397" width="37" height="33" rx="4" fill="#385163"/>
-<text x="638" y="419" fill="#8fe6d2">U</text>
+<rect x="661" y="397" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-709 Copper Drift" data-group="exercise-world-media"><title>TA-709 Copper Drift · MO-03 · Southlight TV</title><rect x="702" y="397" width="37" height="33" rx="4" fill="#385163"/>
+<text x="720" y="419" fill="#8fe6d2">U</text>
 </g>
-<g data-actor="TA-708 Sable Hydra" data-group="exercise-world-chemical-industry"><title>TA-708 Sable Hydra · Polar Service Oils</title><rect x="661" y="397" width="37" height="33" rx="4" fill="#385163"/>
-<text x="679" y="419" fill="#8fe6d2">U</text>
-</g>
-<rect x="702" y="397" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="743" y="397" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="784" y="397" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="825" y="397" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-712 Crimson Rook" data-group="exercise-world-media"><title>TA-712 Crimson Rook · MC-07 · Sound House Media</title><rect x="825" y="397" width="37" height="33" rx="4" fill="#385163"/>
+<text x="843" y="419" fill="#8fe6d2">U</text>
+</g>
 <rect x="866" y="397" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="907" y="397" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-714 Amber Drift" data-group="exercise-world-media"><title>TA-714 Amber Drift · MO-10 · Delta Dispatch</title><rect x="907" y="397" width="37" height="33" rx="4" fill="#385163"/>
+<text x="925" y="419" fill="#8fe6d2">U</text>
+</g>
 <rect x="948" y="397" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="989" y="397" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="1030" y="397" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-717 Ivory Rook" data-group="exercise-world-media"><title>TA-717 Ivory Rook · MC-11 · Breakwater Studios</title><rect x="1030" y="397" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1048" y="419" fill="#ffd18c">S</text>
+</g>
 <rect x="1071" y="397" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="1112" y="397" width="37" height="33" rx="4" fill="#203444"/>
-<text x="26" y="456" text-anchor="start">Satellite communications</text><text x="293" y="456">3</text>
+<text x="26" y="456" text-anchor="start">Intelligence</text><text x="293" y="456">5</text>
 <rect x="333" y="434" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="374" y="434" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="415" y="434" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-703 Violet Hydra" data-group="exercise-world-satellite-communications"><title>TA-703 Violet Hydra · Caelum MEO Gateway</title><rect x="456" y="434" width="37" height="33" rx="4" fill="#385163"/>
-<text x="474" y="456" fill="#8fe6d2">U</text>
+<g data-actor="TA-703 Violet Hydra" data-group="exercise-world-intelligence-organisations"><title>TA-703 Violet Hydra · CI-03 · Plateau Information Office</title><rect x="456" y="434" width="37" height="33" rx="4" fill="#385163"/>
+<text x="474" y="456" fill="#ffd18c">S</text>
 </g>
 <rect x="497" y="434" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="538" y="434" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="579" y="434" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="620" y="434" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="661" y="434" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-708 Sable Hydra" data-group="exercise-world-intelligence-organisations"><title>TA-708 Sable Hydra · MI-02 · Northern Fleet Intelligence Desk</title><rect x="661" y="434" width="37" height="33" rx="4" fill="#385163"/>
+<text x="679" y="456" fill="#8fe6d2">U</text>
+</g>
 <rect x="702" y="434" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-710 Obsidian Jackal" data-group="exercise-world-satellite-communications"><title>TA-710 Obsidian Jackal · Anchor GEO VSAT</title><rect x="743" y="434" width="37" height="33" rx="4" fill="#385163"/>
+<g data-actor="TA-710 Obsidian Jackal" data-group="exercise-world-intelligence-organisations"><title>TA-710 Obsidian Jackal · MI-01 · Northern Defence Analysis Office</title><rect x="743" y="434" width="37" height="33" rx="4" fill="#385163"/>
 <text x="761" y="456" fill="#8fe6d2">U</text>
 </g>
 <rect x="784" y="434" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="825" y="434" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-713 Violet Hydra" data-group="exercise-world-satellite-communications"><title>TA-713 Violet Hydra · Swift LEO Mesh</title><rect x="866" y="434" width="37" height="33" rx="4" fill="#385163"/>
-<text x="884" y="456" fill="#8fe6d2">U</text>
+<g data-actor="TA-713 Violet Hydra" data-group="exercise-world-intelligence-organisations"><title>TA-713 Violet Hydra · CI-03 · Plateau Information Office</title><rect x="866" y="434" width="37" height="33" rx="4" fill="#385163"/>
+<text x="884" y="456" fill="#ffd18c">S</text>
 </g>
 <rect x="907" y="434" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="948" y="434" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="989" y="434" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="1030" y="434" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="1071" y="434" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="1112" y="434" width="37" height="33" rx="4" fill="#203444"/>
-<text x="26" y="493" text-anchor="start">Satellite navigation</text><text x="293" y="493">3</text>
-<rect x="333" y="471" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="374" y="471" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="415" y="471" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="456" y="471" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="497" y="471" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-705 Cobalt Jackal" data-group="exercise-world-satellite-navigation"><title>TA-705 Cobalt Jackal · Waymark Navigation Service</title><rect x="538" y="471" width="37" height="33" rx="4" fill="#385163"/>
-<text x="556" y="493" fill="#ffd18c">S</text>
+<g data-actor="TA-718 Sable Hydra" data-group="exercise-world-intelligence-organisations"><title>TA-718 Sable Hydra · CI-02 · Polar Civil Assessment Service</title><rect x="1071" y="434" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1089" y="456" fill="#8fe6d2">U</text>
 </g>
-<rect x="579" y="471" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1112" y="434" width="37" height="33" rx="4" fill="#203444"/>
+<text x="26" y="493" text-anchor="start">Microelectronics</text><text x="293" y="493">5</text>
+<rect x="333" y="471" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-701 Silver Mantis" data-group="exercise-world-microelectronics"><title>TA-701 Silver Mantis · Arbor Power Works</title><rect x="374" y="471" width="37" height="33" rx="4" fill="#385163"/>
+<text x="392" y="493" fill="#8fe6d2">U</text>
+</g>
+<rect x="415" y="471" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-703 Violet Hydra" data-group="exercise-world-microelectronics"><title>TA-703 Violet Hydra · Mesa Semiconductor</title><rect x="456" y="471" width="37" height="33" rx="4" fill="#385163"/>
+<text x="474" y="493" fill="#8fe6d2">U</text>
+</g>
+<rect x="497" y="471" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="538" y="471" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-706 Onyx Mantis" data-group="exercise-world-microelectronics"><title>TA-706 Onyx Mantis · Lantern Systems</title><rect x="579" y="471" width="37" height="33" rx="4" fill="#385163"/>
+<text x="597" y="493" fill="#8fe6d2">U</text>
+</g>
 <rect x="620" y="471" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="661" y="471" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="702" y="471" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="743" y="471" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="784" y="471" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="825" y="471" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="866" y="471" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-714 Amber Drift" data-group="exercise-world-satellite-navigation"><title>TA-714 Amber Drift · Waymark Navigation Service</title><rect x="907" y="471" width="37" height="33" rx="4" fill="#385163"/>
-<text x="925" y="493" fill="#ffd18c">S</text>
+<g data-actor="TA-713 Violet Hydra" data-group="exercise-world-microelectronics"><title>TA-713 Violet Hydra · Crest Wafer Works</title><rect x="866" y="471" width="37" height="33" rx="4" fill="#385163"/>
+<text x="884" y="493" fill="#8fe6d2">U</text>
 </g>
+<rect x="907" y="471" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="948" y="471" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="989" y="471" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-717 Ivory Rook" data-group="exercise-world-satellite-navigation"><title>TA-717 Ivory Rook · Waymark Navigation Service</title><rect x="1030" y="471" width="37" height="33" rx="4" fill="#385163"/>
-<text x="1048" y="493" fill="#ffd18c">S</text>
+<g data-actor="TA-716 Onyx Mantis" data-group="exercise-world-microelectronics"><title>TA-716 Onyx Mantis · Beacon Systems</title><rect x="989" y="471" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1007" y="493" fill="#8fe6d2">U</text>
 </g>
+<rect x="1030" y="471" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="1071" y="471" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="1112" y="471" width="37" height="33" rx="4" fill="#203444"/>
-<text x="26" y="530" text-anchor="start">Water supply</text><text x="293" y="530">3</text>
+<text x="26" y="530" text-anchor="start">Agriculture</text><text x="293" y="530">4</text>
 <rect x="333" y="508" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="374" y="508" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="415" y="508" width="37" height="33" rx="4" fill="#203444"/>
@@ -385,54 +470,58 @@
 <rect x="538" y="508" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="579" y="508" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="620" y="508" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="661" y="508" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-708 Sable Hydra" data-group="exercise-world-agriculture"><title>TA-708 Sable Hydra · Aurora Cold Store, Frostleaf Packing Hall</title><rect x="661" y="508" width="37" height="33" rx="4" fill="#385163"/>
+<text x="672" y="530" fill="#ffd18c">S</text>
+<text x="686" y="530" fill="#8fe6d2">U</text>
+</g>
 <rect x="702" y="508" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="743" y="508" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="784" y="508" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-712 Crimson Rook" data-group="exercise-world-water-supply"><title>TA-712 Crimson Rook · Orinthia Water District</title><rect x="825" y="508" width="37" height="33" rx="4" fill="#385163"/>
-<text x="843" y="530" fill="#8fe6d2">U</text>
-</g>
+<rect x="825" y="508" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="866" y="508" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-714 Amber Drift" data-group="exercise-world-water-supply"><title>TA-714 Amber Drift · Neruva Water District</title><rect x="907" y="508" width="37" height="33" rx="4" fill="#385163"/>
-<text x="925" y="530" fill="#8fe6d2">U</text>
-</g>
+<rect x="907" y="508" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="948" y="508" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-716 Onyx Mantis" data-group="exercise-world-water-supply"><title>TA-716 Onyx Mantis · Ilyndor Water District</title><rect x="989" y="508" width="37" height="33" rx="4" fill="#385163"/>
-<text x="1007" y="530" fill="#8fe6d2">U</text>
-</g>
+<rect x="989" y="508" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="1030" y="508" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="1071" y="508" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="1112" y="508" width="37" height="33" rx="4" fill="#203444"/>
-<text x="26" y="567" text-anchor="start">Electricity</text><text x="293" y="567">2</text>
-<g data-actor="TA-700 Obsidian Jackal" data-group="exercise-world-electricity"><title>TA-700 Obsidian Jackal · Northwind Farms</title><rect x="333" y="545" width="37" height="33" rx="4" fill="#385163"/>
-<text x="351" y="567" fill="#ffd18c">S</text>
+<g data-actor="TA-718 Sable Hydra" data-group="exercise-world-agriculture"><title>TA-718 Sable Hydra · Aurora Cold Store, Longlight Glasshouses</title><rect x="1071" y="508" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1082" y="530" fill="#ffd18c">S</text>
+<text x="1096" y="530" fill="#8fe6d2">U</text>
 </g>
+<rect x="1112" y="508" width="37" height="33" rx="4" fill="#203444"/>
+<text x="26" y="567" text-anchor="start">Arms manufacturers</text><text x="293" y="567">4</text>
+<rect x="333" y="545" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="374" y="545" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="415" y="545" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="456" y="545" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="497" y="545" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="538" y="545" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-705 Cobalt Jackal" data-group="exercise-world-arms-manufacturers"><title>TA-705 Cobalt Jackal · Tavren Manufacturing</title><rect x="538" y="545" width="37" height="33" rx="4" fill="#385163"/>
+<text x="556" y="567" fill="#ffd18c">S</text>
+</g>
 <rect x="579" y="545" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="620" y="545" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-707 Ivory Rook" data-group="exercise-world-arms-manufacturers"><title>TA-707 Ivory Rook · Cindrel Industries</title><rect x="620" y="545" width="37" height="33" rx="4" fill="#385163"/>
+<text x="638" y="567" fill="#8fe6d2">U</text>
+</g>
 <rect x="661" y="545" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="702" y="545" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-710 Obsidian Jackal" data-group="exercise-world-electricity"><title>TA-710 Obsidian Jackal · Northwind Farms</title><rect x="743" y="545" width="37" height="33" rx="4" fill="#385163"/>
-<text x="761" y="567" fill="#ffd18c">S</text>
-</g>
+<rect x="743" y="545" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="784" y="545" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="825" y="545" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="866" y="545" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-713 Violet Hydra" data-group="exercise-world-arms-manufacturers"><title>TA-713 Violet Hydra · Glassfold Works</title><rect x="866" y="545" width="37" height="33" rx="4" fill="#385163"/>
+<text x="884" y="567" fill="#8fe6d2">U</text>
+</g>
 <rect x="907" y="545" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="948" y="545" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="989" y="545" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-716 Onyx Mantis" data-group="exercise-world-arms-manufacturers"><title>TA-716 Onyx Mantis · Tavren Manufacturing</title><rect x="989" y="545" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1007" y="567" fill="#ffd18c">S</text>
+</g>
 <rect x="1030" y="545" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="1071" y="545" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="1112" y="545" width="37" height="33" rx="4" fill="#203444"/>
-<text x="26" y="604" text-anchor="start">Licit drugs</text><text x="293" y="604">2</text>
+<text x="26" y="604" text-anchor="start">Civil &amp; humanitarian</text><text x="293" y="604">4</text>
 <rect x="333" y="582" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="374" y="582" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-702 Crimson Rook" data-group="exercise-world-licit-drugs"><title>TA-702 Crimson Rook · Aster Bay Therapeutics</title><rect x="415" y="582" width="37" height="33" rx="4" fill="#385163"/>
-<text x="433" y="604" fill="#8fe6d2">U</text>
+<g data-actor="TA-702 Crimson Rook" data-group="exercise-world-civil-humanitarian"><title>TA-702 Crimson Rook · Sound Community Hospital</title><rect x="415" y="582" width="37" height="33" rx="4" fill="#385163"/>
+<text x="433" y="604" fill="#ffd18c">S</text>
 </g>
 <rect x="456" y="582" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="497" y="582" width="37" height="33" rx="4" fill="#203444"/>
@@ -440,36 +529,40 @@
 <rect x="579" y="582" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="620" y="582" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="661" y="582" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="702" y="582" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-709 Copper Drift" data-group="exercise-world-civil-humanitarian"><title>TA-709 Copper Drift · Orchard Learning Center</title><rect x="702" y="582" width="37" height="33" rx="4" fill="#385163"/>
+<text x="720" y="604" fill="#8fe6d2">U</text>
+</g>
 <rect x="743" y="582" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="784" y="582" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="825" y="582" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-712 Crimson Rook" data-group="exercise-world-civil-humanitarian"><title>TA-712 Crimson Rook · Sound Community Hospital</title><rect x="825" y="582" width="37" height="33" rx="4" fill="#385163"/>
+<text x="843" y="604" fill="#ffd18c">S</text>
+</g>
 <rect x="866" y="582" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="907" y="582" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="948" y="582" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="989" y="582" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-717 Ivory Rook" data-group="exercise-world-licit-drugs"><title>TA-717 Ivory Rook · Tidewell Medicines</title><rect x="1030" y="582" width="37" height="33" rx="4" fill="#385163"/>
-<text x="1048" y="604" fill="#8fe6d2">U</text>
-</g>
+<rect x="1030" y="582" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="1071" y="582" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="1112" y="582" width="37" height="33" rx="4" fill="#203444"/>
-<text x="26" y="641" text-anchor="start">Oil refining</text><text x="293" y="641">2</text>
-<g data-actor="TA-700 Obsidian Jackal" data-group="exercise-world-oil-refining"><title>TA-700 Obsidian Jackal · Northhaven Refinery</title><rect x="333" y="619" width="37" height="33" rx="4" fill="#385163"/>
-<text x="351" y="641" fill="#8fe6d2">U</text>
+<g data-actor="TA-719 Copper Drift" data-group="exercise-world-civil-humanitarian"><title>TA-719 Copper Drift · Quenari Relief Store</title><rect x="1112" y="582" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1130" y="604" fill="#8fe6d2">U</text>
 </g>
+<text x="26" y="641" text-anchor="start">Social media</text><text x="293" y="641">4</text>
+<rect x="333" y="619" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="374" y="619" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="415" y="619" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="456" y="619" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="497" y="619" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-704 Amber Drift" data-group="exercise-world-social-media"><title>TA-704 Amber Drift · SP-04 · Inkrelay</title><rect x="497" y="619" width="37" height="33" rx="4" fill="#385163"/>
+<text x="515" y="641" fill="#8fe6d2">U</text>
+</g>
 <rect x="538" y="619" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="579" y="619" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="620" y="619" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="661" y="619" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="702" y="619" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="743" y="619" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-711 Silver Mantis" data-group="exercise-world-oil-refining"><title>TA-711 Silver Mantis · Basin Refinery</title><rect x="784" y="619" width="37" height="33" rx="4" fill="#385163"/>
-<text x="802" y="641" fill="#8fe6d2">U</text>
+<g data-actor="TA-709 Copper Drift" data-group="exercise-world-social-media"><title>TA-709 Copper Drift · SP-02 · LumaLoop</title><rect x="702" y="619" width="37" height="33" rx="4" fill="#385163"/>
+<text x="720" y="641" fill="#8fe6d2">U</text>
 </g>
+<rect x="743" y="619" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="784" y="619" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="825" y="619" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="866" y="619" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="907" y="619" width="37" height="33" rx="4" fill="#203444"/>
@@ -477,18 +570,23 @@
 <rect x="989" y="619" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="1030" y="619" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="1071" y="619" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="1112" y="619" width="37" height="33" rx="4" fill="#203444"/>
-<text x="26" y="678" text-anchor="start">Coast guard</text><text x="293" y="678">1</text>
+<g data-actor="TA-719 Copper Drift" data-group="exercise-world-social-media"><title>TA-719 Copper Drift · SP-01 · Tidefolio, SP-03 · Reedcast</title><rect x="1112" y="619" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1123" y="641" fill="#8fe6d2">U</text>
+<text x="1137" y="641" fill="#8fe6d2">U</text>
+</g>
+<text x="26" y="678" text-anchor="start">Army</text><text x="293" y="678">3</text>
 <rect x="333" y="656" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="374" y="656" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-701 Silver Mantis" data-group="exercise-world-army"><title>TA-701 Silver Mantis · Velkar Land Service</title><rect x="374" y="656" width="37" height="33" rx="4" fill="#385163"/>
+<text x="392" y="678" fill="#8fe6d2">U</text>
+</g>
 <rect x="415" y="656" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="456" y="656" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="497" y="656" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="538" y="656" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="579" y="656" width="37" height="33" rx="4" fill="#203444"/>
-<g data-actor="TA-707 Ivory Rook" data-group="exercise-world-coast-guard"><title>TA-707 Ivory Rook · Brinax Maritime Safety Guard</title><rect x="620" y="656" width="37" height="33" rx="4" fill="#385163"/>
-<text x="638" y="678" fill="#8fe6d2">U</text>
+<g data-actor="TA-706 Onyx Mantis" data-group="exercise-world-army"><title>TA-706 Onyx Mantis · Ilyndor Territorial Reserve</title><rect x="579" y="656" width="37" height="33" rx="4" fill="#385163"/>
+<text x="597" y="678" fill="#8fe6d2">U</text>
 </g>
+<rect x="620" y="656" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="661" y="656" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="702" y="656" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="743" y="656" width="37" height="33" rx="4" fill="#203444"/>
@@ -496,10 +594,364 @@
 <rect x="825" y="656" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="866" y="656" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="907" y="656" width="37" height="33" rx="4" fill="#203444"/>
-<rect x="948" y="656" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-715 Cobalt Jackal" data-group="exercise-world-army"><title>TA-715 Cobalt Jackal · Thyros Field Service</title><rect x="948" y="656" width="37" height="33" rx="4" fill="#385163"/>
+<text x="966" y="678" fill="#8fe6d2">U</text>
+</g>
 <rect x="989" y="656" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="1030" y="656" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="1071" y="656" width="37" height="33" rx="4" fill="#203444"/>
 <rect x="1112" y="656" width="37" height="33" rx="4" fill="#203444"/>
-</g><text x="26" y="743" font-size="16">Columns show TA numbers. Each letter represents one record. Blank cells have no assignment.</text>
+<text x="26" y="715" text-anchor="start">Chemical industry</text><text x="293" y="715">3</text>
+<rect x="333" y="693" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="374" y="693" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="415" y="693" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="456" y="693" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="497" y="693" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="538" y="693" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-706 Onyx Mantis" data-group="exercise-world-chemical-industry"><title>TA-706 Onyx Mantis · Corridor Film Works</title><rect x="579" y="693" width="37" height="33" rx="4" fill="#385163"/>
+<text x="597" y="715" fill="#8fe6d2">U</text>
+</g>
+<g data-actor="TA-707 Ivory Rook" data-group="exercise-world-chemical-industry"><title>TA-707 Ivory Rook · Brinax Coatings</title><rect x="620" y="693" width="37" height="33" rx="4" fill="#385163"/>
+<text x="638" y="715" fill="#8fe6d2">U</text>
+</g>
+<g data-actor="TA-708 Sable Hydra" data-group="exercise-world-chemical-industry"><title>TA-708 Sable Hydra · Polar Service Oils</title><rect x="661" y="693" width="37" height="33" rx="4" fill="#385163"/>
+<text x="679" y="715" fill="#8fe6d2">U</text>
+</g>
+<rect x="702" y="693" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="743" y="693" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="784" y="693" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="825" y="693" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="866" y="693" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="907" y="693" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="948" y="693" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="989" y="693" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1030" y="693" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1071" y="693" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1112" y="693" width="37" height="33" rx="4" fill="#203444"/>
+<text x="26" y="752" text-anchor="start">Satellite communications</text><text x="293" y="752">3</text>
+<rect x="333" y="730" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="374" y="730" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="415" y="730" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-703 Violet Hydra" data-group="exercise-world-satellite-communications"><title>TA-703 Violet Hydra · Caelum MEO Gateway</title><rect x="456" y="730" width="37" height="33" rx="4" fill="#385163"/>
+<text x="474" y="752" fill="#8fe6d2">U</text>
+</g>
+<rect x="497" y="730" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="538" y="730" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="579" y="730" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="620" y="730" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="661" y="730" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="702" y="730" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-710 Obsidian Jackal" data-group="exercise-world-satellite-communications"><title>TA-710 Obsidian Jackal · Anchor GEO VSAT</title><rect x="743" y="730" width="37" height="33" rx="4" fill="#385163"/>
+<text x="761" y="752" fill="#8fe6d2">U</text>
+</g>
+<rect x="784" y="730" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="825" y="730" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-713 Violet Hydra" data-group="exercise-world-satellite-communications"><title>TA-713 Violet Hydra · Swift LEO Mesh</title><rect x="866" y="730" width="37" height="33" rx="4" fill="#385163"/>
+<text x="884" y="752" fill="#8fe6d2">U</text>
+</g>
+<rect x="907" y="730" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="948" y="730" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="989" y="730" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1030" y="730" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1071" y="730" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1112" y="730" width="37" height="33" rx="4" fill="#203444"/>
+<text x="26" y="789" text-anchor="start">Satellite navigation</text><text x="293" y="789">3</text>
+<rect x="333" y="767" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="374" y="767" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="415" y="767" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="456" y="767" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="497" y="767" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-705 Cobalt Jackal" data-group="exercise-world-satellite-navigation"><title>TA-705 Cobalt Jackal · Waymark Navigation Service</title><rect x="538" y="767" width="37" height="33" rx="4" fill="#385163"/>
+<text x="556" y="789" fill="#ffd18c">S</text>
+</g>
+<rect x="579" y="767" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="620" y="767" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="661" y="767" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="702" y="767" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="743" y="767" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="784" y="767" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="825" y="767" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="866" y="767" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-714 Amber Drift" data-group="exercise-world-satellite-navigation"><title>TA-714 Amber Drift · Waymark Navigation Service</title><rect x="907" y="767" width="37" height="33" rx="4" fill="#385163"/>
+<text x="925" y="789" fill="#ffd18c">S</text>
+</g>
+<rect x="948" y="767" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="989" y="767" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-717 Ivory Rook" data-group="exercise-world-satellite-navigation"><title>TA-717 Ivory Rook · Waymark Navigation Service</title><rect x="1030" y="767" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1048" y="789" fill="#ffd18c">S</text>
+</g>
+<rect x="1071" y="767" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1112" y="767" width="37" height="33" rx="4" fill="#203444"/>
+<text x="26" y="826" text-anchor="start">Water supply</text><text x="293" y="826">3</text>
+<rect x="333" y="804" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="374" y="804" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="415" y="804" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="456" y="804" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="497" y="804" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="538" y="804" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="579" y="804" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="620" y="804" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="661" y="804" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="702" y="804" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="743" y="804" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="784" y="804" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-712 Crimson Rook" data-group="exercise-world-water-supply"><title>TA-712 Crimson Rook · Orinthia Water District</title><rect x="825" y="804" width="37" height="33" rx="4" fill="#385163"/>
+<text x="843" y="826" fill="#8fe6d2">U</text>
+</g>
+<rect x="866" y="804" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-714 Amber Drift" data-group="exercise-world-water-supply"><title>TA-714 Amber Drift · Neruva Water District</title><rect x="907" y="804" width="37" height="33" rx="4" fill="#385163"/>
+<text x="925" y="826" fill="#8fe6d2">U</text>
+</g>
+<rect x="948" y="804" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-716 Onyx Mantis" data-group="exercise-world-water-supply"><title>TA-716 Onyx Mantis · Ilyndor Water District</title><rect x="989" y="804" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1007" y="826" fill="#8fe6d2">U</text>
+</g>
+<rect x="1030" y="804" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1071" y="804" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1112" y="804" width="37" height="33" rx="4" fill="#203444"/>
+<text x="26" y="863" text-anchor="start">Air force</text><text x="293" y="863">2</text>
+<rect x="333" y="841" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="374" y="841" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="415" y="841" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="456" y="841" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="497" y="841" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="538" y="841" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="579" y="841" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="620" y="841" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="661" y="841" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="702" y="841" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="743" y="841" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-711 Silver Mantis" data-group="exercise-world-air-force"><title>TA-711 Silver Mantis · Caelum Air Service</title><rect x="784" y="841" width="37" height="33" rx="4" fill="#385163"/>
+<text x="802" y="863" fill="#8fe6d2">U</text>
+</g>
+<rect x="825" y="841" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="866" y="841" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="907" y="841" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="948" y="841" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="989" y="841" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-717 Ivory Rook" data-group="exercise-world-air-force"><title>TA-717 Ivory Rook · Copper Coast Air Service</title><rect x="1030" y="841" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1048" y="863" fill="#8fe6d2">U</text>
+</g>
+<rect x="1071" y="841" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1112" y="841" width="37" height="33" rx="4" fill="#203444"/>
+<text x="26" y="900" text-anchor="start">Electricity</text><text x="293" y="900">2</text>
+<g data-actor="TA-700 Obsidian Jackal" data-group="exercise-world-electricity"><title>TA-700 Obsidian Jackal · Northwind Farms</title><rect x="333" y="878" width="37" height="33" rx="4" fill="#385163"/>
+<text x="351" y="900" fill="#ffd18c">S</text>
+</g>
+<rect x="374" y="878" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="415" y="878" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="456" y="878" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="497" y="878" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="538" y="878" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="579" y="878" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="620" y="878" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="661" y="878" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="702" y="878" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-710 Obsidian Jackal" data-group="exercise-world-electricity"><title>TA-710 Obsidian Jackal · Northwind Farms</title><rect x="743" y="878" width="37" height="33" rx="4" fill="#385163"/>
+<text x="761" y="900" fill="#ffd18c">S</text>
+</g>
+<rect x="784" y="878" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="825" y="878" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="866" y="878" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="907" y="878" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="948" y="878" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="989" y="878" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1030" y="878" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1071" y="878" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1112" y="878" width="37" height="33" rx="4" fill="#203444"/>
+<text x="26" y="937" text-anchor="start">Licit drugs</text><text x="293" y="937">2</text>
+<rect x="333" y="915" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="374" y="915" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-702 Crimson Rook" data-group="exercise-world-licit-drugs"><title>TA-702 Crimson Rook · Aster Bay Therapeutics</title><rect x="415" y="915" width="37" height="33" rx="4" fill="#385163"/>
+<text x="433" y="937" fill="#8fe6d2">U</text>
+</g>
+<rect x="456" y="915" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="497" y="915" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="538" y="915" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="579" y="915" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="620" y="915" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="661" y="915" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="702" y="915" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="743" y="915" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="784" y="915" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="825" y="915" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="866" y="915" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="907" y="915" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="948" y="915" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="989" y="915" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-717 Ivory Rook" data-group="exercise-world-licit-drugs"><title>TA-717 Ivory Rook · Tidewell Medicines</title><rect x="1030" y="915" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1048" y="937" fill="#8fe6d2">U</text>
+</g>
+<rect x="1071" y="915" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1112" y="915" width="37" height="33" rx="4" fill="#203444"/>
+<text x="26" y="974" text-anchor="start">Navy</text><text x="293" y="974">2</text>
+<rect x="333" y="952" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="374" y="952" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="415" y="952" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="456" y="952" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-704 Amber Drift" data-group="exercise-world-navy"><title>TA-704 Amber Drift · Neruva Delta Navy</title><rect x="497" y="952" width="37" height="33" rx="4" fill="#385163"/>
+<text x="515" y="974" fill="#8fe6d2">U</text>
+</g>
+<rect x="538" y="952" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="579" y="952" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="620" y="952" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="661" y="952" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="702" y="952" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="743" y="952" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="784" y="952" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="825" y="952" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="866" y="952" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="907" y="952" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="948" y="952" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="989" y="952" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1030" y="952" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-718 Sable Hydra" data-group="exercise-world-navy"><title>TA-718 Sable Hydra · Soreth Northern Fleet</title><rect x="1071" y="952" width="37" height="33" rx="4" fill="#385163"/>
+<text x="1089" y="974" fill="#8fe6d2">U</text>
+</g>
+<rect x="1112" y="952" width="37" height="33" rx="4" fill="#203444"/>
+<text x="26" y="1011" text-anchor="start">Oil refining</text><text x="293" y="1011">2</text>
+<g data-actor="TA-700 Obsidian Jackal" data-group="exercise-world-oil-refining"><title>TA-700 Obsidian Jackal · Northhaven Refinery</title><rect x="333" y="989" width="37" height="33" rx="4" fill="#385163"/>
+<text x="351" y="1011" fill="#8fe6d2">U</text>
+</g>
+<rect x="374" y="989" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="415" y="989" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="456" y="989" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="497" y="989" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="538" y="989" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="579" y="989" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="620" y="989" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="661" y="989" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="702" y="989" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="743" y="989" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-711 Silver Mantis" data-group="exercise-world-oil-refining"><title>TA-711 Silver Mantis · Basin Refinery</title><rect x="784" y="989" width="37" height="33" rx="4" fill="#385163"/>
+<text x="802" y="1011" fill="#8fe6d2">U</text>
+</g>
+<rect x="825" y="989" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="866" y="989" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="907" y="989" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="948" y="989" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="989" y="989" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1030" y="989" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1071" y="989" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1112" y="989" width="37" height="33" rx="4" fill="#203444"/>
+<text x="26" y="1048" text-anchor="start">Seismic</text><text x="293" y="1048">2</text>
+<rect x="333" y="1026" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="374" y="1026" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="415" y="1026" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="456" y="1026" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="497" y="1026" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="538" y="1026" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="579" y="1026" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="620" y="1026" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="661" y="1026" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="702" y="1026" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="743" y="1026" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="784" y="1026" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-712 Crimson Rook" data-group="exercise-world-seismic"><title>TA-712 Crimson Rook · Sound Harbor Tide Gauge</title><rect x="825" y="1026" width="37" height="33" rx="4" fill="#385163"/>
+<text x="843" y="1048" fill="#8fe6d2">U</text>
+</g>
+<rect x="866" y="1026" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-714 Amber Drift" data-group="exercise-world-seismic"><title>TA-714 Amber Drift · Delta Shelf Seismometer</title><rect x="907" y="1026" width="37" height="33" rx="4" fill="#385163"/>
+<text x="925" y="1048" fill="#8fe6d2">U</text>
+</g>
+<rect x="948" y="1026" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="989" y="1026" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1030" y="1026" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1071" y="1026" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1112" y="1026" width="37" height="33" rx="4" fill="#203444"/>
+<text x="26" y="1085" text-anchor="start">Space force</text><text x="293" y="1085">2</text>
+<rect x="333" y="1063" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="374" y="1063" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="415" y="1063" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="456" y="1063" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="497" y="1063" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-705 Cobalt Jackal" data-group="exercise-world-space-force"><title>TA-705 Cobalt Jackal · Asterin Orbital Service</title><rect x="538" y="1063" width="37" height="33" rx="4" fill="#385163"/>
+<text x="556" y="1085" fill="#ffd18c">S</text>
+</g>
+<rect x="579" y="1063" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="620" y="1063" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="661" y="1063" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="702" y="1063" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-710 Obsidian Jackal" data-group="exercise-world-space-force"><title>TA-710 Obsidian Jackal · Asterin Orbital Service</title><rect x="743" y="1063" width="37" height="33" rx="4" fill="#385163"/>
+<text x="761" y="1085" fill="#ffd18c">S</text>
+</g>
+<rect x="784" y="1063" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="825" y="1063" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="866" y="1063" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="907" y="1063" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="948" y="1063" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="989" y="1063" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1030" y="1063" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1071" y="1063" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1112" y="1063" width="37" height="33" rx="4" fill="#203444"/>
+<text x="26" y="1122" text-anchor="start">Coast guard</text><text x="293" y="1122">1</text>
+<rect x="333" y="1100" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="374" y="1100" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="415" y="1100" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="456" y="1100" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="497" y="1100" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="538" y="1100" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="579" y="1100" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-707 Ivory Rook" data-group="exercise-world-coast-guard"><title>TA-707 Ivory Rook · Brinax Maritime Safety Guard</title><rect x="620" y="1100" width="37" height="33" rx="4" fill="#385163"/>
+<text x="638" y="1122" fill="#8fe6d2">U</text>
+</g>
+<rect x="661" y="1100" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="702" y="1100" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="743" y="1100" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="784" y="1100" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="825" y="1100" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="866" y="1100" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="907" y="1100" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="948" y="1100" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="989" y="1100" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1030" y="1100" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1071" y="1100" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1112" y="1100" width="37" height="33" rx="4" fill="#203444"/>
+<text x="26" y="1159" text-anchor="start">Marines</text><text x="293" y="1159">1</text>
+<rect x="333" y="1137" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="374" y="1137" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-702 Crimson Rook" data-group="exercise-world-marines"><title>TA-702 Crimson Rook · Sound Marines Group</title><rect x="415" y="1137" width="37" height="33" rx="4" fill="#385163"/>
+<text x="433" y="1159" fill="#8fe6d2">U</text>
+</g>
+<rect x="456" y="1137" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="497" y="1137" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="538" y="1137" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="579" y="1137" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="620" y="1137" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="661" y="1137" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="702" y="1137" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="743" y="1137" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="784" y="1137" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="825" y="1137" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="866" y="1137" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="907" y="1137" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="948" y="1137" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="989" y="1137" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1030" y="1137" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1071" y="1137" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1112" y="1137" width="37" height="33" rx="4" fill="#203444"/>
+<text x="26" y="1196" text-anchor="start">Military aviation</text><text x="293" y="1196">1</text>
+<rect x="333" y="1174" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="374" y="1174" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="415" y="1174" width="37" height="33" rx="4" fill="#203444"/>
+<g data-actor="TA-703 Violet Hydra" data-group="exercise-world-military-aviation"><title>TA-703 Violet Hydra · High Mesa Air Base</title><rect x="456" y="1174" width="37" height="33" rx="4" fill="#385163"/>
+<text x="474" y="1196" fill="#8fe6d2">U</text>
+</g>
+<rect x="497" y="1174" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="538" y="1174" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="579" y="1174" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="620" y="1174" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="661" y="1174" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="702" y="1174" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="743" y="1174" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="784" y="1174" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="825" y="1174" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="866" y="1174" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="907" y="1174" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="948" y="1174" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="989" y="1174" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1030" y="1174" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1071" y="1174" width="37" height="33" rx="4" fill="#203444"/>
+<rect x="1112" y="1174" width="37" height="33" rx="4" fill="#203444"/>
+</g><text x="26" y="1261" font-size="16">Columns show TA numbers. Each letter represents one record. Blank cells have no assignment.</text>
 </svg>
