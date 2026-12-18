@@ -805,19 +805,38 @@ class RelationshipTests(unittest.TestCase):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
         nodes = data["nodes"]
         advisories = {u: n for u, n in nodes.items() if n["group"] == generate.VULNERABILITIES}
-        self.assertEqual(Counter(n["kind"] for n in advisories.values()), {"software": 6, "hardware": 6})
+        self.assertEqual(Counter(n["kind"] for n in advisories.values()), {"software": 7, "hardware": 6})
         refs = defaultdict(set)
         for src, role, dst in data["edges"]:
             if src in advisories:
                 refs[role].add(dst)
         self.assertEqual(refs["mentions"], {u for u, n in nodes.items() if n["group"] == generate.ACTORS})
-        self.assertEqual(len(refs["references"]), 24)
+        self.assertEqual(len(refs["references"]), 26)
+        self.assertEqual(len(refs["associated-with"]), 24)
+        self.assertEqual(len(refs["examines"]), 22)
+        self.assertEqual([nodes[t]["code"] for t in refs["observed-at"]], ["RC-03"])
         self.assertEqual(len(refs["affects"]), 6)
         files = generate.vulnerability_views(data)
         chart = ElementTree.fromstring(files["vulnerabilities.svg"])
         self.assertCountEqual([row.get("data-gcve") for row in chart.findall(".//*[@data-gcve]")],
                               [n["code"] for n in advisories.values()])
         self.assertIn(files["vulnerabilities.svg"], files["vulnerabilities.html"])
+
+        rows = json.loads(files["vulnerabilities.html"].split('id="data">')[1].split('</script>')[0])
+        for row in rows:
+            self.assertEqual(len(row["cases"]), 2)
+            for case in row["cases"]:
+                incident = nodes[case["uuid"]]
+                self.assertEqual(case["dns_uuid"], incident["dns_target"])
+                self.assertEqual(case["observation"], incident["observation"])
+                self.assertIn((case["uuid"], "part-of", case["campaign_uuid"]), data["edges"])
+                self.assertIn((case["campaign_uuid"], "targets", case["dns_uuid"]), data["edges"])
+        lumen = next(r for r in rows if r["product"] == "Lumen L4 CPU")
+        self.assertEqual([(nodes[c["dns_uuid"]]["code"], c["dns_status"]) for c in lumen["cases"]],
+                         [("RI-01", "degraded"), ("RI-01", "normal")])
+        shoal = next(r for r in rows if r["product"] == "Shoal Recursor")
+        self.assertEqual([(c["code"], c["campaign_code"], c["deployed"], c["version"]) for c in shoal["cases"]],
+                         [("INC-2025-0036", "NC-15", False, "4.7.0"), ("INC-2025-0050", "NC-04", True, "4.7.1")])
 
     def test_vulnerability_errors(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
@@ -832,6 +851,7 @@ class RelationshipTests(unittest.TestCase):
             ("gcve-id", "GCVE-0-2025-00001", "GCVE ID"),
             ("gcve-id", "GCVE-65534-2024-00001", "GCVE ID"),
             ("published-date", "2025-01-01", "precedes incident"),
+            ("dns-review", " ", "dns-review"),
             ("fixed-version", first["meta"]["affected-version"][0], "invalid versions"),
         ]:
             with self.subTest(field=field, value=value):
@@ -843,11 +863,29 @@ class RelationshipTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "duplicate GCVE"):
             generate.check_vulnerabilities([first, first], nodes, edges, metadata)
         for role, error in [("references", "incident references"), ("mentions", "advisory relationships"),
+                            ("examines", "advisory relationships"), ("observed-at", "advisory relationships"),
                             ("associated-with", "advisory relationships"), ("affects", "microelectronics product")]:
             with self.subTest(role=role):
                 changed = [e for e in edges if nodes[e[0]]["group"] != generate.VULNERABILITIES or e[1] != role]
                 with self.assertRaisesRegex(ValueError, error):
                     generate.check_vulnerabilities(entries, nodes, changed, metadata)
+
+        shoal = next(entry for entry in entries if "supplier" in entry["meta"])
+        for field, value, error in [
+            ("deployment-incident", "INC-2025-0002", "must be a cited case"),
+            ("deployment-incident", "INC-2025-0036", "advisory relationships"),
+            ("comparison-version", "4.7.1", "comparison version"),
+            ("deployment-evidence", " ", "deployment-evidence"),
+        ]:
+            with self.subTest(field=field, value=value):
+                changed = dict(shoal, meta={**shoal["meta"], field: [value]})
+                with self.assertRaisesRegex(ValueError, error):
+                    generate.check_vulnerabilities([changed], nodes, edges, metadata)
+        other = next(uid for uid, node in nodes.items() if node.get("code") == "RC-08")
+        swapped = [(src, role, other if src == shoal["uuid"] and role == "observed-at" else dst)
+                   for src, role, dst in edges]
+        with self.assertRaisesRegex(ValueError, "advisory relationships"):
+            generate.check_vulnerabilities([shoal], nodes, swapped, metadata)
 
     def test_media_review_register(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
