@@ -27,6 +27,29 @@ python3 scripts/rotate_nacre.py --output images/planet_nacre_rotation.mp4
 
 For a looping GIF, run `python3 scripts/rotate_nacre.py --output nacre.gif --size 320 --seconds 12 --fps 10`. The default video is 768 × 768 pixels at 24 frames per second. Use `--tilt 0` to keep north upright. The default 10° tilt and the rotation speed are presentation choices.
 
+## Country name pronunciation
+
+Use these suggested English pronunciations for briefings and radio calls. Stress the syllables in **bold capitals**. For example, stress the middle syllable of nuh-**ROO**-vuh in both Neruva and Neruva Prime.
+
+The **th** in Soreth, Orinthia and Thyros sounds like the **th** in *thin*. The first syllable of Caelum rhymes with *day*. The last column gives the full name in the International Phonetic Alphabet (IPA).
+
+| Country | Say it aloud | IPA |
+|---|---|---|
+| Asterin Union | **AS**-tuh-rin **YOO**-nyuhn | /ˈæs.tə.ɹɪn ˈjuːn.jən/ |
+| Soreth Dominion | **SORE**-eth duh-**MIN**-yuhn | /ˈsɔɹ.ɛθ dəˈmɪn.jən/ |
+| Caelum Protectorate | **KAY**-luhm pruh-**TEK**-tuh-ruht | /ˈkeɪ.ləm pɹəˈtɛk.tə.ɹət/ |
+| Orinthia | oh-**RIN**-thee-uh | /oʊˈɹɪn.θi.ə/ |
+| Velkar Republic | **VEL**-kar rih-**PUB**-lik | /ˈvɛl.kɑɹ ɹɪˈpʌb.lɪk/ |
+| Thyros Commonwealth | **THIGH**-ross **KOM**-uhn-welth | /ˈθaɪ.ɹɑs ˈkɑ.mən.wɛlθ/ |
+| Ilyndor | ih-**LIN**-dor | /ɪˈlɪn.dɔɹ/ |
+| Neruva Federation | nuh-**ROO**-vuh fed-uh-**RAY**-shuhn | /nəˈɹuː.və ˌfɛd.əˈɹeɪ.ʃən/ |
+| Brinax Collective | **BRIN**-aks kuh-**LEK**-tiv | /ˈbɹɪn.æks kəˈlɛk.tɪv/ |
+| Quenari League | kweh-**NAH**-ree **LEEG** | /kwɛˈnɑ.ɹi liːɡ/ |
+
+**Practice call.** In the [ferry exercise](../extensions/transport/README.md#exercise-case--a-ferry-berth-closes), a dispatcher could say “Take the ferry from Orinthia to Brinax, then the coach to Neruva.”
+
+Read it aloud as “Take the ferry from oh-**RIN**-thee-uh to **BRIN**-aks, then the coach to nuh-**ROO**-vuh.”
+
 ## Coordinate reference
 
 `nacre-atlas-v2` is a fictional latitude and longitude grid on Nacre. GeoJSON positions use `[longitude, latitude]` in decimal degrees, with east and north positive. Veyra depths are separate properties in kilometres below the local surface. The coordinate convention is familiar to GIS tools. The basemap and positions belong to Nacre.
