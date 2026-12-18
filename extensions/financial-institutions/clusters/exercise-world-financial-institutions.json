@@ -1,0 +1,1965 @@
+{
+  "authors": [
+    "MISP Project"
+  ],
+  "category": "context",
+  "description": "Fictional banks, payment processors, settlement, supervisors and the banking association on Nacre. Finance CSIRT and the financial ISAC distinguish service bulletins from restricted anti-money-laundering reviews.",
+  "name": "Synthetic Exercise World - Financial Institutions",
+  "source": "https://github.com/MISP/Synthetic-Exercise-World-Format",
+  "type": "exercise-world-financial-institutions",
+  "uuid": "cc0c6621-4375-5f67-b724-10124febf823",
+  "values": [
+    {
+      "description": "The ten banks pool sector training and sponsor a common incident sharing centre. The association has no supervisory powers.",
+      "meta": {
+        "entity-type": [
+          "banking-association"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "FA-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f8c3cd70-7592-5ebe-be09-466ca51a4157",
+          "type": "sponsors"
+        }
+      ],
+      "uuid": "264f3bed-c431-52fd-8e3a-1cbb25c208e0",
+      "value": "FA-01 · Nacre Banking Association"
+    },
+    {
+      "description": "The sector team coordinates with national CERTs and infrastructure responders. It prepares service continuity notices for the financial ISAC.",
+      "meta": {
+        "entity-type": [
+          "sector-csirt"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "SC-07"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response-id": [
+          "SC-07"
+        ],
+        "sector-extension": [
+          "financial-institutions"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f8c3cd70-7592-5ebe-be09-466ca51a4157",
+          "type": "operator-of"
+        },
+        {
+          "dest-uuid": "f8c3cd70-7592-5ebe-be09-466ca51a4157",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "8fc81e30-3d2c-5704-a2c5-6de388d3641b",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "9a34b0dc-e619-5575-917f-fcfe3539bc71",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "269a0093-43dd-5e27-ba50-0e92c287ddc3",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "7c3d8883-0793-5e7a-a543-4f65242a1a28",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "0d6d379c-ef61-5e4c-aa8b-ea12c5534c98",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "89d5bc5d-c39f-515e-9869-64d0408ffbc1",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "8e6329f3-ecd7-5d80-a4c0-52016ebfd02a",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "147c9def-3f11-5b4f-a836-070f06798a62",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "dfbfcf47-a48a-5af8-bd0d-1a6ad4450c32",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "53d6badc-fd64-5c22-8283-ee5a57cccc35",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
+          "type": "coordinates-with"
+        }
+      ],
+      "uuid": "41b29650-b552-594d-926b-8bd859bc44ae",
+      "value": "SC-07 · Finance CSIRT"
+    },
+    {
+      "description": "The finance team and fourteen financial operators exchange service continuity bulletins. The community receives no restricted AML reviews.",
+      "meta": {
+        "audience": [
+          "member teams"
+        ],
+        "community-type": [
+          "sector ISAC"
+        ],
+        "entity-type": [
+          "sharing-community"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "IX-07"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response-id": [
+          "IX-07"
+        ],
+        "sharing-status": [
+          "aligned",
+          "retained",
+          "revised"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "41b29650-b552-594d-926b-8bd859bc44ae",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "70051a34-e209-516e-8307-327c88311538",
+          "type": "shares"
+        },
+        {
+          "dest-uuid": "0c366d09-e114-5b10-ab28-40784ebafffb",
+          "type": "shares"
+        }
+      ],
+      "uuid": "f8c3cd70-7592-5ebe-be09-466ca51a4157",
+      "value": "IX-07 · Nacre Financial ISAC"
+    },
+    {
+      "description": "The authority supervises financial operators based in Asterin Union. Its restricted review desk receives bank findings on possible money laundering.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Asterin Union",
+        "entity-type": [
+          "financial-regulator"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "FR-01"
+        ],
+        "geographic-feature-id": [
+          "cb97ba71-e477-4acb-9470-10f3e6c9e1a9"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "c1395682-afd9-5e4e-a945-447e2ba38ef2",
+          "type": "regulates"
+        }
+      ],
+      "uuid": "cfe290dc-a628-578d-abc7-0f4a1ad5fc74",
+      "value": "FR-01 · Asterin Financial Authority"
+    },
+    {
+      "description": "The authority supervises financial operators based in Soreth Dominion. Its restricted review desk receives bank findings on possible money laundering.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Soreth Dominion",
+        "entity-type": [
+          "financial-regulator"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "FR-02"
+        ],
+        "geographic-feature-id": [
+          "c4be7f53-6d08-4472-8480-49ccb7946e78"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "c569617a-eec7-5f37-8e5a-598a2ead4aae",
+          "type": "regulates"
+        }
+      ],
+      "uuid": "6bc575b3-a468-5dc3-9b14-0bd000b8e636",
+      "value": "FR-02 · Soreth Financial Authority"
+    },
+    {
+      "description": "The authority supervises financial operators based in Caelum Protectorate. Its restricted review desk receives bank findings on possible money laundering.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Caelum Protectorate",
+        "entity-type": [
+          "financial-regulator"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "FR-03"
+        ],
+        "geographic-feature-id": [
+          "4a600b9f-b843-446f-a234-415aded47e1b"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "cb2cbafc-40d3-5903-a80f-734699810f9b",
+          "type": "regulates"
+        },
+        {
+          "dest-uuid": "40e99bc0-1cb0-5b97-b709-e1bf997df588",
+          "type": "regulates"
+        }
+      ],
+      "uuid": "7708628d-72f4-50b7-8bbc-37db0e7aaf4e",
+      "value": "FR-03 · Caelum Financial Authority"
+    },
+    {
+      "description": "The authority supervises financial operators based in Orinthia. Its restricted review desk receives bank findings on possible money laundering.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Orinthia",
+        "entity-type": [
+          "financial-regulator"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "FR-04"
+        ],
+        "geographic-feature-id": [
+          "74d2286a-1b87-4984-8dd1-c5bd466ecca5"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "464c8f67-aab2-5d1b-9c9c-97e72e46ddd5",
+          "type": "regulates"
+        }
+      ],
+      "uuid": "0ebac4d7-1758-5def-95d6-1233f12fa5c1",
+      "value": "FR-04 · Orinthia Financial Authority"
+    },
+    {
+      "description": "The authority supervises financial operators based in Velkar Republic. Its restricted review desk receives bank findings on possible money laundering.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Velkar Republic",
+        "entity-type": [
+          "financial-regulator"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "FR-05"
+        ],
+        "geographic-feature-id": [
+          "e4cd09cc-7be7-46ef-8989-5b9a812b49fe"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "a07e7ca1-8fa4-54bf-80cc-7b6644228379",
+          "type": "regulates"
+        },
+        {
+          "dest-uuid": "b38991f6-0377-5de7-a26b-6f70f32fbd0b",
+          "type": "regulates"
+        },
+        {
+          "dest-uuid": "0d20588a-330e-5287-b034-1bf679b552b4",
+          "type": "regulates"
+        }
+      ],
+      "uuid": "ac6055a0-c665-53cd-b787-d875f50f8977",
+      "value": "FR-05 · Velkar Financial Authority"
+    },
+    {
+      "description": "The authority supervises financial operators based in Thyros Commonwealth. Its restricted review desk receives bank findings on possible money laundering.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Thyros Commonwealth",
+        "entity-type": [
+          "financial-regulator"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "FR-06"
+        ],
+        "geographic-feature-id": [
+          "970fd807-b09e-4379-9a44-bebc5d0b9869"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "5d4556dd-ee8d-5d2f-9a8e-a06a7a335fc1",
+          "type": "regulates"
+        }
+      ],
+      "uuid": "9e28efca-acb7-560f-9337-b3d9b4c6bed4",
+      "value": "FR-06 · Thyros Financial Authority"
+    },
+    {
+      "description": "The authority supervises financial operators based in Ilyndor. Its restricted review desk receives bank findings on possible money laundering.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Ilyndor",
+        "entity-type": [
+          "financial-regulator"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "FR-07"
+        ],
+        "geographic-feature-id": [
+          "1e875520-fb3e-4d26-a982-44a5fb7f9375"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "5e201bd3-e311-51c0-9a47-ead2ad755c2f",
+          "type": "regulates"
+        }
+      ],
+      "uuid": "21067771-24c4-5816-8707-d7862a751966",
+      "value": "FR-07 · Ilyndor Financial Authority"
+    },
+    {
+      "description": "The authority supervises financial operators based in Neruva Federation. Its restricted review desk receives bank findings on possible money laundering.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Neruva Federation",
+        "entity-type": [
+          "financial-regulator"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "FR-08"
+        ],
+        "geographic-feature-id": [
+          "cfe1b22e-38b5-4077-bb90-b2bc5fedb965"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "2f7e3dbc-06d8-59d9-932e-42411bc584f3",
+          "type": "regulates"
+        },
+        {
+          "dest-uuid": "4fe6cd0f-6340-5cd4-9f7d-f9b60ed9f781",
+          "type": "regulates"
+        }
+      ],
+      "uuid": "0c76e163-2b3a-5cc0-b1be-4da0099b576b",
+      "value": "FR-08 · Neruva Financial Authority"
+    },
+    {
+      "description": "The authority supervises financial operators based in Brinax Collective. Its restricted review desk receives bank findings on possible money laundering.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Brinax Collective",
+        "entity-type": [
+          "financial-regulator"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "FR-09"
+        ],
+        "geographic-feature-id": [
+          "91f273f8-66c0-446f-bdb2-4233fd0c55ef"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "a1e358f9-9aab-5aec-bfbe-40b7b4bcc226",
+          "type": "regulates"
+        }
+      ],
+      "uuid": "e763f7ad-1625-5bcc-b427-eaa1dd5e1662",
+      "value": "FR-09 · Brinax Financial Authority"
+    },
+    {
+      "description": "The authority supervises financial operators based in Quenari League. Its restricted review desk receives bank findings on possible money laundering.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Quenari League",
+        "entity-type": [
+          "financial-regulator"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "FR-10"
+        ],
+        "geographic-feature-id": [
+          "54670ad5-49fe-4d0c-8a81-84b06a8b5050"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "da0a406f-7ce7-5aac-b2f8-5a6f06b05844",
+          "type": "regulates"
+        }
+      ],
+      "uuid": "2db87a43-32bf-5e76-8b32-f880457a2a7a",
+      "value": "FR-10 · Quenari Financial Authority"
+    },
+    {
+      "description": "The settlement operator reconciles the three processors’ net positions and issues a common closing statement.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Velkar Republic",
+        "entity-type": [
+          "settlement-system"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "ST-01"
+        ],
+        "financial-tags": [
+          "financial:categories-and-types-of-services=\"financial-market-infrastructure\"",
+          "financial:services=\"settlement\"",
+          "financial:services=\"collateral-management\"",
+          "financial:online-exposition=\"crucial\""
+        ],
+        "geographic-feature-id": [
+          "e4cd09cc-7be7-46ef-8989-5b9a812b49fe"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "operates-from"
+        },
+        {
+          "dest-uuid": "ac6055a0-c665-53cd-b787-d875f50f8977",
+          "type": "regulated-by"
+        },
+        {
+          "dest-uuid": "f8c3cd70-7592-5ebe-be09-466ca51a4157",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "9a34b0dc-e619-5575-917f-fcfe3539bc71",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "28daddab-1f7e-4116-a8ce-285dd3bb2a8d",
+          "type": "models-role-of"
+        }
+      ],
+      "uuid": "a07e7ca1-8fa4-54bf-80cc-7b6644228379",
+      "value": "ST-01 · HelixForge Settlement"
+    },
+    {
+      "description": "Validates retail payment batches and distributes status reports to four member banks.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Velkar Republic",
+        "entity-type": [
+          "payment-processor"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "PP-01"
+        ],
+        "financial-tags": [
+          "financial:categories-and-types-of-services=\"e-money-and-payment\"",
+          "financial:services=\"payment-services\"",
+          "financial:online-exposition=\"crucial\""
+        ],
+        "geographic-feature-id": [
+          "e4cd09cc-7be7-46ef-8989-5b9a812b49fe"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "operates-from"
+        },
+        {
+          "dest-uuid": "ac6055a0-c665-53cd-b787-d875f50f8977",
+          "type": "regulated-by"
+        },
+        {
+          "dest-uuid": "f8c3cd70-7592-5ebe-be09-466ca51a4157",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "9a34b0dc-e619-5575-917f-fcfe3539bc71",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "8cccd3e0-3ade-48c8-83b9-b09523ddec00",
+          "type": "models-role-of"
+        },
+        {
+          "dest-uuid": "a07e7ca1-8fa4-54bf-80cc-7b6644228379",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "30b4cbe6-10ed-5f00-a81b-4de48a1b659c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c1395682-afd9-5e4e-a945-447e2ba38ef2",
+          "type": "processes-payments-for"
+        },
+        {
+          "dest-uuid": "0d20588a-330e-5287-b034-1bf679b552b4",
+          "type": "processes-payments-for"
+        },
+        {
+          "dest-uuid": "5d4556dd-ee8d-5d2f-9a8e-a06a7a335fc1",
+          "type": "processes-payments-for"
+        },
+        {
+          "dest-uuid": "5e201bd3-e311-51c0-9a47-ead2ad755c2f",
+          "type": "processes-payments-for"
+        }
+      ],
+      "uuid": "b38991f6-0377-5de7-a26b-6f70f32fbd0b",
+      "value": "PP-01 · HelixMatrix Payments"
+    },
+    {
+      "description": "Provides merchant acceptance and point-of-sale processing for three banks.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Caelum Protectorate",
+        "entity-type": [
+          "payment-processor"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "PP-02"
+        ],
+        "financial-tags": [
+          "financial:categories-and-types-of-services=\"e-money-and-payment\"",
+          "financial:services=\"payment-services\"",
+          "financial:online-exposition=\"crucial\"",
+          "financial:physical-presence=\"pos\""
+        ],
+        "geographic-feature-id": [
+          "4a600b9f-b843-446f-a234-415aded47e1b"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "operates-from"
+        },
+        {
+          "dest-uuid": "7708628d-72f4-50b7-8bbc-37db0e7aaf4e",
+          "type": "regulated-by"
+        },
+        {
+          "dest-uuid": "f8c3cd70-7592-5ebe-be09-466ca51a4157",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "7c3d8883-0793-5e7a-a543-4f65242a1a28",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "a07e7ca1-8fa4-54bf-80cc-7b6644228379",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "9547d310-1b5d-554f-95d7-1c1e2b223adb",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c569617a-eec7-5f37-8e5a-598a2ead4aae",
+          "type": "processes-payments-for"
+        },
+        {
+          "dest-uuid": "40e99bc0-1cb0-5b97-b709-e1bf997df588",
+          "type": "processes-payments-for"
+        },
+        {
+          "dest-uuid": "464c8f67-aab2-5d1b-9c9c-97e72e46ddd5",
+          "type": "processes-payments-for"
+        }
+      ],
+      "uuid": "cb2cbafc-40d3-5903-a80f-734699810f9b",
+      "value": "PP-02 · RidgePay"
+    },
+    {
+      "description": "Connects three banks to the regional electronic money and transfer service.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Neruva Federation",
+        "entity-type": [
+          "payment-processor"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "PP-03"
+        ],
+        "financial-tags": [
+          "financial:categories-and-types-of-services=\"e-money-and-payment\"",
+          "financial:services=\"payment-services\"",
+          "financial:online-exposition=\"crucial\""
+        ],
+        "geographic-feature-id": [
+          "cfe1b22e-38b5-4077-bb90-b2bc5fedb965"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "operates-from"
+        },
+        {
+          "dest-uuid": "0c76e163-2b3a-5cc0-b1be-4da0099b576b",
+          "type": "regulated-by"
+        },
+        {
+          "dest-uuid": "f8c3cd70-7592-5ebe-be09-466ca51a4157",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "0d6d379c-ef61-5e4c-aa8b-ea12c5534c98",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "a07e7ca1-8fa4-54bf-80cc-7b6644228379",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "a8a57b75-e769-5ba1-b6b2-fdff1caa2b30",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "4fe6cd0f-6340-5cd4-9f7d-f9b60ed9f781",
+          "type": "processes-payments-for"
+        },
+        {
+          "dest-uuid": "a1e358f9-9aab-5aec-bfbe-40b7b4bcc226",
+          "type": "processes-payments-for"
+        },
+        {
+          "dest-uuid": "da0a406f-7ce7-5aac-b2f8-5a6f06b05844",
+          "type": "processes-payments-for"
+        }
+      ],
+      "uuid": "2f7e3dbc-06d8-59d9-932e-42411bc584f3",
+      "value": "PP-03 · Estuary Switch"
+    },
+    {
+      "description": "Handles payroll deposits for northern communities.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Asterin Union",
+        "entity-type": [
+          "bank"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "BK-01"
+        ],
+        "financial-tags": [
+          "financial:categories-and-types-of-services=\"banking\"",
+          "financial:categories-and-types-of-services=\"retail\"",
+          "financial:services=\"credit-granting\"",
+          "financial:services=\"deposit-management\"",
+          "financial:services=\"payment-services\"",
+          "financial:online-exposition=\"extended\"",
+          "financial:physical-presence=\"atm\"",
+          "financial:geographical-footprint=\"client-coverage-local\""
+        ],
+        "geographic-feature-id": [
+          "cb97ba71-e477-4acb-9470-10f3e6c9e1a9"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "operates-from"
+        },
+        {
+          "dest-uuid": "cfe290dc-a628-578d-abc7-0f4a1ad5fc74",
+          "type": "regulated-by"
+        },
+        {
+          "dest-uuid": "f8c3cd70-7592-5ebe-be09-466ca51a4157",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "8fc81e30-3d2c-5704-a2c5-6de388d3641b",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "b38991f6-0377-5de7-a26b-6f70f32fbd0b",
+          "type": "uses-payment-processor"
+        },
+        {
+          "dest-uuid": "264f3bed-c431-52fd-8e3a-1cbb25c208e0",
+          "type": "member-of"
+        }
+      ],
+      "uuid": "c1395682-afd9-5e4e-a945-447e2ba38ef2",
+      "value": "BK-01 · North Gate Bank"
+    },
+    {
+      "description": "Runs a local savings and credit service for polar settlements.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Soreth Dominion",
+        "entity-type": [
+          "bank"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "BK-02"
+        ],
+        "financial-tags": [
+          "financial:categories-and-types-of-services=\"banking\"",
+          "financial:categories-and-types-of-services=\"retail\"",
+          "financial:services=\"credit-granting\"",
+          "financial:services=\"deposit-management\"",
+          "financial:services=\"payment-services\"",
+          "financial:online-exposition=\"extended\"",
+          "financial:physical-presence=\"atm\"",
+          "financial:geographical-footprint=\"client-coverage-local\""
+        ],
+        "geographic-feature-id": [
+          "c4be7f53-6d08-4472-8480-49ccb7946e78"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "operates-from"
+        },
+        {
+          "dest-uuid": "6bc575b3-a468-5dc3-9b14-0bd000b8e636",
+          "type": "regulated-by"
+        },
+        {
+          "dest-uuid": "f8c3cd70-7592-5ebe-be09-466ca51a4157",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "dfbfcf47-a48a-5af8-bd0d-1a6ad4450c32",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "cb2cbafc-40d3-5903-a80f-734699810f9b",
+          "type": "uses-payment-processor"
+        },
+        {
+          "dest-uuid": "264f3bed-c431-52fd-8e3a-1cbb25c208e0",
+          "type": "member-of"
+        }
+      ],
+      "uuid": "c569617a-eec7-5f37-8e5a-598a2ead4aae",
+      "value": "BK-02 · Tundra Mutual"
+    },
+    {
+      "description": "Safekeeps securities and reconciles distributions for institutional clients.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Caelum Protectorate",
+        "entity-type": [
+          "bank"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "BK-03"
+        ],
+        "financial-tags": [
+          "financial:categories-and-types-of-services=\"banking\"",
+          "financial:categories-and-types-of-services=\"custodian-banking\"",
+          "financial:services=\"custodian-banking\"",
+          "financial:services=\"payment-services\"",
+          "financial:online-exposition=\"crucial\"",
+          "financial:geographical-footprint=\"client-coverage-local\""
+        ],
+        "geographic-feature-id": [
+          "4a600b9f-b843-446f-a234-415aded47e1b"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "operates-from"
+        },
+        {
+          "dest-uuid": "7708628d-72f4-50b7-8bbc-37db0e7aaf4e",
+          "type": "regulated-by"
+        },
+        {
+          "dest-uuid": "f8c3cd70-7592-5ebe-be09-466ca51a4157",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "7c3d8883-0793-5e7a-a543-4f65242a1a28",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "cb2cbafc-40d3-5903-a80f-734699810f9b",
+          "type": "uses-payment-processor"
+        },
+        {
+          "dest-uuid": "264f3bed-c431-52fd-8e3a-1cbb25c208e0",
+          "type": "member-of"
+        }
+      ],
+      "uuid": "40e99bc0-1cb0-5b97-b709-e1bf997df588",
+      "value": "BK-03 · Plateau Custody Bank"
+    },
+    {
+      "description": "Provides private banking and investment services across the archipelago.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Orinthia",
+        "entity-type": [
+          "bank"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "BK-04"
+        ],
+        "financial-tags": [
+          "financial:categories-and-types-of-services=\"banking\"",
+          "financial:categories-and-types-of-services=\"private\"",
+          "financial:services=\"deposit-management\"",
+          "financial:services=\"investment-services\"",
+          "financial:services=\"payment-services\"",
+          "financial:online-exposition=\"crucial\"",
+          "financial:geographical-footprint=\"client-coverage-local\""
+        ],
+        "geographic-feature-id": [
+          "74d2286a-1b87-4984-8dd1-c5bd466ecca5"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "operates-from"
+        },
+        {
+          "dest-uuid": "0ebac4d7-1758-5def-95d6-1233f12fa5c1",
+          "type": "regulated-by"
+        },
+        {
+          "dest-uuid": "f8c3cd70-7592-5ebe-be09-466ca51a4157",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "269a0093-43dd-5e27-ba50-0e92c287ddc3",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "cb2cbafc-40d3-5903-a80f-734699810f9b",
+          "type": "uses-payment-processor"
+        },
+        {
+          "dest-uuid": "264f3bed-c431-52fd-8e3a-1cbb25c208e0",
+          "type": "member-of"
+        }
+      ],
+      "uuid": "464c8f67-aab2-5d1b-9c9c-97e72e46ddd5",
+      "value": "BK-04 · Sound Bank"
+    },
+    {
+      "description": "Provides household deposits, credit and payments in the Velkar basin.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Velkar Republic",
+        "entity-type": [
+          "bank"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "BK-05"
+        ],
+        "financial-tags": [
+          "financial:categories-and-types-of-services=\"banking\"",
+          "financial:categories-and-types-of-services=\"retail\"",
+          "financial:services=\"credit-granting\"",
+          "financial:services=\"deposit-management\"",
+          "financial:services=\"payment-services\"",
+          "financial:online-exposition=\"extended\"",
+          "financial:physical-presence=\"atm\"",
+          "financial:geographical-footprint=\"client-coverage-local\""
+        ],
+        "geographic-feature-id": [
+          "e4cd09cc-7be7-46ef-8989-5b9a812b49fe"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "operates-from"
+        },
+        {
+          "dest-uuid": "ac6055a0-c665-53cd-b787-d875f50f8977",
+          "type": "regulated-by"
+        },
+        {
+          "dest-uuid": "f8c3cd70-7592-5ebe-be09-466ca51a4157",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "9a34b0dc-e619-5575-917f-fcfe3539bc71",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "df601e63-1a5f-4cec-a071-152f1c62f310",
+          "type": "models-role-of"
+        },
+        {
+          "dest-uuid": "b38991f6-0377-5de7-a26b-6f70f32fbd0b",
+          "type": "uses-payment-processor"
+        },
+        {
+          "dest-uuid": "264f3bed-c431-52fd-8e3a-1cbb25c208e0",
+          "type": "member-of"
+        }
+      ],
+      "uuid": "0d20588a-330e-5287-b034-1bf679b552b4",
+      "value": "BK-05 · HelixCore Bank"
+    },
+    {
+      "description": "Provides working capital and payroll accounts for local employers.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Thyros Commonwealth",
+        "entity-type": [
+          "bank"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "BK-06"
+        ],
+        "financial-tags": [
+          "financial:categories-and-types-of-services=\"banking\"",
+          "financial:categories-and-types-of-services=\"retail\"",
+          "financial:services=\"credit-granting\"",
+          "financial:services=\"deposit-management\"",
+          "financial:services=\"payment-services\"",
+          "financial:online-exposition=\"extended\"",
+          "financial:physical-presence=\"atm\"",
+          "financial:geographical-footprint=\"client-coverage-local\""
+        ],
+        "geographic-feature-id": [
+          "970fd807-b09e-4379-9a44-bebc5d0b9869"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "operates-from"
+        },
+        {
+          "dest-uuid": "9e28efca-acb7-560f-9337-b3d9b4c6bed4",
+          "type": "regulated-by"
+        },
+        {
+          "dest-uuid": "f8c3cd70-7592-5ebe-be09-466ca51a4157",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "89d5bc5d-c39f-515e-9869-64d0408ffbc1",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "b38991f6-0377-5de7-a26b-6f70f32fbd0b",
+          "type": "uses-payment-processor"
+        },
+        {
+          "dest-uuid": "264f3bed-c431-52fd-8e3a-1cbb25c208e0",
+          "type": "member-of"
+        }
+      ],
+      "uuid": "5d4556dd-ee8d-5d2f-9a8e-a06a7a335fc1",
+      "value": "BK-06 · Steppe Credit Bank"
+    },
+    {
+      "description": "Maintains custody accounts and reconciles client securities movements.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Ilyndor",
+        "entity-type": [
+          "bank"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "BK-07"
+        ],
+        "financial-tags": [
+          "financial:categories-and-types-of-services=\"banking\"",
+          "financial:categories-and-types-of-services=\"custodian-banking\"",
+          "financial:services=\"custodian-banking\"",
+          "financial:services=\"payment-services\"",
+          "financial:online-exposition=\"crucial\"",
+          "financial:geographical-footprint=\"client-coverage-local\""
+        ],
+        "geographic-feature-id": [
+          "1e875520-fb3e-4d26-a982-44a5fb7f9375"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "operates-from"
+        },
+        {
+          "dest-uuid": "21067771-24c4-5816-8707-d7862a751966",
+          "type": "regulated-by"
+        },
+        {
+          "dest-uuid": "f8c3cd70-7592-5ebe-be09-466ca51a4157",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "8e6329f3-ecd7-5d80-a4c0-52016ebfd02a",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "b38991f6-0377-5de7-a26b-6f70f32fbd0b",
+          "type": "uses-payment-processor"
+        },
+        {
+          "dest-uuid": "264f3bed-c431-52fd-8e3a-1cbb25c208e0",
+          "type": "member-of"
+        }
+      ],
+      "uuid": "5e201bd3-e311-51c0-9a47-ead2ad755c2f",
+      "value": "BK-07 · Corridor Trust"
+    },
+    {
+      "description": "Serves merchants and households in the port district.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Neruva Federation",
+        "entity-type": [
+          "bank"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "BK-08"
+        ],
+        "financial-tags": [
+          "financial:categories-and-types-of-services=\"banking\"",
+          "financial:categories-and-types-of-services=\"retail\"",
+          "financial:services=\"credit-granting\"",
+          "financial:services=\"deposit-management\"",
+          "financial:services=\"payment-services\"",
+          "financial:online-exposition=\"extended\"",
+          "financial:physical-presence=\"atm\"",
+          "financial:geographical-footprint=\"client-coverage-local\""
+        ],
+        "geographic-feature-id": [
+          "cfe1b22e-38b5-4077-bb90-b2bc5fedb965"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "operates-from"
+        },
+        {
+          "dest-uuid": "0c76e163-2b3a-5cc0-b1be-4da0099b576b",
+          "type": "regulated-by"
+        },
+        {
+          "dest-uuid": "f8c3cd70-7592-5ebe-be09-466ca51a4157",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "0d6d379c-ef61-5e4c-aa8b-ea12c5534c98",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "2f7e3dbc-06d8-59d9-932e-42411bc584f3",
+          "type": "uses-payment-processor"
+        },
+        {
+          "dest-uuid": "264f3bed-c431-52fd-8e3a-1cbb25c208e0",
+          "type": "member-of"
+        }
+      ],
+      "uuid": "4fe6cd0f-6340-5cd4-9f7d-f9b60ed9f781",
+      "value": "BK-08 · Delta Cooperative Bank"
+    },
+    {
+      "description": "Serves coastal trading communities and local depositors.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Brinax Collective",
+        "entity-type": [
+          "bank"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "BK-09"
+        ],
+        "financial-tags": [
+          "financial:categories-and-types-of-services=\"banking\"",
+          "financial:categories-and-types-of-services=\"retail\"",
+          "financial:services=\"credit-granting\"",
+          "financial:services=\"deposit-management\"",
+          "financial:services=\"payment-services\"",
+          "financial:online-exposition=\"extended\"",
+          "financial:physical-presence=\"atm\"",
+          "financial:geographical-footprint=\"client-coverage-local\""
+        ],
+        "geographic-feature-id": [
+          "91f273f8-66c0-446f-bdb2-4233fd0c55ef"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "operates-from"
+        },
+        {
+          "dest-uuid": "e763f7ad-1625-5bcc-b427-eaa1dd5e1662",
+          "type": "regulated-by"
+        },
+        {
+          "dest-uuid": "f8c3cd70-7592-5ebe-be09-466ca51a4157",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "147c9def-3f11-5b4f-a836-070f06798a62",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "2f7e3dbc-06d8-59d9-932e-42411bc584f3",
+          "type": "uses-payment-processor"
+        },
+        {
+          "dest-uuid": "264f3bed-c431-52fd-8e3a-1cbb25c208e0",
+          "type": "member-of"
+        }
+      ],
+      "uuid": "a1e358f9-9aab-5aec-bfbe-40b7b4bcc226",
+      "value": "BK-09 · Tideport Savings"
+    },
+    {
+      "description": "Manages deposit accounts and seasonal credit for growers.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Quenari League",
+        "entity-type": [
+          "bank"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "BK-10"
+        ],
+        "financial-tags": [
+          "financial:categories-and-types-of-services=\"banking\"",
+          "financial:categories-and-types-of-services=\"retail\"",
+          "financial:services=\"credit-granting\"",
+          "financial:services=\"deposit-management\"",
+          "financial:services=\"payment-services\"",
+          "financial:online-exposition=\"extended\"",
+          "financial:physical-presence=\"atm\"",
+          "financial:geographical-footprint=\"client-coverage-local\""
+        ],
+        "geographic-feature-id": [
+          "54670ad5-49fe-4d0c-8a81-84b06a8b5050"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "operates-from"
+        },
+        {
+          "dest-uuid": "2db87a43-32bf-5e76-8b32-f880457a2a7a",
+          "type": "regulated-by"
+        },
+        {
+          "dest-uuid": "f8c3cd70-7592-5ebe-be09-466ca51a4157",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "53d6badc-fd64-5c22-8283-ee5a57cccc35",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "2f7e3dbc-06d8-59d9-932e-42411bc584f3",
+          "type": "uses-payment-processor"
+        },
+        {
+          "dest-uuid": "264f3bed-c431-52fd-8e3a-1cbb25c208e0",
+          "type": "member-of"
+        }
+      ],
+      "uuid": "da0a406f-7ce7-5aac-b2f8-5a6f06b05844",
+      "value": "BK-10 · Orchard Bank"
+    },
+    {
+      "description": "Basin Compute Campus restored its credit register after an interruption. Check the campus statement before closing the reconciliation period.",
+      "meta": {
+        "circulation": [
+          "member bulletin"
+        ],
+        "decision-date": [
+          "2025-05-12"
+        ],
+        "entity-type": [
+          "financial-service-notice"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "FN-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "41b29650-b552-594d-926b-8bd859bc44ae",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "9465c3fd-1cf9-56e2-bf3a-9055fe8066f2",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "940a07c2-9019-579e-8d61-032585fa94f5",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "b38991f6-0377-5de7-a26b-6f70f32fbd0b",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "f8c3cd70-7592-5ebe-be09-466ca51a4157",
+          "type": "releasable-to"
+        }
+      ],
+      "uuid": "70051a34-e209-516e-8307-327c88311538",
+      "value": "FN-01 · Campus credit reconciliation"
+    },
+    {
+      "description": "BlueBridge Networks recalled a coverage map. Confirm which revision the continuity desk is using.",
+      "meta": {
+        "circulation": [
+          "member bulletin"
+        ],
+        "decision-date": [
+          "2025-03-03"
+        ],
+        "entity-type": [
+          "financial-service-notice"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "FN-02"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "41b29650-b552-594d-926b-8bd859bc44ae",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "6fd0668d-d2c2-571d-a46d-74eab3bb865f",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "4d91f0b1-ec86-5e86-9369-61d6e8e16e12",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "cb2cbafc-40d3-5903-a80f-734699810f9b",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "f8c3cd70-7592-5ebe-be09-466ca51a4157",
+          "type": "releasable-to"
+        }
+      ],
+      "uuid": "0c366d09-e114-5b10-ab28-40784ebafffb",
+      "value": "FN-02 · Network coverage revision"
+    },
+    {
+      "description": "DeltaReach delayed a customer notice. Keep the draft with Finance CSIRT pending further assessment.",
+      "meta": {
+        "circulation": [
+          "team only"
+        ],
+        "decision-date": [
+          "2025-09-08"
+        ],
+        "entity-type": [
+          "financial-service-notice"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "FN-03"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "41b29650-b552-594d-926b-8bd859bc44ae",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "7a7f857a-fba0-56c0-9ccb-c202b3fe45a5",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "334e2b6c-31c4-5966-9c04-f59a2145ef83",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "2f7e3dbc-06d8-59d9-932e-42411bc584f3",
+          "type": "references"
+        }
+      ],
+      "uuid": "a95858f8-d459-5f6a-b671-cd12990e8cdc",
+      "value": "FN-03 · Carrier notice on hold"
+    },
+    {
+      "description": "A final confiscation order traced the funds to Copper Loom Circle and established laundering of proceeds associated with IP01.",
+      "meta": {
+        "audience": [
+          "bank and regulator"
+        ],
+        "entity-type": [
+          "aml-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "AM-01"
+        ],
+        "finding": [
+          "confirmed"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-11-11"
+        ],
+        "review-subject": [
+          "money laundering"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "da0a406f-7ce7-5aac-b2f8-5a6f06b05844",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "2db87a43-32bf-5e76-8b32-f880457a2a7a",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "c38dd7d5-46e8-5283-94fd-4422905ca9cf",
+          "type": "identifies"
+        },
+        {
+          "dest-uuid": "01c9a820-afec-5f47-affe-d0f83857c700",
+          "type": "references"
+        }
+      ],
+      "uuid": "563e25fd-1898-552f-9974-a2c4020097b6",
+      "value": "AM-01 · Orchard proceeds order"
+    },
+    {
+      "description": "A witness named Fenmark Ring in a review of disputed declarations. The IP02 finding concerns impersonation. The financial link still lacks independent confirmation.",
+      "meta": {
+        "audience": [
+          "bank and regulator"
+        ],
+        "entity-type": [
+          "aml-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "AM-02"
+        ],
+        "finding": [
+          "under review"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-11-12"
+        ],
+        "review-subject": [
+          "money laundering"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "5e201bd3-e311-51c0-9a47-ead2ad755c2f",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "21067771-24c4-5816-8707-d7862a751966",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "06c01c41-1225-521f-af62-94decfe29e05",
+          "type": "suspected-link"
+        },
+        {
+          "dest-uuid": "231e4747-5b45-5706-91e9-3119e9cd9adf",
+          "type": "references"
+        }
+      ],
+      "uuid": "240ac12c-e505-5369-a6e9-53d62d33955a",
+      "value": "AM-02 · Disputed declarations"
+    },
+    {
+      "description": "A separate court decision established that Lacquer Finch laundered proceeds from the improper payments documented in the Nightglass file.",
+      "meta": {
+        "audience": [
+          "bank and regulator"
+        ],
+        "entity-type": [
+          "aml-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "AM-03"
+        ],
+        "finding": [
+          "confirmed"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-11-13"
+        ],
+        "review-subject": [
+          "money laundering"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "464c8f67-aab2-5d1b-9c9c-97e72e46ddd5",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "0ebac4d7-1758-5def-95d6-1233f12fa5c1",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "a2846720-c1de-58f1-a3ff-347c1443af91",
+          "type": "identifies"
+        },
+        {
+          "dest-uuid": "4eb396c9-6b2f-513a-9233-61c20c724555",
+          "type": "references"
+        }
+      ],
+      "uuid": "d2382c54-f5cf-50bc-a401-7a5ecb11c027",
+      "value": "AM-03 · Sound proceeds ruling"
+    },
+    {
+      "description": "A registry correction excluded Basalt Choir from the funds under review. The group’s existing identity fraud finding in IP04 stands.",
+      "meta": {
+        "audience": [
+          "bank and regulator"
+        ],
+        "entity-type": [
+          "aml-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "AM-04"
+        ],
+        "finding": [
+          "excluded"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-11-14"
+        ],
+        "review-subject": [
+          "money laundering"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "40e99bc0-1cb0-5b97-b709-e1bf997df588",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "7708628d-72f4-50b7-8bbc-37db0e7aaf4e",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "aa5f6512-e920-516c-8878-fbb1a1673128",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "e1fb104d-c62d-57ee-91f6-6339215e6b01",
+          "type": "references"
+        }
+      ],
+      "uuid": "87d0871f-f501-5cec-9382-a96d0940f3cb",
+      "value": "AM-04 · Copied identity on file"
+    },
+    {
+      "description": "A referral mentions Mirror Wharf. The ownership record remains contested and investigators have yet to establish the source of funds.",
+      "meta": {
+        "audience": [
+          "bank and regulator"
+        ],
+        "entity-type": [
+          "aml-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "AM-05"
+        ],
+        "finding": [
+          "under review"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-11-15"
+        ],
+        "review-subject": [
+          "money laundering"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4fe6cd0f-6340-5cd4-9f7d-f9b60ed9f781",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "0c76e163-2b3a-5cc0-b1be-4da0099b576b",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "777a2493-44ba-5da5-83b7-be2a7df8de53",
+          "type": "suspected-link"
+        }
+      ],
+      "uuid": "20fb8f1e-a742-5858-95ae-fbd1bc2f55b7",
+      "value": "AM-05 · Endorsement dispute"
+    },
+    {
+      "description": "Independent records showed that a name match with Saffron Bench was incorrect. The reviewer closed this referral.",
+      "meta": {
+        "audience": [
+          "bank and regulator"
+        ],
+        "entity-type": [
+          "aml-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "financial-id": [
+          "AM-06"
+        ],
+        "finding": [
+          "excluded"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-11-16"
+        ],
+        "review-subject": [
+          "money laundering"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "0d20588a-330e-5287-b034-1bf679b552b4",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "ac6055a0-c665-53cd-b787-d875f50f8977",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "bfd28bf8-0107-56cb-bf71-3b4fe7bfe366",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "a9cbc636-1d19-5381-b521-a575f3f02b1b",
+      "value": "AM-06 · Namesake correction"
+    }
+  ],
+  "version": 1
+}

@@ -51,6 +51,41 @@ class NavigationTests(unittest.TestCase):
                 for tool in ("geography/atlas.html", "relationships/explorer.html", "relationships/pivotick.html"):
                     self.assertIn(self.root + tool, links)
 
+    def test_finance_desk(self):
+        page = self.page
+        page.goto(self.root + "relationships/finance.html")
+        rows = page.locator("#list tbody tr")
+        self.assertEqual(rows.count(), 10)
+        page.select_option("#processor", index=1)
+        self.assertEqual(rows.count(), 4)
+        page.locator("#record summary").first.click()
+        self.assertIn("financial:services=", page.inner_text("#record"))
+        page.select_option("#processor", "")
+        page.select_option("#view", "team")
+        self.assertEqual(rows.count(), 3)
+        page.click("#list button:has-text('FN-03')")
+        self.assertIn("AA-0078-1", page.inner_text("#record"))
+        page.select_option("#view", "members")
+        self.assertEqual(rows.count(), 2)
+        self.assertNotIn("FN-03", page.inner_text("#list"))
+        self.assertNotIn("AA-", page.inner_text("#record"))
+        page.fill("#day", "2025-03-02")
+        self.assertTrue(page.is_visible("#empty"))
+        self.assertTrue(page.is_hidden("#record"))
+        page.fill("#day", "2025-03-03")
+        self.assertEqual(rows.count(), 1)
+        self.assertIn("FN-02", page.inner_text("#record"))
+        page.fill("#day", "2025-11-16")
+        page.select_option("#view", "aml")
+        self.assertEqual(rows.count(), 6)
+        self.assertIn("CG-01", page.inner_text("#record"))
+        self.assertIn("FR-10", page.inner_text("#record"))
+        page.select_option("#view", "members")
+        self.assertNotIn("CG-01", page.inner_text("#record"))
+        page.click('button[type="reset"]')
+        page.wait_for_selector("#list button:has-text('BK-10')")
+        self.assertEqual(rows.count(), 10)
+
     def test_atlas_pronunciation(self):
         page = self.page
         requests = []

@@ -55,6 +55,8 @@ A draft alert merges both Silver Mantis profiles, lists Fairbank Growers as an i
 
 **Facilitator check.** Retain two groups and two actor profiles. CG-01 worked with TA-701. CG-02 worked with TA-711. Linden Vale operated Hollow Reed, while Slate Ford used Fairbank’s name. The two campaign records share MF12. Neither the family match nor a partnership establishes that either group caused the campus incidents. Repeat the check with GR-03 and GR-04 for synthetic drugs.
 
+The [financial reviews](../financial-institutions/README.md#review-a-laundering-referral) examine all six groups. Compare the bank findings with the registry cases. A finding of identity fraud can coexist with an exclusion from a money laundering inquiry.
+
 ## MISP Galaxy
 
 Load the [Galaxy definition](galaxies/exercise-world-criminal-groups.json) and [cluster collection](clusters/exercise-world-criminal-groups.json) under `exercise-world-criminal-groups` alongside the eight collections linked above. The 16 records use `meta.group-record-id` for the printed identifier and `meta.entity-type` for the record type. Resolve relationships by destination UUID.

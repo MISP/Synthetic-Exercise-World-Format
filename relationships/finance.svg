@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="748" viewBox="0 0 1360 748" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Banking and payment services on Nacre</title>
+<desc id="desc">Banks grouped by payment processor, with national regulators, CERTs and service notice decisions.</desc>
+<rect width="100%" height="100%" fill="#f7f5ee"/>
+<text x="32" y="48" font-size="33" font-weight="700" fill="#163448">Nacre banking and payments</text>
+<text x="32" y="83" font-size="19" font-weight="400" fill="#163448">All processors use ST-01 · HelixForge Settlement. Each bank reports to its own national authority.</text>
+<text x="36" y="132" font-size="15" font-weight="700" fill="#475e70">BANK</text>
+<text x="358" y="132" font-size="15" font-weight="700" fill="#475e70">REGULATOR</text>
+<text x="665" y="132" font-size="15" font-weight="700" fill="#475e70">NATIONAL CERT</text>
+<text x="881" y="132" font-size="15" font-weight="700" fill="#475e70">PROCESSOR</text>
+<text x="1123" y="132" font-size="15" font-weight="700" fill="#475e70">NOTICE</text>
+<rect x="22" y="149" width="1316" height="198" fill="white"/>
+<rect x="22" y="149" width="5" height="198" fill="#14665f"/>
+<text x="36" y="179" font-size="17" font-weight="700" fill="#163448">BK-01 · North Gate Bank</text>
+<text x="358" y="179" font-size="16" font-weight="400" fill="#163448">FR-01 · Asterin Financial Authority</text>
+<text x="665" y="179" font-size="16" font-weight="400" fill="#163448">CE-01 · Asterin CERT</text>
+<text x="36" y="230" font-size="17" font-weight="700" fill="#163448">BK-05 · HelixCore Bank</text>
+<text x="358" y="230" font-size="16" font-weight="400" fill="#163448">FR-05 · Velkar Financial Authority</text>
+<text x="665" y="230" font-size="16" font-weight="400" fill="#163448">CE-02 · Velkar CERT</text>
+<text x="36" y="281" font-size="17" font-weight="700" fill="#163448">BK-06 · Steppe Credit Bank</text>
+<text x="358" y="281" font-size="16" font-weight="400" fill="#163448">FR-06 · Thyros Financial Authority</text>
+<text x="665" y="281" font-size="16" font-weight="400" fill="#163448">CE-06 · Thyros CERT</text>
+<text x="36" y="332" font-size="17" font-weight="700" fill="#163448">BK-07 · Corridor Trust</text>
+<text x="358" y="332" font-size="16" font-weight="400" fill="#163448">FR-07 · Ilyndor Financial Authority</text>
+<text x="665" y="332" font-size="16" font-weight="400" fill="#163448">CE-07 · Ilyndor CERT</text>
+<text x="881" y="241" font-size="16" font-weight="700" fill="#14665f">PP-01</text>
+<text x="881" y="266" font-size="18" font-weight="700" fill="#14665f">HelixMatrix Payments</text>
+<text x="1123" y="241" font-size="16" font-weight="700" fill="#163448">FN-01</text>
+<text x="1123" y="266" font-size="17" font-weight="700" fill="#14665f">Member bulletin</text>
+<rect x="22" y="353" width="1316" height="147" fill="white"/>
+<rect x="22" y="353" width="5" height="147" fill="#315d8b"/>
+<text x="36" y="383" font-size="17" font-weight="700" fill="#163448">BK-02 · Tundra Mutual</text>
+<text x="358" y="383" font-size="16" font-weight="400" fill="#163448">FR-02 · Soreth Financial Authority</text>
+<text x="665" y="383" font-size="16" font-weight="400" fill="#163448">CE-09 · Soreth CERT</text>
+<text x="36" y="434" font-size="17" font-weight="700" fill="#163448">BK-03 · Plateau Custody Bank</text>
+<text x="358" y="434" font-size="16" font-weight="400" fill="#163448">FR-03 · Caelum Financial Authority</text>
+<text x="665" y="434" font-size="16" font-weight="400" fill="#163448">CE-04 · Caelum CERT</text>
+<text x="36" y="485" font-size="17" font-weight="700" fill="#163448">BK-04 · Sound Bank</text>
+<text x="358" y="485" font-size="16" font-weight="400" fill="#163448">FR-04 · Orinthia Financial Authority</text>
+<text x="665" y="485" font-size="16" font-weight="400" fill="#163448">CE-03 · Orinthia CERT</text>
+<text x="881" y="419" font-size="16" font-weight="700" fill="#315d8b">PP-02</text>
+<text x="881" y="444" font-size="18" font-weight="700" fill="#315d8b">RidgePay</text>
+<text x="1123" y="419" font-size="16" font-weight="700" fill="#163448">FN-02</text>
+<text x="1123" y="444" font-size="17" font-weight="700" fill="#14665f">Member bulletin</text>
+<rect x="22" y="506" width="1316" height="147" fill="white"/>
+<rect x="22" y="506" width="5" height="147" fill="#71497e"/>
+<text x="36" y="536" font-size="17" font-weight="700" fill="#163448">BK-08 · Delta Cooperative Bank</text>
+<text x="358" y="536" font-size="16" font-weight="400" fill="#163448">FR-08 · Neruva Financial Authority</text>
+<text x="665" y="536" font-size="16" font-weight="400" fill="#163448">CE-05 · Neruva CERT</text>
+<text x="36" y="587" font-size="17" font-weight="700" fill="#163448">BK-09 · Tideport Savings</text>
+<text x="358" y="587" font-size="16" font-weight="400" fill="#163448">FR-09 · Brinax Financial Authority</text>
+<text x="665" y="587" font-size="16" font-weight="400" fill="#163448">CE-08 · Brinax CERT</text>
+<text x="36" y="638" font-size="17" font-weight="700" fill="#163448">BK-10 · Orchard Bank</text>
+<text x="358" y="638" font-size="16" font-weight="400" fill="#163448">FR-10 · Quenari Financial Authority</text>
+<text x="665" y="638" font-size="16" font-weight="400" fill="#163448">CE-10 · Quenari CERT</text>
+<text x="881" y="572" font-size="16" font-weight="700" fill="#71497e">PP-03</text>
+<text x="881" y="597" font-size="18" font-weight="700" fill="#71497e">Estuary Switch</text>
+<text x="1123" y="572" font-size="16" font-weight="700" fill="#163448">FN-03</text>
+<text x="1123" y="597" font-size="17" font-weight="700" fill="#984221">Team only</text>
+<text x="32" y="691" font-size="19" font-weight="700" fill="#163448">SC-07 · Finance CSIRT operates IX-07 · Nacre Financial ISAC</text>
+<text x="32" y="721" font-size="17" font-weight="400" fill="#475e70">The ISAC circulates approved service notices. Money laundering reviews stay with the bank and its regulator.</text>
+</svg>

@@ -793,6 +793,53 @@ class RelationshipTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "inconsistent registry"):
             generate.check_criminal_groups(entries, nodes, edges, metadata)
 
+    def test_finance_directory(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        views = generate.finance_views(data)
+        directory = json.loads(views["finance.html"].split('id="data">')[1].split('</script>')[0])
+        chart = list(ElementTree.fromstring(views["finance.svg"]).itertext())
+        self.assertEqual(len(directory["banks"]), 10)
+        self.assertEqual(len(directory["partners"]), 12)
+        for bank in directory["banks"]:
+            for key in ("name", "supervisor", "cert"):
+                self.assertIn(bank[key], chart)
+        self.assertEqual([n["state"] for n in directory["notices"]],
+                         ["member bulletin", "member bulletin", "team only"])
+        self.assertEqual(Counter(r["finding"] for r in directory["reviews"]),
+                         {"confirmed": 2, "under review": 2, "excluded": 2})
+        for operator in [*directory["banks"], *directory["notices"], directory["settlement"]]:
+            self.assertTrue(any(tag.startswith("financial:services=") for tag in operator["tags"]))
+
+    def test_finance_reporting_errors(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        metadata = {}
+        for collection, _, _, cluster in generate.collections(generate.ROOT):
+            metadata.update({obj["uuid"]: obj.get("meta", {}) for obj in cluster["values"]})
+            if collection == generate.FINANCE:
+                entries = cluster["values"]
+        nodes, edges = data["nodes"], set(data["edges"])
+        ids = {n["code"]: uid for uid, n in nodes.items() if n["group"] == generate.FINANCE}
+        for src, role, dst, error in (
+                ("IX-07", "shares", "FN-03", "ISAC"),
+                ("IX-07", "shares", "AM-01", "ISAC"),
+                ("AM-04", "releasable-to", "IX-07", "restricted review"),
+                ("AM-01", "reports-to", "FR-01", "restricted review"),
+                ("BK-04", "regulated-by", "FR-03", "supervisor"),
+                ("BK-04", "uses-payment-processor", "PP-01", "uses-payment-processor"),
+                ("FN-03", "releasable-to", "IX-07", "circulation")):
+            with self.subTest(src=src, role=role, dst=dst), self.assertRaisesRegex(ValueError, error):
+                generate.check_finance(entries, nodes, edges | {(ids[src], role, ids[dst])}, metadata)
+        changed = edges - {(ids["FN-02"], "references", ids["PP-02"])}
+        changed.add((ids["FN-02"], "references", ids["PP-03"]))
+        with self.assertRaisesRegex(ValueError, "incident evidence"):
+            generate.check_finance(entries, nodes, changed, metadata)
+        group, = (dst for src, role, dst in edges if src == ids["AM-04"] and role == "mentions")
+        with self.assertRaisesRegex(ValueError, "explicit finding"):
+            generate.check_finance(entries, nodes, edges | {(ids["BK-03"], "identifies", group)}, metadata)
+        metadata[ids["AM-04"]]["finding"] = ["confirmed"]
+        with self.assertRaisesRegex(ValueError, "identifies"):
+            generate.check_finance(entries, nodes, edges, metadata)
+
     def test_pivotick_index(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
         index = generate.pivotick_index(data)

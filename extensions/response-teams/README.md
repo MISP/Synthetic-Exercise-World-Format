@@ -47,6 +47,8 @@ Six CSIRTs cover the 15 extensions containing affected records. Each operates on
 | SC-05 · Industry | Agriculture, chemicals and oil refining | IX-05 · Supply ISAC | 13 | 3 |
 | SC-06 · Care | Civil and humanitarian services and licit drugs | IX-06 · Civic Exchange | 9 | 0 |
 
+The [financial institutions](../financial-institutions/README.md) extension adds Finance CSIRT and the Nacre Financial ISAC. Use the [finance desk](../../relationships/finance.html) to see their downstream service notices. The original matrix retains the team assigned to each incident.
+
 ## Circulation rules
 
 - **Awaiting assessment.** The assigned teams have the incident and no assessment yet.

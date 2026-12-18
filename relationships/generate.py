@@ -21,6 +21,7 @@ INCIDENTS = PREFIX + "cyber-incidents"
 REPORTS = PREFIX + "cti-reports"
 ASSESSMENTS = PREFIX + "attribution-assessments"
 RESPONSE = PREFIX + "response-teams"
+FINANCE = PREFIX + "financial-institutions"
 CRIME = PREFIX + "criminal-groups"
 POSTS = PREFIX + "social-posts"
 SOCIAL = PREFIX + "social-media"
@@ -31,6 +32,8 @@ ATTACK = "mitre-attack-pattern"
 # These roles have a specific inverse in the local model. Generic roles such
 # as "supplies" and "part-of" have different meanings in different collections.
 INVERSES = {
+    "regulated-by": "regulates",
+    "uses-payment-processor": "processes-payments-for",
     "terminated-by": "terminates",
     "serves-facility": "connected-via",
     "powers-facility": "powered-via",
@@ -938,6 +941,122 @@ def check_criminal_groups(entries, records, edges, metadata):
             raise ValueError(f"{code}: unexpected direct group relationship")
 
 
+def check_finance(entries, records, edges, metadata):
+    """Keep oversight, service dependencies and the two reporting channels distinct."""
+    links = defaultdict(lambda: defaultdict(set))
+    for src, role, dst in edges:
+        links[src][role].add(dst)
+
+    by_kind = defaultdict(set)
+    codes = set()
+    for entry in entries:
+        uid, meta = entry["uuid"], entry["meta"]
+        code, = meta["financial-id"]
+        kind, = meta["entity-type"]
+        if code in codes or not entry["value"].startswith(code + " · ") or meta["mapping-status"] != ["synthetic"]:
+            raise ValueError(f"{code}: invalid financial record")
+        codes.add(code)
+        by_kind[kind].add(uid)
+        records[uid].update(code=code, kind=kind, summary=entry["description"])
+
+    def one(src, role, candidates):
+        matches = links[src][role] & candidates
+        if len(matches) != 1:
+            raise ValueError(f"{records[src]['code']}: expected one matching {role} link")
+        return next(iter(matches))
+
+    team, = by_kind["sector-csirt"]
+    forum, = by_kind["sharing-community"]
+    association, = by_kind["banking-association"]
+    settlement, = by_kind["settlement-system"]
+    banks = by_kind["bank"]
+    processors = by_kind["payment-processor"]
+    operators = banks | processors | {settlement}
+    certs = {metadata[u]["country"]: u for u, n in records.items()
+             if n["group"] == RESPONSE and n["kind"] == "national-cert"}
+    partners = {u for u, n in records.items() if n["group"] == RESPONSE and n["code"] in {"SC-02", "SC-04"}}
+    if (links[team]["coordinates-with"] != set(certs.values()) | partners
+            or links[team]["operator-of"] != {forum} or links[forum]["operated-by"] != {team}
+            or links[team]["member-of"] != {forum} or links[association]["sponsors"] != {forum}
+            or set(metadata[forum]["sharing-status"]) != SHAREABLE):
+        raise ValueError("Invalid finance response partners or ISAC governance")
+
+    supervisors = {}
+    for uid in by_kind["financial-regulator"]:
+        country = metadata[uid]["country"]
+        supervisors[country] = uid
+    if (set(supervisors) != set(certs) or len(supervisors) != len(by_kind["financial-regulator"])
+            or Counter(metadata[u]["country"] for u in banks) != Counter(certs.keys())):
+        raise ValueError("Expected one bank and one regulator per national CERT")
+
+    clients = set()
+    for uid in operators:
+        node = records[uid]
+        country = metadata[uid]["country"]
+        node.update(country=country, tags=metadata[uid]["financial-tags"])
+        if (links[uid]["regulated-by"] != {supervisors[country]}
+                or links[uid]["coordinates-with"] != {certs[country]}
+                or links[uid]["member-of"] != ({forum, association} if uid in banks else {forum})):
+            raise ValueError(f"{node['code']}: inconsistent supervisor, CERT or membership")
+        if uid in banks:
+            clients.add(one(uid, "uses-payment-processor", processors))
+            if len(links[uid]["uses-payment-processor"]) != 1:
+                raise ValueError(f"{node['code']}: multiple payment processors")
+        if uid in processors and settlement not in links[uid]["uses"]:
+            raise ValueError(f"{node['code']}: missing settlement dependency")
+
+    if clients != processors:
+        raise ValueError("Expected at least one bank per payment processor")
+
+    notices, releases = set(), set()
+    for uid in by_kind["financial-service-notice"]:
+        node = records[uid]
+        processor = one(uid, "references", processors)
+        assessment, = links[uid]["based-on"]
+        source = records[assessment]
+        if source["group"] != ASSESSMENTS:
+            raise ValueError(f"{node['code']}: expected an attribution assessment")
+        case, = links[assessment]["documents"]
+        provider, = links[case]["affects"]
+        if (processor in notices or links[uid]["references"] != {processor, case}
+                or provider not in links[processor]["uses"] or links[uid]["authored-by"] != {team}
+                or metadata[uid]["decision-date"] != [source["assessed"]]):
+            raise ValueError(f"{node['code']}: inconsistent processor or incident evidence")
+        notices.add(processor)
+        release = source["status"] in SHAREABLE
+        if release:
+            releases.add(uid)
+        state = "member bulletin" if release else "team only"
+        if links[uid]["releasable-to"] != ({forum} if release else set()) or metadata[uid]["circulation"] != [state]:
+            raise ValueError(f"{node['code']}: inconsistent notice circulation")
+        node.update(state=state, date=source["assessed"])
+    if notices != processors or links[forum]["shares"] != releases:
+        raise ValueError("ISAC must share exactly the eligible processor notices")
+
+    subjects = {u for u, n in records.items() if n.get("kind") == "criminal-group"}
+    if any(src in operators and dst in subjects for src, _, dst in edges):
+        raise ValueError("Link criminal groups through a financial review with an explicit finding")
+    findings = {"confirmed": "identifies", "under review": "suspected-link", "excluded": "mentions"}
+    for uid in by_kind["aml-review"]:
+        node = records[uid]
+        bank = one(uid, "authored-by", banks)
+        finding, = metadata[uid]["finding"]
+        if finding not in findings:
+            raise ValueError(f"{node['code']}: unknown AML finding")
+        role = findings[finding]
+        subject = one(uid, role, subjects)
+        expected = {"authored-by": {bank}, "reports-to": links[bank]["regulated-by"], role: {subject}}
+        registry = {u for u, n in records.items() if n.get("kind") == "registry-review"
+                    and subject in links[u]["documents"]}
+        if registry:
+            expected["references"] = registry
+        if (links[uid] != expected or metadata[uid]["audience"] != ["bank and regulator"]
+                or any(uid in targets for desk in (team, forum) for targets in links[desk].values())):
+            raise ValueError(f"{node['code']}: inconsistent or misdirected restricted review")
+        reviewed, = metadata[uid]["review-date"]
+        node.update(finding=finding, date=date.fromisoformat(reviewed).isoformat())
+
+
 def audit(root, base_path, attack_path=HERE / "attack.json"):
     records, groups, owners = {}, {}, {}
     edges = set()
@@ -967,6 +1086,7 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
     campaigns = []
     software = []
     incidents = []
+    finance = []
     criminal_groups = []
     posts = []
     social = []
@@ -1026,6 +1146,8 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
             media = values
         if group == SOCIAL:
             social = values
+        if group == FINANCE:
+            finance = values
         if group == CRIME:
             criminal_groups = values
         if group == POSTS:
@@ -1099,6 +1221,9 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
     if criminal_groups:
         check_criminal_groups(criminal_groups, records, edges, metadata)
 
+    if finance:
+        check_finance(finance, records, edges, metadata)
+
     # Keep every local record, but only referenced upstream records.
     targets = {dst for _, _, dst in edges}
     nodes = {k: v for k, v in records.items() if v["group"] not in (BASE, ATTACK) or k in targets}
@@ -1132,7 +1257,7 @@ def columns(pairs):
 
 def label(group):
     slug = group.removeprefix(PREFIX)
-    return {"datacenters": "Data centers", "civil-humanitarian": "Civil & humanitarian",
+    return {"financial-institutions": "Finance", "datacenters": "Data centers", "civil-humanitarian": "Civil & humanitarian",
             "malware-tools": "Malware & tools", "cti-reports": "CTI reports",
             "attribution-assessments": "Attribution", "response-teams": "Response teams"}.get(
         slug, slug.replace("-", " ").capitalize()
@@ -2236,6 +2361,101 @@ def criminal_group_chart(data):
     return "\n".join([*svg, "</svg>"]) + "\n"
 
 
+def finance_views(data):
+    """Build the directory and both exercise views from the audited UUID links."""
+    nodes = data["nodes"]
+    links = defaultdict(lambda: defaultdict(list))
+    for src, role, dst in data["edges"]:
+        links[src][role].append(dst)
+
+    def ids(kind):
+        return sorted((u for u, n in nodes.items() if n["group"] == FINANCE and n["kind"] == kind),
+                      key=lambda u: nodes[u]["code"])
+
+    def name(uid):
+        return nodes[uid]["value"]
+
+    def target(uid, role):
+        dst, = links[uid][role]
+        return dst
+
+    def operator(uid):
+        return dict(name=name(uid), supervisor=name(target(uid, "regulated-by")),
+                    cert=name(target(uid, "coordinates-with")), tags=nodes[uid]["tags"])
+
+    banks = []
+    for uid in ids("bank"):
+        banks.append(dict(operator(uid), country=nodes[uid]["country"],
+                          processor=name(target(uid, "uses-payment-processor"))))
+    notices = []
+    for uid in ids("financial-service-notice"):
+        assessment = target(uid, "based-on")
+        case = target(assessment, "documents")
+        processor, = set(links[uid]["references"]) - {case}
+        notices.append(dict(operator(processor), notice=name(uid), date=nodes[uid]["date"],
+                            state=nodes[uid]["state"], summary=nodes[uid]["summary"], incident=name(case),
+                            assessment=nodes[assessment]["code"], status=nodes[assessment]["status"],
+                            provider=name(target(case, "affects"))))
+    reviews = []
+    for uid in ids("aml-review"):
+        node = nodes[uid]
+        group, = [dst for role in ("identifies", "suspected-link", "mentions") for dst in links[uid][role]]
+        reviews.append(dict(name=name(uid), date=node["date"], finding=node["finding"], group=name(group),
+                            summary=node["summary"], bank=name(target(uid, "authored-by")),
+                            recipient=name(target(uid, "reports-to")), registry=list(map(name, links[uid]["references"]))))
+    team, = ids("sector-csirt")
+    directory = dict(banks=banks, notices=notices, reviews=reviews, settlement=operator(ids("settlement-system")[0]),
+                     team=name(team), forum=name(target(team, "operator-of")),
+                     association=name(ids("banking-association")[0]),
+                     partners=sorted(map(name, links[team]["coordinates-with"])))
+    template = (HERE / "finance-template.html").read_text(encoding="utf-8")
+    payload = json.dumps(directory, sort_keys=True, ensure_ascii=False).replace("<", r"\u003c")
+    return {"finance.html": template.replace("<!-- DATA -->", payload),
+            "finance.svg": finance_chart(directory)}
+
+
+def finance_chart(directory):
+    """Group client banks by processor, retaining each bank's national oversight."""
+    ink, teal, grey = "#163448", "#14665f", "#475e70"
+    height = 238 + 51 * len(directory["banks"])
+    svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="{height}" viewBox="0 0 1360 {height}" '
+           'font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="title desc">',
+           '<title id="title">Banking and payment services on Nacre</title>',
+           '<desc id="desc">Banks grouped by payment processor, with national regulators, CERTs and service notice decisions.</desc>',
+           '<rect width="100%" height="100%" fill="#f7f5ee"/>']
+
+    def label(x, y, value, size=17, weight=400, color=ink):
+        svg.append(f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" '
+                   f'fill="{color}">{escape(value)}</text>')
+
+    label(32, 48, "Nacre banking and payments", 33, 700)
+    label(32, 83, "All processors use " + directory["settlement"]["name"] + ". Each bank reports to its own national authority.", 19)
+    for x, title in zip((36, 358, 665, 881, 1123), ("BANK", "REGULATOR", "NATIONAL CERT", "PROCESSOR", "NOTICE")):
+        label(x, 132, title, 15, 700, grey)
+    top = 149
+    for i, notice in enumerate(directory["notices"]):
+        clients = [b for b in directory["banks"] if b["processor"] == notice["name"]]
+        h = len(clients) * 51
+        color = (teal, "#315d8b", "#71497e")[i % 3]
+        svg.append(f'<rect x="22" y="{top}" width="1316" height="{h-6}" fill="white"/>')
+        svg.append(f'<rect x="22" y="{top}" width="5" height="{h-6}" fill="{color}"/>')
+        for j, bank in enumerate(clients):
+            y = top + j * 51 + 30
+            label(36, y, bank["name"], 17, 700)
+            label(358, y, bank["supervisor"], 16)
+            label(665, y, bank["cert"], 16)
+        y = top + h // 2
+        code, title = notice["name"].split(" · ")
+        label(881, y - 10, code, 16, 700, color)
+        label(881, y + 15, title, 18, 700, color)
+        label(1123, y - 10, notice["notice"].split(" · ")[0], 16, 700)
+        label(1123, y + 15, notice["state"].capitalize(), 17, 700, teal if notice["state"] == "member bulletin" else "#984221")
+        top += h
+    label(32, top + 32, directory["team"] + " operates " + directory["forum"], 19, 700)
+    label(32, top + 62, "The ISAC circulates approved service notices. Money laundering reviews stay with the bank and its regulator.", 17, 400, grey)
+    return "\n".join([*svg, "</svg>"]) + "\n"
+
+
 def pivotick_index(data):
     """Point the browser at the same collections that Quarto publishes, including the full base."""
     world = read(HERE / "world.json")
@@ -2312,6 +2532,8 @@ def render(data):
         files.update(media_views(data))
     if SOCIAL in charts:
         files.update(social_views(data))
+    if FINANCE in charts:
+        files.update(finance_views(data))
     if CRIME in charts:
         files["criminal-groups.svg"] = criminal_group_chart(data)
     if POSTS in charts:

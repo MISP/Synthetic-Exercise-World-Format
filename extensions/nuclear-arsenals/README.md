@@ -66,6 +66,7 @@ The `almanac-edition` record lists one example from each remaining extension. Th
 | [Cyber incidents](../cyber-incidents/README.md#misp-galaxy) | INC-2025-0001 · Computer order reconciliation paused |
 | [Data centers](../datacenters/README.md#misp-galaxy) | NeutralGrid Colocation |
 | [Electricity](../electricity/README.md#misp-galaxy) | Northwind Farms |
+| [Financial institutions](../financial-institutions/README.md#misp-galaxy) | BK-05 · HelixCore Bank |
 | [Illicit drug production](../illicit-drugs/README.md#misp-galaxy) | Ilyndor case IP02 |
 | [Licit drug production](../licit-drugs/README.md#misp-galaxy) | Tidewell Medicines |
 | [Malware families and tools](../malware-tools/README.md#misp-galaxy) | MF01 · Vellum Tide |
