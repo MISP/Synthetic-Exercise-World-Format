@@ -269,6 +269,35 @@ class NavigationTests(unittest.TestCase):
         page.fill("#query", "RidgePay")
         self.assertEqual(page.input_value("#choice"), "INC-2025-0005")
 
+    def test_dns_vulnerability_evidence(self):
+        page = self.page
+        page.goto(self.root + "relationships/vulnerabilities.html?gcve=GCVE-65534-2025-00013")
+        self.assertEqual(page.inner_text("#counts"), "1 of 13 advisories")
+        page.fill("#until", "2025-05-15")
+        self.assertTrue(page.is_disabled("#export"))
+        page.fill("#until", "2025-05-16")
+        page.select_option("#dns", label="RC-03 · Caelum validating resolver")
+        page.select_option("#campaign", label="NC-15 · April Dispatch")
+        self.assertTrue(page.is_disabled("#export"))
+        page.select_option("#campaign", label="NC-04 · Pale Relay")
+        page.select_option("#dns_status", "degraded")
+        self.assertIn("Affected release confirmed · 4.7.1", page.inner_text("#details"))
+        self.assertIn("Comparison release · 4.7.0", page.inner_text("#details"))
+        with page.expect_download() as download:
+            page.click("#export")
+        with download.value.path().open(encoding="utf-8", newline="") as stream:
+            rows = list(csv.DictReader(stream))
+        self.assertEqual([(r["incident"], r["installed_version"], r["matches_case_filters"]) for r in rows],
+                         [("INC-2025-0036", "4.7.0", "false"), ("INC-2025-0050", "4.7.1", "true")])
+        self.assertEqual(rows[0]["observed_at_uuid"], "")
+        self.assertEqual(rows[1]["observed_at_uuid"], rows[1]["dns_uuid"])
+        page.click("button[type=reset]")
+        page.wait_for_function("document.querySelector('#choice').options.length === 13")
+        page.select_option("#choice", "GCVE-65534-2025-00013")
+        page.click('a[href="campaigns.html?campaign=NC-04"]')
+        self.assertEqual(page.input_value("#query"), "NC-04")
+        self.assertEqual(page.locator("#choice option").count(), 1)
+
     def test_dns_campaign_evidence(self):
         page = self.page
         page.goto(self.root + "relationships/campaigns.html?extension=dns")

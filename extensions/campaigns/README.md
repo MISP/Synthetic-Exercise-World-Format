@@ -134,6 +134,8 @@ Each report also names a government or financial record and one other record. Th
 
 Each campaign names one [DNS infrastructure record](../dns/README.md) for all three cases. Select **DNS evidence** on the [campaign timeline](../../relationships/campaigns.html?extension=dns) to separate it from the two primary targets and the two targets marked **Reported only**. Follow an incident link below to compare the observations in that window. The DNS record identifies what the desk examined. A report of degraded service alone cannot establish cause or attribution.
 
+The [vulnerability register](../vulnerabilities/README.md) cites 24 campaigns through 26 incidents. Compare NC-04 and NC-15 in the [Shoal Recursor review](../../relationships/vulnerabilities.html?gcve=GCVE-65534-2025-00013). Only the operator in NC-04 confirmed the affected release. Neither campaign attribution establishes who altered the software.
+
 | Campaign | DNS record | Campaign | DNS record |
 |---|---|---|---|
 | [NC-01](../../relationships/incidents.html?campaign=NC-01) | DN-01-G · portal.asterin.test. | [NC-21](../../relationships/incidents.html?campaign=NC-21) | DN-01-B · bank.asterin.test. |
