@@ -10,7 +10,7 @@ The register contains **six software and six hardware advisories** for the ficti
 
 ## Read the register
 
-Select a row or choose **Matching advisories** for the recommended action and two reports that prompted a product review. Follow an incident ID for its affected record, campaign, attribution confidence and investigation status. The chart abbreviates each incident to the last four digits of `INC-2025-NNNN`.
+Select a row or choose **Matching advisories** for the recommended action and two reports that prompted a product review. The advisory lists the original campaign target for each case. Follow an incident ID to see the secondary impact, campaign, attribution confidence and investigation status. The chart abbreviates each incident to the last four digits of `INC-2025-NNNN`.
 
 - **Affected** and **Fixed** identify specific software releases or hardware revisions. Check the installed version before recommending an update or replacement. The list makes no assumptions about intermediate versions.
 - **Impact** identifies the primary security concern. **Severity** is a qualitative exercise rating. Incident severity measures recovery time separately.

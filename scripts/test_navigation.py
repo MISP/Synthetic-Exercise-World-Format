@@ -1,5 +1,6 @@
 """Optional Chromium tests. Run python3 -m unittest scripts.test_navigation with Playwright installed."""
 
+import csv
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import shutil
@@ -50,6 +51,43 @@ class NavigationTests(unittest.TestCase):
                 links = footer.locator("nav a").evaluate_all("links => links.map(a => a.href)")
                 for tool in ("geography/atlas.html", "relationships/explorer.html", "relationships/pivotick.html"):
                     self.assertIn(self.root + tool, links)
+
+    def test_incident_impacts(self):
+        page = self.page
+        page.goto(self.root + "relationships/incidents.html")
+        self.assertEqual(page.locator("#choice option").count(), 120)
+        self.assertEqual(page.locator("#extension option").count(), 29)
+        page.select_option("#role", "downstream")
+        page.select_option("#extension", "Finance")
+        self.assertEqual(page.locator("#choice option").count(), 15)
+        page.select_option("#target", label="PP-02 · RidgePay")
+        self.assertEqual(page.input_value("#choice"), "INC-2025-0005")
+        self.assertIn("BlueBridge Networks", page.inner_text("#details"))
+        self.assertIn("coverage review", page.inner_text(".consequence"))
+        with page.expect_download() as download:
+            page.click("#export")
+        with download.value.path().open(encoding="utf-8", newline="") as stream:
+            row, = csv.DictReader(stream)
+        self.assertEqual(row["affected_record"], "BlueBridge Networks")
+        self.assertEqual(row["secondary_record"], "PP-02 · RidgePay")
+        self.assertEqual(row["secondary_uuid"], page.input_value("#target"))
+        self.assertIn("coverage review", row["secondary_impact"])
+
+        page.select_option("#extension", "Government")
+        self.assertEqual(page.input_value("#target"), "")
+        self.assertEqual(page.locator("#choice option").count(), 16)
+        page.select_option("#extension", "Transport")
+        page.select_option("#target", label="Coast Terminal")
+        self.assertEqual(page.input_value("#choice"), "INC-2025-0112")
+        page.select_option("#role", "")
+        self.assertEqual(page.locator("#choice option").count(), 5)
+        page.select_option("#role", "target")
+        self.assertEqual(page.locator("#choice option").count(), 4)
+        self.assertNotIn("INC-2025-0112", page.inner_text("#choice"))
+        page.click('button[type="reset"]')
+        page.wait_for_function("document.querySelector('#choice').length === 120")
+        page.fill("#query", "RidgePay")
+        self.assertEqual(page.input_value("#choice"), "INC-2025-0005")
 
     def test_public_services(self):
         page = self.page

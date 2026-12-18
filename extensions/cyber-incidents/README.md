@@ -4,13 +4,15 @@
 
 On 22 February the Slate Almanac campaign ended. Its register shows three incidents. The exercise desk had received only two reports by that evening. Which figure belongs in the daily briefing?
 
-The register contains **120 fictional incidents** in 2025, three per campaign. Each of the 20 actor profiles appears in six incidents. Together the reports cover 57 affected records in 15 extensions. They describe disruption to records, publications and administrative services. A report about a utility’s accounting desk makes no claim about the availability of its physical infrastructure.
+The register contains **120 fictional incidents** in 2025, three per campaign. Each of the 20 actor profiles appears in six incidents. Each report identifies a campaign target and a secondary impact in another extension. Together they cover **147 records across 28 extensions**. They describe disruption to records, publications and administrative services. A report about a utility’s accounting desk makes no claim about the availability of its physical infrastructure.
 
 [![Occurrence timeline of 120 fictional incidents grouped by attributed actor with severity markers](../../relationships/incidents.svg)](../../relationships/incidents.svg)
 
 ## Read the register
 
-Select a marker or choose **Matching incidents** to inspect the impact, recovery time, reporting delay and assessment. Filter by actor, campaign, affected record, software, severity, confidence or investigation status. **Download CSV** exports the matching reports with the incident and destination UUIDs.
+Select a marker or choose **Matching incidents** to inspect the impact, recovery time, reporting delay and assessment. Use **Impact role** to choose campaign targets, secondary impacts or either role. **Affected extension** and **Affected record** apply to that same role. Search by incident ID, name or impact text. You can also filter by actor, campaign, software, severity, confidence or investigation status.
+
+**Download CSV** exports one row per incident. The original `affected_record`, `target_uuid` and `extension` columns describe the campaign target. The last four columns give the secondary record, its UUID, its extension and the consequence.
 
 Switch **Date basis** between occurrence and report date. **Through date** includes the selected day. The markers move to the chosen date and the list follows that order. The cutoff controls which records appear. Each record retains its final exercise assessment, so the register cannot reconstruct earlier opinions.
 
@@ -20,7 +22,15 @@ Switch **Date basis** between occurrence and report date. **Through date** inclu
 | M · Moderate | Over 4 through 24 hours | 66 |
 | H · High | Over 24 hours | 29 |
 
-Recovery measures how long the affected activity was disrupted. Reporting delay measures calendar days from occurrence to receipt. A team can restore service before it files a report. Attribution confidence measures the strength of the exercise assessment. A high-severity incident can have low attribution confidence. Investigation status is recorded independently as closed, under review or disputed.
+Recovery measures the disruption at the campaign target. The secondary activity can resume at a different time. Reporting delay measures calendar days from occurrence to receipt. A team can restore service before it files a report. Attribution confidence measures the strength of the exercise assessment. A high-severity incident can have low attribution confidence. Investigation status is recorded independently as closed, under review or disputed.
+
+## Exercise · One recall, two desks
+
+Open [INC-2025-0005](../../relationships/incidents.html?incident=INC-2025-0005). A partner says that a telecom incident interrupted payments. Which records support that claim? Compare the [finance desk](../../relationships/finance.html) on 2 and 3 March. Draft one sentence for a member bank.
+
+**Facilitator check.** BlueBridge Networks recalled a coverage map. RidgePay reopened its continuity review to check which revision its clients had used. The 16-hour disruption belongs to BlueBridge. There is no evidence here of a payment outage or a compromise at RidgePay. On 3 March the Financial ISAC can circulate FN-02 asking members to verify the revision.
+
+For a second round, filter for **Government** and compare [INC-2025-0036](../../relationships/incidents.html?incident=INC-2025-0036) with [Neruva’s agreement with Brinax](../../relationships/government.html?review=GA-08-09). The delayed carrier correction left old instructions on the portal. Ask what further evidence the desk would need before announcing a portal outage.
 
 ## Exercise · The missing report
 
@@ -94,14 +104,18 @@ Read each entry as the last four digits of `INC-2025-NNNN` followed by its sever
 
 ## MISP Galaxy
 
-Load the [campaigns](../campaigns/README.md#misp-galaxy), [threat actor profiles](../threat-actors/README.md#misp-galaxy), [malware families and tools](../malware-tools/README.md#misp-galaxy) and their dependencies. Import the [Galaxy definition](galaxies/exercise-world-cyber-incidents.json) and [cluster collection](clusters/exercise-world-cyber-incidents.json) under `exercise-world-cyber-incidents`.
+Load the [campaigns](../campaigns/README.md#misp-galaxy), [threat actor profiles](../threat-actors/README.md#misp-galaxy), [malware families and tools](../malware-tools/README.md#misp-galaxy) and their dependencies. Include the [affected collections](#affected-collections) when resolving links. Some collections, including finance and media, also cite incidents. Importers can index all record UUIDs first and resolve relationships in a second pass. Import the [Galaxy definition](galaxies/exercise-world-cyber-incidents.json) and [cluster collection](clusters/exercise-world-cyber-incidents.json) under `exercise-world-cyber-incidents`.
 
 | Relationship | Count | Meaning |
 |---|---:|---|
 | `part-of` | 120 | One campaign whose inclusive reporting window contains the occurrence date |
 | `attributed-to` | 120 | The campaign’s actor profile, subject to the incident’s confidence and investigation status |
-| `affects` | 120 | One of the campaign’s two target records |
+| `affects` | 240 | One campaign target and one record with a secondary impact per incident |
 | `associated-with` | 160 | A family, a tool or both from the campaign’s software register |
+
+Version 2 preserves the original 120 incident UUIDs and adds a second `affects` link to each case. Match `meta.secondary-record-uuid` to the destination UUID and read `meta.secondary-impact` for the operational consequence. The other destination is the sole affected record in the campaign’s `targets`. Link order has no meaning.
+
+The original target determines the assigned CERT and sector CSIRT. A secondary impact alone gives no basis to assign a second team, attribute a second compromise or infer access to a sharing community. Count incident UUIDs when grouping results by sector.
 
 The incident UUID identifies a case even when reports share an actor, target or software. The `incident-id`, `campaign-id` and `actor-id` fields supply display labels. Dates use `incident-date` and `reported-date`. The remaining fields describe `operational-impact`, `recovery-hours`, `severity`, `attribution-confidence` and `investigation-status`. Every record carries `mapping-status` set to `synthetic`.
 
@@ -109,8 +123,30 @@ Software associations record what the report mentions. They do not establish cau
 
 ### Affected collections
 
+The 57 primary records span the following 15 collections.
+
 - **Production** · [agriculture](../agriculture/README.md#misp-galaxy), [chemical industry](../chemical-industry/README.md#misp-galaxy), [licit drug production](../licit-drugs/README.md#misp-galaxy), [microelectronics](../microelectronics/README.md#misp-galaxy) and [oil refining](../oil-refining/README.md#misp-galaxy).
 - **Utilities and communications** · [electricity](../electricity/README.md#misp-galaxy), [water supply](../water-supply/README.md#misp-galaxy), [telecom](../telecom/README.md#misp-galaxy), [satellite communications](../satellite-communications/README.md#misp-galaxy) and [satellite navigation](../satellite-navigation/README.md#misp-galaxy).
 - **Services and transport** · [aviation](../aviation/README.md#misp-galaxy), [civil and humanitarian services](../civil-humanitarian/README.md#misp-galaxy), [coast guard](../coast-guard/README.md#misp-galaxy), [data centers](../datacenters/README.md#misp-galaxy) and [transport](../transport/README.md#misp-galaxy).
+
+Secondary impacts reach 92 records across 15 collections. Sound Community Hospital and Coast Terminal appear in both roles in different cases. The counts below are incidents with a secondary impact in each collection.
+
+| Collection | Cases | Example consequence |
+|---|---:|---|
+| [Intelligence organisations](../intelligence-organisations/README.md#misp-galaxy) | 18 | A supply estimate loses a source figure |
+| [Media](../media/README.md#misp-galaxy) | 18 | Editors hold a quotation for verification |
+| [Government](../government/README.md#misp-galaxy) | 16 | A portal retains old contact instructions |
+| [Financial institutions](../financial-institutions/README.md#misp-galaxy) | 15 | A bank checks for duplicate invoices |
+| [Arms manufacturers](../arms-manufacturers/README.md#misp-galaxy) | 8 | A training centre defers workstation assignments |
+| [Army](../army/README.md#misp-galaxy) | 8 | The relief desk reconciles waybills by hand |
+| [Air force](../air-force/README.md#misp-galaxy) | 6 | A liaison office checks arrivals by telephone |
+| [Civil and humanitarian services](../civil-humanitarian/README.md#misp-galaxy) | 5 | A clinic withdraws a collection time |
+| [Navy](../navy/README.md#misp-galaxy) | 5 | The port liaison awaits a replacement manifest |
+| [Space force](../space-force/README.md#misp-galaxy) | 5 | A timing desk withdraws its local digest |
+| [Marines](../marines/README.md#misp-galaxy) | 4 | A receiving team reopens a handoff file |
+| [Military aviation](../military-aviation/README.md#misp-galaxy) | 4 | Staff delay closing a fuel account |
+| [Social media](../social-media/README.md#misp-galaxy) | 4 | A neighbourhood desk removes disputed dates |
+| [Seismic monitoring](../seismic/README.md#misp-galaxy) | 3 | An observatory postpones an archive booking |
+| [Transport](../transport/README.md#misp-galaxy) | 1 | A terminal delays updated passenger guidance |
 
 The [relationship guide](../../relationships/README.md#cyber-incidents) explains how to verify the register and regenerate the timeline.
