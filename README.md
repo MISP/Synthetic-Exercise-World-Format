@@ -26,7 +26,7 @@ The [geographic atlas guide](geography/README.md) explains how to search the map
 
 ### Country index
 
-Each country has three companies in the listed sector and two threat actors in the base dataset. The first column matches the numbered map ([PNG](images/synthetic_exercise_world_clear_map.png) or [SVG](images/synthetic_exercise_world_clear_map.svg)).
+Each country has three companies in the listed sector and two threat actors in the base dataset. For spoken briefings, see [how to pronounce the country names](geography/README.md#country-name-pronunciation). The first column matches the numbered map ([PNG](images/synthetic_exercise_world_clear_map.png) or [SVG](images/synthetic_exercise_world_clear_map.svg)).
 
 | # | Country | Capital | Geography | Sector |
 |---:|---|---|---|---|

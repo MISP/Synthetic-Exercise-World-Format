@@ -6,7 +6,7 @@ Ten original flags identify the ten fictional countries of Nacre. The atlas show
 
 ## Flag index
 
-Select a flag to open its standalone 3:2 SVG.
+Select a flag to open its standalone 3:2 SVG. Use the [pronunciation guide](../../geography/README.md#country-name-pronunciation) to practice saying the names aloud.
 
 | Flag | Country | Capital | Recognition cue |
 |---|---|---|---|
