@@ -39,7 +39,7 @@ Shared borders use the same vertices on both sides. Where the painting gives no 
 
 ### Migrating from the earlier grid
 
-The [clear atlas](../images/synthetic_exercise_world_clear_map.svg) and earlier extension diagrams show the original schematic layout. The earlier `nacre-atlas-v1` grid has different borders and site positions. Join records by `geographic-feature-id` to refresh old coordinates from the new GeoJSON. Update the linked Galaxy collections together. The UUIDs, elevations, depths and relationships are unchanged.
+The [clear atlas](../images/synthetic_exercise_world_clear_map.svg) shows the original schematic layout. The extension maps now use `nacre-atlas-v2`. The earlier `nacre-atlas-v1` grid has different borders and site positions. Join records by `geographic-feature-id` to refresh old coordinates from the new GeoJSON. Update the linked Galaxy collections together. The UUIDs, elevations, depths and relationships are unchanged.
 
 ## Elevation
 
@@ -75,11 +75,21 @@ The local base layer gives upstream country records their geometry through the e
 
 ## Updating the atlas
 
-Edit the GeoJSON and any affected Galaxy metadata together. Run these commands from the repository root to check the geometry, UUIDs, endpoints, and metadata, then refresh the standalone browser copy and country code lookup.
+Edit the GeoJSON and any affected Galaxy metadata together. Run these commands from the repository root to check the geometry, UUIDs, endpoints, and metadata, then refresh the standalone browser copy, country code lookup and extension maps.
 
 ```sh
 python3 geography/validate.py --write-atlas
 python3 geography/validate.py
+python3 geography/render_maps.py
+python3 geography/render_maps.py --check
 ```
+
+### Editing extension maps
+
+Each `extensions/*/*-map.svg` is an editable diagram. [The renderer](render_maps.py) updates its geographic elements in place from [the GeoJSON](nacre.geojson). Each `data-panel` uses a uniform scale and an offset on the political map. Insets, overview maps and detailed maps all use the same grid. The orbital network, airspace dividers and supply chain diagrams remain schematic.
+
+- Set `data-feature` to an atlas UUID. Paths follow the feature geometry. Markers use local coordinates around the projected point. For a direct connection between two points, add the destination UUID in `data-to`.
+- Place a badge along a line or outline with `data-at` (0 to 1 by projected distance). Use `data-offset="dx dy"` in SVG units for labels. Keep site anchors at their recorded coordinates.
+- The renderer rebuilds the children of `data-grid` and `data-overlap` groups. Edit legends, styles and other artwork in the SVG. After regeneration, check the label spacing visually. The `--check` option reports stale maps without rewriting files.
 
 The atlas uses the CC BY 4.0 Nacre artwork and extension diagrams. [License](../LICENSE)

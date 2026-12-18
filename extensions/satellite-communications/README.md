@@ -87,4 +87,4 @@ Load the base Synthetic Exercise World and the [telecommunications Galaxy files]
 
 Operator and Island Cable UUIDs come from the [telecom cluster collection](../telecom/clusters/exercise-world-telecom.json). Country UUIDs come from [MISP Galaxy revision `779b780`](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json).
 
-The ground inset uses recolored country outlines from the Synthetic Exercise World atlas. The extension is licensed under CC BY 4.0. [Original atlas](../../images/synthetic_exercise_world_clear_map.svg) · [License](../../LICENSE)
+The ground inset uses recolored country outlines from the Synthetic Exercise World atlas. The extension is licensed under CC BY 4.0. [Nacre atlas v2](../../geography/README.md#coordinate-reference) · [License](../../LICENSE)

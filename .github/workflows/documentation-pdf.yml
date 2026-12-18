@@ -33,7 +33,8 @@ jobs:
       - name: Check geographic data and standalone atlas
         run: |
           python3 geography/validate.py
-          python3 -B -m unittest geography.test_validate
+          python3 geography/render_maps.py --check
+          python3 -B -m unittest geography.test_validate geography.test_render_maps
 
       - name: Check relationship graph and explorer
         run: |
@@ -101,6 +102,9 @@ jobs:
           cmp geography/atlas.html _site/geography/atlas.html
           cmp geography/nacre.geojson _site/geography/nacre.geojson
           cmp geography/country-codes.json _site/geography/country-codes.json
+          for map in extensions/*/*-map.svg; do
+            cmp "$map" "_site/$map"
+          done
 
       - name: Record the relationship graph checksum
         id: overview

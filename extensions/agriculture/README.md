@@ -58,4 +58,4 @@ Load the [pinned base world](https://github.com/MISP/misp-galaxy/blob/779b780a13
 
 Each `food-production-facility` record shares its UUID with its atlas point. The `commodity` field groups a supply chain and `product` names the goods leaving that site. Shipment quantities belong to the exercise case.
 
-The map adapts the [original Nacre atlas](../../images/synthetic_exercise_world_clear_map.svg) under [CC BY 4.0](../../LICENSE).
+The map adapts the [Nacre atlas v2](../../geography/README.md#coordinate-reference) under [CC BY 4.0](../../LICENSE).

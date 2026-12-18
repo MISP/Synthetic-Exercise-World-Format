@@ -1,15 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 1540 1392" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 1540 1392" role="img" aria-labelledby="title description" data-coordinate-reference="nacre-atlas-v2">
   <title id="title">Nacre satellite communications — GEO, MEO, and LEO</title>
   <desc id="description">Three services connect ground sites and satellites. A geostationary relay serves Polar Clinic VSAT, tracked MEO relays connect Orinthia and Caelum, and an optical LEO mesh connects Orinthia to gateways in Caelum and Ilyndor. The ground inset shows telecom handoffs. Coverage maps compare a fixed GEO beam, overlapping MEO windows, and LEO spot beams.</desc>
   <defs>
     <linearGradient id="orbit-background" x2="0" y2="1">
-      <stop stop-color="#203047"/>
-      <stop offset="1" stop-color="#15243a"/>
+      <stop stop-color="#203047" />
+      <stop offset="1" stop-color="#15243a" />
     </linearGradient>
     <pattern id="graticule" width="46" height="46" patternUnits="userSpaceOnUse">
-      <path d="M 46,0 H 0 V 46" fill="none" stroke="#b1c3da" stroke-opacity=".09"/>
+      <path d="M 46,0 H 0 V 46" fill="none" stroke="#b1c3da" stroke-opacity=".09" />
     </pattern>
-    <clipPath id="frame"><rect x="48" y="171" width="1052" height="786" rx="12"/></clipPath>
+    <clipPath id="frame">
+      <rect x="48" y="171" width="1052" height="786" rx="12" />
+    </clipPath>
     <style>
       text { font-family: 'DejaVu Sans', sans-serif; }
       .ink { fill: #223145; }
@@ -44,270 +46,328 @@
       .ground-label { fill: #ecf4f5; font: 700 11px 'DejaVu Sans Mono', monospace; paint-order: stroke fill; stroke: #1e2d43; stroke-width: 3px; }
     </style>
   </defs>
-
-  <rect width="1540" height="1392" fill="#f2f0e9"/>
+  <rect width="1540" height="1392" fill="#f2f0e9" />
   <text x="48" y="56" class="caps muted">SYNTHETIC EXERCISE WORLD ATLAS</text>
   <text x="48" y="115" class="title ink">Nacre satellite communications</text>
   <text x="51" y="145" class="subtitle muted">GEO VSAT, MEO backhaul, and meshed low-latency LEO</text>
   <text x="1492" y="114" text-anchor="end" class="caps muted">WORLD EXTENSION</text>
-  <path d="M 48,1360 H 1492" class="divider"/>
+  <path d="M 48,1360 H 1492" class="divider" />
   <text x="48" y="1378" class="support muted">Logical links and schematic service areas · Basemap adapted from the Synthetic Exercise World atlas</text>
   <text x="1492" y="1378" text-anchor="end" class="support muted">CC BY 4.0</text>
-
   <g clip-path="url(#frame)">
-    <rect x="48" y="171" width="1052" height="786" fill="url(#orbit-background)"/>
-    <rect x="48" y="171" width="1052" height="786" fill="url(#graticule)"/>
-    <path d="M 48,201 H 1100 M 48,355 H 1100 M 48,495 H 1100 M 48,707 H 1100 M 266,201 V 707" class="orbital-divider"/>
+    <rect x="48" y="171" width="1052" height="786" fill="url(#orbit-background)" />
+    <rect x="48" y="171" width="1052" height="786" fill="url(#graticule)" />
+    <path d="M 48,201 H 1100 M 48,355 H 1100 M 48,495 H 1100 M 48,707 H 1100 M 266,201 V 707" class="orbital-divider" />
     <text x="76" y="191" class="caps soft">ORBITAL PATHS</text>
     <text x="1073" y="191" text-anchor="end" class="small soft">Topology view</text>
   </g>
-
   <g id="orbit-geo-layer" inkscape:groupmode="layer" inkscape:label="GEO links and sites">
     <text x="77" y="246" class="orbit" fill="#ffd2a4">GEO</text>
     <text x="78" y="274" class="body light">Fixed satellite relay</text>
     <text x="78" y="295" class="support soft">Managed VSAT dispatch</text>
     <g id="link-G01" data-kind="ground-radio" data-window="">
       <title>G01 · Polar Clinic Access</title>
-      <path d="M 365,312 632,255" class="link-outline"/>
-      <path d="M 365,312 632,255" class="geo-link"/>
+      <path d="M 365,312 632,255" class="link-outline" />
+      <path d="M 365,312 632,255" class="geo-link" />
     </g>
     <g id="link-G02" data-kind="ground-radio" data-window="">
       <title>G02 · Velkar Teleport Feeder</title>
-      <path d="M 632,255 898,312" class="link-outline"/>
-      <path d="M 632,255 898,312" class="geo-link"/>
+      <path d="M 632,255 898,312" class="link-outline" />
+      <path d="M 632,255 898,312" class="geo-link" />
     </g>
     <g transform="translate(500 277)">
-      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76"/>
+      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76" />
       <text y="4" class="route-id">G01</text>
     </g>
     <g transform="translate(757 277)">
-      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76"/>
+      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76" />
       <text y="4" class="route-id">G02</text>
     </g>
     <g id="satellite-G1">
-      <g transform="translate(632 255)"><path d="M -12,0 H 12" stroke="#b6c8dc" stroke-width="1.5"/><path d="M -17,-5 H -7 V 5 H -17 Z M 7,-5 H 17 V 5 H 7 Z" class="panel"/><rect x="-6" y="-7" width="12" height="14" rx="2" class="satellite-body"/></g>
+      <g transform="translate(632 255)">
+        <path d="M -12,0 H 12" stroke="#b6c8dc" stroke-width="1.5" />
+        <path d="M -17,-5 H -7 V 5 H -17 Z M 7,-5 H 17 V 5 H 7 Z" class="panel" />
+        <rect x="-6" y="-7" width="12" height="14" rx="2" class="satellite-body" />
+      </g>
       <text x="632" y="230" text-anchor="middle" class="node-name">Anchor G1</text>
     </g>
     <g id="site-POL" data-role="user-terminal">
-      <g transform="translate(365 312)"><circle r="10" class="site-icon"/><path d="M -5,-3 Q -4,3 3,4 M -1,3 -3,6 M -1,1 5,-5" class="icon-detail"/></g>
+      <g transform="translate(365 312)">
+        <circle r="10" class="site-icon" />
+        <path d="M -5,-3 Q -4,3 3,4 M -1,3 -3,6 M -1,1 5,-5" class="icon-detail" />
+      </g>
       <text x="365" y="339" text-anchor="middle" class="node-name">Polar Clinic VSAT</text>
     </g>
     <g id="site-VEL" data-role="gateway">
-      <g transform="translate(898 312)"><rect x="-10" y="-8" width="20" height="16" rx="3" class="site-icon"/><path d="M -5,3 H 5 M -5,-2 H 5" class="icon-detail"/></g>
+      <g transform="translate(898 312)">
+        <rect x="-10" y="-8" width="20" height="16" rx="3" class="site-icon" />
+        <path d="M -5,3 H 5 M -5,-2 H 5" class="icon-detail" />
+      </g>
       <text x="898" y="339" text-anchor="middle" class="node-name">Velkar Teleport</text>
     </g>
   </g>
-
   <g id="orbit-meo-layer" inkscape:groupmode="layer" inkscape:label="MEO links and sites">
     <text x="77" y="398" class="orbit" fill="#a3eed0">MEO</text>
     <text x="78" y="426" class="body light">Tracked backhaul</text>
     <text x="78" y="447" class="support soft">Contact windows A and B</text>
     <g id="link-M01" data-kind="ground-radio" data-window="A">
       <title>M01 · Orinthia Tracked Access A</title>
-      <path d="M 365,457 547,407" class="link-outline"/>
-      <path d="M 365,457 547,407" class="meo-a"/>
+      <path d="M 365,457 547,407" class="link-outline" />
+      <path d="M 365,457 547,407" class="meo-a" />
     </g>
     <g id="link-M02" data-kind="ground-radio" data-window="A">
       <title>M02 · Caelum Tracked Feeder A</title>
-      <path d="M 547,407 898,457" class="link-outline"/>
-      <path d="M 547,407 898,457" class="meo-a"/>
+      <path d="M 547,407 898,457" class="link-outline" />
+      <path d="M 547,407 898,457" class="meo-a" />
     </g>
     <g id="link-M03" data-kind="ground-radio" data-window="B">
       <title>M03 · Orinthia Tracked Access B</title>
-      <path d="M 365,457 714,407" class="link-outline"/>
-      <path d="M 365,457 714,407" class="meo-b"/>
+      <path d="M 365,457 714,407" class="link-outline" />
+      <path d="M 365,457 714,407" class="meo-b" />
     </g>
     <g id="link-M04" data-kind="ground-radio" data-window="B">
       <title>M04 · Caelum Tracked Feeder B</title>
-      <path d="M 714,407 898,457" class="link-outline"/>
-      <path d="M 714,407 898,457" class="meo-b"/>
+      <path d="M 714,407 898,457" class="link-outline" />
+      <path d="M 714,407 898,457" class="meo-b" />
     </g>
     <g transform="translate(449 421)">
-      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76"/>
+      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76" />
       <text y="4" class="route-id">M01</text>
     </g>
     <g transform="translate(788 446)">
-      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76"/>
+      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76" />
       <text y="4" class="route-id">M02</text>
     </g>
     <g transform="translate(473 450)">
-      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76"/>
+      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76" />
       <text y="4" class="route-id">M03</text>
     </g>
     <g transform="translate(812 431)">
-      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76"/>
+      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76" />
       <text y="4" class="route-id">M04</text>
     </g>
     <g id="satellite-M1">
-      <g transform="translate(547 407)"><path d="M -12,0 H 12" stroke="#b6c8dc" stroke-width="1.5"/><path d="M -17,-5 H -7 V 5 H -17 Z M 7,-5 H 17 V 5 H 7 Z" class="panel"/><rect x="-6" y="-7" width="12" height="14" rx="2" class="satellite-body"/></g>
+      <g transform="translate(547 407)">
+        <path d="M -12,0 H 12" stroke="#b6c8dc" stroke-width="1.5" />
+        <path d="M -17,-5 H -7 V 5 H -17 Z M 7,-5 H 17 V 5 H 7 Z" class="panel" />
+        <rect x="-6" y="-7" width="12" height="14" rx="2" class="satellite-body" />
+      </g>
       <text x="547" y="380" text-anchor="middle" class="node-name">Arc M1</text>
     </g>
     <g id="satellite-M2">
-      <g transform="translate(714 407)"><path d="M -12,0 H 12" stroke="#b6c8dc" stroke-width="1.5"/><path d="M -17,-5 H -7 V 5 H -17 Z M 7,-5 H 17 V 5 H 7 Z" class="panel"/><rect x="-6" y="-7" width="12" height="14" rx="2" class="satellite-body"/></g>
+      <g transform="translate(714 407)">
+        <path d="M -12,0 H 12" stroke="#b6c8dc" stroke-width="1.5" />
+        <path d="M -17,-5 H -7 V 5 H -17 Z M 7,-5 H 17 V 5 H 7 Z" class="panel" />
+        <rect x="-6" y="-7" width="12" height="14" rx="2" class="satellite-body" />
+      </g>
       <text x="714" y="380" text-anchor="middle" class="node-name">Arc M2</text>
     </g>
     <g id="site-OM" data-role="user-terminal">
-      <g transform="translate(365 457)"><circle r="10" class="site-icon"/><path d="M -5,-3 Q -4,3 3,4 M -1,3 -3,6 M -1,1 5,-5" class="icon-detail"/></g>
+      <g transform="translate(365 457)">
+        <circle r="10" class="site-icon" />
+        <path d="M -5,-3 Q -4,3 3,4 M -1,3 -3,6 M -1,1 5,-5" class="icon-detail" />
+      </g>
       <text x="365" y="483" text-anchor="middle" class="node-name">Orinthia MEO Terminal</text>
     </g>
     <g id="site-CM" data-role="gateway">
-      <g transform="translate(898 457)"><rect x="-10" y="-8" width="20" height="16" rx="3" class="site-icon"/><path d="M -5,3 H 5 M -5,-2 H 5" class="icon-detail"/></g>
+      <g transform="translate(898 457)">
+        <rect x="-10" y="-8" width="20" height="16" rx="3" class="site-icon" />
+        <path d="M -5,3 H 5 M -5,-2 H 5" class="icon-detail" />
+      </g>
       <text x="898" y="483" text-anchor="middle" class="node-name">Caelum MEO Gateway</text>
     </g>
   </g>
-
   <g id="orbit-leo-layer" inkscape:groupmode="layer" inkscape:label="LEO links and sites">
     <text x="77" y="550" class="orbit" fill="#e5caff">LEO</text>
     <text x="78" y="578" class="body light">Low-latency mesh</text>
     <text x="78" y="599" class="support soft">Two terrestrial gateways</text>
     <g id="link-L01" data-kind="ground-radio" data-window="">
       <title>L01 · Orinthia LEO Access</title>
-      <path d="M 365,601 488,600" class="link-outline"/>
-      <path d="M 365,601 488,600" class="leo-radio"/>
+      <path d="M 365,601 488,600" class="link-outline" />
+      <path d="M 365,601 488,600" class="leo-radio" />
     </g>
     <g id="link-L02" data-kind="ground-radio" data-window="">
       <title>L02 · Caelum LEO Feeder</title>
-      <path d="M 629,550 898,548" class="link-outline"/>
-      <path d="M 629,550 898,548" class="leo-radio"/>
+      <path d="M 629,550 898,548" class="link-outline" />
+      <path d="M 629,550 898,548" class="leo-radio" />
     </g>
     <g id="link-L03" data-kind="ground-radio" data-window="">
       <title>L03 · Ilyndor LEO Feeder</title>
-      <path d="M 629,662 898,660" class="link-outline"/>
-      <path d="M 629,662 898,660" class="leo-radio"/>
+      <path d="M 629,662 898,660" class="link-outline" />
+      <path d="M 629,662 898,660" class="leo-radio" />
     </g>
     <g id="link-X01" data-kind="optical-crosslink" data-window="">
       <title>X01 · Swift L1–L2 Crosslink</title>
-      <path d="M 488,600 629,550" class="link-outline"/>
-      <path d="M 488,600 629,550" class="optical"/>
+      <path d="M 488,600 629,550" class="link-outline" />
+      <path d="M 488,600 629,550" class="optical" />
     </g>
     <g id="link-X02" data-kind="optical-crosslink" data-window="">
       <title>X02 · Swift L2–L3 Crosslink</title>
-      <path d="M 629,550 770,600" class="link-outline"/>
-      <path d="M 629,550 770,600" class="optical"/>
+      <path d="M 629,550 770,600" class="link-outline" />
+      <path d="M 629,550 770,600" class="optical" />
     </g>
     <g id="link-X03" data-kind="optical-crosslink" data-window="">
       <title>X03 · Swift L3–L4 Crosslink</title>
-      <path d="M 770,600 629,662" class="link-outline"/>
-      <path d="M 770,600 629,662" class="optical"/>
+      <path d="M 770,600 629,662" class="link-outline" />
+      <path d="M 770,600 629,662" class="optical" />
     </g>
     <g id="link-X04" data-kind="optical-crosslink" data-window="">
       <title>X04 · Swift L4–L1 Crosslink</title>
-      <path d="M 629,662 488,600" class="link-outline"/>
-      <path d="M 629,662 488,600" class="optical"/>
+      <path d="M 629,662 488,600" class="link-outline" />
+      <path d="M 629,662 488,600" class="optical" />
     </g>
     <g id="link-X05" data-kind="optical-crosslink" data-window="">
       <title>X05 · Swift L2–L4 Crosslink</title>
-      <path d="M 629,550 629,662" class="link-outline"/>
-      <path d="M 629,550 629,662" class="optical"/>
+      <path d="M 629,550 629,662" class="link-outline" />
+      <path d="M 629,550 629,662" class="optical" />
     </g>
     <g transform="translate(424 590)">
-      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76"/>
+      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76" />
       <text y="4" class="route-id">L01</text>
     </g>
     <g transform="translate(781 540)">
-      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76"/>
+      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76" />
       <text y="4" class="route-id">L02</text>
     </g>
     <g transform="translate(782 653)">
-      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76"/>
+      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76" />
       <text y="4" class="route-id">L03</text>
     </g>
     <g transform="translate(550 566)">
-      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76"/>
+      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76" />
       <text y="4" class="route-id">X01</text>
     </g>
     <g transform="translate(713 568)">
-      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76"/>
+      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76" />
       <text y="4" class="route-id">X02</text>
     </g>
     <g transform="translate(712 641)">
-      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76"/>
+      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76" />
       <text y="4" class="route-id">X03</text>
     </g>
     <g transform="translate(552 638)">
-      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76"/>
+      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76" />
       <text y="4" class="route-id">X04</text>
     </g>
     <g transform="translate(629 605)">
-      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76"/>
+      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#263952" stroke="#9cb4ce" stroke-opacity=".76" />
       <text y="4" class="route-id">X05</text>
     </g>
     <g id="satellite-L1">
-      <g transform="translate(488 600)"><path d="M -12,0 H 12" stroke="#b6c8dc" stroke-width="1.5"/><path d="M -17,-5 H -7 V 5 H -17 Z M 7,-5 H 17 V 5 H 7 Z" class="panel"/><rect x="-6" y="-7" width="12" height="14" rx="2" class="satellite-body"/></g>
+      <g transform="translate(488 600)">
+        <path d="M -12,0 H 12" stroke="#b6c8dc" stroke-width="1.5" />
+        <path d="M -17,-5 H -7 V 5 H -17 Z M 7,-5 H 17 V 5 H 7 Z" class="panel" />
+        <rect x="-6" y="-7" width="12" height="14" rx="2" class="satellite-body" />
+      </g>
       <text x="482" y="626" text-anchor="middle" class="node-name">Swift L1</text>
     </g>
     <g id="satellite-L2">
-      <g transform="translate(629 550)"><path d="M -12,0 H 12" stroke="#b6c8dc" stroke-width="1.5"/><path d="M -17,-5 H -7 V 5 H -17 Z M 7,-5 H 17 V 5 H 7 Z" class="panel"/><rect x="-6" y="-7" width="12" height="14" rx="2" class="satellite-body"/></g>
+      <g transform="translate(629 550)">
+        <path d="M -12,0 H 12" stroke="#b6c8dc" stroke-width="1.5" />
+        <path d="M -17,-5 H -7 V 5 H -17 Z M 7,-5 H 17 V 5 H 7 Z" class="panel" />
+        <rect x="-6" y="-7" width="12" height="14" rx="2" class="satellite-body" />
+      </g>
       <text x="629" y="524" text-anchor="middle" class="node-name">Swift L2</text>
     </g>
     <g id="satellite-L3">
-      <g transform="translate(770 600)"><path d="M -12,0 H 12" stroke="#b6c8dc" stroke-width="1.5"/><path d="M -17,-5 H -7 V 5 H -17 Z M 7,-5 H 17 V 5 H 7 Z" class="panel"/><rect x="-6" y="-7" width="12" height="14" rx="2" class="satellite-body"/></g>
+      <g transform="translate(770 600)">
+        <path d="M -12,0 H 12" stroke="#b6c8dc" stroke-width="1.5" />
+        <path d="M -17,-5 H -7 V 5 H -17 Z M 7,-5 H 17 V 5 H 7 Z" class="panel" />
+        <rect x="-6" y="-7" width="12" height="14" rx="2" class="satellite-body" />
+      </g>
       <text x="781" y="624" text-anchor="middle" class="node-name">Swift L3</text>
     </g>
     <g id="satellite-L4">
-      <g transform="translate(629 662)"><path d="M -12,0 H 12" stroke="#b6c8dc" stroke-width="1.5"/><path d="M -17,-5 H -7 V 5 H -17 Z M 7,-5 H 17 V 5 H 7 Z" class="panel"/><rect x="-6" y="-7" width="12" height="14" rx="2" class="satellite-body"/></g>
+      <g transform="translate(629 662)">
+        <path d="M -12,0 H 12" stroke="#b6c8dc" stroke-width="1.5" />
+        <path d="M -17,-5 H -7 V 5 H -17 Z M 7,-5 H 17 V 5 H 7 Z" class="panel" />
+        <rect x="-6" y="-7" width="12" height="14" rx="2" class="satellite-body" />
+      </g>
       <text x="629" y="692" text-anchor="middle" class="node-name">Swift L4</text>
     </g>
     <g id="site-OL" data-role="user-terminal">
-      <g transform="translate(365 601)"><circle r="10" class="site-icon"/><path d="M -5,-3 Q -4,3 3,4 M -1,3 -3,6 M -1,1 5,-5" class="icon-detail"/></g>
+      <g transform="translate(365 601)">
+        <circle r="10" class="site-icon" />
+        <path d="M -5,-3 Q -4,3 3,4 M -1,3 -3,6 M -1,1 5,-5" class="icon-detail" />
+      </g>
       <text x="365" y="632" text-anchor="middle" class="node-name">Orinthia LEO Access Site</text>
     </g>
     <g id="site-CL" data-role="gateway">
-      <g transform="translate(898 548)"><rect x="-10" y="-8" width="20" height="16" rx="3" class="site-icon"/><path d="M -5,3 H 5 M -5,-2 H 5" class="icon-detail"/></g>
+      <g transform="translate(898 548)">
+        <rect x="-10" y="-8" width="20" height="16" rx="3" class="site-icon" />
+        <path d="M -5,3 H 5 M -5,-2 H 5" class="icon-detail" />
+      </g>
       <text x="925" y="553" text-anchor="start" class="node-name">Caelum LEO Gateway</text>
     </g>
     <g id="site-IL" data-role="gateway">
-      <g transform="translate(898 660)"><rect x="-10" y="-8" width="20" height="16" rx="3" class="site-icon"/><path d="M -5,3 H 5 M -5,-2 H 5" class="icon-detail"/></g>
+      <g transform="translate(898 660)">
+        <rect x="-10" y="-8" width="20" height="16" rx="3" class="site-icon" />
+        <path d="M -5,3 H 5 M -5,-2 H 5" class="icon-detail" />
+      </g>
       <text x="925" y="665" text-anchor="start" class="node-name">Ilyndor LEO Gateway</text>
     </g>
   </g>
-
-  <g id="ground-context-layer" inkscape:groupmode="layer" inkscape:label="Nacre ground geography and telecom handoffs" clip-path="url(#frame)">
-    <rect x="48" y="708" width="1052" height="249" fill="#182e3c" fill-opacity=".75"/>
-    <g transform="translate(14 724) scale(.39)" stroke="#90a7b5" stroke-width="1.9" stroke-linejoin="round">
-      <path d="M 211.43 226.02 L 229.36 179.38 L 265.23 132.75 L 301.10 104.05 L 365.67 93.29 L 426.65 114.81 L 484.05 165.03 L 437.42 200.91 L 347.74 287.00 L 275.99 261.89 L 232.95 240.36 z" fill="#415e6c"/>
-      <path d="M 365.67 93.29 L 415.89 68.18 L 491.22 57.42 L 570.14 68.18 L 634.71 100.47 L 641.88 132.75 L 580.90 136.34 L 498.40 129.16 L 426.65 114.81 z" fill="#415e6c"/>
-      <path d="M 437.42 200.91 L 484.05 165.03 L 580.90 136.34 L 641.88 154.27 L 656.23 197.32 L 634.71 240.36 L 555.79 243.95 L 476.87 233.19 z" fill="#415e6c"/>
-      <path d="M 347.74 287.00 L 437.42 200.91 L 476.87 233.19 L 555.79 243.95 L 534.27 279.82 L 509.16 337.22 L 419.48 351.57 L 354.91 333.63 L 304.69 312.11 z" fill="#415e6c"/>
-      <path d="M 555.79 243.95 L 634.71 240.36 L 656.23 197.32 L 724.39 240.36 L 763.85 308.52 L 735.15 365.91 L 702.86 387.44 L 598.84 373.09 L 534.27 279.82 z" fill="#415e6c"/>
-      <path d="M 258.06 391.02 L 304.69 312.11 L 354.91 333.63 L 419.48 351.57 L 509.16 337.22 L 598.84 373.09 L 631.12 408.96 L 559.38 437.66 L 426.65 416.13 L 326.21 423.31 z" fill="#415e6c"/>
-      <path d="M 200.66 477.12 L 258.06 391.02 L 326.21 423.31 L 426.65 416.13 L 559.38 437.66 L 570.14 512.99 L 469.70 538.10 L 329.80 527.34 L 232.95 505.81 z" fill="#415e6c"/>
-      <path d="M 570.14 512.99 L 559.38 437.66 L 631.12 408.96 L 695.69 430.48 L 735.15 477.12 L 692.10 527.34 L 609.60 534.51 z" fill="#415e6c"/>
-      <path d="M 598.84 373.09 L 702.86 387.44 L 763.85 416.13 L 778.19 462.77 L 735.15 477.12 L 695.69 430.48 L 631.12 408.96 z" fill="#415e6c"/>
-      <path d="M 681.34 172.21 L 699.28 147.10 L 735.15 154.27 L 749.50 179.38 L 731.56 204.49 L 695.69 200.91 z" fill="#5b5268"/>
-      <path d="M 745.91 136.34 L 771.02 125.58 L 792.54 143.51 L 785.37 168.62 L 756.67 172.21 z" fill="#5b5268"/>
-      <path d="M 717.21 111.23 L 735.15 93.29 L 763.85 100.47 L 771.02 121.99 L 749.50 136.34 L 724.39 132.75 z" fill="#5b5268"/>
-      <path d="M 663.41 125.58 L 681.34 111.23 L 702.86 118.40 L 695.69 139.92 L 670.58 143.51 z" fill="#5b5268"/>
-      <path d="M 788.96 211.67 L 814.07 200.91 L 828.41 222.43 L 810.48 243.95 L 785.37 236.78 z" fill="#5b5268"/>
-      <path d="M 699.28 240.36 L 724.39 222.43 L 749.50 233.19 L 742.32 254.71 L 710.04 258.30 z" fill="#5b5268"/>
-      <path d="M 638.30 182.97 L 656.23 168.62 L 670.58 182.97 L 663.41 200.91 L 641.88 200.91 z" fill="#5b5268"/>
+  <g id="ground-context-layer" inkscape:groupmode="layer" inkscape:label="Nacre ground geography and telecom handoffs" clip-path="url(#frame)" data-panel="ground">
+    <rect x="48" y="708" width="1052" height="249" fill="#182e3c" fill-opacity=".75" />
+    <g stroke="#90a7b5" stroke-width="1.25" stroke-linejoin="round">
+      <path d="M 166.47,756.72 L 162.79,758.82 L 159.37,759.87 L 156.47,758.82 L 154.9,760.14 L 152.79,758.82 L 147.27,756.98 L 142.01,758.03 L 140.69,761.98 L 137.01,763.29 L 133.59,762.51 L 129.65,763.82 L 127.81,769.08 L 124.91,770.66 L 126.49,772.5 L 125.45,775.39 L 125.18,776.18 L 122.81,779.34 L 126.75,780.13 L 123.86,784.33 L 124.12,786.7 L 121.49,786.96 L 119.92,788.81 L 116.5,790.04 L 116.23,790.12 L 113.34,789.59 L 110.71,790.91 L 108.08,794.33 L 105.45,795.91 L 105.19,798.27 L 107.55,800.38 L 106.77,805.37 L 104.14,806.16 L 102.3,808.27 L 106.24,811.69 L 107.2,814.58 L 107.29,814.84 L 111.5,816.95 L 113.87,819.58 L 116.5,819.96 L 120.44,820.63 L 123.34,822.47 L 127.54,823.26 L 130.17,825.62 L 133.07,826.15 L 134.91,827.73 L 136.75,827.2 L 139.38,827.99 L 141.74,830.89 L 144.37,831.94 L 147,836.41 L 149.9,837.46 L 152,836.93 L 154.11,837.72 L 154.9,837.57 L 156.74,837.2 L 159.89,838.25 L 160.68,837.46 L 163.57,837.2 L 166.73,834.83 L 168.05,831.67 L 170.15,829.83 L 171.73,829.57 L 172.78,827.2 L 174.88,825.36 L 178.04,824.05 L 179.09,823 L 182.25,822.21 L 185.93,818.26 L 186.62,814.58 L 186.72,814.05 L 189.87,810.11 L 191.45,807.74 L 191.98,807.46 L 194.87,805.9 L 195.13,804.85 L 198.03,802.22 L 200.92,801.96 L 200.92,799.85 L 202.76,796.17 L 204.34,793.8 L 207.49,792.49 L 208.81,789.86 L 210.39,789.33 L 213.28,786.44 L 213.28,784.33 L 214.86,783.54 L 215.65,781.18 L 214.6,778.55 L 212.23,776.97 L 208.28,775.92 L 207.82,775.39 L 205.39,772.76 L 203.55,771.97 L 200.66,769.34 L 197.5,768.29 L 194.61,768.55 L 191.98,767.82 L 189.87,767.24 L 187.77,765.14 L 184.88,764.35 L 181.46,765.66 L 177.51,764.08 L 176.72,762.77 L 173.83,761.45 L 171.73,759.35 L 169.62,759.09 Z" fill="#415e6c" data-feature="cb97ba71-e477-4acb-9470-10f3e6c9e1a9">
+        <title>Asterin Union</title>
+      </path>
+      <path d="M 166.47,756.72 L 169.62,759.09 L 171.73,759.35 L 173.83,761.45 L 176.72,762.77 L 177.51,764.08 L 181.46,765.66 L 184.88,764.35 L 187.77,765.14 L 189.87,767.24 L 191.98,767.82 L 194.61,768.55 L 197.5,768.29 L 200.66,769.34 L 203.55,771.97 L 205.39,772.76 L 207.82,775.39 L 208.28,775.92 L 212.23,776.97 L 214.6,778.55 L 215.65,781.18 L 219.33,780.13 L 223.28,781.97 L 225.64,781.18 L 228.54,778.81 L 230.11,777.5 L 231.95,776.97 L 233.53,775.39 L 240.37,772.76 L 244.05,773.55 L 247.47,775.39 L 252.2,775.92 L 257.2,778.81 L 262.99,777.5 L 264.3,775.65 L 264.57,775.65 L 266.67,775.65 L 266.87,775.39 L 267.72,774.34 L 271.14,774.6 L 272.87,775.39 L 275.61,776.71 L 278.24,775.65 L 278.03,775.39 L 275.61,772.5 L 274.56,769.61 L 271.4,769.34 L 267.72,766.45 L 266.67,763.82 L 266.14,760.4 L 267.98,758.3 L 265.36,756.19 L 264.57,755.87 L 260.36,754.09 L 257.99,751.99 L 254.31,751.72 L 252.73,748.83 L 245.89,746.99 L 240.9,744.62 L 236.95,745.41 L 235.11,743.31 L 230.64,743.04 L 228.54,742.17 L 226.17,741.2 L 223.01,741.47 L 220.38,738.57 L 216.96,739.89 L 210.39,738.31 L 206.44,740.68 L 200.13,740.68 L 195.66,741.99 L 194.87,743.57 L 191.98,744.35 L 188.03,745.41 L 184.88,744.1 L 179.35,745.15 L 176.46,744.36 L 174.88,746.46 L 171.2,748.3 L 172.52,751.46 L 169.1,752.25 L 168.31,754.62 Z" fill="#415e6c" data-feature="c4be7f53-6d08-4472-8480-49ccb7946e78">
+        <title>Soreth Dominion</title>
+      </path>
+      <path d="M 215.65,781.18 L 214.86,783.54 L 213.28,784.33 L 213.28,786.44 L 210.39,789.33 L 208.81,789.86 L 207.49,792.49 L 204.34,793.8 L 202.76,796.17 L 200.92,799.85 L 200.92,801.96 L 204.6,803.27 L 205.65,805.9 L 208.55,806.95 L 209.86,809.06 L 210.91,813 L 213.02,813.79 L 214.6,813.26 L 217.6,814.58 L 218.8,815.1 L 220.91,814.84 L 223.28,815.89 L 225.9,815.89 L 228.54,814.7 L 228.8,814.58 L 234.85,817.47 L 236.69,817.47 L 240.11,818.79 L 244.05,817.47 L 246.68,818 L 248.26,817.21 L 252.99,818 L 256.94,816.95 L 258.78,815.1 L 261.15,815.1 L 262.2,814.58 L 263.25,814.05 L 264.57,814.35 L 265.62,814.58 L 267.98,813.53 L 268.77,810.9 L 270.88,809.32 L 271.93,806.95 L 274.82,803.53 L 278.5,801.17 L 278.77,798.54 L 277.45,796.17 L 279.56,793.01 L 278.24,790.38 L 278.77,787.75 L 275.61,786.44 L 272.19,786.17 L 268.25,784.33 L 267.2,781.44 L 268.25,779.86 L 264.57,778.22 L 262.99,777.5 L 257.2,778.81 L 252.2,775.92 L 247.47,775.39 L 244.05,773.55 L 240.37,772.76 L 233.53,775.39 L 231.95,776.97 L 230.11,777.5 L 228.54,778.81 L 225.64,781.18 L 223.28,781.97 L 219.33,780.13 Z" fill="#415e6c" data-feature="4a600b9f-b843-446f-a234-415aded47e1b">
+        <title>Caelum Protectorate</title>
+      </path>
+      <path d="M 200.92,801.96 L 198.03,802.22 L 195.13,804.85 L 194.87,805.9 L 191.98,807.46 L 191.45,807.74 L 189.87,810.11 L 186.72,814.05 L 186.62,814.58 L 185.93,818.26 L 182.25,822.21 L 179.09,823 L 178.04,824.05 L 174.88,825.36 L 172.78,827.2 L 171.73,829.57 L 170.15,829.83 L 168.05,831.67 L 166.73,834.83 L 163.57,837.2 L 160.68,837.46 L 159.89,838.25 L 156.74,837.2 L 154.9,837.57 L 154.11,837.72 L 152,836.93 L 149.9,837.46 L 147.79,838.77 L 145.43,842.46 L 143.85,847.98 L 139.64,850.87 L 140.43,853.24 L 140.22,853.5 L 138.06,856.13 L 135.7,857.71 L 133.85,863.5 L 140.17,862.97 L 144.37,863.76 L 150.69,862.18 L 154.9,863.17 L 155.16,863.23 L 160.68,862.97 L 166.47,864.02 L 174.36,864.55 L 178.3,865.6 L 186.19,866.39 L 190.4,866.65 L 191.98,866.92 L 196.45,867.71 L 200.92,869.02 L 208.55,869.02 L 217.75,870.6 L 225.12,871.39 L 228.54,872.09 L 232.74,872.97 L 236.69,875.07 L 240.9,875.6 L 245.1,876.38 L 249.05,877.7 L 260.36,883.22 L 260.88,881.12 L 259.31,878.75 L 255.89,875.6 L 253.78,872.44 L 252.73,870.07 L 250.1,867.44 L 250.36,865.86 L 250.1,862.97 L 248,861.92 L 245.37,862.18 L 241.95,861.13 L 237.74,857.97 L 233.8,857.45 L 229.85,854.82 L 228.54,854.52 L 225.12,853.77 L 225.04,853.5 L 224.33,850.87 L 227.48,848.24 L 228.01,844.56 L 228.54,844.04 L 231.17,841.41 L 231.69,839.3 L 230.64,837.46 L 231.17,834.3 L 232.48,830.62 L 233.8,829.57 L 235.64,826.94 L 236.95,826.94 L 237.48,823.26 L 238.79,821.94 L 240.11,818.79 L 236.69,817.47 L 234.85,817.47 L 228.8,814.58 L 228.54,814.7 L 225.9,815.89 L 223.28,815.89 L 220.91,814.84 L 218.8,815.1 L 217.6,814.58 L 214.6,813.26 L 213.02,813.79 L 210.91,813 L 209.86,809.06 L 208.55,806.95 L 205.65,805.9 L 204.6,803.27 Z" fill="#415e6c" data-feature="e4cd09cc-7be7-46ef-8989-5b9a812b49fe">
+        <title>Velkar Republic</title>
+      </path>
+      <path d="M 240.11,818.79 L 238.79,821.94 L 237.48,823.26 L 236.95,826.94 L 235.64,826.94 L 233.8,829.57 L 232.48,830.62 L 231.17,834.3 L 238.53,839.83 L 244.32,840.88 L 246.95,842.98 L 248,846.93 L 246.42,849.56 L 249.57,850.87 L 252.2,852.45 L 252.56,853.5 L 254.05,857.71 L 253.52,859.29 L 250.1,862.97 L 250.36,865.86 L 252.47,865.34 L 256.68,865.86 L 258.78,866.39 L 263.25,868.23 L 264.57,867.97 L 265.88,867.71 L 269.04,869.02 L 271.14,868.49 L 274.56,869.55 L 278.24,871.65 L 284.03,874.28 L 287.71,874.81 L 289.81,874.54 L 294.81,875.86 L 296.65,873.75 L 299.02,873.23 L 301.39,870.07 L 304.28,869.28 L 307.96,867.44 L 313.75,867.44 L 314.8,863.5 L 319.53,861.66 L 319.27,856.92 L 323.48,855.08 L 324.76,853.5 L 325.58,852.45 L 324,848.77 L 325.32,844.82 L 323.74,839.3 L 321.11,838.77 L 317.96,835.09 L 318.48,833.25 L 315.59,830.36 L 315.06,826.94 L 313.22,825.36 L 307.44,826.15 L 304.54,824.05 L 301.65,819.05 L 301.39,815.63 L 299.85,814.58 L 297.18,812.74 L 293.5,811.95 L 290.6,809.06 L 285.87,807.21 L 281.92,802.22 L 278.5,801.17 L 274.82,803.53 L 271.93,806.95 L 270.88,809.32 L 268.77,810.9 L 267.98,813.53 L 265.62,814.58 L 264.57,814.35 L 263.25,814.05 L 262.2,814.58 L 261.15,815.1 L 258.78,815.1 L 256.94,816.95 L 252.99,818 L 248.26,817.21 L 246.68,818 L 244.05,817.47 Z" fill="#415e6c" data-feature="970fd807-b09e-4379-9a44-bebc5d0b9869">
+        <title>Thyros Commonwealth</title>
+      </path>
+      <path d="M 133.85,863.5 L 131.22,866.39 L 134.91,867.44 L 136.22,868.23 L 138.06,867.97 L 140.69,869.81 L 143.32,874.54 L 147.27,875.6 L 150.16,877.44 L 152,877.7 L 154.9,879.21 L 156.47,880.07 L 159.37,879.01 L 161.47,877.44 L 163.31,877.96 L 167.52,877.7 L 169.36,879.01 L 170.94,878.75 L 174.62,882.17 L 176.99,885.33 L 180.41,887.17 L 183.83,886.38 L 186.45,885.33 L 191.71,886.12 L 191.98,886.26 L 194.61,887.69 L 198.29,887.43 L 201.45,887.17 L 207.23,889.01 L 208.55,890.59 L 209.68,891.11 L 211.97,892.16 L 213.81,891.64 L 215.65,892.95 L 219.59,893.22 L 225.12,894.79 L 228.54,894.04 L 229.85,893.74 L 233.01,894 L 237.48,892.16 L 241.16,891.38 L 244.58,891.64 L 245.8,891.11 L 250.63,889.01 L 251.94,887.43 L 254.05,887.43 L 255.89,885.06 L 259.31,884.54 L 260.36,883.22 L 249.05,877.7 L 245.1,876.38 L 240.9,875.6 L 236.69,875.07 L 232.74,872.97 L 228.54,872.09 L 225.12,871.39 L 217.75,870.6 L 208.55,869.02 L 200.92,869.02 L 196.45,867.71 L 191.98,866.92 L 190.4,866.65 L 186.19,866.39 L 178.3,865.6 L 174.36,864.55 L 166.47,864.02 L 160.68,862.97 L 155.16,863.23 L 154.9,863.17 L 150.69,862.18 L 144.37,863.76 L 140.17,862.97 Z" fill="#415e6c" data-feature="1e875520-fb3e-4d26-a982-44a5fb7f9375">
+        <title>Ilyndor</title>
+      </path>
+      <path d="M 131.22,866.39 L 127.28,868.23 L 126.75,869.55 L 120.71,871.39 L 120.97,874.02 L 118.08,877.44 L 116.5,877.6 L 115.44,877.7 L 110.71,882.43 L 109.66,890.32 L 107.3,891.11 L 106.5,891.38 L 103.35,895.32 L 105.19,897.42 L 101.24,904 L 95.72,904.79 L 93.62,910.31 L 99.66,912.68 L 98.88,916.1 L 104.14,917.94 L 104.4,922.67 L 109.92,923.72 L 109.13,926.09 L 113.6,927.93 L 116.5,924.95 L 117.55,923.72 L 123.86,925.3 L 124.91,927.14 L 127.88,928.2 L 130.7,928.72 L 131.22,930.3 L 139.38,933.72 L 138.33,936.09 L 143.59,937.14 L 145.16,935.03 L 150.95,935.56 L 153.58,939.24 L 154.9,939.11 L 161.21,938.45 L 162.52,940.56 L 166.2,940.82 L 171.2,939.24 L 174.88,940.03 L 176.2,942.4 L 179.88,942.13 L 184.88,938.45 L 189.35,936.61 L 191.98,937.26 L 193.56,937.66 L 194.87,936.87 L 198.29,937.14 L 203.02,936.09 L 208.55,931.61 L 211.97,930.3 L 216.96,932.4 L 221.65,928.2 L 221.96,927.67 L 225.12,926.62 L 225.12,924.78 L 227.75,921.88 L 228.27,915.57 L 228.54,915.44 L 229.85,914.78 L 233.53,910.84 L 236.95,908.47 L 237.21,904 L 239.58,901.63 L 237.74,898.48 L 237.74,896.64 L 235.9,894.79 L 233.01,894 L 229.85,893.74 L 228.54,894.04 L 225.12,894.79 L 219.59,893.22 L 215.65,892.95 L 213.81,891.64 L 211.97,892.16 L 209.68,891.11 L 208.55,890.59 L 207.23,889.01 L 201.45,887.17 L 198.29,887.43 L 194.61,887.69 L 191.98,886.26 L 191.71,886.12 L 186.45,885.33 L 183.83,886.38 L 180.41,887.17 L 176.99,885.33 L 174.62,882.17 L 170.94,878.75 L 169.36,879.01 L 167.52,877.7 L 163.31,877.96 L 161.47,877.44 L 159.37,879.01 L 156.47,880.07 L 154.9,879.21 L 152,877.7 L 150.16,877.44 L 147.27,875.6 L 143.32,874.54 L 140.69,869.81 L 138.06,867.97 L 136.22,868.23 L 134.91,867.44 Z" fill="#415e6c" data-feature="54670ad5-49fe-4d0c-8a81-84b06a8b5050">
+        <title>Quenari League</title>
+      </path>
+      <path d="M 229.85,914.78 L 228.54,915.44 L 228.27,915.57 L 227.75,921.88 L 225.12,924.78 L 225.12,926.62 L 226.39,928.2 L 228.01,929.25 L 228.54,930.18 L 230.64,933.98 L 234.85,934.77 L 239.05,937.14 L 246.42,939.77 L 253.26,936.61 L 260.1,936.87 L 264.04,935.56 L 264.57,935.77 L 272.19,938.71 L 277.98,936.09 L 284.82,937.14 L 287.97,935.3 L 295.34,933.98 L 290.34,928.2 L 293.76,925.83 L 292.44,920.83 L 296.39,918.99 L 297.7,916.89 L 301.39,916.1 L 303.75,915.57 L 307.17,912.68 L 305.86,910.84 L 301.39,910.61 L 300.6,910.57 L 294.55,907.68 L 294.02,902.16 L 291.13,901.37 L 291.65,898.48 L 287.97,896.9 L 287.18,894.79 L 284.03,895.85 L 281.4,894.53 L 277.19,896.64 L 272.19,897.95 L 269.83,899.53 L 266.41,900.84 L 264.57,902.68 L 258.52,905.05 L 254.05,907.42 L 250.1,909.79 L 247.73,912.68 L 240.9,913.99 L 238.27,913.47 L 234.85,914.78 Z" fill="#415e6c" data-feature="91f273f8-66c0-446f-bdb2-4233fd0c55ef">
+        <title>Brinax Collective</title>
+      </path>
+      <path d="M 260.36,883.22 L 259.31,884.54 L 255.89,885.06 L 254.05,887.43 L 251.94,887.43 L 250.63,889.01 L 245.8,891.11 L 244.58,891.64 L 241.16,891.38 L 237.48,892.16 L 233.01,894 L 235.9,894.79 L 237.74,896.64 L 237.74,898.48 L 239.58,901.63 L 237.21,904 L 236.95,908.47 L 233.53,910.84 L 229.85,914.78 L 234.85,914.78 L 238.27,913.47 L 240.9,913.99 L 247.73,912.68 L 250.1,909.79 L 254.05,907.42 L 258.52,905.05 L 264.57,902.68 L 266.41,900.84 L 269.83,899.53 L 272.19,897.95 L 277.19,896.64 L 281.4,894.53 L 284.03,895.85 L 287.18,894.79 L 287.97,896.9 L 291.65,898.48 L 291.13,901.37 L 294.02,902.16 L 298.23,898.48 L 301.39,898.99 L 302.96,899.26 L 307.7,901.11 L 310.33,899.79 L 306.65,892.16 L 303.49,891.11 L 301.39,890.4 L 300.33,890.06 L 301.39,889.23 L 301.65,889.01 L 308.75,887.69 L 308.49,885.06 L 305.33,884.01 L 302.44,880.07 L 301.39,879.75 L 296.91,878.49 L 294.81,875.86 L 289.81,874.54 L 287.71,874.81 L 284.03,874.28 L 278.24,871.65 L 274.56,869.55 L 271.14,868.49 L 269.04,869.02 L 265.88,867.71 L 264.57,867.97 L 263.25,868.23 L 258.78,866.39 L 256.68,865.86 L 252.47,865.34 L 250.36,865.86 L 250.1,867.44 L 252.73,870.07 L 253.78,872.44 L 255.89,875.6 L 259.31,878.75 L 260.88,881.12 Z" fill="#415e6c" data-feature="cfe1b22e-38b5-4077-bb90-b2bc5fedb965">
+        <title>Neruva Federation</title>
+      </path>
+      <path d="M 298.23,779.34 L 297.97,784.33 L 294.55,788.54 L 296.39,790.65 L 296.91,795.12 L 294.81,797.22 L 293.76,800.64 L 298.49,803.53 L 299.81,807.48 L 301.39,807.7 L 305.33,808.27 L 307.17,809.58 L 309.01,807.48 L 315.06,807.21 L 317.17,802.22 L 320.32,798.01 L 317.43,792.75 L 313.75,789.86 L 314.01,785.12 L 310.59,781.18 L 307.44,781.44 L 304.02,779.86 L 302.44,780.92 L 301.39,780.51 Z M 315.59,779.07 L 317.96,780.92 L 320.06,784.86 L 319.27,788.02 L 322.16,790.12 L 324,789.33 L 326.37,789.86 L 327.95,788.81 L 332.42,789.07 L 334.26,786.96 L 333.47,781.18 L 334.79,778.02 L 329.53,775.65 L 329.34,775.39 L 327.16,772.5 L 325.06,771.71 L 322.16,773.55 L 319.01,773.81 L 318.87,775.39 L 318.74,776.97 Z M 301.12,764.35 L 301.39,764.58 L 307.96,770.66 L 307.17,773.03 L 309.01,773.29 L 314.54,774.34 L 316.64,770.13 L 319.01,770.39 L 320.32,768.82 L 323.48,767.76 L 323.22,764.08 L 319.8,761.45 L 320.06,759.09 L 316.9,757.24 L 315.06,758.03 L 312.43,756.19 L 309.01,755.4 L 308.49,757.77 L 306.12,757.77 L 304.8,761.45 L 301.39,764.15 Z M 282.71,769.87 L 286.66,773.81 L 286.34,775.39 L 286.13,776.44 L 287.18,777.76 L 289.55,775.39 L 291.92,775.65 L 292.87,775.39 L 295.86,774.6 L 296.65,771.71 L 299.02,769.34 L 296.13,767.5 L 293.5,767.5 L 292.44,765.66 L 290.08,765.92 L 289.03,764.35 L 286.39,764.87 L 285.34,768.03 Z M 324.53,808.53 L 325.85,811.95 L 326.63,814.05 L 326.27,814.58 L 324.27,817.47 L 325.58,819.31 L 329.26,818.26 L 331.1,820.1 L 334.52,821.15 L 336.63,818.81 L 336.89,818.52 L 341.1,817.47 L 340.08,814.58 L 339.26,812.21 L 341.1,808.53 L 336.63,805.9 L 335.31,805.11 L 332.16,806.95 L 329,806.95 Z M 303.23,815.89 L 305.86,820.89 L 307.17,825.1 L 311.91,824.31 L 315.59,825.1 L 318.22,824.05 L 319.01,819.31 L 321.9,815.37 L 321.02,814.58 L 319.27,813 L 316.9,809.58 L 314.54,809.06 L 310.07,810.9 L 308.22,813.79 L 306.36,814.58 Z M 279.56,795.64 L 280.87,798.01 L 279.82,800.9 L 283.24,802.48 L 285.34,801.69 L 286.39,799.32 L 290.08,796.69 L 287.97,794.85 L 287.18,792.75 L 284.03,790.38 L 282.19,791.7 L 281.66,793.8 Z M 332.16,799.85 L 333.73,801.43 L 332.42,803.27 L 335.84,803.53 L 336.63,803.03 L 337.94,802.22 L 341.1,803.01 L 340.57,800.9 L 342.41,799.06 L 341.36,797.48 L 337.94,798.01 L 336.63,797.79 L 336.36,797.75 Z M 281.13,786.7 L 282.19,788.54 L 285.08,786.96 L 282.45,785.39 Z M 286.66,789.07 L 287.45,789.86 L 287.97,789.07 L 287.18,788.02 Z" fill="#5b5268" data-feature="74d2286a-1b87-4984-8dd1-c5bd466ecca5">
+        <title>Orinthia</title>
+      </path>
     </g>
     <text x="76" y="739" class="caps soft">GROUND SITES</text>
-    <path d="M 232,802 Q 265,786 298,794" class="ground-subsea"/>
-    <path d="M 232,802 Q 223,837 202,874" class="ground-fiber"/>
+    <path d="M 239.66,794.48 L 243.63,794.48 L 247.58,794.62 L 251.52,794.85 L 255.44,795.14 L 259.36,795.48 L 263.27,795.83 L 264.57,795.94 L 267.24,796.16 L 271.24,796.44 L 275.25,796.64 L 279.26,796.73 L 283.29,796.68 L 287.33,796.46 L 291.39,796.05 L 295.47,795.4 L 299.58,794.5 L 301.39,793.97 L 303.61,793.3 L 307.6,791.79" class="ground-subsea" data-feature="b709765b-19e0-5d76-a936-b47bade6518f" />
+    <path d="M 239.66,794.48 L 240.32,814.58 L 240.37,816.16 L 228.54,830.38 L 227.22,831.94 L 217.75,845.61 L 215.67,853.5 L 213.02,863.23 L 217.6,876.68" class="ground-fiber" data-feature="0afd5e79-9716-5ad5-8d66-8dc5427efd4e" />
     <g fill="#f5e8c7" stroke="#1e3043" stroke-width="1.3">
-      <circle cx="216" cy="763" r="4.3"/><circle cx="179" cy="836" r="4.3"/>
-      <circle cx="232" cy="802" r="4.3"/><circle cx="298" cy="794" r="4.3"/>
-      <circle cx="202" cy="874" r="4.3"/>
+      <circle r="4.3" data-feature="8b0b1eeb-13f3-54af-a3b0-0ca1283a7b49" transform="translate(229.55 764.44)" />
+      <circle r="4.3" data-feature="c81861c0-d4d5-574b-907b-cb0bd5a4771e" transform="translate(200.29 841.93)" />
+      <circle r="4.3" data-feature="a03e6843-a202-51cb-9f33-411c663ca1ef" transform="translate(249.65 794.48)" />
+      <circle r="4.3" data-feature="994dbc62-4b7f-5e64-93cd-5cff346729d2" transform="translate(307.97 791.79)" />
+      <circle r="4.3" data-feature="2482ebc6-6246-55ec-b62a-bc89034cef5a" transform="translate(216.94 876.68)" />
     </g>
-    <text x="226" y="767" class="ground-label">Soreth</text>
-    <text x="139" y="852" class="ground-label">Velkar</text>
-    <text x="240" y="816" class="ground-label">Caelum</text>
-    <text x="307" y="798" class="ground-label">Orinthia</text>
-    <text x="211" y="884" class="ground-label">Ilyndor</text>
-    <path d="M 399,730 V 929" class="orbital-divider"/>
+    <text x="8" y="4" class="ground-label" text-anchor="start" data-feature="8b0b1eeb-13f3-54af-a3b0-0ca1283a7b49" transform="translate(229.55 764.44)">Soreth</text>
+    <text x="8" y="4" class="ground-label" text-anchor="start" data-feature="c81861c0-d4d5-574b-907b-cb0bd5a4771e" transform="translate(200.29 841.93)">Velkar</text>
+    <text x="-8" y="4" class="ground-label" text-anchor="end" data-feature="a03e6843-a202-51cb-9f33-411c663ca1ef" transform="translate(249.65 794.48)">Caelum</text>
+    <text x="8" y="4" class="ground-label" text-anchor="start" data-feature="994dbc62-4b7f-5e64-93cd-5cff346729d2" transform="translate(307.97 791.79)">Orinthia</text>
+    <text x="8" y="4" class="ground-label" text-anchor="start" data-feature="2482ebc6-6246-55ec-b62a-bc89034cef5a" transform="translate(216.94 876.68)">Ilyndor</text>
+    <path d="M 399,730 V 929" class="orbital-divider" />
     <text x="427" y="751" class="caps soft">TERRESTRIAL HANDOFFS</text>
-    <path d="M 429,782 H 473" class="ground-subsea"/>
+    <path d="M 429,782 H 473" class="ground-subsea" />
     <text x="488" y="787" class="body light">F05 · Island Cable</text>
     <text x="488" y="808" class="support soft">Pelagic Radio ↔ BlueBridge Networks</text>
-    <path d="M 429,841 H 473" class="ground-fiber"/>
+    <path d="M 429,841 H 473" class="ground-fiber" />
     <text x="488" y="846" class="body light">F04 · Ridge Bypass</text>
     <text x="488" y="867" class="support soft">BlueBridge Networks ↔ Corridor Exchange</text>
     <text x="427" y="910" class="support soft">A gateway needs a working terrestrial handoff to carry traffic beyond the satellite link.</text>
   </g>
-  <rect x="48" y="171" width="1052" height="786" rx="12" fill="none" stroke="#9aaabc"/>
-
-  <rect x="1122" y="171" width="370" height="786" rx="12" class="sidebar"/>
+  <rect x="48" y="171" width="1052" height="786" rx="12" fill="none" stroke="#9aaabc" />
+  <rect x="1122" y="171" width="370" height="786" rx="12" class="sidebar" />
   <text x="1146" y="208" class="caps muted">SITES AND TELECOM OPERATORS</text>
   <text x="1146" y="241" class="body ink">Polar Clinic VSAT</text>
   <text x="1146" y="258" class="support muted">Polar Relay</text>
@@ -330,140 +390,178 @@
   <text x="1146" y="535" class="body ink">Ilyndor LEO Gateway</text>
   <text x="1146" y="552" class="support muted">Corridor Exchange</text>
   <text x="1468" y="539" text-anchor="end" class="small muted">LEO</text>
-  <path d="M 1146,581 H 1468" class="divider"/>
+  <path d="M 1146,581 H 1468" class="divider" />
   <text x="1146" y="614" class="caps muted">NETWORK KEY</text>
-  <rect x="1146" y="631" width="66" height="230" rx="7" fill="#263952"/>
-  <g transform="translate(1179 647)"><circle r="10" class="site-icon"/><path d="M -5,-3 Q -4,3 3,4 M -1,3 -3,6 M -1,1 5,-5" class="icon-detail"/></g>
+  <rect x="1146" y="631" width="66" height="230" rx="7" fill="#263952" />
+  <g transform="translate(1179 647)">
+    <circle r="10" class="site-icon" />
+    <path d="M -5,-3 Q -4,3 3,4 M -1,3 -3,6 M -1,1 5,-5" class="icon-detail" />
+  </g>
   <text x="1227" y="652" class="support ink">User terminal</text>
-  <g transform="translate(1179 675)"><rect x="-10" y="-8" width="20" height="16" rx="3" class="site-icon"/><path d="M -5,3 H 5 M -5,-2 H 5" class="icon-detail"/></g>
+  <g transform="translate(1179 675)">
+    <rect x="-10" y="-8" width="20" height="16" rx="3" class="site-icon" />
+    <path d="M -5,3 H 5 M -5,-2 H 5" class="icon-detail" />
+  </g>
   <text x="1227" y="680" class="support ink">Gateway to terrestrial network</text>
-  <g transform="translate(1179 703)"><path d="M -12,0 H 12" stroke="#b6c8dc" stroke-width="1.5"/><path d="M -17,-5 H -7 V 5 H -17 Z M 7,-5 H 17 V 5 H 7 Z" class="panel"/><rect x="-6" y="-7" width="12" height="14" rx="2" class="satellite-body"/></g>
+  <g transform="translate(1179 703)">
+    <path d="M -12,0 H 12" stroke="#b6c8dc" stroke-width="1.5" />
+    <path d="M -17,-5 H -7 V 5 H -17 Z M 7,-5 H 17 V 5 H 7 Z" class="panel" />
+    <rect x="-6" y="-7" width="12" height="14" rx="2" class="satellite-body" />
+  </g>
   <text x="1227" y="708" class="support ink">Satellite</text>
-  <path d="M 1156,731 H 1202" class="geo-link"/>
+  <path d="M 1156,731 H 1202" class="geo-link" />
   <text x="1227" y="736" class="support ink">GEO ground radio</text>
-  <path d="M 1156,759 H 1202" class="meo-a"/>
+  <path d="M 1156,759 H 1202" class="meo-a" />
   <text x="1227" y="764" class="support ink">MEO radio · window A</text>
-  <path d="M 1156,787 H 1202" class="meo-b"/>
+  <path d="M 1156,787 H 1202" class="meo-b" />
   <text x="1227" y="792" class="support ink">MEO radio · window B</text>
-  <path d="M 1156,815 H 1202" class="leo-radio"/>
+  <path d="M 1156,815 H 1202" class="leo-radio" />
   <text x="1227" y="820" class="support ink">LEO ground radio</text>
-  <path d="M 1156,843 H 1202" class="optical"/>
+  <path d="M 1156,843 H 1202" class="optical" />
   <text x="1227" y="848" class="support ink">LEO optical crosslink</text>
-    <text x="1146" y="909" class="small muted">Route IDs match the guide and Galaxy records.</text>
+  <text x="1146" y="909" class="small muted">Route IDs match the guide and Galaxy records.</text>
   <text x="48" y="995" class="caps muted">COVERAGE FOOTPRINTS ON NACRE</text>
-  <g id="footprints-geo-layer" inkscape:groupmode="layer" inkscape:label="GEO coverage footprints">
-    <rect x="48" y="1014" width="464" height="326" rx="12" class="sidebar"/>
+  <g id="footprints-geo-layer" inkscape:groupmode="layer" inkscape:label="GEO coverage footprints" data-panel="geo">
+    <rect x="48" y="1014" width="464" height="326" rx="12" class="sidebar" />
     <text x="70" y="1047" class="body ink">GEO · Fixed regional beam</text>
-    <rect x="70" y="1063" width="420" height="220" rx="6" fill="#1c3045"/>
-    <g transform="translate(66 1055) scale(.408)" stroke="#829caf" stroke-width="1.9" stroke-linejoin="round">
-      <path d="M 211.43 226.02 L 229.36 179.38 L 265.23 132.75 L 301.10 104.05 L 365.67 93.29 L 426.65 114.81 L 484.05 165.03 L 437.42 200.91 L 347.74 287.00 L 275.99 261.89 L 232.95 240.36 z" fill="#415e6c"/>
-      <path d="M 365.67 93.29 L 415.89 68.18 L 491.22 57.42 L 570.14 68.18 L 634.71 100.47 L 641.88 132.75 L 580.90 136.34 L 498.40 129.16 L 426.65 114.81 z" fill="#415e6c"/>
-      <path d="M 437.42 200.91 L 484.05 165.03 L 580.90 136.34 L 641.88 154.27 L 656.23 197.32 L 634.71 240.36 L 555.79 243.95 L 476.87 233.19 z" fill="#415e6c"/>
-      <path d="M 347.74 287.00 L 437.42 200.91 L 476.87 233.19 L 555.79 243.95 L 534.27 279.82 L 509.16 337.22 L 419.48 351.57 L 354.91 333.63 L 304.69 312.11 z" fill="#415e6c"/>
-      <path d="M 555.79 243.95 L 634.71 240.36 L 656.23 197.32 L 724.39 240.36 L 763.85 308.52 L 735.15 365.91 L 702.86 387.44 L 598.84 373.09 L 534.27 279.82 z" fill="#415e6c"/>
-      <path d="M 258.06 391.02 L 304.69 312.11 L 354.91 333.63 L 419.48 351.57 L 509.16 337.22 L 598.84 373.09 L 631.12 408.96 L 559.38 437.66 L 426.65 416.13 L 326.21 423.31 z" fill="#415e6c"/>
-      <path d="M 200.66 477.12 L 258.06 391.02 L 326.21 423.31 L 426.65 416.13 L 559.38 437.66 L 570.14 512.99 L 469.70 538.10 L 329.80 527.34 L 232.95 505.81 z" fill="#415e6c"/>
-      <path d="M 570.14 512.99 L 559.38 437.66 L 631.12 408.96 L 695.69 430.48 L 735.15 477.12 L 692.10 527.34 L 609.60 534.51 z" fill="#415e6c"/>
-      <path d="M 598.84 373.09 L 702.86 387.44 L 763.85 416.13 L 778.19 462.77 L 735.15 477.12 L 695.69 430.48 L 631.12 408.96 z" fill="#415e6c"/>
-      <path d="M 681.34 172.21 L 699.28 147.10 L 735.15 154.27 L 749.50 179.38 L 731.56 204.49 L 695.69 200.91 z" fill="#5b5268"/>
-      <path d="M 745.91 136.34 L 771.02 125.58 L 792.54 143.51 L 785.37 168.62 L 756.67 172.21 z" fill="#5b5268"/>
-      <path d="M 717.21 111.23 L 735.15 93.29 L 763.85 100.47 L 771.02 121.99 L 749.50 136.34 L 724.39 132.75 z" fill="#5b5268"/>
-      <path d="M 663.41 125.58 L 681.34 111.23 L 702.86 118.40 L 695.69 139.92 L 670.58 143.51 z" fill="#5b5268"/>
-      <path d="M 788.96 211.67 L 814.07 200.91 L 828.41 222.43 L 810.48 243.95 L 785.37 236.78 z" fill="#5b5268"/>
-      <path d="M 699.28 240.36 L 724.39 222.43 L 749.50 233.19 L 742.32 254.71 L 710.04 258.30 z" fill="#5b5268"/>
-      <path d="M 638.30 182.97 L 656.23 168.62 L 670.58 182.97 L 663.41 200.91 L 641.88 200.91 z" fill="#5b5268"/>
-      <ellipse id="footprint-G1" data-site-codes="POL VEL"
-               cx="505" cy="194" rx="190" ry="146" fill="#ffce97" fill-opacity=".26"
-               stroke="#ffce97" stroke-width="5"/>
+    <rect x="70" y="1063" width="420" height="220" rx="6" fill="#1c3045" />
+    <g stroke="#829caf" stroke-width="1.25" stroke-linejoin="round">
+      <path d="M 229.09,1088.7 L 225.53,1090.73 L 222.23,1091.75 L 219.43,1090.73 L 217.91,1092 L 215.88,1090.73 L 210.54,1088.96 L 205.46,1089.97 L 204.19,1093.78 L 200.64,1095.05 L 197.34,1094.29 L 193.53,1095.56 L 191.75,1100.64 L 188.95,1102.16 L 190.48,1103.94 L 189.47,1106.74 L 189.21,1107.5 L 186.92,1110.55 L 190.73,1111.31 L 187.94,1115.37 L 188.19,1117.66 L 185.65,1117.91 L 184.13,1119.69 L 180.83,1120.88 L 180.57,1120.96 L 177.78,1120.45 L 175.24,1121.72 L 172.7,1125.02 L 170.16,1126.55 L 169.9,1128.83 L 172.19,1130.87 L 171.43,1135.69 L 168.89,1136.45 L 167.11,1138.49 L 170.92,1141.79 L 171.85,1144.58 L 171.94,1144.84 L 176,1146.87 L 178.29,1149.41 L 180.83,1149.78 L 184.64,1150.42 L 187.43,1152.2 L 191.49,1152.96 L 194.03,1155.25 L 196.83,1155.76 L 198.61,1157.28 L 200.38,1156.77 L 202.92,1157.54 L 205.21,1160.33 L 207.75,1161.35 L 210.29,1165.66 L 213.08,1166.68 L 215.12,1166.17 L 217.15,1166.93 L 217.91,1166.79 L 219.69,1166.43 L 222.74,1167.44 L 223.5,1166.68 L 226.29,1166.43 L 229.34,1164.14 L 230.61,1161.09 L 232.64,1159.31 L 234.17,1159.06 L 235.18,1156.77 L 237.21,1155 L 240.26,1153.73 L 241.28,1152.71 L 244.33,1151.95 L 247.88,1148.14 L 248.55,1144.58 L 248.64,1144.07 L 251.69,1140.26 L 253.22,1137.98 L 253.72,1137.71 L 256.52,1136.2 L 256.77,1135.18 L 259.57,1132.64 L 262.36,1132.39 L 262.36,1130.36 L 264.14,1126.8 L 265.66,1124.52 L 268.71,1123.25 L 269.98,1120.71 L 271.5,1120.2 L 274.3,1117.4 L 274.3,1115.37 L 275.82,1114.61 L 276.58,1112.32 L 275.57,1109.78 L 273.28,1108.26 L 269.47,1107.24 L 269.02,1106.74 L 266.68,1104.2 L 264.9,1103.43 L 262.11,1100.89 L 259.06,1099.88 L 256.26,1100.13 L 253.72,1099.42 L 251.69,1098.86 L 249.66,1096.83 L 246.87,1096.07 L 243.56,1097.34 L 239.75,1095.81 L 238.99,1094.54 L 236.2,1093.27 L 234.17,1091.24 L 232.13,1090.99 Z" fill="#415e6c" data-feature="cb97ba71-e477-4acb-9470-10f3e6c9e1a9">
+        <title>Asterin Union</title>
+      </path>
+      <path d="M 229.09,1088.7 L 232.13,1090.99 L 234.17,1091.24 L 236.2,1093.27 L 238.99,1094.54 L 239.75,1095.81 L 243.56,1097.34 L 246.87,1096.07 L 249.66,1096.83 L 251.69,1098.86 L 253.72,1099.42 L 256.26,1100.13 L 259.06,1099.88 L 262.11,1100.89 L 264.9,1103.43 L 266.68,1104.2 L 269.02,1106.74 L 269.47,1107.24 L 273.28,1108.26 L 275.57,1109.78 L 276.58,1112.32 L 280.14,1111.31 L 283.95,1113.09 L 286.24,1112.32 L 289.03,1110.03 L 290.55,1108.77 L 292.33,1108.26 L 293.86,1106.74 L 300.46,1104.2 L 304.02,1104.96 L 307.32,1106.74 L 311.89,1107.24 L 316.72,1110.04 L 322.3,1108.77 L 323.57,1106.99 L 323.83,1106.99 L 325.86,1106.99 L 326.06,1106.74 L 326.88,1105.72 L 330.18,1105.97 L 331.85,1106.74 L 334.5,1108.01 L 337.04,1106.99 L 336.83,1106.74 L 334.5,1103.94 L 333.48,1101.15 L 330.43,1100.89 L 326.88,1098.1 L 325.86,1095.56 L 325.35,1092.26 L 327.13,1090.23 L 324.59,1088.19 L 323.83,1087.88 L 319.76,1086.16 L 317.48,1084.13 L 313.92,1083.88 L 312.4,1081.08 L 305.79,1079.3 L 300.97,1077.02 L 297.16,1077.78 L 295.38,1075.75 L 291.06,1075.49 L 289.03,1074.65 L 286.74,1073.72 L 283.7,1073.97 L 281.16,1071.18 L 277.85,1072.45 L 271.5,1070.92 L 267.69,1073.21 L 261.6,1073.21 L 257.28,1074.48 L 256.52,1076 L 253.72,1076.76 L 249.91,1077.78 L 246.87,1076.51 L 241.53,1077.53 L 238.74,1076.76 L 237.21,1078.8 L 233.66,1080.57 L 234.93,1083.62 L 231.63,1084.38 L 230.86,1086.67 Z" fill="#415e6c" data-feature="c4be7f53-6d08-4472-8480-49ccb7946e78">
+        <title>Soreth Dominion</title>
+      </path>
+      <path d="M 276.58,1112.32 L 275.82,1114.61 L 274.3,1115.37 L 274.3,1117.4 L 271.5,1120.2 L 269.98,1120.71 L 268.71,1123.25 L 265.66,1124.52 L 264.14,1126.8 L 262.36,1130.36 L 262.36,1132.39 L 265.92,1133.66 L 266.93,1136.2 L 269.73,1137.22 L 271,1139.25 L 272.01,1143.06 L 274.04,1143.82 L 275.57,1143.31 L 278.47,1144.58 L 279.63,1145.09 L 281.66,1144.84 L 283.95,1145.85 L 286.49,1145.85 L 289.03,1144.7 L 289.28,1144.58 L 295.13,1147.38 L 296.9,1147.38 L 300.21,1148.65 L 304.02,1147.38 L 306.56,1147.88 L 308.08,1147.12 L 312.65,1147.88 L 316.46,1146.87 L 318.24,1145.09 L 320.53,1145.09 L 321.55,1144.58 L 322.56,1144.07 L 323.83,1144.36 L 324.84,1144.58 L 327.13,1143.57 L 327.89,1141.03 L 329.92,1139.5 L 330.94,1137.22 L 333.73,1133.91 L 337.29,1131.63 L 337.54,1129.09 L 336.27,1126.8 L 338.31,1123.75 L 337.04,1121.21 L 337.54,1118.67 L 334.5,1117.4 L 331.19,1117.15 L 327.38,1115.37 L 326.37,1112.58 L 327.38,1111.05 L 323.83,1109.46 L 322.3,1108.77 L 316.72,1110.04 L 311.89,1107.24 L 307.32,1106.74 L 304.02,1104.96 L 300.46,1104.2 L 293.86,1106.74 L 292.33,1108.26 L 290.55,1108.77 L 289.03,1110.03 L 286.24,1112.32 L 283.95,1113.09 L 280.14,1111.31 Z" fill="#415e6c" data-feature="4a600b9f-b843-446f-a234-415aded47e1b">
+        <title>Caelum Protectorate</title>
+      </path>
+      <path d="M 262.36,1132.39 L 259.57,1132.64 L 256.77,1135.18 L 256.52,1136.2 L 253.72,1137.71 L 253.22,1137.98 L 251.69,1140.26 L 248.64,1144.07 L 248.55,1144.58 L 247.88,1148.14 L 244.33,1151.95 L 241.28,1152.71 L 240.26,1153.73 L 237.21,1155 L 235.18,1156.77 L 234.17,1159.06 L 232.64,1159.31 L 230.61,1161.09 L 229.34,1164.14 L 226.29,1166.43 L 223.5,1166.68 L 222.74,1167.44 L 219.69,1166.43 L 217.91,1166.79 L 217.15,1166.93 L 215.12,1166.17 L 213.08,1166.68 L 211.05,1167.95 L 208.77,1171.51 L 207.24,1176.84 L 203.18,1179.63 L 203.94,1181.92 L 203.74,1182.17 L 201.65,1184.71 L 199.37,1186.24 L 197.59,1191.83 L 203.69,1191.32 L 207.75,1192.08 L 213.85,1190.56 L 217.91,1191.51 L 218.16,1191.57 L 223.5,1191.32 L 229.09,1192.33 L 236.71,1192.84 L 240.52,1193.86 L 248.14,1194.62 L 252.2,1194.87 L 253.72,1195.14 L 258.04,1195.89 L 262.36,1197.16 L 269.73,1197.16 L 278.62,1198.68 L 285.73,1199.45 L 289.03,1200.12 L 293.09,1200.97 L 296.9,1203 L 300.97,1203.51 L 305.03,1204.27 L 308.84,1205.54 L 319.76,1210.88 L 320.27,1208.84 L 318.75,1206.56 L 315.45,1203.51 L 313.41,1200.46 L 312.4,1198.18 L 309.86,1195.64 L 310.11,1194.11 L 309.86,1191.32 L 307.83,1190.3 L 305.29,1190.56 L 301.98,1189.54 L 297.92,1186.49 L 294.11,1185.98 L 290.3,1183.44 L 289.03,1183.16 L 285.73,1182.43 L 285.66,1182.17 L 284.97,1179.63 L 288.01,1177.09 L 288.52,1173.54 L 289.03,1173.04 L 291.57,1170.49 L 292.08,1168.46 L 291.06,1166.68 L 291.57,1163.63 L 292.84,1160.08 L 294.11,1159.06 L 295.89,1156.52 L 297.16,1156.52 L 297.67,1152.96 L 298.94,1151.69 L 300.21,1148.65 L 296.9,1147.38 L 295.13,1147.38 L 289.28,1144.58 L 289.03,1144.7 L 286.49,1145.85 L 283.95,1145.85 L 281.66,1144.84 L 279.63,1145.09 L 278.47,1144.58 L 275.57,1143.31 L 274.04,1143.82 L 272.01,1143.06 L 271,1139.25 L 269.73,1137.22 L 266.93,1136.2 L 265.92,1133.66 Z" fill="#415e6c" data-feature="e4cd09cc-7be7-46ef-8989-5b9a812b49fe">
+        <title>Velkar Republic</title>
+      </path>
+      <path d="M 300.21,1148.65 L 298.94,1151.69 L 297.67,1152.96 L 297.16,1156.52 L 295.89,1156.52 L 294.11,1159.06 L 292.84,1160.08 L 291.57,1163.63 L 298.68,1168.97 L 304.27,1169.98 L 306.81,1172.01 L 307.83,1175.82 L 306.3,1178.36 L 309.35,1179.63 L 311.89,1181.16 L 312.24,1182.17 L 313.67,1186.24 L 313.16,1187.76 L 309.86,1191.32 L 310.11,1194.11 L 312.14,1193.6 L 316.21,1194.11 L 318.24,1194.62 L 322.56,1196.4 L 323.83,1196.14 L 325.1,1195.89 L 328.15,1197.16 L 330.18,1196.65 L 333.48,1197.67 L 337.04,1199.7 L 342.62,1202.24 L 346.18,1202.75 L 348.21,1202.49 L 353.04,1203.76 L 354.82,1201.73 L 357.1,1201.22 L 359.39,1198.18 L 362.18,1197.41 L 365.74,1195.64 L 371.33,1195.64 L 372.34,1191.83 L 376.91,1190.05 L 376.66,1185.48 L 380.72,1183.7 L 381.96,1182.17 L 382.76,1181.16 L 381.23,1177.6 L 382.5,1173.79 L 380.98,1168.46 L 378.44,1167.95 L 375.39,1164.39 L 375.9,1162.62 L 373.1,1159.82 L 372.6,1156.52 L 370.82,1155 L 365.23,1155.76 L 362.44,1153.73 L 359.64,1148.9 L 359.39,1145.6 L 357.9,1144.58 L 355.32,1142.8 L 351.77,1142.04 L 348.97,1139.25 L 344.4,1137.47 L 340.59,1132.64 L 337.29,1131.63 L 333.73,1133.91 L 330.94,1137.22 L 329.92,1139.5 L 327.89,1141.03 L 327.13,1143.57 L 324.84,1144.58 L 323.83,1144.36 L 322.56,1144.07 L 321.55,1144.58 L 320.53,1145.09 L 318.24,1145.09 L 316.46,1146.87 L 312.65,1147.88 L 308.08,1147.12 L 306.56,1147.88 L 304.02,1147.38 Z" fill="#415e6c" data-feature="970fd807-b09e-4379-9a44-bebc5d0b9869">
+        <title>Thyros Commonwealth</title>
+      </path>
+      <path d="M 197.59,1191.83 L 195.05,1194.62 L 198.61,1195.64 L 199.88,1196.4 L 201.65,1196.14 L 204.19,1197.92 L 206.73,1202.49 L 210.54,1203.51 L 213.34,1205.29 L 215.12,1205.54 L 217.91,1207 L 219.43,1207.83 L 222.23,1206.81 L 224.26,1205.29 L 226.04,1205.8 L 230.1,1205.54 L 231.88,1206.81 L 233.4,1206.56 L 236.96,1209.86 L 239.25,1212.91 L 242.55,1214.69 L 245.85,1213.92 L 248.39,1212.91 L 253.47,1213.67 L 253.72,1213.81 L 256.26,1215.19 L 259.82,1214.94 L 262.87,1214.69 L 268.46,1216.46 L 269.73,1217.99 L 270.82,1218.5 L 273.03,1219.51 L 274.81,1219 L 276.58,1220.27 L 280.39,1220.53 L 285.73,1222.05 L 289.03,1221.32 L 290.3,1221.04 L 293.35,1221.29 L 297.67,1219.51 L 301.22,1218.75 L 304.52,1219 L 305.71,1218.5 L 310.37,1216.46 L 311.64,1214.94 L 313.67,1214.94 L 315.45,1212.65 L 318.75,1212.15 L 319.76,1210.88 L 308.84,1205.54 L 305.03,1204.27 L 300.97,1203.51 L 296.9,1203 L 293.09,1200.97 L 289.03,1200.12 L 285.73,1199.45 L 278.62,1198.68 L 269.73,1197.16 L 262.36,1197.16 L 258.04,1195.89 L 253.72,1195.14 L 252.2,1194.87 L 248.14,1194.62 L 240.52,1193.86 L 236.71,1192.84 L 229.09,1192.33 L 223.5,1191.32 L 218.16,1191.57 L 217.91,1191.51 L 213.85,1190.56 L 207.75,1192.08 L 203.69,1191.32 Z" fill="#415e6c" data-feature="1e875520-fb3e-4d26-a982-44a5fb7f9375">
+        <title>Ilyndor</title>
+      </path>
+      <path d="M 195.05,1194.62 L 191.24,1196.4 L 190.73,1197.67 L 184.89,1199.45 L 185.14,1201.99 L 182.35,1205.29 L 180.83,1205.45 L 179.81,1205.54 L 175.24,1210.11 L 174.22,1217.73 L 171.94,1218.5 L 171.17,1218.75 L 168.13,1222.56 L 169.9,1224.59 L 166.09,1230.94 L 160.76,1231.7 L 158.73,1237.04 L 164.57,1239.32 L 163.81,1242.63 L 168.89,1244.4 L 169.14,1248.98 L 174.48,1249.99 L 173.71,1252.28 L 178.03,1254.06 L 180.83,1251.18 L 181.84,1249.99 L 187.94,1251.52 L 188.95,1253.29 L 191.82,1254.31 L 194.54,1254.82 L 195.05,1256.34 L 202.92,1259.64 L 201.91,1261.93 L 206.99,1262.95 L 208.51,1260.91 L 214.1,1261.42 L 216.64,1264.98 L 217.91,1264.85 L 224.01,1264.22 L 225.28,1266.25 L 228.83,1266.5 L 233.66,1264.98 L 237.21,1265.74 L 238.48,1268.03 L 242.04,1267.77 L 246.87,1264.22 L 251.18,1262.44 L 253.72,1263.07 L 255.25,1263.45 L 256.52,1262.69 L 259.82,1262.95 L 264.39,1261.93 L 269.73,1257.61 L 273.03,1256.34 L 277.85,1258.37 L 282.38,1254.31 L 282.68,1253.8 L 285.73,1252.79 L 285.73,1251.01 L 288.27,1248.21 L 288.78,1242.12 L 289.03,1241.99 L 290.3,1241.36 L 293.86,1237.55 L 297.16,1235.26 L 297.41,1230.94 L 299.7,1228.66 L 297.92,1225.61 L 297.92,1223.83 L 296.14,1222.05 L 293.35,1221.29 L 290.3,1221.04 L 289.03,1221.32 L 285.73,1222.05 L 280.39,1220.53 L 276.58,1220.27 L 274.81,1219 L 273.03,1219.51 L 270.82,1218.5 L 269.73,1217.99 L 268.46,1216.46 L 262.87,1214.69 L 259.82,1214.94 L 256.26,1215.19 L 253.72,1213.81 L 253.47,1213.67 L 248.39,1212.91 L 245.85,1213.92 L 242.55,1214.69 L 239.25,1212.91 L 236.96,1209.86 L 233.4,1206.56 L 231.88,1206.81 L 230.1,1205.54 L 226.04,1205.8 L 224.26,1205.29 L 222.23,1206.81 L 219.43,1207.83 L 217.91,1207 L 215.12,1205.54 L 213.34,1205.29 L 210.54,1203.51 L 206.73,1202.49 L 204.19,1197.92 L 201.65,1196.14 L 199.88,1196.4 L 198.61,1195.64 Z" fill="#415e6c" data-feature="54670ad5-49fe-4d0c-8a81-84b06a8b5050">
+        <title>Quenari League</title>
+      </path>
+      <path d="M 290.3,1241.36 L 289.03,1241.99 L 288.78,1242.12 L 288.27,1248.21 L 285.73,1251.01 L 285.73,1252.79 L 286.96,1254.31 L 288.52,1255.33 L 289.03,1256.23 L 291.06,1259.9 L 295.13,1260.66 L 299.19,1262.95 L 306.3,1265.49 L 312.91,1262.44 L 319.51,1262.69 L 323.32,1261.42 L 323.83,1261.62 L 331.19,1264.47 L 336.78,1261.93 L 343.39,1262.95 L 346.43,1261.17 L 353.55,1259.9 L 348.72,1254.31 L 352.02,1252.02 L 350.75,1247.2 L 354.56,1245.42 L 355.83,1243.39 L 359.39,1242.63 L 361.67,1242.12 L 364.98,1239.32 L 363.71,1237.55 L 359.39,1237.33 L 358.63,1237.29 L 352.78,1234.5 L 352.28,1229.16 L 349.48,1228.4 L 349.99,1225.61 L 346.43,1224.08 L 345.67,1222.05 L 342.62,1223.07 L 340.08,1221.8 L 336.02,1223.83 L 331.19,1225.1 L 328.91,1226.62 L 325.61,1227.89 L 323.83,1229.67 L 317.99,1231.96 L 313.67,1234.24 L 309.86,1236.53 L 307.57,1239.32 L 300.97,1240.59 L 298.43,1240.09 L 295.13,1241.36 Z" fill="#415e6c" data-feature="91f273f8-66c0-446f-bdb2-4233fd0c55ef">
+        <title>Brinax Collective</title>
+      </path>
+      <path d="M 319.76,1210.88 L 318.75,1212.15 L 315.45,1212.65 L 313.67,1214.94 L 311.64,1214.94 L 310.37,1216.46 L 305.71,1218.5 L 304.52,1219 L 301.22,1218.75 L 297.67,1219.51 L 293.35,1221.29 L 296.14,1222.05 L 297.92,1223.83 L 297.92,1225.61 L 299.7,1228.66 L 297.41,1230.94 L 297.16,1235.26 L 293.86,1237.55 L 290.3,1241.36 L 295.13,1241.36 L 298.43,1240.09 L 300.97,1240.59 L 307.57,1239.32 L 309.86,1236.53 L 313.67,1234.24 L 317.99,1231.96 L 323.83,1229.67 L 325.61,1227.89 L 328.91,1226.62 L 331.19,1225.1 L 336.02,1223.83 L 340.08,1221.8 L 342.62,1223.07 L 345.67,1222.05 L 346.43,1224.08 L 349.99,1225.61 L 349.48,1228.4 L 352.28,1229.16 L 356.34,1225.61 L 359.39,1226.11 L 360.91,1226.37 L 365.48,1228.15 L 368.02,1226.88 L 364.47,1219.51 L 361.42,1218.5 L 359.39,1217.81 L 358.37,1217.48 L 359.39,1216.67 L 359.64,1216.46 L 366.5,1215.19 L 366.25,1212.65 L 363.2,1211.64 L 360.4,1207.83 L 359.39,1207.53 L 355.07,1206.3 L 353.04,1203.76 L 348.21,1202.49 L 346.18,1202.75 L 342.62,1202.24 L 337.04,1199.7 L 333.48,1197.67 L 330.18,1196.65 L 328.15,1197.16 L 325.1,1195.89 L 323.83,1196.14 L 322.56,1196.4 L 318.24,1194.62 L 316.21,1194.11 L 312.14,1193.6 L 310.11,1194.11 L 309.86,1195.64 L 312.4,1198.18 L 313.41,1200.46 L 315.45,1203.51 L 318.75,1206.56 L 320.27,1208.84 Z" fill="#415e6c" data-feature="cfe1b22e-38b5-4077-bb90-b2bc5fedb965">
+        <title>Neruva Federation</title>
+      </path>
+      <path d="M 356.34,1110.55 L 356.09,1115.37 L 352.78,1119.44 L 354.56,1121.47 L 355.07,1125.79 L 353.04,1127.82 L 352.02,1131.12 L 356.59,1133.91 L 357.86,1137.72 L 359.39,1137.94 L 363.2,1138.49 L 364.98,1139.76 L 366.75,1137.72 L 372.6,1137.47 L 374.63,1132.64 L 377.68,1128.58 L 374.88,1123.5 L 371.33,1120.71 L 371.58,1116.13 L 368.28,1112.32 L 365.23,1112.58 L 361.93,1111.05 L 360.4,1112.07 L 359.39,1111.68 Z M 373.1,1110.29 L 375.39,1112.07 L 377.42,1115.88 L 376.66,1118.93 L 379.45,1120.96 L 381.23,1120.2 L 383.52,1120.71 L 385.04,1119.69 L 389.36,1119.94 L 391.14,1117.91 L 390.38,1112.32 L 391.65,1109.28 L 386.57,1106.99 L 386.38,1106.74 L 384.28,1103.94 L 382.25,1103.18 L 379.45,1104.96 L 376.41,1105.21 L 376.28,1106.74 L 376.15,1108.26 Z M 359.13,1096.07 L 359.39,1096.29 L 365.74,1102.16 L 364.98,1104.45 L 366.75,1104.7 L 372.09,1105.72 L 374.12,1101.66 L 376.41,1101.91 L 377.68,1100.39 L 380.72,1099.37 L 380.47,1095.81 L 377.17,1093.27 L 377.42,1090.99 L 374.37,1089.21 L 372.6,1089.97 L 370.06,1088.19 L 366.75,1087.43 L 366.25,1089.72 L 363.96,1089.72 L 362.69,1093.27 L 359.39,1095.88 Z M 341.35,1101.4 L 345.16,1105.21 L 344.85,1106.74 L 344.66,1107.75 L 345.67,1109.02 L 347.96,1106.74 L 350.24,1106.99 L 351.16,1106.74 L 354.05,1105.97 L 354.82,1103.18 L 357.1,1100.89 L 354.31,1099.12 L 351.77,1099.12 L 350.75,1097.34 L 348.47,1097.59 L 347.45,1096.07 L 344.91,1096.58 L 343.89,1099.62 Z M 381.74,1138.74 L 383.01,1142.04 L 383.77,1144.07 L 383.42,1144.58 L 381.49,1147.38 L 382.76,1149.15 L 386.31,1148.14 L 388.09,1149.92 L 391.39,1150.93 L 393.42,1148.67 L 393.68,1148.39 L 397.74,1147.38 L 396.76,1144.58 L 395.96,1142.3 L 397.74,1138.74 L 393.42,1136.2 L 392.15,1135.44 L 389.11,1137.22 L 386.06,1137.22 Z M 361.17,1145.85 L 363.71,1150.68 L 364.98,1154.74 L 369.55,1153.98 L 373.1,1154.74 L 375.64,1153.73 L 376.41,1149.15 L 379.2,1145.34 L 378.35,1144.58 L 376.66,1143.06 L 374.37,1139.76 L 372.09,1139.25 L 367.77,1141.03 L 365.99,1143.82 L 364.19,1144.58 Z M 338.31,1126.29 L 339.58,1128.58 L 338.56,1131.37 L 341.86,1132.9 L 343.89,1132.14 L 344.91,1129.85 L 348.47,1127.31 L 346.43,1125.53 L 345.67,1123.5 L 342.62,1121.21 L 340.85,1122.48 L 340.34,1124.52 Z M 389.11,1130.36 L 390.63,1131.88 L 389.36,1133.66 L 392.66,1133.91 L 393.42,1133.43 L 394.69,1132.64 L 397.74,1133.41 L 397.23,1131.37 L 399.01,1129.6 L 398,1128.07 L 394.69,1128.58 L 393.42,1128.37 L 393.17,1128.33 Z M 339.83,1117.66 L 340.85,1119.44 L 343.64,1117.91 L 341.1,1116.39 Z M 345.16,1119.94 L 345.93,1120.71 L 346.43,1119.94 L 345.67,1118.93 Z" fill="#5b5268" data-feature="74d2286a-1b87-4984-8dd1-c5bd466ecca5">
+        <title>Orinthia</title>
+      </path>
+      <path id="footprint-G1" data-site-codes="POL VEL" fill="#ffce97" fill-opacity=".26" stroke="#ffce97" stroke-width="2" data-feature="bdedb620-f78e-5312-8e97-032668788d5c" d="M 364.76,1136.01 L 364.84,1133.32 L 364.76,1130.64 L 364.51,1127.96 L 364.1,1125.29 L 363.53,1122.65 L 362.79,1120.03 L 361.9,1117.46 L 360.85,1114.92 L 359.65,1112.44 L 359.39,1111.97 L 358.24,1110.01 L 356.68,1107.65 L 355.99,1106.74 L 354.96,1105.42 L 353.1,1103.31 L 351.09,1101.28 L 348.96,1099.33 L 346.7,1097.47 L 344.31,1095.71 L 341.81,1094.05 L 339.21,1092.49 L 336.5,1091.03 L 333.69,1089.7 L 330.81,1088.47 L 327.84,1087.37 L 324.8,1086.39 L 323.83,1086.12 L 321.75,1085.54 L 318.67,1084.81 L 315.54,1084.21 L 312.38,1083.74 L 309.19,1083.41 L 305.98,1083.21 L 302.76,1083.14 L 299.55,1083.21 L 296.34,1083.41 L 293.15,1083.74 L 289.99,1084.21 L 289.03,1084.39 L 286.83,1084.81 L 283.7,1085.54 L 280.63,1086.39 L 277.61,1087.37 L 274.67,1088.47 L 271.8,1089.7 L 269.01,1091.03 L 266.33,1092.49 L 263.74,1094.05 L 261.25,1095.71 L 258.89,1097.47 L 256.64,1099.33 L 254.52,1101.28 L 253.72,1102.09 L 252.52,1103.31 L 250.64,1105.42 L 249.6,1106.74 L 248.91,1107.65 L 247.33,1110.01 L 245.91,1112.44 L 244.64,1114.92 L 243.54,1117.46 L 242.6,1120.03 L 241.82,1122.65 L 241.22,1125.29 L 240.79,1127.96 L 240.53,1130.64 L 240.44,1133.32 L 240.53,1136.01 L 240.79,1138.69 L 241.22,1141.35 L 241.82,1144 L 242,1144.58 L 242.6,1146.6 L 243.54,1149.16 L 244.64,1151.68 L 245.91,1154.14 L 247.33,1156.55 L 248.91,1158.9 L 250.64,1161.18 L 252.52,1163.38 L 253.72,1164.64 L 254.52,1165.49 L 256.64,1167.52 L 258.89,1169.46 L 261.25,1171.3 L 263.74,1173.03 L 266.33,1174.66 L 269.01,1176.17 L 271.8,1177.57 L 274.67,1178.84 L 277.61,1179.99 L 280.63,1181.01 L 283.7,1181.9 L 284.82,1182.17 L 286.83,1182.64 L 289.03,1183.06 L 289.99,1183.25 L 293.15,1183.72 L 296.34,1184.05 L 299.55,1184.26 L 302.76,1184.32 L 305.98,1184.26 L 309.19,1184.05 L 312.38,1183.72 L 315.54,1183.25 L 318.67,1182.64 L 320.65,1182.17 L 321.75,1181.9 L 323.83,1181.29 L 324.8,1181.01 L 327.84,1179.99 L 330.81,1178.84 L 333.69,1177.57 L 336.5,1176.17 L 339.21,1174.66 L 341.81,1173.03 L 344.31,1171.3 L 346.7,1169.46 L 348.96,1167.52 L 351.09,1165.49 L 353.1,1163.38 L 354.96,1161.18 L 356.68,1158.9 L 358.24,1156.55 L 359.39,1154.6 L 359.65,1154.14 L 360.85,1151.68 L 361.9,1149.16 L 362.79,1146.6 L 363.37,1144.58 L 363.53,1144 L 364.1,1141.35 L 364.51,1138.69 Z" />
     </g>
-    <text x="269.2" y="1078.3" fill="#ffce97" class="small" font-weight="700" text-anchor="middle">Anchor G1</text>
-    <circle id="footprint-site-POL" cx="277.3" cy="1095.8" r="4.4" fill="#fff1d1" stroke="#17283d" stroke-width="1.3"/>
-    <text x="286.3" y="1099.8" text-anchor="start" class="ground-label">Soreth</text>
-    <circle id="footprint-site-VEL" cx="237.8" cy="1172.1" r="4.4" fill="#fff1d1" stroke="#17283d" stroke-width="1.3"/>
-    <text x="247.8" y="1176.1" text-anchor="start" class="ground-label">Velkar</text>
+    <text x="0" y="-6" fill="#ffce97" class="small" font-weight="700" text-anchor="middle" data-feature="bdedb620-f78e-5312-8e97-032668788d5c" data-at="0.26" transform="translate(301.65 1083.16)">Anchor G1</text>
+    <circle id="footprint-site-POL" r="4.4" fill="#fff1d1" stroke="#17283d" stroke-width="1.3" data-feature="8b0b1eeb-13f3-54af-a3b0-0ca1283a7b49" transform="translate(290.01 1096.16)" />
+    <text x="9" y="4" text-anchor="start" class="ground-label" data-feature="8b0b1eeb-13f3-54af-a3b0-0ca1283a7b49" transform="translate(290.01 1096.16)">Soreth</text>
+    <circle id="footprint-site-VEL" r="4.4" fill="#fff1d1" stroke="#17283d" stroke-width="1.3" data-feature="c81861c0-d4d5-574b-907b-cb0bd5a4771e" transform="translate(261.75 1171)" />
+    <text x="9" y="4" text-anchor="start" class="ground-label" data-feature="c81861c0-d4d5-574b-907b-cb0bd5a4771e" transform="translate(261.75 1171)">Velkar</text>
     <text x="70" y="1309" class="small muted">Anchor G1 illuminates the same regional footprint.</text>
   </g>
-  <g id="footprints-meo-layer" inkscape:groupmode="layer" inkscape:label="MEO coverage footprints">
-    <rect x="538" y="1014" width="464" height="326" rx="12" class="sidebar"/>
+  <g id="footprints-meo-layer" inkscape:groupmode="layer" inkscape:label="MEO coverage footprints" data-panel="meo">
+    <rect x="538" y="1014" width="464" height="326" rx="12" class="sidebar" />
     <text x="560" y="1047" class="body ink">MEO · Overlapping contact windows</text>
-    <rect x="560" y="1063" width="420" height="220" rx="6" fill="#1c3045"/>
-    <g transform="translate(556 1055) scale(.408)" stroke="#829caf" stroke-width="1.9" stroke-linejoin="round">
-      <path d="M 211.43 226.02 L 229.36 179.38 L 265.23 132.75 L 301.10 104.05 L 365.67 93.29 L 426.65 114.81 L 484.05 165.03 L 437.42 200.91 L 347.74 287.00 L 275.99 261.89 L 232.95 240.36 z" fill="#415e6c"/>
-      <path d="M 365.67 93.29 L 415.89 68.18 L 491.22 57.42 L 570.14 68.18 L 634.71 100.47 L 641.88 132.75 L 580.90 136.34 L 498.40 129.16 L 426.65 114.81 z" fill="#415e6c"/>
-      <path d="M 437.42 200.91 L 484.05 165.03 L 580.90 136.34 L 641.88 154.27 L 656.23 197.32 L 634.71 240.36 L 555.79 243.95 L 476.87 233.19 z" fill="#415e6c"/>
-      <path d="M 347.74 287.00 L 437.42 200.91 L 476.87 233.19 L 555.79 243.95 L 534.27 279.82 L 509.16 337.22 L 419.48 351.57 L 354.91 333.63 L 304.69 312.11 z" fill="#415e6c"/>
-      <path d="M 555.79 243.95 L 634.71 240.36 L 656.23 197.32 L 724.39 240.36 L 763.85 308.52 L 735.15 365.91 L 702.86 387.44 L 598.84 373.09 L 534.27 279.82 z" fill="#415e6c"/>
-      <path d="M 258.06 391.02 L 304.69 312.11 L 354.91 333.63 L 419.48 351.57 L 509.16 337.22 L 598.84 373.09 L 631.12 408.96 L 559.38 437.66 L 426.65 416.13 L 326.21 423.31 z" fill="#415e6c"/>
-      <path d="M 200.66 477.12 L 258.06 391.02 L 326.21 423.31 L 426.65 416.13 L 559.38 437.66 L 570.14 512.99 L 469.70 538.10 L 329.80 527.34 L 232.95 505.81 z" fill="#415e6c"/>
-      <path d="M 570.14 512.99 L 559.38 437.66 L 631.12 408.96 L 695.69 430.48 L 735.15 477.12 L 692.10 527.34 L 609.60 534.51 z" fill="#415e6c"/>
-      <path d="M 598.84 373.09 L 702.86 387.44 L 763.85 416.13 L 778.19 462.77 L 735.15 477.12 L 695.69 430.48 L 631.12 408.96 z" fill="#415e6c"/>
-      <path d="M 681.34 172.21 L 699.28 147.10 L 735.15 154.27 L 749.50 179.38 L 731.56 204.49 L 695.69 200.91 z" fill="#5b5268"/>
-      <path d="M 745.91 136.34 L 771.02 125.58 L 792.54 143.51 L 785.37 168.62 L 756.67 172.21 z" fill="#5b5268"/>
-      <path d="M 717.21 111.23 L 735.15 93.29 L 763.85 100.47 L 771.02 121.99 L 749.50 136.34 L 724.39 132.75 z" fill="#5b5268"/>
-      <path d="M 663.41 125.58 L 681.34 111.23 L 702.86 118.40 L 695.69 139.92 L 670.58 143.51 z" fill="#5b5268"/>
-      <path d="M 788.96 211.67 L 814.07 200.91 L 828.41 222.43 L 810.48 243.95 L 785.37 236.78 z" fill="#5b5268"/>
-      <path d="M 699.28 240.36 L 724.39 222.43 L 749.50 233.19 L 742.32 254.71 L 710.04 258.30 z" fill="#5b5268"/>
-      <path d="M 638.30 182.97 L 656.23 168.62 L 670.58 182.97 L 663.41 200.91 L 641.88 200.91 z" fill="#5b5268"/>
-      <ellipse id="footprint-M1" data-site-codes="OM CM"
-               cx="580" cy="180" rx="176" ry="98" fill="#99ebcc" fill-opacity=".26"
-               stroke="#99ebcc" stroke-width="5"/>
-      <ellipse id="footprint-M2" data-site-codes="OM CM"
-               cx="699" cy="202" rx="177" ry="99" fill="#99ebcc" fill-opacity=".26"
-               stroke="#99ebcc" stroke-width="5" stroke-dasharray="13 9"/>
+    <rect x="560" y="1063" width="420" height="220" rx="6" fill="#1c3045" />
+    <g stroke="#829caf" stroke-width="1.25" stroke-linejoin="round">
+      <path d="M 719.09,1088.7 L 715.53,1090.73 L 712.23,1091.75 L 709.43,1090.73 L 707.91,1092 L 705.88,1090.73 L 700.54,1088.96 L 695.46,1089.97 L 694.19,1093.78 L 690.64,1095.05 L 687.34,1094.29 L 683.53,1095.56 L 681.75,1100.64 L 678.95,1102.16 L 680.48,1103.94 L 679.47,1106.74 L 679.21,1107.5 L 676.92,1110.55 L 680.73,1111.31 L 677.94,1115.37 L 678.19,1117.66 L 675.65,1117.91 L 674.13,1119.69 L 670.83,1120.88 L 670.57,1120.96 L 667.78,1120.45 L 665.24,1121.72 L 662.7,1125.02 L 660.16,1126.55 L 659.9,1128.83 L 662.19,1130.87 L 661.43,1135.69 L 658.89,1136.45 L 657.11,1138.49 L 660.92,1141.79 L 661.85,1144.58 L 661.94,1144.84 L 666,1146.87 L 668.29,1149.41 L 670.83,1149.78 L 674.64,1150.42 L 677.43,1152.2 L 681.49,1152.96 L 684.03,1155.25 L 686.83,1155.76 L 688.61,1157.28 L 690.38,1156.77 L 692.92,1157.54 L 695.21,1160.33 L 697.75,1161.35 L 700.29,1165.66 L 703.08,1166.68 L 705.12,1166.17 L 707.15,1166.93 L 707.91,1166.79 L 709.69,1166.43 L 712.74,1167.44 L 713.5,1166.68 L 716.29,1166.43 L 719.34,1164.14 L 720.61,1161.09 L 722.64,1159.31 L 724.17,1159.06 L 725.18,1156.77 L 727.21,1155 L 730.26,1153.73 L 731.28,1152.71 L 734.33,1151.95 L 737.88,1148.14 L 738.55,1144.58 L 738.64,1144.07 L 741.69,1140.26 L 743.22,1137.98 L 743.72,1137.71 L 746.52,1136.2 L 746.77,1135.18 L 749.57,1132.64 L 752.36,1132.39 L 752.36,1130.36 L 754.14,1126.8 L 755.66,1124.52 L 758.71,1123.25 L 759.98,1120.71 L 761.5,1120.2 L 764.3,1117.4 L 764.3,1115.37 L 765.82,1114.61 L 766.58,1112.32 L 765.57,1109.78 L 763.28,1108.26 L 759.47,1107.24 L 759.02,1106.74 L 756.68,1104.2 L 754.9,1103.43 L 752.11,1100.89 L 749.06,1099.88 L 746.26,1100.13 L 743.72,1099.42 L 741.69,1098.86 L 739.66,1096.83 L 736.87,1096.07 L 733.56,1097.34 L 729.75,1095.81 L 728.99,1094.54 L 726.2,1093.27 L 724.17,1091.24 L 722.13,1090.99 Z" fill="#415e6c" data-feature="cb97ba71-e477-4acb-9470-10f3e6c9e1a9">
+        <title>Asterin Union</title>
+      </path>
+      <path d="M 719.09,1088.7 L 722.13,1090.99 L 724.17,1091.24 L 726.2,1093.27 L 728.99,1094.54 L 729.75,1095.81 L 733.56,1097.34 L 736.87,1096.07 L 739.66,1096.83 L 741.69,1098.86 L 743.72,1099.42 L 746.26,1100.13 L 749.06,1099.88 L 752.11,1100.89 L 754.9,1103.43 L 756.68,1104.2 L 759.02,1106.74 L 759.47,1107.24 L 763.28,1108.26 L 765.57,1109.78 L 766.58,1112.32 L 770.14,1111.31 L 773.95,1113.09 L 776.24,1112.32 L 779.03,1110.03 L 780.55,1108.77 L 782.33,1108.26 L 783.86,1106.74 L 790.46,1104.2 L 794.02,1104.96 L 797.32,1106.74 L 801.89,1107.24 L 806.72,1110.04 L 812.3,1108.77 L 813.57,1106.99 L 813.83,1106.99 L 815.86,1106.99 L 816.06,1106.74 L 816.88,1105.72 L 820.18,1105.97 L 821.85,1106.74 L 824.5,1108.01 L 827.04,1106.99 L 826.83,1106.74 L 824.5,1103.94 L 823.48,1101.15 L 820.43,1100.89 L 816.88,1098.1 L 815.86,1095.56 L 815.35,1092.26 L 817.13,1090.23 L 814.59,1088.19 L 813.83,1087.88 L 809.76,1086.16 L 807.48,1084.13 L 803.92,1083.88 L 802.4,1081.08 L 795.79,1079.3 L 790.97,1077.02 L 787.16,1077.78 L 785.38,1075.75 L 781.06,1075.49 L 779.03,1074.65 L 776.74,1073.72 L 773.7,1073.97 L 771.16,1071.18 L 767.85,1072.45 L 761.5,1070.92 L 757.69,1073.21 L 751.6,1073.21 L 747.28,1074.48 L 746.52,1076 L 743.72,1076.76 L 739.91,1077.78 L 736.87,1076.51 L 731.53,1077.53 L 728.74,1076.76 L 727.21,1078.8 L 723.66,1080.57 L 724.93,1083.62 L 721.63,1084.38 L 720.86,1086.67 Z" fill="#415e6c" data-feature="c4be7f53-6d08-4472-8480-49ccb7946e78">
+        <title>Soreth Dominion</title>
+      </path>
+      <path d="M 766.58,1112.32 L 765.82,1114.61 L 764.3,1115.37 L 764.3,1117.4 L 761.5,1120.2 L 759.98,1120.71 L 758.71,1123.25 L 755.66,1124.52 L 754.14,1126.8 L 752.36,1130.36 L 752.36,1132.39 L 755.92,1133.66 L 756.93,1136.2 L 759.73,1137.22 L 761,1139.25 L 762.01,1143.06 L 764.04,1143.82 L 765.57,1143.31 L 768.47,1144.58 L 769.63,1145.09 L 771.66,1144.84 L 773.95,1145.85 L 776.49,1145.85 L 779.03,1144.7 L 779.28,1144.58 L 785.13,1147.38 L 786.9,1147.38 L 790.21,1148.65 L 794.02,1147.38 L 796.56,1147.88 L 798.08,1147.12 L 802.65,1147.88 L 806.46,1146.87 L 808.24,1145.09 L 810.53,1145.09 L 811.55,1144.58 L 812.56,1144.07 L 813.83,1144.36 L 814.84,1144.58 L 817.13,1143.57 L 817.89,1141.03 L 819.92,1139.5 L 820.94,1137.22 L 823.73,1133.91 L 827.29,1131.63 L 827.54,1129.09 L 826.27,1126.8 L 828.31,1123.75 L 827.04,1121.21 L 827.54,1118.67 L 824.5,1117.4 L 821.19,1117.15 L 817.38,1115.37 L 816.37,1112.58 L 817.38,1111.05 L 813.83,1109.46 L 812.3,1108.77 L 806.72,1110.04 L 801.89,1107.24 L 797.32,1106.74 L 794.02,1104.96 L 790.46,1104.2 L 783.86,1106.74 L 782.33,1108.26 L 780.55,1108.77 L 779.03,1110.03 L 776.24,1112.32 L 773.95,1113.09 L 770.14,1111.31 Z" fill="#415e6c" data-feature="4a600b9f-b843-446f-a234-415aded47e1b">
+        <title>Caelum Protectorate</title>
+      </path>
+      <path d="M 752.36,1132.39 L 749.57,1132.64 L 746.77,1135.18 L 746.52,1136.2 L 743.72,1137.71 L 743.22,1137.98 L 741.69,1140.26 L 738.64,1144.07 L 738.55,1144.58 L 737.88,1148.14 L 734.33,1151.95 L 731.28,1152.71 L 730.26,1153.73 L 727.21,1155 L 725.18,1156.77 L 724.17,1159.06 L 722.64,1159.31 L 720.61,1161.09 L 719.34,1164.14 L 716.29,1166.43 L 713.5,1166.68 L 712.74,1167.44 L 709.69,1166.43 L 707.91,1166.79 L 707.15,1166.93 L 705.12,1166.17 L 703.08,1166.68 L 701.05,1167.95 L 698.77,1171.51 L 697.24,1176.84 L 693.18,1179.63 L 693.94,1181.92 L 693.74,1182.17 L 691.65,1184.71 L 689.37,1186.24 L 687.59,1191.83 L 693.69,1191.32 L 697.75,1192.08 L 703.85,1190.56 L 707.91,1191.51 L 708.16,1191.57 L 713.5,1191.32 L 719.09,1192.33 L 726.71,1192.84 L 730.52,1193.86 L 738.14,1194.62 L 742.2,1194.87 L 743.72,1195.14 L 748.04,1195.89 L 752.36,1197.16 L 759.73,1197.16 L 768.62,1198.68 L 775.73,1199.45 L 779.03,1200.12 L 783.09,1200.97 L 786.9,1203 L 790.97,1203.51 L 795.03,1204.27 L 798.84,1205.54 L 809.76,1210.88 L 810.27,1208.84 L 808.75,1206.56 L 805.45,1203.51 L 803.41,1200.46 L 802.4,1198.18 L 799.86,1195.64 L 800.11,1194.11 L 799.86,1191.32 L 797.83,1190.3 L 795.29,1190.56 L 791.98,1189.54 L 787.92,1186.49 L 784.11,1185.98 L 780.3,1183.44 L 779.03,1183.16 L 775.73,1182.43 L 775.66,1182.17 L 774.97,1179.63 L 778.01,1177.09 L 778.52,1173.54 L 779.03,1173.04 L 781.57,1170.49 L 782.08,1168.46 L 781.06,1166.68 L 781.57,1163.63 L 782.84,1160.08 L 784.11,1159.06 L 785.89,1156.52 L 787.16,1156.52 L 787.67,1152.96 L 788.94,1151.69 L 790.21,1148.65 L 786.9,1147.38 L 785.13,1147.38 L 779.28,1144.58 L 779.03,1144.7 L 776.49,1145.85 L 773.95,1145.85 L 771.66,1144.84 L 769.63,1145.09 L 768.47,1144.58 L 765.57,1143.31 L 764.04,1143.82 L 762.01,1143.06 L 761,1139.25 L 759.73,1137.22 L 756.93,1136.2 L 755.92,1133.66 Z" fill="#415e6c" data-feature="e4cd09cc-7be7-46ef-8989-5b9a812b49fe">
+        <title>Velkar Republic</title>
+      </path>
+      <path d="M 790.21,1148.65 L 788.94,1151.69 L 787.67,1152.96 L 787.16,1156.52 L 785.89,1156.52 L 784.11,1159.06 L 782.84,1160.08 L 781.57,1163.63 L 788.68,1168.97 L 794.27,1169.98 L 796.81,1172.01 L 797.83,1175.82 L 796.3,1178.36 L 799.35,1179.63 L 801.89,1181.16 L 802.24,1182.17 L 803.67,1186.24 L 803.16,1187.76 L 799.86,1191.32 L 800.11,1194.11 L 802.14,1193.6 L 806.21,1194.11 L 808.24,1194.62 L 812.56,1196.4 L 813.83,1196.14 L 815.1,1195.89 L 818.15,1197.16 L 820.18,1196.65 L 823.48,1197.67 L 827.04,1199.7 L 832.62,1202.24 L 836.18,1202.75 L 838.21,1202.49 L 843.04,1203.76 L 844.82,1201.73 L 847.1,1201.22 L 849.39,1198.18 L 852.18,1197.41 L 855.74,1195.64 L 861.33,1195.64 L 862.34,1191.83 L 866.91,1190.05 L 866.66,1185.48 L 870.72,1183.7 L 871.96,1182.17 L 872.76,1181.16 L 871.23,1177.6 L 872.5,1173.79 L 870.98,1168.46 L 868.44,1167.95 L 865.39,1164.39 L 865.9,1162.62 L 863.1,1159.82 L 862.6,1156.52 L 860.82,1155 L 855.23,1155.76 L 852.44,1153.73 L 849.64,1148.9 L 849.39,1145.6 L 847.9,1144.58 L 845.32,1142.8 L 841.77,1142.04 L 838.97,1139.25 L 834.4,1137.47 L 830.59,1132.64 L 827.29,1131.63 L 823.73,1133.91 L 820.94,1137.22 L 819.92,1139.5 L 817.89,1141.03 L 817.13,1143.57 L 814.84,1144.58 L 813.83,1144.36 L 812.56,1144.07 L 811.55,1144.58 L 810.53,1145.09 L 808.24,1145.09 L 806.46,1146.87 L 802.65,1147.88 L 798.08,1147.12 L 796.56,1147.88 L 794.02,1147.38 Z" fill="#415e6c" data-feature="970fd807-b09e-4379-9a44-bebc5d0b9869">
+        <title>Thyros Commonwealth</title>
+      </path>
+      <path d="M 687.59,1191.83 L 685.05,1194.62 L 688.61,1195.64 L 689.88,1196.4 L 691.65,1196.14 L 694.19,1197.92 L 696.73,1202.49 L 700.54,1203.51 L 703.34,1205.29 L 705.12,1205.54 L 707.91,1207 L 709.43,1207.83 L 712.23,1206.81 L 714.26,1205.29 L 716.04,1205.8 L 720.1,1205.54 L 721.88,1206.81 L 723.4,1206.56 L 726.96,1209.86 L 729.25,1212.91 L 732.55,1214.69 L 735.85,1213.92 L 738.39,1212.91 L 743.47,1213.67 L 743.72,1213.81 L 746.26,1215.19 L 749.82,1214.94 L 752.87,1214.69 L 758.46,1216.46 L 759.73,1217.99 L 760.82,1218.5 L 763.03,1219.51 L 764.81,1219 L 766.58,1220.27 L 770.39,1220.53 L 775.73,1222.05 L 779.03,1221.32 L 780.3,1221.04 L 783.35,1221.29 L 787.67,1219.51 L 791.22,1218.75 L 794.52,1219 L 795.71,1218.5 L 800.37,1216.46 L 801.64,1214.94 L 803.67,1214.94 L 805.45,1212.65 L 808.75,1212.15 L 809.76,1210.88 L 798.84,1205.54 L 795.03,1204.27 L 790.97,1203.51 L 786.9,1203 L 783.09,1200.97 L 779.03,1200.12 L 775.73,1199.45 L 768.62,1198.68 L 759.73,1197.16 L 752.36,1197.16 L 748.04,1195.89 L 743.72,1195.14 L 742.2,1194.87 L 738.14,1194.62 L 730.52,1193.86 L 726.71,1192.84 L 719.09,1192.33 L 713.5,1191.32 L 708.16,1191.57 L 707.91,1191.51 L 703.85,1190.56 L 697.75,1192.08 L 693.69,1191.32 Z" fill="#415e6c" data-feature="1e875520-fb3e-4d26-a982-44a5fb7f9375">
+        <title>Ilyndor</title>
+      </path>
+      <path d="M 685.05,1194.62 L 681.24,1196.4 L 680.73,1197.67 L 674.89,1199.45 L 675.14,1201.99 L 672.35,1205.29 L 670.83,1205.45 L 669.81,1205.54 L 665.24,1210.11 L 664.22,1217.73 L 661.94,1218.5 L 661.17,1218.75 L 658.13,1222.56 L 659.9,1224.59 L 656.09,1230.94 L 650.76,1231.7 L 648.73,1237.04 L 654.57,1239.32 L 653.81,1242.63 L 658.89,1244.4 L 659.14,1248.98 L 664.48,1249.99 L 663.71,1252.28 L 668.03,1254.06 L 670.83,1251.18 L 671.84,1249.99 L 677.94,1251.52 L 678.95,1253.29 L 681.82,1254.31 L 684.54,1254.82 L 685.05,1256.34 L 692.92,1259.64 L 691.91,1261.93 L 696.99,1262.95 L 698.51,1260.91 L 704.1,1261.42 L 706.64,1264.98 L 707.91,1264.85 L 714.01,1264.22 L 715.28,1266.25 L 718.83,1266.5 L 723.66,1264.98 L 727.21,1265.74 L 728.48,1268.03 L 732.04,1267.77 L 736.87,1264.22 L 741.18,1262.44 L 743.72,1263.07 L 745.25,1263.45 L 746.52,1262.69 L 749.82,1262.95 L 754.39,1261.93 L 759.73,1257.61 L 763.03,1256.34 L 767.85,1258.37 L 772.38,1254.31 L 772.68,1253.8 L 775.73,1252.79 L 775.73,1251.01 L 778.27,1248.21 L 778.78,1242.12 L 779.03,1241.99 L 780.3,1241.36 L 783.86,1237.55 L 787.16,1235.26 L 787.41,1230.94 L 789.7,1228.66 L 787.92,1225.61 L 787.92,1223.83 L 786.14,1222.05 L 783.35,1221.29 L 780.3,1221.04 L 779.03,1221.32 L 775.73,1222.05 L 770.39,1220.53 L 766.58,1220.27 L 764.81,1219 L 763.03,1219.51 L 760.82,1218.5 L 759.73,1217.99 L 758.46,1216.46 L 752.87,1214.69 L 749.82,1214.94 L 746.26,1215.19 L 743.72,1213.81 L 743.47,1213.67 L 738.39,1212.91 L 735.85,1213.92 L 732.55,1214.69 L 729.25,1212.91 L 726.96,1209.86 L 723.4,1206.56 L 721.88,1206.81 L 720.1,1205.54 L 716.04,1205.8 L 714.26,1205.29 L 712.23,1206.81 L 709.43,1207.83 L 707.91,1207 L 705.12,1205.54 L 703.34,1205.29 L 700.54,1203.51 L 696.73,1202.49 L 694.19,1197.92 L 691.65,1196.14 L 689.88,1196.4 L 688.61,1195.64 Z" fill="#415e6c" data-feature="54670ad5-49fe-4d0c-8a81-84b06a8b5050">
+        <title>Quenari League</title>
+      </path>
+      <path d="M 780.3,1241.36 L 779.03,1241.99 L 778.78,1242.12 L 778.27,1248.21 L 775.73,1251.01 L 775.73,1252.79 L 776.96,1254.31 L 778.52,1255.33 L 779.03,1256.23 L 781.06,1259.9 L 785.13,1260.66 L 789.19,1262.95 L 796.3,1265.49 L 802.91,1262.44 L 809.51,1262.69 L 813.32,1261.42 L 813.83,1261.62 L 821.19,1264.47 L 826.78,1261.93 L 833.39,1262.95 L 836.43,1261.17 L 843.55,1259.9 L 838.72,1254.31 L 842.02,1252.02 L 840.75,1247.2 L 844.56,1245.42 L 845.83,1243.39 L 849.39,1242.63 L 851.67,1242.12 L 854.98,1239.32 L 853.71,1237.55 L 849.39,1237.33 L 848.63,1237.29 L 842.78,1234.5 L 842.28,1229.16 L 839.48,1228.4 L 839.99,1225.61 L 836.43,1224.08 L 835.67,1222.05 L 832.62,1223.07 L 830.08,1221.8 L 826.02,1223.83 L 821.19,1225.1 L 818.91,1226.62 L 815.61,1227.89 L 813.83,1229.67 L 807.99,1231.96 L 803.67,1234.24 L 799.86,1236.53 L 797.57,1239.32 L 790.97,1240.59 L 788.43,1240.09 L 785.13,1241.36 Z" fill="#415e6c" data-feature="91f273f8-66c0-446f-bdb2-4233fd0c55ef">
+        <title>Brinax Collective</title>
+      </path>
+      <path d="M 809.76,1210.88 L 808.75,1212.15 L 805.45,1212.65 L 803.67,1214.94 L 801.64,1214.94 L 800.37,1216.46 L 795.71,1218.5 L 794.52,1219 L 791.22,1218.75 L 787.67,1219.51 L 783.35,1221.29 L 786.14,1222.05 L 787.92,1223.83 L 787.92,1225.61 L 789.7,1228.66 L 787.41,1230.94 L 787.16,1235.26 L 783.86,1237.55 L 780.3,1241.36 L 785.13,1241.36 L 788.43,1240.09 L 790.97,1240.59 L 797.57,1239.32 L 799.86,1236.53 L 803.67,1234.24 L 807.99,1231.96 L 813.83,1229.67 L 815.61,1227.89 L 818.91,1226.62 L 821.19,1225.1 L 826.02,1223.83 L 830.08,1221.8 L 832.62,1223.07 L 835.67,1222.05 L 836.43,1224.08 L 839.99,1225.61 L 839.48,1228.4 L 842.28,1229.16 L 846.34,1225.61 L 849.39,1226.11 L 850.91,1226.37 L 855.48,1228.15 L 858.02,1226.88 L 854.47,1219.51 L 851.42,1218.5 L 849.39,1217.81 L 848.37,1217.48 L 849.39,1216.67 L 849.64,1216.46 L 856.5,1215.19 L 856.25,1212.65 L 853.2,1211.64 L 850.4,1207.83 L 849.39,1207.53 L 845.07,1206.3 L 843.04,1203.76 L 838.21,1202.49 L 836.18,1202.75 L 832.62,1202.24 L 827.04,1199.7 L 823.48,1197.67 L 820.18,1196.65 L 818.15,1197.16 L 815.1,1195.89 L 813.83,1196.14 L 812.56,1196.4 L 808.24,1194.62 L 806.21,1194.11 L 802.14,1193.6 L 800.11,1194.11 L 799.86,1195.64 L 802.4,1198.18 L 803.41,1200.46 L 805.45,1203.51 L 808.75,1206.56 L 810.27,1208.84 Z" fill="#415e6c" data-feature="cfe1b22e-38b5-4077-bb90-b2bc5fedb965">
+        <title>Neruva Federation</title>
+      </path>
+      <path d="M 846.34,1110.55 L 846.09,1115.37 L 842.78,1119.44 L 844.56,1121.47 L 845.07,1125.79 L 843.04,1127.82 L 842.02,1131.12 L 846.59,1133.91 L 847.86,1137.72 L 849.39,1137.94 L 853.2,1138.49 L 854.98,1139.76 L 856.75,1137.72 L 862.6,1137.47 L 864.63,1132.64 L 867.68,1128.58 L 864.88,1123.5 L 861.33,1120.71 L 861.58,1116.13 L 858.28,1112.32 L 855.23,1112.58 L 851.93,1111.05 L 850.4,1112.07 L 849.39,1111.68 Z M 863.1,1110.29 L 865.39,1112.07 L 867.42,1115.88 L 866.66,1118.93 L 869.45,1120.96 L 871.23,1120.2 L 873.52,1120.71 L 875.04,1119.69 L 879.36,1119.94 L 881.14,1117.91 L 880.38,1112.32 L 881.65,1109.28 L 876.57,1106.99 L 876.38,1106.74 L 874.28,1103.94 L 872.25,1103.18 L 869.45,1104.96 L 866.41,1105.21 L 866.28,1106.74 L 866.15,1108.26 Z M 849.13,1096.07 L 849.39,1096.29 L 855.74,1102.16 L 854.98,1104.45 L 856.75,1104.7 L 862.09,1105.72 L 864.12,1101.66 L 866.41,1101.91 L 867.68,1100.39 L 870.72,1099.37 L 870.47,1095.81 L 867.17,1093.27 L 867.42,1090.99 L 864.37,1089.21 L 862.6,1089.97 L 860.06,1088.19 L 856.75,1087.43 L 856.25,1089.72 L 853.96,1089.72 L 852.69,1093.27 L 849.39,1095.88 Z M 831.35,1101.4 L 835.16,1105.21 L 834.85,1106.74 L 834.66,1107.75 L 835.67,1109.02 L 837.96,1106.74 L 840.24,1106.99 L 841.16,1106.74 L 844.05,1105.97 L 844.82,1103.18 L 847.1,1100.89 L 844.31,1099.12 L 841.77,1099.12 L 840.75,1097.34 L 838.47,1097.59 L 837.45,1096.07 L 834.91,1096.58 L 833.89,1099.62 Z M 871.74,1138.74 L 873.01,1142.04 L 873.77,1144.07 L 873.42,1144.58 L 871.49,1147.38 L 872.76,1149.15 L 876.31,1148.14 L 878.09,1149.92 L 881.39,1150.93 L 883.42,1148.67 L 883.68,1148.39 L 887.74,1147.38 L 886.76,1144.58 L 885.96,1142.3 L 887.74,1138.74 L 883.42,1136.2 L 882.15,1135.44 L 879.11,1137.22 L 876.06,1137.22 Z M 851.17,1145.85 L 853.71,1150.68 L 854.98,1154.74 L 859.55,1153.98 L 863.1,1154.74 L 865.64,1153.73 L 866.41,1149.15 L 869.2,1145.34 L 868.35,1144.58 L 866.66,1143.06 L 864.37,1139.76 L 862.09,1139.25 L 857.77,1141.03 L 855.99,1143.82 L 854.19,1144.58 Z M 828.31,1126.29 L 829.58,1128.58 L 828.56,1131.37 L 831.86,1132.9 L 833.89,1132.14 L 834.91,1129.85 L 838.47,1127.31 L 836.43,1125.53 L 835.67,1123.5 L 832.62,1121.21 L 830.85,1122.48 L 830.34,1124.52 Z M 879.11,1130.36 L 880.63,1131.88 L 879.36,1133.66 L 882.66,1133.91 L 883.42,1133.43 L 884.69,1132.64 L 887.74,1133.41 L 887.23,1131.37 L 889.01,1129.6 L 888,1128.07 L 884.69,1128.58 L 883.42,1128.37 L 883.17,1128.33 Z M 829.83,1117.66 L 830.85,1119.44 L 833.64,1117.91 L 831.1,1116.39 Z M 835.16,1119.94 L 835.93,1120.71 L 836.43,1119.94 L 835.67,1118.93 Z" fill="#5b5268" data-feature="74d2286a-1b87-4984-8dd1-c5bd466ecca5">
+        <title>Orinthia</title>
+      </path>
+      <path id="footprint-M1" data-site-codes="OM CM" fill="#99ebcc" fill-opacity=".26" stroke="#99ebcc" stroke-width="2" data-feature="8d8daf9a-c402-5e6f-8c57-b04fdcece3a0" d="M 876.4,1122.09 L 876.33,1120.29 L 876.1,1118.49 L 875.72,1116.7 L 875.19,1114.93 L 874.51,1113.17 L 873.68,1111.44 L 872.71,1109.74 L 871.59,1108.07 L 870.56,1106.74 L 870.34,1106.46 L 868.95,1104.95 L 867.42,1103.48 L 865.77,1102.06 L 864,1100.7 L 862.11,1099.39 L 860.1,1098.14 L 857.99,1096.96 L 855.77,1095.84 L 853.46,1094.8 L 851.06,1093.82 L 849.39,1093.22 L 848.54,1092.92 L 845.86,1092.1 L 843.11,1091.36 L 840.3,1090.71 L 837.43,1090.13 L 834.51,1089.64 L 831.55,1089.24 L 828.55,1088.93 L 825.54,1088.7 L 822.5,1088.57 L 819.46,1088.52 L 816.41,1088.57 L 813.83,1088.68 L 813.39,1088.7 L 810.43,1088.93 L 807.5,1089.24 L 804.61,1089.64 L 801.75,1090.13 L 798.94,1090.71 L 796.19,1091.36 L 793.5,1092.1 L 790.88,1092.92 L 788.34,1093.82 L 785.88,1094.8 L 783.52,1095.84 L 781.26,1096.96 L 779.09,1098.14 L 779.03,1098.18 L 777.01,1099.39 L 775.05,1100.7 L 773.21,1102.06 L 771.5,1103.48 L 769.92,1104.95 L 768.48,1106.46 L 768.24,1106.74 L 767.17,1108.07 L 766.02,1109.74 L 765.01,1111.44 L 764.15,1113.17 L 763.44,1114.93 L 762.89,1116.7 L 762.5,1118.49 L 762.26,1120.29 L 762.18,1122.09 L 762.26,1123.9 L 762.5,1125.69 L 762.89,1127.48 L 763.44,1129.26 L 764.15,1131.01 L 765.01,1132.74 L 766.02,1134.44 L 767.17,1136.11 L 768.48,1137.74 L 769.92,1139.32 L 771.5,1140.86 L 773.21,1142.35 L 775.05,1143.78 L 776.2,1144.58 L 777.01,1145.15 L 779.03,1146.41 L 779.09,1146.45 L 781.26,1147.68 L 783.52,1148.85 L 785.88,1149.94 L 788.34,1150.95 L 790.88,1151.89 L 793.5,1152.74 L 796.19,1153.52 L 798.94,1154.2 L 801.75,1154.8 L 804.61,1155.31 L 807.5,1155.73 L 810.43,1156.05 L 813.39,1156.29 L 813.83,1156.31 L 816.41,1156.43 L 819.46,1156.48 L 822.5,1156.43 L 825.54,1156.29 L 828.55,1156.05 L 831.55,1155.73 L 834.51,1155.31 L 837.43,1154.8 L 840.3,1154.2 L 843.11,1153.52 L 845.86,1152.74 L 848.54,1151.89 L 849.39,1151.58 L 851.06,1150.95 L 853.46,1149.94 L 855.77,1148.85 L 857.99,1147.68 L 860.1,1146.45 L 862.11,1145.15 L 862.89,1144.58 L 864,1143.78 L 865.77,1142.35 L 867.42,1140.86 L 868.95,1139.32 L 870.34,1137.74 L 871.59,1136.11 L 872.71,1134.44 L 873.68,1132.74 L 874.51,1131.01 L 875.19,1129.26 L 875.72,1127.48 L 876.1,1125.69 L 876.33,1123.9 Z" />
+      <path id="footprint-M2" data-site-codes="OM CM" fill="#99ebcc" fill-opacity=".26" stroke="#99ebcc" stroke-width="2" stroke-dasharray="5 4" data-feature="ef918e9e-703c-50ae-9453-99b5ef3d86f4" d="M 912.65,1131.65 L 912.73,1129.83 L 912.65,1128.01 L 912.42,1126.19 L 912.03,1124.38 L 911.48,1122.59 L 910.78,1120.82 L 909.93,1119.07 L 908.93,1117.35 L 907.78,1115.67 L 906.49,1114.02 L 905.06,1112.42 L 903.5,1110.87 L 901.8,1109.36 L 899.98,1107.92 L 898.32,1106.74 L 898.03,1106.54 L 895.97,1105.28 L 893.79,1104.09 L 891.51,1102.96 L 889.14,1101.9 L 886.67,1100.92 L 884.11,1100.01 L 883.42,1099.79 L 881.52,1099.18 L 878.88,1098.43 L 876.17,1097.77 L 873.41,1097.19 L 870.6,1096.69 L 867.75,1096.29 L 864.86,1095.97 L 861.96,1095.74 L 859.04,1095.61 L 856.11,1095.56 L 853.18,1095.61 L 850.26,1095.74 L 849.39,1095.81 L 847.26,1095.97 L 844.25,1096.29 L 841.27,1096.69 L 838.33,1097.19 L 835.45,1097.77 L 832.62,1098.43 L 829.86,1099.18 L 827.16,1100.01 L 824.55,1100.92 L 822.03,1101.9 L 819.6,1102.96 L 817.27,1104.09 L 815.05,1105.28 L 813.83,1106.01 L 812.96,1106.54 L 812.68,1106.74 L 811.02,1107.92 L 809.19,1109.36 L 807.49,1110.87 L 805.93,1112.42 L 804.5,1114.02 L 803.21,1115.67 L 802.06,1117.35 L 801.06,1119.07 L 800.21,1120.82 L 799.51,1122.59 L 798.97,1124.38 L 798.57,1126.19 L 798.34,1128.01 L 798.26,1129.83 L 798.34,1131.65 L 798.57,1133.47 L 798.97,1135.27 L 799.51,1137.07 L 800.21,1138.84 L 801.06,1140.59 L 802.06,1142.31 L 803.21,1143.99 L 803.67,1144.58 L 804.5,1145.63 L 805.93,1147.22 L 807.49,1148.76 L 809.19,1150.25 L 811.02,1151.69 L 812.96,1153.07 L 813.83,1153.62 L 815.05,1154.38 L 817.27,1155.63 L 819.6,1156.8 L 822.03,1157.91 L 824.55,1158.93 L 827.16,1159.88 L 829.86,1160.74 L 832.62,1161.52 L 835.45,1162.21 L 838.33,1162.82 L 841.27,1163.33 L 844.25,1163.75 L 847.26,1164.08 L 849.39,1164.25 L 850.26,1164.32 L 853.18,1164.46 L 856.11,1164.51 L 859.04,1164.46 L 861.96,1164.32 L 864.86,1164.08 L 867.75,1163.75 L 870.6,1163.33 L 873.41,1162.82 L 876.17,1162.21 L 878.88,1161.52 L 881.52,1160.74 L 883.42,1160.1 L 884.11,1159.88 L 886.67,1158.93 L 889.14,1157.91 L 891.51,1156.8 L 893.79,1155.63 L 895.97,1154.38 L 898.03,1153.07 L 899.98,1151.69 L 901.8,1150.25 L 903.5,1148.76 L 905.06,1147.22 L 906.49,1145.63 L 907.32,1144.58 L 907.78,1143.99 L 908.93,1142.31 L 909.93,1140.59 L 910.78,1138.84 L 911.48,1137.07 L 912.03,1135.27 L 912.42,1133.47 Z" />
     </g>
-    <text x="739.6" y="1101.1" fill="#99ebcc" class="small" font-weight="700" text-anchor="middle">Window A</text>
-    <text x="882.0" y="1100.3" fill="#99ebcc" class="small" font-weight="700" text-anchor="middle">Window B</text>
-    <circle id="footprint-site-OM" cx="853.0" cy="1128.8" r="4.4" fill="#fff1d1" stroke="#17283d" stroke-width="1.3"/>
-    <text x="863.0" y="1132.8" text-anchor="start" class="ground-label">Orinthia</text>
-    <circle id="footprint-site-CM" cx="784.1" cy="1136.6" r="4.4" fill="#fff1d1" stroke="#17283d" stroke-width="1.3"/>
-    <text x="775.1" y="1140.6" text-anchor="end" class="ground-label">Caelum</text>
+    <text x="-42" y="-6" fill="#99ebcc" class="small" font-weight="700" text-anchor="middle" data-feature="8d8daf9a-c402-5e6f-8c57-b04fdcece3a0" data-at="0.25" transform="translate(819.2 1088.53)">Window A</text>
+    <text x="42" y="-6" fill="#99ebcc" class="small" font-weight="700" text-anchor="middle" data-feature="ef918e9e-703c-50ae-9453-99b5ef3d86f4" data-at="0.25" transform="translate(857.28 1095.58)">Window B</text>
+    <circle id="footprint-site-OM" r="4.4" fill="#fff1d1" stroke="#17283d" stroke-width="1.3" data-feature="994dbc62-4b7f-5e64-93cd-5cff346729d2" transform="translate(855.75 1122.58)" />
+    <text x="9" y="4" text-anchor="start" class="ground-label" data-feature="994dbc62-4b7f-5e64-93cd-5cff346729d2" transform="translate(855.75 1122.58)">Orinthia</text>
+    <circle id="footprint-site-CM" r="4.4" fill="#fff1d1" stroke="#17283d" stroke-width="1.3" data-feature="a03e6843-a202-51cb-9f33-411c663ca1ef" transform="translate(799.43 1125.17)" />
+    <text x="-9" y="4" text-anchor="end" class="ground-label" data-feature="a03e6843-a202-51cb-9f33-411c663ca1ef" transform="translate(799.43 1125.17)">Caelum</text>
     <text x="560" y="1309" class="small muted">The A and B beams show successive tracked windows.</text>
     <text x="560" y="1327" class="small muted">Caelum and Orinthia are within both footprints.</text>
   </g>
-  <g id="footprints-leo-layer" inkscape:groupmode="layer" inkscape:label="LEO coverage footprints">
-    <rect x="1028" y="1014" width="464" height="326" rx="12" class="sidebar"/>
+  <g id="footprints-leo-layer" inkscape:groupmode="layer" inkscape:label="LEO coverage footprints" data-panel="leo">
+    <rect x="1028" y="1014" width="464" height="326" rx="12" class="sidebar" />
     <text x="1050" y="1047" class="body ink">LEO · Moving spot beams</text>
-    <rect x="1050" y="1063" width="420" height="220" rx="6" fill="#1c3045"/>
-    <g transform="translate(1046 1055) scale(.408)" stroke="#829caf" stroke-width="1.9" stroke-linejoin="round">
-      <path d="M 211.43 226.02 L 229.36 179.38 L 265.23 132.75 L 301.10 104.05 L 365.67 93.29 L 426.65 114.81 L 484.05 165.03 L 437.42 200.91 L 347.74 287.00 L 275.99 261.89 L 232.95 240.36 z" fill="#415e6c"/>
-      <path d="M 365.67 93.29 L 415.89 68.18 L 491.22 57.42 L 570.14 68.18 L 634.71 100.47 L 641.88 132.75 L 580.90 136.34 L 498.40 129.16 L 426.65 114.81 z" fill="#415e6c"/>
-      <path d="M 437.42 200.91 L 484.05 165.03 L 580.90 136.34 L 641.88 154.27 L 656.23 197.32 L 634.71 240.36 L 555.79 243.95 L 476.87 233.19 z" fill="#415e6c"/>
-      <path d="M 347.74 287.00 L 437.42 200.91 L 476.87 233.19 L 555.79 243.95 L 534.27 279.82 L 509.16 337.22 L 419.48 351.57 L 354.91 333.63 L 304.69 312.11 z" fill="#415e6c"/>
-      <path d="M 555.79 243.95 L 634.71 240.36 L 656.23 197.32 L 724.39 240.36 L 763.85 308.52 L 735.15 365.91 L 702.86 387.44 L 598.84 373.09 L 534.27 279.82 z" fill="#415e6c"/>
-      <path d="M 258.06 391.02 L 304.69 312.11 L 354.91 333.63 L 419.48 351.57 L 509.16 337.22 L 598.84 373.09 L 631.12 408.96 L 559.38 437.66 L 426.65 416.13 L 326.21 423.31 z" fill="#415e6c"/>
-      <path d="M 200.66 477.12 L 258.06 391.02 L 326.21 423.31 L 426.65 416.13 L 559.38 437.66 L 570.14 512.99 L 469.70 538.10 L 329.80 527.34 L 232.95 505.81 z" fill="#415e6c"/>
-      <path d="M 570.14 512.99 L 559.38 437.66 L 631.12 408.96 L 695.69 430.48 L 735.15 477.12 L 692.10 527.34 L 609.60 534.51 z" fill="#415e6c"/>
-      <path d="M 598.84 373.09 L 702.86 387.44 L 763.85 416.13 L 778.19 462.77 L 735.15 477.12 L 695.69 430.48 L 631.12 408.96 z" fill="#415e6c"/>
-      <path d="M 681.34 172.21 L 699.28 147.10 L 735.15 154.27 L 749.50 179.38 L 731.56 204.49 L 695.69 200.91 z" fill="#5b5268"/>
-      <path d="M 745.91 136.34 L 771.02 125.58 L 792.54 143.51 L 785.37 168.62 L 756.67 172.21 z" fill="#5b5268"/>
-      <path d="M 717.21 111.23 L 735.15 93.29 L 763.85 100.47 L 771.02 121.99 L 749.50 136.34 L 724.39 132.75 z" fill="#5b5268"/>
-      <path d="M 663.41 125.58 L 681.34 111.23 L 702.86 118.40 L 695.69 139.92 L 670.58 143.51 z" fill="#5b5268"/>
-      <path d="M 788.96 211.67 L 814.07 200.91 L 828.41 222.43 L 810.48 243.95 L 785.37 236.78 z" fill="#5b5268"/>
-      <path d="M 699.28 240.36 L 724.39 222.43 L 749.50 233.19 L 742.32 254.71 L 710.04 258.30 z" fill="#5b5268"/>
-      <path d="M 638.30 182.97 L 656.23 168.62 L 670.58 182.97 L 663.41 200.91 L 641.88 200.91 z" fill="#5b5268"/>
-      <ellipse id="footprint-L1" data-site-codes="OL"
-               cx="735" cy="182" rx="95" ry="70" fill="#dac2ff" fill-opacity=".26"
-               stroke="#dac2ff" stroke-width="5"/>
-      <ellipse id="footprint-L2" data-site-codes="CL"
-               cx="552" cy="201" rx="99" ry="70" fill="#dac2ff" fill-opacity=".26"
-               stroke="#dac2ff" stroke-width="5"/>
-      <ellipse id="footprint-L3" data-site-codes=""
-               cx="700" cy="328" rx="93" ry="69" fill="#dac2ff" fill-opacity=".26"
-               stroke="#dac2ff" stroke-width="5"/>
-      <ellipse id="footprint-L4" data-site-codes="IL"
-               cx="486" cy="384" rx="96" ry="69" fill="#dac2ff" fill-opacity=".26"
-               stroke="#dac2ff" stroke-width="5"/>
+    <rect x="1050" y="1063" width="420" height="220" rx="6" fill="#1c3045" />
+    <g stroke="#829caf" stroke-width="1.25" stroke-linejoin="round">
+      <path d="M 1209.09,1088.7 L 1205.53,1090.73 L 1202.23,1091.75 L 1199.43,1090.73 L 1197.91,1092 L 1195.88,1090.73 L 1190.54,1088.96 L 1185.46,1089.97 L 1184.19,1093.78 L 1180.64,1095.05 L 1177.34,1094.29 L 1173.53,1095.56 L 1171.75,1100.64 L 1168.95,1102.16 L 1170.48,1103.94 L 1169.47,1106.74 L 1169.21,1107.5 L 1166.92,1110.55 L 1170.73,1111.31 L 1167.94,1115.37 L 1168.19,1117.66 L 1165.65,1117.91 L 1164.13,1119.69 L 1160.83,1120.88 L 1160.57,1120.96 L 1157.78,1120.45 L 1155.24,1121.72 L 1152.7,1125.02 L 1150.16,1126.55 L 1149.9,1128.83 L 1152.19,1130.87 L 1151.43,1135.69 L 1148.89,1136.45 L 1147.11,1138.49 L 1150.92,1141.79 L 1151.85,1144.58 L 1151.94,1144.84 L 1156,1146.87 L 1158.29,1149.41 L 1160.83,1149.78 L 1164.64,1150.42 L 1167.43,1152.2 L 1171.49,1152.96 L 1174.03,1155.25 L 1176.83,1155.76 L 1178.61,1157.28 L 1180.38,1156.77 L 1182.92,1157.54 L 1185.21,1160.33 L 1187.75,1161.35 L 1190.29,1165.66 L 1193.08,1166.68 L 1195.12,1166.17 L 1197.15,1166.93 L 1197.91,1166.79 L 1199.69,1166.43 L 1202.74,1167.44 L 1203.5,1166.68 L 1206.29,1166.43 L 1209.34,1164.14 L 1210.61,1161.09 L 1212.64,1159.31 L 1214.17,1159.06 L 1215.18,1156.77 L 1217.21,1155 L 1220.26,1153.73 L 1221.28,1152.71 L 1224.33,1151.95 L 1227.88,1148.14 L 1228.55,1144.58 L 1228.64,1144.07 L 1231.69,1140.26 L 1233.22,1137.98 L 1233.72,1137.71 L 1236.52,1136.2 L 1236.77,1135.18 L 1239.57,1132.64 L 1242.36,1132.39 L 1242.36,1130.36 L 1244.14,1126.8 L 1245.66,1124.52 L 1248.71,1123.25 L 1249.98,1120.71 L 1251.5,1120.2 L 1254.3,1117.4 L 1254.3,1115.37 L 1255.82,1114.61 L 1256.58,1112.32 L 1255.57,1109.78 L 1253.28,1108.26 L 1249.47,1107.24 L 1249.02,1106.74 L 1246.68,1104.2 L 1244.9,1103.43 L 1242.11,1100.89 L 1239.06,1099.88 L 1236.26,1100.13 L 1233.72,1099.42 L 1231.69,1098.86 L 1229.66,1096.83 L 1226.87,1096.07 L 1223.56,1097.34 L 1219.75,1095.81 L 1218.99,1094.54 L 1216.2,1093.27 L 1214.17,1091.24 L 1212.13,1090.99 Z" fill="#415e6c" data-feature="cb97ba71-e477-4acb-9470-10f3e6c9e1a9">
+        <title>Asterin Union</title>
+      </path>
+      <path d="M 1209.09,1088.7 L 1212.13,1090.99 L 1214.17,1091.24 L 1216.2,1093.27 L 1218.99,1094.54 L 1219.75,1095.81 L 1223.56,1097.34 L 1226.87,1096.07 L 1229.66,1096.83 L 1231.69,1098.86 L 1233.72,1099.42 L 1236.26,1100.13 L 1239.06,1099.88 L 1242.11,1100.89 L 1244.9,1103.43 L 1246.68,1104.2 L 1249.02,1106.74 L 1249.47,1107.24 L 1253.28,1108.26 L 1255.57,1109.78 L 1256.58,1112.32 L 1260.14,1111.31 L 1263.95,1113.09 L 1266.24,1112.32 L 1269.03,1110.03 L 1270.55,1108.77 L 1272.33,1108.26 L 1273.86,1106.74 L 1280.46,1104.2 L 1284.02,1104.96 L 1287.32,1106.74 L 1291.89,1107.24 L 1296.72,1110.04 L 1302.3,1108.77 L 1303.57,1106.99 L 1303.83,1106.99 L 1305.86,1106.99 L 1306.06,1106.74 L 1306.88,1105.72 L 1310.18,1105.97 L 1311.85,1106.74 L 1314.5,1108.01 L 1317.04,1106.99 L 1316.83,1106.74 L 1314.5,1103.94 L 1313.48,1101.15 L 1310.43,1100.89 L 1306.88,1098.1 L 1305.86,1095.56 L 1305.35,1092.26 L 1307.13,1090.23 L 1304.59,1088.19 L 1303.83,1087.88 L 1299.76,1086.16 L 1297.48,1084.13 L 1293.92,1083.88 L 1292.4,1081.08 L 1285.79,1079.3 L 1280.97,1077.02 L 1277.16,1077.78 L 1275.38,1075.75 L 1271.06,1075.49 L 1269.03,1074.65 L 1266.74,1073.72 L 1263.7,1073.97 L 1261.16,1071.18 L 1257.85,1072.45 L 1251.5,1070.92 L 1247.69,1073.21 L 1241.6,1073.21 L 1237.28,1074.48 L 1236.52,1076 L 1233.72,1076.76 L 1229.91,1077.78 L 1226.87,1076.51 L 1221.53,1077.53 L 1218.74,1076.76 L 1217.21,1078.8 L 1213.66,1080.57 L 1214.93,1083.62 L 1211.63,1084.38 L 1210.86,1086.67 Z" fill="#415e6c" data-feature="c4be7f53-6d08-4472-8480-49ccb7946e78">
+        <title>Soreth Dominion</title>
+      </path>
+      <path d="M 1256.58,1112.32 L 1255.82,1114.61 L 1254.3,1115.37 L 1254.3,1117.4 L 1251.5,1120.2 L 1249.98,1120.71 L 1248.71,1123.25 L 1245.66,1124.52 L 1244.14,1126.8 L 1242.36,1130.36 L 1242.36,1132.39 L 1245.92,1133.66 L 1246.93,1136.2 L 1249.73,1137.22 L 1251,1139.25 L 1252.01,1143.06 L 1254.04,1143.82 L 1255.57,1143.31 L 1258.47,1144.58 L 1259.63,1145.09 L 1261.66,1144.84 L 1263.95,1145.85 L 1266.49,1145.85 L 1269.03,1144.7 L 1269.28,1144.58 L 1275.13,1147.38 L 1276.9,1147.38 L 1280.21,1148.65 L 1284.02,1147.38 L 1286.56,1147.88 L 1288.08,1147.12 L 1292.65,1147.88 L 1296.46,1146.87 L 1298.24,1145.09 L 1300.53,1145.09 L 1301.55,1144.58 L 1302.56,1144.07 L 1303.83,1144.36 L 1304.84,1144.58 L 1307.13,1143.57 L 1307.89,1141.03 L 1309.92,1139.5 L 1310.94,1137.22 L 1313.73,1133.91 L 1317.29,1131.63 L 1317.54,1129.09 L 1316.27,1126.8 L 1318.31,1123.75 L 1317.04,1121.21 L 1317.54,1118.67 L 1314.5,1117.4 L 1311.19,1117.15 L 1307.38,1115.37 L 1306.37,1112.58 L 1307.38,1111.05 L 1303.83,1109.46 L 1302.3,1108.77 L 1296.72,1110.04 L 1291.89,1107.24 L 1287.32,1106.74 L 1284.02,1104.96 L 1280.46,1104.2 L 1273.86,1106.74 L 1272.33,1108.26 L 1270.55,1108.77 L 1269.03,1110.03 L 1266.24,1112.32 L 1263.95,1113.09 L 1260.14,1111.31 Z" fill="#415e6c" data-feature="4a600b9f-b843-446f-a234-415aded47e1b">
+        <title>Caelum Protectorate</title>
+      </path>
+      <path d="M 1242.36,1132.39 L 1239.57,1132.64 L 1236.77,1135.18 L 1236.52,1136.2 L 1233.72,1137.71 L 1233.22,1137.98 L 1231.69,1140.26 L 1228.64,1144.07 L 1228.55,1144.58 L 1227.88,1148.14 L 1224.33,1151.95 L 1221.28,1152.71 L 1220.26,1153.73 L 1217.21,1155 L 1215.18,1156.77 L 1214.17,1159.06 L 1212.64,1159.31 L 1210.61,1161.09 L 1209.34,1164.14 L 1206.29,1166.43 L 1203.5,1166.68 L 1202.74,1167.44 L 1199.69,1166.43 L 1197.91,1166.79 L 1197.15,1166.93 L 1195.12,1166.17 L 1193.08,1166.68 L 1191.05,1167.95 L 1188.77,1171.51 L 1187.24,1176.84 L 1183.18,1179.63 L 1183.94,1181.92 L 1183.74,1182.17 L 1181.65,1184.71 L 1179.37,1186.24 L 1177.59,1191.83 L 1183.69,1191.32 L 1187.75,1192.08 L 1193.85,1190.56 L 1197.91,1191.51 L 1198.16,1191.57 L 1203.5,1191.32 L 1209.09,1192.33 L 1216.71,1192.84 L 1220.52,1193.86 L 1228.14,1194.62 L 1232.2,1194.87 L 1233.72,1195.14 L 1238.04,1195.89 L 1242.36,1197.16 L 1249.73,1197.16 L 1258.62,1198.68 L 1265.73,1199.45 L 1269.03,1200.12 L 1273.09,1200.97 L 1276.9,1203 L 1280.97,1203.51 L 1285.03,1204.27 L 1288.84,1205.54 L 1299.76,1210.88 L 1300.27,1208.84 L 1298.75,1206.56 L 1295.45,1203.51 L 1293.41,1200.46 L 1292.4,1198.18 L 1289.86,1195.64 L 1290.11,1194.11 L 1289.86,1191.32 L 1287.83,1190.3 L 1285.29,1190.56 L 1281.98,1189.54 L 1277.92,1186.49 L 1274.11,1185.98 L 1270.3,1183.44 L 1269.03,1183.16 L 1265.73,1182.43 L 1265.66,1182.17 L 1264.97,1179.63 L 1268.01,1177.09 L 1268.52,1173.54 L 1269.03,1173.04 L 1271.57,1170.49 L 1272.08,1168.46 L 1271.06,1166.68 L 1271.57,1163.63 L 1272.84,1160.08 L 1274.11,1159.06 L 1275.89,1156.52 L 1277.16,1156.52 L 1277.67,1152.96 L 1278.94,1151.69 L 1280.21,1148.65 L 1276.9,1147.38 L 1275.13,1147.38 L 1269.28,1144.58 L 1269.03,1144.7 L 1266.49,1145.85 L 1263.95,1145.85 L 1261.66,1144.84 L 1259.63,1145.09 L 1258.47,1144.58 L 1255.57,1143.31 L 1254.04,1143.82 L 1252.01,1143.06 L 1251,1139.25 L 1249.73,1137.22 L 1246.93,1136.2 L 1245.92,1133.66 Z" fill="#415e6c" data-feature="e4cd09cc-7be7-46ef-8989-5b9a812b49fe">
+        <title>Velkar Republic</title>
+      </path>
+      <path d="M 1280.21,1148.65 L 1278.94,1151.69 L 1277.67,1152.96 L 1277.16,1156.52 L 1275.89,1156.52 L 1274.11,1159.06 L 1272.84,1160.08 L 1271.57,1163.63 L 1278.68,1168.97 L 1284.27,1169.98 L 1286.81,1172.01 L 1287.83,1175.82 L 1286.3,1178.36 L 1289.35,1179.63 L 1291.89,1181.16 L 1292.24,1182.17 L 1293.67,1186.24 L 1293.16,1187.76 L 1289.86,1191.32 L 1290.11,1194.11 L 1292.14,1193.6 L 1296.21,1194.11 L 1298.24,1194.62 L 1302.56,1196.4 L 1303.83,1196.14 L 1305.1,1195.89 L 1308.15,1197.16 L 1310.18,1196.65 L 1313.48,1197.67 L 1317.04,1199.7 L 1322.62,1202.24 L 1326.18,1202.75 L 1328.21,1202.49 L 1333.04,1203.76 L 1334.82,1201.73 L 1337.1,1201.22 L 1339.39,1198.18 L 1342.18,1197.41 L 1345.74,1195.64 L 1351.33,1195.64 L 1352.34,1191.83 L 1356.91,1190.05 L 1356.66,1185.48 L 1360.72,1183.7 L 1361.96,1182.17 L 1362.76,1181.16 L 1361.23,1177.6 L 1362.5,1173.79 L 1360.98,1168.46 L 1358.44,1167.95 L 1355.39,1164.39 L 1355.9,1162.62 L 1353.1,1159.82 L 1352.6,1156.52 L 1350.82,1155 L 1345.23,1155.76 L 1342.44,1153.73 L 1339.64,1148.9 L 1339.39,1145.6 L 1337.9,1144.58 L 1335.32,1142.8 L 1331.77,1142.04 L 1328.97,1139.25 L 1324.4,1137.47 L 1320.59,1132.64 L 1317.29,1131.63 L 1313.73,1133.91 L 1310.94,1137.22 L 1309.92,1139.5 L 1307.89,1141.03 L 1307.13,1143.57 L 1304.84,1144.58 L 1303.83,1144.36 L 1302.56,1144.07 L 1301.55,1144.58 L 1300.53,1145.09 L 1298.24,1145.09 L 1296.46,1146.87 L 1292.65,1147.88 L 1288.08,1147.12 L 1286.56,1147.88 L 1284.02,1147.38 Z" fill="#415e6c" data-feature="970fd807-b09e-4379-9a44-bebc5d0b9869">
+        <title>Thyros Commonwealth</title>
+      </path>
+      <path d="M 1177.59,1191.83 L 1175.05,1194.62 L 1178.61,1195.64 L 1179.88,1196.4 L 1181.65,1196.14 L 1184.19,1197.92 L 1186.73,1202.49 L 1190.54,1203.51 L 1193.34,1205.29 L 1195.12,1205.54 L 1197.91,1207 L 1199.43,1207.83 L 1202.23,1206.81 L 1204.26,1205.29 L 1206.04,1205.8 L 1210.1,1205.54 L 1211.88,1206.81 L 1213.4,1206.56 L 1216.96,1209.86 L 1219.25,1212.91 L 1222.55,1214.69 L 1225.85,1213.92 L 1228.39,1212.91 L 1233.47,1213.67 L 1233.72,1213.81 L 1236.26,1215.19 L 1239.82,1214.94 L 1242.87,1214.69 L 1248.46,1216.46 L 1249.73,1217.99 L 1250.82,1218.5 L 1253.03,1219.51 L 1254.81,1219 L 1256.58,1220.27 L 1260.39,1220.53 L 1265.73,1222.05 L 1269.03,1221.32 L 1270.3,1221.04 L 1273.35,1221.29 L 1277.67,1219.51 L 1281.22,1218.75 L 1284.52,1219 L 1285.71,1218.5 L 1290.37,1216.46 L 1291.64,1214.94 L 1293.67,1214.94 L 1295.45,1212.65 L 1298.75,1212.15 L 1299.76,1210.88 L 1288.84,1205.54 L 1285.03,1204.27 L 1280.97,1203.51 L 1276.9,1203 L 1273.09,1200.97 L 1269.03,1200.12 L 1265.73,1199.45 L 1258.62,1198.68 L 1249.73,1197.16 L 1242.36,1197.16 L 1238.04,1195.89 L 1233.72,1195.14 L 1232.2,1194.87 L 1228.14,1194.62 L 1220.52,1193.86 L 1216.71,1192.84 L 1209.09,1192.33 L 1203.5,1191.32 L 1198.16,1191.57 L 1197.91,1191.51 L 1193.85,1190.56 L 1187.75,1192.08 L 1183.69,1191.32 Z" fill="#415e6c" data-feature="1e875520-fb3e-4d26-a982-44a5fb7f9375">
+        <title>Ilyndor</title>
+      </path>
+      <path d="M 1175.05,1194.62 L 1171.24,1196.4 L 1170.73,1197.67 L 1164.89,1199.45 L 1165.14,1201.99 L 1162.35,1205.29 L 1160.83,1205.45 L 1159.81,1205.54 L 1155.24,1210.11 L 1154.22,1217.73 L 1151.94,1218.5 L 1151.17,1218.75 L 1148.13,1222.56 L 1149.9,1224.59 L 1146.09,1230.94 L 1140.76,1231.7 L 1138.73,1237.04 L 1144.57,1239.32 L 1143.81,1242.63 L 1148.89,1244.4 L 1149.14,1248.98 L 1154.48,1249.99 L 1153.71,1252.28 L 1158.03,1254.06 L 1160.83,1251.18 L 1161.84,1249.99 L 1167.94,1251.52 L 1168.95,1253.29 L 1171.82,1254.31 L 1174.54,1254.82 L 1175.05,1256.34 L 1182.92,1259.64 L 1181.91,1261.93 L 1186.99,1262.95 L 1188.51,1260.91 L 1194.1,1261.42 L 1196.64,1264.98 L 1197.91,1264.85 L 1204.01,1264.22 L 1205.28,1266.25 L 1208.83,1266.5 L 1213.66,1264.98 L 1217.21,1265.74 L 1218.48,1268.03 L 1222.04,1267.77 L 1226.87,1264.22 L 1231.18,1262.44 L 1233.72,1263.07 L 1235.25,1263.45 L 1236.52,1262.69 L 1239.82,1262.95 L 1244.39,1261.93 L 1249.73,1257.61 L 1253.03,1256.34 L 1257.85,1258.37 L 1262.38,1254.31 L 1262.68,1253.8 L 1265.73,1252.79 L 1265.73,1251.01 L 1268.27,1248.21 L 1268.78,1242.12 L 1269.03,1241.99 L 1270.3,1241.36 L 1273.86,1237.55 L 1277.16,1235.26 L 1277.41,1230.94 L 1279.7,1228.66 L 1277.92,1225.61 L 1277.92,1223.83 L 1276.14,1222.05 L 1273.35,1221.29 L 1270.3,1221.04 L 1269.03,1221.32 L 1265.73,1222.05 L 1260.39,1220.53 L 1256.58,1220.27 L 1254.81,1219 L 1253.03,1219.51 L 1250.82,1218.5 L 1249.73,1217.99 L 1248.46,1216.46 L 1242.87,1214.69 L 1239.82,1214.94 L 1236.26,1215.19 L 1233.72,1213.81 L 1233.47,1213.67 L 1228.39,1212.91 L 1225.85,1213.92 L 1222.55,1214.69 L 1219.25,1212.91 L 1216.96,1209.86 L 1213.4,1206.56 L 1211.88,1206.81 L 1210.1,1205.54 L 1206.04,1205.8 L 1204.26,1205.29 L 1202.23,1206.81 L 1199.43,1207.83 L 1197.91,1207 L 1195.12,1205.54 L 1193.34,1205.29 L 1190.54,1203.51 L 1186.73,1202.49 L 1184.19,1197.92 L 1181.65,1196.14 L 1179.88,1196.4 L 1178.61,1195.64 Z" fill="#415e6c" data-feature="54670ad5-49fe-4d0c-8a81-84b06a8b5050">
+        <title>Quenari League</title>
+      </path>
+      <path d="M 1270.3,1241.36 L 1269.03,1241.99 L 1268.78,1242.12 L 1268.27,1248.21 L 1265.73,1251.01 L 1265.73,1252.79 L 1266.96,1254.31 L 1268.52,1255.33 L 1269.03,1256.23 L 1271.06,1259.9 L 1275.13,1260.66 L 1279.19,1262.95 L 1286.3,1265.49 L 1292.91,1262.44 L 1299.51,1262.69 L 1303.32,1261.42 L 1303.83,1261.62 L 1311.19,1264.47 L 1316.78,1261.93 L 1323.39,1262.95 L 1326.43,1261.17 L 1333.55,1259.9 L 1328.72,1254.31 L 1332.02,1252.02 L 1330.75,1247.2 L 1334.56,1245.42 L 1335.83,1243.39 L 1339.39,1242.63 L 1341.67,1242.12 L 1344.98,1239.32 L 1343.71,1237.55 L 1339.39,1237.33 L 1338.63,1237.29 L 1332.78,1234.5 L 1332.28,1229.16 L 1329.48,1228.4 L 1329.99,1225.61 L 1326.43,1224.08 L 1325.67,1222.05 L 1322.62,1223.07 L 1320.08,1221.8 L 1316.02,1223.83 L 1311.19,1225.1 L 1308.91,1226.62 L 1305.61,1227.89 L 1303.83,1229.67 L 1297.99,1231.96 L 1293.67,1234.24 L 1289.86,1236.53 L 1287.57,1239.32 L 1280.97,1240.59 L 1278.43,1240.09 L 1275.13,1241.36 Z" fill="#415e6c" data-feature="91f273f8-66c0-446f-bdb2-4233fd0c55ef">
+        <title>Brinax Collective</title>
+      </path>
+      <path d="M 1299.76,1210.88 L 1298.75,1212.15 L 1295.45,1212.65 L 1293.67,1214.94 L 1291.64,1214.94 L 1290.37,1216.46 L 1285.71,1218.5 L 1284.52,1219 L 1281.22,1218.75 L 1277.67,1219.51 L 1273.35,1221.29 L 1276.14,1222.05 L 1277.92,1223.83 L 1277.92,1225.61 L 1279.7,1228.66 L 1277.41,1230.94 L 1277.16,1235.26 L 1273.86,1237.55 L 1270.3,1241.36 L 1275.13,1241.36 L 1278.43,1240.09 L 1280.97,1240.59 L 1287.57,1239.32 L 1289.86,1236.53 L 1293.67,1234.24 L 1297.99,1231.96 L 1303.83,1229.67 L 1305.61,1227.89 L 1308.91,1226.62 L 1311.19,1225.1 L 1316.02,1223.83 L 1320.08,1221.8 L 1322.62,1223.07 L 1325.67,1222.05 L 1326.43,1224.08 L 1329.99,1225.61 L 1329.48,1228.4 L 1332.28,1229.16 L 1336.34,1225.61 L 1339.39,1226.11 L 1340.91,1226.37 L 1345.48,1228.15 L 1348.02,1226.88 L 1344.47,1219.51 L 1341.42,1218.5 L 1339.39,1217.81 L 1338.37,1217.48 L 1339.39,1216.67 L 1339.64,1216.46 L 1346.5,1215.19 L 1346.25,1212.65 L 1343.2,1211.64 L 1340.4,1207.83 L 1339.39,1207.53 L 1335.07,1206.3 L 1333.04,1203.76 L 1328.21,1202.49 L 1326.18,1202.75 L 1322.62,1202.24 L 1317.04,1199.7 L 1313.48,1197.67 L 1310.18,1196.65 L 1308.15,1197.16 L 1305.1,1195.89 L 1303.83,1196.14 L 1302.56,1196.4 L 1298.24,1194.62 L 1296.21,1194.11 L 1292.14,1193.6 L 1290.11,1194.11 L 1289.86,1195.64 L 1292.4,1198.18 L 1293.41,1200.46 L 1295.45,1203.51 L 1298.75,1206.56 L 1300.27,1208.84 Z" fill="#415e6c" data-feature="cfe1b22e-38b5-4077-bb90-b2bc5fedb965">
+        <title>Neruva Federation</title>
+      </path>
+      <path d="M 1336.34,1110.55 L 1336.09,1115.37 L 1332.78,1119.44 L 1334.56,1121.47 L 1335.07,1125.79 L 1333.04,1127.82 L 1332.02,1131.12 L 1336.59,1133.91 L 1337.86,1137.72 L 1339.39,1137.94 L 1343.2,1138.49 L 1344.98,1139.76 L 1346.75,1137.72 L 1352.6,1137.47 L 1354.63,1132.64 L 1357.68,1128.58 L 1354.88,1123.5 L 1351.33,1120.71 L 1351.58,1116.13 L 1348.28,1112.32 L 1345.23,1112.58 L 1341.93,1111.05 L 1340.4,1112.07 L 1339.39,1111.68 Z M 1353.1,1110.29 L 1355.39,1112.07 L 1357.42,1115.88 L 1356.66,1118.93 L 1359.45,1120.96 L 1361.23,1120.2 L 1363.52,1120.71 L 1365.04,1119.69 L 1369.36,1119.94 L 1371.14,1117.91 L 1370.38,1112.32 L 1371.65,1109.28 L 1366.57,1106.99 L 1366.38,1106.74 L 1364.28,1103.94 L 1362.25,1103.18 L 1359.45,1104.96 L 1356.41,1105.21 L 1356.28,1106.74 L 1356.15,1108.26 Z M 1339.13,1096.07 L 1339.39,1096.29 L 1345.74,1102.16 L 1344.98,1104.45 L 1346.75,1104.7 L 1352.09,1105.72 L 1354.12,1101.66 L 1356.41,1101.91 L 1357.68,1100.39 L 1360.72,1099.37 L 1360.47,1095.81 L 1357.17,1093.27 L 1357.42,1090.99 L 1354.37,1089.21 L 1352.6,1089.97 L 1350.06,1088.19 L 1346.75,1087.43 L 1346.25,1089.72 L 1343.96,1089.72 L 1342.69,1093.27 L 1339.39,1095.88 Z M 1321.35,1101.4 L 1325.16,1105.21 L 1324.85,1106.74 L 1324.66,1107.75 L 1325.67,1109.02 L 1327.96,1106.74 L 1330.24,1106.99 L 1331.16,1106.74 L 1334.05,1105.97 L 1334.82,1103.18 L 1337.1,1100.89 L 1334.31,1099.12 L 1331.77,1099.12 L 1330.75,1097.34 L 1328.47,1097.59 L 1327.45,1096.07 L 1324.91,1096.58 L 1323.89,1099.62 Z M 1361.74,1138.74 L 1363.01,1142.04 L 1363.77,1144.07 L 1363.42,1144.58 L 1361.49,1147.38 L 1362.76,1149.15 L 1366.31,1148.14 L 1368.09,1149.92 L 1371.39,1150.93 L 1373.42,1148.67 L 1373.68,1148.39 L 1377.74,1147.38 L 1376.76,1144.58 L 1375.96,1142.3 L 1377.74,1138.74 L 1373.42,1136.2 L 1372.15,1135.44 L 1369.11,1137.22 L 1366.06,1137.22 Z M 1341.17,1145.85 L 1343.71,1150.68 L 1344.98,1154.74 L 1349.55,1153.98 L 1353.1,1154.74 L 1355.64,1153.73 L 1356.41,1149.15 L 1359.2,1145.34 L 1358.35,1144.58 L 1356.66,1143.06 L 1354.37,1139.76 L 1352.09,1139.25 L 1347.77,1141.03 L 1345.99,1143.82 L 1344.19,1144.58 Z M 1318.31,1126.29 L 1319.58,1128.58 L 1318.56,1131.37 L 1321.86,1132.9 L 1323.89,1132.14 L 1324.91,1129.85 L 1328.47,1127.31 L 1326.43,1125.53 L 1325.67,1123.5 L 1322.62,1121.21 L 1320.85,1122.48 L 1320.34,1124.52 Z M 1369.11,1130.36 L 1370.63,1131.88 L 1369.36,1133.66 L 1372.66,1133.91 L 1373.42,1133.43 L 1374.69,1132.64 L 1377.74,1133.41 L 1377.23,1131.37 L 1379.01,1129.6 L 1378,1128.07 L 1374.69,1128.58 L 1373.42,1128.37 L 1373.17,1128.33 Z M 1319.83,1117.66 L 1320.85,1119.44 L 1323.64,1117.91 L 1321.1,1116.39 Z M 1325.16,1119.94 L 1325.93,1120.71 L 1326.43,1119.94 L 1325.67,1118.93 Z" fill="#5b5268" data-feature="74d2286a-1b87-4984-8dd1-c5bd466ecca5">
+        <title>Orinthia</title>
+      </path>
+      <path id="footprint-L1" data-site-codes="OL" fill="#dac2ff" fill-opacity=".26" stroke="#dac2ff" stroke-width="2" data-feature="6b333ae1-67e4-5df3-ad6c-0fc5c221fb1a" d="M 1390.18,1122.79 L 1390.13,1121.51 L 1390.01,1120.22 L 1389.8,1118.94 L 1389.5,1117.68 L 1389.13,1116.42 L 1388.67,1115.19 L 1388.14,1113.97 L 1387.52,1112.78 L 1386.83,1111.62 L 1386.06,1110.49 L 1385.22,1109.39 L 1384.31,1108.32 L 1383.33,1107.3 L 1382.73,1106.74 L 1382.29,1106.34 L 1381.18,1105.45 L 1380.01,1104.61 L 1378.79,1103.81 L 1377.51,1103.06 L 1376.19,1102.36 L 1374.82,1101.72 L 1373.42,1101.15 L 1373.4,1101.14 L 1371.98,1100.61 L 1370.53,1100.14 L 1369.05,1099.73 L 1367.54,1099.38 L 1366.01,1099.09 L 1364.46,1098.87 L 1362.9,1098.71 L 1361.33,1098.61 L 1359.76,1098.58 L 1358.19,1098.61 L 1356.62,1098.71 L 1355.06,1098.87 L 1353.52,1099.09 L 1351.99,1099.38 L 1350.48,1099.73 L 1348.99,1100.14 L 1347.54,1100.61 L 1346.12,1101.14 L 1344.74,1101.72 L 1343.4,1102.36 L 1342.1,1103.06 L 1340.85,1103.81 L 1339.66,1104.61 L 1339.39,1104.81 L 1338.48,1105.45 L 1337.35,1106.34 L 1336.9,1106.74 L 1336.28,1107.3 L 1335.28,1108.32 L 1334.35,1109.39 L 1333.49,1110.49 L 1332.7,1111.62 L 1332,1112.78 L 1331.37,1113.97 L 1330.82,1115.19 L 1330.35,1116.42 L 1329.97,1117.68 L 1329.67,1118.94 L 1329.46,1120.22 L 1329.33,1121.51 L 1329.28,1122.79 L 1329.33,1124.08 L 1329.46,1125.37 L 1329.67,1126.65 L 1329.97,1127.91 L 1330.35,1129.17 L 1330.82,1130.4 L 1331.37,1131.62 L 1332,1132.81 L 1332.7,1133.97 L 1333.49,1135.1 L 1334.35,1136.2 L 1335.28,1137.26 L 1336.28,1138.29 L 1337.35,1139.27 L 1338.48,1140.2 L 1339.39,1140.88 L 1339.66,1141.09 L 1340.85,1141.93 L 1342.1,1142.71 L 1343.4,1143.44 L 1344.74,1144.11 L 1345.79,1144.58 L 1346.12,1144.73 L 1347.54,1145.28 L 1348.99,1145.77 L 1350.48,1146.2 L 1351.99,1146.56 L 1353.52,1146.86 L 1355.06,1147.09 L 1356.62,1147.26 L 1358.19,1147.36 L 1359.76,1147.39 L 1361.33,1147.36 L 1362.9,1147.26 L 1364.46,1147.09 L 1366.01,1146.86 L 1367.54,1146.56 L 1369.05,1146.2 L 1370.53,1145.77 L 1371.98,1145.28 L 1373.4,1144.73 L 1373.42,1144.72 L 1373.74,1144.58 L 1374.82,1144.11 L 1376.19,1143.44 L 1377.51,1142.71 L 1378.79,1141.93 L 1380.01,1141.09 L 1381.18,1140.2 L 1382.29,1139.27 L 1383.33,1138.29 L 1384.31,1137.26 L 1385.22,1136.2 L 1386.06,1135.1 L 1386.83,1133.97 L 1387.52,1132.81 L 1388.14,1131.62 L 1388.67,1130.4 L 1389.13,1129.17 L 1389.5,1127.91 L 1389.8,1126.65 L 1390.01,1125.37 L 1390.13,1124.08 Z" />
+      <path id="footprint-L2" data-site-codes="CL" fill="#dac2ff" fill-opacity=".26" stroke="#dac2ff" stroke-width="2" data-feature="b9d391f3-0139-5a71-bfe0-405d6c453c7f" d="M 1332.92,1129.48 L 1332.87,1128.19 L 1332.74,1126.9 L 1332.52,1125.63 L 1332.2,1124.36 L 1331.8,1123.11 L 1331.32,1121.87 L 1330.75,1120.65 L 1330.09,1119.46 L 1329.35,1118.3 L 1328.54,1117.17 L 1327.64,1116.07 L 1326.67,1115.01 L 1325.63,1113.98 L 1324.52,1113 L 1323.34,1112.07 L 1322.09,1111.18 L 1320.79,1110.35 L 1319.43,1109.56 L 1318.02,1108.83 L 1316.56,1108.16 L 1315.06,1107.54 L 1313.51,1106.99 L 1312.7,1106.74 L 1311.93,1106.51 L 1310.31,1106.1 L 1308.67,1105.75 L 1307.01,1105.46 L 1305.32,1105.24 L 1303.83,1105.09 L 1303.63,1105.08 L 1301.96,1104.98 L 1300.28,1104.95 L 1298.61,1104.98 L 1296.94,1105.08 L 1295.27,1105.24 L 1293.63,1105.46 L 1292,1105.75 L 1290.39,1106.1 L 1288.81,1106.51 L 1288.05,1106.74 L 1287.26,1106.99 L 1285.75,1107.54 L 1284.28,1108.16 L 1282.85,1108.83 L 1281.47,1109.56 L 1280.14,1110.35 L 1278.86,1111.18 L 1277.65,1112.07 L 1276.49,1113 L 1275.4,1113.98 L 1274.38,1115.01 L 1273.43,1116.07 L 1272.56,1117.17 L 1271.76,1118.3 L 1271.04,1119.46 L 1270.4,1120.65 L 1269.84,1121.87 L 1269.36,1123.11 L 1269.03,1124.16 L 1268.97,1124.36 L 1268.66,1125.63 L 1268.44,1126.9 L 1268.3,1128.19 L 1268.26,1129.48 L 1268.3,1130.77 L 1268.44,1132.05 L 1268.66,1133.33 L 1268.97,1134.6 L 1269.03,1134.79 L 1269.36,1135.85 L 1269.84,1137.08 L 1270.4,1138.3 L 1271.04,1139.49 L 1271.76,1140.65 L 1272.56,1141.79 L 1273.43,1142.88 L 1274.38,1143.95 L 1275.02,1144.58 L 1275.4,1144.97 L 1276.49,1145.94 L 1277.65,1146.87 L 1278.86,1147.75 L 1280.14,1148.58 L 1281.47,1149.36 L 1282.85,1150.09 L 1284.28,1150.75 L 1285.75,1151.37 L 1287.26,1151.92 L 1288.81,1152.41 L 1290.39,1152.83 L 1292,1153.2 L 1293.63,1153.5 L 1295.27,1153.73 L 1296.94,1153.9 L 1298.61,1154 L 1300.28,1154.03 L 1301.96,1154 L 1303.63,1153.9 L 1303.83,1153.88 L 1305.32,1153.73 L 1307.01,1153.5 L 1308.67,1153.2 L 1310.31,1152.83 L 1311.93,1152.41 L 1313.51,1151.92 L 1315.06,1151.37 L 1316.56,1150.75 L 1318.02,1150.09 L 1319.43,1149.36 L 1320.79,1148.58 L 1322.09,1147.75 L 1323.34,1146.87 L 1324.52,1145.94 L 1325.63,1144.97 L 1326.02,1144.58 L 1326.67,1143.95 L 1327.64,1142.88 L 1328.54,1141.79 L 1329.35,1140.65 L 1330.09,1139.49 L 1330.75,1138.3 L 1331.32,1137.08 L 1331.8,1135.85 L 1332.2,1134.6 L 1332.52,1133.33 L 1332.74,1132.05 L 1332.87,1130.77 Z" />
+      <path id="footprint-L3" data-site-codes="" fill="#dac2ff" fill-opacity=".26" stroke="#dac2ff" stroke-width="2" data-feature="928ed7aa-738c-5f2b-a97c-866c19a68afb" d="M 1378.21,1173.94 L 1378.17,1172.68 L 1378.05,1171.42 L 1377.84,1170.17 L 1377.55,1168.93 L 1377.19,1167.7 L 1376.74,1166.49 L 1376.21,1165.3 L 1375.61,1164.14 L 1374.93,1163 L 1374.18,1161.89 L 1373.42,1160.9 L 1373.36,1160.81 L 1372.49,1159.77 L 1371.55,1158.77 L 1370.55,1157.81 L 1369.49,1156.9 L 1368.37,1156.03 L 1367.2,1155.21 L 1365.98,1154.44 L 1364.71,1153.73 L 1363.4,1153.07 L 1362.05,1152.47 L 1360.66,1151.92 L 1359.23,1151.44 L 1357.78,1151.02 L 1356.31,1150.66 L 1354.81,1150.37 L 1353.29,1150.14 L 1351.77,1149.97 L 1350.23,1149.87 L 1348.69,1149.84 L 1347.15,1149.87 L 1345.62,1149.97 L 1344.09,1150.14 L 1342.58,1150.37 L 1341.08,1150.66 L 1339.6,1151.02 L 1339.39,1151.08 L 1338.1,1151.44 L 1336.61,1151.92 L 1335.16,1152.47 L 1333.74,1153.07 L 1332.37,1153.73 L 1331.05,1154.44 L 1329.77,1155.21 L 1328.55,1156.03 L 1327.38,1156.9 L 1326.27,1157.81 L 1325.23,1158.77 L 1324.25,1159.77 L 1323.34,1160.81 L 1322.5,1161.89 L 1321.73,1163 L 1321.04,1164.14 L 1320.42,1165.3 L 1319.88,1166.49 L 1319.43,1167.7 L 1319.05,1168.93 L 1318.76,1170.17 L 1318.55,1171.42 L 1318.42,1172.68 L 1318.38,1173.94 L 1318.42,1175.2 L 1318.55,1176.46 L 1318.76,1177.71 L 1319.05,1178.95 L 1319.43,1180.18 L 1319.88,1181.39 L 1320.24,1182.17 L 1320.42,1182.57 L 1321.04,1183.69 L 1321.73,1184.79 L 1322.5,1185.86 L 1323.34,1186.9 L 1324.25,1187.91 L 1325.23,1188.88 L 1326.27,1189.8 L 1327.38,1190.69 L 1328.55,1191.53 L 1329.77,1192.32 L 1331.05,1193.06 L 1332.37,1193.75 L 1333.74,1194.39 L 1335.16,1194.97 L 1336.61,1195.5 L 1338.1,1195.96 L 1339.39,1196.31 L 1339.6,1196.37 L 1341.08,1196.72 L 1342.58,1197 L 1344.09,1197.22 L 1345.62,1197.38 L 1347.15,1197.48 L 1348.69,1197.51 L 1350.23,1197.48 L 1351.77,1197.38 L 1353.29,1197.22 L 1354.81,1197 L 1356.31,1196.72 L 1357.78,1196.37 L 1359.23,1195.96 L 1360.66,1195.5 L 1362.05,1194.97 L 1363.4,1194.39 L 1364.71,1193.75 L 1365.98,1193.06 L 1367.2,1192.32 L 1368.37,1191.53 L 1369.49,1190.69 L 1370.55,1189.8 L 1371.55,1188.88 L 1372.49,1187.91 L 1373.36,1186.9 L 1373.42,1186.82 L 1374.18,1185.86 L 1374.93,1184.79 L 1375.61,1183.69 L 1376.21,1182.57 L 1376.39,1182.17 L 1376.74,1181.39 L 1377.19,1180.18 L 1377.55,1178.95 L 1377.84,1177.71 L 1378.05,1176.46 L 1378.17,1175.2 Z" />
+      <path id="footprint-L4" data-site-codes="IL" fill="#dac2ff" fill-opacity=".26" stroke="#dac2ff" stroke-width="2" data-feature="df62471d-14ed-5b6c-99e2-3dac174e06dd" d="M 1310.12,1193.12 L 1310.07,1191.9 L 1309.94,1190.69 L 1309.73,1189.48 L 1309.42,1188.28 L 1309.04,1187.09 L 1308.56,1185.92 L 1308.01,1184.78 L 1307.37,1183.65 L 1306.66,1182.55 L 1306.38,1182.17 L 1305.87,1181.45 L 1305,1180.38 L 1304.06,1179.34 L 1303.83,1179.11 L 1303.06,1178.34 L 1302.01,1177.38 L 1300.89,1176.46 L 1299.71,1175.59 L 1298.48,1174.77 L 1297.19,1174 L 1295.85,1173.29 L 1294.46,1172.63 L 1293.03,1172.03 L 1291.57,1171.48 L 1290.06,1171 L 1288.53,1170.58 L 1286.97,1170.22 L 1285.39,1169.93 L 1283.8,1169.7 L 1282.19,1169.53 L 1280.56,1169.43 L 1278.94,1169.4 L 1277.32,1169.43 L 1275.7,1169.53 L 1274.08,1169.7 L 1272.49,1169.93 L 1270.91,1170.22 L 1269.35,1170.58 L 1269.03,1170.67 L 1267.8,1171 L 1266.27,1171.48 L 1264.79,1172.03 L 1263.34,1172.63 L 1261.93,1173.29 L 1260.57,1174 L 1259.26,1174.77 L 1258.01,1175.59 L 1256.81,1176.46 L 1255.68,1177.38 L 1254.61,1178.34 L 1253.6,1179.34 L 1252.67,1180.38 L 1251.81,1181.45 L 1251.3,1182.17 L 1251.02,1182.55 L 1250.31,1183.65 L 1249.68,1184.78 L 1249.13,1185.92 L 1248.66,1187.09 L 1248.28,1188.28 L 1247.98,1189.48 L 1247.76,1190.69 L 1247.63,1191.9 L 1247.59,1193.12 L 1247.63,1194.34 L 1247.76,1195.56 L 1247.98,1196.76 L 1248.28,1197.96 L 1248.66,1199.15 L 1249.13,1200.32 L 1249.68,1201.47 L 1250.31,1202.59 L 1251.02,1203.69 L 1251.81,1204.77 L 1252.67,1205.81 L 1253.6,1206.81 L 1254.61,1207.78 L 1255.68,1208.7 L 1256.81,1209.59 L 1258.01,1210.43 L 1259.26,1211.22 L 1260.57,1211.96 L 1261.93,1212.65 L 1263.34,1213.29 L 1264.79,1213.87 L 1266.27,1214.4 L 1267.8,1214.86 L 1269.03,1215.19 L 1269.35,1215.27 L 1270.91,1215.62 L 1272.49,1215.9 L 1274.08,1216.12 L 1275.7,1216.28 L 1277.32,1216.38 L 1278.94,1216.41 L 1280.56,1216.38 L 1282.19,1216.28 L 1283.8,1216.12 L 1285.39,1215.9 L 1286.97,1215.62 L 1288.53,1215.27 L 1290.06,1214.86 L 1291.57,1214.4 L 1293.03,1213.87 L 1294.46,1213.29 L 1295.85,1212.65 L 1297.19,1211.96 L 1298.48,1211.22 L 1299.71,1210.43 L 1300.89,1209.59 L 1302.01,1208.7 L 1303.06,1207.78 L 1303.83,1207.03 L 1304.06,1206.81 L 1305,1205.81 L 1305.87,1204.77 L 1306.66,1203.69 L 1307.37,1202.59 L 1308.01,1201.47 L 1308.56,1200.32 L 1309.04,1199.15 L 1309.42,1197.96 L 1309.73,1196.76 L 1309.94,1195.56 L 1310.07,1194.34 Z" />
     </g>
-    <text x="1345.9" y="1104.0" fill="#dac2ff" class="small" font-weight="700" text-anchor="middle">L1</text>
-    <text x="1267.5" y="1111.3" fill="#dac2ff" class="small" font-weight="700" text-anchor="middle">L2</text>
-    <text x="1331.6" y="1186.8" fill="#dac2ff" class="small" font-weight="700" text-anchor="middle">L3</text>
-    <text x="1239.8" y="1233.7" fill="#dac2ff" class="small" font-weight="700" text-anchor="middle">L4</text>
-    <circle id="footprint-site-OL" cx="1343.0" cy="1128.8" r="4.4" fill="#fff1d1" stroke="#17283d" stroke-width="1.3"/>
-    <text x="1353.0" y="1133.8" text-anchor="start" class="ground-label">Orinthia</text>
-    <circle id="footprint-site-CL" cx="1274.1" cy="1136.6" r="4.4" fill="#fff1d1" stroke="#17283d" stroke-width="1.3"/>
-    <text x="1265.1" y="1141.6" text-anchor="end" class="ground-label">Caelum</text>
-    <circle id="footprint-site-IL" cx="1241.8" cy="1211.7" r="4.4" fill="#fff1d1" stroke="#17283d" stroke-width="1.3"/>
-    <text x="1250.8" y="1215.7" text-anchor="start" class="ground-label">Ilyndor</text>
+    <text x="0" y="-6" fill="#dac2ff" class="small" font-weight="700" text-anchor="middle" data-feature="6b333ae1-67e4-5df3-ad6c-0fc5c221fb1a" data-at="0.25" transform="translate(1359.68 1098.58)">L1</text>
+    <text x="0" y="-6" fill="#dac2ff" class="small" font-weight="700" text-anchor="middle" data-feature="b9d391f3-0139-5a71-bfe0-405d6c453c7f" data-at="0.25" transform="translate(1300.54 1104.95)">L2</text>
+    <text x="0" y="-6" fill="#dac2ff" class="small" font-weight="700" text-anchor="middle" data-feature="928ed7aa-738c-5f2b-a97c-866c19a68afb" data-at="0.25" transform="translate(1348.54 1149.84)">L3</text>
+    <text x="0" y="-6" fill="#dac2ff" class="small" font-weight="700" text-anchor="middle" data-feature="df62471d-14ed-5b6c-99e2-3dac174e06dd" data-at="0.25" transform="translate(1278.97 1169.4)">L4</text>
+    <circle id="footprint-site-OL" r="4.4" fill="#fff1d1" stroke="#17283d" stroke-width="1.3" data-feature="bdb0c627-5b96-5c96-8cab-56f990bdaec0" transform="translate(1345.75 1122.58)" />
+    <text x="9" y="4" text-anchor="start" class="ground-label" data-feature="bdb0c627-5b96-5c96-8cab-56f990bdaec0" transform="translate(1345.75 1122.58)">Orinthia</text>
+    <circle id="footprint-site-CL" r="4.4" fill="#fff1d1" stroke="#17283d" stroke-width="1.3" data-feature="bde855a2-cfcc-558e-a107-cf2b11282a03" transform="translate(1289.43 1125.17)" />
+    <text x="-9" y="4" text-anchor="end" class="ground-label" data-feature="bde855a2-cfcc-558e-a107-cf2b11282a03" transform="translate(1289.43 1125.17)">Caelum</text>
+    <circle id="footprint-site-IL" r="4.4" fill="#fff1d1" stroke="#17283d" stroke-width="1.3" data-feature="2482ebc6-6246-55ec-b62a-bc89034cef5a" transform="translate(1257.83 1204.56)" />
+    <text x="9" y="4" text-anchor="start" class="ground-label" data-feature="2482ebc6-6246-55ec-b62a-bc89034cef5a" transform="translate(1257.83 1204.56)">Ilyndor</text>
     <text x="1050" y="1309" class="small muted">Spot beams show one exercise snapshot.</text>
     <text x="1050" y="1327" class="small muted">Swift L3 relays through the mesh with no ground site shown.</text>
   </g>
