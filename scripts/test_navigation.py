@@ -126,6 +126,46 @@ class NavigationTests(unittest.TestCase):
         for filename in ("nacre.mp3", "asterin-union.mp3"):
             self.assertIn(self.root + "geography/pronunciation/" + filename, requests)
 
+    def test_atlas_mouse_navigation(self):
+        page = self.page
+        page.goto(self.root + "geography/atlas.html")
+        page.click("#clear")
+        atlas = page.locator("#map")
+        original = atlas.get_attribute("viewBox")
+        marker = page.locator(".feature").filter(has_text="Asterin Prime").locator(".point")
+
+        def center():
+            box = marker.bounding_box()
+            return (box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
+
+        def check_position(x, y):
+            actual_x, actual_y = center()
+            self.assertAlmostEqual(actual_x, x, delta=1)
+            self.assertAlmostEqual(actual_y, y, delta=1)
+
+        x, y = map(round, center())
+        page.mouse.move(x, y)
+        page.mouse.wheel(0, -120)
+        page.wait_for_function("document.querySelector('#map').viewBox.baseVal.width < 360")
+        check_position(x, y)
+        self.assertEqual(page.evaluate("window.scrollY"), 0)
+
+        # Keep the marker under the mouse even when zooming partway through a drag.
+        page.mouse.down()
+        page.mouse.move(x + 40, y + 30, steps=4)
+        check_position(x + 40, y + 30)
+        width = atlas.evaluate("map => map.viewBox.baseVal.width")
+        page.mouse.wheel(0, 120)
+        page.wait_for_function("w => document.querySelector('#map').viewBox.baseVal.width > w", arg=width)
+        page.mouse.move(x + 70, y + 50, steps=3)
+        page.mouse.up()
+        check_position(x + 70, y + 50)
+        self.assertTrue(page.is_hidden("#details strong"))
+        page.mouse.click(x + 70, y + 50)
+        self.assertEqual(page.inner_text("#details strong"), "Asterin Prime")
+        page.click("#reset")
+        self.assertEqual(atlas.get_attribute("viewBox"), original)
+
     def test_atlas_overlay(self):
         page = self.page
         images = []
