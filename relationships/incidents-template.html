@@ -15,7 +15,7 @@ h2{font-size:1.2rem}
 header b,dt{letter-spacing:.08em;font-size:.8rem;text-transform:uppercase;font-weight:700}
 header b{color:#89e3cc}
 main{width:min(94%,1540px);margin:18px auto 36px}
-form{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px 14px}
+form{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px 14px}
 label{min-width:0;font-size:.9rem;font-weight:600}
 input,select,button{padding:.52rem .6rem;border:1px solid #9aafbd;border-radius:6px;color:inherit;background:white;font:inherit;font-weight:400;max-width:100%}
 input,select{display:block;width:100%;margin-top:4px;min-height:42px}
@@ -38,6 +38,8 @@ aside p{margin:8px 0}
 dl{margin-bottom:0}
 dt{color:#496479;margin-top:12px}
 dd{margin:2px 0}
+.consequence{margin:12px 0;padding:12px;background:#e6f4f1;border-left:4px solid #12776c;border-radius:4px}
+.consequence p:last-child{margin-bottom:0}
 .note{font-size:.92rem;color:#486277;margin-top:12px}
 a{color:#096a61}
 @media(max-width:1270px){.layout{grid-template-columns:minmax(0,1fr)}#timeline{max-height:52vh}form{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -48,15 +50,17 @@ a{color:#096a61}
 <header>
 <b>Nacre &nbsp; / &nbsp; CTI exercises</b>
 <h1>Cyber incident register</h1>
-<p>Choose a marker to review a fictional incident. Switch dates to see when reports reached the exercise desk.</p>
+<p>Trace each fictional incident from its campaign target to a consequence in another sector.</p>
 </header>
 <main>
 <form id="filters">
 <label>Actor<select id="actor"><option value="">All actors</option></select></label>
 <label>Campaign<select id="campaign"><option value="">All campaigns</option></select></label>
+<label>Impact role<select id="role"><option value="">Either role</option><option value="target">Campaign target</option><option value="downstream">Secondary impact</option></select></label>
+<label>Affected extension<select id="extension"><option value="">All extensions</option></select></label>
 <label>Affected record<select id="target"><option value="">All records</option></select></label>
 <label>Family or tool<select id="software"><option value="">All software</option></select></label>
-<label>Incident<input type="search" id="query" placeholder="ID or impact"></label>
+<label>Incident<input type="search" id="query" placeholder="ID, name or impact"></label>
 <label>Date basis<select id="date"><option value="occurred">Occurrence date</option><option value="reported">Report date</option></select></label>
 <label>Through date (inclusive)<input id="until" type="date"></label>
 <label>Severity<select id="severity"><option value="">All severities</option></select></label>
@@ -68,7 +72,7 @@ a{color:#096a61}
 <div class="layout">
 <div>
 <div id="timeline"><!-- TIMELINE --></div>
-<p class="note">The legend counts all incidents. Faded markers fall outside the filters. Select a marker or use the matching list to inspect an incident. The date cutoff filters a fixed exercise register. Assessments reflect the full review.</p>
+<p class="note">Each incident counts once. Secondary impact describes a consequence and does not establish a second compromise. The legend counts all incidents. Faded markers fall outside the filters. Select a marker or use the matching list to inspect an incident. The date cutoff filters a fixed exercise register. Assessments reflect the full review.</p>
 <p class="note"><a href="campaigns.html">Campaign timeline</a> · <a href="campaigns.html?view=software">Software matrix</a> · <a href="explorer.html?extension=cyber-incidents">Relationship explorer</a></p>
 </div>
 <aside>
@@ -98,9 +102,28 @@ const name = item => item.name;
 const uuid = item => item.uuid;
 const days = row => (Date.parse(row.reported)-Date.parse(row.occurred))/86400000;
 let visible;
-for (const field of ['actor','campaign','target','software']) {
-  const values = new Map(rows.flatMap(r => r[field]).map(t => [t.uuid,t.name]));
-  for (const [id,label] of [...values].sort((a,b) => a[1].localeCompare(b[1]))) el(field).add(new Option(label,id));
+// The role, extension and record filters must match the same end of the incident.
+function affected(row) {
+  const role = el('role').value;
+  return [row.target, row.downstream].filter(record => !role || record === row[role]);
+}
+function options(id, records) {
+  const field = el(id), selected = field.value;
+  field.length = 1;
+  for (const [value, label] of [...records].sort((a,b) => a[1].localeCompare(b[1])))
+    field.add(new Option(label,value));
+  field.value = records.has(selected) ? selected : '';
+}
+function updateRecords() {
+  const records = rows.flatMap(affected);
+  options('extension',new Map(records.map(t => [t.extension,t.extension])));
+  options('target',new Map(records.filter(inExtension).map(t => [t.uuid,t.name])));
+}
+function inExtension(record) {
+  return !el('extension').value || record.extension === el('extension').value;
+}
+for (const field of ['actor','campaign','software']) {
+  options(field,new Map(rows.flatMap(r => r[field]).map(t => [t.uuid,t.name])));
 }
 for (const field of ['severity','confidence','status']) {
   for (const value of [...new Set(rows.map(r => r[field]))].sort())
@@ -123,16 +146,21 @@ function select(code) {
     return;
   }
   add(box,'h2',row.value).title = row.uuid;
+  add(box,'p','Campaign target · '+row.target.name+' · '+row.target.extension).title = row.target.uuid;
   add(box,'p',row.summary);
+  const effect = add(box,'section','');
+  effect.className = 'consequence';
+  add(effect,'strong','Secondary impact · '+row.downstream.extension);
+  add(effect,'p',row.downstream.name).title = row.downstream.uuid;
+  add(effect,'p',row.consequence);
   const list = add(box,'dl','');
   function detail(label,text) {
     add(list,'dt',label);
     return add(list,'dd',text);
   }
-  detail('Affected record',row.target.name+' · '+row.extension).title = row.target.uuid;
   detail('Occurred / reported',row.occurred+' / '+row.reported);
   detail('Reporting delay',days(row)+(days(row) === 1 ? ' day' : ' days'));
-  detail('Severity / recovery',row.severity+' · '+row.hours+' h');
+  detail('Primary severity / recovery',row.severity+' · '+row.hours+' h');
   detail('Campaign',row.campaign.name).title = row.campaign.uuid;
   detail('Attribution',row.actor.name+' · '+row.confidence+' confidence').title = row.actor.uuid;
   detail('Investigation',row.status);
@@ -142,10 +170,12 @@ function select(code) {
 function filter() {
   const date = el('date').value, q = el('query').value.trim().toLowerCase();
   visible = rows.filter(r =>
-    ['actor','campaign','target'].every(k => !el(k).value || r[k].uuid === el(k).value) &&
+    affected(r).some(t => inExtension(t) && (!el('target').value || t.uuid === el('target').value)) &&
+    ['actor','campaign'].every(k => !el(k).value || r[k].uuid === el(k).value) &&
     ['severity','confidence','status'].every(k => !el(k).value || r[k] === el(k).value) &&
     (!el('software').value || r.software.some(t => t.uuid === el('software').value)) &&
-    (!el('until').value || r[date] <= el('until').value) && r.value.toLowerCase().includes(q));
+    (!el('until').value || r[date] <= el('until').value) &&
+    [r.value,r.summary,r.consequence,r.target.name,r.downstream.name].some(text => text.toLowerCase().includes(q)));
   visible.sort((a,b) => a[date].localeCompare(b[date]) || a.code.localeCompare(b.code));
   const codes = new Set(visible.map(r => r.code));
   el('basis').textContent = el('date').selectedOptions[0].text;
@@ -176,16 +206,21 @@ for (const marker of markers) {
   };
 }
 el('choice').onchange = () => select(el('choice').value);
-el('filters').oninput = filter;
+el('filters').oninput = e => {
+  if (['role','extension'].includes(e.target.id)) updateRecords();
+  filter();
+};
 el('filters').onsubmit = e => e.preventDefault();
-el('filters').onreset = () => setTimeout(filter,0);
+el('filters').onreset = () => setTimeout(() => { updateRecords(); filter(); },0);
 el('export').onclick = () => {
   const lines = [['incident','incident_uuid','occurred','reported','delay_days','severity','recovery_hours',
     'confidence','status','actor','actor_uuid','campaign','campaign_uuid','affected_record','target_uuid',
-    'extension','software','software_uuids','summary','mapping']];
+    'extension','software','software_uuids','summary','mapping',
+    'secondary_record','secondary_uuid','secondary_extension','secondary_impact']];
   for (const r of visible) lines.push([r.value,r.uuid,r.occurred,r.reported,days(r),r.severity,r.hours,
     r.confidence,r.status,r.actor.name,r.actor.uuid,r.campaign.name,r.campaign.uuid,r.target.name,r.target.uuid,
-    r.extension,r.software.map(name).join(' | '),r.software.map(uuid).join(' | '),r.summary,'synthetic']);
+    r.target.extension,r.software.map(name).join(' | '),r.software.map(uuid).join(' | '),r.summary,'synthetic',
+    r.downstream.name,r.downstream.uuid,r.downstream.extension,r.consequence]);
   const csv = lines.map(row => row.map(v => '"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n');
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
@@ -193,6 +228,7 @@ el('export').onclick = () => {
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href),1000);
 };
+updateRecords();
 const incidentCode = new URLSearchParams(location.search).get('incident');
 if (rows.some(r => r.code === incidentCode)) el('query').value = incidentCode;
 filter();

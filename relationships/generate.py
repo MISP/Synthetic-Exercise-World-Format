@@ -254,9 +254,22 @@ def check_incidents(entries, records, edges):
         actor, = refs["attributed-to"]
         if actor not in links[campaign]["attributed-to"] or meta["actor-id"] != [records[actor]["value"].split()[0]]:
             raise ValueError(f"{code}: inconsistent attribution")
-        target, = refs["affects"]
-        if target not in links[campaign]["targets"]:
-            raise ValueError(f"{code}: affected record outside campaign")
+        # Only the campaign target determines case ownership and advisory context.
+        # The second affected record documents a consequence elsewhere.
+        primary = refs["affects"] & links[campaign]["targets"]
+        if len(primary) != 1:
+            raise ValueError(f"{code}: affected record outside campaign or ambiguous target")
+        target, = primary
+        secondary = refs["affects"] - primary
+        if len(secondary) != 1 or meta.get("secondary-record-uuid") != list(secondary):
+            raise ValueError(f"{code}: inconsistent secondary record")
+        other, = secondary
+        group = records[other]["group"]
+        if not group.startswith(PREFIX) or group in {records[target]["group"], INCIDENTS, CAMPAIGNS, ACTORS, SOFTWARE}:
+            raise ValueError(f"{code}: expected a secondary record in a different extension")
+        impact = meta.get("secondary-impact")
+        if not isinstance(impact, list) or len(impact) != 1 or not isinstance(impact[0], str) or not impact[0].strip():
+            raise ValueError(f"{code}: missing secondary impact")
         if not refs["associated-with"] <= software[campaign]:
             raise ValueError(f"{code}: software outside campaign")
         counts[campaign] += 1
@@ -276,6 +289,7 @@ def check_incidents(entries, records, edges):
         if confidence not in {"low", "medium", "high"} or status not in {"closed", "disputed", "under review"}:
             raise ValueError(f"{code}: invalid assessment")
         records[uid].update(code=code, occurred=occurred, reported=reported, severity=severity,
+                            primary=target, secondary=other, consequence=impact[0],
                             confidence=confidence, status=status, hours=int(hours), summary=entry["description"])
     for uid, node in records.items():
         if node["group"] == CAMPAIGNS and (counts[uid] != 3 or affected[uid] != links[uid]["targets"]):
@@ -493,7 +507,7 @@ def check_response_teams(entries, records, edges, metadata):
     for case, node in records.items():
         if node["group"] != INCIDENTS:
             continue
-        target, = refs[case]["affects"]
+        target = node["primary"]
         group = records[target]["group"]
         country = metadata[target].get("country")
         cert = countries.get(country)
@@ -1019,8 +1033,9 @@ def check_finance(entries, records, edges, metadata):
         if source["group"] != ASSESSMENTS:
             raise ValueError(f"{node['code']}: expected an attribution assessment")
         case, = links[assessment]["documents"]
-        provider, = links[case]["affects"]
+        provider = records[case]["primary"]
         if (processor in notices or links[uid]["references"] != {processor, case}
+                or processor != records[case]["secondary"]
                 or provider not in links[processor]["uses"] or links[uid]["authored-by"] != {team}
                 or metadata[uid]["decision-date"] != [source["assessed"]]):
             raise ValueError(f"{node['code']}: inconsistent processor or incident evidence")
@@ -1891,10 +1906,11 @@ def incident_views(data):
     for uid, refs in links.items():
         actor, = refs["attributed-to"]
         campaign, = refs["part-of"]
-        target, = refs["affects"]
+        target, other = nodes[uid]["primary"], nodes[uid]["secondary"]
         rows.append({**nodes[uid], "uuid": uid, "campaign": reference(campaign),
                      "actor": {**reference(actor), "name": nodes[actor]["value"].split(" · ")[0]},
-                     "target": reference(target), "extension": label(nodes[target]["group"]),
+                     "target": {**reference(target), "extension": label(nodes[target]["group"])},
+                     "downstream": {**reference(other), "extension": label(nodes[other]["group"])},
                      "software": sorted(map(reference, refs["associated-with"]), key=lambda item: item["name"])})
     rows.sort(key=lambda row: (row["occurred"], row["code"]))
     actors = sorted({row["actor"]["name"] for row in rows})
@@ -1940,7 +1956,8 @@ def incident_views(data):
                    f'<path d="M{x} 142 V{height-59}" stroke="#3b5567"/>')
     for row in rows:
         y = 160 + actors.index(row["actor"]["name"])*36
-        title = f'{row["value"]} · {row["target"]["name"]} · {row["severity"]} · {row["occurred"]} / reported {row["reported"]}'
+        title = (f'{row["value"]} · {row["target"]["name"]} · {row["severity"]} · {row["occurred"]} / reported {row["reported"]}'
+                 f' · Secondary impact at {row["downstream"]["name"]}')
         svg.append(f'<g data-incident="{escape(row["code"])}" data-occurred="{position(row["occurred"])}" '
                    f'data-reported="{position(row["reported"])}" data-y="{y}" transform="translate({position(row["occurred"])} {y})">'
                    f'<title>{escape(title)}</title>{marker(row["severity"])}</g>')
@@ -2136,7 +2153,7 @@ def sharing_views(data):
         cert, = set(assigned[case]) & set(certs)
         team, = set(assigned[case]) & set(teams)
         forum = forums[team]["uuid"]
-        target, = refs[case]["affects"]
+        target = nodes[case]["primary"]
         history = []
         for uid in sorted(revisions[case], key=lambda k: nodes[k]["revision"]):
             finding = nodes[uid]
@@ -2218,7 +2235,7 @@ def vulnerability_views(data):
         for case in links[uid]["references"]:
             actor, = links[case]["attributed-to"]
             campaign, = links[case]["part-of"]
-            target, = links[case]["affects"]
+            target = nodes[case]["primary"]
             cases.append({"uuid": case, "code": nodes[case]["code"], "value": nodes[case]["value"],
                           "actor": nodes[actor]["value"].split(" · ")[0], "actor_uuid": actor,
                           "campaign": nodes[campaign]["value"], "campaign_uuid": campaign,
@@ -2613,7 +2630,7 @@ def finance_views(data):
         notices.append(dict(operator(processor), notice=name(uid), date=nodes[uid]["date"],
                             state=nodes[uid]["state"], summary=nodes[uid]["summary"], incident=name(case),
                             assessment=nodes[assessment]["code"], status=nodes[assessment]["status"],
-                            provider=name(target(case, "affects"))))
+                            provider=name(nodes[case]["primary"])))
     reviews = []
     for uid in ids("aml-review"):
         node = nodes[uid]

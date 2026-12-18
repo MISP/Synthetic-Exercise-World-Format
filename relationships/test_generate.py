@@ -344,7 +344,17 @@ class RelationshipTests(unittest.TestCase):
                 refs[role].append((src, dst))
         self.assertEqual(Counter(dst for _, dst in refs["attributed-to"]),
                          {u: 6 for u, n in nodes.items() if n["group"] == generate.ACTORS})
-        self.assertEqual(len({dst for _, dst in refs["affects"]}), 57)
+        self.assertEqual(Counter(src for src, _ in refs["affects"]), {uid: 2 for uid in cases})
+        primary = {n["primary"] for n in cases.values()}
+        secondary = {n["secondary"] for n in cases.values()}
+        self.assertEqual((len(primary), len(secondary), len(primary | secondary)), (57, 92, 147))
+        self.assertEqual(len({nodes[u]["group"] for u in primary}), 15)
+        self.assertEqual(len({nodes[u]["group"] for u in primary | secondary}), 28)
+        self.assertEqual(len({n["consequence"] for n in cases.values()}), 120)
+        for uid, node in cases.items():
+            self.assertEqual({dst for src, dst in refs["affects"] if src == uid},
+                             {node["primary"], node["secondary"]})
+            self.assertNotEqual(nodes[node["primary"]]["group"], nodes[node["secondary"]]["group"])
         self.assertEqual(len(refs["associated-with"]), 160)
         self.assertEqual(sum(cases[src]["reported"] > nodes[dst]["end"] for src, dst in refs["part-of"]), 20)
         files = generate.render(data)
@@ -363,7 +373,9 @@ class RelationshipTests(unittest.TestCase):
         for field, value, message in [("incident-date", "2024-12-01", "outside campaign window"),
                                       ("reported-date", "2024-12-01", "report precedes incident"),
                                       ("recovery-hours", "0", "inconsistent severity"),
-                                      ("attribution-confidence", "unknown", "invalid assessment")]:
+                                      ("attribution-confidence", "unknown", "invalid assessment"),
+                                      ("secondary-impact", " ", "missing secondary impact"),
+                                      ("secondary-record-uuid", first["uuid"], "inconsistent secondary")]:
             with self.subTest(field=field):
                 changed = dict(first, meta={**first["meta"], field: [value]})
                 with self.assertRaisesRegex(ValueError, message):
@@ -375,6 +387,21 @@ class RelationshipTests(unittest.TestCase):
                          for src, rel, dst in data["edges"]]
                 with self.assertRaisesRegex(ValueError, message):
                     generate.check_incidents(entries, data["nodes"], edges)
+        nodes = data["nodes"]
+        uid = first["uuid"]
+        case = nodes[uid]
+        edges = set(data["edges"]) - {(uid, "affects", case["secondary"])}
+        with self.assertRaisesRegex(ValueError, "inconsistent secondary"):
+            generate.check_incidents(entries, nodes, edges)
+        same_group = next(k for k, n in nodes.items() if n["group"] == nodes[case["primary"]]["group"]
+                          and k != case["primary"])
+        changed = dict(first, meta={**first["meta"], "secondary-record-uuid": [same_group]})
+        with self.assertRaisesRegex(ValueError, "different extension"):
+            generate.check_incidents([changed], nodes, edges | {(uid, "affects", same_group)})
+        campaign, = (dst for src, role, dst in edges if src == uid and role == "part-of")
+        second, = (dst for src, role, dst in edges if src == campaign and role == "targets" and dst != case["primary"])
+        with self.assertRaisesRegex(ValueError, "ambiguous target"):
+            generate.check_incidents(entries, nodes, edges | {(uid, "affects", second)})
         with self.assertRaisesRegex(ValueError, "three incidents"):
             generate.check_incidents(entries[1:], data["nodes"], data["edges"])
 

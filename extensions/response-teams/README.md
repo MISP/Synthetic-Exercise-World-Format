@@ -18,7 +18,7 @@ The **As of** date includes the selected day. A case enters the matrix on its in
 
 ## Coordination desks
 
-National CERTs follow the country of the affected record, regardless of the attributed actor’s origin. A named satellite ground facility stays with its country. The Orbital CERT coordinates the three services without a single national location, Swift LEO Mesh, Anchor GEO VSAT and Waymark Navigation Service.
+National CERTs follow the country of the primary campaign target, regardless of the attributed actor’s origin. A named satellite ground facility stays with its country. The Orbital CERT coordinates the three services without a single national location, Swift LEO Mesh, Anchor GEO VSAT and Waymark Navigation Service.
 
 | ID | CERT | Constituency | Incidents |
 |---|---|---|---:|
@@ -36,7 +36,7 @@ National CERTs follow the country of the affected record, regardless of the attr
 
 ## Sector teams and communities
 
-Six CSIRTs cover the 15 extensions containing affected records. Each operates one community. Three are information sharing and analysis centers (ISACs). The other three represent fictional MISP sharing groups. Each roster includes its sector CSIRT and every CERT that works with it during the exercise year.
+Six CSIRTs cover the 15 extensions containing the primary targets. Secondary impacts in the [incident register](../cyber-incidents/README.md) leave the original assignments and bulletin audiences unchanged. Each operates one community. Three are information sharing and analysis centers (ISACs). The other three represent fictional MISP sharing groups. Each roster includes its sector CSIRT and every CERT that works with it during the exercise year.
 
 | CSIRT | Constituency | Community | Cases | Bulletins |
 |---|---|---|---:|---:|

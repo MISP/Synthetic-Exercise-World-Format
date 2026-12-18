@@ -22,7 +22,7 @@ Select **Sound Bank** in the bank directory. Orinthia supervises the bank, Caelu
 
 All ten banks belong to the Nacre Banking Association (FA-01). It sponsors the Nacre Financial Information Sharing and Analysis Center (IX-07). Finance CSIRT (SC-07) operates the ISAC and joins its fourteen financial operators as a member. It coordinates with all ten national CERTs and the Connectivity and Computing CSIRTs in [response teams](../response-teams/README.md).
 
-The original [cyber incidents](../cyber-incidents/README.md) keep their assigned teams and affected providers. Finance CSIRT writes separate notices for the processors that depend on those providers. Each notice cites a specific revision in the [attribution assessments](../attribution-assessments/README.md). An aligned, retained or revised assessment allows a service bulletin. A provisional assessment stays with the team.
+The [incident register](../cyber-incidents/README.md) records 15 secondary impacts on banks and processors. The three cases below link the affected provider to a separate continuity or reconciliation task at its client processor. The original response teams retain the case. Finance CSIRT writes separate notices for the processors that depend on those providers. Each notice cites a specific revision in the [attribution assessments](../attribution-assessments/README.md). An aligned, retained or revised assessment allows a service bulletin. A provisional assessment stays with the team.
 
 | Decision date | Notice | Assessment | Circulation |
 |---|---|---|---|

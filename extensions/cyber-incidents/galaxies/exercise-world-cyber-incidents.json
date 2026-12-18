@@ -1,9 +1,9 @@
 {
-  "description": "Fictional 2025 incident reports on Nacre with operational impacts, recovery times and attribution assessments linked to campaigns, affected records and software.",
+  "description": "Fictional 2025 incidents on Nacre with campaign targets, cross-sector consequences, recovery times, attribution assessments and reported software.",
   "icon": "clipboard-list",
   "name": "Synthetic Exercise World - Cyber Incidents",
   "namespace": "misp",
   "type": "exercise-world-cyber-incidents",
   "uuid": "a8d16cad-cfd5-56bc-83eb-251ed6d3cef4",
-  "version": 1
+  "version": 2
 }

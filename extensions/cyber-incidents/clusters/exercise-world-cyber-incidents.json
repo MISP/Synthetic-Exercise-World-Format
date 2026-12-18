@@ -3,7 +3,7 @@
     "MISP Project"
   ],
   "category": "context",
-  "description": "Fictional 2025 incident reports on Nacre with operational impacts, recovery times and attribution assessments linked to campaigns, affected records and software.",
+  "description": "Fictional 2025 incidents on Nacre with campaign targets, cross-sector consequences, recovery times, attribution assessments and reported software.",
   "name": "Synthetic Exercise World - Cyber Incidents",
   "source": "https://github.com/MISP/Synthetic-Exercise-World-Format",
   "type": "exercise-world-cyber-incidents",
@@ -51,6 +51,12 @@
         "reported-date": [
           "2025-01-08"
         ],
+        "secondary-impact": [
+          "The training centre deferred assigning workstations to its next class until staff could match the order totals."
+        ],
+        "secondary-record-uuid": [
+          "8ec57eef-e1b5-526a-b575-89cd151ee3d3"
+        ],
         "severity": [
           "moderate"
         ]
@@ -71,6 +77,10 @@
         {
           "dest-uuid": "4a60f3f0-33f8-5881-a285-f15f3eac29ea",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "8ec57eef-e1b5-526a-b575-89cd151ee3d3",
+          "type": "affects"
         }
       ],
       "uuid": "9926b263-8509-530f-88cb-c056d5115a11",
@@ -118,6 +128,12 @@
         "reported-date": [
           "2025-01-10"
         ],
+        "secondary-impact": [
+          "Editors pulled the quotation from their morning wire while they checked the transcript against the recording."
+        ],
+        "secondary-record-uuid": [
+          "a5d58133-b336-5c1f-ba46-1861ac2c0675"
+        ],
         "severity": [
           "moderate"
         ]
@@ -138,6 +154,10 @@
         {
           "dest-uuid": "48dba443-1816-5785-8d68-f9f8de235ede",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "a5d58133-b336-5c1f-ba46-1861ac2c0675",
+          "type": "affects"
         }
       ],
       "uuid": "f5f0e030-aa99-5ec3-b8d2-43cae32caf9f",
@@ -185,6 +205,12 @@
         "reported-date": [
           "2025-01-12"
         ],
+        "secondary-impact": [
+          "The relief desk held its airport transfer sheet until it received a corrected freight notice."
+        ],
+        "secondary-record-uuid": [
+          "80a78e34-f558-506b-874f-cfee4d4e1fe1"
+        ],
         "severity": [
           "high"
         ]
@@ -205,6 +231,10 @@
         {
           "dest-uuid": "1f520945-e182-5c45-9303-d03844a7759b",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "80a78e34-f558-506b-874f-cfee4d4e1fe1",
+          "type": "affects"
         }
       ],
       "uuid": "74afe23e-a69a-5981-9112-2d8f1e2e70bb",
@@ -252,6 +282,12 @@
         "reported-date": [
           "2025-01-19"
         ],
+        "secondary-impact": [
+          "Analysts left the refinery figure out of the regional supply forecast pending a replacement statement."
+        ],
+        "secondary-record-uuid": [
+          "b5728c68-2215-5788-9ed2-a1f22ad2d78c"
+        ],
         "severity": [
           "high"
         ]
@@ -272,6 +308,10 @@
         {
           "dest-uuid": "cd6d0859-6b54-5981-873a-6ca9afbedf33",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "b5728c68-2215-5788-9ed2-a1f22ad2d78c",
+          "type": "affects"
         }
       ],
       "uuid": "3e0e667d-7680-563d-9b00-46fc070df039",
@@ -319,6 +359,12 @@
         "reported-date": [
           "2025-01-25"
         ],
+        "secondary-impact": [
+          "The continuity desk reopened its coverage review to identify which map its client banks had used."
+        ],
+        "secondary-record-uuid": [
+          "cb2cbafc-40d3-5903-a80f-734699810f9b"
+        ],
         "severity": [
           "moderate"
         ]
@@ -339,6 +385,10 @@
         {
           "dest-uuid": "38d5f08a-5cd6-550f-94b2-42d34e7b9fa1",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "cb2cbafc-40d3-5903-a80f-734699810f9b",
+          "type": "affects"
         }
       ],
       "uuid": "4d91f0b1-ec86-5e86-9369-61d6e8e16e12",
@@ -386,6 +436,12 @@
         "reported-date": [
           "2025-01-26"
         ],
+        "secondary-impact": [
+          "The reserve put a server receipt on hold because the batch count differed from its engineering office order."
+        ],
+        "secondary-record-uuid": [
+          "98a2e790-c5c4-54aa-8709-492d7df2d0a7"
+        ],
         "severity": [
           "moderate"
         ]
@@ -406,6 +462,10 @@
         {
           "dest-uuid": "4c5b87d7-ccce-52ad-88ba-bcb7a7c85c4e",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "98a2e790-c5c4-54aa-8709-492d7df2d0a7",
+          "type": "affects"
         }
       ],
       "uuid": "d654fdf7-f226-5b1f-adcf-f63f2203855e",
@@ -453,6 +513,12 @@
         "reported-date": [
           "2025-01-29"
         ],
+        "secondary-impact": [
+          "The audio desk removed the airline interview from its listening list pending confirmation of consent."
+        ],
+        "secondary-record-uuid": [
+          "3655725f-f133-5ef3-bc67-e1bf40fc4d8a"
+        ],
         "severity": [
           "moderate"
         ]
@@ -477,6 +543,10 @@
         {
           "dest-uuid": "d4e42b40-7142-5561-8bc0-58e46893c3e7",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "affects"
         }
       ],
       "uuid": "ede22be5-ffd9-5bc5-bddb-2dd5c575db36",
@@ -524,6 +594,12 @@
         "reported-date": [
           "2025-02-03"
         ],
+        "secondary-impact": [
+          "The newsroom left the wind total blank in its energy table and requested a signed figure."
+        ],
+        "secondary-record-uuid": [
+          "1cf21a4f-2c30-5eac-8ae8-dd03d2a9c190"
+        ],
         "severity": [
           "low"
         ]
@@ -544,6 +620,10 @@
         {
           "dest-uuid": "b17984c3-2290-5ac8-aa59-dd64dece14c2",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "1cf21a4f-2c30-5eac-8ae8-dd03d2a9c190",
+          "type": "affects"
         }
       ],
       "uuid": "675c849f-48e1-5c85-93c7-a8ca7bed96ec",
@@ -591,6 +671,12 @@
         "reported-date": [
           "2025-02-11"
         ],
+        "secondary-impact": [
+          "The portal paused its link to patient travel instructions until the hospital supplied corrected wording."
+        ],
+        "secondary-record-uuid": [
+          "57fbd369-6c42-59cd-a273-f7a659586a2c"
+        ],
         "severity": [
           "low"
         ]
@@ -611,6 +697,10 @@
         {
           "dest-uuid": "4b5e2647-efc7-5d42-92d4-889d67fef590",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "57fbd369-6c42-59cd-a273-f7a659586a2c",
+          "type": "affects"
         }
       ],
       "uuid": "2de9940b-9d23-55a4-b064-0c4187e0e1cf",
@@ -658,6 +748,12 @@
         "reported-date": [
           "2025-02-06"
         ],
+        "secondary-impact": [
+          "The wire desk held its reopening alert while it sought confirmation from the port."
+        ],
+        "secondary-record-uuid": [
+          "0d51b18c-cce0-5200-ad6f-20928c896b88"
+        ],
         "severity": [
           "high"
         ]
@@ -682,6 +778,10 @@
         {
           "dest-uuid": "4a60f3f0-33f8-5881-a285-f15f3eac29ea",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "0d51b18c-cce0-5200-ad6f-20928c896b88",
+          "type": "affects"
         }
       ],
       "uuid": "594c4c33-9090-5f1d-be95-cca18caa2005",
@@ -729,6 +829,12 @@
         "reported-date": [
           "2025-02-13"
         ],
+        "secondary-impact": [
+          "The liaison office removed a disputed survey graphic from a public briefing on satellite services."
+        ],
+        "secondary-record-uuid": [
+          "3fdc8b9b-8698-5bd7-80f7-496b68af26ac"
+        ],
         "severity": [
           "moderate"
         ]
@@ -749,6 +855,10 @@
         {
           "dest-uuid": "35f86fc5-eda9-5eef-ada3-473e0aea7954",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "3fdc8b9b-8698-5bd7-80f7-496b68af26ac",
+          "type": "affects"
         }
       ],
       "uuid": "f2b44346-0b51-5f41-ac36-bbbf572ce8ed",
@@ -796,6 +906,12 @@
         "reported-date": [
           "2025-02-09"
         ],
+        "secondary-impact": [
+          "The airlift liaison postponed a consultation on the airport plan until the minutes could be checked."
+        ],
+        "secondary-record-uuid": [
+          "600faa07-27bc-5260-b4db-2b43498f0c7a"
+        ],
         "severity": [
           "low"
         ]
@@ -816,6 +932,10 @@
         {
           "dest-uuid": "9dcb62d9-f303-5807-841f-fc75154dfe92",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "600faa07-27bc-5260-b4db-2b43498f0c7a",
+          "type": "affects"
         }
       ],
       "uuid": "14f12056-2941-5b39-8b1e-d7555da55b98",
@@ -863,6 +983,12 @@
         "reported-date": [
           "2025-02-13"
         ],
+        "secondary-impact": [
+          "The assessment desk marked its cold storage estimate provisional because the supporting study was under embargo."
+        ],
+        "secondary-record-uuid": [
+          "de286783-3ac2-50e3-8a46-48edf138c84c"
+        ],
         "severity": [
           "low"
         ]
@@ -887,6 +1013,10 @@
         {
           "dest-uuid": "cd6d0859-6b54-5981-873a-6ca9afbedf33",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "de286783-3ac2-50e3-8a46-48edf138c84c",
+          "type": "affects"
         }
       ],
       "uuid": "af30f6d4-489a-579a-ba3c-04b5dc21da44",
@@ -934,6 +1064,12 @@
         "reported-date": [
           "2025-02-12"
         ],
+        "secondary-impact": [
+          "The bank held the second invoice batch for a duplicate payment check against the original references."
+        ],
+        "secondary-record-uuid": [
+          "5e201bd3-e311-51c0-9a47-ead2ad755c2f"
+        ],
         "severity": [
           "moderate"
         ]
@@ -958,6 +1094,10 @@
         {
           "dest-uuid": "4a60f3f0-33f8-5881-a285-f15f3eac29ea",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "5e201bd3-e311-51c0-9a47-ead2ad755c2f",
+          "type": "affects"
         }
       ],
       "uuid": "b51e1d83-db38-500a-bc5e-103fdc39bf9d",
@@ -1005,6 +1145,12 @@
         "reported-date": [
           "2025-02-18"
         ],
+        "secondary-impact": [
+          "Analysts moved their research continuity briefing to follow the revised study launch."
+        ],
+        "secondary-record-uuid": [
+          "9b93fde7-cc4b-5c7c-a42f-ba5cbc242e59"
+        ],
         "severity": [
           "moderate"
         ]
@@ -1025,6 +1171,10 @@
         {
           "dest-uuid": "d4e42b40-7142-5561-8bc0-58e46893c3e7",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "9b93fde7-cc4b-5c7c-a42f-ba5cbc242e59",
+          "type": "affects"
         }
       ],
       "uuid": "11838516-2cb4-526d-9635-9514eb01ae89",
@@ -1072,6 +1222,12 @@
         "reported-date": [
           "2025-02-19"
         ],
+        "secondary-impact": [
+          "Producers replaced an archive segment with a live reading while the original broadcast was unavailable."
+        ],
+        "secondary-record-uuid": [
+          "352595ee-dd45-53b4-ba94-3b7d8730bc5e"
+        ],
         "severity": [
           "moderate"
         ]
@@ -1092,6 +1248,10 @@
         {
           "dest-uuid": "d4e42b40-7142-5561-8bc0-58e46893c3e7",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "352595ee-dd45-53b4-ba94-3b7d8730bc5e",
+          "type": "affects"
         }
       ],
       "uuid": "c600dc7c-1654-5eb8-b1f2-3d823ebf35c2",
@@ -1139,6 +1299,12 @@
         "reported-date": [
           "2025-02-22"
         ],
+        "secondary-impact": [
+          "The voucher desk withheld an update to its winter supply guidance until the storage figures were confirmed."
+        ],
+        "secondary-record-uuid": [
+          "a191b662-691d-588e-a6c0-08af403a1e5c"
+        ],
         "severity": [
           "moderate"
         ]
@@ -1159,6 +1325,10 @@
         {
           "dest-uuid": "4cbb4836-7997-5081-8eef-76b5229335d2",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "a191b662-691d-588e-a6c0-08af403a1e5c",
+          "type": "affects"
         }
       ],
       "uuid": "ab81e589-0a88-5eb0-aafe-68c103820278",
@@ -1206,6 +1376,12 @@
         "reported-date": [
           "2025-02-27"
         ],
+        "secondary-impact": [
+          "The relief freight office delayed closing a fuel expense file while it waited for the signed audit."
+        ],
+        "secondary-record-uuid": [
+          "402beeeb-5b4b-5859-bf62-294b788c1a8f"
+        ],
         "severity": [
           "low"
         ]
@@ -1230,6 +1406,10 @@
         {
           "dest-uuid": "cd6d0859-6b54-5981-873a-6ca9afbedf33",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "402beeeb-5b4b-5859-bf62-294b788c1a8f",
+          "type": "affects"
         }
       ],
       "uuid": "e5ff1dd6-45b0-58da-93d6-f853d8b312a5",
@@ -1277,6 +1457,12 @@
         "reported-date": [
           "2025-02-23"
         ],
+        "secondary-impact": [
+          "The observatory postponed booking shared archive time because the published research calendar had been withdrawn."
+        ],
+        "secondary-record-uuid": [
+          "0c438a2b-e778-5212-93b3-874ed2902b0a"
+        ],
         "severity": [
           "moderate"
         ]
@@ -1301,6 +1487,10 @@
         {
           "dest-uuid": "d4e42b40-7142-5561-8bc0-58e46893c3e7",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "0c438a2b-e778-5212-93b3-874ed2902b0a",
+          "type": "affects"
         }
       ],
       "uuid": "c542c871-ade7-526f-99e2-f6eccd301c39",
@@ -1348,6 +1538,12 @@
         "reported-date": [
           "2025-02-26"
         ],
+        "secondary-impact": [
+          "The science editor removed a disputed survey citation from the planned wind feature."
+        ],
+        "secondary-record-uuid": [
+          "1cf21a4f-2c30-5eac-8ae8-dd03d2a9c190"
+        ],
         "severity": [
           "moderate"
         ]
@@ -1368,6 +1564,10 @@
         {
           "dest-uuid": "b17984c3-2290-5ac8-aa59-dd64dece14c2",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "1cf21a4f-2c30-5eac-8ae8-dd03d2a9c190",
+          "type": "affects"
         }
       ],
       "uuid": "08ea6ec4-3b0f-5818-8179-be03c0d1d2db",
@@ -1415,6 +1615,12 @@
         "reported-date": [
           "2025-02-28"
         ],
+        "secondary-impact": [
+          "The radio desk reassigned a producer to verify the new cargo enquiry contact before announcing it."
+        ],
+        "secondary-record-uuid": [
+          "17b5ae6b-03bf-5297-af55-b6f47c53bc66"
+        ],
         "severity": [
           "high"
         ]
@@ -1435,6 +1641,10 @@
         {
           "dest-uuid": "4a60f3f0-33f8-5881-a285-f15f3eac29ea",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "17b5ae6b-03bf-5297-af55-b6f47c53bc66",
+          "type": "affects"
         }
       ],
       "uuid": "7af2f54a-507e-5925-a5a6-760eb4f7b6bc",
@@ -1482,6 +1692,12 @@
         "reported-date": [
           "2025-03-05"
         ],
+        "secondary-impact": [
+          "The records team reopened a supplier file to reconstruct missing archive references from its paper copies."
+        ],
+        "secondary-record-uuid": [
+          "1abdf495-384f-5fff-9935-0e93f1c2b899"
+        ],
         "severity": [
           "high"
         ]
@@ -1506,6 +1722,10 @@
         {
           "dest-uuid": "cd6d0859-6b54-5981-873a-6ca9afbedf33",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "1abdf495-384f-5fff-9935-0e93f1c2b899",
+          "type": "affects"
         }
       ],
       "uuid": "768654af-3359-5eca-a585-86ed5396b3a8",
@@ -1553,6 +1773,12 @@
         "reported-date": [
           "2025-03-01"
         ],
+        "secondary-impact": [
+          "The analysts omitted a satellite service comparison from their airlift assessment pending release of the network review."
+        ],
+        "secondary-record-uuid": [
+          "51c4f326-bb90-5c96-8a5d-2909773afa92"
+        ],
         "severity": [
           "moderate"
         ]
@@ -1577,6 +1803,10 @@
         {
           "dest-uuid": "35f86fc5-eda9-5eef-ada3-473e0aea7954",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "51c4f326-bb90-5c96-8a5d-2909773afa92",
+          "type": "affects"
         }
       ],
       "uuid": "81b35ca3-bec3-5d91-966c-3c79a1fe435a",
@@ -1624,6 +1854,12 @@
         "reported-date": [
           "2025-03-09"
         ],
+        "secondary-impact": [
+          "The stores office paused its workstation expense claim while it checked the equipment invoice."
+        ],
+        "secondary-record-uuid": [
+          "46daf5c1-7b9f-56bf-8a1b-fd162de8b6b5"
+        ],
         "severity": [
           "moderate"
         ]
@@ -1648,6 +1884,10 @@
         {
           "dest-uuid": "4a60f3f0-33f8-5881-a285-f15f3eac29ea",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "46daf5c1-7b9f-56bf-8a1b-fd162de8b6b5",
+          "type": "affects"
         }
       ],
       "uuid": "aac5e5fe-0b13-54ad-bb84-897d67364472",
@@ -1695,6 +1935,12 @@
         "reported-date": [
           "2025-03-11"
         ],
+        "secondary-impact": [
+          "The editor held the packing trial feature until the missing contributor names could be restored."
+        ],
+        "secondary-record-uuid": [
+          "62de9b42-42b7-566c-8cde-d80cd08fd624"
+        ],
         "severity": [
           "moderate"
         ]
@@ -1715,6 +1961,10 @@
         {
           "dest-uuid": "4cbb4836-7997-5081-8eef-76b5229335d2",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "62de9b42-42b7-566c-8cde-d80cd08fd624",
+          "type": "affects"
         }
       ],
       "uuid": "f670dc91-b5df-5915-b163-c60dafab530c",
@@ -1762,6 +2012,12 @@
         "reported-date": [
           "2025-03-11"
         ],
+        "secondary-impact": [
+          "The bank delayed matching participant reimbursements to the hospital’s enrolment list."
+        ],
+        "secondary-record-uuid": [
+          "464c8f67-aab2-5d1b-9c9c-97e72e46ddd5"
+        ],
         "severity": [
           "moderate"
         ]
@@ -1782,6 +2038,10 @@
         {
           "dest-uuid": "d4e42b40-7142-5561-8bc0-58e46893c3e7",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "464c8f67-aab2-5d1b-9c9c-97e72e46ddd5",
+          "type": "affects"
         }
       ],
       "uuid": "c1d918f5-bca9-54af-8c7c-8060a2f354ea",
@@ -1829,6 +2089,12 @@
         "reported-date": [
           "2025-03-11"
         ],
+        "secondary-impact": [
+          "The editorial desk held a scheduled research digest until the originating institution confirmed the announcement."
+        ],
+        "secondary-record-uuid": [
+          "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f"
+        ],
         "severity": [
           "moderate"
         ]
@@ -1853,6 +2119,10 @@
         {
           "dest-uuid": "d4e42b40-7142-5561-8bc0-58e46893c3e7",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "affects"
         }
       ],
       "uuid": "b6fa82d9-5904-5872-9b0a-a81506067bc7",
@@ -1900,6 +2170,12 @@
         "reported-date": [
           "2025-03-15"
         ],
+        "secondary-impact": [
+          "The office removed an unsigned airport update from its port access briefing while it checked the source."
+        ],
+        "secondary-record-uuid": [
+          "5fbb799a-ad2d-5ae4-8063-d6c58f93a9e5"
+        ],
         "severity": [
           "moderate"
         ]
@@ -1920,6 +2196,10 @@
         {
           "dest-uuid": "d4e42b40-7142-5561-8bc0-58e46893c3e7",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "5fbb799a-ad2d-5ae4-8063-d6c58f93a9e5",
+          "type": "affects"
         }
       ],
       "uuid": "df0df9e9-8a44-5957-aa92-e8c6a5d6d247",
@@ -1967,6 +2247,12 @@
         "reported-date": [
           "2025-03-16"
         ],
+        "secondary-impact": [
+          "Clerks postponed the public airport planning session because residents could not inspect the dossier."
+        ],
+        "secondary-record-uuid": [
+          "36f2bc49-2710-5771-8036-c06d97bc076d"
+        ],
         "severity": [
           "moderate"
         ]
@@ -1991,6 +2277,10 @@
         {
           "dest-uuid": "9dcb62d9-f303-5807-841f-fc75154dfe92",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "36f2bc49-2710-5771-8036-c06d97bc076d",
+          "type": "affects"
         }
       ],
       "uuid": "45469b80-7846-516d-9276-0cbf4be7844f",
@@ -2038,6 +2328,12 @@
         "reported-date": [
           "2025-03-18"
         ],
+        "secondary-impact": [
+          "The voucher office withdrew its grower information sheet until the study credits could be checked."
+        ],
+        "secondary-record-uuid": [
+          "a191b662-691d-588e-a6c0-08af403a1e5c"
+        ],
         "severity": [
           "high"
         ]
@@ -2062,6 +2358,10 @@
         {
           "dest-uuid": "cd6d0859-6b54-5981-873a-6ca9afbedf33",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "a191b662-691d-588e-a6c0-08af403a1e5c",
+          "type": "affects"
         }
       ],
       "uuid": "e88bfe9f-ee02-5a3e-b1d1-571b77eaa51d",
@@ -2109,6 +2409,12 @@
         "reported-date": [
           "2025-03-24"
         ],
+        "secondary-impact": [
+          "The staging desk reconciled two dispatch lists by hand before confirming the road freight handoff."
+        ],
+        "secondary-record-uuid": [
+          "8140a4c5-7cff-54d0-a6d6-d0bccf74831f"
+        ],
         "severity": [
           "low"
         ]
@@ -2129,6 +2435,10 @@
         {
           "dest-uuid": "cd6d0859-6b54-5981-873a-6ca9afbedf33",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "8140a4c5-7cff-54d0-a6d6-d0bccf74831f",
+          "type": "affects"
         }
       ],
       "uuid": "eef3d26d-9293-5af7-baea-171a652ead47",
@@ -2176,6 +2486,12 @@
         "reported-date": [
           "2025-03-28"
         ],
+        "secondary-impact": [
+          "The reconciliation team kept the campus credit period open pending a corrected statement."
+        ],
+        "secondary-record-uuid": [
+          "b38991f6-0377-5de7-a26b-6f70f32fbd0b"
+        ],
         "severity": [
           "low"
         ]
@@ -2196,6 +2512,10 @@
         {
           "dest-uuid": "4a60f3f0-33f8-5881-a285-f15f3eac29ea",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "b38991f6-0377-5de7-a26b-6f70f32fbd0b",
+          "type": "affects"
         }
       ],
       "uuid": "940a07c2-9019-579e-8d61-032585fa94f5",
@@ -2243,6 +2563,12 @@
         "reported-date": [
           "2025-03-24"
         ],
+        "secondary-impact": [
+          "Analysts issued a shorter freight outlook without the missing trade forecast."
+        ],
+        "secondary-record-uuid": [
+          "6831c413-fdf6-5fcd-9fd4-a862843ca03f"
+        ],
         "severity": [
           "high"
         ]
@@ -2263,6 +2589,10 @@
         {
           "dest-uuid": "cd6d0859-6b54-5981-873a-6ca9afbedf33",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "6831c413-fdf6-5fcd-9fd4-a862843ca03f",
+          "type": "affects"
         }
       ],
       "uuid": "18b09dc2-2a24-5b08-92c6-b02016b2ea7c",
@@ -2310,6 +2640,12 @@
         "reported-date": [
           "2025-03-26"
         ],
+        "secondary-impact": [
+          "The bank postponed a cold storage grant review after the applicant’s research abstract was recalled."
+        ],
+        "secondary-record-uuid": [
+          "c569617a-eec7-5f37-8e5a-598a2ead4aae"
+        ],
         "severity": [
           "high"
         ]
@@ -2330,6 +2666,10 @@
         {
           "dest-uuid": "cd6d0859-6b54-5981-873a-6ca9afbedf33",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "c569617a-eec7-5f37-8e5a-598a2ead4aae",
+          "type": "affects"
         }
       ],
       "uuid": "e7af7adc-c350-5009-a04f-a6d515057526",
@@ -2377,6 +2717,12 @@
         "reported-date": [
           "2025-04-03"
         ],
+        "secondary-impact": [
+          "The desk removed the disputed equipment figure from its estimate of delayed cross-border purchases."
+        ],
+        "secondary-record-uuid": [
+          "76d4814f-0e06-53ee-8477-b09430ff12f3"
+        ],
         "severity": [
           "low"
         ]
@@ -2397,6 +2743,10 @@
         {
           "dest-uuid": "4c5b87d7-ccce-52ad-88ba-bcb7a7c85c4e",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "76d4814f-0e06-53ee-8477-b09430ff12f3",
+          "type": "affects"
         }
       ],
       "uuid": "f95482d0-f57a-5a57-a304-c63f6064393c",
@@ -2444,6 +2794,12 @@
         "reported-date": [
           "2025-04-03"
         ],
+        "secondary-impact": [
+          "The portal retained its previous contact instructions while the carrier prepared a correction."
+        ],
+        "secondary-record-uuid": [
+          "3025e64c-9f3a-5b56-97dd-0f5a84f2c1b4"
+        ],
         "severity": [
           "low"
         ]
@@ -2464,6 +2820,10 @@
         {
           "dest-uuid": "1f520945-e182-5c45-9303-d03844a7759b",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "3025e64c-9f3a-5b56-97dd-0f5a84f2c1b4",
+          "type": "affects"
         }
       ],
       "uuid": "2d836e67-e639-5e51-8a69-8b37dc9a6cde",
@@ -2511,6 +2871,12 @@
         "reported-date": [
           "2025-04-06"
         ],
+        "secondary-impact": [
+          "Editors held the health column and sought replacement wording from the hospital."
+        ],
+        "secondary-record-uuid": [
+          "abb4d69b-68b3-58c6-935f-27355ddbcbfc"
+        ],
         "severity": [
           "moderate"
         ]
@@ -2531,6 +2897,10 @@
         {
           "dest-uuid": "4b5e2647-efc7-5d42-92d4-889d67fef590",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "abb4d69b-68b3-58c6-935f-27355ddbcbfc",
+          "type": "affects"
         }
       ],
       "uuid": "b3b0ef58-0969-56c3-855b-7608eba06b94",
@@ -2578,6 +2948,12 @@
         "reported-date": [
           "2025-04-13"
         ],
+        "secondary-impact": [
+          "The maritime supply desk deferred a comparison of produce storage trials because the research export was unavailable."
+        ],
+        "secondary-record-uuid": [
+          "ff8048f6-be96-52c1-bddc-ad5e5a71afc7"
+        ],
         "severity": [
           "moderate"
         ]
@@ -2598,6 +2974,10 @@
         {
           "dest-uuid": "cd6d0859-6b54-5981-873a-6ca9afbedf33",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "ff8048f6-be96-52c1-bddc-ad5e5a71afc7",
+          "type": "affects"
         }
       ],
       "uuid": "4e77c024-188a-58f0-9e93-bbdfc86f6470",
@@ -2645,6 +3025,12 @@
         "reported-date": [
           "2025-04-10"
         ],
+        "secondary-impact": [
+          "The accounts team placed the disputed carrier balance in a separate reconciliation queue."
+        ],
+        "secondary-record-uuid": [
+          "0d20588a-330e-5287-b034-1bf679b552b4"
+        ],
         "severity": [
           "moderate"
         ]
@@ -2665,6 +3051,10 @@
         {
           "dest-uuid": "dcdc2af5-e810-515b-bccb-f489bf57cd32",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "0d20588a-330e-5287-b034-1bf679b552b4",
+          "type": "affects"
         }
       ],
       "uuid": "0e178b31-3fe1-5c2f-a94f-c5cb6e105e3c",
@@ -2712,6 +3102,12 @@
         "reported-date": [
           "2025-04-18"
         ],
+        "secondary-impact": [
+          "The bank held freight advances that required confirmation from the missing shipment ledger."
+        ],
+        "secondary-record-uuid": [
+          "5d4556dd-ee8d-5d2f-9a8e-a06a7a335fc1"
+        ],
         "severity": [
           "low"
         ]
@@ -2732,6 +3128,10 @@
         {
           "dest-uuid": "e4781fb3-1ea6-5e42-9a87-4e51cff0191e",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "5d4556dd-ee8d-5d2f-9a8e-a06a7a335fc1",
+          "type": "affects"
         }
       ],
       "uuid": "30932bb8-ca0e-526a-9d4d-5ffdb00f8db4",
@@ -2779,6 +3179,12 @@
         "reported-date": [
           "2025-04-16"
         ],
+        "secondary-impact": [
+          "The records office returned a carrier design appendix to its editor for a corrected credit line."
+        ],
+        "secondary-record-uuid": [
+          "c3257a52-8482-5da6-9f38-058020e5d436"
+        ],
         "severity": [
           "low"
         ]
@@ -2803,6 +3209,10 @@
         {
           "dest-uuid": "cd6d0859-6b54-5981-873a-6ca9afbedf33",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "c3257a52-8482-5da6-9f38-058020e5d436",
+          "type": "affects"
         }
       ],
       "uuid": "a3a920da-3a75-53cf-ba53-4355086bd3e7",
@@ -2850,6 +3260,12 @@
         "reported-date": [
           "2025-04-21"
         ],
+        "secondary-impact": [
+          "The tax desk set aside rebate applications that relied on the disputed campus calculation."
+        ],
+        "secondary-record-uuid": [
+          "b0d255b9-a74e-5854-a183-37ac51e92a69"
+        ],
         "severity": [
           "moderate"
         ]
@@ -2870,6 +3286,10 @@
         {
           "dest-uuid": "35f86fc5-eda9-5eef-ada3-473e0aea7954",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "b0d255b9-a74e-5854-a183-37ac51e92a69",
+          "type": "affects"
         }
       ],
       "uuid": "ff039c99-113e-5ec8-af6a-133d7ae602ee",
@@ -2917,6 +3337,12 @@
         "reported-date": [
           "2025-04-25"
         ],
+        "secondary-impact": [
+          "Clerks removed the flight information attachment from travel pass instructions pending a replacement."
+        ],
+        "secondary-record-uuid": [
+          "fcfa48b3-8b14-5410-8a66-b9d6b892be67"
+        ],
         "severity": [
           "moderate"
         ]
@@ -2941,6 +3367,10 @@
         {
           "dest-uuid": "d4e42b40-7142-5561-8bc0-58e46893c3e7",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "fcfa48b3-8b14-5410-8a66-b9d6b892be67",
+          "type": "affects"
         }
       ],
       "uuid": "32e7fba5-b854-5be8-a568-1185e916e6bb",
@@ -2988,6 +3418,12 @@
         "reported-date": [
           "2025-04-28"
         ],
+        "secondary-impact": [
+          "The permit desk stopped quoting estimated collection times based on the disputed yard forecast."
+        ],
+        "secondary-record-uuid": [
+          "3f05e36d-1549-5cd5-b66f-42fad52020a6"
+        ],
         "severity": [
           "low"
         ]
@@ -3008,6 +3444,10 @@
         {
           "dest-uuid": "e4781fb3-1ea6-5e42-9a87-4e51cff0191e",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "3f05e36d-1549-5cd5-b66f-42fad52020a6",
+          "type": "affects"
         }
       ],
       "uuid": "a6930606-52aa-540f-9a13-9dda442a1dc5",
@@ -3055,6 +3495,12 @@
         "reported-date": [
           "2025-04-28"
         ],
+        "secondary-impact": [
+          "The school postponed closing its computer purchase account while it waited for the equipment refund."
+        ],
+        "secondary-record-uuid": [
+          "3405a0c1-08ff-5520-95bb-ab83c348f09d"
+        ],
         "severity": [
           "moderate"
         ]
@@ -3075,6 +3521,10 @@
         {
           "dest-uuid": "4a60f3f0-33f8-5881-a285-f15f3eac29ea",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "3405a0c1-08ff-5520-95bb-ab83c348f09d",
+          "type": "affects"
         }
       ],
       "uuid": "f79b1450-c7bd-5e92-bbd1-6d9ad2f9f4f0",
@@ -3122,6 +3572,12 @@
         "reported-date": [
           "2025-04-28"
         ],
+        "secondary-impact": [
+          "The council extended the comment period because residents could not retrieve the hearing transcript."
+        ],
+        "secondary-record-uuid": [
+          "6aaf586c-c4ab-532c-97dd-80355654ac74"
+        ],
         "severity": [
           "moderate"
         ]
@@ -3142,6 +3598,10 @@
         {
           "dest-uuid": "4f01c56c-4b31-5ecc-b99f-cbb676ee6fb6",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "6aaf586c-c4ab-532c-97dd-80355654ac74",
+          "type": "affects"
         }
       ],
       "uuid": "93142c55-38ab-5bc3-9eed-dabd0bd0867e",
@@ -3189,6 +3649,12 @@
         "reported-date": [
           "2025-05-07"
         ],
+        "secondary-impact": [
+          "The accounts office postponed allocating telephone charges across departments pending revised billing summaries."
+        ],
+        "secondary-record-uuid": [
+          "1b0e9004-bc20-580f-ac0f-4c36c6b0336d"
+        ],
         "severity": [
           "moderate"
         ]
@@ -3213,6 +3679,10 @@
         {
           "dest-uuid": "4a60f3f0-33f8-5881-a285-f15f3eac29ea",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "1b0e9004-bc20-580f-ac0f-4c36c6b0336d",
+          "type": "affects"
         }
       ],
       "uuid": "75f43227-b6e3-5a42-a978-e6f6e493a511",
@@ -3260,6 +3730,12 @@
         "reported-date": [
           "2025-05-01"
         ],
+        "secondary-impact": [
+          "The programme desk substituted a studio discussion when it could not confirm the interview release."
+        ],
+        "secondary-record-uuid": [
+          "af2d8033-bdce-5f89-8f3b-40f68dcec1c3"
+        ],
         "severity": [
           "moderate"
         ]
@@ -3280,6 +3756,10 @@
         {
           "dest-uuid": "4a60f3f0-33f8-5881-a285-f15f3eac29ea",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "af2d8033-bdce-5f89-8f3b-40f68dcec1c3",
+          "type": "affects"
         }
       ],
       "uuid": "ce193504-b579-58b4-aa36-cdce440614aa",
@@ -3327,6 +3807,12 @@
         "reported-date": [
           "2025-05-07"
         ],
+        "secondary-impact": [
+          "The desk withheld the credit timing comparison from its assessment of local payment delays."
+        ],
+        "secondary-record-uuid": [
+          "266a1d5e-c7d0-5def-8cc2-bb982c2a2840"
+        ],
         "severity": [
           "moderate"
         ]
@@ -3351,6 +3837,10 @@
         {
           "dest-uuid": "35f86fc5-eda9-5eef-ada3-473e0aea7954",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "266a1d5e-c7d0-5def-8cc2-bb982c2a2840",
+          "type": "affects"
         }
       ],
       "uuid": "f02047de-e298-512c-9f10-1c890a5cbc4d",
@@ -3398,6 +3888,12 @@
         "reported-date": [
           "2025-05-09"
         ],
+        "secondary-impact": [
+          "The station held a public note on data relay methods until it could credit the gateway authors correctly."
+        ],
+        "secondary-record-uuid": [
+          "7dd384c4-32f4-5cf9-897c-29f6ff50683e"
+        ],
         "severity": [
           "high"
         ]
@@ -3418,6 +3914,10 @@
         {
           "dest-uuid": "38d5f08a-5cd6-550f-94b2-42d34e7b9fa1",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "7dd384c4-32f4-5cf9-897c-29f6ff50683e",
+          "type": "affects"
         }
       ],
       "uuid": "4219d5ee-4509-5483-a741-383e706d8c63",
@@ -3465,6 +3965,12 @@
         "reported-date": [
           "2025-05-15"
         ],
+        "secondary-impact": [
+          "The newsroom pulled the safety exercise listing from its next broadcast pending an approved circular."
+        ],
+        "secondary-record-uuid": [
+          "4b00e992-8410-5d08-bf07-f5653ed0b256"
+        ],
         "severity": [
           "moderate"
         ]
@@ -3485,6 +3991,10 @@
         {
           "dest-uuid": "d4e42b40-7142-5561-8bc0-58e46893c3e7",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "4b00e992-8410-5d08-bf07-f5653ed0b256",
+          "type": "affects"
         }
       ],
       "uuid": "b16924a5-6d35-5497-9523-89ab5d65ec65",
@@ -3532,6 +4042,12 @@
         "reported-date": [
           "2025-05-21"
         ],
+        "secondary-impact": [
+          "The port liaison deferred naming a delegate to the terminal hearing until the date was confirmed."
+        ],
+        "secondary-record-uuid": [
+          "498553df-c9fb-5b9f-8694-38851604379e"
+        ],
         "severity": [
           "high"
         ]
@@ -3556,6 +4072,10 @@
         {
           "dest-uuid": "4f01c56c-4b31-5ecc-b99f-cbb676ee6fb6",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "498553df-c9fb-5b9f-8694-38851604379e",
+          "type": "affects"
         }
       ],
       "uuid": "c10d88e6-ae2c-5709-bab4-ad09fbd14d0c",
@@ -3603,6 +4123,12 @@
         "reported-date": [
           "2025-05-25"
         ],
+        "secondary-impact": [
+          "Editors withheld the airline programme listing until the broadcaster verified the transmission date."
+        ],
+        "secondary-record-uuid": [
+          "a5d58133-b336-5c1f-ba46-1861ac2c0675"
+        ],
         "severity": [
           "high"
         ]
@@ -3623,6 +4149,10 @@
         {
           "dest-uuid": "48dba443-1816-5785-8d68-f9f8de235ede",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "a5d58133-b336-5c1f-ba46-1861ac2c0675",
+          "type": "affects"
         }
       ],
       "uuid": "bf8101ce-9378-5153-ac6f-0e9d16c32ecc",
@@ -3670,6 +4200,12 @@
         "reported-date": [
           "2025-05-26"
         ],
+        "secondary-impact": [
+          "The business desk published its freight column without the yard indicators and reserved space for a correction."
+        ],
+        "secondary-record-uuid": [
+          "7e7f6dd0-eb88-517b-8987-cb133b13dbee"
+        ],
         "severity": [
           "high"
         ]
@@ -3694,6 +4230,10 @@
         {
           "dest-uuid": "cd6d0859-6b54-5981-873a-6ca9afbedf33",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "7e7f6dd0-eb88-517b-8987-cb133b13dbee",
+          "type": "affects"
         }
       ],
       "uuid": "fa4978b5-ea14-5f2a-889b-bb536a0bf5dd",
@@ -3741,6 +4281,12 @@
         "reported-date": [
           "2025-06-01"
         ],
+        "secondary-impact": [
+          "Clerks paused claims supported by the recalled carrier compensation letters."
+        ],
+        "secondary-record-uuid": [
+          "bbd88adf-0be2-553e-86f1-68d2776c4b2d"
+        ],
         "severity": [
           "moderate"
         ]
@@ -3761,6 +4307,10 @@
         {
           "dest-uuid": "dcdc2af5-e810-515b-bccb-f489bf57cd32",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "bbd88adf-0be2-553e-86f1-68d2776c4b2d",
+          "type": "affects"
         }
       ],
       "uuid": "6921241c-aabc-5631-aad7-eb0b6b5d2e6e",
@@ -3808,6 +4358,12 @@
         "reported-date": [
           "2025-05-30"
         ],
+        "secondary-impact": [
+          "The liaison team moved its review of cargo receipts to follow the rescheduled terminal briefing."
+        ],
+        "secondary-record-uuid": [
+          "37dea153-755d-55d6-b9f5-bb539dfa9af3"
+        ],
         "severity": [
           "low"
         ]
@@ -3828,6 +4384,10 @@
         {
           "dest-uuid": "11eb6379-efcb-55ee-8fb8-6d28b87adb1c",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "37dea153-755d-55d6-b9f5-bb539dfa9af3",
+          "type": "affects"
         }
       ],
       "uuid": "967df3e9-4335-5a2c-9950-e94394b8357a",
@@ -3875,6 +4435,12 @@
         "reported-date": [
           "2025-06-05"
         ],
+        "secondary-impact": [
+          "The office postponed updating its public gateway guide until the revised service design became available."
+        ],
+        "secondary-record-uuid": [
+          "3fdc8b9b-8698-5bd7-80f7-496b68af26ac"
+        ],
         "severity": [
           "moderate"
         ]
@@ -3895,6 +4461,10 @@
         {
           "dest-uuid": "cd6d0859-6b54-5981-873a-6ca9afbedf33",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "3fdc8b9b-8698-5bd7-80f7-496b68af26ac",
+          "type": "affects"
         }
       ],
       "uuid": "0e29add5-de2a-5654-9e2b-5d603b81d379",
@@ -3942,6 +4512,12 @@
         "reported-date": [
           "2025-06-12"
         ],
+        "secondary-impact": [
+          "The studio directory team rechecked programme links against the corrected media catalogue."
+        ],
+        "secondary-record-uuid": [
+          "291e6100-eb45-5c24-bd94-acb1c742ba0d"
+        ],
         "severity": [
           "high"
         ]
@@ -3966,6 +4542,10 @@
         {
           "dest-uuid": "4a60f3f0-33f8-5881-a285-f15f3eac29ea",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "affects"
         }
       ],
       "uuid": "54b4b3c5-a586-50a6-aff5-6b3c6bd8363e",
@@ -4013,6 +4593,12 @@
         "reported-date": [
           "2025-06-17"
         ],
+        "secondary-impact": [
+          "Analysts deferred a comparison of terminal storage figures until the public records were released."
+        ],
+        "secondary-record-uuid": [
+          "63dbb108-3258-5189-af85-e43c899a8e3a"
+        ],
         "severity": [
           "high"
         ]
@@ -4033,6 +4619,10 @@
         {
           "dest-uuid": "11eb6379-efcb-55ee-8fb8-6d28b87adb1c",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "63dbb108-3258-5189-af85-e43c899a8e3a",
+          "type": "affects"
         }
       ],
       "uuid": "c30e4b1d-74ce-59de-a251-6e73b45d9201",
@@ -4080,6 +4670,12 @@
         "reported-date": [
           "2025-06-20"
         ],
+        "secondary-impact": [
+          "The civil reporting desk delayed its coastal arrival summary to verify the terminal announcement."
+        ],
+        "secondary-record-uuid": [
+          "61293b1e-c3b0-59b8-b7f5-72114d17da00"
+        ],
         "severity": [
           "moderate"
         ]
@@ -4104,6 +4700,10 @@
         {
           "dest-uuid": "d4e42b40-7142-5561-8bc0-58e46893c3e7",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "61293b1e-c3b0-59b8-b7f5-72114d17da00",
+          "type": "affects"
         }
       ],
       "uuid": "34ab0634-5d7e-5084-bc97-4fc4a1895e79",
@@ -4151,6 +4751,12 @@
         "reported-date": [
           "2025-07-06"
         ],
+        "secondary-impact": [
+          "The laboratory postponed a design history review because it could not retrieve the archived engineering notes."
+        ],
+        "secondary-record-uuid": [
+          "2b8332d0-9f9d-5fc4-bff4-33fb0c1b497d"
+        ],
         "severity": [
           "moderate"
         ]
@@ -4171,6 +4777,10 @@
         {
           "dest-uuid": "9dcb62d9-f303-5807-841f-fc75154dfe92",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "2b8332d0-9f9d-5fc4-bff4-33fb0c1b497d",
+          "type": "affects"
         }
       ],
       "uuid": "f5084a4b-3f5f-5933-81a8-e452dc7b39a6",
@@ -4218,6 +4828,12 @@
         "reported-date": [
           "2025-07-14"
         ],
+        "secondary-impact": [
+          "The bank held the terminal’s balance confirmation open for manual reconciliation."
+        ],
+        "secondary-record-uuid": [
+          "5e201bd3-e311-51c0-9a47-ead2ad755c2f"
+        ],
         "severity": [
           "moderate"
         ]
@@ -4238,6 +4854,10 @@
         {
           "dest-uuid": "4a60f3f0-33f8-5881-a285-f15f3eac29ea",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "5e201bd3-e311-51c0-9a47-ead2ad755c2f",
+          "type": "affects"
         }
       ],
       "uuid": "2a85fa70-1c65-56fc-ab39-048096462342",
@@ -4285,6 +4905,12 @@
         "reported-date": [
           "2025-07-15"
         ],
+        "secondary-impact": [
+          "The billing desk postponed closing the airport fuel account while the payment remained outstanding."
+        ],
+        "secondary-record-uuid": [
+          "7446b0c9-2116-5b97-bb91-e236012bf18e"
+        ],
         "severity": [
           "low"
         ]
@@ -4305,6 +4931,10 @@
         {
           "dest-uuid": "4a60f3f0-33f8-5881-a285-f15f3eac29ea",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "7446b0c9-2116-5b97-bb91-e236012bf18e",
+          "type": "affects"
         }
       ],
       "uuid": "1c950737-4b2a-5ba3-ad5c-2de67df0adf6",
@@ -4352,6 +4982,12 @@
         "reported-date": [
           "2025-07-20"
         ],
+        "secondary-impact": [
+          "The stores desk asked for a fresh delivery confirmation before updating the civil handoff sheet."
+        ],
+        "secondary-record-uuid": [
+          "11bb1437-26a7-57ee-8468-c55352ff1d45"
+        ],
         "severity": [
           "moderate"
         ]
@@ -4376,6 +5012,10 @@
         {
           "dest-uuid": "386ed772-591b-5024-941e-19b72de912da",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "11bb1437-26a7-57ee-8468-c55352ff1d45",
+          "type": "affects"
         }
       ],
       "uuid": "ab446b76-edbe-52d5-9541-f28bad3e14eb",
@@ -4423,6 +5063,12 @@
         "reported-date": [
           "2025-07-22"
         ],
+        "secondary-impact": [
+          "Editors paused a wafer research feature to verify who could authorise publication of the study."
+        ],
+        "secondary-record-uuid": [
+          "62de9b42-42b7-566c-8cde-d80cd08fd624"
+        ],
         "severity": [
           "moderate"
         ]
@@ -4447,6 +5093,10 @@
         {
           "dest-uuid": "9dcb62d9-f303-5807-841f-fc75154dfe92",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "62de9b42-42b7-566c-8cde-d80cd08fd624",
+          "type": "affects"
         }
       ],
       "uuid": "733d818d-906f-5307-bb37-5261517ec9e1",
@@ -4494,6 +5144,12 @@
         "reported-date": [
           "2025-07-23"
         ],
+        "secondary-impact": [
+          "The reserve reconciled district requests against paper stock counts after the relief store recalled its notice."
+        ],
+        "secondary-record-uuid": [
+          "678d3541-3b8d-577c-bf09-636e05d8ddf6"
+        ],
         "severity": [
           "high"
         ]
@@ -4518,6 +5174,10 @@
         {
           "dest-uuid": "579c1365-1b8c-5380-a7f3-88d36a270b4d",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "678d3541-3b8d-577c-bf09-636e05d8ddf6",
+          "type": "affects"
         }
       ],
       "uuid": "8cc33242-1253-536e-b831-5e367653bc36",
@@ -4565,6 +5225,12 @@
         "reported-date": [
           "2025-07-26"
         ],
+        "secondary-impact": [
+          "The bank postponed forwarding a cloud service update to its branches until the campus confirmed its wording."
+        ],
+        "secondary-record-uuid": [
+          "4fe6cd0f-6340-5cd4-9f7d-f9b60ed9f781"
+        ],
         "severity": [
           "moderate"
         ]
@@ -4589,6 +5255,10 @@
         {
           "dest-uuid": "d4e42b40-7142-5561-8bc0-58e46893c3e7",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "4fe6cd0f-6340-5cd4-9f7d-f9b60ed9f781",
+          "type": "affects"
         }
       ],
       "uuid": "cbd9eeed-ce2f-54e7-a97e-a640376d5562",
@@ -4636,6 +5306,12 @@
         "reported-date": [
           "2025-07-31"
         ],
+        "secondary-impact": [
+          "Pharmacy staff held the expected delivery entry for a supplier callback before updating the stock ledger."
+        ],
+        "secondary-record-uuid": [
+          "624d469d-f640-58c5-a4e4-58496d97aa03"
+        ],
         "severity": [
           "moderate"
         ]
@@ -4656,6 +5332,10 @@
         {
           "dest-uuid": "4b5e2647-efc7-5d42-92d4-889d67fef590",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "624d469d-f640-58c5-a4e4-58496d97aa03",
+          "type": "affects"
         }
       ],
       "uuid": "a6363e8f-412e-58b3-aedb-5af41f1e795d",
@@ -4703,6 +5383,12 @@
         "reported-date": [
           "2025-08-04"
         ],
+        "secondary-impact": [
+          "The analysts excluded disputed air cargo entries from their estimate of demand for road staging."
+        ],
+        "secondary-record-uuid": [
+          "88885e40-aef8-5020-98e5-8f82e0d3f1b2"
+        ],
         "severity": [
           "moderate"
         ]
@@ -4727,6 +5413,10 @@
         {
           "dest-uuid": "4f01c56c-4b31-5ecc-b99f-cbb676ee6fb6",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "88885e40-aef8-5020-98e5-8f82e0d3f1b2",
+          "type": "affects"
         }
       ],
       "uuid": "132bf108-5f44-5ac1-8d9c-557e833d77df",
@@ -4774,6 +5464,12 @@
         "reported-date": [
           "2025-08-08"
         ],
+        "secondary-impact": [
+          "The publisher held its refinery earnings supplement while editors checked the disputed statement."
+        ],
+        "secondary-record-uuid": [
+          "8c36c72e-41cd-5256-80c5-ad5e87b5f94f"
+        ],
         "severity": [
           "moderate"
         ]
@@ -4798,6 +5494,10 @@
         {
           "dest-uuid": "4a60f3f0-33f8-5881-a285-f15f3eac29ea",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "8c36c72e-41cd-5256-80c5-ad5e87b5f94f",
+          "type": "affects"
         }
       ],
       "uuid": "b4796d4d-472e-5da4-be8e-e248983c9c3b",
@@ -4845,6 +5545,12 @@
         "reported-date": [
           "2025-08-06"
         ],
+        "secondary-impact": [
+          "The council deferred its water account hearing until the district could reconcile the disputed totals."
+        ],
+        "secondary-record-uuid": [
+          "399f3fb2-3b1f-5e6c-9945-d3f6e8b2ff17"
+        ],
         "severity": [
           "moderate"
         ]
@@ -4869,6 +5575,10 @@
         {
           "dest-uuid": "4a60f3f0-33f8-5881-a285-f15f3eac29ea",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "399f3fb2-3b1f-5e6c-9945-d3f6e8b2ff17",
+          "type": "affects"
         }
       ],
       "uuid": "9da95dcd-c888-5824-ac60-44f8be10aec4",
@@ -4916,6 +5626,12 @@
         "reported-date": [
           "2025-08-12"
         ],
+        "secondary-impact": [
+          "The civil liaison desk used telephone confirmations to complete its medical transfer arrival log."
+        ],
+        "secondary-record-uuid": [
+          "4394c6cd-c7c5-501c-9869-fe4961832f36"
+        ],
         "severity": [
           "moderate"
         ]
@@ -4936,6 +5652,10 @@
         {
           "dest-uuid": "386ed772-591b-5024-941e-19b72de912da",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "4394c6cd-c7c5-501c-9869-fe4961832f36",
+          "type": "affects"
         }
       ],
       "uuid": "cf4bcafc-6f49-5df7-86ba-125e5db236c0",
@@ -4983,6 +5703,12 @@
         "reported-date": [
           "2025-08-10"
         ],
+        "secondary-impact": [
+          "The office deferred its estimate of outstanding rail freight payments until the interchange confirmed settlement."
+        ],
+        "secondary-record-uuid": [
+          "76d4814f-0e06-53ee-8477-b09430ff12f3"
+        ],
         "severity": [
           "high"
         ]
@@ -5003,6 +5729,10 @@
         {
           "dest-uuid": "559a7c68-8b3a-5f4d-b816-2e118562d681",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "76d4814f-0e06-53ee-8477-b09430ff12f3",
+          "type": "affects"
         }
       ],
       "uuid": "f254b112-2e57-5ccc-836a-d1ca0f36c919",
@@ -5050,6 +5780,12 @@
         "reported-date": [
           "2025-08-10"
         ],
+        "secondary-impact": [
+          "The port liaison postponed a cold-chain trial review because the quay had withdrawn the manifest."
+        ],
+        "secondary-record-uuid": [
+          "61f36f5a-ea92-57c1-bc31-a8dddadf6586"
+        ],
         "severity": [
           "moderate"
         ]
@@ -5074,6 +5810,10 @@
         {
           "dest-uuid": "9dcb62d9-f303-5807-841f-fc75154dfe92",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "61f36f5a-ea92-57c1-bc31-a8dddadf6586",
+          "type": "affects"
         }
       ],
       "uuid": "73729c9e-63d1-54d9-a9eb-fff2f4d9c5df",
@@ -5121,6 +5861,12 @@
         "reported-date": [
           "2025-08-14"
         ],
+        "secondary-impact": [
+          "Staff returned a design review draft to the authors for confirmation of the missing engineering credits."
+        ],
+        "secondary-record-uuid": [
+          "2b8332d0-9f9d-5fc4-bff4-33fb0c1b497d"
+        ],
         "severity": [
           "low"
         ]
@@ -5141,6 +5887,10 @@
         {
           "dest-uuid": "38d5f08a-5cd6-550f-94b2-42d34e7b9fa1",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "2b8332d0-9f9d-5fc4-bff4-33fb0c1b497d",
+          "type": "affects"
         }
       ],
       "uuid": "54d9a94f-c7dd-5cd2-85cb-ef8ba58d063c",
@@ -5188,6 +5938,12 @@
         "reported-date": [
           "2025-08-12"
         ],
+        "secondary-impact": [
+          "The seasonal worker portal removed an airport arrival date from its application guidance pending confirmation."
+        ],
+        "secondary-record-uuid": [
+          "2dc1661a-b794-5308-a525-456f6cef9045"
+        ],
         "severity": [
           "high"
         ]
@@ -5208,6 +5964,10 @@
         {
           "dest-uuid": "579c1365-1b8c-5380-a7f3-88d36a270b4d",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "2dc1661a-b794-5308-a525-456f6cef9045",
+          "type": "affects"
         }
       ],
       "uuid": "f7ac135e-8ac6-5964-ad81-5332e84866a4",
@@ -5255,6 +6015,12 @@
         "reported-date": [
           "2025-08-17"
         ],
+        "secondary-impact": [
+          "The accounts desk held the carrier invoice for comparison with the previous billing period."
+        ],
+        "secondary-record-uuid": [
+          "c1395682-afd9-5e4e-a945-447e2ba38ef2"
+        ],
         "severity": [
           "moderate"
         ]
@@ -5279,6 +6045,10 @@
         {
           "dest-uuid": "4f01c56c-4b31-5ecc-b99f-cbb676ee6fb6",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "c1395682-afd9-5e4e-a945-447e2ba38ef2",
+          "type": "affects"
         }
       ],
       "uuid": "3f966ec1-b0cd-51b5-9790-d69ac85ee616",
@@ -5326,6 +6096,12 @@
         "reported-date": [
           "2025-08-19"
         ],
+        "secondary-impact": [
+          "The processor held its notice to client banks until the carrier confirmed which announcement remained current."
+        ],
+        "secondary-record-uuid": [
+          "2f7e3dbc-06d8-59d9-932e-42411bc584f3"
+        ],
         "severity": [
           "low"
         ]
@@ -5346,6 +6122,10 @@
         {
           "dest-uuid": "1f520945-e182-5c45-9303-d03844a7759b",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "2f7e3dbc-06d8-59d9-932e-42411bc584f3",
+          "type": "affects"
         }
       ],
       "uuid": "334e2b6c-31c4-5966-9c04-f59a2145ef83",
@@ -5393,6 +6173,12 @@
         "reported-date": [
           "2025-08-28"
         ],
+        "secondary-impact": [
+          "The receiving team reopened a relief handoff file and requested a replacement consignment copy."
+        ],
+        "secondary-record-uuid": [
+          "80a78e34-f558-506b-874f-cfee4d4e1fe1"
+        ],
         "severity": [
           "high"
         ]
@@ -5413,6 +6199,10 @@
         {
           "dest-uuid": "ea923cce-a873-542b-8625-c89a88af34a7",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "80a78e34-f558-506b-874f-cfee4d4e1fe1",
+          "type": "affects"
         }
       ],
       "uuid": "a90c9b2e-fba5-5462-9854-16386c50da0e",
@@ -5460,6 +6250,12 @@
         "reported-date": [
           "2025-08-28"
         ],
+        "secondary-impact": [
+          "The freight office deferred closing fuel reimbursement claims that lacked a refinery receipt."
+        ],
+        "secondary-record-uuid": [
+          "3fcabad6-8095-5429-beb9-0c8260090ae2"
+        ],
         "severity": [
           "low"
         ]
@@ -5480,6 +6276,10 @@
         {
           "dest-uuid": "dcdc2af5-e810-515b-bccb-f489bf57cd32",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "3fcabad6-8095-5429-beb9-0c8260090ae2",
+          "type": "affects"
         }
       ],
       "uuid": "17df9c5a-d985-59dd-a7d1-5fb244d51404",
@@ -5527,6 +6327,12 @@
         "reported-date": [
           "2025-09-03"
         ],
+        "secondary-impact": [
+          "The invoice desk held packaging payments to check which billing period applied."
+        ],
+        "secondary-record-uuid": [
+          "5e201bd3-e311-51c0-9a47-ead2ad755c2f"
+        ],
         "severity": [
           "low"
         ]
@@ -5551,6 +6357,10 @@
         {
           "dest-uuid": "559a7c68-8b3a-5f4d-b816-2e118562d681",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "5e201bd3-e311-51c0-9a47-ead2ad755c2f",
+          "type": "affects"
         }
       ],
       "uuid": "86767be6-0f0e-5686-a50e-339a9834a51b",
@@ -5598,6 +6408,12 @@
         "reported-date": [
           "2025-08-29"
         ],
+        "secondary-impact": [
+          "The reserve deferred closing a freight reimbursement file until it could apply the interchange credit."
+        ],
+        "secondary-record-uuid": [
+          "98a2e790-c5c4-54aa-8709-492d7df2d0a7"
+        ],
         "severity": [
           "high"
         ]
@@ -5618,6 +6434,10 @@
         {
           "dest-uuid": "4c5b87d7-ccce-52ad-88ba-bcb7a7c85c4e",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "98a2e790-c5c4-54aa-8709-492d7df2d0a7",
+          "type": "affects"
         }
       ],
       "uuid": "2df651bd-7ffc-5722-8ad5-8db725ab9561",
@@ -5665,6 +6485,12 @@
         "reported-date": [
           "2025-09-01"
         ],
+        "secondary-impact": [
+          "The desk removed the disputed lubricant trial figure from a cold storage maintenance estimate."
+        ],
+        "secondary-record-uuid": [
+          "de286783-3ac2-50e3-8a46-48edf138c84c"
+        ],
         "severity": [
           "high"
         ]
@@ -5685,6 +6511,10 @@
         {
           "dest-uuid": "66363f67-8979-51a2-9c2a-6f56be92fc95",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "de286783-3ac2-50e3-8a46-48edf138c84c",
+          "type": "affects"
         }
       ],
       "uuid": "b1811d4c-ef7f-5489-8848-0a46d9a6b77e",
@@ -5732,6 +6562,12 @@
         "reported-date": [
           "2025-09-03"
         ],
+        "secondary-impact": [
+          "The administration desk delayed posting a cloud service advisory to staff until the customer notice arrived."
+        ],
+        "secondary-record-uuid": [
+          "5a56b77c-ccd1-5fc2-aaeb-46787d4244a8"
+        ],
         "severity": [
           "low"
         ]
@@ -5752,6 +6588,10 @@
         {
           "dest-uuid": "d4e42b40-7142-5561-8bc0-58e46893c3e7",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "5a56b77c-ccd1-5fc2-aaeb-46787d4244a8",
+          "type": "affects"
         }
       ],
       "uuid": "c4c1bd65-3229-5662-bf7a-36e02494e5cd",
@@ -5799,6 +6639,12 @@
         "reported-date": [
           "2025-09-07"
         ],
+        "secondary-impact": [
+          "The freight team matched paper waybills to replacement receipts before closing a relief consignment."
+        ],
+        "secondary-record-uuid": [
+          "402beeeb-5b4b-5859-bf62-294b788c1a8f"
+        ],
         "severity": [
           "moderate"
         ]
@@ -5819,6 +6665,10 @@
         {
           "dest-uuid": "76dc4c25-191f-5754-97a5-d4127cf61eca",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "402beeeb-5b4b-5859-bf62-294b788c1a8f",
+          "type": "affects"
         }
       ],
       "uuid": "0a4600e9-d8ea-5260-b4ac-5528bbe48c34",
@@ -5866,6 +6716,12 @@
         "reported-date": [
           "2025-09-09"
         ],
+        "secondary-impact": [
+          "The desk postponed confirming the arrival of agricultural samples while it located the new enquiry counter."
+        ],
+        "secondary-record-uuid": [
+          "95433d64-5d9d-55ba-ae85-3fbdabd2e15d"
+        ],
         "severity": [
           "moderate"
         ]
@@ -5886,6 +6742,10 @@
         {
           "dest-uuid": "48dba443-1816-5785-8d68-f9f8de235ede",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "95433d64-5d9d-55ba-ae85-3fbdabd2e15d",
+          "type": "affects"
         }
       ],
       "uuid": "871d1438-accc-5436-9b85-c206c97054d8",
@@ -5933,6 +6793,12 @@
         "reported-date": [
           "2025-09-08"
         ],
+        "secondary-impact": [
+          "The bank held a supplier guarantee review pending the manufacturer’s signed approval."
+        ],
+        "secondary-record-uuid": [
+          "40e99bc0-1cb0-5b97-b709-e1bf997df588"
+        ],
         "severity": [
           "low"
         ]
@@ -5953,6 +6819,10 @@
         {
           "dest-uuid": "9dcb62d9-f303-5807-841f-fc75154dfe92",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "40e99bc0-1cb0-5b97-b709-e1bf997df588",
+          "type": "affects"
         }
       ],
       "uuid": "472b7c24-0831-54db-bcca-fc64d9183e40",
@@ -6000,6 +6870,12 @@
         "reported-date": [
           "2025-09-19"
         ],
+        "secondary-impact": [
+          "The liaison desk deferred its relief cargo reconciliation until the port published the freight manifest."
+        ],
+        "secondary-record-uuid": [
+          "74800ce5-12f6-58bd-ad38-9b3892b76b47"
+        ],
         "severity": [
           "high"
         ]
@@ -6020,6 +6896,10 @@
         {
           "dest-uuid": "4f01c56c-4b31-5ecc-b99f-cbb676ee6fb6",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "74800ce5-12f6-58bd-ad38-9b3892b76b47",
+          "type": "affects"
         }
       ],
       "uuid": "2f2d488a-6974-5820-a998-c307f5cdf775",
@@ -6067,6 +6947,12 @@
         "reported-date": [
           "2025-09-17"
         ],
+        "secondary-impact": [
+          "Producers withdrew the market festival listing and requested a fresh timetable before scheduling coverage."
+        ],
+        "secondary-record-uuid": [
+          "4b00e992-8410-5d08-bf07-f5653ed0b256"
+        ],
         "severity": [
           "moderate"
         ]
@@ -6091,6 +6977,10 @@
         {
           "dest-uuid": "4a60f3f0-33f8-5881-a285-f15f3eac29ea",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "4b00e992-8410-5d08-bf07-f5653ed0b256",
+          "type": "affects"
         }
       ],
       "uuid": "cf32bcb0-67cd-5030-98b6-41409620ef8a",
@@ -6138,6 +7028,12 @@
         "reported-date": [
           "2025-09-17"
         ],
+        "secondary-impact": [
+          "The port liaison left a delivery dispute open while it waited for the quay’s evidence packet."
+        ],
+        "secondary-record-uuid": [
+          "61f36f5a-ea92-57c1-bc31-a8dddadf6586"
+        ],
         "severity": [
           "low"
         ]
@@ -6158,6 +7054,10 @@
         {
           "dest-uuid": "9dcb62d9-f303-5807-841f-fc75154dfe92",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "61f36f5a-ea92-57c1-bc31-a8dddadf6586",
+          "type": "affects"
         }
       ],
       "uuid": "f289df84-9828-5ab5-bf0b-7df68c00594e",
@@ -6205,6 +7105,12 @@
         "reported-date": [
           "2025-09-25"
         ],
+        "secondary-impact": [
+          "The council reissued meeting invitations and moved the water district’s public session to a new date."
+        ],
+        "secondary-record-uuid": [
+          "78f6822a-b9ff-5b28-8fb8-ffcfd8ed5076"
+        ],
         "severity": [
           "high"
         ]
@@ -6225,6 +7131,10 @@
         {
           "dest-uuid": "386ed772-591b-5024-941e-19b72de912da",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "78f6822a-b9ff-5b28-8fb8-ffcfd8ed5076",
+          "type": "affects"
         }
       ],
       "uuid": "68b44bdc-14a8-5bac-b8b8-c655d57e2b89",
@@ -6272,6 +7182,12 @@
         "reported-date": [
           "2025-09-24"
         ],
+        "secondary-impact": [
+          "The portal’s accounts team kept the carrier credit line open in its monthly service expense report."
+        ],
+        "secondary-record-uuid": [
+          "9cd9a6af-a39d-5fd0-a283-d5333581d06b"
+        ],
         "severity": [
           "high"
         ]
@@ -6292,6 +7208,10 @@
         {
           "dest-uuid": "4f01c56c-4b31-5ecc-b99f-cbb676ee6fb6",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "9cd9a6af-a39d-5fd0-a283-d5333581d06b",
+          "type": "affects"
         }
       ],
       "uuid": "aab42dfd-04fb-5192-8c1a-9cee49cf0fab",
@@ -6339,6 +7259,12 @@
         "reported-date": [
           "2025-09-26"
         ],
+        "secondary-impact": [
+          "The civil support desk reopened its transfer cost summary after the interchange revised the freight accounts."
+        ],
+        "secondary-record-uuid": [
+          "649a0848-4d0b-55d7-9f12-46d3281b36f8"
+        ],
         "severity": [
           "high"
         ]
@@ -6359,6 +7285,10 @@
         {
           "dest-uuid": "4c5b87d7-ccce-52ad-88ba-bcb7a7c85c4e",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "649a0848-4d0b-55d7-9f12-46d3281b36f8",
+          "type": "affects"
         }
       ],
       "uuid": "2fc069a1-ec57-5ac2-9457-7edcaafcc68c",
@@ -6406,6 +7336,12 @@
         "reported-date": [
           "2025-10-03"
         ],
+        "secondary-impact": [
+          "The dispensary removed the promised collection time from its patient notice and called the supplier."
+        ],
+        "secondary-record-uuid": [
+          "e0ee3b96-1eba-5d69-a944-b40d2ee61bd3"
+        ],
         "severity": [
           "low"
         ]
@@ -6430,6 +7366,10 @@
         {
           "dest-uuid": "579c1365-1b8c-5380-a7f3-88d36a270b4d",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "e0ee3b96-1eba-5d69-a944-b40d2ee61bd3",
+          "type": "affects"
         }
       ],
       "uuid": "e564bd69-bf54-54db-9eaa-9b41252f16da",
@@ -6477,6 +7417,12 @@
         "reported-date": [
           "2025-10-02"
         ],
+        "secondary-impact": [
+          "The liaison office deferred its engineering records review until the archive identified the approved report."
+        ],
+        "secondary-record-uuid": [
+          "2c7594b9-296b-5325-93bb-bd30bf0a4e7f"
+        ],
         "severity": [
           "high"
         ]
@@ -6497,6 +7443,10 @@
         {
           "dest-uuid": "38d5f08a-5cd6-550f-94b2-42d34e7b9fa1",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "2c7594b9-296b-5325-93bb-bd30bf0a4e7f",
+          "type": "affects"
         }
       ],
       "uuid": "e97f344d-bc80-54bf-9f29-57cdc4651e38",
@@ -6544,6 +7494,12 @@
         "reported-date": [
           "2025-10-03"
         ],
+        "secondary-impact": [
+          "The bank separated duplicate transport charges for customer review before posting the final account summary."
+        ],
+        "secondary-record-uuid": [
+          "0d20588a-330e-5287-b034-1bf679b552b4"
+        ],
         "severity": [
           "moderate"
         ]
@@ -6564,6 +7520,10 @@
         {
           "dest-uuid": "579c1365-1b8c-5380-a7f3-88d36a270b4d",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "0d20588a-330e-5287-b034-1bf679b552b4",
+          "type": "affects"
         }
       ],
       "uuid": "133f2705-a3fa-5073-a427-e84c5a0cb727",
@@ -6611,6 +7571,12 @@
         "reported-date": [
           "2025-10-10"
         ],
+        "secondary-impact": [
+          "Analysts left the freight contract comparison out of their regional supply review until the abstract was released."
+        ],
+        "secondary-record-uuid": [
+          "b5728c68-2215-5788-9ed2-a1f22ad2d78c"
+        ],
         "severity": [
           "moderate"
         ]
@@ -6631,6 +7597,10 @@
         {
           "dest-uuid": "d085a5da-cacf-5015-876e-312f5c2a7381",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "b5728c68-2215-5788-9ed2-a1f22ad2d78c",
+          "type": "affects"
         }
       ],
       "uuid": "d9cec7df-52bb-578d-9481-eb76d0e7ce97",
@@ -6678,6 +7648,12 @@
         "reported-date": [
           "2025-10-12"
         ],
+        "secondary-impact": [
+          "The station withheld the learning centre listing while the organiser checked programme details."
+        ],
+        "secondary-record-uuid": [
+          "352595ee-dd45-53b4-ba94-3b7d8730bc5e"
+        ],
         "severity": [
           "low"
         ]
@@ -6698,6 +7674,10 @@
         {
           "dest-uuid": "4a60f3f0-33f8-5881-a285-f15f3eac29ea",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "352595ee-dd45-53b4-ba94-3b7d8730bc5e",
+          "type": "affects"
         }
       ],
       "uuid": "4b40ae52-abb4-56da-ba79-29d746756464",
@@ -6745,6 +7725,12 @@
         "reported-date": [
           "2025-10-17"
         ],
+        "secondary-impact": [
+          "The receiving desk requested direct confirmation of the relief handoff after the harbour withdrew its announcement."
+        ],
+        "secondary-record-uuid": [
+          "a573cbcc-489f-5aeb-a913-69fb0449c7f6"
+        ],
         "severity": [
           "moderate"
         ]
@@ -6769,6 +7755,10 @@
         {
           "dest-uuid": "386ed772-591b-5024-941e-19b72de912da",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "a573cbcc-489f-5aeb-a913-69fb0449c7f6",
+          "type": "affects"
         }
       ],
       "uuid": "889b9eed-481e-5cdf-bb63-66901721fe3f",
@@ -6816,6 +7806,12 @@
         "reported-date": [
           "2025-10-23"
         ],
+        "secondary-impact": [
+          "The station removed the carrier survey excerpt from a public note on reporting coverage."
+        ],
+        "secondary-record-uuid": [
+          "eaf89ca4-3aa7-56c8-a3d3-b7114067c4df"
+        ],
         "severity": [
           "high"
         ]
@@ -6836,6 +7832,10 @@
         {
           "dest-uuid": "ea923cce-a873-542b-8625-c89a88af34a7",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "eaf89ca4-3aa7-56c8-a3d3-b7114067c4df",
+          "type": "affects"
         }
       ],
       "uuid": "bc79653f-b7b1-5dd2-ae16-6e4288581d67",
@@ -6883,6 +7883,12 @@
         "reported-date": [
           "2025-10-21"
         ],
+        "secondary-impact": [
+          "The supplier records team deferred acceptance of the chip documentation until it received replacement summaries."
+        ],
+        "secondary-record-uuid": [
+          "9e8f89c5-62b2-54e7-92ec-104eddc7f276"
+        ],
         "severity": [
           "moderate"
         ]
@@ -6907,6 +7913,10 @@
         {
           "dest-uuid": "9dcb62d9-f303-5807-841f-fc75154dfe92",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "9e8f89c5-62b2-54e7-92ec-104eddc7f276",
+          "type": "affects"
         }
       ],
       "uuid": "e6f7c44c-5dfc-5d24-9c33-203f120f29be",
@@ -6954,6 +7964,12 @@
         "reported-date": [
           "2025-10-19"
         ],
+        "secondary-impact": [
+          "The timing desk withdrew its local advisory digest and requested a replacement notice from Waymark."
+        ],
+        "secondary-record-uuid": [
+          "12571858-c6d1-564e-9795-8feb519cd599"
+        ],
         "severity": [
           "high"
         ]
@@ -6978,6 +7994,10 @@
         {
           "dest-uuid": "386ed772-591b-5024-941e-19b72de912da",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "12571858-c6d1-564e-9795-8feb519cd599",
+          "type": "affects"
         }
       ],
       "uuid": "180dfb29-fef2-5c70-a808-23a189b1059f",
@@ -7025,6 +8045,12 @@
         "reported-date": [
           "2025-10-20"
         ],
+        "secondary-impact": [
+          "Staff delayed circulating a navigation summary until the bulletin author could be verified."
+        ],
+        "secondary-record-uuid": [
+          "d1346620-7683-58d8-9242-40051fd8ea8c"
+        ],
         "severity": [
           "high"
         ]
@@ -7045,6 +8071,10 @@
         {
           "dest-uuid": "11eb6379-efcb-55ee-8fb8-6d28b87adb1c",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "d1346620-7683-58d8-9242-40051fd8ea8c",
+          "type": "affects"
         }
       ],
       "uuid": "4725f89e-5580-52cc-af91-9894e76e0816",
@@ -7092,6 +8122,12 @@
         "reported-date": [
           "2025-10-29"
         ],
+        "secondary-impact": [
+          "The desk marked the quay capacity estimate incomplete because the survey appendix was missing."
+        ],
+        "secondary-record-uuid": [
+          "ff8048f6-be96-52c1-bddc-ad5e5a71afc7"
+        ],
         "severity": [
           "moderate"
         ]
@@ -7116,6 +8152,10 @@
         {
           "dest-uuid": "9dcb62d9-f303-5807-841f-fc75154dfe92",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "ff8048f6-be96-52c1-bddc-ad5e5a71afc7",
+          "type": "affects"
         }
       ],
       "uuid": "94074069-a328-5ff7-af01-b96728b7a5d7",
@@ -7163,6 +8203,12 @@
         "reported-date": [
           "2025-10-27"
         ],
+        "secondary-impact": [
+          "The stores office held a satellite service renewal for review of the conflicting contract dates."
+        ],
+        "secondary-record-uuid": [
+          "8a6b5411-9044-5185-ac39-6ad030d81376"
+        ],
         "severity": [
           "moderate"
         ]
@@ -7183,6 +8229,10 @@
         {
           "dest-uuid": "35f86fc5-eda9-5eef-ada3-473e0aea7954",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "8a6b5411-9044-5185-ac39-6ad030d81376",
+          "type": "affects"
         }
       ],
       "uuid": "79ee5ace-ec65-577d-983e-ad42b4b0776e",
@@ -7230,6 +8280,12 @@
         "reported-date": [
           "2025-11-04"
         ],
+        "secondary-impact": [
+          "The depot deferred matching incoming power supply receipts to the frozen equipment invoices."
+        ],
+        "secondary-record-uuid": [
+          "847b8698-401c-54f5-8fa3-c8a9bec70d26"
+        ],
         "severity": [
           "moderate"
         ]
@@ -7254,6 +8310,10 @@
         {
           "dest-uuid": "579c1365-1b8c-5380-a7f3-88d36a270b4d",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "847b8698-401c-54f5-8fa3-c8a9bec70d26",
+          "type": "affects"
         }
       ],
       "uuid": "4f5732d0-c956-5c22-8748-d9774c720393",
@@ -7301,6 +8361,12 @@
         "reported-date": [
           "2025-11-08"
         ],
+        "secondary-impact": [
+          "The producer released a reserved interview slot when the learning centre could not confirm its booking."
+        ],
+        "secondary-record-uuid": [
+          "17b5ae6b-03bf-5297-af55-b6f47c53bc66"
+        ],
         "severity": [
           "moderate"
         ]
@@ -7321,6 +8387,10 @@
         {
           "dest-uuid": "48dba443-1816-5785-8d68-f9f8de235ede",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "17b5ae6b-03bf-5297-af55-b6f47c53bc66",
+          "type": "affects"
         }
       ],
       "uuid": "1c3e80f3-39ad-525a-9682-77751550bb75",
@@ -7368,6 +8438,12 @@
         "reported-date": [
           "2025-11-06"
         ],
+        "secondary-impact": [
+          "The purchasing desk held its supplier newsletter until it could verify the coating circular."
+        ],
+        "secondary-record-uuid": [
+          "498553df-c9fb-5b9f-8694-38851604379e"
+        ],
         "severity": [
           "moderate"
         ]
@@ -7392,6 +8468,10 @@
         {
           "dest-uuid": "386ed772-591b-5024-941e-19b72de912da",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "498553df-c9fb-5b9f-8694-38851604379e",
+          "type": "affects"
         }
       ],
       "uuid": "6ec81128-ca80-535f-ae88-f78732d9ef7c",
@@ -7439,6 +8519,12 @@
         "reported-date": [
           "2025-11-13"
         ],
+        "secondary-impact": [
+          "The liaison desk postponed comparing its reference station observations with the withheld coverage study."
+        ],
+        "secondary-record-uuid": [
+          "3fdc8b9b-8698-5bd7-80f7-496b68af26ac"
+        ],
         "severity": [
           "low"
         ]
@@ -7459,6 +8545,10 @@
         {
           "dest-uuid": "9dcb62d9-f303-5807-841f-fc75154dfe92",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "3fdc8b9b-8698-5bd7-80f7-496b68af26ac",
+          "type": "affects"
         }
       ],
       "uuid": "d434bf19-ec56-57e6-8259-f99fe7027a1b",
@@ -7506,6 +8596,12 @@
         "reported-date": [
           "2025-11-14"
         ],
+        "secondary-impact": [
+          "The neighbourhood desk removed both proposed forum dates from the public calendar pending confirmation."
+        ],
+        "secondary-record-uuid": [
+          "727d11b6-e32b-52c2-bff9-b25264e47503"
+        ],
         "severity": [
           "moderate"
         ]
@@ -7526,6 +8622,10 @@
         {
           "dest-uuid": "4b5e2647-efc7-5d42-92d4-889d67fef590",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "affects"
         }
       ],
       "uuid": "fb17d117-83e3-5ff3-a83c-52cbb6a04ae5",
@@ -7573,6 +8673,12 @@
         "reported-date": [
           "2025-11-14"
         ],
+        "secondary-impact": [
+          "The editor withheld a communications feature until the relay operator settled the authorship dispute."
+        ],
+        "secondary-record-uuid": [
+          "62de9b42-42b7-566c-8cde-d80cd08fd624"
+        ],
         "severity": [
           "moderate"
         ]
@@ -7593,6 +8699,10 @@
         {
           "dest-uuid": "9dcb62d9-f303-5807-841f-fc75154dfe92",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "62de9b42-42b7-566c-8cde-d80cd08fd624",
+          "type": "affects"
         }
       ],
       "uuid": "3da2c4dd-dd7d-5e3a-9782-b6a2f0f66367",
@@ -7640,6 +8750,12 @@
         "reported-date": [
           "2025-11-17"
         ],
+        "secondary-impact": [
+          "The passenger desk postponed publishing updated navigation guidance for ferry users until the distribution notice arrived."
+        ],
+        "secondary-record-uuid": [
+          "a6a29bca-7989-509d-a8dc-d112e18747e6"
+        ],
         "severity": [
           "moderate"
         ]
@@ -7660,6 +8776,10 @@
         {
           "dest-uuid": "579c1365-1b8c-5380-a7f3-88d36a270b4d",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "a6a29bca-7989-509d-a8dc-d112e18747e6",
+          "type": "affects"
         }
       ],
       "uuid": "25688d78-0064-5af4-8e06-b23d50c58414",
@@ -7707,6 +8827,12 @@
         "reported-date": [
           "2025-11-16"
         ],
+        "secondary-impact": [
+          "The airlift liaison revised its briefing agenda to exclude the recalled ground logistics review."
+        ],
+        "secondary-record-uuid": [
+          "600faa07-27bc-5260-b4db-2b43498f0c7a"
+        ],
         "severity": [
           "low"
         ]
@@ -7731,6 +8857,10 @@
         {
           "dest-uuid": "35f86fc5-eda9-5eef-ada3-473e0aea7954",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "600faa07-27bc-5260-b4db-2b43498f0c7a",
+          "type": "affects"
         }
       ],
       "uuid": "1708977e-b9e8-5a0d-ac5a-ec13fca9e1f8",
@@ -7778,6 +8908,12 @@
         "reported-date": [
           "2025-11-21"
         ],
+        "secondary-impact": [
+          "Staff took down a disputed water district notice and requested verified wording for residents."
+        ],
+        "secondary-record-uuid": [
+          "897e79a4-6495-54a5-87e2-cda8a8b82782"
+        ],
         "severity": [
           "moderate"
         ]
@@ -7798,6 +8934,10 @@
         {
           "dest-uuid": "386ed772-591b-5024-941e-19b72de912da",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "897e79a4-6495-54a5-87e2-cda8a8b82782",
+          "type": "affects"
         }
       ],
       "uuid": "e6ff2cfc-d3f5-5419-a693-b941a83c4716",
@@ -7845,6 +8985,12 @@
         "reported-date": [
           "2025-11-27"
         ],
+        "secondary-impact": [
+          "The council deferred closing an equipment purchase claim until the supplier confirmed the junction fee refund."
+        ],
+        "secondary-record-uuid": [
+          "bbd88adf-0be2-553e-86f1-68d2776c4b2d"
+        ],
         "severity": [
           "moderate"
         ]
@@ -7865,6 +9011,10 @@
         {
           "dest-uuid": "dcdc2af5-e810-515b-bccb-f489bf57cd32",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "bbd88adf-0be2-553e-86f1-68d2776c4b2d",
+          "type": "affects"
         }
       ],
       "uuid": "9a9d2def-256d-57a1-88e7-50febddcd073",
@@ -7912,6 +9062,12 @@
         "reported-date": [
           "2025-11-28"
         ],
+        "secondary-impact": [
+          "Analysts held their review of maritime reporting delays because the archive could not confirm original issue dates."
+        ],
+        "secondary-record-uuid": [
+          "0daab841-7ad4-5be1-8c43-93b701771504"
+        ],
         "severity": [
           "moderate"
         ]
@@ -7932,6 +9088,10 @@
         {
           "dest-uuid": "386ed772-591b-5024-941e-19b72de912da",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "0daab841-7ad4-5be1-8c43-93b701771504",
+          "type": "affects"
         }
       ],
       "uuid": "7477207a-90e2-5225-aefb-7c410743d17d",
@@ -7979,6 +9139,12 @@
         "reported-date": [
           "2025-12-03"
         ],
+        "secondary-impact": [
+          "The desk postponed updating a road freight forecast until it could check the navigation service logistics brief."
+        ],
+        "secondary-record-uuid": [
+          "6831c413-fdf6-5fcd-9fd4-a862843ca03f"
+        ],
         "severity": [
           "moderate"
         ]
@@ -8003,6 +9169,10 @@
         {
           "dest-uuid": "9dcb62d9-f303-5807-841f-fc75154dfe92",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "6831c413-fdf6-5fcd-9fd4-a862843ca03f",
+          "type": "affects"
         }
       ],
       "uuid": "f1c4729e-386d-56dc-abd6-f7d45794c9fd",
@@ -8050,6 +9220,12 @@
         "reported-date": [
           "2025-12-08"
         ],
+        "secondary-impact": [
+          "The service desk kept its existing winter collection guidance while awaiting the quay’s communications study."
+        ],
+        "secondary-record-uuid": [
+          "a191b662-691d-588e-a6c0-08af403a1e5c"
+        ],
         "severity": [
           "moderate"
         ]
@@ -8070,6 +9246,10 @@
         {
           "dest-uuid": "66363f67-8979-51a2-9c2a-6f56be92fc95",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "a191b662-691d-588e-a6c0-08af403a1e5c",
+          "type": "affects"
         }
       ],
       "uuid": "51182ff2-700e-55ee-bcad-05eb12785bec",
@@ -8117,6 +9297,12 @@
         "reported-date": [
           "2025-12-09"
         ],
+        "secondary-impact": [
+          "The reserve deferred updating navigation guidance in its relief dispatch handbook pending the emergency review."
+        ],
+        "secondary-record-uuid": [
+          "678d3541-3b8d-577c-bf09-636e05d8ddf6"
+        ],
         "severity": [
           "moderate"
         ]
@@ -8137,6 +9323,10 @@
         {
           "dest-uuid": "1f520945-e182-5c45-9303-d03844a7759b",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "678d3541-3b8d-577c-bf09-636e05d8ddf6",
+          "type": "affects"
         }
       ],
       "uuid": "eee3bda5-e865-5d70-8321-ad6735f638f9",
@@ -8184,6 +9374,12 @@
         "reported-date": [
           "2025-12-15"
         ],
+        "secondary-impact": [
+          "The credit desk requested a fresh supplier statement before completing a customer’s trade finance review."
+        ],
+        "secondary-record-uuid": [
+          "a1e358f9-9aab-5aec-bfbe-40b7b4bcc226"
+        ],
         "severity": [
           "high"
         ]
@@ -8204,11 +9400,15 @@
         {
           "dest-uuid": "11eb6379-efcb-55ee-8fb8-6d28b87adb1c",
           "type": "associated-with"
+        },
+        {
+          "dest-uuid": "a1e358f9-9aab-5aec-bfbe-40b7b4bcc226",
+          "type": "affects"
         }
       ],
       "uuid": "3aae66ac-e569-576b-b59c-a2f6509f93d9",
       "value": "INC-2025-0120 · Supplier announcement recalled"
     }
   ],
-  "version": 1
+  "version": 2
 }
