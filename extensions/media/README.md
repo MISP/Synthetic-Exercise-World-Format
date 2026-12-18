@@ -6,6 +6,8 @@ Two newsrooms receive clearance notices. Both carry receipt H17. One appears und
 
 The 2025 exercise includes **12 companies operating 12 outlets across all ten countries**. Sixteen newsroom leads connect to existing cyber incidents. Some reviews uncover coordinated disinformation, others find an honest mistake or an unsupported allegation. A correct story can also come under pressure.
 
+The [social media exercise](../social-media/README.md) pairs each lead with an account on a fictional platform. [Compare the H17 accounts](../../relationships/social.html?case=SR-04) to see when the investigators can link a profile to a campaign and when they can name an operator.
+
 ## Work the desk
 
 Start with **Show facilitator findings** cleared. Search for a case, phrase, receipt or incident. Select a lead to inspect the newsroom observation, original incident, available CTI report and company relationships. The supply contracts and cultural features are background shared throughout the exercise.

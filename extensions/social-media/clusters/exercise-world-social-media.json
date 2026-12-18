@@ -1,0 +1,2318 @@
+{
+  "authors": [
+    "MISP Project"
+  ],
+  "category": "context",
+  "description": "Fictional platforms, influencers, newsroom accounts and account reviews on Nacre. Separate evidence records support identity checks, disinformation campaign links and threat actor attribution.",
+  "name": "Synthetic Exercise World - Social Media",
+  "source": "https://github.com/MISP/Synthetic-Exercise-World-Format",
+  "type": "exercise-world-social-media",
+  "uuid": "93fb71fb-1926-5774-b5e7-856317c3c199",
+  "values": [
+    {
+      "description": "Neighbourhood desks keep dated copies of announcements and corrections.",
+      "meta": {
+        "entity-type": [
+          "social-platform"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "medium": [
+          "Local forums"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SP-01"
+        ]
+      },
+      "related": [],
+      "uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+      "value": "SP-01 · Tidefolio"
+    },
+    {
+      "description": "Creators publish short programmes alongside a directory of participating studios.",
+      "meta": {
+        "entity-type": [
+          "social-platform"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "medium": [
+          "Short video"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SP-02"
+        ]
+      },
+      "related": [],
+      "uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+      "value": "SP-02 · LumaLoop"
+    },
+    {
+      "description": "Radio partners and independent presenters share interviews and listening notes.",
+      "meta": {
+        "entity-type": [
+          "social-platform"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "medium": [
+          "Audio"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SP-03"
+        ]
+      },
+      "related": [],
+      "uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+      "value": "SP-03 · Reedcast"
+    },
+    {
+      "description": "Publishers and contributors maintain separate channels for articles and updates.",
+      "meta": {
+        "entity-type": [
+          "social-platform"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "medium": [
+          "News feeds"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SP-04"
+        ]
+      },
+      "related": [],
+      "uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+      "value": "SP-04 · Inkrelay"
+    },
+    {
+      "description": "Studio historian commissioned by QuantumMatrix Labs for Equator Wire. A feature on studio recordings mentions Ruvellith.",
+      "meta": {
+        "entity-type": [
+          "influencer"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SI-01"
+        ],
+        "specialty": [
+          "Studio historian"
+        ],
+        "topic": [
+          "studio recordings"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "81cde7f9-9f52-5fa6-b143-b0f77079ca64",
+          "type": "business-relations"
+        },
+        {
+          "dest-uuid": "680912c7-04d6-5069-8ec5-a3ed6c3fc2da",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "f207e496-6fe4-5b54-a4a0-cf821e9232fe",
+      "value": "SI-01 · Iria Venn"
+    },
+    {
+      "description": "Directory entry for Equator Wire on Tidefolio. The operator confirmed this account before the exercise year.",
+      "meta": {
+        "entity-type": [
+          "registered-account"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SN-01"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "81cde7f9-9f52-5fa6-b143-b0f77079ca64",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "a5d58133-b336-5c1f-ba46-1861ac2c0675",
+          "type": "represents"
+        }
+      ],
+      "uuid": "8979b1d5-3c3b-52f9-b498-1fa2b84ca369",
+      "value": "SN-01 · Equator Wire"
+    },
+    {
+      "description": "Directory entry for Iria Venn on Reedcast. The operator confirmed this account before the exercise year.",
+      "meta": {
+        "entity-type": [
+          "registered-account"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SC-01"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "f207e496-6fe4-5b54-a4a0-cf821e9232fe",
+          "type": "operated-by"
+        }
+      ],
+      "uuid": "0b22da80-799e-5aec-a184-7fe9acaa0fdc",
+      "value": "SC-01 · Iria Venn"
+    },
+    {
+      "description": "Journal reader commissioned by QuantumNimbus Labs for Orchard FM. A feature on spoken essays mentions Talmurevi Accord.",
+      "meta": {
+        "entity-type": [
+          "influencer"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SI-02"
+        ],
+        "specialty": [
+          "Journal reader"
+        ],
+        "topic": [
+          "spoken essays"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "84404473-4eab-5392-8874-d2b89469f6af",
+          "type": "business-relations"
+        },
+        {
+          "dest-uuid": "538e1d1e-200b-5f2f-810f-0fef808e51d7",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "1fcb82b6-0c51-571f-869f-3e7a1865c0c2",
+      "value": "SI-02 · Miro Talen"
+    },
+    {
+      "description": "Directory entry for Orchard FM on LumaLoop. The operator confirmed this account before the exercise year.",
+      "meta": {
+        "entity-type": [
+          "registered-account"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SN-02"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "84404473-4eab-5392-8874-d2b89469f6af",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "352595ee-dd45-53b4-ba94-3b7d8730bc5e",
+          "type": "represents"
+        }
+      ],
+      "uuid": "2227a6ab-045a-594a-b44e-163a517503f6",
+      "value": "SN-02 · Orchard FM"
+    },
+    {
+      "description": "Directory entry for Miro Talen on Inkrelay. The operator confirmed this account before the exercise year.",
+      "meta": {
+        "entity-type": [
+          "registered-account"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SC-02"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "1fcb82b6-0c51-571f-869f-3e7a1865c0c2",
+          "type": "operated-by"
+        }
+      ],
+      "uuid": "0a767d7b-afb5-5b40-8595-f91ff3a93337",
+      "value": "SC-02 · Miro Talen"
+    },
+    {
+      "description": "Film archivist commissioned by QuantumBeacon Labs for Southlight TV. A feature on home movies mentions Dresquelli.",
+      "meta": {
+        "entity-type": [
+          "influencer"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SI-03"
+        ],
+        "specialty": [
+          "Film archivist"
+        ],
+        "topic": [
+          "home movies"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c48566ae-df90-54a6-baa5-dfe5d3f07b89",
+          "type": "business-relations"
+        },
+        {
+          "dest-uuid": "07a7abc3-bff1-5d89-8b56-730471bf4144",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "1ff60082-b858-5624-8e89-fda6de9664bd",
+      "value": "SI-03 · Ena Quill"
+    },
+    {
+      "description": "Directory entry for Southlight TV on Reedcast. The operator confirmed this account before the exercise year.",
+      "meta": {
+        "entity-type": [
+          "registered-account"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SN-03"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "c48566ae-df90-54a6-baa5-dfe5d3f07b89",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "af2d8033-bdce-5f89-8f3b-40f68dcec1c3",
+          "type": "represents"
+        }
+      ],
+      "uuid": "1af840da-7088-5c7c-a5a8-967141997f39",
+      "value": "SN-03 · Southlight TV"
+    },
+    {
+      "description": "Directory entry for Ena Quill on Tidefolio. The operator confirmed this account before the exercise year.",
+      "meta": {
+        "entity-type": [
+          "registered-account"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SC-03"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "1ff60082-b858-5624-8e89-fda6de9664bd",
+          "type": "operated-by"
+        }
+      ],
+      "uuid": "9d07272a-3c6c-5b3a-96b8-03efb6428250",
+      "value": "SC-03 · Ena Quill"
+    },
+    {
+      "description": "Market photographer commissioned by Northline Press for Northline Daily. A feature on winter markets mentions Kelmorathi.",
+      "meta": {
+        "entity-type": [
+          "influencer"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SI-04"
+        ],
+        "specialty": [
+          "Market photographer"
+        ],
+        "topic": [
+          "winter markets"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "5dbc40a5-1fc8-5864-89e4-3b62b24b675f",
+          "type": "business-relations"
+        },
+        {
+          "dest-uuid": "be6a7554-636b-5855-b93d-da3ef3ebde7e",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "9ed652e6-ac9c-51df-a384-ae05f9dea114",
+      "value": "SI-04 · Oren Vask"
+    },
+    {
+      "description": "Directory entry for Northline Daily on Inkrelay. The operator confirmed this account before the exercise year.",
+      "meta": {
+        "entity-type": [
+          "registered-account"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SN-04"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "5dbc40a5-1fc8-5864-89e4-3b62b24b675f",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "1cf21a4f-2c30-5eac-8ae8-dd03d2a9c190",
+          "type": "represents"
+        }
+      ],
+      "uuid": "a656ff97-5d20-5f1d-8ab8-94e40540929a",
+      "value": "SN-04 · Northline Daily"
+    },
+    {
+      "description": "Directory entry for Oren Vask on LumaLoop. The operator confirmed this account before the exercise year.",
+      "meta": {
+        "entity-type": [
+          "registered-account"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SC-04"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "9ed652e6-ac9c-51df-a384-ae05f9dea114",
+          "type": "operated-by"
+        }
+      ],
+      "uuid": "cbeed293-671e-5ede-9967-fd3276779480",
+      "value": "SC-04 · Oren Vask"
+    },
+    {
+      "description": "Book arts critic commissioned by Basin Ledger Group for Ledger Review. A feature on apprenticeships mentions Pelluvori.",
+      "meta": {
+        "entity-type": [
+          "influencer"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SI-05"
+        ],
+        "specialty": [
+          "Book arts critic"
+        ],
+        "topic": [
+          "apprenticeships"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "8c36c72e-41cd-5256-80c5-ad5e87b5f94f",
+          "type": "business-relations"
+        },
+        {
+          "dest-uuid": "6c17dafb-f73e-5a6e-827e-28d487b51fd0",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "a940679c-724d-5f7e-ba79-40d6d5099eda",
+      "value": "SI-05 · Lira Penn"
+    },
+    {
+      "description": "Directory entry for Ledger Review on Tidefolio. The operator confirmed this account before the exercise year.",
+      "meta": {
+        "entity-type": [
+          "registered-account"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SN-05"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "8c36c72e-41cd-5256-80c5-ad5e87b5f94f",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "a48a1dc0-b695-589b-90fb-92bec43ebcc6",
+          "type": "represents"
+        }
+      ],
+      "uuid": "2d5c1494-34e3-51b7-87a0-88c79977999e",
+      "value": "SN-05 · Ledger Review"
+    },
+    {
+      "description": "Directory entry for Lira Penn on Reedcast. The operator confirmed this account before the exercise year.",
+      "meta": {
+        "entity-type": [
+          "registered-account"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SC-05"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "a940679c-724d-5f7e-ba79-40d6d5099eda",
+          "type": "operated-by"
+        }
+      ],
+      "uuid": "25efcb96-b3cb-5d5e-9b98-a9bd5bb872ff",
+      "value": "SC-05 · Lira Penn"
+    },
+    {
+      "description": "Sound artist commissioned by Cairn Public Media for Cairn Radio. A feature on listening gatherings mentions Qoriveth Vigils.",
+      "meta": {
+        "entity-type": [
+          "influencer"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SI-06"
+        ],
+        "specialty": [
+          "Sound artist"
+        ],
+        "topic": [
+          "listening gatherings"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "0be174f7-fafc-528a-83d7-5487315e7113",
+          "type": "business-relations"
+        },
+        {
+          "dest-uuid": "5ae1cb56-25c0-5dcb-bc72-63a1640b753e",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "2e0c1ffa-1b64-5497-8e5b-2fd3c5a2ce37",
+      "value": "SI-06 · Nilo Cair"
+    },
+    {
+      "description": "Directory entry for Cairn Radio on LumaLoop. The operator confirmed this account before the exercise year.",
+      "meta": {
+        "entity-type": [
+          "registered-account"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SN-06"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "0be174f7-fafc-528a-83d7-5487315e7113",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "da22d6b6-7dfa-5c54-81f5-33924ca5a7b6",
+          "type": "represents"
+        }
+      ],
+      "uuid": "77867e82-70fe-5487-8207-c553c3353616",
+      "value": "SN-06 · Cairn Radio"
+    },
+    {
+      "description": "Directory entry for Nilo Cair on Inkrelay. The operator confirmed this account before the exercise year.",
+      "meta": {
+        "entity-type": [
+          "registered-account"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SC-06"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "2e0c1ffa-1b64-5497-8e5b-2fd3c5a2ce37",
+          "type": "operated-by"
+        }
+      ],
+      "uuid": "6cfcafbd-f758-5f5b-aec1-7d1f03175c3b",
+      "value": "SC-06 · Nilo Cair"
+    },
+    {
+      "description": "Island guide commissioned by Sound House Media for Island Record. A feature on quiet places mentions Uldemori Reflection.",
+      "meta": {
+        "entity-type": [
+          "influencer"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SI-07"
+        ],
+        "specialty": [
+          "Island guide"
+        ],
+        "topic": [
+          "quiet places"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "6f90af2c-9698-510b-930a-358664b3de78",
+          "type": "business-relations"
+        },
+        {
+          "dest-uuid": "0f69e543-b1de-58f8-904b-f82f229147a8",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "a4ffb6e4-7d6e-5b16-a199-39f5278776e9",
+      "value": "SI-07 · Tavi Senn"
+    },
+    {
+      "description": "Directory entry for Island Record on Reedcast. The operator confirmed this account before the exercise year.",
+      "meta": {
+        "entity-type": [
+          "registered-account"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SN-07"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "6f90af2c-9698-510b-930a-358664b3de78",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "abb4d69b-68b3-58c6-935f-27355ddbcbfc",
+          "type": "represents"
+        }
+      ],
+      "uuid": "affc85f3-d0c4-5f5d-8a81-a7574d6a3bdc",
+      "value": "SN-07 · Island Record"
+    },
+    {
+      "description": "Directory entry for Tavi Senn on Tidefolio. The operator confirmed this account before the exercise year.",
+      "meta": {
+        "entity-type": [
+          "registered-account"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SC-07"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "a4ffb6e4-7d6e-5b16-a199-39f5278776e9",
+          "type": "operated-by"
+        }
+      ],
+      "uuid": "4ac0267d-d8bd-5be1-9d04-f7a6006945d0",
+      "value": "SC-07 · Tavi Senn"
+    },
+    {
+      "description": "Music columnist commissioned by Longmile Publishing for Steppe Post. A feature on touring musicians mentions Othrenuvi.",
+      "meta": {
+        "entity-type": [
+          "influencer"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SI-08"
+        ],
+        "specialty": [
+          "Music columnist"
+        ],
+        "topic": [
+          "touring musicians"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "0d384e2c-579f-5357-92e4-9c72cc48d3ab",
+          "type": "business-relations"
+        },
+        {
+          "dest-uuid": "8728cd90-dcf8-576e-b8c5-c4f95bc153c8",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "c6190c6b-b9c8-5d2a-ad36-46e36acecfa7",
+      "value": "SI-08 · Vela Marr"
+    },
+    {
+      "description": "Directory entry for Steppe Post on Inkrelay. The operator confirmed this account before the exercise year.",
+      "meta": {
+        "entity-type": [
+          "registered-account"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SN-08"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "0d384e2c-579f-5357-92e4-9c72cc48d3ab",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "7e7f6dd0-eb88-517b-8987-cb133b13dbee",
+          "type": "represents"
+        }
+      ],
+      "uuid": "a564b34e-d6f9-5ffb-b4d7-d1c6919e3bcf",
+      "value": "SN-08 · Steppe Post"
+    },
+    {
+      "description": "Directory entry for Vela Marr on LumaLoop. The operator confirmed this account before the exercise year.",
+      "meta": {
+        "entity-type": [
+          "registered-account"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SC-08"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "c6190c6b-b9c8-5d2a-ad36-46e36acecfa7",
+          "type": "operated-by"
+        }
+      ],
+      "uuid": "f2708d8d-4dfa-5cd6-8c1c-d2627fa92b4c",
+      "value": "SC-08 · Vela Marr"
+    },
+    {
+      "description": "Rail historian commissioned by Crossway Audio for Junction FM. A feature on rail journeys mentions Dresquelli.",
+      "meta": {
+        "entity-type": [
+          "influencer"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SI-09"
+        ],
+        "specialty": [
+          "Rail historian"
+        ],
+        "topic": [
+          "rail journeys"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "6f3fab65-d7f9-5953-ab61-984100245056",
+          "type": "business-relations"
+        },
+        {
+          "dest-uuid": "07a7abc3-bff1-5d89-8b56-730471bf4144",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "43692b30-faeb-5720-b3da-e057bfd3509c",
+      "value": "SI-09 · Fenn Ori"
+    },
+    {
+      "description": "Directory entry for Junction FM on Tidefolio. The operator confirmed this account before the exercise year.",
+      "meta": {
+        "entity-type": [
+          "registered-account"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SN-09"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "6f3fab65-d7f9-5953-ab61-984100245056",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "17b5ae6b-03bf-5297-af55-b6f47c53bc66",
+          "type": "represents"
+        }
+      ],
+      "uuid": "a57841e5-eb98-5a0a-802e-4e6a161bbd85",
+      "value": "SN-09 · Junction FM"
+    },
+    {
+      "description": "Directory entry for Fenn Ori on Reedcast. The operator confirmed this account before the exercise year.",
+      "meta": {
+        "entity-type": [
+          "registered-account"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SC-09"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "43692b30-faeb-5720-b3da-e057bfd3509c",
+          "type": "operated-by"
+        }
+      ],
+      "uuid": "9180b056-e887-5fd2-873b-da6b0a959e02",
+      "value": "SC-09 · Fenn Ori"
+    },
+    {
+      "description": "Port correspondent commissioned by Estuary Bulletin Co for Delta Dispatch. A feature on dockside memoirs mentions Talmurevi Accord.",
+      "meta": {
+        "entity-type": [
+          "influencer"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SI-10"
+        ],
+        "specialty": [
+          "Port correspondent"
+        ],
+        "topic": [
+          "dockside memoirs"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "82b6ef48-0691-5c54-bea3-317b2abb53f7",
+          "type": "business-relations"
+        },
+        {
+          "dest-uuid": "538e1d1e-200b-5f2f-810f-0fef808e51d7",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "f4270531-67d5-5943-8fdc-1a2983d44314",
+      "value": "SI-10 · Kiri Vale"
+    },
+    {
+      "description": "Directory entry for Delta Dispatch on LumaLoop. The operator confirmed this account before the exercise year.",
+      "meta": {
+        "entity-type": [
+          "registered-account"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SN-10"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "82b6ef48-0691-5c54-bea3-317b2abb53f7",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "0d51b18c-cce0-5200-ad6f-20928c896b88",
+          "type": "represents"
+        }
+      ],
+      "uuid": "6dd62411-aa00-5cf8-9a43-c06fe95b88b4",
+      "value": "SN-10 · Delta Dispatch"
+    },
+    {
+      "description": "Directory entry for Kiri Vale on Inkrelay. The operator confirmed this account before the exercise year.",
+      "meta": {
+        "entity-type": [
+          "registered-account"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SC-10"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "f4270531-67d5-5943-8fdc-1a2983d44314",
+          "type": "operated-by"
+        }
+      ],
+      "uuid": "1b89b64f-6e51-50e6-b5bc-fa0e58a4f39e",
+      "value": "SC-10 · Kiri Vale"
+    },
+    {
+      "description": "Calendar editor commissioned by Breakwater Studios for Quay TV. A feature on local calendars mentions Nethavell Cycle.",
+      "meta": {
+        "entity-type": [
+          "influencer"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SI-11"
+        ],
+        "specialty": [
+          "Calendar editor"
+        ],
+        "topic": [
+          "local calendars"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "69a98d2d-ddca-5dd3-b9e0-c9367758d778",
+          "type": "business-relations"
+        },
+        {
+          "dest-uuid": "838fd585-e142-5128-8624-b7a96858802b",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "648f3fe4-4f5c-51b8-8fdc-f5667b8e8a35",
+      "value": "SI-11 · Rian Pell"
+    },
+    {
+      "description": "Directory entry for Quay TV on Reedcast. The operator confirmed this account before the exercise year.",
+      "meta": {
+        "entity-type": [
+          "registered-account"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SN-11"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "69a98d2d-ddca-5dd3-b9e0-c9367758d778",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "4b00e992-8410-5d08-bf07-f5653ed0b256",
+          "type": "represents"
+        }
+      ],
+      "uuid": "4352c3ea-cb40-50bd-a52a-137b70264b9f",
+      "value": "SN-11 · Quay TV"
+    },
+    {
+      "description": "Directory entry for Rian Pell on Tidefolio. The operator confirmed this account before the exercise year.",
+      "meta": {
+        "entity-type": [
+          "registered-account"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SC-11"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "648f3fe4-4f5c-51b8-8fdc-f5667b8e8a35",
+          "type": "operated-by"
+        }
+      ],
+      "uuid": "97163598-6cdc-5534-84e7-c48c6c8eb20f",
+      "value": "SC-11 · Rian Pell"
+    },
+    {
+      "description": "Illustrator commissioned by Icebridge Cooperative for Polar Journal. A feature on polar trade mentions Auvessari.",
+      "meta": {
+        "entity-type": [
+          "influencer"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SI-12"
+        ],
+        "specialty": [
+          "Illustrator"
+        ],
+        "topic": [
+          "polar trade"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "41360239-68e0-5f74-a0cd-4a4acd307d39",
+          "type": "business-relations"
+        },
+        {
+          "dest-uuid": "342804d6-7d13-5834-a578-f65bb98af29c",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "e1621f18-f383-55ca-8947-f3d0b388b3ef",
+      "value": "SI-12 · Sula Evin"
+    },
+    {
+      "description": "Directory entry for Polar Journal on Inkrelay. The operator confirmed this account before the exercise year.",
+      "meta": {
+        "entity-type": [
+          "registered-account"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SN-12"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "41360239-68e0-5f74-a0cd-4a4acd307d39",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "62de9b42-42b7-566c-8cde-d80cd08fd624",
+          "type": "represents"
+        }
+      ],
+      "uuid": "45bf6411-e24d-521f-a32b-952ee41f2b0f",
+      "value": "SN-12 · Polar Journal"
+    },
+    {
+      "description": "Directory entry for Sula Evin on LumaLoop. The operator confirmed this account before the exercise year.",
+      "meta": {
+        "entity-type": [
+          "registered-account"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SC-12"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "e1621f18-f383-55ca-8947-f3d0b388b3ef",
+          "type": "operated-by"
+        }
+      ],
+      "uuid": "40426bd9-5d24-52b1-92a6-b6bee4130551",
+      "value": "SC-12 · Sula Evin"
+    },
+    {
+      "description": "An interview index appears under the studio historian’s name.",
+      "meta": {
+        "authenticity": [
+          "fake"
+        ],
+        "decision-date": [
+          "2025-01-13"
+        ],
+        "entity-type": [
+          "reviewed-account"
+        ],
+        "evidence": [
+          "The historian disowns the profile. The platform confirms a copied byline. No evidence connects it to the transcript error."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-01-11"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SR-01"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "0b22da80-799e-5aec-a184-7fe9acaa0fdc",
+          "type": "related-to"
+        },
+        {
+          "dest-uuid": "2c420d71-1d31-5fc0-b861-0534e2fef012",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "f207e496-6fe4-5b54-a4a0-cf821e9232fe",
+          "type": "impersonates"
+        }
+      ],
+      "uuid": "4098b269-c0e8-59e6-b5d5-ab5aaa172918",
+      "value": "SR-01 · Iria Venn"
+    },
+    {
+      "description": "A second radio page carries the map correction.",
+      "meta": {
+        "authenticity": [
+          "verified"
+        ],
+        "decision-date": [
+          "2025-01-28"
+        ],
+        "entity-type": [
+          "reviewed-account"
+        ],
+        "evidence": [
+          "The station supplies the weekend service roster and confirms the additional page. The earlier request to delay coverage remains a separate matter."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-01-26"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SR-02"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "77867e82-70fe-5487-8207-c553c3353616",
+          "type": "related-to"
+        },
+        {
+          "dest-uuid": "618fda11-5bc8-5190-8f49-cce90210685f",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "0be174f7-fafc-528a-83d7-5487315e7113",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "da22d6b6-7dfa-5c54-81f5-33924ca5a7b6",
+          "type": "represents"
+        }
+      ],
+      "uuid": "e8015230-1d7f-5fb5-8a43-667ed52149ca",
+      "value": "SR-02 · Cairn Radio"
+    },
+    {
+      "description": "A clipping without a byline appears on a page using the photographer’s name.",
+      "meta": {
+        "authenticity": [
+          "unresolved"
+        ],
+        "decision-date": [
+          "2025-02-10"
+        ],
+        "entity-type": [
+          "reviewed-account"
+        ],
+        "evidence": [
+          "The retained copy lacks a platform record. Neither the photographer nor the desk can confirm who ran the page."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-02-08"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SR-03"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "cbeed293-671e-5ede-9967-fd3276779480",
+          "type": "related-to"
+        },
+        {
+          "dest-uuid": "654a560f-3124-5eff-a4b9-8ddd9a76d698",
+          "type": "references"
+        }
+      ],
+      "uuid": "a8e33c59-2c72-597b-b9e6-a1d1e5f6ae2f",
+      "value": "SR-03 · Oren Vask"
+    },
+    {
+      "description": "A profile carrying the wire service name appears beside a clearance notice marked H17.",
+      "meta": {
+        "attribution-date": [
+          "2025-03-11"
+        ],
+        "attribution-evidence": [
+          "An independently reviewed account ownership return identifies TA-704 for this profile alone."
+        ],
+        "authenticity": [
+          "fake"
+        ],
+        "campaign-date": [
+          "2025-03-07"
+        ],
+        "campaign-evidence": [
+          "The platform’s placement record names this account on the H17 order confirmed by the newsroom."
+        ],
+        "decision-date": [
+          "2025-02-09"
+        ],
+        "entity-type": [
+          "reviewed-account"
+        ],
+        "evidence": [
+          "The wire desk rejects the account and the platform confirms use of its name without permission."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-02-07"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SR-04"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "6dd62411-aa00-5cf8-9a43-c06fe95b88b4",
+          "type": "related-to"
+        },
+        {
+          "dest-uuid": "d3079162-b5ee-5ba3-9f04-3f6c7823476d",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "0d51b18c-cce0-5200-ad6f-20928c896b88",
+          "type": "impersonates"
+        },
+        {
+          "dest-uuid": "0102e2f3-7937-574b-954f-362a40945a75",
+          "type": "part-of"
+        },
+        {
+          "dest-uuid": "1c18de2d-e8d3-5372-940b-c9ee62fda85b",
+          "type": "attributed-to"
+        }
+      ],
+      "uuid": "2b390b14-2d0b-5b2b-921e-44d59e3652fb",
+      "value": "SR-04 · Delta Dispatch"
+    },
+    {
+      "description": "An audio listing quotes a presenter discussing restored archive access.",
+      "meta": {
+        "authenticity": [
+          "unresolved"
+        ],
+        "decision-date": [
+          "2025-02-22"
+        ],
+        "entity-type": [
+          "reviewed-account"
+        ],
+        "evidence": [
+          "The station cannot place the recording in its schedule. The profile archive has no ownership decision."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-02-20"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SR-05"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "2227a6ab-045a-594a-b44e-163a517503f6",
+          "type": "related-to"
+        },
+        {
+          "dest-uuid": "1241c583-bd8a-552d-9db8-fdaf806ddbb9",
+          "type": "references"
+        }
+      ],
+      "uuid": "44b8bd4d-6027-5b95-a9ef-30a768e526fe",
+      "value": "SR-05 · Orchard FM"
+    },
+    {
+      "description": "A second book arts page links to an updated invoice column.",
+      "meta": {
+        "authenticity": [
+          "verified"
+        ],
+        "decision-date": [
+          "2025-02-15"
+        ],
+        "entity-type": [
+          "reviewed-account"
+        ],
+        "evidence": [
+          "The contributor confirms the second page in a signed channel inventory. Both editions of the column are authentic."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-02-13"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SR-06"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "25efcb96-b3cb-5d5e-9b98-a9bd5bb872ff",
+          "type": "related-to"
+        },
+        {
+          "dest-uuid": "fccb9c42-e6ca-51b1-84bb-bf5674efec11",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a940679c-724d-5f7e-ba79-40d6d5099eda",
+          "type": "operated-by"
+        }
+      ],
+      "uuid": "f408990e-3633-5046-8ed7-883a158a0b7e",
+      "value": "SR-06 · Lira Penn"
+    },
+    {
+      "description": "A purported contributor page links to a radio transcript with receipt H17.",
+      "meta": {
+        "authenticity": [
+          "fake"
+        ],
+        "campaign-date": [
+          "2025-03-07"
+        ],
+        "campaign-evidence": [
+          "The platform’s placement record names this account on the H17 order confirmed by the newsroom."
+        ],
+        "decision-date": [
+          "2025-03-03"
+        ],
+        "entity-type": [
+          "reviewed-account"
+        ],
+        "evidence": [
+          "The rail historian disputes the page. A platform review confirms that someone else claimed the historian’s identity."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-03-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SR-07"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "9180b056-e887-5fd2-873b-da6b0a959e02",
+          "type": "related-to"
+        },
+        {
+          "dest-uuid": "ecfb2769-b188-5508-a71c-07e9a5b546da",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "43692b30-faeb-5720-b3da-e057bfd3509c",
+          "type": "impersonates"
+        },
+        {
+          "dest-uuid": "0102e2f3-7937-574b-954f-362a40945a75",
+          "type": "part-of"
+        }
+      ],
+      "uuid": "86d25650-f23c-57e4-9731-992b3d929e19",
+      "value": "SR-07 · Fenn Ori"
+    },
+    {
+      "description": "A page using the newspaper’s masthead comments on a withdrawn hospital statement.",
+      "meta": {
+        "attribution-date": [
+          "2025-04-13"
+        ],
+        "attribution-evidence": [
+          "A separate platform arbitration record assigns the profile to TA-714. The record does not identify the hospital caller."
+        ],
+        "authenticity": [
+          "fake"
+        ],
+        "decision-date": [
+          "2025-04-09"
+        ],
+        "entity-type": [
+          "reviewed-account"
+        ],
+        "evidence": [
+          "The publisher and forum confirm the masthead was used without permission. No record identifies the caller who pressured the editor."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-04-07"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SR-08"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "affc85f3-d0c4-5f5d-8a81-a7574d6a3bdc",
+          "type": "related-to"
+        },
+        {
+          "dest-uuid": "f6edd037-1bcd-5878-b85f-c2676e52adad",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "abb4d69b-68b3-58c6-935f-27355ddbcbfc",
+          "type": "impersonates"
+        },
+        {
+          "dest-uuid": "9db3d53f-9020-5303-b8d1-adc31608509c",
+          "type": "attributed-to"
+        }
+      ],
+      "uuid": "f1e0f1a1-9222-5a71-abbf-610e3fbacbee",
+      "value": "SR-08 · Island Record"
+    },
+    {
+      "description": "An archive contributor appears to endorse a release carrying R42.",
+      "meta": {
+        "attribution-date": [
+          "2025-06-24"
+        ],
+        "attribution-evidence": [
+          "The first archive case file identifies TA-709 by profile UUID. The shared codename is insufficient on its own."
+        ],
+        "authenticity": [
+          "fake"
+        ],
+        "campaign-date": [
+          "2025-06-20"
+        ],
+        "campaign-evidence": [
+          "The platform’s placement record names this account on the R42 order confirmed by the newsroom."
+        ],
+        "decision-date": [
+          "2025-05-04"
+        ],
+        "entity-type": [
+          "reviewed-account"
+        ],
+        "evidence": [
+          "The archivist files a denial. The platform confirms the page was impersonating the contributor."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-05-02"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SR-09"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "9d07272a-3c6c-5b3a-96b8-03efb6428250",
+          "type": "related-to"
+        },
+        {
+          "dest-uuid": "df781cac-8dae-547c-9109-e39f253bd272",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "1ff60082-b858-5624-8e89-fda6de9664bd",
+          "type": "impersonates"
+        },
+        {
+          "dest-uuid": "59d0dec4-62d5-5955-9c30-24e96c27e019",
+          "type": "part-of"
+        },
+        {
+          "dest-uuid": "49bde2da-ab2d-5ee6-86c2-6128345c5b4a",
+          "type": "attributed-to"
+        }
+      ],
+      "uuid": "c4db9833-8884-55b6-b637-e0d7bb3b5272",
+      "value": "SR-09 · Ena Quill"
+    },
+    {
+      "description": "A local edition carries the revised safety circular.",
+      "meta": {
+        "authenticity": [
+          "verified"
+        ],
+        "decision-date": [
+          "2025-05-18"
+        ],
+        "entity-type": [
+          "reviewed-account"
+        ],
+        "evidence": [
+          "The broadcaster confirms the coastal channel licence. The bad date was a captioning error."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-05-16"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SR-10"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "4352c3ea-cb40-50bd-a52a-137b70264b9f",
+          "type": "related-to"
+        },
+        {
+          "dest-uuid": "fb866b6c-5697-5472-99da-dddb85df7ad9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "69a98d2d-ddca-5dd3-b9e0-c9367758d778",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "4b00e992-8410-5d08-bf07-f5653ed0b256",
+          "type": "represents"
+        }
+      ],
+      "uuid": "58ef523c-5994-5d69-9dbd-740d5a88a070",
+      "value": "SR-10 · Quay TV"
+    },
+    {
+      "description": "A second wire page displays the disputed air date and permission R42.",
+      "meta": {
+        "attribution-date": [
+          "2025-06-24"
+        ],
+        "attribution-evidence": [
+          "A second platform decision records the distinct TA-719 profile UUID for the wire page."
+        ],
+        "authenticity": [
+          "fake"
+        ],
+        "campaign-date": [
+          "2025-06-20"
+        ],
+        "campaign-evidence": [
+          "The platform’s placement record names this account on the R42 order confirmed by the newsroom."
+        ],
+        "decision-date": [
+          "2025-05-28"
+        ],
+        "entity-type": [
+          "reviewed-account"
+        ],
+        "evidence": [
+          "The company’s channel register excludes the page. Reviewers confirm that the page falsely represented the wire."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-05-26"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SR-11"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "8979b1d5-3c3b-52f9-b498-1fa2b84ca369",
+          "type": "related-to"
+        },
+        {
+          "dest-uuid": "97839128-b6d9-58a4-9681-b6380fb30ae5",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a5d58133-b336-5c1f-ba46-1861ac2c0675",
+          "type": "impersonates"
+        },
+        {
+          "dest-uuid": "59d0dec4-62d5-5955-9c30-24e96c27e019",
+          "type": "part-of"
+        },
+        {
+          "dest-uuid": "fb17aaeb-c9b6-5d9c-9b6a-33ddea5b2639",
+          "type": "attributed-to"
+        }
+      ],
+      "uuid": "3498a1fc-7494-5aaa-adbc-7ab2cf7c1f1a",
+      "value": "SR-11 · Equator Wire"
+    },
+    {
+      "description": "A page in the music columnist’s name comments on a missing freight table.",
+      "meta": {
+        "authenticity": [
+          "fake"
+        ],
+        "decision-date": [
+          "2025-05-29"
+        ],
+        "entity-type": [
+          "reviewed-account"
+        ],
+        "evidence": [
+          "The columnist’s signed denial and the platform ruling establish impersonation. The published newspaper edition remains accurate."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-05-27"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SR-12"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "f2708d8d-4dfa-5cd6-8c1c-d2627fa92b4c",
+          "type": "related-to"
+        },
+        {
+          "dest-uuid": "69102eb6-ae65-57db-b284-568430dad666",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "c6190c6b-b9c8-5d2a-ad36-46e36acecfa7",
+          "type": "impersonates"
+        }
+      ],
+      "uuid": "3cf74724-1cae-561d-94a1-35e5f2ace005",
+      "value": "SR-12 · Vela Marr"
+    },
+    {
+      "description": "A supposed cooperative page claims to have restored the study credits.",
+      "meta": {
+        "authenticity": [
+          "fake"
+        ],
+        "decision-date": [
+          "2025-07-25"
+        ],
+        "entity-type": [
+          "reviewed-account"
+        ],
+        "evidence": [
+          "The cooperative denies running this page. The platform confirms a false claim of authority. The buyer remains unidentified."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-07-23"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SR-13"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "45bf6411-e24d-521f-a32b-952ee41f2b0f",
+          "type": "related-to"
+        },
+        {
+          "dest-uuid": "5e3ee0a9-b50b-5ac0-8c6f-652d1c24eecc",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "62de9b42-42b7-566c-8cde-d80cd08fd624",
+          "type": "impersonates"
+        }
+      ],
+      "uuid": "e195d951-114e-5b2e-8dde-a8d536372e28",
+      "value": "SR-13 · Polar Journal"
+    },
+    {
+      "description": "A calendar editor appears to list an extra festival day under C08.",
+      "meta": {
+        "authenticity": [
+          "fake"
+        ],
+        "campaign-date": [
+          "2025-11-12"
+        ],
+        "campaign-evidence": [
+          "The platform’s placement record names this account on the C08 order confirmed by the newsroom."
+        ],
+        "decision-date": [
+          "2025-09-20"
+        ],
+        "entity-type": [
+          "reviewed-account"
+        ],
+        "evidence": [
+          "The editor disclaims the listing. The review confirms misuse of the editor’s identity."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-09-18"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SR-14"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "97163598-6cdc-5534-84e7-c48c6c8eb20f",
+          "type": "related-to"
+        },
+        {
+          "dest-uuid": "642e68b2-464e-5277-9985-bb6ab68db280",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "648f3fe4-4f5c-51b8-8fdc-f5667b8e8a35",
+          "type": "impersonates"
+        },
+        {
+          "dest-uuid": "a48159e8-d3ce-5311-9677-aca8c56c4684",
+          "type": "part-of"
+        }
+      ],
+      "uuid": "e90dc178-7ba8-5ac5-a40a-b12c5711fba7",
+      "value": "SR-14 · Rian Pell"
+    },
+    {
+      "description": "A reading programme lists a disputed date under the presenter’s name.",
+      "meta": {
+        "authenticity": [
+          "unresolved"
+        ],
+        "decision-date": [
+          "2025-10-15"
+        ],
+        "entity-type": [
+          "reviewed-account"
+        ],
+        "evidence": [
+          "The listing has no placement receipt and no ownership decision. A similar subject does not establish a connection to C08."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-10-13"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SR-15"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "0a767d7b-afb5-5b40-8595-f91ff3a93337",
+          "type": "related-to"
+        },
+        {
+          "dest-uuid": "5e63fa50-2847-5f48-a683-95ff9fbef9a9",
+          "type": "references"
+        }
+      ],
+      "uuid": "3cdfbcf1-322c-548f-9e44-3312125b8b5f",
+      "value": "SR-15 · Miro Talen"
+    },
+    {
+      "description": "A radio page lists a new event while bookings are paused. The entry cites C08.",
+      "meta": {
+        "authenticity": [
+          "fake"
+        ],
+        "campaign-date": [
+          "2025-11-12"
+        ],
+        "campaign-evidence": [
+          "The platform’s placement record names this account on the C08 order confirmed by the newsroom."
+        ],
+        "decision-date": [
+          "2025-11-11"
+        ],
+        "entity-type": [
+          "reviewed-account"
+        ],
+        "evidence": [
+          "The station and platform agree that the additional channel falsely claimed station authority."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "first-seen": [
+          "2025-11-09"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "social-id": [
+          "SR-16"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "hosted-by"
+        },
+        {
+          "dest-uuid": "a57841e5-eb98-5a0a-802e-4e6a161bbd85",
+          "type": "related-to"
+        },
+        {
+          "dest-uuid": "d311c0e3-a8ba-5584-a0dc-fbc5fa214a24",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "17b5ae6b-03bf-5297-af55-b6f47c53bc66",
+          "type": "impersonates"
+        },
+        {
+          "dest-uuid": "a48159e8-d3ce-5311-9677-aca8c56c4684",
+          "type": "part-of"
+        }
+      ],
+      "uuid": "1a3160e2-76e1-58bc-ae93-c841ac8be3af",
+      "value": "SR-16 · Junction FM"
+    }
+  ],
+  "version": 1
+}

@@ -641,6 +641,67 @@ class RelationshipTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "chronology"):
             generate.check_media(entries, nodes, edges, metadata)
 
+    def test_social_account_comparisons(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        files = generate.social_views(data)
+        chart = ElementTree.fromstring(files["social.svg"])
+        payload = json.loads(files["social.html"].split('id="data">')[1].split('</script>')[0])
+        directory = {item["uuid"]: item for item in payload["directory"]}
+        rows = {item["code"]: item for item in payload["rows"]}
+        self.assertEqual(len(directory), 24)
+        self.assertEqual(len({r["platform"]["uuid"] for r in directory.values()}), 4)
+        self.assertEqual(len({r["company"]["uuid"] for r in directory.values()}), 12)
+        self.assertEqual(sum("community" in r for r in directory.values()), 12)
+        self.assertCountEqual([row.get("data-case") for row in chart.findall(".//*[@data-case]")], rows.keys())
+        self.assertEqual(Counter(r["authenticity"] for r in rows.values()),
+                         {"fake": 10, "verified": 3, "unresolved": 3})
+        self.assertEqual(len({r["review"]["uuid"] for r in rows.values()}), 16)
+        self.assertEqual({("actor" in r, "campaign" in r) for r in rows.values()},
+                         {(False, False), (True, False), (False, True), (True, True)})
+        for r in rows.values():
+            self.assertEqual(r["value"].split(" · ")[1], directory[r["original"]]["identity"]["name"])
+        self.assertEqual(rows["SR-04"]["campaign"], rows["SR-07"]["campaign"])
+        self.assertEqual(rows["SR-04"]["attribution-date"], "2025-03-11")
+        self.assertNotIn("actor", rows["SR-07"])
+        self.assertNotIn("campaign", rows["SR-15"])
+        self.assertNotEqual(rows["SR-09"]["actor"]["uuid"], rows["SR-11"]["actor"]["uuid"])
+
+    def test_social_evidence_constraints(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        nodes, edges = data["nodes"], data["edges"]
+        metadata = {}
+        for group, _, _, cluster in generate.collections(generate.ROOT):
+            if group == generate.SOCIAL:
+                entries = cluster["values"]
+            metadata.update({v["uuid"]: v.get("meta", {}) for v in cluster["values"]})
+        ids = {v["code"]: k for k, v in nodes.items() if "code" in v}
+        for source, role, target, reason in [
+            ("SR-04", "part-of", "MD-02", "campaign mismatch"),
+            ("SR-04", "impersonates", "MO-07", "wrong impersonated"),
+            ("SR-04", "references", "MR-07", "inconsistent newsroom"),
+            ("SR-04", "attributed-to", "MC-01", "invalid attributed-to"),
+            ("SR-15", "operated-by", "SI-02", "unexpected social"),
+            ("SR-02", "operated-by", "MC-03", "wrong newsroom"),
+            ("SI-01", "mentions", "SP-01", "invalid mentions"),
+            ("SC-01", "hosted-by", "SI-01", "invalid hosted-by"),
+        ]:
+            with self.subTest(source=source, role=role):
+                changed = [e for e in edges if e[:2] != (ids[source], role)]
+                changed.append((ids[source], role, ids[target]))
+                with self.assertRaisesRegex(ValueError, reason):
+                    generate.check_social(entries, nodes, changed, metadata)
+        uid = ids["SR-04"]
+        for field, value, reason in [
+            ("first-seen", "2025-02-01", "identity dates"),
+            ("attribution-date", "2025-02-08", "unsupported attribution"),
+            ("campaign-date", "2025-03-05", "unsupported campaign"),
+            ("attribution-evidence", "", "empty attribution-evidence"),
+        ]:
+            with self.subTest(field=field):
+                changed = {**metadata, uid: {**metadata[uid], field: [value]}}
+                with self.assertRaisesRegex(ValueError, reason):
+                    generate.check_social(entries, nodes, edges, changed)
+
     def test_all_published_outputs(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
         for filename, body in generate.render(data).items():

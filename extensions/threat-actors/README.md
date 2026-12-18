@@ -30,6 +30,8 @@ A column represents one actor. Each letter represents one record in the extensio
 
 The pinned base world already gives each actor three company targets. Those relationships remain on the original actor. The extension adds independent `targets` links to specific exercise records. Ownership, operation and proximity never create a link automatically. For example, the telecom record for BlueBridge Networks has its own UUID, distinct from the base company with that name.
 
+The [social media exercise](../social-media/README.md) adds four incoming account attributions. Compare TA-709 and TA-719 in the [account review](../../relationships/social.html?case=SR-09) to see why a shared codename cannot identify a profile. These findings leave the existing target assignments unchanged.
+
 ### Target register
 
 The numbers in parentheses are TA numbers. Follow an extension name to load its Galaxy records. This register covers all extension targets.

@@ -214,7 +214,7 @@ references were verified against [MISP Galaxy revision `779b780`](https://github
 
 [Open the explorer](relationships/explorer.html) · [View the full graph](relationships/overview.svg) · [Read the relationship guide](relationships/README.md)
 
-The graph shows **3,450 direct references across 36 extensions**. Select a line to inspect its records. Choose an extension to see incoming, outgoing, internal and base-world links.
+The graph shows **3,534 direct references across 37 extensions**. Select a line to inspect its records. Choose an extension to see incoming, outgoing, internal and base-world links.
 
 - [Compare actor targets](relationships/compare.html?view=targets) across 15 extensions. The [target matrix](relationships/actor-targets.svg) shows where actors share a target and where they target different records in the same sector.
 - [Explore microelectronics](relationships/explorer.html?extension=microelectronics) to trace 20 sites to utilities, transport and customers. The [site diagram](relationships/microelectronics.svg) shows 52 outgoing links, including 10 to terminals and six to freight routes.
@@ -243,6 +243,7 @@ Each guide includes a tabletop case, a Galaxy definition and a cluster collectio
 | Map or diagram | Extension guide and coverage |
 |---|---|
 | <a href="relationships/media.svg"><img src="relationships/media.svg" alt="Sixteen newsroom leads with incidents, source reports and review findings" width="240"></a> | **[Media companies and interference](extensions/media/README.md)**<br>[Open the media desk](relationships/media.html) to check a disputed notice, compare newsroom suppliers and distinguish reporting errors from coordinated disinformation. |
+| <a href="relationships/social.svg"><img src="relationships/social.svg" alt="Sixteen social account reviews with separate identity, campaign and actor findings" width="240"></a> | **[Social media, influencers and fake accounts](extensions/social-media/README.md)**<br>[Compare accounts](relationships/social.html) across four platforms. Check a profile against the directory and trace its links to newsroom reviews, campaigns and actors. |
 | <a href="relationships/actor-overlap.svg"><img src="relationships/actor-overlap.svg" alt="Shared technique counts for all 20 Nacre threat actors" width="240"></a> | **[Threat actors, targets and ATT&CK techniques](extensions/threat-actors/README.md)**<br>Compare [target records](relationships/compare.html?view=targets) and [techniques](relationships/compare.html) across all 20 profiles. Combine clues and export a CSV for attribution exercises. |
 | <a href="relationships/campaigns.svg"><img src="relationships/campaigns.svg" alt="Timeline of 40 Nacre campaigns across 20 actor profiles" width="240"></a> | **[Threat actor campaigns](extensions/campaigns/README.md)**<br>[Compare reporting windows](relationships/campaigns.html), inspect campaign targets and ATT&CK IDs, and export the matching records. |
 | <a href="relationships/software.svg"><img src="relationships/software.svg" alt="Campaign numbers by software and actor profile" width="240"></a> | **[Malware families and tools](extensions/malware-tools/README.md)**<br>[Compare software across campaigns](relationships/campaigns.html?view=software), trace surveillance vendor relationships and check shared ATT&CK IDs. |
