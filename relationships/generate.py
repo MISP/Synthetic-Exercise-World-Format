@@ -21,6 +21,7 @@ INCIDENTS = PREFIX + "cyber-incidents"
 REPORTS = PREFIX + "cti-reports"
 ASSESSMENTS = PREFIX + "attribution-assessments"
 RESPONSE = PREFIX + "response-teams"
+JUDICIAL = PREFIX + "judicial-proceedings"
 ENFORCEMENT = PREFIX + "law-enforcement"
 CRYPTO = PREFIX + "cryptocurrencies"
 FINANCE = PREFIX + "financial-institutions"
@@ -1311,6 +1312,145 @@ def check_enforcement(entries, records, edges, metadata):
         records[unit]["exchanges"].sort()
 
 
+def check_judicial(entries, records, edges, metadata):
+    """Match the docket to police evidence, then verify every application, ruling and return."""
+    links = defaultdict(lambda: defaultdict(set))
+    incoming = defaultdict(set)
+    for src, role, dst in edges:
+        links[src][role].add(dst)
+        if records[src]["group"] == JUDICIAL:
+            incoming[role, dst].add(src)
+
+    codes = set()
+    for entry in entries:
+        uid = entry["uuid"]
+        meta = metadata[uid]
+        code, = meta["judicial-id"]
+        kind, = meta["entity-type"]
+        if not code or code in codes or not entry["value"].startswith(code + " · ") or meta["mapping-status"] != ["synthetic"]:
+            raise ValueError(f"{code}: invalid judicial record")
+        codes.add(code)
+        records[uid].update(code=code, kind=kind, summary=entry["description"])
+        if kind not in {"public-prosecutor", "criminal-court", "warrant-subject", "judicial-asset"}:
+            day, = meta["record-date"]
+            records[uid]["date"] = date.fromisoformat(day).isoformat()
+
+    expected = defaultdict(lambda: defaultdict(set))
+
+    def select(role, dst, kind):
+        matches = [uid for uid in incoming[role, dst] if records[uid]["kind"] == kind]
+        if len(matches) != 1:
+            raise ValueError(f"Expected one {kind} for {records[dst]['value']}")
+        uid, = matches
+        expected[uid][role].add(dst)
+        return uid
+
+    def ordered(*events):
+        dates = [records[uid]["date"] for uid in events if uid]
+        if dates != sorted(dates):
+            raise ValueError("Inconsistent judicial chronology")
+
+    def application(uid, case, hearing, prosecutor, court, police, demand):
+        measure, = metadata[uid]["measure"]
+        if measure not in {"arrest", "seizure"}:
+            raise ValueError("Unknown judicial measure")
+        arrest = measure == "arrest"
+        target_kind = "warrant-subject" if arrest else "judicial-asset"
+        target, = links[uid]["identifies"]
+        if (records[target]["group"] != JUDICIAL or records[target]["kind"] != target_kind
+                or target in expected):
+            raise ValueError(f"Expected a distinct {target_kind} for {records[uid]['code']}")
+        expected[target] = defaultdict(set)
+        if not arrest:
+            wallet = demand["wallet"]
+            currency = records[wallet]["asset"]
+            records[target]["wallet"] = wallet
+            expected[target]["references"].add(wallet)
+            expected[target]["uses"].add(currency)
+            units, = metadata[target]["units"]
+            if (not re.fullmatch("[1-9][0-9]*", units) or int(units) > int(demand["amount"])
+                    or not records[target]["value"].startswith(
+                        f'{records[target]["code"]} · {units} {records[currency]["symbol"]} ')):
+                raise ValueError("Inconsistent judicial asset amount or currency")
+        expected[uid]["references"].add(case)
+        expected[uid]["authored-by"].add(prosecutor)
+        expected[uid]["identifies"].add(target)
+        decision, = incoming["based-on", uid]
+        kind = records[decision]["kind"]
+        if kind not in {"judicial-refusal", "arrest-warrant" if arrest else "seizure-order"}:
+            raise ValueError("Ruling does not match the application")
+        expected[court]["issuer-of"].add(decision)
+        expected[decision]["based-on"].add(uid)
+        expected[decision]["references"].add(hearing)
+        action = None
+        if incoming["executes", decision]:
+            action, = incoming["executes", decision]
+            if kind == "judicial-refusal" or records[action]["kind"] != ("arrest" if arrest else "asset-seizure"):
+                raise ValueError("Invalid execution of a judicial decision")
+            expected[action]["executes"].add(decision)
+            expected[action]["executed-by"].add(police)
+            expected[action]["references"].add(target)
+        ordered(case, uid, hearing, decision, action)
+        records[uid].update(measure=measure, target=target, decision=decision, action=action)
+        return measure
+
+    offices = {}
+    for police, agency in records.items():
+        if agency["group"] != ENFORCEMENT or agency.get("kind") != "law-enforcement-agency":
+            continue
+        country, = links[police]["operates-in"]
+        prosecutor = select("operates-in", country, "public-prosecutor")
+        court = select("operates-in", country, "criminal-court")
+        for office in (prosecutor, court):
+            if (metadata[office]["country"] != agency["country"]
+                    or metadata[office]["geographic-feature-id"] != [country]):
+                raise ValueError("Judicial jurisdiction mismatch")
+        expected[prosecutor]["liaises-with"].update((police, agency["peer"]))
+        records[prosecutor].update(country=agency["country"], court=court, police=police, unit=agency["peer"])
+        offices[agency["peer"]] = prosecutor
+
+    for source in records.values():
+        if source["group"] != ENFORCEMENT or source.get("kind") != "fiu-assessment":
+            continue
+        inquiry, brief = source["inquiry"], source["brief"]
+        case = select("based-on", inquiry, "judicial-proceeding")
+        hearing = select("documents", case, "judicial-hearing")
+        prosecutor = offices[source["unit"]]
+        office = records[prosecutor]
+        court = office["court"]
+        demand_id, = links[inquiry]["documents"]
+        demand = records[demand_id]
+        if metadata[case]["police-attribution"] != [demand["verdict"]]:
+            raise ValueError("Judicial file changed the police attribution")
+        expected[case]["mentions"].add(demand["actor"])
+        expected[prosecutor]["assigned"].add(case)
+        expected[court]["assigned"].add(case)
+        expected[hearing]["authored-by"].add(court)
+        ordered(inquiry, brief, case, hearing)
+        subject = None
+        if brief:
+            subject, = links[brief]["identifies"]
+            expected[case]["references"].add(brief)
+            expected[case]["mentions"].add(subject)
+        applications = {}
+        for uid in incoming["references", case]:
+            if records[uid]["kind"] != "judicial-application":
+                raise ValueError("Unexpected judicial case reference")
+            measure = application(uid, case, hearing, prosecutor, court, office["police"], demand)
+            if measure in applications:
+                raise ValueError("Duplicate application for the same measure")
+            applications[measure] = uid
+        records[case].update(prosecutor=prosecutor, hearing=hearing, inquiry=inquiry, brief=brief,
+                             subject=subject, actor=demand["actor"], attribution=demand["verdict"],
+                             applications=applications)
+
+    if set(expected) != {entry["uuid"] for entry in entries}:
+        raise ValueError("Unmatched judicial record")
+    for uid in sorted(expected):
+        if links[uid] != expected[uid]:
+            raise ValueError(f"{records[uid]['code']}: inconsistent judicial relationships")
+
+
 def audit(root, base_path, attack_path=HERE / "attack.json"):
     records, groups, owners = {}, {}, {}
     edges = set()
@@ -1340,6 +1480,7 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
     campaigns = []
     software = []
     incidents = []
+    judicial = []
     enforcement = []
     crypto = []
     finance = []
@@ -1402,6 +1543,8 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
             media = values
         if group == SOCIAL:
             social = values
+        if group == JUDICIAL:
+            judicial = values
         if group == ENFORCEMENT:
             enforcement = values
         if group == CRYPTO:
@@ -1489,6 +1632,9 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
 
     if enforcement:
         check_enforcement(enforcement, records, edges, metadata)
+
+    if judicial:
+        check_judicial(judicial, records, edges, metadata)
 
     # Keep every local record, but only referenced upstream records.
     targets = {dst for _, _, dst in edges}
@@ -2873,6 +3019,98 @@ def enforcement_chart(offices, cases):
     return "\n".join([*svg, "</svg>"]) + "\n"
 
 
+def judicial_views(data):
+    """Render the register from audited links, preserving each dated event."""
+    nodes = data["nodes"]
+
+    def name(uid):
+        return nodes[uid]["value"]
+
+    def event(item):
+        return {key: item[key] for key in ("code", "kind", "value", "date", "summary")}
+
+    offices, cases = [], []
+    for node in sorted((n for n in nodes.values() if n["group"] == JUDICIAL), key=lambda n: n["code"]):
+        if node["kind"] == "public-prosecutor":
+            offices.append(dict(prosecutor=node["value"], country=node["country"], court=name(node["court"]),
+                                police=name(node["police"]), unit=name(node["unit"])))
+        elif node["kind"] == "judicial-proceeding":
+            office = nodes[node["prosecutor"]]
+            applications = {}
+            for measure, uid in sorted(node["applications"].items()):
+                request = nodes[uid]
+                action = request["action"]
+                wallet = nodes[request["target"]].get("wallet")
+                applications[measure] = dict(request=event(request), target=name(request["target"]),
+                                             wallet=name(wallet) if wallet else None,
+                                             exchange=name(nodes[wallet]["host"]) if wallet else None,
+                                             ruling=event(nodes[request["decision"]]),
+                                             action=event(nodes[action]) if action else None)
+            cases.append(dict(filing=event(node), hearing=event(nodes[node["hearing"]]), country=office["country"],
+                              inquiry=name(node["inquiry"]), actor=name(node["actor"]).split(" · ")[0],
+                              attribution=node["attribution"], brief=name(node["brief"]) if node["brief"] else None,
+                              group=name(node["subject"]) if node["subject"] else None, applications=applications))
+    template = (HERE / "judicial-template.html").read_text(encoding="utf-8")
+    payload = json.dumps(dict(offices=offices, cases=cases), sort_keys=True, ensure_ascii=False).replace("<", r"\u003c")
+    return {"judicial.html": template.replace("<!-- DATA -->", payload),
+            "judicial.svg": judicial_chart(offices, cases)}
+
+
+def judicial_chart(offices, cases):
+    """Show applications, judicial decisions and police actions on separate dated tracks."""
+    height = 206 + 112 * len(cases)
+    svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="{height}" viewBox="0 0 1420 {height}" '
+           'font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="title desc">',
+           '<title id="title">Nacre judicial proceedings</title>',
+           '<desc id="desc">Read each row from prosecutor and court to hearing, arrest warrant and seizure order. '
+           'Only a dated police return establishes an arrest or a seizure.</desc>',
+           '<rect width="100%" height="100%" fill="#f3f6f7"/>']
+
+    def label(x, y, value, size=17, weight=400, color="#163448"):
+        svg.append(f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" '
+                   f'fill="{color}">{escape(value)}</text>')
+
+    def track(x, y, application):
+        if not application:
+            label(x, y + 56, "No application", 18, 400, "#51677a")
+            return
+        ruling, action = application["ruling"], application["action"]
+        refused = ruling["kind"] == "judicial-refusal"
+        color = "#89491c" if refused else "#315d8b" if not action else "#10695f"
+        svg.append(f'<rect x="{x}" y="{y+12}" width="5" height="80" fill="{color}"/>')
+        label(x + 16, y + 30, application["target"].split(" · ")[1], 17, 700)
+        status = "Refused" if refused else "Issued"
+        label(x + 16, y + 56, f'{ruling["code"]} · {status} {ruling["date"]}')
+        if action:
+            verb = "Arrested" if action["kind"] == "arrest" else "Seized"
+            result = f'{action["code"]} · {verb} {action["date"]}'
+        else:
+            result = "No authority to act" if refused else "No execution recorded"
+        label(x + 16, y + 82, result, 17, 700, color)
+
+    label(30, 48, "Nacre  /  Judicial proceedings", 34, 700)
+    label(30, 85, "A court issues an order. A separate police record establishes whether the arrest or seizure took place.", 20)
+    for x, title in zip((30, 303, 560, 780, 1095),
+                        ("PROCEEDING", "PROSECUTOR / COURT", "HEARING", "ARREST WARRANT", "ASSET SEIZURE")):
+        label(x, 132, title, 16, 700, "#51677a")
+    directory = {item["country"]: item for item in offices}
+    top = 149
+    for case in cases:
+        office = directory[case["country"]]
+        svg.append(f'<rect x="18" y="{top}" width="1384" height="104" fill="white"/>')
+        label(30, top + 44, case["filing"]["value"], 17, 700)
+        label(30, top + 72, case["country"])
+        label(303, top + 44, office["prosecutor"], 17, 700)
+        label(303, top + 72, office["court"].split(" · ")[1], 16)
+        label(560, top + 44, case["hearing"]["code"], 17, 700)
+        label(560, top + 72, case["hearing"]["date"])
+        track(780, top, case["applications"].get("arrest"))
+        track(1095, top, case["applications"].get("seizure"))
+        top += 112
+    label(30, top + 31, "All individuals are fictional. Arrest leaves guilt undecided. Provisional seizure leaves ownership undecided.", 18)
+    return "\n".join([*svg, "</svg>"]) + "\n"
+
+
 def pivotick_index(data):
     """Point the browser at the same collections that Quarto publishes, including the full base."""
     world = read(HERE / "world.json")
@@ -2949,6 +3187,8 @@ def render(data):
         files.update(media_views(data))
     if SOCIAL in charts:
         files.update(social_views(data))
+    if JUDICIAL in charts:
+        files.update(judicial_views(data))
     if ENFORCEMENT in charts:
         files.update(enforcement_views(data))
     if CRYPTO in charts:

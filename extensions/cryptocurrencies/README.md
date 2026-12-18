@@ -50,6 +50,8 @@ Each wallet review cites one [bank review](../financial-institutions/README.md#r
 
 Use the [police and FIU desks](../../relationships/enforcement.html) to follow the [disclosure exercise](../law-enforcement/README.md). Check which wallet each institution cited before drawing conclusions about the payment.
 
+The [judicial register](../judicial-proceedings/README.md#read-the-register) compares four property applications with the original wallet references. Keep demanded, paid and seized amounts separate.
+
 ## MISP Galaxy
 
 [Galaxy definition](galaxies/exercise-world-cryptocurrencies.json) · [Cluster records](clusters/exercise-world-cryptocurrencies.json) · [Relationship guide](../../relationships/README.md#cryptocurrencies)

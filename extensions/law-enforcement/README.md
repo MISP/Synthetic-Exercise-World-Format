@@ -36,6 +36,8 @@ For this exercise, a confirmed group finding leads to a limited brief. A lead un
 
 **Facilitator check.** Orchard Bank and Canopy Market both cite CW-01. The Quenari police already have a finding about TA-701 Silver Mantis. The FIU sends FB-01 on 19 December, six days after its decision. The brief identifies Copper Loom Circle in a confiscation finding. It leaves the origin of the individual credit open. In Neruva, both disclosures cite CW-05, but ownership remains disputed and the broadcaster declined the demand.
 
+Follow the six inquiries into [judicial proceedings](../judicial-proceedings/README.md). The [judicial register](../../relationships/judicial.html) distinguishes court decisions from the actions police later record.
+
 ## MISP Galaxy
 
 [Galaxy definition](galaxies/exercise-world-law-enforcement.json) · [Cluster records](clusters/exercise-world-law-enforcement.json) · [Relationship guide](../../relationships/README.md#law-enforcement-and-fius)

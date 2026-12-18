@@ -14,6 +14,8 @@ ROOT = HERE.parent
 DATA_START = '<script id="atlas-data" type="application/json">\n'
 DATA_END = "\n</script>"
 NON_GEOGRAPHIC = {
+    "judicial-proceeding", "judicial-hearing", "warrant-subject", "judicial-asset",
+    "judicial-application", "arrest-warrant", "seizure-order", "judicial-refusal", "arrest", "asset-seizure",
     "financial-disclosure", "fiu-assessment", "financial-intelligence-brief", "police-investigation",
     "cryptocurrency", "cryptocurrency-wallet", "ransomware-demand", "ransomware-payment", "wallet-review",
     "banking-association", "financial-service-notice", "aml-review",
@@ -32,6 +34,7 @@ NON_GEOGRAPHIC = {
     "satellite-link", "satellite-navigation-service", "satellite-service",
 }
 COUNTRY_REFERENCES = {
+    "public-prosecutor": "operates-in", "criminal-court": "operates-in",
     "law-enforcement-agency": "operates-in",
     "financial-intelligence-unit": "operates-in",
     "cryptocurrency-exchange": "operates-from",

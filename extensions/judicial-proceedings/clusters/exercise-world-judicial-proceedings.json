@@ -1,0 +1,2189 @@
+{
+  "authors": [
+    "MISP Project"
+  ],
+  "category": "context",
+  "description": "Fictional prosecutors, criminal courts and proceedings in Nacre. Compare arrest applications, warrants, provisional seizure orders, refusals and police execution records.",
+  "name": "Synthetic Exercise World - Judicial Proceedings",
+  "source": "https://github.com/MISP/Synthetic-Exercise-World-Format",
+  "type": "exercise-world-judicial-proceedings",
+  "uuid": "15c18294-b2c9-5d3a-aead-da7ac1675022",
+  "values": [
+    {
+      "description": "The public prosecutor for Asterin Union reviews police referrals and applies to the criminal court for judicial measures.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Asterin Union",
+        "entity-type": [
+          "public-prosecutor"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cb97ba71-e477-4acb-9470-10f3e6c9e1a9"
+        ],
+        "judicial-id": [
+          "PR-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "55819189-278e-566a-8c9b-d3eda7eca2d8",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "d2d18883-4fe0-5cc8-9604-aae0ada520fe",
+          "type": "liaises-with"
+        }
+      ],
+      "uuid": "72812234-3132-55a7-b258-970348a5cb51",
+      "value": "PR-01 · Ena Valen"
+    },
+    {
+      "description": "The criminal court of Asterin Union hears applications and records separate rulings on arrest and provisional seizure.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Asterin Union",
+        "entity-type": [
+          "criminal-court"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cb97ba71-e477-4acb-9470-10f3e6c9e1a9"
+        ],
+        "judicial-id": [
+          "CT-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "operates-in"
+        }
+      ],
+      "uuid": "fe5ed01d-bbfd-5cc0-b247-80487c2139cd",
+      "value": "CT-01 · Asterin Criminal Court"
+    },
+    {
+      "description": "The public prosecutor for Soreth Dominion reviews police referrals and applies to the criminal court for judicial measures.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Soreth Dominion",
+        "entity-type": [
+          "public-prosecutor"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "c4be7f53-6d08-4472-8480-49ccb7946e78"
+        ],
+        "judicial-id": [
+          "PR-02"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "bbd45bfc-698f-501b-8029-66c4ab2452b6",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "d10689be-43e6-59d4-bfe2-08bfe7a628a6",
+          "type": "liaises-with"
+        }
+      ],
+      "uuid": "4626eb86-9540-5920-8f01-27280a2a859f",
+      "value": "PR-02 · Orel Tavin"
+    },
+    {
+      "description": "The criminal court of Soreth Dominion hears applications and records separate rulings on arrest and provisional seizure.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Soreth Dominion",
+        "entity-type": [
+          "criminal-court"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "c4be7f53-6d08-4472-8480-49ccb7946e78"
+        ],
+        "judicial-id": [
+          "CT-02"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "operates-in"
+        }
+      ],
+      "uuid": "405645fb-6375-5edf-8b2a-1f3084885081",
+      "value": "CT-02 · Soreth Criminal Court"
+    },
+    {
+      "description": "The public prosecutor for Caelum Protectorate reviews police referrals and applies to the criminal court for judicial measures.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Caelum Protectorate",
+        "entity-type": [
+          "public-prosecutor"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "4a600b9f-b843-446f-a234-415aded47e1b"
+        ],
+        "judicial-id": [
+          "PR-03"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "2693baa7-163d-568e-90e7-73550ece70be",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "789626e9-35e2-5ddc-ba2d-c1226389cbe0",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "6f0d4ad2-71b8-5e3f-b474-0095de35e991",
+          "type": "assigned"
+        }
+      ],
+      "uuid": "bfa9ffa7-8c82-5a66-b5d9-ebfdaada37ef",
+      "value": "PR-03 · Neri Soval"
+    },
+    {
+      "description": "The criminal court of Caelum Protectorate hears applications and records separate rulings on arrest and provisional seizure.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Caelum Protectorate",
+        "entity-type": [
+          "criminal-court"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "4a600b9f-b843-446f-a234-415aded47e1b"
+        ],
+        "judicial-id": [
+          "CT-03"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "6f0d4ad2-71b8-5e3f-b474-0095de35e991",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "224ca8ff-b9fc-52a9-baa5-01a11bb8802f",
+          "type": "issuer-of"
+        }
+      ],
+      "uuid": "51ce8dfb-1060-5d43-9b82-412308c1556b",
+      "value": "CT-03 · Caelum Criminal Court"
+    },
+    {
+      "description": "The public prosecutor for Orinthia reviews police referrals and applies to the criminal court for judicial measures.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Orinthia",
+        "entity-type": [
+          "public-prosecutor"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "74d2286a-1b87-4984-8dd1-c5bd466ecca5"
+        ],
+        "judicial-id": [
+          "PR-04"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "8558041a-7637-5b82-a21f-07f3f00e2696",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "813e3aa9-5149-570c-a607-8bddd5e1ab18",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "1e5555a7-1e23-5502-aeaf-420511e3bce5",
+          "type": "assigned"
+        }
+      ],
+      "uuid": "777afcc2-ccac-5fd5-90ff-dd9957b41410",
+      "value": "PR-04 · Iven Saro"
+    },
+    {
+      "description": "The criminal court of Orinthia hears applications and records separate rulings on arrest and provisional seizure.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Orinthia",
+        "entity-type": [
+          "criminal-court"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "74d2286a-1b87-4984-8dd1-c5bd466ecca5"
+        ],
+        "judicial-id": [
+          "CT-04"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "1e5555a7-1e23-5502-aeaf-420511e3bce5",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "1d1c7793-07ab-57ba-b417-974f61408130",
+          "type": "issuer-of"
+        },
+        {
+          "dest-uuid": "91073450-3b6f-5b0c-84d5-80a06d78459a",
+          "type": "issuer-of"
+        }
+      ],
+      "uuid": "0259376d-8b3b-5326-b33e-595f62ff6b7b",
+      "value": "CT-04 · Orinthia Criminal Court"
+    },
+    {
+      "description": "The public prosecutor for Velkar Republic reviews police referrals and applies to the criminal court for judicial measures.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Velkar Republic",
+        "entity-type": [
+          "public-prosecutor"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "e4cd09cc-7be7-46ef-8989-5b9a812b49fe"
+        ],
+        "judicial-id": [
+          "PR-05"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "b4284c80-ec4f-59d7-9ed1-d7328bf2b42c",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "f3ed5f1c-b644-53ab-87f4-d22a740de7cf",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "b9988baf-085d-5f43-a5ee-7c776c0d04b3",
+          "type": "assigned"
+        }
+      ],
+      "uuid": "2d0ea9c6-ecc5-5d23-81d6-6d95ff7bf68b",
+      "value": "PR-05 · Mira Dalen"
+    },
+    {
+      "description": "The criminal court of Velkar Republic hears applications and records separate rulings on arrest and provisional seizure.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Velkar Republic",
+        "entity-type": [
+          "criminal-court"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "e4cd09cc-7be7-46ef-8989-5b9a812b49fe"
+        ],
+        "judicial-id": [
+          "CT-05"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "b9988baf-085d-5f43-a5ee-7c776c0d04b3",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "1a2f9eda-3b8c-5d86-8073-17fefdd784f1",
+          "type": "issuer-of"
+        }
+      ],
+      "uuid": "c1d18b13-e9cb-58eb-bf63-20f6c8f4769f",
+      "value": "CT-05 · Velkar Criminal Court"
+    },
+    {
+      "description": "The public prosecutor for Thyros Commonwealth reviews police referrals and applies to the criminal court for judicial measures.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Thyros Commonwealth",
+        "entity-type": [
+          "public-prosecutor"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "970fd807-b09e-4379-9a44-bebc5d0b9869"
+        ],
+        "judicial-id": [
+          "PR-06"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "235f4059-c0f8-5844-9662-965a4f600f15",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "22f1ae78-9d16-5971-a1b9-df4e4be0288a",
+          "type": "liaises-with"
+        }
+      ],
+      "uuid": "8bc8e0c2-8f35-524f-b0a2-c64cef7c1b4d",
+      "value": "PR-06 · Tavi Lor"
+    },
+    {
+      "description": "The criminal court of Thyros Commonwealth hears applications and records separate rulings on arrest and provisional seizure.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Thyros Commonwealth",
+        "entity-type": [
+          "criminal-court"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "970fd807-b09e-4379-9a44-bebc5d0b9869"
+        ],
+        "judicial-id": [
+          "CT-06"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "operates-in"
+        }
+      ],
+      "uuid": "1213a9f6-1f2e-5fd5-a367-e38bcb10c7c7",
+      "value": "CT-06 · Thyros Criminal Court"
+    },
+    {
+      "description": "The public prosecutor for Ilyndor reviews police referrals and applies to the criminal court for judicial measures.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Ilyndor",
+        "entity-type": [
+          "public-prosecutor"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "1e875520-fb3e-4d26-a982-44a5fb7f9375"
+        ],
+        "judicial-id": [
+          "PR-07"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "da372629-e59b-508d-aa90-3570a3ed4bef",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "08288b66-95a0-5d64-8dc9-fb0f4eaca59e",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "18924774-73ad-5587-abce-78394af22df3",
+          "type": "assigned"
+        }
+      ],
+      "uuid": "8c61736a-655c-5e67-91f4-844239fb2e5d",
+      "value": "PR-07 · Aren Kest"
+    },
+    {
+      "description": "The criminal court of Ilyndor hears applications and records separate rulings on arrest and provisional seizure.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Ilyndor",
+        "entity-type": [
+          "criminal-court"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "1e875520-fb3e-4d26-a982-44a5fb7f9375"
+        ],
+        "judicial-id": [
+          "CT-07"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "18924774-73ad-5587-abce-78394af22df3",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "173f88e5-2f17-5204-b0e6-e024141e3213",
+          "type": "issuer-of"
+        }
+      ],
+      "uuid": "3ee0c0af-d96d-5e45-b96c-6c67b133f233",
+      "value": "CT-07 · Ilyndor Criminal Court"
+    },
+    {
+      "description": "The public prosecutor for Neruva Federation reviews police referrals and applies to the criminal court for judicial measures.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Neruva Federation",
+        "entity-type": [
+          "public-prosecutor"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cfe1b22e-38b5-4077-bb90-b2bc5fedb965"
+        ],
+        "judicial-id": [
+          "PR-08"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "72f5c37c-aa6a-5a24-9acc-5f6984af4283",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "c36d85f9-f559-5a37-ab26-b904176cb3af",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "58837b31-7cbc-501d-b57f-1d0087cec0e2",
+          "type": "assigned"
+        }
+      ],
+      "uuid": "8583fdfd-f05e-5c0c-90de-8f5e140c2ad0",
+      "value": "PR-08 · Vela Torin"
+    },
+    {
+      "description": "The criminal court of Neruva Federation hears applications and records separate rulings on arrest and provisional seizure.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Neruva Federation",
+        "entity-type": [
+          "criminal-court"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cfe1b22e-38b5-4077-bb90-b2bc5fedb965"
+        ],
+        "judicial-id": [
+          "CT-08"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "58837b31-7cbc-501d-b57f-1d0087cec0e2",
+          "type": "assigned"
+        }
+      ],
+      "uuid": "b9baf68a-fe09-5b89-ac77-9ee80e4e8c39",
+      "value": "CT-08 · Neruva Criminal Court"
+    },
+    {
+      "description": "The public prosecutor for Brinax Collective reviews police referrals and applies to the criminal court for judicial measures.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Brinax Collective",
+        "entity-type": [
+          "public-prosecutor"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "91f273f8-66c0-446f-bdb2-4233fd0c55ef"
+        ],
+        "judicial-id": [
+          "PR-09"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "831b1a54-f948-5e91-9e80-347f72269efb",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "9761c0ab-405a-5378-8688-3cae5a870431",
+          "type": "liaises-with"
+        }
+      ],
+      "uuid": "5aa80568-acb1-549b-962b-63342c2341bc",
+      "value": "PR-09 · Sela Marr"
+    },
+    {
+      "description": "The criminal court of Brinax Collective hears applications and records separate rulings on arrest and provisional seizure.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Brinax Collective",
+        "entity-type": [
+          "criminal-court"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "91f273f8-66c0-446f-bdb2-4233fd0c55ef"
+        ],
+        "judicial-id": [
+          "CT-09"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "operates-in"
+        }
+      ],
+      "uuid": "7287b204-5108-55d6-a4d7-b3f700817cf7",
+      "value": "CT-09 · Brinax Criminal Court"
+    },
+    {
+      "description": "The public prosecutor for Quenari League reviews police referrals and applies to the criminal court for judicial measures.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Quenari League",
+        "entity-type": [
+          "public-prosecutor"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "54670ad5-49fe-4d0c-8a81-84b06a8b5050"
+        ],
+        "judicial-id": [
+          "PR-10"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "1426c28a-c2e5-5fd0-a7bb-31e905986299",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "536a545e-a58f-57ed-b1a1-ba02eebaf369",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "8af571ff-d0d0-55d1-b190-cf97f45f15cf",
+          "type": "assigned"
+        }
+      ],
+      "uuid": "c62ea558-3275-5b8d-a77c-466c2646e9ed",
+      "value": "PR-10 · Daro Ves"
+    },
+    {
+      "description": "The criminal court of Quenari League hears applications and records separate rulings on arrest and provisional seizure.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Quenari League",
+        "entity-type": [
+          "criminal-court"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "54670ad5-49fe-4d0c-8a81-84b06a8b5050"
+        ],
+        "judicial-id": [
+          "CT-10"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "8af571ff-d0d0-55d1-b190-cf97f45f15cf",
+          "type": "assigned"
+        },
+        {
+          "dest-uuid": "93af615e-43b2-5564-87af-92ab15bf9d98",
+          "type": "issuer-of"
+        },
+        {
+          "dest-uuid": "c1f953a1-f82d-5cf2-b514-fe3bbf5e0a7a",
+          "type": "issuer-of"
+        }
+      ],
+      "uuid": "0bdfdb36-ff66-5673-a297-07d1b0c7ab27",
+      "value": "CT-10 · Quenari Criminal Court"
+    },
+    {
+      "description": "The prosecutor opens a judicial review of the Glass Ledger police inquiry. The actor finding belongs to the police record.",
+      "meta": {
+        "entity-type": [
+          "judicial-proceeding"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "JP-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "police-attribution": [
+          "confirmed"
+        ],
+        "record-date": [
+          "2026-01-01"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "649c5fd0-e0c3-51b9-8252-95510460d5fe",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "80b3aebd-cb37-534b-ae17-7c6f196a045a",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "285ca546-b5f5-5e44-9616-d13b9c1fdd12",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "c38dd7d5-46e8-5283-94fd-4422905ca9cf",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "8af571ff-d0d0-55d1-b190-cf97f45f15cf",
+      "value": "JP-01 · Glass Ledger"
+    },
+    {
+      "description": "The court considers a witness identification separately from a custodian statement about a disputed balance. The FIU brief supplies context only.",
+      "meta": {
+        "entity-type": [
+          "judicial-hearing"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "JH-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2026-01-13"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "8af571ff-d0d0-55d1-b190-cf97f45f15cf",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "0bdfdb36-ff66-5673-a297-07d1b0c7ab27",
+          "type": "authored-by"
+        }
+      ],
+      "uuid": "9ffa8628-4ec5-5a70-afea-4d61306b8439",
+      "value": "JH-01 · Glass Ledger hearing"
+    },
+    {
+      "description": "A fictional individual named in an arrest application. The filing leaves guilt and any association with an actor profile undecided.",
+      "meta": {
+        "entity-type": [
+          "warrant-subject"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "JS-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [],
+      "uuid": "fb9256eb-4c29-56f4-af9c-25e1d3d870c2",
+      "value": "JS-01 · Lio Fenrel"
+    },
+    {
+      "description": "A sworn statement names the alleged collector. The prosecutor seeks an arrest warrant for that individual.",
+      "meta": {
+        "entity-type": [
+          "judicial-application"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "WA-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "measure": [
+          "arrest"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2026-01-07"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c62ea558-3275-5b8d-a77c-466c2646e9ed",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "8af571ff-d0d0-55d1-b190-cf97f45f15cf",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "fb9256eb-4c29-56f4-af9c-25e1d3d870c2",
+          "type": "identifies"
+        }
+      ],
+      "uuid": "7d914d50-a455-57e7-a76b-2e5980df5568",
+      "value": "WA-01 · Glass Ledger arrest application"
+    },
+    {
+      "description": "Two independent witnesses identify the same person. The court issues a warrant for appearance before the court.",
+      "meta": {
+        "entity-type": [
+          "arrest-warrant"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "AW-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2026-01-19"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "7d914d50-a455-57e7-a76b-2e5980df5568",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "9ffa8628-4ec5-5a70-afea-4d61306b8439",
+          "type": "references"
+        }
+      ],
+      "uuid": "93af615e-43b2-5564-87af-92ab15bf9d98",
+      "value": "AW-01 · Glass Ledger arrest warrant"
+    },
+    {
+      "description": "Police record the arrest of the person named in the warrant. The court has made no finding of guilt.",
+      "meta": {
+        "entity-type": [
+          "arrest"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "AR-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2026-01-26"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "93af615e-43b2-5564-87af-92ab15bf9d98",
+          "type": "executes"
+        },
+        {
+          "dest-uuid": "1426c28a-c2e5-5fd0-a7bb-31e905986299",
+          "type": "executed-by"
+        },
+        {
+          "dest-uuid": "fb9256eb-4c29-56f4-af9c-25e1d3d870c2",
+          "type": "references"
+        }
+      ],
+      "uuid": "d5fdf6d8-8977-5325-978a-9ae3e8f4c862",
+      "value": "AR-01 · Glass Ledger arrest"
+    },
+    {
+      "description": "Amount described in a property application. The description alone cannot establish that funds exist or identify their owner.",
+      "meta": {
+        "entity-type": [
+          "judicial-asset"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "JA-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "units": [
+          "12"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f6d70126-ab5d-5dfa-9550-2ebd50963940",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "f8a8223e-0d9c-5a8f-bb2d-aba5c10d7673",
+          "type": "uses"
+        }
+      ],
+      "uuid": "2c14c5f7-83b1-5c13-b652-24a436ec0e99",
+      "value": "JA-01 · 12 NSHG claimed balance"
+    },
+    {
+      "description": "The prosecutor seeks provisional custody of a limited balance listed in a new custodian statement.",
+      "meta": {
+        "entity-type": [
+          "judicial-application"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "SA-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "measure": [
+          "seizure"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2026-01-07"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c62ea558-3275-5b8d-a77c-466c2646e9ed",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "8af571ff-d0d0-55d1-b190-cf97f45f15cf",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "2c14c5f7-83b1-5c13-b652-24a436ec0e99",
+          "type": "identifies"
+        }
+      ],
+      "uuid": "2560ecb1-c123-5cfb-8762-9d5674358a99",
+      "value": "SA-01 · Glass Ledger seizure application"
+    },
+    {
+      "description": "A verified balance statement supports the limited order. Ownership and the origin of the funds remain open.",
+      "meta": {
+        "entity-type": [
+          "seizure-order"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "SO-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2026-01-19"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "2560ecb1-c123-5cfb-8762-9d5674358a99",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "9ffa8628-4ec5-5a70-afea-4d61306b8439",
+          "type": "references"
+        }
+      ],
+      "uuid": "c1f953a1-f82d-5cf2-b514-fe3bbf5e0a7a",
+      "value": "SO-01 · Glass Ledger seizure order"
+    },
+    {
+      "description": "Police record provisional custody of 12 NSHG. The court has not ordered final forfeiture.",
+      "meta": {
+        "entity-type": [
+          "asset-seizure"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "SZ-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2026-01-27"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c1f953a1-f82d-5cf2-b514-fe3bbf5e0a7a",
+          "type": "executes"
+        },
+        {
+          "dest-uuid": "1426c28a-c2e5-5fd0-a7bb-31e905986299",
+          "type": "executed-by"
+        },
+        {
+          "dest-uuid": "2c14c5f7-83b1-5c13-b652-24a436ec0e99",
+          "type": "references"
+        }
+      ],
+      "uuid": "6337bc07-c84a-52b9-8652-d82c6fe29200",
+      "value": "SZ-01 · Glass Ledger seizure"
+    },
+    {
+      "description": "The prosecutor opens a judicial review of the Winter Catalogue police inquiry. The actor finding belongs to the police record.",
+      "meta": {
+        "entity-type": [
+          "judicial-proceeding"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "JP-02"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "police-attribution": [
+          "unresolved"
+        ],
+        "record-date": [
+          "2026-01-02"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "de1fe40a-56f3-5ec8-a257-dfc8ab2c32a2",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "270cb30a-a47a-5f06-bcdc-e96fdb166643",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "18924774-73ad-5587-abce-78394af22df3",
+      "value": "JP-02 · Winter Catalogue"
+    },
+    {
+      "description": "The court hears a challenge to the identification. The publisher declined the demand and the shared actor name leaves the identity unresolved.",
+      "meta": {
+        "entity-type": [
+          "judicial-hearing"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "JH-02"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2026-01-14"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "18924774-73ad-5587-abce-78394af22df3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "3ee0c0af-d96d-5e45-b96c-6c67b133f233",
+          "type": "authored-by"
+        }
+      ],
+      "uuid": "233f626c-475e-54d9-860e-858657b08a3e",
+      "value": "JH-02 · Winter Catalogue hearing"
+    },
+    {
+      "description": "A fictional individual named in an arrest application. The filing leaves guilt and any association with an actor profile undecided.",
+      "meta": {
+        "entity-type": [
+          "warrant-subject"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "JS-02"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [],
+      "uuid": "0a505f9e-32a6-524d-89e2-41f466324fe5",
+      "value": "JS-02 · Nara Isven"
+    },
+    {
+      "description": "The prosecutor asks the court to evaluate a disputed identification in a publisher statement.",
+      "meta": {
+        "entity-type": [
+          "judicial-application"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "WA-02"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "measure": [
+          "arrest"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2026-01-08"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "8c61736a-655c-5e67-91f4-844239fb2e5d",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "18924774-73ad-5587-abce-78394af22df3",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "0a505f9e-32a6-524d-89e2-41f466324fe5",
+          "type": "identifies"
+        }
+      ],
+      "uuid": "06995aa8-ff26-5578-baa3-89301819e43f",
+      "value": "WA-02 · Winter Catalogue arrest application"
+    },
+    {
+      "description": "The court refuses the warrant. A shared alias and an unverified statement do not establish the identity of the individual.",
+      "meta": {
+        "entity-type": [
+          "judicial-refusal"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "WRF-02"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2026-01-20"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "06995aa8-ff26-5578-baa3-89301819e43f",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "233f626c-475e-54d9-860e-858657b08a3e",
+          "type": "references"
+        }
+      ],
+      "uuid": "173f88e5-2f17-5204-b0e6-e024141e3213",
+      "value": "WRF-02 · Winter Catalogue arrest refusal"
+    },
+    {
+      "description": "The prosecutor opens a judicial review of the Bell Archive police inquiry. The actor finding belongs to the police record.",
+      "meta": {
+        "entity-type": [
+          "judicial-proceeding"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "JP-03"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "police-attribution": [
+          "confirmed"
+        ],
+        "record-date": [
+          "2026-01-03"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "564f53e3-5a33-5dc1-8d78-d8317c24f4b5",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "dd3440e2-e19e-5529-8aee-a8e59c4180d8",
+          "type": "mentions"
+        },
+        {
+          "dest-uuid": "8b51dcee-5e65-5525-9045-0e5c4e58d1d0",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a2846720-c1de-58f1-a3ff-347c1443af91",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "1e5555a7-1e23-5502-aeaf-420511e3bce5",
+      "value": "JP-03 · Bell Archive"
+    },
+    {
+      "description": "The court hears separate witnesses about the alleged collector and the legal status of the disputed balance. Neither witness establishes the origin of every credit.",
+      "meta": {
+        "entity-type": [
+          "judicial-hearing"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "JH-03"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2026-01-15"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e5555a7-1e23-5502-aeaf-420511e3bce5",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "0259376d-8b3b-5326-b33e-595f62ff6b7b",
+          "type": "authored-by"
+        }
+      ],
+      "uuid": "08737d2e-3d6e-5c7e-87e3-db37444761ed",
+      "value": "JH-03 · Bell Archive hearing"
+    },
+    {
+      "description": "A fictional individual named in an arrest application. The filing leaves guilt and any association with an actor profile undecided.",
+      "meta": {
+        "entity-type": [
+          "warrant-subject"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "JS-03"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [],
+      "uuid": "80c3ef0d-a08e-52ee-951a-4ffc4c25b9cf",
+      "value": "JS-03 · Venn Orrel"
+    },
+    {
+      "description": "An archive clerk identifies a person in signed correspondence. The prosecutor requests an arrest warrant.",
+      "meta": {
+        "entity-type": [
+          "judicial-application"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "WA-03"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "measure": [
+          "arrest"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2026-01-09"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "777afcc2-ccac-5fd5-90ff-dd9957b41410",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "1e5555a7-1e23-5502-aeaf-420511e3bce5",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "80c3ef0d-a08e-52ee-951a-4ffc4c25b9cf",
+          "type": "identifies"
+        }
+      ],
+      "uuid": "1e2f1248-e795-57a9-a47c-0756b45defa5",
+      "value": "WA-03 · Bell Archive arrest application"
+    },
+    {
+      "description": "The clerk’s testimony and the original signed correspondence support a warrant for the named individual.",
+      "meta": {
+        "entity-type": [
+          "arrest-warrant"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "AW-03"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2026-01-21"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e2f1248-e795-57a9-a47c-0756b45defa5",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "08737d2e-3d6e-5c7e-87e3-db37444761ed",
+          "type": "references"
+        }
+      ],
+      "uuid": "1d1c7793-07ab-57ba-b417-974f61408130",
+      "value": "AW-03 · Bell Archive arrest warrant"
+    },
+    {
+      "description": "Amount described in a property application. The description alone cannot establish that funds exist or identify their owner.",
+      "meta": {
+        "entity-type": [
+          "judicial-asset"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "JA-03"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "units": [
+          "18"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "922c1ccd-e80f-541c-a336-2df2186fd090",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "09fde6aa-80dc-5ad3-8162-2acb0b199615",
+          "type": "uses"
+        }
+      ],
+      "uuid": "d4446f37-cfda-5bae-93d2-a80562f6b31d",
+      "value": "JA-03 · 18 NKLF claimed balance"
+    },
+    {
+      "description": "The prosecutor seeks temporary custody of the portion identified by a new exchange certificate.",
+      "meta": {
+        "entity-type": [
+          "judicial-application"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "SA-03"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "measure": [
+          "seizure"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2026-01-09"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "777afcc2-ccac-5fd5-90ff-dd9957b41410",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "1e5555a7-1e23-5502-aeaf-420511e3bce5",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "d4446f37-cfda-5bae-93d2-a80562f6b31d",
+          "type": "identifies"
+        }
+      ],
+      "uuid": "89f76c4d-2d2a-5586-81e1-1fccbd06d59d",
+      "value": "SA-03 · Bell Archive seizure application"
+    },
+    {
+      "description": "The court limits the order to the certified amount. The earlier ruling does not trace the individual payment.",
+      "meta": {
+        "entity-type": [
+          "seizure-order"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "SO-03"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2026-01-21"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "89f76c4d-2d2a-5586-81e1-1fccbd06d59d",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "08737d2e-3d6e-5c7e-87e3-db37444761ed",
+          "type": "references"
+        }
+      ],
+      "uuid": "91073450-3b6f-5b0c-84d5-80a06d78459a",
+      "value": "SO-03 · Bell Archive seizure order"
+    },
+    {
+      "description": "Police record provisional custody of 18 NKLF. The court has not ordered final forfeiture.",
+      "meta": {
+        "entity-type": [
+          "asset-seizure"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "SZ-03"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2026-01-29"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91073450-3b6f-5b0c-84d5-80a06d78459a",
+          "type": "executes"
+        },
+        {
+          "dest-uuid": "8558041a-7637-5b82-a21f-07f3f00e2696",
+          "type": "executed-by"
+        },
+        {
+          "dest-uuid": "d4446f37-cfda-5bae-93d2-a80562f6b31d",
+          "type": "references"
+        }
+      ],
+      "uuid": "659b1718-4978-5403-ae79-da49f64d0937",
+      "value": "SZ-03 · Bell Archive seizure"
+    },
+    {
+      "description": "The prosecutor opens a judicial review of the Cloud Lease police inquiry. The actor finding belongs to the police record.",
+      "meta": {
+        "entity-type": [
+          "judicial-proceeding"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "JP-04"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "police-attribution": [
+          "unresolved"
+        ],
+        "record-date": [
+          "2026-01-04"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "ad5b846d-f4da-52f0-b8b2-b9406e447e34",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "4411fb6c-cfeb-5a92-a28d-1f00cfbb1a5f",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "6f0d4ad2-71b8-5e3f-b474-0095de35e991",
+      "value": "JP-04 · Cloud Lease"
+    },
+    {
+      "description": "The tenant presents a receipt image. The custodian cannot confirm the alleged credit. The question of authorship remains open.",
+      "meta": {
+        "entity-type": [
+          "judicial-hearing"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "JH-04"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2026-01-16"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "6f0d4ad2-71b8-5e3f-b474-0095de35e991",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "51ce8dfb-1060-5d43-9b82-412308c1556b",
+          "type": "authored-by"
+        }
+      ],
+      "uuid": "bd68cfe3-9ced-57af-ac80-f60617878b2f",
+      "value": "JH-04 · Cloud Lease hearing"
+    },
+    {
+      "description": "Amount described in a property application. The description alone cannot establish that funds exist or identify their owner.",
+      "meta": {
+        "entity-type": [
+          "judicial-asset"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "JA-04"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "units": [
+          "120"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "213b006b-0472-5e41-a80c-0e6ecc4ed816",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "09fde6aa-80dc-5ad3-8162-2acb0b199615",
+          "type": "uses"
+        }
+      ],
+      "uuid": "8b5341cf-2e7d-5401-b138-f4da34a3b802",
+      "value": "JA-04 · 120 NKLF claimed balance"
+    },
+    {
+      "description": "The prosecutor asks to preserve an alleged credit shown in a disputed receipt image.",
+      "meta": {
+        "entity-type": [
+          "judicial-application"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "SA-04"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "measure": [
+          "seizure"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2026-01-10"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "bfa9ffa7-8c82-5a66-b5d9-ebfdaada37ef",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "6f0d4ad2-71b8-5e3f-b474-0095de35e991",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "8b5341cf-2e7d-5401-b138-f4da34a3b802",
+          "type": "identifies"
+        }
+      ],
+      "uuid": "a7321075-274a-5385-af28-c9f1aa89d9ca",
+      "value": "SA-04 · Cloud Lease seizure application"
+    },
+    {
+      "description": "The court refuses the application because the custodian cannot confirm that the credit exists.",
+      "meta": {
+        "entity-type": [
+          "judicial-refusal"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "SRF-04"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2026-01-22"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a7321075-274a-5385-af28-c9f1aa89d9ca",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "bd68cfe3-9ced-57af-ac80-f60617878b2f",
+          "type": "references"
+        }
+      ],
+      "uuid": "224ca8ff-b9fc-52a9-baa5-01a11bb8802f",
+      "value": "SRF-04 · Cloud Lease seizure refusal"
+    },
+    {
+      "description": "The prosecutor opens a judicial review of the Harbour Reel police inquiry. The actor finding belongs to the police record.",
+      "meta": {
+        "entity-type": [
+          "judicial-proceeding"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "JP-05"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "police-attribution": [
+          "excluded"
+        ],
+        "record-date": [
+          "2026-01-05"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "7ba7d363-7f9b-5ad9-bfbf-e954984c038b",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "49bde2da-ab2d-5ee6-86c2-6128345c5b4a",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "58837b31-7cbc-501d-b57f-1d0087cec0e2",
+      "value": "JP-05 · Harbour Reel"
+    },
+    {
+      "description": "The prosecutor presents the witness retraction. The court records the exclusion of the named profile and closes this review without an application.",
+      "meta": {
+        "entity-type": [
+          "judicial-hearing"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "JH-05"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2026-01-17"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "58837b31-7cbc-501d-b57f-1d0087cec0e2",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "b9baf68a-fe09-5b89-ac77-9ee80e4e8c39",
+          "type": "authored-by"
+        }
+      ],
+      "uuid": "d8b901a5-501c-564d-9250-ba560c53f01c",
+      "value": "JH-05 · Harbour Reel hearing"
+    },
+    {
+      "description": "The prosecutor opens a judicial review of the Loom Studio police inquiry. The actor finding belongs to the police record.",
+      "meta": {
+        "entity-type": [
+          "judicial-proceeding"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "JP-06"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "police-attribution": [
+          "excluded"
+        ],
+        "record-date": [
+          "2026-01-06"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9045c858-3413-5c7c-94e7-7d0a078b004f",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "fb17aaeb-c9b6-5d9c-9b6a-33ddea5b2639",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "b9988baf-085d-5f43-a5ee-7c776c0d04b3",
+      "value": "JP-06 · Loom Studio"
+    },
+    {
+      "description": "The court reviews the studio receipt and the exclusion of the named candidate. It considers the property application independently of the author’s identity.",
+      "meta": {
+        "entity-type": [
+          "judicial-hearing"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "JH-06"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2026-01-18"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "b9988baf-085d-5f43-a5ee-7c776c0d04b3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "c1d18b13-e9cb-58eb-bf63-20f6c8f4769f",
+          "type": "authored-by"
+        }
+      ],
+      "uuid": "d1f8cf1a-c871-5952-b5c5-82d89ed8c77e",
+      "value": "JH-06 · Loom Studio hearing"
+    },
+    {
+      "description": "Amount described in a property application. The description alone cannot establish that funds exist or identify their owner.",
+      "meta": {
+        "entity-type": [
+          "judicial-asset"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "JA-06"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "units": [
+          "15"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3ab99895-0427-5f24-83bd-e77b21550f21",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "79724bb5-48f4-5ce6-9e8a-696c4591f096",
+          "type": "uses"
+        }
+      ],
+      "uuid": "86e0c6dd-6179-5887-815a-b9a63e78ca82",
+      "value": "JA-06 · 15 NRLS claimed balance"
+    },
+    {
+      "description": "The prosecutor seeks temporary custody of part of the disputed balance while the author remains unknown.",
+      "meta": {
+        "entity-type": [
+          "judicial-application"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "SA-06"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "measure": [
+          "seizure"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2026-01-12"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "2d0ea9c6-ecc5-5d23-81d6-6d95ff7bf68b",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "b9988baf-085d-5f43-a5ee-7c776c0d04b3",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "86e0c6dd-6179-5887-815a-b9a63e78ca82",
+          "type": "identifies"
+        }
+      ],
+      "uuid": "a9557a39-2bad-5cd0-934f-68b4712ce30d",
+      "value": "SA-06 · Loom Studio seizure application"
+    },
+    {
+      "description": "The court authorises temporary custody of the certified portion. The order makes no finding against the excluded candidate.",
+      "meta": {
+        "entity-type": [
+          "seizure-order"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "judicial-id": [
+          "SO-06"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2026-01-24"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a9557a39-2bad-5cd0-934f-68b4712ce30d",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "d1f8cf1a-c871-5952-b5c5-82d89ed8c77e",
+          "type": "references"
+        }
+      ],
+      "uuid": "1a2f9eda-3b8c-5d86-8073-17fefdd784f1",
+      "value": "SO-06 · Loom Studio seizure order"
+    }
+  ],
+  "version": 1
+}
