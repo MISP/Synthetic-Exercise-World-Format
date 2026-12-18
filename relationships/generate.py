@@ -163,8 +163,12 @@ def check_campaigns(campaigns, records, edges):
             if not links[uid][role] or not links[uid][role] <= links[actor][role]:
                 raise ValueError(f"{code}: missing or out-of-profile {role} links")
         targets = links[uid]["targets"]
-        if len(targets) != 4 or actor_targets[actor] & targets:
-            raise ValueError(f"{code}: expected four targets distinct from the actor's other campaign")
+        if len(targets) != 5 or actor_targets[actor] & targets:
+            raise ValueError(f"{code}: expected five targets distinct from the actor's other campaign")
+        dns = [t for t in targets if records[t]["group"] == DNS]
+        if len(dns) != 1 or records[dns[0]]["kind"] == "dns-exercise":
+            raise ValueError(f"{code}: expected one DNS infrastructure target")
+        records[uid]["dns_target"] = dns[0]
         actor_targets[actor].update(targets)
         ids = sorted(records[t]["external_id"] for t in links[uid]["uses"])
         if ids != sorted(meta["technique-id"]):
@@ -258,7 +262,7 @@ def check_incidents(entries, records, edges):
         if meta["entity-type"] != ["cyber-incident"] or meta["mapping-status"] != ["synthetic"]:
             raise ValueError(f"{code}: expected a synthetic incident")
         refs = links[uid]
-        if set(refs) != {"part-of", "attributed-to", "affects", "associated-with"}:
+        if set(refs) != {"part-of", "attributed-to", "affects", "associated-with", "examines"}:
             raise ValueError(f"{code}: unexpected or missing incident relationships")
         campaign, = refs["part-of"]
         parent = records[campaign]
@@ -283,6 +287,13 @@ def check_incidents(entries, records, edges):
         impact = meta.get("secondary-impact")
         if not isinstance(impact, list) or len(impact) != 1 or not isinstance(impact[0], str) or not impact[0].strip():
             raise ValueError(f"{code}: missing secondary impact")
+        if refs["examines"] != {parent["dns_target"]} or refs["examines"] & refs["affects"]:
+            raise ValueError(f"{code}: inconsistent DNS subject")
+        dns_status, = meta.get("dns-status", [None])
+        observation, = meta.get("dns-observation", [None])
+        if (dns_status not in {"normal", "degraded", "inconclusive"}
+                or not isinstance(observation, str) or not observation.strip()):
+            raise ValueError(f"{code}: invalid DNS observation")
         if not refs["associated-with"] <= software[campaign]:
             raise ValueError(f"{code}: software outside campaign")
         counts[campaign] += 1
@@ -303,6 +314,7 @@ def check_incidents(entries, records, edges):
             raise ValueError(f"{code}: invalid assessment")
         records[uid].update(code=code, occurred=occurred, reported=reported, severity=severity,
                             primary=target, secondary=other, consequence=impact[0],
+                            dns_target=parent["dns_target"], dns_status=dns_status, observation=observation,
                             confidence=confidence, status=status, hours=int(hours), summary=entry["description"])
     for uid, node in records.items():
         if node["group"] == CAMPAIGNS and (counts[uid] != 3 or len(affected[uid]) != 2):
@@ -342,7 +354,7 @@ def check_reports(entries, records, edges, expected):
         code = records[uid]["code"]
         refs = links[uid]
         form, = meta["report-type"]
-        roles = {"published-by", "documents", "mentions", "covers"}
+        roles = {"published-by", "documents", "mentions", "covers", "examines"}
         if form == "Campaign review":
             roles.add("references")
         if set(refs) != roles:
@@ -375,7 +387,11 @@ def check_reports(entries, records, edges, expected):
         impacts = {records[c][role] for c in cases for role in ("primary", "secondary")}
         if refs["covers"] != impacts:
             raise ValueError(f"{code}: coverage must match cited incident impacts")
-        context = links[campaign]["targets"] - impacts if form == "Campaign review" else set()
+        # Follow the cases even if the publisher names the wrong campaign.
+        examined = {records[c]["dns_target"] for c in cases}
+        if refs["examines"] != examined:
+            raise ValueError(f"{code}: DNS evidence must match cited incidents")
+        context = links[campaign]["targets"] - impacts - examined if form == "Campaign review" else set()
         if refs.get("references", set()) != context:
             raise ValueError(f"{code}: inconsistent campaign context")
         reference = {"actor": records[actor]["value"].split()[0], "campaign": records[campaign]["code"],
@@ -1496,6 +1512,8 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
     if errors:
         raise ValueError("\n".join(errors))
 
+    if dns:
+        nacre_dns.check(dns, records, edges, metadata)
     if campaigns:
         check_campaigns(campaigns, records, edges)
     if software:
@@ -1526,9 +1544,6 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
 
     if finance:
         check_finance(finance, records, edges, metadata)
-
-    if dns:
-        nacre_dns.check(dns, records, edges, metadata)
 
     if government:
         check_government(government, records, edges, metadata)
@@ -1993,6 +2008,7 @@ def incident_views(data):
         rows.append({**nodes[uid], "uuid": uid, "campaign": reference(campaign),
                      "actor": {**reference(actor), "name": nodes[actor]["value"].split(" · ")[0]},
                      "target": {**reference(target), "extension": label(nodes[target]["group"])},
+                     "subject": {**reference(nodes[uid]["dns_target"]), "extension": label(DNS)},
                      "downstream": {**reference(other), "extension": label(nodes[other]["group"])},
                      "software": sorted(map(reference, refs["associated-with"]), key=lambda item: item["name"])})
     rows.sort(key=lambda row: (row["occurred"], row["code"]))
@@ -2077,6 +2093,8 @@ def report_views(data):
         cases = sorted((nodes[k] for k in refs["documents"]), key=lambda c: c["code"])
         # Keep each citation even when two cases share the same covered UUID.
         evidence = [coverage(c[role], role, c["code"]) for c in cases for role in ("primary", "secondary")]
+        evidence.extend(dict(coverage(c["dns_target"], "dns", c["code"]),
+                             status=c["dns_status"], observation=c["observation"]) for c in cases)
         evidence.extend(coverage(k, "context", nodes[mentions[CAMPAIGNS]]["code"])
                         for k in sorted(refs["references"], key=lambda u: nodes[u]["value"]))
         rows.append({**nodes[uid], "uuid": uid, "provider": ref(provider), "coverage": evidence,

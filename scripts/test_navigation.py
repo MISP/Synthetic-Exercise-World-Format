@@ -78,7 +78,7 @@ class NavigationTests(unittest.TestCase):
         self.assertEqual(row["target_incident_counts"].split(" | ")[index], "0")
         page.click('button[type="reset"]')
         page.wait_for_function("document.querySelector('#choice').length === 40")
-        self.assertEqual(page.locator("#target option").count(), 123)
+        self.assertEqual(page.locator("#target option").count(), 157)
 
     def test_sharing_refusals_and_member_export(self):
         page = self.page
@@ -191,7 +191,7 @@ class NavigationTests(unittest.TestCase):
         self.assertTrue(page.is_disabled("#export"))
         page.click('button[type="reset"]')
         page.wait_for_function("document.querySelector('#choice').length === 80")
-        self.assertEqual(page.locator("#record option").count(), 185)
+        self.assertEqual(page.locator("#record option").count(), 219)
         page.click("#check")
         page.check("#only")
         self.assertEqual(page.locator("#choice option").count(), 12)
@@ -200,7 +200,7 @@ class NavigationTests(unittest.TestCase):
         page = self.page
         page.goto(self.root + "relationships/incidents.html")
         self.assertEqual(page.locator("#choice option").count(), 120)
-        self.assertEqual(page.locator("#extension option").count(), 29)
+        self.assertEqual(page.locator("#extension option").count(), 30)
         page.select_option("#role", "downstream")
         page.select_option("#extension", "Finance")
         self.assertEqual(page.locator("#choice option").count(), 15)
@@ -232,6 +232,40 @@ class NavigationTests(unittest.TestCase):
         page.wait_for_function("document.querySelector('#choice').length === 120")
         page.fill("#query", "RidgePay")
         self.assertEqual(page.input_value("#choice"), "INC-2025-0005")
+
+    def test_dns_campaign_evidence(self):
+        page = self.page
+        page.goto(self.root + "relationships/campaigns.html?extension=dns")
+        self.assertEqual(page.locator("#choice option").count(), 40)
+        page.select_option("#coverage", "reported")
+        self.assertTrue(page.is_disabled("#export"))
+        page.select_option("#coverage", "dns")
+        page.select_option("#choice", "NC-17")
+        page.get_by_text("Read incident observations").click()
+        self.assertEqual(page.locator("#choice option").count(), 3)
+        page.select_option("#dns_status", "degraded")
+        self.assertEqual(page.input_value("#choice"), "INC-2025-0001")
+        self.assertIn("portal.ilyndor.test.", page.inner_text("#details"))
+        with page.expect_download() as download:
+            page.click("#export")
+        with download.value.path().open(encoding="utf-8", newline="") as stream:
+            case, = csv.DictReader(stream)
+        self.assertEqual(case["dns_status"], "degraded")
+        page.goto(self.root + "relationships/reports.html?extension=dns")
+        self.assertEqual(page.locator("#choice option").count(), 80)
+        page.select_option("#choice", "IR-004")
+        self.assertEqual(page.locator(".record.match").count(), 3)
+        with page.expect_download() as download:
+            page.click("#export")
+        with download.value.path().open(encoding="utf-8", newline="") as stream:
+            report = next(r for r in csv.DictReader(stream) if r["report"].startswith("IR-004"))
+        self.assertIn(case["dns_uuid"], report["covered_uuids"].split(" | "))
+        self.assertEqual(report["dns_statuses"], "degraded | normal | inconclusive")
+        self.assertEqual(report["dns_observations"].split(" | ")[0], case["dns_observation"])
+        page.goto(self.root + "relationships/incidents.html?extension=dns")
+        self.assertEqual(page.locator("#target option").count(), 35)
+        page.select_option("#dns_status", "inconclusive")
+        self.assertEqual(page.locator("#choice option").count(), 37)
 
     def test_dns_tabletop(self):
         page = self.page

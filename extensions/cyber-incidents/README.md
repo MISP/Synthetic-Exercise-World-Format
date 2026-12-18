@@ -10,9 +10,9 @@ The register contains **120 fictional incidents** in 2025, three per campaign. E
 
 ## Read the register
 
-Select a marker or choose **Matching incidents** to inspect the impact, recovery time, reporting delay and assessment. Use **Impact role** to choose campaign targets, secondary impacts or either role. **Affected extension** and **Affected record** apply to that same role. Search by incident ID, name or impact text. You can also filter by actor, campaign, software, severity, confidence or investigation status.
+Select a marker or choose **Matching incidents** to inspect the impact, recovery time, reporting delay and assessment. Use **Record role** to choose campaign targets, secondary impacts or DNS evidence. **Extension** and **Record** apply to that same role. Search by incident ID, name or impact text. You can also filter by actor, campaign, software, severity, confidence or investigation status.
 
-**Download CSV** exports one row per incident. The original `affected_record`, `target_uuid` and `extension` columns describe the campaign target. The last four columns give the secondary record, its UUID, its extension and the consequence.
+**Download CSV** exports one row per incident. The original `affected_record`, `target_uuid` and `extension` columns describe the campaign target. The secondary columns give the downstream record and consequence. The final four columns identify the DNS record, its UUID, status and observation.
 
 Switch **Date basis** between occurrence and report date. **Through date** includes the selected day. The markers move to the chosen date and the list follows that order. The cutoff controls which records appear. Each record retains its final exercise assessment, so the register cannot reconstruct earlier opinions.
 
@@ -102,6 +102,14 @@ Read each entry as the last four digits of `INC-2025-NNNN` followed by its sever
 | NC-39 · Polar Margin | TA-718 | 0104 · M | 0111 · M | 0118 · M |
 | NC-40 · Citrus Press | TA-719 | 0066 · H | 0076 · H | 0086 · M |
 
+## DNS evidence
+
+[Filter the incident register](../../relationships/incidents.html?extension=dns) by **DNS observation**. The 120 cases examine 34 [DNS infrastructure records](../dns/README.md), including all eight root instances. The desk recorded normal service in 45 observations, degradation in 38 and inconclusive evidence in 37. Degradation can include a late registry confirmation or a delayed signed copy. It need not imply loss of resolution.
+
+Compare [Violet Tally’s three observations](../../relationships/incidents.html?campaign=NC-17) of `portal.ilyndor.test.`. The training centre saw a timeout in INC-2025-0001. The reserve received the approved address in INC-2025-0006. INC-2025-0014 supplies an invoice with a portal link but no lookup history. Which case supports a statement about availability, and for which audience and time?
+
+The DNS exercises DX-01 through DX-10 are separate scenarios. Their findings do not establish the cause of these historical incidents.
+
 ## MISP Galaxy
 
 Load the [campaigns](../campaigns/README.md#misp-galaxy), [threat actor profiles](../threat-actors/README.md#misp-galaxy), [malware families and tools](../malware-tools/README.md#misp-galaxy) and their dependencies. Include the [affected collections](#affected-collections) when resolving links. Some collections, including finance and media, also cite incidents. Importers can index all record UUIDs first and resolve relationships in a second pass. Import the [Galaxy definition](galaxies/exercise-world-cyber-incidents.json) and [cluster collection](clusters/exercise-world-cyber-incidents.json) under `exercise-world-cyber-incidents`.
@@ -111,9 +119,10 @@ Load the [campaigns](../campaigns/README.md#misp-galaxy), [threat actor profiles
 | `part-of` | 120 | One campaign whose inclusive reporting window contains the occurrence date |
 | `attributed-to` | 120 | The campaign’s actor profile, subject to the incident’s confidence and investigation status |
 | `affects` | 240 | One campaign target and one record with a secondary impact per incident |
+| `examines` | 120 | One DNS record per incident with `meta.dns-status` and `meta.dns-observation` |
 | `associated-with` | 160 | A family, a tool or both from the campaign’s software register |
 
-Version 2 preserves the original 120 incident UUIDs and adds a second `affects` link to each case. Match `meta.secondary-record-uuid` to the destination UUID and read `meta.secondary-impact` for the operational consequence. The other destination is the sole affected record in the campaign’s `targets`. Link order has no meaning. Together, the three incidents for a campaign cover two of its four targets. The [other two targets](../campaigns/README.md#reported-targets-without-incidents) appear only in campaign reporting for that window.
+Version 3 retains all 120 incident UUIDs and both `affects` links per case. Match `meta.secondary-record-uuid` to the destination UUID and read `meta.secondary-impact` for the operational consequence. The other destination is the sole affected record in the campaign’s `targets`. Link order has no meaning. Together, the three incidents for a campaign identify two of its five targets as primary impacts and examine a third for DNS evidence. The [other two targets](../campaigns/README.md#reported-targets-without-incidents) appear only in campaign reporting for that window.
 
 The original target determines the assigned CERT and sector CSIRT. A secondary impact alone gives no basis to assign a second team, attribute a second compromise or infer access to a sharing community. Count incident UUIDs when grouping results by sector.
 

@@ -24,13 +24,14 @@ The [media review desk](../../relationships/media.html?case=MR-03) uses IR-003 i
 
 ## Trace coverage across extensions
 
-The reports discuss **184 records across 29 extensions**. Open the matrix for [government](../../relationships/reports.html?extension=government) or [financial institutions](../../relationships/reports.html?extension=financial-institutions). Choose an extension, a coverage role and a record to find reports that match all three on the same record.
+The reports discuss **218 records across 30 extensions**. Open the matrix for [government](../../relationships/reports.html?extension=government) or [financial institutions](../../relationships/reports.html?extension=financial-institutions). Choose an extension, a coverage role and a record to find reports that match all three on the same record.
 
 - **Primary impact** identifies the campaign target affected in the cited incident.
 - **Secondary impact** identifies a separate consequence at another organization or service. For example, [IR-002](../../relationships/reports.html?report=IR-002) describes a map recall at BlueBridge Networks that led RidgePay to check which maps its client banks had consulted.
-- **Campaign only** identifies the other two reported targets in a campaign review. The cited cases record no impact at either one. Choosing **Cited incident** limits matches to that case’s primary and secondary impacts.
+- **DNS evidence** identifies the [DNS component](../dns/README.md) examined in a cited case. [All 80 publications](../../relationships/reports.html?extension=dns) refer to DNS evidence. Each review retains three observations even when a single UUID identifies the component.
+- **Campaign only** identifies the other two reported targets in a campaign review. The cited cases record no impact at either one. Choosing **Cited incident** limits matches to that case’s impacts and DNS observation.
 
-The table counts distinct reports in each column. A review can include both an affected record and a separate campaign target from the same extension. Count the review once in **Total**.
+The table below counts distinct reports for the three non-DNS roles. A review can include both an affected record and a separate campaign target from the same extension. Count the review once in **Total**.
 
 | Extension | Primary | Secondary | Campaign only | Total |
 |---|---:|---:|---:|---:|
@@ -64,7 +65,11 @@ The table counts distinct reports in each column. A review can include both an a
 | [Transport](../transport/README.md) | 22 | 1 | 0 | 23 |
 | [Water supply](../water-supply/README.md) | 4 | 0 | 0 | 4 |
 
-**Download CSV** exports one row per matching report. Read `covered_records`, `covered_uuids`, `extensions`, `coverage_roles` and `coverage_sources` in parallel. Each position describes one record and the incident or campaign that supports it. A repeated UUID can refer to two different incidents. The export includes all citations for each match. Enable **Check claims** to include the facilitator’s comparison.
+**Download CSV** exports one row per matching report. Read `covered_records`, `covered_uuids`, `extensions`, `coverage_roles` and `coverage_sources` in parallel. Each position describes one record and the incident or campaign that supports it. A repeated UUID can refer to two different incidents. The export includes all citations for each match. The `dns_incidents`, `dns_statuses` and `dns_observations` columns preserve the order of the DNS citations. Enable **Check claims** to include the facilitator’s comparison.
+
+## Exercise · Three observations of one name
+
+Open [IR-004](../../relationships/reports.html?report=IR-004). Compare the three records for Corridor Connect. A timeout at one desk, a valid answer at another and a printed URL without a timestamp support different conclusions. Ask the team to write a finding for each incident before assessing the campaign. The combined recovery hours relate to the primary incidents. They cannot measure the duration of a DNS outage.
 
 ## Exercise · A bank in three reports
 
@@ -118,7 +123,7 @@ The table shows only disputed values. Each entry reads from published claim to r
 
 ## MISP Galaxy
 
-Version 2 preserves all eight providers, 80 report UUIDs, citations and published claims. Load the [actor profiles](../threat-actors/README.md#misp-galaxy), [campaigns](../campaigns/README.md#misp-galaxy) version 2, [cyber incidents](../cyber-incidents/README.md#misp-galaxy) version 2 and the [covered collections](#trace-coverage-across-extensions). Import the [Galaxy definition](galaxies/exercise-world-cti-reports.json) and [cluster collection](clusters/exercise-world-cti-reports.json) under `exercise-world-cti-reports`.
+Version 3 preserves all eight providers, 80 report UUIDs, citations and published claims. Load the [actor profiles](../threat-actors/README.md#misp-galaxy), [campaigns](../campaigns/README.md#misp-galaxy) version 3, [cyber incidents](../cyber-incidents/README.md#misp-galaxy) version 3 and the [covered collections](#trace-coverage-across-extensions). Import the [Galaxy definition](galaxies/exercise-world-cti-reports.json) and [cluster collection](clusters/exercise-world-cti-reports.json) under `exercise-world-cti-reports`.
 
 | Source | Relationship | Destination and interpretation |
 |---|---|---|
@@ -126,6 +131,7 @@ Version 2 preserves all eight providers, 80 report UUIDs, citations and publishe
 | Report | `published-by` | Exactly one provider |
 | Report | `documents` | One or three cited incident UUIDs |
 | Report | `mentions` | One campaign and one actor profile as claimed by the publisher |
+| Report | `examines` | The DNS record identified by the cited incident or incidents |
 | Report | `covers` | Each distinct primary or secondary record in the cited incidents |
 | Campaign review | `references` | The campaign’s two additional targets without incident impacts |
 

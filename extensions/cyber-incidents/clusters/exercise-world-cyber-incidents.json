@@ -21,6 +21,12 @@
         "campaign-id": [
           "NC-17"
         ],
+        "dns-observation": [
+          "The training centre waited through a portal lookup timeout before recording its manual order."
+        ],
+        "dns-status": [
+          "degraded"
+        ],
         "entity-type": [
           "cyber-incident"
         ],
@@ -81,6 +87,10 @@
         {
           "dest-uuid": "8ec57eef-e1b5-526a-b575-89cd151ee3d3",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "a2fd6b0e-a6f1-5072-8511-aa4a6a134c2c",
+          "type": "examines"
         }
       ],
       "uuid": "9926b263-8509-530f-88cb-c056d5115a11",
@@ -97,6 +107,12 @@
         ],
         "campaign-id": [
           "NC-10"
+        ],
+        "dns-observation": [
+          "Equator’s Opal instance answered normally during the transcript withdrawal."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -158,6 +174,10 @@
         {
           "dest-uuid": "a5d58133-b336-5c1f-ba46-1861ac2c0675",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "examines"
         }
       ],
       "uuid": "f5f0e030-aa99-5ec3-b8d2-43cae32caf9f",
@@ -174,6 +194,12 @@
         ],
         "campaign-id": [
           "NC-05"
+        ],
+        "dns-observation": [
+          "The freight desk recorded delayed Pearl referrals at Delta before the notice recall."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -235,6 +261,10 @@
         {
           "dest-uuid": "80a78e34-f558-506b-874f-cfee4d4e1fe1",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "9ffe783d-9a7c-5705-862d-c189ca849697",
+          "type": "examines"
         }
       ],
       "uuid": "74afe23e-a69a-5981-9112-2d8f1e2e70bb",
@@ -251,6 +281,12 @@
         ],
         "campaign-id": [
           "NC-01"
+        ],
+        "dns-observation": [
+          "The refinery saved the withdrawn statement without the address of the portal it came from."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -312,6 +348,10 @@
         {
           "dest-uuid": "b5728c68-2215-5788-9ed2-a1f22ad2d78c",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "ed104227-1791-54d0-912c-34982fd58968",
+          "type": "examines"
         }
       ],
       "uuid": "3e0e667d-7680-563d-9b00-46fc070df039",
@@ -328,6 +368,12 @@
         ],
         "campaign-id": [
           "NC-14"
+        ],
+        "dns-observation": [
+          "BlueBridge’s authority served the previous signed zone version while the registry had advanced."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -389,6 +435,10 @@
         {
           "dest-uuid": "cb2cbafc-40d3-5903-a80f-734699810f9b",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "fcc47a61-58a9-5ad8-90bc-83fa6d9a529b",
+          "type": "examines"
         }
       ],
       "uuid": "4d91f0b1-ec86-5e86-9369-61d6e8e16e12",
@@ -405,6 +455,12 @@
         ],
         "campaign-id": [
           "NC-17"
+        ],
+        "dns-observation": [
+          "The reserve obtained the approved portal address when it queried the batch totals."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -466,6 +522,10 @@
         {
           "dest-uuid": "98a2e790-c5c4-54aa-8709-492d7df2d0a7",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "a2fd6b0e-a6f1-5072-8511-aa4a6a134c2c",
+          "type": "examines"
         }
       ],
       "uuid": "d654fdf7-f226-5b1f-adcf-f63f2203855e",
@@ -482,6 +542,12 @@
         ],
         "campaign-id": [
           "NC-10"
+        ],
+        "dns-observation": [
+          "The carrier named Opal in its complaint but could not identify which facility replied."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -547,6 +613,10 @@
         {
           "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "examines"
         }
       ],
       "uuid": "ede22be5-ffd9-5bc5-bddb-2dd5c575db36",
@@ -563,6 +633,12 @@
         ],
         "campaign-id": [
           "NC-01"
+        ],
+        "dns-observation": [
+          "The newsroom resolved the portal name normally while the wind total was missing from the page."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -624,6 +700,10 @@
         {
           "dest-uuid": "1cf21a4f-2c30-5eac-8ae8-dd03d2a9c190",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "ed104227-1791-54d0-912c-34982fd58968",
+          "type": "examines"
         }
       ],
       "uuid": "675c849f-48e1-5c85-93c7-a8ca7bed96ec",
@@ -640,6 +720,12 @@
         ],
         "campaign-id": [
           "NC-03"
+        ],
+        "dns-observation": [
+          "The hospital reached the expected portal address while its notice still showed the wrong date."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -701,6 +787,10 @@
         {
           "dest-uuid": "57fbd369-6c42-59cd-a273-f7a659586a2c",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "examines"
         }
       ],
       "uuid": "2de9940b-9d23-55a4-b064-0c4187e0e1cf",
@@ -717,6 +807,12 @@
         ],
         "campaign-id": [
           "NC-05"
+        ],
+        "dns-observation": [
+          "Delta supplied the current signed referral while the reopening bulletin was suspended."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -782,6 +878,10 @@
         {
           "dest-uuid": "0d51b18c-cce0-5200-ad6f-20928c896b88",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "9ffe783d-9a7c-5705-862d-c189ca849697",
+          "type": "examines"
         }
       ],
       "uuid": "594c4c33-9090-5f1d-be95-cca18caa2005",
@@ -798,6 +898,12 @@
         ],
         "campaign-id": [
           "NC-14"
+        ],
+        "dns-observation": [
+          "The survey attached a resolver answer without identifying the authority that supplied it."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -859,6 +965,10 @@
         {
           "dest-uuid": "3fdc8b9b-8698-5bd7-80f7-496b68af26ac",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "fcc47a61-58a9-5ad8-90bc-83fa6d9a529b",
+          "type": "examines"
         }
       ],
       "uuid": "f2b44346-0b51-5f41-ac36-bbbf572ce8ed",
@@ -875,6 +985,12 @@
         ],
         "campaign-id": [
           "NC-11"
+        ],
+        "dns-observation": [
+          "The airport cited a registration change without identifying its approval record."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -936,6 +1052,10 @@
         {
           "dest-uuid": "600faa07-27bc-5260-b4db-2b43498f0c7a",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "fc1ee63d-3eff-52cb-9cfa-dffaff78dbc0",
+          "type": "examines"
         }
       ],
       "uuid": "14f12056-2941-5b39-8b1e-d7555da55b98",
@@ -952,6 +1072,12 @@
         ],
         "campaign-id": [
           "NC-09"
+        ],
+        "dns-observation": [
+          "The cold store verified that its parent snapshots were current at the start of the embargo."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -1017,6 +1143,10 @@
         {
           "dest-uuid": "de286783-3ac2-50e3-8a46-48edf138c84c",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "b984a0fe-e53b-566b-b092-f5ea0939bd5b",
+          "type": "examines"
         }
       ],
       "uuid": "af30f6d4-489a-579a-ba3c-04b5dc21da44",
@@ -1033,6 +1163,12 @@
         ],
         "campaign-id": [
           "NC-17"
+        ],
+        "dns-observation": [
+          "The replacement invoices carried a portal link but no evidence of when it was used."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -1098,6 +1234,10 @@
         {
           "dest-uuid": "5e201bd3-e311-51c0-9a47-ead2ad755c2f",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "a2fd6b0e-a6f1-5072-8511-aa4a6a134c2c",
+          "type": "examines"
         }
       ],
       "uuid": "b51e1d83-db38-500a-bc5e-103fdc39bf9d",
@@ -1114,6 +1254,12 @@
         ],
         "campaign-id": [
           "NC-13"
+        ],
+        "dns-observation": [
+          "Sound’s referral times increased during the public launch window. Corridor remained available."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -1175,6 +1321,10 @@
         {
           "dest-uuid": "9b93fde7-cc4b-5c7c-a42f-ba5cbc242e59",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "examines"
         }
       ],
       "uuid": "11838516-2cb4-526d-9635-9514eb01ae89",
@@ -1191,6 +1341,12 @@
         ],
         "campaign-id": [
           "NC-10"
+        ],
+        "dns-observation": [
+          "The archive desk recorded slow referrals from Equator while Delta answered promptly."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -1252,6 +1408,10 @@
         {
           "dest-uuid": "352595ee-dd45-53b4-ba94-3b7d8730bc5e",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "examines"
         }
       ],
       "uuid": "c600dc7c-1654-5eb8-b1f2-3d823ebf35c2",
@@ -1268,6 +1428,12 @@
         ],
         "campaign-id": [
           "NC-19"
+        ],
+        "dns-observation": [
+          "The storage team documented the portal name without retaining a signed zone version."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -1329,6 +1495,10 @@
         {
           "dest-uuid": "a191b662-691d-588e-a6c0-08af403a1e5c",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "a04b6a77-6adc-5a14-be9f-07bdfb955fa8",
+          "type": "examines"
         }
       ],
       "uuid": "ab81e589-0a88-5eb0-aafe-68c103820278",
@@ -1345,6 +1515,12 @@
         ],
         "campaign-id": [
           "NC-01"
+        ],
+        "dns-observation": [
+          "The audit office reported a delay without separating name resolution from the portal response."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -1410,6 +1586,10 @@
         {
           "dest-uuid": "402beeeb-5b4b-5859-bf62-294b788c1a8f",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "ed104227-1791-54d0-912c-34982fd58968",
+          "type": "examines"
         }
       ],
       "uuid": "e5ff1dd6-45b0-58da-93d6-f853d8b312a5",
@@ -1426,6 +1606,12 @@
         ],
         "campaign-id": [
           "NC-03"
+        ],
+        "dns-observation": [
+          "The archived calendar lists a link but gives no indication that a reader followed it."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -1491,6 +1677,10 @@
         {
           "dest-uuid": "0c438a2b-e778-5212-93b3-874ed2902b0a",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "examines"
         }
       ],
       "uuid": "c542c871-ade7-526f-99e2-f6eccd301c39",
@@ -1507,6 +1697,12 @@
         ],
         "campaign-id": [
           "NC-11"
+        ],
+        "dns-observation": [
+          "The registry confirmed the existing delegation throughout the wind survey consultation."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -1568,6 +1764,10 @@
         {
           "dest-uuid": "1cf21a4f-2c30-5eac-8ae8-dd03d2a9c190",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "fc1ee63d-3eff-52cb-9cfa-dffaff78dbc0",
+          "type": "examines"
         }
       ],
       "uuid": "08ea6ec4-3b0f-5818-8179-be03c0d1d2db",
@@ -1584,6 +1784,12 @@
         ],
         "campaign-id": [
           "NC-05"
+        ],
+        "dns-observation": [
+          "DeltaReach recorded a delayed response at Pearl while the adjacent Opal instance replied promptly."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -1645,6 +1851,10 @@
         {
           "dest-uuid": "17b5ae6b-03bf-5297-af55-b6f47c53bc66",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "9ffe783d-9a7c-5705-862d-c189ca849697",
+          "type": "examines"
         }
       ],
       "uuid": "7af2f54a-507e-5925-a5a6-760eb4f7b6bc",
@@ -1661,6 +1871,12 @@
         ],
         "campaign-id": [
           "NC-06"
+        ],
+        "dns-observation": [
+          "The scheduled local directory refresh missed its delivery window. The previous signatures remained valid."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -1726,6 +1942,10 @@
         {
           "dest-uuid": "1abdf495-384f-5fff-9935-0e93f1c2b899",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "examines"
         }
       ],
       "uuid": "768654af-3359-5eca-a585-86ed5396b3a8",
@@ -1742,6 +1962,12 @@
         ],
         "campaign-id": [
           "NC-14"
+        ],
+        "dns-observation": [
+          "The review desk saw matching signed versions on both Caelum authorities."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -1807,6 +2033,10 @@
         {
           "dest-uuid": "51c4f326-bb90-5c96-8a5d-2909773afa92",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "fcc47a61-58a9-5ad8-90bc-83fa6d9a529b",
+          "type": "examines"
         }
       ],
       "uuid": "81b35ca3-bec3-5d91-966c-3c79a1fe435a",
@@ -1823,6 +2053,12 @@
         ],
         "campaign-id": [
           "NC-07"
+        ],
+        "dns-observation": [
+          "The airfield procurement desk received a current referral from Corridor during the invoice hold."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -1888,6 +2124,10 @@
         {
           "dest-uuid": "46daf5c1-7b9f-56bf-8a1b-fd162de8b6b5",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "examines"
         }
       ],
       "uuid": "aac5e5fe-0b13-54ad-bb84-897d67364472",
@@ -1904,6 +2144,12 @@
         ],
         "campaign-id": [
           "NC-09"
+        ],
+        "dns-observation": [
+          "The packing hall recorded a gap between expiry of its test directory and delivery of a fresh copy."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -1965,6 +2211,10 @@
         {
           "dest-uuid": "62de9b42-42b7-566c-8cde-d80cd08fd624",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "b984a0fe-e53b-566b-b092-f5ea0939bd5b",
+          "type": "examines"
         }
       ],
       "uuid": "f670dc91-b5df-5915-b163-c60dafab530c",
@@ -1981,6 +2231,12 @@
         ],
         "campaign-id": [
           "NC-03"
+        ],
+        "dns-observation": [
+          "The enrolment desk obtained the expected signed portal answer even as staff suspended new applications."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -2042,6 +2298,10 @@
         {
           "dest-uuid": "464c8f67-aab2-5d1b-9c9c-97e72e46ddd5",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "examines"
         }
       ],
       "uuid": "c1d918f5-bca9-54af-8c7c-8060a2f354ea",
@@ -2058,6 +2318,12 @@
         ],
         "campaign-id": [
           "NC-13"
+        ],
+        "dns-observation": [
+          "The announcement quoted Reef’s address without a site identifier or observation time."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -2123,6 +2389,10 @@
         {
           "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "examines"
         }
       ],
       "uuid": "b6fa82d9-5904-5872-9b0a-a81506067bc7",
@@ -2139,6 +2409,12 @@
         ],
         "campaign-id": [
           "NC-15"
+        ],
+        "dns-observation": [
+          "The airport saw an earlier address still within the published cache lifetime."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -2200,6 +2476,10 @@
         {
           "dest-uuid": "5fbb799a-ad2d-5ae4-8063-d6c58f93a9e5",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "581ef2bc-c3cf-530e-b1d7-528ceeb9f24d",
+          "type": "examines"
         }
       ],
       "uuid": "df0df9e9-8a44-5957-aa92-e8c6a5d6d247",
@@ -2216,6 +2496,12 @@
         ],
         "campaign-id": [
           "NC-11"
+        ],
+        "dns-observation": [
+          "The municipality confirmed the existing delegation against the registry’s approval history."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -2281,6 +2567,10 @@
         {
           "dest-uuid": "36f2bc49-2710-5771-8036-c06d97bc076d",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "fc1ee63d-3eff-52cb-9cfa-dffaff78dbc0",
+          "type": "examines"
         }
       ],
       "uuid": "45469b80-7846-516d-9276-0cbf4be7844f",
@@ -2297,6 +2587,12 @@
         ],
         "campaign-id": [
           "NC-19"
+        ],
+        "dns-observation": [
+          "The domestic authorities briefly published different serials for the portal update."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -2362,6 +2658,10 @@
         {
           "dest-uuid": "a191b662-691d-588e-a6c0-08af403a1e5c",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "a04b6a77-6adc-5a14-be9f-07bdfb955fa8",
+          "type": "examines"
         }
       ],
       "uuid": "e88bfe9f-ee02-5a3e-b1d1-571b77eaa51d",
@@ -2378,6 +2678,12 @@
         ],
         "campaign-id": [
           "NC-06"
+        ],
+        "dns-observation": [
+          "The yard’s signed copy matched the registry’s current export when dispatchers disputed the index."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -2439,6 +2745,10 @@
         {
           "dest-uuid": "8140a4c5-7cff-54d0-a6d6-d0bccf74831f",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "examines"
         }
       ],
       "uuid": "eef3d26d-9293-5af7-baea-171a652ead47",
@@ -2455,6 +2765,12 @@
         ],
         "campaign-id": [
           "NC-02"
+        ],
+        "dns-observation": [
+          "Basin recorded late referrals while Delta continued to answer at its usual speed."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -2516,6 +2832,10 @@
         {
           "dest-uuid": "b38991f6-0377-5de7-a26b-6f70f32fbd0b",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "examines"
         }
       ],
       "uuid": "940a07c2-9019-579e-8d61-032585fa94f5",
@@ -2532,6 +2852,12 @@
         ],
         "campaign-id": [
           "NC-16"
+        ],
+        "dns-observation": [
+          "The trade desk received no validated answer for the bank name during its first review."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -2593,6 +2919,10 @@
         {
           "dest-uuid": "6831c413-fdf6-5fcd-9fd4-a862843ca03f",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "872a54d4-ee18-5a7c-bb89-8c993a9dc7cf",
+          "type": "examines"
         }
       ],
       "uuid": "18b09dc2-2a24-5b08-92c6-b02016b2ea7c",
@@ -2609,6 +2939,12 @@
         ],
         "campaign-id": [
           "NC-09"
+        ],
+        "dns-observation": [
+          "Tundra Mutual retained the abstracts without the local directory serial used at receipt."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -2670,6 +3006,10 @@
         {
           "dest-uuid": "c569617a-eec7-5f37-8e5a-598a2ead4aae",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "b984a0fe-e53b-566b-b092-f5ea0939bd5b",
+          "type": "examines"
         }
       ],
       "uuid": "e7af7adc-c350-5009-a04f-a6d515057526",
@@ -2686,6 +3026,12 @@
         ],
         "campaign-id": [
           "NC-07"
+        ],
+        "dns-observation": [
+          "The exchange recorded a longer wait for Corridor referrals while Sound stayed within its usual range."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -2747,6 +3093,10 @@
         {
           "dest-uuid": "76d4814f-0e06-53ee-8477-b09430ff12f3",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "examines"
         }
       ],
       "uuid": "f95482d0-f57a-5a57-a304-c63f6064393c",
@@ -2763,6 +3113,12 @@
         ],
         "campaign-id": [
           "NC-15"
+        ],
+        "dns-observation": [
+          "The carrier recorded validation timeouts while subscribers waited for the correction."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -2824,6 +3180,10 @@
         {
           "dest-uuid": "3025e64c-9f3a-5b56-97dd-0f5a84f2c1b4",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "581ef2bc-c3cf-530e-b1d7-528ceeb9f24d",
+          "type": "examines"
         }
       ],
       "uuid": "2d836e67-e639-5e51-8a69-8b37dc9a6cde",
@@ -2840,6 +3200,12 @@
         ],
         "campaign-id": [
           "NC-13"
+        ],
+        "dns-observation": [
+          "The hospital received the expected signed referral from Sound during the media correction."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -2901,6 +3267,10 @@
         {
           "dest-uuid": "abb4d69b-68b3-58c6-935f-27355ddbcbfc",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "examines"
         }
       ],
       "uuid": "b3b0ef58-0969-56c3-855b-7608eba06b94",
@@ -2917,6 +3287,12 @@
         ],
         "campaign-id": [
           "NC-19"
+        ],
+        "dns-observation": [
+          "The research desk confirmed matching signed domestic records during the export pause."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -2978,6 +3354,10 @@
         {
           "dest-uuid": "ff8048f6-be96-52c1-bddc-ad5e5a71afc7",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "a04b6a77-6adc-5a14-be9f-07bdfb955fa8",
+          "type": "examines"
         }
       ],
       "uuid": "4e77c024-188a-58f0-9e93-bbdfc86f6470",
@@ -2994,6 +3374,12 @@
         ],
         "campaign-id": [
           "NC-02"
+        ],
+        "dns-observation": [
+          "The carrier balance sheet combined both Pearl sites and omitted the answering location."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -3055,6 +3441,10 @@
         {
           "dest-uuid": "0d20588a-330e-5287-b034-1bf679b552b4",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "examines"
         }
       ],
       "uuid": "0e178b31-3fe1-5c2f-a94f-c5cb6e105e3c",
@@ -3071,6 +3461,12 @@
         ],
         "campaign-id": [
           "NC-06"
+        ],
+        "dns-observation": [
+          "The bank retained a ledger error without recording which copy its resolver used."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -3132,6 +3528,10 @@
         {
           "dest-uuid": "5d4556dd-ee8d-5d2f-9a8e-a06a7a335fc1",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "examines"
         }
       ],
       "uuid": "30932bb8-ca0e-526a-9d4d-5ffdb00f8db4",
@@ -3148,6 +3548,12 @@
         ],
         "campaign-id": [
           "NC-04"
+        ],
+        "dns-observation": [
+          "The disputed diagram named a resolver but omitted the service identifier needed to match it."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -3213,6 +3619,10 @@
         {
           "dest-uuid": "c3257a52-8482-5da6-9f38-058020e5d436",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "65e8f89e-9765-57d3-b315-9a7ac20127dc",
+          "type": "examines"
         }
       ],
       "uuid": "a3a920da-3a75-53cf-ba53-4355086bd3e7",
@@ -3229,6 +3639,12 @@
         ],
         "campaign-id": [
           "NC-12"
+        ],
+        "dns-observation": [
+          "The campus recorded current Pearl answers at Basin while it recalculated rebates."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -3290,6 +3706,10 @@
         {
           "dest-uuid": "b0d255b9-a74e-5854-a183-37ac51e92a69",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "examines"
         }
       ],
       "uuid": "ff039c99-113e-5ec8-af6a-133d7ae602ee",
@@ -3306,6 +3726,12 @@
         ],
         "campaign-id": [
           "NC-15"
+        ],
+        "dns-observation": [
+          "The municipality provided a copy of the circular without the time of its lookup."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -3371,6 +3797,10 @@
         {
           "dest-uuid": "fcfa48b3-8b14-5410-8a66-b9d6b892be67",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "581ef2bc-c3cf-530e-b1d7-528ceeb9f24d",
+          "type": "examines"
         }
       ],
       "uuid": "32e7fba5-b854-5be8-a568-1185e916e6bb",
@@ -3387,6 +3817,12 @@
         ],
         "campaign-id": [
           "NC-16"
+        ],
+        "dns-observation": [
+          "Yard staff reached the approved bank address while the forecast revision was contested."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -3448,6 +3884,10 @@
         {
           "dest-uuid": "3f05e36d-1549-5cd5-b66f-42fad52020a6",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "872a54d4-ee18-5a7c-bb89-8c993a9dc7cf",
+          "type": "examines"
         }
       ],
       "uuid": "a6930606-52aa-540f-9a13-9dda442a1dc5",
@@ -3464,6 +3904,12 @@
         ],
         "campaign-id": [
           "NC-07"
+        ],
+        "dns-observation": [
+          "The school supplied a receipt for equipment but no service readings from the exchange."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -3525,6 +3971,10 @@
         {
           "dest-uuid": "3405a0c1-08ff-5520-95bb-ab83c348f09d",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "examines"
         }
       ],
       "uuid": "f79b1450-c7bd-5e92-bbd1-6d9ad2f9f4f0",
@@ -3541,6 +3991,12 @@
         ],
         "campaign-id": [
           "NC-18"
+        ],
+        "dns-observation": [
+          "Tideport stopped replying briefly during the transcript request. Plateau continued to answer."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -3602,6 +4058,10 @@
         {
           "dest-uuid": "6aaf586c-c4ab-532c-97dd-80355654ac74",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "d9804c8d-7df6-52f1-9a57-68b69b23530e",
+          "type": "examines"
         }
       ],
       "uuid": "93142c55-38ab-5bc3-9eed-dabd0bd0867e",
@@ -3618,6 +4078,12 @@
         ],
         "campaign-id": [
           "NC-02"
+        ],
+        "dns-observation": [
+          "The billing team obtained a signed referral from Basin during the recall."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -3683,6 +4149,10 @@
         {
           "dest-uuid": "1b0e9004-bc20-580f-ac0f-4c36c6b0336d",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "examines"
         }
       ],
       "uuid": "75f43227-b6e3-5a42-a978-e6f6e493a511",
@@ -3699,6 +4169,12 @@
         ],
         "campaign-id": [
           "NC-20"
+        ],
+        "dns-observation": [
+          "The station recorded delayed validated answers while checking release permissions."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -3760,6 +4236,10 @@
         {
           "dest-uuid": "af2d8033-bdce-5f89-8f3b-40f68dcec1c3",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "6cb4cee8-8e23-50de-91aa-6da26b543985",
+          "type": "examines"
         }
       ],
       "uuid": "ce193504-b579-58b4-aa36-cdce440614aa",
@@ -3776,6 +4256,12 @@
         ],
         "campaign-id": [
           "NC-12"
+        ],
+        "dns-observation": [
+          "The service credit form identifies Pearl but combines its two locations."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -3841,6 +4327,10 @@
         {
           "dest-uuid": "266a1d5e-c7d0-5def-8cc2-bb982c2a2840",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "examines"
         }
       ],
       "uuid": "f02047de-e298-512c-9f10-1c890a5cbc4d",
@@ -3857,6 +4347,12 @@
         ],
         "campaign-id": [
           "NC-04"
+        ],
+        "dns-observation": [
+          "The gateway office recorded delayed validation of the author directory during the review."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -3918,6 +4414,10 @@
         {
           "dest-uuid": "7dd384c4-32f4-5cf9-897c-29f6ff50683e",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "65e8f89e-9765-57d3-b315-9a7ac20127dc",
+          "type": "examines"
         }
       ],
       "uuid": "4219d5ee-4509-5483-a741-383e706d8c63",
@@ -3934,6 +4434,12 @@
         ],
         "campaign-id": [
           "NC-08"
+        ],
+        "dns-observation": [
+          "Quay TV had a printed portal address but no lookup record from the exercise."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -3995,6 +4501,10 @@
         {
           "dest-uuid": "4b00e992-8410-5d08-bf07-f5653ed0b256",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "5754e5a7-faa9-5f13-8b2b-d39923a95607",
+          "type": "examines"
         }
       ],
       "uuid": "b16924a5-6d35-5497-9523-89ab5d65ec65",
@@ -4011,6 +4521,12 @@
         ],
         "campaign-id": [
           "NC-18"
+        ],
+        "dns-observation": [
+          "The terminal also recorded an interruption at Tideport while reviewing hearing dates."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -4076,6 +4592,10 @@
         {
           "dest-uuid": "498553df-c9fb-5b9f-8694-38851604379e",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "d9804c8d-7df6-52f1-9a57-68b69b23530e",
+          "type": "examines"
         }
       ],
       "uuid": "c10d88e6-ae2c-5709-bab4-ad09fbd14d0c",
@@ -4092,6 +4612,12 @@
         ],
         "campaign-id": [
           "NC-20"
+        ],
+        "dns-observation": [
+          "Carrier staff received the expected answer when reviewing the disputed broadcast date."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -4153,6 +4679,10 @@
         {
           "dest-uuid": "a5d58133-b336-5c1f-ba46-1861ac2c0675",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "6cb4cee8-8e23-50de-91aa-6da26b543985",
+          "type": "examines"
         }
       ],
       "uuid": "bf8101ce-9378-5153-ac6f-0e9d16c32ecc",
@@ -4169,6 +4699,12 @@
         ],
         "campaign-id": [
           "NC-16"
+        ],
+        "dns-observation": [
+          "The newspaper quoted a bank link but retained no observation from its publication window."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -4234,6 +4770,10 @@
         {
           "dest-uuid": "7e7f6dd0-eb88-517b-8987-cb133b13dbee",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "872a54d4-ee18-5a7c-bb89-8c993a9dc7cf",
+          "type": "examines"
         }
       ],
       "uuid": "fa4978b5-ea14-5f2a-889b-bb536a0bf5dd",
@@ -4250,6 +4790,12 @@
         ],
         "campaign-id": [
           "NC-12"
+        ],
+        "dns-observation": [
+          "The municipal office documented delayed Basin referrals when reviewing the compensation period."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -4311,6 +4857,10 @@
         {
           "dest-uuid": "bbd88adf-0be2-553e-86f1-68d2776c4b2d",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "examines"
         }
       ],
       "uuid": "6921241c-aabc-5631-aad7-eb0b6b5d2e6e",
@@ -4327,6 +4877,12 @@
         ],
         "campaign-id": [
           "NC-08"
+        ],
+        "dns-observation": [
+          "Terminal staff waited through repeated timeouts before the public briefing name resolved."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -4388,6 +4944,10 @@
         {
           "dest-uuid": "37dea153-755d-55d6-b9f5-bb539dfa9af3",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "5754e5a7-faa9-5f13-8b2b-d39923a95607",
+          "type": "examines"
         }
       ],
       "uuid": "967df3e9-4335-5a2c-9950-e94394b8357a",
@@ -4404,6 +4964,12 @@
         ],
         "campaign-id": [
           "NC-04"
+        ],
+        "dns-observation": [
+          "BlueBridge recorded timely validated answers when the design report was held."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -4465,6 +5031,10 @@
         {
           "dest-uuid": "3fdc8b9b-8698-5bd7-80f7-496b68af26ac",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "65e8f89e-9765-57d3-b315-9a7ac20127dc",
+          "type": "examines"
         }
       ],
       "uuid": "0e29add5-de2a-5654-9e2b-5d603b81d379",
@@ -4481,6 +5051,12 @@
         ],
         "campaign-id": [
           "NC-20"
+        ],
+        "dns-observation": [
+          "The corrected catalogue lacks a lookup timestamp for the quoted station address."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -4546,6 +5122,10 @@
         {
           "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "6cb4cee8-8e23-50de-91aa-6da26b543985",
+          "type": "examines"
         }
       ],
       "uuid": "54b4b3c5-a586-50a6-aff5-6b3c6bd8363e",
@@ -4562,6 +5142,12 @@
         ],
         "campaign-id": [
           "NC-18"
+        ],
+        "dns-observation": [
+          "The public records desk confirmed Tideport was serving the approved root serial."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -4623,6 +5209,10 @@
         {
           "dest-uuid": "63dbb108-3258-5189-af85-e43c899a8e3a",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "d9804c8d-7df6-52f1-9a57-68b69b23530e",
+          "type": "examines"
         }
       ],
       "uuid": "c30e4b1d-74ce-59de-a251-6e73b45d9201",
@@ -4639,6 +5229,12 @@
         ],
         "campaign-id": [
           "NC-08"
+        ],
+        "dns-observation": [
+          "The press office saw the approved portal address when it challenged the release."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -4704,6 +5300,10 @@
         {
           "dest-uuid": "61293b1e-c3b0-59b8-b7f5-72114d17da00",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "5754e5a7-faa9-5f13-8b2b-d39923a95607",
+          "type": "examines"
         }
       ],
       "uuid": "34ab0634-5d7e-5084-bc97-4fc4a1895e79",
@@ -4720,6 +5320,12 @@
         ],
         "campaign-id": [
           "NC-34"
+        ],
+        "dns-observation": [
+          "The archive recorded a delay before both authorities published the approved domestic version."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -4781,6 +5387,10 @@
         {
           "dest-uuid": "2b8332d0-9f9d-5fc4-bff4-33fb0c1b497d",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "97ebc3a3-2ea8-5757-b003-0e1426c10de6",
+          "type": "examines"
         }
       ],
       "uuid": "f5084a4b-3f5f-5933-81a8-e452dc7b39a6",
@@ -4797,6 +5407,12 @@
         ],
         "campaign-id": [
           "NC-37"
+        ],
+        "dns-observation": [
+          "The settlement statement did not identify the Reef site that answered the interchange."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -4858,6 +5474,10 @@
         {
           "dest-uuid": "5e201bd3-e311-51c0-9a47-ead2ad755c2f",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "examines"
         }
       ],
       "uuid": "2a85fa70-1c65-56fc-ab39-048096462342",
@@ -4874,6 +5494,12 @@
         ],
         "campaign-id": [
           "NC-32"
+        ],
+        "dns-observation": [
+          "The airport kept a payment error without the signed answer or zone version."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -4935,6 +5561,10 @@
         {
           "dest-uuid": "7446b0c9-2116-5b97-bb91-e236012bf18e",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "956d505a-9c93-5b9c-a6d4-4805952ec31e",
+          "type": "examines"
         }
       ],
       "uuid": "1c950737-4b2a-5ba3-ad5c-2de67df0adf6",
@@ -4951,6 +5581,12 @@
         ],
         "campaign-id": [
           "NC-23"
+        ],
+        "dns-observation": [
+          "The airport quoted a regional root delay without identifying the answering Reef site."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -5016,6 +5652,10 @@
         {
           "dest-uuid": "11bb1437-26a7-57ee-8468-c55352ff1d45",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "examines"
         }
       ],
       "uuid": "ab446b76-edbe-52d5-9541-f28bad3e14eb",
@@ -5032,6 +5672,12 @@
         ],
         "campaign-id": [
           "NC-34"
+        ],
+        "dns-observation": [
+          "The journal reproduced a name without the signed version in effect at publication."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -5097,6 +5743,10 @@
         {
           "dest-uuid": "62de9b42-42b7-566c-8cde-d80cd08fd624",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "97ebc3a3-2ea8-5757-b003-0e1426c10de6",
+          "type": "examines"
         }
       ],
       "uuid": "733d818d-906f-5307-bb37-5261517ec9e1",
@@ -5113,6 +5763,12 @@
         ],
         "campaign-id": [
           "NC-40"
+        ],
+        "dns-observation": [
+          "The relief store saw slow replies from Opal at Equator during the stock notice recall."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -5178,6 +5834,10 @@
         {
           "dest-uuid": "678d3541-3b8d-577c-bf09-636e05d8ddf6",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "examines"
         }
       ],
       "uuid": "8cc33242-1253-536e-b831-5e367653bc36",
@@ -5194,6 +5854,12 @@
         ],
         "campaign-id": [
           "NC-25"
+        ],
+        "dns-observation": [
+          "The bank recorded a delayed referral from Opal at Delta when it reviewed the campus notice."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -5259,6 +5925,10 @@
         {
           "dest-uuid": "4fe6cd0f-6340-5cd4-9f7d-f9b60ed9f781",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "da41ef76-287d-54ef-be06-6a63284dd575",
+          "type": "examines"
         }
       ],
       "uuid": "cbd9eeed-ce2f-54e7-a97e-a640376d5562",
@@ -5275,6 +5945,12 @@
         ],
         "campaign-id": [
           "NC-23"
+        ],
+        "dns-observation": [
+          "The hospital’s service desk confirmed longer waits for Sound referrals during the delivery dispute."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -5336,6 +6012,10 @@
         {
           "dest-uuid": "624d469d-f640-58c5-a4e4-58496d97aa03",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "examines"
         }
       ],
       "uuid": "a6363e8f-412e-58b3-aedb-5af41f1e795d",
@@ -5352,6 +6032,12 @@
         ],
         "campaign-id": [
           "NC-36"
+        ],
+        "dns-observation": [
+          "The airport reported a late signed directory refresh during its cargo check."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -5417,6 +6103,10 @@
         {
           "dest-uuid": "88885e40-aef8-5020-98e5-8f82e0d3f1b2",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "examines"
         }
       ],
       "uuid": "132bf108-5f44-5ac1-8d9c-557e833d77df",
@@ -5433,6 +6123,12 @@
         ],
         "campaign-id": [
           "NC-32"
+        ],
+        "dns-observation": [
+          "The refinery obtained the same approved zone serial from both authorities during the statement review."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -5498,6 +6194,10 @@
         {
           "dest-uuid": "8c36c72e-41cd-5256-80c5-ad5e87b5f94f",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "956d505a-9c93-5b9c-a6d4-4805952ec31e",
+          "type": "examines"
         }
       ],
       "uuid": "b4796d4d-472e-5da4-be8e-e248983c9c3b",
@@ -5514,6 +6214,12 @@
         ],
         "campaign-id": [
           "NC-37"
+        ],
+        "dns-observation": [
+          "The district recorded a slow Corridor referral while Sound replied on time."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -5579,6 +6285,10 @@
         {
           "dest-uuid": "399f3fb2-3b1f-5e6c-9945-d3f6e8b2ff17",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "examines"
         }
       ],
       "uuid": "9da95dcd-c888-5824-ac60-44f8be10aec4",
@@ -5595,6 +6305,12 @@
         ],
         "campaign-id": [
           "NC-23"
+        ],
+        "dns-observation": [
+          "Sound served the approved root version throughout the arrival update delay."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -5656,6 +6372,10 @@
         {
           "dest-uuid": "4394c6cd-c7c5-501c-9869-fe4961832f36",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "examines"
         }
       ],
       "uuid": "cf4bcafc-6f49-5df7-86ba-125e5db236c0",
@@ -5672,6 +6392,12 @@
         ],
         "campaign-id": [
           "NC-27"
+        ],
+        "dns-observation": [
+          "Interchange staff recorded slow bank lookups during settlement reconciliation."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -5733,6 +6459,10 @@
         {
           "dest-uuid": "76d4814f-0e06-53ee-8477-b09430ff12f3",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "594c0a3d-19e4-5db8-a78e-559ed725ef11",
+          "type": "examines"
         }
       ],
       "uuid": "f254b112-2e57-5ccc-836a-d1ca0f36c919",
@@ -5749,6 +6479,12 @@
         ],
         "campaign-id": [
           "NC-29"
+        ],
+        "dns-observation": [
+          "The quay retained a manifest without the answer used to retrieve it."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -5814,6 +6550,10 @@
         {
           "dest-uuid": "61f36f5a-ea92-57c1-bc31-a8dddadf6586",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "2178c3fb-a85a-51e6-9db0-a84fe49c1074",
+          "type": "examines"
         }
       ],
       "uuid": "73729c9e-63d1-54d9-a9eb-fff2f4d9c5df",
@@ -5830,6 +6570,12 @@
         ],
         "campaign-id": [
           "NC-34"
+        ],
+        "dns-observation": [
+          "The laboratory confirmed that the two authorities agreed when it withheld the design credits."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -5891,6 +6637,10 @@
         {
           "dest-uuid": "2b8332d0-9f9d-5fc4-bff4-33fb0c1b497d",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "97ebc3a3-2ea8-5757-b003-0e1426c10de6",
+          "type": "examines"
         }
       ],
       "uuid": "54d9a94f-c7dd-5cd2-85cb-ef8ba58d063c",
@@ -5907,6 +6657,12 @@
         ],
         "campaign-id": [
           "NC-40"
+        ],
+        "dns-observation": [
+          "The airport recorded late referrals from Equator while Delta continued serving Opal."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -5968,6 +6724,10 @@
         {
           "dest-uuid": "2dc1661a-b794-5308-a525-456f6cef9045",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "examines"
         }
       ],
       "uuid": "f7ac135e-8ac6-5964-ad81-5332e84866a4",
@@ -5984,6 +6744,12 @@
         ],
         "campaign-id": [
           "NC-21"
+        ],
+        "dns-observation": [
+          "The bank confirmed its signed service name during the billing period review."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -6049,6 +6815,10 @@
         {
           "dest-uuid": "c1395682-afd9-5e4e-a945-447e2ba38ef2",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "f884d1b2-2245-555e-994c-f4a74d217bd1",
+          "type": "examines"
         }
       ],
       "uuid": "3f966ec1-b0cd-51b5-9790-d69ac85ee616",
@@ -6065,6 +6835,12 @@
         ],
         "campaign-id": [
           "NC-25"
+        ],
+        "dns-observation": [
+          "Tidegrid recorded slow Opal responses at Delta. Pearl’s local response times stayed normal."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -6126,6 +6902,10 @@
         {
           "dest-uuid": "2f7e3dbc-06d8-59d9-932e-42411bc584f3",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "da41ef76-287d-54ef-be06-6a63284dd575",
+          "type": "examines"
         }
       ],
       "uuid": "334e2b6c-31c4-5966-9c04-f59a2145ef83",
@@ -6142,6 +6922,12 @@
         ],
         "campaign-id": [
           "NC-36"
+        ],
+        "dns-observation": [
+          "Delta Port retained the consignment but had no observation from the domestic resolver in Thyros."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -6203,6 +6989,10 @@
         {
           "dest-uuid": "80a78e34-f558-506b-874f-cfee4d4e1fe1",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "examines"
         }
       ],
       "uuid": "a90c9b2e-fba5-5462-9854-16386c50da0e",
@@ -6219,6 +7009,12 @@
         ],
         "campaign-id": [
           "NC-32"
+        ],
+        "dns-observation": [
+          "The receipt desk saw matching signed records for both domestic services."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -6280,6 +7076,10 @@
         {
           "dest-uuid": "3fcabad6-8095-5429-beb9-0c8260090ae2",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "956d505a-9c93-5b9c-a6d4-4805952ec31e",
+          "type": "examines"
         }
       ],
       "uuid": "17df9c5a-d985-59dd-a7d1-5fb244d51404",
@@ -6296,6 +7096,12 @@
         ],
         "campaign-id": [
           "NC-27"
+        ],
+        "dns-observation": [
+          "The packaging desk verified the signed bank answer while it disputed the invoice dates."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -6361,6 +7167,10 @@
         {
           "dest-uuid": "5e201bd3-e311-51c0-9a47-ead2ad755c2f",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "594c0a3d-19e4-5db8-a78e-559ed725ef11",
+          "type": "examines"
         }
       ],
       "uuid": "86767be6-0f0e-5686-a50e-339a9834a51b",
@@ -6377,6 +7187,12 @@
         ],
         "campaign-id": [
           "NC-37"
+        ],
+        "dns-observation": [
+          "The service credit desk confirmed normal replies from Corridor during the release hold."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -6438,6 +7254,10 @@
         {
           "dest-uuid": "98a2e790-c5c4-54aa-8709-492d7df2d0a7",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "examines"
         }
       ],
       "uuid": "2df651bd-7ffc-5722-8ad5-8db725ab9561",
@@ -6454,6 +7274,12 @@
         ],
         "campaign-id": [
           "NC-29"
+        ],
+        "dns-observation": [
+          "Polar Relay recorded validation failures after a directory delivery delay left the machinery office with expired parent signatures."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -6515,6 +7341,10 @@
         {
           "dest-uuid": "de286783-3ac2-50e3-8a46-48edf138c84c",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "2178c3fb-a85a-51e6-9db0-a84fe49c1074",
+          "type": "examines"
         }
       ],
       "uuid": "b1811d4c-ef7f-5489-8848-0a46d9a6b77e",
@@ -6531,6 +7361,12 @@
         ],
         "campaign-id": [
           "NC-25"
+        ],
+        "dns-observation": [
+          "The hospital received a current referral from Delta’s Opal instance during the advisory delay."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -6592,6 +7428,10 @@
         {
           "dest-uuid": "5a56b77c-ccd1-5fc2-aaeb-46787d4244a8",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "da41ef76-287d-54ef-be06-6a63284dd575",
+          "type": "examines"
         }
       ],
       "uuid": "c4c1bd65-3229-5662-bf7a-36e02494e5cd",
@@ -6608,6 +7448,12 @@
         ],
         "campaign-id": [
           "NC-21"
+        ],
+        "dns-observation": [
+          "The freight office also obtained the approved address while reconciling receipts."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -6669,6 +7515,10 @@
         {
           "dest-uuid": "402beeeb-5b4b-5859-bf62-294b788c1a8f",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "f884d1b2-2245-555e-994c-f4a74d217bd1",
+          "type": "examines"
         }
       ],
       "uuid": "0a4600e9-d8ea-5260-b4ac-5528bbe48c34",
@@ -6685,6 +7535,12 @@
         ],
         "campaign-id": [
           "NC-40"
+        ],
+        "dns-observation": [
+          "Equator’s service log showed timely replies during the diversion of consignment enquiries."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -6746,6 +7602,10 @@
         {
           "dest-uuid": "95433d64-5d9d-55ba-ae85-3fbdabd2e15d",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "examines"
         }
       ],
       "uuid": "871d1438-accc-5436-9b85-c206c97054d8",
@@ -6762,6 +7622,12 @@
         ],
         "campaign-id": [
           "NC-24"
+        ],
+        "dns-observation": [
+          "Plateau supplied timely Mica referrals while the bank awaited supplier approval."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -6823,6 +7689,10 @@
         {
           "dest-uuid": "40e99bc0-1cb0-5b97-b709-e1bf997df588",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "35794d54-e548-512f-9d43-d81333b38853",
+          "type": "examines"
         }
       ],
       "uuid": "472b7c24-0831-54db-bcca-fc64d9183e40",
@@ -6839,6 +7709,12 @@
         ],
         "campaign-id": [
           "NC-36"
+        ],
+        "dns-observation": [
+          "The origin registry confirmed both signed snapshots were current when the manifest was withheld."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -6900,6 +7776,10 @@
         {
           "dest-uuid": "74800ce5-12f6-58bd-ad38-9b3892b76b47",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "examines"
         }
       ],
       "uuid": "2f2d488a-6974-5820-a998-c307f5cdf775",
@@ -6916,6 +7796,12 @@
         ],
         "campaign-id": [
           "NC-30"
+        ],
+        "dns-observation": [
+          "The market office confirmed the expected portal address at the timetable recall."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -6981,6 +7867,10 @@
         {
           "dest-uuid": "4b00e992-8410-5d08-bf07-f5653ed0b256",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "26b1fcf3-987b-5378-8bf5-a6312d5ff1c8",
+          "type": "examines"
         }
       ],
       "uuid": "cf32bcb0-67cd-5030-98b6-41409620ef8a",
@@ -6997,6 +7887,12 @@
         ],
         "campaign-id": [
           "NC-29"
+        ],
+        "dns-observation": [
+          "The port verified fresh validated answers when the evidence release was deferred."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -7058,6 +7954,10 @@
         {
           "dest-uuid": "61f36f5a-ea92-57c1-bc31-a8dddadf6586",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "2178c3fb-a85a-51e6-9db0-a84fe49c1074",
+          "type": "examines"
         }
       ],
       "uuid": "f289df84-9828-5ab5-bf0b-7df68c00594e",
@@ -7074,6 +7974,12 @@
         ],
         "campaign-id": [
           "NC-33"
+        ],
+        "dns-observation": [
+          "The district recorded a timeout for the portal name before rescheduling the meeting."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -7135,6 +8041,10 @@
         {
           "dest-uuid": "78f6822a-b9ff-5b28-8fb8-ffcfd8ed5076",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "examines"
         }
       ],
       "uuid": "68b44bdc-14a8-5bac-b8b8-c655d57e2b89",
@@ -7151,6 +8061,12 @@
         ],
         "campaign-id": [
           "NC-21"
+        ],
+        "dns-observation": [
+          "The account team retained credit letters without the bank lookup history."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -7212,6 +8128,10 @@
         {
           "dest-uuid": "9cd9a6af-a39d-5fd0-a283-d5333581d06b",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "f884d1b2-2245-555e-994c-f4a74d217bd1",
+          "type": "examines"
         }
       ],
       "uuid": "aab42dfd-04fb-5192-8c1a-9cee49cf0fab",
@@ -7228,6 +8148,12 @@
         ],
         "campaign-id": [
           "NC-27"
+        ],
+        "dns-observation": [
+          "The reopened accounts lacked a timestamp for the bank address recorded on the forms."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -7289,6 +8215,10 @@
         {
           "dest-uuid": "649a0848-4d0b-55d7-9f12-46d3281b36f8",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "594c0a3d-19e4-5db8-a78e-559ed725ef11",
+          "type": "examines"
         }
       ],
       "uuid": "2fc069a1-ec57-5ac2-9457-7edcaafcc68c",
@@ -7305,6 +8235,12 @@
         ],
         "campaign-id": [
           "NC-38"
+        ],
+        "dns-observation": [
+          "The clinic confirmed the expected bank address when the delivery notice was withdrawn."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -7370,6 +8306,10 @@
         {
           "dest-uuid": "e0ee3b96-1eba-5d69-a944-b40d2ee61bd3",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "0a5dcb8f-bb72-512d-9d1b-548b6293cf0e",
+          "type": "examines"
         }
       ],
       "uuid": "e564bd69-bf54-54db-9eaa-9b41252f16da",
@@ -7386,6 +8326,12 @@
         ],
         "campaign-id": [
           "NC-24"
+        ],
+        "dns-observation": [
+          "The engineering review listed Mica’s shared address without a facility code."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -7447,6 +8393,10 @@
         {
           "dest-uuid": "2c7594b9-296b-5325-93bb-bd30bf0a4e7f",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "35794d54-e548-512f-9d43-d81333b38853",
+          "type": "examines"
         }
       ],
       "uuid": "e97f344d-bc80-54bf-9f29-57cdc4651e38",
@@ -7463,6 +8413,12 @@
         ],
         "campaign-id": [
           "NC-22"
+        ],
+        "dns-observation": [
+          "The junction recorded the approved bank address while staff investigated duplicate charges."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -7524,6 +8480,10 @@
         {
           "dest-uuid": "0d20588a-330e-5287-b034-1bf679b552b4",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "00abe609-7f3b-51fb-a011-4dc76ce015bb",
+          "type": "examines"
         }
       ],
       "uuid": "133f2705-a3fa-5073-a427-e84c5a0cb727",
@@ -7540,6 +8500,12 @@
         ],
         "campaign-id": [
           "NC-31"
+        ],
+        "dns-observation": [
+          "The terminal’s validating service rejected signed names while its approved anchor was missing locally."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -7601,6 +8567,10 @@
         {
           "dest-uuid": "b5728c68-2215-5788-9ed2-a1f22ad2d78c",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "examines"
         }
       ],
       "uuid": "d9cec7df-52bb-578d-9481-eb76d0e7ce97",
@@ -7617,6 +8587,12 @@
         ],
         "campaign-id": [
           "NC-30"
+        ],
+        "dns-observation": [
+          "The learning centre kept a printed programme without the time of the portal lookup."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -7678,6 +8654,10 @@
         {
           "dest-uuid": "352595ee-dd45-53b4-ba94-3b7d8730bc5e",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "26b1fcf3-987b-5378-8bf5-a6312d5ff1c8",
+          "type": "examines"
         }
       ],
       "uuid": "4b40ae52-abb4-56da-ba79-29d746756464",
@@ -7694,6 +8674,12 @@
         ],
         "campaign-id": [
           "NC-33"
+        ],
+        "dns-observation": [
+          "The harbor office reached the approved portal address when it withdrew its announcement."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -7759,6 +8745,10 @@
         {
           "dest-uuid": "a573cbcc-489f-5aeb-a913-69fb0449c7f6",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "examines"
         }
       ],
       "uuid": "889b9eed-481e-5cdf-bb63-66901721fe3f",
@@ -7775,6 +8765,12 @@
         ],
         "campaign-id": [
           "NC-26"
+        ],
+        "dns-observation": [
+          "SteppeWave validated the domestic survey name using current signed local copies."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -7836,6 +8832,10 @@
         {
           "dest-uuid": "eaf89ca4-3aa7-56c8-a3d3-b7114067c4df",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "a2ac5ac6-fff1-5080-bb27-0952aa20c281",
+          "type": "examines"
         }
       ],
       "uuid": "bc79653f-b7b1-5dd2-ae16-6e4288581d67",
@@ -7852,6 +8852,12 @@
         ],
         "campaign-id": [
           "NC-24"
+        ],
+        "dns-observation": [
+          "The laboratory recorded repeated delays at Plateau while Tideport continued to answer."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -7917,6 +8923,10 @@
         {
           "dest-uuid": "9e8f89c5-62b2-54e7-92ec-104eddc7f276",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "35794d54-e548-512f-9d43-d81333b38853",
+          "type": "examines"
         }
       ],
       "uuid": "e6f7c44c-5dfc-5d24-9c33-203f120f29be",
@@ -7933,6 +8943,12 @@
         ],
         "campaign-id": [
           "NC-35"
+        ],
+        "dns-observation": [
+          "The navigation advisory gave the portal name without recording an answer time."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -7998,6 +9014,10 @@
         {
           "dest-uuid": "12571858-c6d1-564e-9795-8feb519cd599",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "c1f66c90-427b-54b0-b0c9-2ca07c53a9d9",
+          "type": "examines"
         }
       ],
       "uuid": "180dfb29-fef2-5c70-a808-23a189b1059f",
@@ -8014,6 +9034,12 @@
         ],
         "campaign-id": [
           "NC-38"
+        ],
+        "dns-observation": [
+          "The navigation bulletin mentioned the bank without a recorded lookup from a local office."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -8075,6 +9101,10 @@
         {
           "dest-uuid": "d1346620-7683-58d8-9242-40051fd8ea8c",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "0a5dcb8f-bb72-512d-9d1b-548b6293cf0e",
+          "type": "examines"
         }
       ],
       "uuid": "4725f89e-5580-52cc-af91-9894e76e0816",
@@ -8091,6 +9121,12 @@
         ],
         "campaign-id": [
           "NC-39"
+        ],
+        "dns-observation": [
+          "The quay waited beyond the normal review window for the registry to confirm the delegation history."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -8156,6 +9192,10 @@
         {
           "dest-uuid": "ff8048f6-be96-52c1-bddc-ad5e5a71afc7",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "c0b6a10d-d31c-5745-afd3-d77890458256",
+          "type": "examines"
         }
       ],
       "uuid": "94074069-a328-5ff7-af01-b96728b7a5d7",
@@ -8172,6 +9212,12 @@
         ],
         "campaign-id": [
           "NC-31"
+        ],
+        "dns-observation": [
+          "The contract listed an anchor label without the inventory date needed to verify deployment."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -8233,6 +9279,10 @@
         {
           "dest-uuid": "8a6b5411-9044-5185-ac39-6ad030d81376",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "examines"
         }
       ],
       "uuid": "79ee5ace-ec65-577d-983e-ad42b4b0776e",
@@ -8249,6 +9299,12 @@
         ],
         "campaign-id": [
           "NC-22"
+        ],
+        "dns-observation": [
+          "The equipment invoices list a bank name without evidence of a lookup from the depot."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -8314,6 +9370,10 @@
         {
           "dest-uuid": "847b8698-401c-54f5-8fa3-c8a9bec70d26",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "00abe609-7f3b-51fb-a011-4dc76ce015bb",
+          "type": "examines"
         }
       ],
       "uuid": "4f5732d0-c956-5c22-8748-d9774c720393",
@@ -8330,6 +9390,12 @@
         ],
         "campaign-id": [
           "NC-30"
+        ],
+        "dns-observation": [
+          "The bookings desk observed intermittent failures to resolve the public portal name."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -8391,6 +9457,10 @@
         {
           "dest-uuid": "17b5ae6b-03bf-5297-af55-b6f47c53bc66",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "26b1fcf3-987b-5378-8bf5-a6312d5ff1c8",
+          "type": "examines"
         }
       ],
       "uuid": "1c3e80f3-39ad-525a-9682-77751550bb75",
@@ -8407,6 +9477,12 @@
         ],
         "campaign-id": [
           "NC-28"
+        ],
+        "dns-observation": [
+          "Both the registry and carrier served the approved signed serial when trade offices received the circular."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -8472,6 +9548,10 @@
         {
           "dest-uuid": "498553df-c9fb-5b9f-8694-38851604379e",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "e54fda3d-43a1-58ac-a6f8-2d7162143aa5",
+          "type": "examines"
         }
       ],
       "uuid": "6ec81128-ca80-535f-ae88-f78732d9ef7c",
@@ -8488,6 +9568,12 @@
         ],
         "campaign-id": [
           "NC-26"
+        ],
+        "dns-observation": [
+          "The coverage study described satellite reception without a domestic resolver observation."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -8549,6 +9635,10 @@
         {
           "dest-uuid": "3fdc8b9b-8698-5bd7-80f7-496b68af26ac",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "a2ac5ac6-fff1-5080-bb27-0952aa20c281",
+          "type": "examines"
         }
       ],
       "uuid": "d434bf19-ec56-57e6-8259-f99fe7027a1b",
@@ -8565,6 +9655,12 @@
         ],
         "campaign-id": [
           "NC-33"
+        ],
+        "dns-observation": [
+          "The forum invitation names the portal but gives no time for the disputed observation."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -8626,6 +9722,10 @@
         {
           "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "examines"
         }
       ],
       "uuid": "fb17d117-83e3-5ff3-a83c-52cbb6a04ae5",
@@ -8642,6 +9742,12 @@
         ],
         "campaign-id": [
           "NC-39"
+        ],
+        "dns-observation": [
+          "The disputed survey quoted a registry decision without its approval reference."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -8703,6 +9809,10 @@
         {
           "dest-uuid": "62de9b42-42b7-566c-8cde-d80cd08fd624",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "c0b6a10d-d31c-5745-afd3-d77890458256",
+          "type": "examines"
         }
       ],
       "uuid": "3da2c4dd-dd7d-5e3a-9782-b6a2f0f66367",
@@ -8719,6 +9829,12 @@
         ],
         "campaign-id": [
           "NC-38"
+        ],
+        "dns-observation": [
+          "The terminal experienced repeated bank lookup timeouts while checking the distribution update."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -8780,6 +9896,10 @@
         {
           "dest-uuid": "a6a29bca-7989-509d-a8dc-d112e18747e6",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "0a5dcb8f-bb72-512d-9d1b-548b6293cf0e",
+          "type": "examines"
         }
       ],
       "uuid": "25688d78-0064-5af4-8e06-b23d50c58414",
@@ -8796,6 +9916,12 @@
         ],
         "campaign-id": [
           "NC-31"
+        ],
+        "dns-observation": [
+          "The logistics desk confirmed its active trust reference matched the council’s approved inventory."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -8861,6 +9987,10 @@
         {
           "dest-uuid": "600faa07-27bc-5260-b4db-2b43498f0c7a",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "examines"
         }
       ],
       "uuid": "1708977e-b9e8-5a0d-ac5a-ec13fca9e1f8",
@@ -8877,6 +10007,12 @@
         ],
         "campaign-id": [
           "NC-35"
+        ],
+        "dns-observation": [
+          "The shelter waited through two portal lookup timeouts during the public notice dispute."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -8938,6 +10074,10 @@
         {
           "dest-uuid": "897e79a4-6495-54a5-87e2-cda8a8b82782",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "c1f66c90-427b-54b0-b0c9-2ca07c53a9d9",
+          "type": "examines"
         }
       ],
       "uuid": "e6ff2cfc-d3f5-5419-a693-b941a83c4716",
@@ -8954,6 +10094,12 @@
         ],
         "campaign-id": [
           "NC-22"
+        ],
+        "dns-observation": [
+          "The refunds desk recorded intermittent timeouts for the bank name."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -9015,6 +10161,10 @@
         {
           "dest-uuid": "bbd88adf-0be2-553e-86f1-68d2776c4b2d",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "00abe609-7f3b-51fb-a011-4dc76ce015bb",
+          "type": "examines"
         }
       ],
       "uuid": "9a9d2def-256d-57a1-88e7-50febddcd073",
@@ -9031,6 +10181,12 @@
         ],
         "campaign-id": [
           "NC-28"
+        ],
+        "dns-observation": [
+          "Both Brinax authorities agreed during the archive date enquiry."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -9092,6 +10248,10 @@
         {
           "dest-uuid": "0daab841-7ad4-5be1-8c43-93b701771504",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "e54fda3d-43a1-58ac-a6f8-2d7162143aa5",
+          "type": "examines"
         }
       ],
       "uuid": "7477207a-90e2-5225-aefb-7c410743d17d",
@@ -9108,6 +10268,12 @@
         ],
         "campaign-id": [
           "NC-26"
+        ],
+        "dns-observation": [
+          "The logistics office recorded delays at SteppeWave even though both parent copies were current."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "cyber-incident"
@@ -9173,6 +10339,10 @@
         {
           "dest-uuid": "6831c413-fdf6-5fcd-9fd4-a862843ca03f",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "a2ac5ac6-fff1-5080-bb27-0952aa20c281",
+          "type": "examines"
         }
       ],
       "uuid": "f1c4729e-386d-56dc-abd6-f7d45794c9fd",
@@ -9189,6 +10359,12 @@
         ],
         "campaign-id": [
           "NC-39"
+        ],
+        "dns-observation": [
+          "The registry confirmed the approved delegation when the public service desk withheld the study."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -9250,6 +10426,10 @@
         {
           "dest-uuid": "a191b662-691d-588e-a6c0-08af403a1e5c",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "c0b6a10d-d31c-5745-afd3-d77890458256",
+          "type": "examines"
         }
       ],
       "uuid": "51182ff2-700e-55ee-bcad-05eb12785bec",
@@ -9266,6 +10446,12 @@
         ],
         "campaign-id": [
           "NC-35"
+        ],
+        "dns-observation": [
+          "The emergency review team received the expected signed answer during its review."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "cyber-incident"
@@ -9327,6 +10513,10 @@
         {
           "dest-uuid": "678d3541-3b8d-577c-bf09-636e05d8ddf6",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "c1f66c90-427b-54b0-b0c9-2ca07c53a9d9",
+          "type": "examines"
         }
       ],
       "uuid": "eee3bda5-e865-5d70-8321-ad6735f638f9",
@@ -9343,6 +10533,12 @@
         ],
         "campaign-id": [
           "NC-28"
+        ],
+        "dns-observation": [
+          "The supplier’s copy of the bank announcement identifies no authoritative source."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "cyber-incident"
@@ -9404,11 +10600,15 @@
         {
           "dest-uuid": "a1e358f9-9aab-5aec-bfbe-40b7b4bcc226",
           "type": "affects"
+        },
+        {
+          "dest-uuid": "e54fda3d-43a1-58ac-a6f8-2d7162143aa5",
+          "type": "examines"
         }
       ],
       "uuid": "3aae66ac-e569-576b-b59c-a2f6509f93d9",
       "value": "INC-2025-0120 · Supplier announcement recalled"
     }
   ],
-  "version": 2
+  "version": 3
 }

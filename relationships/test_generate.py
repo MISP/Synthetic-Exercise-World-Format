@@ -215,11 +215,12 @@ class RelationshipTests(unittest.TestCase):
             if src in profiles and role == "targets":
                 profiles[src].add(dst)
         counts = Counter(dst for ids in profiles.values() for dst in ids)
-        self.assertEqual(len(counts), 122)
-        self.assertEqual(sum(n == 1 for n in counts.values()), 86)
-        self.assertEqual(len({nodes[dst]["group"] for dst in counts}), 29)
+        self.assertEqual(len(counts), 156)
+        self.assertEqual(sum(n == 1 for n in counts.values()), 114)
+        self.assertEqual(len({nodes[dst]["group"] for dst in counts}), 30)
         for ids in profiles.values():
-            self.assertEqual(len(ids), 8)
+            self.assertEqual(len(ids), 10)
+            self.assertEqual(sum(nodes[k]["group"] == generate.DNS for k in ids), 2)
             self.assertTrue({generate.GOVERNMENT, generate.FINANCE} <= {nodes[dst]["group"] for dst in ids})
             self.assertTrue(any(counts[dst] == 1 for dst in ids))
             self.assertTrue(any(counts[dst] > 1 for dst in ids))
@@ -288,7 +289,9 @@ class RelationshipTests(unittest.TestCase):
             codes.add(node["code"])
             actor, = links[uid]["attributed-to"]
             roster[actor].append(uid)
-            self.assertEqual(len(links[uid]["targets"]), 4)
+            self.assertEqual(len(links[uid]["targets"]), 5)
+            self.assertEqual({k for k in links[uid]["targets"] if data["nodes"][k]["group"] == generate.DNS},
+                             {node["dns_target"]})
             self.assertEqual(len(links[uid]["uses"]), 4)
         self.assertEqual(len(roster), 20)
         for actor, pair in roster.items():
@@ -308,7 +311,7 @@ class RelationshipTests(unittest.TestCase):
         cases = Counter((dst, data["nodes"][src]["primary"]) for src, role, dst in data["edges"]
                         if role == "part-of" and data["nodes"][src]["group"] == generate.INCIDENTS)
         for row in rows:
-            self.assertEqual(sorted(t["incidents"] for t in row["targets"]), [0, 0, 1, 2])
+            self.assertEqual(sorted(t["incidents"] for t in row["targets"]), [0, 0, 0, 1, 2])
             for target in row["targets"]:
                 self.assertEqual(target["incidents"], cases[row["uuid"], target["uuid"]])
 
@@ -327,8 +330,14 @@ class RelationshipTests(unittest.TestCase):
         actor = next(dst for src, role, dst in data["edges"]
                      if src == campaign["uuid"] and role == "attributed-to")
         edge = next(e for e in data["edges"] if e[:2] == (campaign["uuid"], "targets"))
-        with self.assertRaisesRegex(ValueError, "four targets"):
+        with self.assertRaisesRegex(ValueError, "five targets"):
             generate.check_campaigns(campaigns, data["nodes"], set(data["edges"]) - {edge})
+        dns = data["nodes"][campaign["uuid"]]["dns_target"]
+        scenario = next(k for k, node in data["nodes"].items() if node.get("kind") == "dns-exercise")
+        changed = [(src, role, scenario if dst == dns and src in {actor, campaign["uuid"]} else dst)
+                   for src, role, dst in data["edges"]]
+        with self.assertRaisesRegex(ValueError, "DNS infrastructure target"):
+            generate.check_campaigns(campaigns, data["nodes"], changed)
         with self.assertRaisesRegex(ValueError, "profile targets missing"):
             generate.check_campaigns(campaigns, data["nodes"], set(data["edges"]) | {(actor, "targets", uid(99))})
         for field, value, message in [("first-seen", "2026-01-01", "reversed date"),
@@ -408,6 +417,12 @@ class RelationshipTests(unittest.TestCase):
                              {node["primary"], node["secondary"]})
             self.assertNotEqual(nodes[node["primary"]]["group"], nodes[node["secondary"]]["group"])
         self.assertEqual(len(refs["associated-with"]), 160)
+        self.assertEqual(len({n["observation"] for n in cases.values()}), 120)
+        self.assertEqual(Counter(n["dns_status"] for n in cases.values()),
+                         {"normal": 45, "degraded": 38, "inconclusive": 37})
+        examined = {case: nodes[campaign]["dns_target"] for case, campaign in refs["part-of"]}
+        self.assertCountEqual(refs["examines"], examined.items())
+        self.assertEqual(len({k for k in examined.values() if nodes[k]["kind"] == "dns-root-instance"}), 8)
         self.assertEqual(sum(cases[src]["reported"] > nodes[dst]["end"] for src, dst in refs["part-of"]), 20)
         files = generate.render(data)
         timeline = ElementTree.fromstring(files["incidents.svg"])
@@ -427,12 +442,15 @@ class RelationshipTests(unittest.TestCase):
                                       ("recovery-hours", "0", "inconsistent severity"),
                                       ("attribution-confidence", "unknown", "invalid assessment"),
                                       ("secondary-impact", " ", "missing secondary impact"),
+                                      ("dns-status", "compromised", "invalid DNS observation"),
+                                      ("dns-observation", " ", "invalid DNS observation"),
                                       ("secondary-record-uuid", first["uuid"], "inconsistent secondary")]:
             with self.subTest(field=field):
                 changed = dict(first, meta={**first["meta"], field: [value]})
                 with self.assertRaisesRegex(ValueError, message):
                     generate.check_incidents([changed], data["nodes"], data["edges"])
         for role, message in [("part-of", "campaign ID"), ("attributed-to", "inconsistent attribution"),
+                              ("examines", "inconsistent DNS subject"),
                               ("affects", "affected record outside"), ("associated-with", "software outside")]:
             with self.subTest(role=role):
                 edges = [(src, rel, first["uuid"] if src == first["uuid"] and rel == role else dst)
@@ -504,16 +522,20 @@ class RelationshipTests(unittest.TestCase):
                        for c in refs["documents"] for role in ("primary", "secondary")}
             affected = {uid for _, _, uid in impacts}
             self.assertEqual(refs["covers"], affected)
+            dns = {nodes[c]["dns_target"] for c in refs["documents"]}
+            self.assertEqual(refs["examines"], dns)
+            impacts.update((nodes[c]["code"], "dns", nodes[c]["dns_target"]) for c in refs["documents"])
             if row["form"] == "Campaign review":
                 campaign, = {u for c in refs["documents"] for u in links[c]["part-of"]}
-                self.assertEqual(refs["references"], links[campaign]["targets"] - affected)
+                self.assertEqual(refs["references"], links[campaign]["targets"] - affected - dns)
                 impacts.update((nodes[campaign]["code"], "context", uid) for uid in refs["references"])
             else:
                 self.assertFalse(refs["references"])
             self.assertCountEqual([(t["source"], t["role"], t["uuid"]) for t in row["coverage"]], impacts)
-            subjects.update(affected | refs["references"])
-            sectors.update({nodes[u]["group"] for u in affected | refs["references"]})
-        self.assertEqual((len(subjects), len(sectors)), (184, 29))
+            subjects.update(affected | dns | refs["references"])
+            sectors.update({nodes[u]["group"] for u in affected | dns | refs["references"]})
+        self.assertEqual((len(subjects), len(sectors)), (218, 30))
+        self.assertEqual(sectors[generate.DNS], 80)
         self.assertEqual((sectors[generate.GOVERNMENT], sectors[generate.FINANCE]), (35, 33))
 
     def test_cti_validation(self):
@@ -543,6 +565,10 @@ class RelationshipTests(unittest.TestCase):
                 edge = next(e for e in edges if e[:2] == (review, role))
                 with self.assertRaisesRegex(ValueError, message):
                     generate.check_reports(entries, nodes, [e for e in edges if e != edge], expected)
+        other = next(k for k, n in nodes.items() if n["group"] == generate.DNS
+                     and (review, "examines", k) not in edges)
+        with self.assertRaisesRegex(ValueError, "DNS evidence"):
+            generate.check_reports(entries, nodes, [*edges, (review, "examines", other)], expected)
         missing = next(e for e in edges if e[1] == "publishes" and nodes[e[0]]["group"] == generate.REPORTS)
         with self.assertRaisesRegex(ValueError, "inconsistent publication"):
             generate.check_reports(entries, nodes, [e for e in edges if e != missing], expected)
