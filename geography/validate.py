@@ -14,6 +14,8 @@ ROOT = HERE.parent
 DATA_START = '<script id="atlas-data" type="application/json">\n'
 DATA_END = "\n</script>"
 NON_GEOGRAPHIC = {
+    "dns-operator", "dns-trust-anchor", "dns-zone", "dns-root-server", "dns-root-instance",
+    "dns-resolver", "dns-local-copy", "dns-authority", "dns-service-name", "dns-exercise",
     "public-service-review",
     "cooperation-review", "intelligence-release-review",
     "banking-association", "financial-service-notice", "aml-review",
@@ -32,6 +34,7 @@ NON_GEOGRAPHIC = {
     "satellite-link", "satellite-navigation-service", "satellite-service",
 }
 COUNTRY_REFERENCES = {
+    "dns-registry": "operates-in",
     "government-ministry": "operates-in", "municipal-office": "operates-in",
     "civil-registry": "operates-in", "public-service-portal": "operates-in",
     "civilian-intelligence-service": "operates-in", "military-intelligence-service": "operates-in",

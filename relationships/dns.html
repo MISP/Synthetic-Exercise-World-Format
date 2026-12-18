@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nacre · DNS root infrastructure</title>
+<link rel="stylesheet" href="../scripts/browser-footer.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#163448;background:#eff4f7;font:16px/1.5 system-ui,sans-serif}
+header{background:#102334;color:white;padding:22px max(3%,(100% - 1240px)/2)}
+header b,dt,label{font-size:.8rem;letter-spacing:.07em;text-transform:uppercase;font-weight:700}
+header b,header a{color:#89e3cc}
+h1,h2,p{margin:0}
+h1{font-size:clamp(1.7rem,3vw,2.1rem);margin:.12em 0}
+h2{font-size:1.26rem;margin-bottom:8px}
+main{width:min(94%,1240px);margin:18px auto 36px}
+a{color:#08635c;font-weight:600}
+section,article,aside{background:white;border:1px solid #cad7df;border-radius:10px;padding:18px;min-width:0}
+#map{overflow:auto}
+svg{display:block;width:100%;overflow:hidden}
+[data-site]{cursor:pointer}
+[data-site]:hover rect:first-child,[data-site].selected rect:first-child{stroke:#102334;stroke-width:3}
+label{display:block;flex:1;min-width:min(100%,310px)}
+select,button{font:400 1rem system-ui;cursor:pointer;border:1px solid #afc3cf;color:inherit;background:white;border-radius:5px;padding:9px}
+select{display:block;width:100%;margin-top:5px;min-height:43px}
+button{color:white;background:#09675e;border-color:#09675e;min-height:43px}
+:focus-visible{outline:3px solid #d27b12;outline-offset:2px}
+.bar{display:flex;align-items:end;gap:14px;flex-wrap:wrap}
+dl{margin:0}
+dt{color:#476476;margin-top:12px}
+dd{margin:2px 0;overflow-wrap:anywhere}
+#siteInfo,.layout{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 20px}
+.layout{grid-template-columns:1.2fr 1fr;gap:16px;margin-top:16px}
+#exercise{margin-top:18px}
+#reveal{margin-top:18px}
+#answer{margin-top:16px;border-left:4px solid #137867;background:#edf8f5;padding:2px 16px 14px}
+#prompt{border-left:4px solid #be7223;background:#fff5e3;padding:12px 16px;margin:14px 0}
+@media(max-width:760px){.layout,#siteInfo{grid-template-columns:1fr}section,article,aside{padding:12px}}
+</style>
+</head>
+<body>
+<header>
+<b>Nacre · Network operations</b>
+<h1>DNS root infrastructure</h1>
+<p>Inspect an anycast instance or <a href="#exercise">run a tabletop exercise</a>. All names and addresses belong to a fictional, private DNS hierarchy.</p>
+</header>
+<main>
+<section aria-label="Root infrastructure">
+<div id="map" aria-label="Map of root instances"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 570" font-family="system-ui,sans-serif" fill="#163448">
+<title>Nacre DNS root instances and their hosting facilities</title>
+<rect width="1240" height="570" fill="#fff"/>
+<rect x="20" y="88" width="730" height="388" rx="12" fill="#eaf4f8"/>
+<text x="30" y="40" font-weight="700" font-size="26">Nacre  /  DNS root infrastructure</text>
+<text x="30" y="69" font-size="17">Four anycast identities · Eight instances · Seven hosting facilities</text>
+<path d="M283.7,132.0 277.8,135.4 272.2,137.1 267.6,135.4 265.0,137.5 261.7,135.4 253.1,132.4 244.9,134.1 242.8,140.5 237.1,142.6 231.7,141.3 225.5,143.4 222.7,151.9 218.2,154.4 220.6,157.4 218.6,163.2 214.9,168.0 221.0,169.2 216.5,175.7 216.9,179.3 212.8,179.7 210.3,182.5 204.6,184.6 200.7,183.7 197.0,185.8 193.4,191.0 189.8,193.4 189.5,197.0 192.7,200.3 191.6,207.9 188.0,209.1 185.5,212.3 190.9,217.6 192.3,222.4 198.1,225.6 201.4,229.7 211.2,231.3 215.7,234.2 222.3,235.4 226.4,239.0 230.9,239.8 233.8,242.3 236.6,241.5 240.8,242.7 244.5,247.1 248.6,248.8 252.7,255.6 257.2,257.3 260.5,256.5 263.8,257.7 268.0,256.9 273.1,258.5 274.4,257.3 279.0,256.9 284.1,253.2 286.3,248.4 289.7,245.5 292.2,245.1 293.9,241.5 297.3,238.6 302.4,236.6 304.1,235.0 309.3,233.8 315.2,227.7 316.5,221.2 321.6,215.2 324.1,211.5 329.7,208.7 330.2,207.1 334.9,203.1 339.7,202.7 339.7,199.4 342.7,193.8 345.3,190.2 350.5,188.2 352.6,184.1 355.2,183.3 360.0,178.9 360.0,175.7 362.6,174.5 363.8,170.9 362.1,166.8 358.2,164.4 351.8,162.8 347.0,157.8 344.0,156.5 339.2,152.3 334.1,150.6 329.3,151.0 321.6,148.9 318.2,145.5 313.5,144.3 308.0,146.4 301.6,143.8 300.3,141.7 295.6,139.6 292.2,136.2 288.8,135.8 283.7,132.0Z" fill="#bcd7de" stroke="#719da8" fill-rule="evenodd"/>
+<path d="M283.7,132.0 288.8,135.8 292.2,136.2 295.6,139.6 300.3,141.7 301.6,143.8 308.0,146.4 313.5,144.3 318.2,145.5 321.6,148.9 329.3,151.0 334.1,150.6 339.2,152.3 344.0,156.5 347.0,157.8 351.8,162.8 358.2,164.4 362.1,166.8 363.8,170.9 369.9,169.2 376.4,172.1 380.3,170.9 387.6,165.2 390.7,164.4 393.3,162.0 404.7,157.8 410.8,159.0 416.5,162.0 424.4,162.8 432.7,167.2 442.4,165.2 444.6,162.4 448.4,162.4 450.1,160.3 455.7,160.7 463.0,164.0 467.3,162.4 463.0,157.4 461.3,152.7 456.1,152.3 450.1,147.6 448.4,143.4 447.6,137.9 450.6,134.5 446.3,131.2 438.0,127.8 434.1,124.4 427.9,124.0 425.3,119.3 413.9,116.4 405.6,112.6 399.0,113.8 395.9,110.5 388.5,110.0 381.1,107.1 375.9,107.5 371.6,102.8 366.0,105.0 355.2,102.4 348.7,106.2 338.4,106.2 331.0,108.3 329.7,110.9 318.6,113.8 313.5,111.7 304.6,113.4 299.9,112.1 297.3,115.5 291.4,118.5 293.5,123.5 288.0,124.8 286.7,128.6 283.7,132.0Z" fill="#bcd7de" stroke="#719da8" fill-rule="evenodd"/>
+<path d="M363.8,170.9 362.6,174.5 360.0,175.7 360.0,178.9 355.2,183.3 352.6,184.1 350.5,188.2 345.3,190.2 342.7,193.8 339.7,199.4 339.7,202.7 345.7,204.7 347.4,208.7 352.2,210.3 354.4,213.5 356.1,219.6 359.5,220.8 362.1,220.0 369.0,222.8 372.5,222.4 376.4,224.0 380.7,224.0 385.4,222.0 395.5,226.5 398.6,226.5 404.3,228.5 410.8,226.5 415.2,227.3 417.8,226.1 425.7,227.3 432.3,225.6 435.4,222.8 439.3,222.8 442.8,221.2 446.7,222.0 450.6,220.4 451.9,216.4 455.3,213.9 457.0,210.3 461.7,205.1 467.7,201.5 468.1,197.4 466.0,193.8 469.4,189.0 467.3,185.0 468.1,180.9 463.0,178.9 457.4,178.5 451.0,175.7 449.3,171.3 451.0,168.8 442.4,165.2 432.7,167.2 424.4,162.8 416.5,162.0 410.8,159.0 404.7,157.8 393.3,162.0 390.7,164.4 387.6,165.2 380.3,170.9 376.4,172.1 369.9,169.2 363.8,170.9Z" fill="#bcd7de" stroke="#719da8" fill-rule="evenodd"/>
+<path d="M499.9,168.0 499.4,175.7 493.9,182.1 496.9,185.4 497.7,192.2 494.3,195.4 492.6,200.7 500.3,205.1 502.4,211.1 511.7,212.3 514.9,214.3 518.0,211.1 528.3,210.7 531.9,203.1 537.2,196.6 532.3,188.6 526.0,184.1 526.5,176.9 520.7,170.9 515.3,171.3 509.5,168.8 506.8,170.5 499.9,168.0Z" fill="#bcd7de" stroke="#719da8" fill-rule="evenodd"/>
+<path d="M529.2,167.6 533.2,170.5 536.8,176.5 535.4,181.3 540.4,184.6 543.5,183.3 547.5,184.1 550.2,182.5 557.8,182.9 561.0,179.7 559.6,170.9 561.9,166.0 552.9,162.4 548.9,157.4 545.3,156.1 540.4,159.0 535.0,159.5 534.6,164.4 529.2,167.6Z" fill="#bcd7de" stroke="#719da8" fill-rule="evenodd"/>
+<path d="M504.6,144.3 516.2,154.4 514.9,158.2 518.0,158.6 527.4,160.3 531.0,153.5 535.0,154.0 537.2,151.4 542.6,149.7 542.2,143.8 536.3,139.6 536.8,135.8 531.4,132.8 528.3,134.1 523.8,131.2 518.0,129.9 517.1,133.7 513.1,133.7 510.8,139.6 504.6,144.3Z" fill="#bcd7de" stroke="#719da8" fill-rule="evenodd"/>
+<path d="M474.6,153.1 481.0,159.5 480.1,163.6 481.9,165.6 485.7,162.0 489.6,162.4 496.0,160.7 497.3,156.1 501.1,152.3 496.4,149.3 492.1,149.3 490.4,146.4 486.6,146.8 484.9,144.3 480.6,145.1 478.9,150.2 474.6,153.1Z" fill="#bcd7de" stroke="#719da8" fill-rule="evenodd"/>
+<path d="M544.4,212.7 546.6,218.0 548.0,221.2 544.0,226.5 546.2,229.3 552.5,227.7 555.6,230.5 561.4,232.1 565.4,228.1 572.4,226.5 569.4,218.4 572.4,212.7 562.8,207.5 557.4,210.3 552.0,210.3 544.4,212.7Z" fill="#bcd7de" stroke="#719da8" fill-rule="evenodd"/>
+<path d="M508.1,224.0 512.6,231.7 514.9,238.2 522.9,237.0 529.2,238.2 533.7,236.6 535.0,229.3 539.9,223.2 535.4,219.6 531.4,214.3 527.4,213.5 519.8,216.4 516.6,220.8 508.1,224.0Z" fill="#bcd7de" stroke="#719da8" fill-rule="evenodd"/>
+<path d="M469.4,193.0 471.6,196.6 469.9,201.1 475.4,203.5 478.9,202.3 480.6,198.6 486.6,194.6 483.1,191.8 481.9,188.6 476.7,185.0 473.7,187.0 472.9,190.2 469.4,193.0Z" fill="#bcd7de" stroke="#719da8" fill-rule="evenodd"/>
+<path d="M557.4,199.4 560.1,201.9 557.8,204.7 563.7,205.1 567.2,203.1 572.4,204.3 571.6,201.1 574.6,198.2 572.9,195.8 567.2,196.6 564.6,196.2 557.4,199.4Z" fill="#bcd7de" stroke="#719da8" fill-rule="evenodd"/>
+<path d="M472.0,179.3 473.7,182.1 478.4,179.7 474.1,177.3 472.0,179.3Z" fill="#bcd7de" stroke="#719da8" fill-rule="evenodd"/>
+<path d="M481.0,182.9 482.3,184.1 483.1,182.9 481.9,181.3 481.0,182.9Z" fill="#bcd7de" stroke="#719da8" fill-rule="evenodd"/>
+<path d="M339.7,202.7 334.9,203.1 330.2,207.1 329.7,208.7 324.1,211.5 321.6,215.2 316.5,221.2 315.2,227.7 309.3,233.8 304.1,235.0 302.4,236.6 297.3,238.6 293.9,241.5 292.2,245.1 289.7,245.5 286.3,248.4 284.1,253.2 279.0,256.9 274.4,257.3 273.1,258.5 268.0,256.9 263.8,257.7 260.5,256.5 257.2,257.3 253.9,259.3 250.2,265.0 247.7,273.5 241.2,277.9 242.4,281.6 238.7,286.2 235.0,288.7 232.1,297.9 242.0,297.1 248.6,298.4 258.4,295.8 265.4,297.5 274.4,297.1 283.7,298.8 296.5,299.6 302.9,301.3 315.6,302.6 322.4,303.0 332.3,304.7 339.7,306.8 352.2,306.8 367.3,309.3 379.4,310.5 392.0,313.0 398.6,316.4 405.6,317.2 412.6,318.5 419.2,320.6 438.0,329.4 438.9,326.1 436.2,322.3 430.5,317.2 427.0,312.2 425.3,308.4 420.9,304.2 421.4,301.7 420.9,297.1 417.4,295.4 413.0,295.8 407.3,294.2 400.3,289.1 393.8,288.3 387.2,284.1 379.4,282.4 378.1,277.9 383.3,273.9 384.1,268.2 389.4,263.4 390.3,260.1 388.5,257.3 389.4,252.4 391.6,246.7 393.8,245.1 396.8,241.1 399.0,241.1 399.9,235.4 402.1,233.4 404.3,228.5 398.6,226.5 395.5,226.5 385.4,222.0 380.7,224.0 376.4,224.0 372.5,222.4 369.0,222.8 362.1,220.0 359.5,220.8 356.1,219.6 354.4,213.5 352.2,210.3 347.4,208.7 345.7,204.7 339.7,202.7Z" fill="#bcd7de" stroke="#719da8" fill-rule="evenodd"/>
+<path d="M404.3,228.5 402.1,233.4 399.9,235.4 399.0,241.1 396.8,241.1 393.8,245.1 391.6,246.7 389.4,252.4 401.6,260.9 411.3,262.5 415.7,265.8 417.4,271.9 414.8,275.9 420.0,277.9 424.4,280.4 427.5,288.7 426.6,291.2 420.9,297.1 421.4,301.7 424.9,300.9 431.9,301.7 435.4,302.6 442.8,305.5 447.1,304.7 452.3,306.8 455.7,305.9 461.3,307.6 467.3,311.0 476.7,315.1 482.7,316.0 486.1,315.6 494.3,317.7 497.3,314.3 501.1,313.5 505.0,308.4 509.9,307.2 516.2,304.2 526.0,304.2 527.8,297.9 535.9,295.0 535.4,287.5 542.6,284.5 546.2,280.4 543.5,274.7 545.7,268.6 543.1,260.1 538.6,259.3 533.2,253.6 534.1,250.8 529.2,246.3 528.3,241.1 525.1,238.6 515.3,239.8 510.4,236.6 505.4,228.9 505.0,223.6 498.1,219.2 492.1,218.0 487.4,213.5 479.7,210.7 473.3,203.1 467.7,201.5 461.7,205.1 457.0,210.3 455.3,213.9 451.9,216.4 450.6,220.4 446.7,222.0 442.8,221.2 439.3,222.8 435.4,222.8 432.3,225.6 425.7,227.3 417.8,226.1 415.2,227.3 410.8,226.5 404.3,228.5Z" fill="#bcd7de" stroke="#719da8" fill-rule="evenodd"/>
+<path d="M232.1,297.9 228.0,302.6 233.8,304.2 235.8,305.5 238.7,305.1 242.8,308.0 246.9,315.6 253.1,317.2 257.6,320.2 260.5,320.6 267.6,324.4 272.2,322.7 275.6,320.2 278.6,321.0 285.4,320.6 288.4,322.7 291.0,322.3 296.9,327.7 300.7,332.8 306.3,335.7 311.8,334.4 316.1,332.8 324.6,334.0 329.3,336.5 335.4,336.1 340.5,335.7 350.0,338.6 352.2,341.2 357.8,343.7 360.8,342.9 363.8,345.0 370.3,345.4 379.4,348.0 387.2,346.3 392.4,346.7 399.9,343.7 406.0,342.4 411.7,342.9 421.8,338.6 424.0,336.1 427.5,336.1 430.5,332.3 436.2,331.5 438.0,329.4 419.2,320.6 412.6,318.5 405.6,317.2 398.6,316.4 392.0,313.0 379.4,310.5 367.3,309.3 352.2,306.8 339.7,306.8 332.3,304.7 322.4,303.0 315.6,302.6 302.9,301.3 296.5,299.6 283.7,298.8 274.4,297.1 265.4,297.5 258.4,295.8 248.6,298.4 242.0,297.1 232.1,297.9Z" fill="#bcd7de" stroke="#719da8" fill-rule="evenodd"/>
+<path d="M438.0,329.4 436.2,331.5 430.5,332.3 427.5,336.1 424.0,336.1 421.8,338.6 411.7,342.9 406.0,342.4 399.9,343.7 392.4,346.7 397.3,348.0 400.3,350.9 400.3,353.9 403.4,359.0 399.5,362.9 399.0,370.1 393.3,373.9 387.2,380.3 395.5,380.3 401.2,378.2 405.6,379.0 417.0,376.9 420.9,372.2 427.5,368.4 434.9,364.6 445.0,360.7 448.0,357.7 453.6,355.6 457.4,353.1 465.6,350.9 472.4,347.5 476.7,349.7 481.9,348.0 483.1,351.4 489.1,353.9 488.3,358.6 493.0,359.9 499.9,353.9 507.7,355.2 515.7,358.2 520.2,356.0 514.0,343.7 503.3,340.3 505.4,338.6 517.5,336.5 517.1,332.3 511.7,330.7 506.8,324.4 497.7,321.9 494.3,317.7 486.1,315.6 482.7,316.0 476.7,315.1 467.3,311.0 461.3,307.6 455.7,305.9 452.3,306.8 447.1,304.7 442.8,305.5 435.4,302.6 431.9,301.7 424.9,300.9 421.4,301.7 420.9,304.2 425.3,308.4 427.0,312.2 430.5,317.2 436.2,322.3 438.9,326.1 438.0,329.4Z" fill="#bcd7de" stroke="#719da8" fill-rule="evenodd"/>
+<path d="M387.2,380.3 384.6,381.6 383.7,391.8 379.4,396.5 379.4,399.4 384.1,405.2 388.5,419.8 395.5,422.3 402.5,429.6 414.8,437.7 426.2,427.9 437.6,428.8 444.1,424.7 457.4,434.4 466.9,426.3 478.0,429.6 483.1,423.9 495.1,419.8 487.0,402.0 492.6,398.2 490.4,390.1 496.9,387.1 499.0,383.7 509.0,381.6 514.9,376.9 512.6,373.9 503.7,373.5 493.9,368.8 493.0,359.9 488.3,358.6 489.1,353.9 483.1,351.4 481.9,348.0 476.7,349.7 472.4,347.5 465.6,350.9 457.4,353.1 453.6,355.6 448.0,357.7 445.0,360.7 434.9,364.6 427.5,368.4 420.9,372.2 417.0,376.9 405.6,379.0 401.2,378.2 395.5,380.3 387.2,380.3Z" fill="#bcd7de" stroke="#719da8" fill-rule="evenodd"/>
+<path d="M228.0,302.6 221.8,305.5 221.0,307.6 211.6,310.5 212.0,314.7 207.5,320.2 203.6,320.6 197.0,328.2 195.6,340.7 191.3,342.4 186.9,348.8 189.5,352.2 184.0,362.9 176.4,364.1 173.6,373.1 181.9,376.9 180.8,382.4 188.0,385.4 188.4,393.1 196.0,394.8 194.9,398.6 201.0,401.6 206.6,394.8 216.5,397.3 218.2,400.3 227.2,403.6 228.0,408.5 240.8,419.0 239.1,426.3 247.3,429.6 249.8,423.1 258.8,424.7 262.9,436.1 275.2,433.6 277.3,440.1 283.3,440.9 291.4,436.1 297.3,438.5 299.5,445.8 305.4,445.0 313.5,433.6 320.7,427.9 327.6,431.2 329.7,428.8 335.4,429.6 343.1,426.3 352.2,412.5 357.8,408.5 366.0,415.0 374.2,401.1 379.4,399.4 379.4,396.5 383.7,391.8 384.6,381.6 387.2,380.3 393.3,373.9 399.0,370.1 399.5,362.9 403.4,359.0 400.3,353.9 400.3,350.9 397.3,348.0 392.4,346.7 387.2,346.3 379.4,348.0 370.3,345.4 363.8,345.0 360.8,342.9 357.8,343.7 352.2,341.2 350.0,338.6 340.5,335.7 335.4,336.1 329.3,336.5 324.6,334.0 316.1,332.8 311.8,334.4 306.3,335.7 300.7,332.8 296.9,327.7 291.0,322.3 288.4,322.7 285.4,320.6 278.6,321.0 275.6,320.2 272.2,322.7 267.6,324.4 260.5,320.6 257.6,320.2 253.1,317.2 246.9,315.6 242.8,308.0 238.7,305.1 235.8,305.5 233.8,304.2 228.0,302.6Z" fill="#bcd7de" stroke="#719da8" fill-rule="evenodd"/>
+<g data-site="RI-01">
+<rect x="770" y="93" width="450" height="44" rx="7" fill="#f1f5f8"/>
+<rect x="770" y="93" width="76" height="44" rx="7" fill="#07695d"/>
+<text x="808" y="121" text-anchor="middle" fill="white" font-weight="700" font-size="17">RI-01</text>
+<text x="861" y="121" font-size="16"><tspan font-weight="700">Pearl Root</tspan> · Basin Compute Campus · C01</text></g>
+<g data-site="RI-02">
+<rect x="770" y="142" width="450" height="44" rx="7" fill="#f1f5f8"/>
+<rect x="770" y="142" width="76" height="44" rx="7" fill="#07695d"/>
+<text x="808" y="170" text-anchor="middle" fill="white" font-weight="700" font-size="17">RI-02</text>
+<text x="861" y="170" font-size="16"><tspan font-weight="700">Pearl Root</tspan> · Delta Cloud Campus · C09</text></g>
+<g data-site="RI-03">
+<rect x="770" y="191" width="450" height="44" rx="7" fill="#f1f5f8"/>
+<rect x="770" y="191" width="76" height="44" rx="7" fill="#394eaa"/>
+<text x="808" y="219" text-anchor="middle" fill="white" font-weight="700" font-size="17">RI-03</text>
+<text x="861" y="219" font-size="16"><tspan font-weight="700">Mica Root</tspan> · Plateau Colocation · C03</text></g>
+<g data-site="RI-04">
+<rect x="770" y="240" width="450" height="44" rx="7" fill="#f1f5f8"/>
+<rect x="770" y="240" width="76" height="44" rx="7" fill="#394eaa"/>
+<text x="808" y="268" text-anchor="middle" fill="white" font-weight="700" font-size="17">RI-04</text>
+<text x="861" y="268" font-size="16"><tspan font-weight="700">Mica Root</tspan> · Tideport Colocation · C11</text></g>
+<g data-site="RI-05">
+<rect x="770" y="289" width="450" height="44" rx="7" fill="#f1f5f8"/>
+<rect x="770" y="289" width="76" height="44" rx="7" fill="#963661"/>
+<text x="808" y="317" text-anchor="middle" fill="white" font-weight="700" font-size="17">RI-05</text>
+<text x="861" y="317" font-size="16"><tspan font-weight="700">Reef Root</tspan> · Corridor Exchange Hall · C05</text></g>
+<g data-site="RI-06">
+<rect x="770" y="338" width="450" height="44" rx="7" fill="#f1f5f8"/>
+<rect x="770" y="338" width="76" height="44" rx="7" fill="#963661"/>
+<text x="808" y="366" text-anchor="middle" fill="white" font-weight="700" font-size="17">RI-06</text>
+<text x="861" y="366" font-size="16"><tspan font-weight="700">Reef Root</tspan> · Sound Research Vault · C07</text></g>
+<g data-site="RI-07">
+<rect x="770" y="387" width="450" height="44" rx="7" fill="#f1f5f8"/>
+<rect x="770" y="387" width="76" height="44" rx="7" fill="#995014"/>
+<text x="808" y="415" text-anchor="middle" fill="white" font-weight="700" font-size="17">RI-07</text>
+<text x="861" y="415" font-size="16"><tspan font-weight="700">Opal Root</tspan> · Equator Media Vault · C14</text></g>
+<g data-site="RI-08">
+<rect x="770" y="436" width="450" height="44" rx="7" fill="#f1f5f8"/>
+<rect x="770" y="436" width="76" height="44" rx="7" fill="#995014"/>
+<text x="808" y="464" text-anchor="middle" fill="white" font-weight="700" font-size="17">RI-08</text>
+<text x="861" y="464" font-size="16"><tspan font-weight="700">Opal Root</tspan> · Delta Cloud Campus · C10</text></g>
+<path stroke="#163448" stroke-width="2" d="M300.8,276.5L154,222"/>
+<circle cx="300.8" cy="276.5" r="6" fill="#163448" stroke="white" stroke-width="2"/>
+<g data-site="RI-01"><rect x="117" y="203" width="74" height="38" rx="6" fill="#07695d"/><text x="154" y="228" text-anchor="middle" font-size="17" font-weight="700" fill="white">RI-01</text></g>
+<path stroke="#163448" stroke-width="2" d="M496.0,328.6L635,329"/>
+<circle cx="496.0" cy="328.6" r="6" fill="#163448" stroke="white" stroke-width="2"/>
+<g data-site="RI-02"><rect x="560" y="310" width="74" height="38" rx="6" fill="#07695d"/><text x="597" y="335" text-anchor="middle" font-size="17" font-weight="700" fill="white">RI-02</text></g>
+<g data-site="RI-08"><rect x="636" y="310" width="74" height="38" rx="6" fill="#995014"/><text x="673" y="335" text-anchor="middle" font-size="17" font-weight="700" fill="white">RI-08</text></g>
+<path stroke="#163448" stroke-width="2" d="M384.4,176.9L385,130"/>
+<circle cx="384.4" cy="176.9" r="6" fill="#163448" stroke="white" stroke-width="2"/>
+<g data-site="RI-03"><rect x="348" y="111" width="74" height="38" rx="6" fill="#394eaa"/><text x="385" y="136" text-anchor="middle" font-size="17" font-weight="700" fill="white">RI-03</text></g>
+<path stroke="#163448" stroke-width="2" d="M431.6,387.4L468,433"/>
+<circle cx="431.6" cy="387.4" r="6" fill="#163448" stroke="white" stroke-width="2"/>
+<g data-site="RI-04"><rect x="431" y="414" width="74" height="38" rx="6" fill="#394eaa"/><text x="468" y="439" text-anchor="middle" font-size="17" font-weight="700" fill="white">RI-04</text></g>
+<path stroke="#163448" stroke-width="2" d="M340.2,312.8L200,305"/>
+<circle cx="340.2" cy="312.8" r="6" fill="#163448" stroke="white" stroke-width="2"/>
+<g data-site="RI-05"><rect x="163" y="286" width="74" height="38" rx="6" fill="#963661"/><text x="200" y="311" text-anchor="middle" font-size="17" font-weight="700" fill="white">RI-05</text></g>
+<path stroke="#163448" stroke-width="2" d="M558.3,218.4L625,161"/>
+<circle cx="558.3" cy="218.4" r="6" fill="#163448" stroke="white" stroke-width="2"/>
+<g data-site="RI-06"><rect x="588" y="142" width="74" height="38" rx="6" fill="#963661"/><text x="625" y="167" text-anchor="middle" font-size="17" font-weight="700" fill="white">RI-06</text></g>
+<path stroke="#163448" stroke-width="2" d="M274.5,368.0L153,403"/>
+<circle cx="274.5" cy="368.0" r="6" fill="#163448" stroke="white" stroke-width="2"/>
+<g data-site="RI-07"><rect x="116" y="384" width="74" height="38" rx="6" fill="#995014"/><text x="153" y="409" text-anchor="middle" font-size="17" font-weight="700" fill="white">RI-07</text></g>
+<text x="30" y="516" font-weight="700" font-size="18">Routing determines the answering site. The closest facility may be on a different path.</text>
+<text x="30" y="545" font-size="17">At Delta, Pearl and Opal use different carriers but share an entrance and normal power feed.</text>
+</svg>
+</div>
+<div class="bar">
+<label>Root instance<select id="instance"></select></label>
+<a href="dns.svg">Full map</a>
+<a href="explorer.html?extension=dns">Relationship explorer</a>
+</div>
+<dl id="siteInfo" aria-live="polite"></dl>
+</section>
+<section id="exercise">
+<div class="bar">
+<label>Tabletop exercise<select id="choice"></select></label>
+<button id="export">Download player brief (CSV)</button>
+</div>
+</section>
+<div class="layout" aria-live="polite">
+<article>
+<h2 id="title"></h2>
+<p id="opening"></p>
+<dl id="clues"></dl>
+<p id="prompt">Which service is affected? What else could explain the evidence? Decide what to verify and what the response team can share.</p>
+<button id="reveal" aria-expanded="false" aria-controls="answer">Show facilitator notes</button>
+<dl id="answer" hidden></dl>
+</article>
+<aside>
+<h2>Domestic lookup and response</h2>
+<dl id="path"></dl>
+</aside>
+</div>
+</main>
+<footer class="nacre-footer">
+  <div class="nacre-context">
+    <strong>DNS root infrastructure</strong>
+    <span>Trace a delegation and assess conflicting DNS evidence.</span>
+    <a data-book="extensions/dns/index.html" href="https://misp.github.io/Synthetic-Exercise-World-Format/extensions/dns/index.html">Read the guide</a>
+  </div>
+  <div class="nacre-project">
+    <a href="https://github.com/MISP/Synthetic-Exercise-World-Format">Synthetic Exercise World on GitHub</a>
+    <span>Fictional exercise data · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>
+  </div>
+</footer>
+<script src="../scripts/browser-footer.js"></script>
+<script id="data" type="application/json">{"cases": [{"authorities": ["ns-a.asterin.test.", "ns-b.asterin.test."], "carrier": "Northspan Fiber", "cert": "CE-01 · Asterin CERT", "code": "DX-01", "country": "Asterin Union", "evidence": "Pearl at Basin saw a sharp rise in traffic. The other Pearl site replied normally. The upstream carrier also reported congestion.", "finding": "A traffic surge is consistent with denial of service or a demand spike. Neither intent nor a root-wide outage is established.", "focus": "RI-01 · Pearl Root at Basin Compute Campus", "hypothesis": "Denial of service", "opening": "Asterin residents report intermittent portal lookups. A bulletin claims the entire root has failed.", "owner": "GP-01 · Union Window", "parent": "Shared transit to four root identities", "registry": "NR-01 · Asterin Name Registry", "resolver": "RC-01 · Asterin validating resolver", "response": "Compare observations from independent regions and ask the root operator for a time-bounded service notice.", "service": "portal.asterin.test.", "sharing": "Share regional availability only.", "teams": ["SC-02 · Connectivity CSIRT"], "title": "DX-01 · A slow referral", "zone": "asterin.test."}, {"authorities": ["ns-a.soreth.test.", "ns-b.soreth.test."], "carrier": "Polar Relay", "cert": "CE-09 · Soreth CERT", "code": "DX-02", "country": "Soreth Dominion", "evidence": "The signed local directory passed its validity date after a delivery delay. Domestic authorities agree on the new records.", "finding": "An expired local copy explains the failures. The exercise supplies no evidence of unauthorized changes.", "focus": "LM-02 · Soreth signed local copy", "hypothesis": "Suspected tampering", "opening": "Soreth customers report validation failures for newly published bank records.", "owner": "BK-02 · Tundra Mutual", "parent": "LM-02 · Soreth signed local copy", "registry": "NR-02 · Soreth Name Registry", "resolver": "RC-02 · Soreth validating resolver", "response": "Request an authenticated refresh from the registry and confirm validation before closing the case.", "service": "bank.soreth.test.", "sharing": "Send a continuity notice without customer details.", "teams": ["SC-02 · Connectivity CSIRT", "SC-07 · Finance CSIRT"], "title": "DX-02 · A stale winter copy", "zone": "soreth.test."}, {"authorities": ["ns-a.caelum.test.", "ns-b.caelum.test."], "carrier": "BlueBridge Networks", "cert": "CE-04 · Caelum CERT", "code": "DX-03", "country": "Caelum Protectorate", "evidence": "The signed parent referral differs from the registry’s approved change log. The registry confirms that no change was authorized.", "finding": "The delegation changed without approval. DNSSEC can authenticate published data even when the underlying approval process failed. The actor is unknown.", "focus": "DZ-03 · caelum.test.", "hypothesis": "Unauthorized delegation change", "opening": "A Caelum service desk reports that the portal name has stopped resolving for some residents.", "owner": "GP-03 · Mesa Access", "parent": "Shared transit to four root identities", "registry": "NR-03 · Caelum Name Registry", "resolver": "RC-03 · Caelum validating resolver", "response": "Escalate to both registry and parent operator. Reconcile approvals and verify the restored referral independently.", "service": "portal.caelum.test.", "sharing": "GovCERT withholds the change log pending registry clearance.", "teams": ["SC-02 · Connectivity CSIRT"], "title": "DX-03 · The unapproved delegation", "zone": "caelum.test."}, {"authorities": ["ns-a.orinthia.test.", "ns-b.orinthia.test."], "carrier": "Pelagic Radio", "cert": "CE-03 · Orinthia CERT", "code": "DX-04", "country": "Orinthia", "evidence": "The first answer predates an approved address change and is within its original cache lifetime. Both authorities agree on the new value.", "finding": "The difference fits ordinary caching. There is no evidence of a forged answer.", "focus": "RC-04 · Orinthia validating resolver", "hypothesis": "Suspected cache poisoning", "opening": "One Orinthia branch reports an unexpected bank address. A second branch sees the expected answer.", "owner": "BK-04 · Sound Bank", "parent": "Shared transit to four root identities", "registry": "NR-04 · Orinthia Name Registry", "resolver": "RC-04 · Orinthia validating resolver", "response": "Request a repeat observation after the original cache lifetime and keep the bank’s service desk informed.", "service": "bank.orinthia.test.", "sharing": "Share the timing explanation with branches.", "teams": ["SC-02 · Connectivity CSIRT", "SC-07 · Finance CSIRT"], "title": "DX-04 · One island, two answers", "zone": "orinthia.test."}, {"authorities": ["ns-a.velkar.test.", "ns-b.velkar.test."], "carrier": "BasinLink", "cert": "CE-02 · Velkar CERT", "code": "DX-05", "country": "Velkar Republic", "evidence": "The office resolver inventory lacks the council’s current anchor. Other validating resolvers agree. The update record shows an incomplete distribution.", "finding": "A local trust distribution failure explains the scope. Substitution remains unsupported.", "focus": "DT-01 · Root trust anchor", "hypothesis": "Suspected trust-anchor substitution", "opening": "A Velkar bank office cannot validate several unrelated signed names after a fleet update.", "owner": "BK-05 · HelixCore Bank", "parent": "Shared transit to four root identities", "registry": "NR-05 · Velkar Name Registry", "resolver": "RC-05 · Velkar validating resolver", "response": "Reconcile the approved trust inventory with the council and verify recovery on an independent validating service.", "service": "bank.velkar.test.", "sharing": "Keep the device inventory with the assigned pair.", "teams": ["SC-02 · Connectivity CSIRT", "SC-07 · Finance CSIRT"], "title": "DX-05 · The missing anchor", "zone": "velkar.test."}, {"authorities": ["ns-a.thyros.test.", "ns-b.thyros.test."], "carrier": "SteppeWave", "cert": "CE-06 · Thyros CERT", "code": "DX-06", "country": "Thyros Commonwealth", "evidence": "The resolver clock is ahead of the registry clock. The local copies and domestic answers are within their validity windows at the agreed exercise time.", "finding": "The time discrepancy explains the rejection. A validation error alone cannot establish forgery.", "focus": "RC-06 · Thyros validating resolver", "hypothesis": "Suspected forged response", "opening": "Thyros applicants see validation failures even though the domestic portal is running.", "owner": "GP-06 · Steppe Desk", "parent": "LM-06 · Thyros signed local copy", "registry": "NR-06 · Thyros Name Registry", "resolver": "RC-06 · Thyros validating resolver", "response": "Confirm the exercise time with an independent source and recheck the signed answers after correction.", "service": "portal.thyros.test.", "sharing": "Issue a local service update without claiming a compromise.", "teams": ["SC-02 · Connectivity CSIRT"], "title": "DX-06 · A clock ahead", "zone": "thyros.test."}, {"authorities": ["ns-a.ilyndor.test.", "ns-b.ilyndor.test."], "carrier": "Corridor Exchange", "cert": "CE-07 · Ilyndor CERT", "code": "DX-07", "country": "Ilyndor", "evidence": "Reef requests now reach Sound rather than Corridor. Both sites serve the approved root serial. The carrier has not confirmed the change window.", "finding": "The site change is consistent with ordinary anycast routing or an unauthorized diversion. The evidence cannot distinguish them.", "focus": "RI-05 · Reef Root at Corridor Exchange Hall", "hypothesis": "Suspected route diversion", "opening": "Ilyndor bank staff report higher latency reaching a root identity after a routing change.", "owner": "BK-07 · Corridor Trust", "parent": "Shared transit to four root identities", "registry": "NR-07 · Ilyndor Name Registry", "resolver": "RC-07 · Ilyndor validating resolver", "response": "Ask the carrier and operator to reconcile their maintenance records before assigning cause.", "service": "bank.ilyndor.test.", "sharing": "Share a latency advisory and retain routing records for review.", "teams": ["SC-02 · Connectivity CSIRT", "SC-07 · Finance CSIRT"], "title": "DX-07 · A changed route", "zone": "ilyndor.test."}, {"authorities": ["ns-a.neruva.test.", "ns-b.neruva.test."], "carrier": "DeltaReach", "cert": "CE-05 · Neruva CERT", "code": "DX-08", "country": "Neruva Federation", "evidence": "The two carriers report intact backbone service. The facility recorded water damage at the shared entrance. Remote instances remain available.", "finding": "The common entrance explains the correlated loss. A second carrier did not provide a separate physical entrance.", "focus": "RI-02 · Pearl Root at Delta Cloud Campus", "hypothesis": "Suspected disruption of shared infrastructure", "opening": "Neruva reports that two root instances at Delta disappeared together. An observer alleges a coordinated attack.", "owner": "GP-08 · Delta Gateway Services", "parent": "Shared transit to four root identities", "registry": "NR-08 · Neruva Name Registry", "resolver": "RC-08 · Neruva validating resolver", "response": "Confirm the facility repair and check both local instances and their remote counterparts before lifting the notice.", "service": "portal.neruva.test.", "sharing": "Publish a facility advisory without attribution.", "teams": ["SC-02 · Connectivity CSIRT"], "title": "DX-08 · Two paths, one entrance", "zone": "neruva.test."}, {"authorities": ["ns-a.brinax.test.", "ns-b.brinax.test."], "carrier": "Tidegrid Fiber", "cert": "CE-08 · Brinax CERT", "code": "DX-09", "country": "Brinax Collective", "evidence": "The registry confirms an unauthorized edit on the carrier authority. The alternate authority retained the signed version. Validating resolvers rejected the changed answer.", "finding": "The DNS integrity incident is confirmed. No evidence establishes payment modification or identifies the actor.", "focus": "NS-09-B · Brinax authority B", "hypothesis": "Unauthorized record change", "opening": "A Brinax resolver rejects one version of a bank answer. The bank asks whether payment records were altered.", "owner": "BK-09 · Tideport Savings", "parent": "Shared transit to four root identities", "registry": "NR-09 · Brinax Name Registry", "resolver": "RC-09 · Brinax validating resolver", "response": "Reconcile the published zone with the registry’s approved version and request a separate payment integrity assessment.", "service": "bank.brinax.test.", "sharing": "Finance CSIRT withholds account evidence and shares a service summary only.", "teams": ["SC-02 · Connectivity CSIRT", "SC-07 · Finance CSIRT"], "title": "DX-09 · A disputed bank answer", "zone": "brinax.test."}, {"authorities": ["ns-a.quenari.test.", "ns-b.quenari.test."], "carrier": "Equator Air", "cert": "CE-10 · Quenari CERT", "code": "DX-10", "country": "Quenari League", "evidence": "The council denies issuing the notice. The four operators report matching signed root data and normal service.", "finding": "The notice is false. It provides no evidence of a root outage or of who produced it.", "focus": "DZ-00 · Root zone (.)", "hypothesis": "Impersonation", "opening": "Quenari officials receive a purported root shutdown notice and consider suspending online applications.", "owner": "GP-10 · Orchard Window", "parent": "Shared transit to four root identities", "registry": "NR-10 · Quenari Name Registry", "resolver": "RC-10 · Quenari validating resolver", "response": "Confirm the notice through the standing liaison and publish a correction through the official channel.", "service": "portal.quenari.test.", "sharing": "Share the correction without reproducing unverified contact details.", "teams": ["SC-02 · Connectivity CSIRT"], "title": "DX-10 · A forged shutdown notice", "zone": "quenari.test."}], "sites": [{"area": "Velkar Distribution Area", "carrier": "BasinLink", "circuit-id": "C01", "code": "RI-01", "facility": "Basin Compute Campus", "facility-entry": "north-entry", "facility-id": "DC01", "feed-id": "E01", "hostname": "pearl.root.test.", "identity": "Pearl Root", "ipv4": "192.0.2.1", "ipv6": "2001:db8::1", "latitude": "2.7676", "longitude": "-42.0836", "operator": "DO-01 · Pearl Network Cooperative", "peer": "RI-02 · Pearl Root at Delta Cloud Campus", "root": "RS-01"}, {"area": "Neruva Distribution Area", "carrier": "DeltaReach", "circuit-id": "C09", "code": "RI-02", "facility": "Delta Cloud Campus", "facility-entry": "delta-entry", "facility-id": "DC05", "feed-id": "E07", "hostname": "pearl.root.test.", "identity": "Pearl Root", "ipv4": "192.0.2.1", "ipv6": "2001:db8::1", "latitude": "-23.2867", "longitude": "55.5", "operator": "DO-01 · Pearl Network Cooperative", "peer": "RI-01 · Pearl Root at Basin Compute Campus", "root": "RS-01"}, {"area": "Caelum Distribution Area", "carrier": "BlueBridge Networks", "circuit-id": "C03", "code": "RI-03", "facility": "Plateau Colocation", "facility-entry": "west-entry", "facility-id": "DC02", "feed-id": "E03", "hostname": "mica.root.test.", "identity": "Mica Root", "ipv4": "192.0.2.2", "ipv6": "2001:db8::2", "latitude": "52.5328", "longitude": "-0.2952", "operator": "DO-02 · Mica Research Union", "peer": "RI-04 · Mica Root at Tideport Colocation", "root": "RS-02"}, {"area": "Brinax Distribution Area", "carrier": "Tidegrid Fiber", "circuit-id": "C11", "code": "RI-04", "facility": "Tideport Colocation", "facility-entry": "coast-entry", "facility-id": "DC06", "feed-id": "E08", "hostname": "mica.root.test.", "identity": "Mica Root", "ipv4": "192.0.2.2", "ipv6": "2001:db8::2", "latitude": "-52.7229", "longitude": "23.3129", "operator": "DO-02 · Mica Research Union", "peer": "RI-03 · Mica Root at Plateau Colocation", "root": "RS-02"}, {"area": "Ilyndor Distribution Area", "carrier": "Corridor Exchange", "circuit-id": "C05", "code": "RI-05", "facility": "Corridor Exchange Hall", "facility-entry": "trade-entry", "facility-id": "DC03", "feed-id": "E04", "hostname": "reef.root.test.", "identity": "Reef Root", "ipv4": "192.0.2.3", "ipv6": "2001:db8::3", "latitude": "-15.3846", "longitude": "-22.4174", "operator": "DO-03 · Reef Transit Foundation", "peer": "RI-06 · Reef Root at Sound Research Vault", "root": "RS-03"}, {"area": "Orinthia Distribution Area", "carrier": "Pelagic Radio", "circuit-id": "C07", "code": "RI-06", "facility": "Sound Research Vault", "facility-entry": "harbor-entry", "facility-id": "DC04", "feed-id": "E06", "hostname": "reef.root.test.", "identity": "Reef Root", "ipv4": "192.0.2.3", "ipv6": "2001:db8::3", "latitude": "31.8121", "longitude": "86.6418", "operator": "DO-03 · Reef Transit Foundation", "peer": "RI-05 · Reef Root at Corridor Exchange Hall", "root": "RS-03"}, {"area": "Quenari Distribution Area", "carrier": "Equator Air", "circuit-id": "C14", "code": "RI-07", "facility": "Equator Media Vault", "facility-entry": "orchard-entry", "facility-id": "DC08", "feed-id": "E10", "hostname": "opal.root.test.", "identity": "Opal Root", "ipv4": "192.0.2.4", "ipv6": "2001:db8::4", "latitude": "-43.0023", "longitude": "-55.246", "operator": "DO-04 · Opal Name Exchange", "peer": "RI-08 · Opal Root at Delta Cloud Campus", "root": "RS-04"}, {"area": "Neruva Distribution Area", "carrier": "Tidegrid Fiber", "circuit-id": "C10", "code": "RI-08", "facility": "Delta Cloud Campus", "facility-entry": "delta-entry", "facility-id": "DC05", "feed-id": "E07", "hostname": "opal.root.test.", "identity": "Opal Root", "ipv4": "192.0.2.4", "ipv6": "2001:db8::4", "latitude": "-23.2867", "longitude": "55.5", "operator": "DO-04 · Opal Name Exchange", "peer": "RI-07 · Opal Root at Equator Media Vault", "root": "RS-04"}]}</script>
+<script>
+const {sites, cases} = JSON.parse(document.getElementById("data").textContent);
+const el = id => document.getElementById(id);
+const choice = el("choice"), instance = el("instance");
+function details(id, rows) {
+  const list = el(id);
+  list.replaceChildren();
+  for (const [label, value] of rows) {
+    const term = document.createElement("dt"), description = document.createElement("dd");
+    term.textContent = label;
+    description.textContent = value;
+    const pair = document.createElement("div");
+    pair.append(term, description);
+    list.append(pair);
+  }
+}
+function selectSite(code) {
+  instance.value = code;
+  const s = sites[instance.selectedIndex];
+  for (const item of document.querySelectorAll("[data-site]")) {
+    item.classList.toggle("selected", item.dataset.site === code);
+  }
+  details("siteInfo", [
+    ["Root operator", s.operator], ["Anycast name", s.hostname], ["Documentation addresses", s.ipv4 + " · " + s.ipv6],
+    ["Carrier and entrance", [s.carrier, s["circuit-id"], s["facility-entry"]].join(" · ")],
+    ["Normal power", s["feed-id"] + " · " + s.area], ["Same root identity", s.peer]
+  ]);
+}
+function reveal(show) {
+  el("answer").hidden = !show;
+  el("reveal").textContent = show ? "Hide facilitator notes" : "Show facilitator notes";
+  el("reveal").setAttribute("aria-expanded", String(show));
+}
+function selectCase() {
+  const c = cases[choice.selectedIndex];
+  reveal(false);
+  el("title").textContent = c.title;
+  el("opening").textContent = c.opening;
+  details("clues", [["Hypothesis to assess", c.hypothesis], ["Evidence", c.evidence], ["Subject", c.focus]]);
+  details("path", [
+    ["Service name", c.service], ["Service owner", c.owner],
+    ["Validating resolver", c.resolver + " · " + c.carrier], ["Parent zones", c.parent],
+    ["Signed delegation", ". → test. → " + c.zone], ["Registry", c.registry],
+    ["Authorities", c.authorities.join(" · ")], ["National CERT / GovCERT", c.cert],
+    ["Coordination", c.teams.join(" · ")]
+  ]);
+  details("answer", [["Finding", c.finding], ["Response", c.response], ["Sharing decision", c.sharing]]);
+  const focus = sites.find(site => c.focus.startsWith(site.code + " "));
+  if (focus) selectSite(focus.code);
+}
+const compact = matchMedia("(max-width: 930px)");
+function sizeMap() {
+  document.querySelector("#map svg").setAttribute("viewBox", compact.matches ? "15 85 740 395" : "0 0 1240 570");
+}
+compact.addEventListener("change", sizeMap);
+sizeMap();
+for (const s of sites) instance.add(new Option([s.code, s.identity, s.facility].join(" · "), s.code));
+for (const c of cases) choice.add(new Option(c.country + " · " + c.title, c.code));
+instance.onchange = () => selectSite(instance.value);
+el("map").onclick = event => {
+  const item = event.target.closest("[data-site]");
+  if (item) selectSite(item.dataset.site);
+};
+choice.onchange = () => {
+  selectCase();
+  history.replaceState(null, "", "?case=" + choice.value + "#exercise");
+};
+el("reveal").onclick = () => reveal(el("answer").hidden);
+el("export").onclick = () => {
+  const c = cases[choice.selectedIndex];
+  const fields = ["code", "country", "title", "opening", "hypothesis", "evidence", "focus", "service", "owner", "resolver", "parent", "cert", "teams"];
+  const quote = value => '"' + String(value).replaceAll('"', '""') + '"';
+  const csv = fields.join(",") + "\r\n" + fields.map(key => quote(c[key])).join(",") + "\r\n";
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([csv], {type:"text/csv;charset=utf-8"}));
+  a.download = c.code + "-player.csv";
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+};
+const requested = new URLSearchParams(location.search).get("case");
+if (cases.some(c => c.code === requested)) choice.value = requested;
+selectSite(instance.value);
+selectCase();
+</script>
+</body>
+</html>

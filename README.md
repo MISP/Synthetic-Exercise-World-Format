@@ -214,7 +214,7 @@ references were verified against [MISP Galaxy revision `779b780`](https://github
 
 [Browse Nacre in Pivotick](relationships/pivotick.html) · [Open the explorer](relationships/explorer.html) · [View the full graph](relationships/overview.svg) · [Read the relationship guide](relationships/README.md)
 
-The graph shows **5,682 direct references across 42 extensions**. Select a line to inspect its records. Choose an extension to see incoming, outgoing, internal and base-world links.
+The graph shows **5,804 direct references across 43 extensions**. Select a line to inspect its records. Choose an extension to see incoming, outgoing, internal and base-world links.
 
 - [Open social posts in Pivotick](relationships/pivotick.html?extension=social-posts) to follow relationships across collections, simplify the graph and download a view for an exercise.
 - [Compare actor targets](relationships/compare.html?view=targets) across 29 extensions, including [government](relationships/campaigns.html?extension=government) and [financial institutions](relationships/campaigns.html?extension=financial-institutions). The [target matrix](relationships/actor-targets.svg) shows where actors share a target and where they target different records in the same sector.
@@ -291,6 +291,7 @@ Each guide includes a tabletop case, a Galaxy definition and a cluster collectio
 |---|---|
 | <a href="extensions/microelectronics/microelectronics-map.svg"><img src="extensions/microelectronics/microelectronics-map.svg" alt="Twenty microelectronics sites from silicon production to computer assembly" width="240"></a> | **[Microelectronics and computer manufacturing](extensions/microelectronics/README.md)**<br>Trace 7 nm CPUs, 12 nm GPUs, memory and boards into workstations and servers. Check which orders can ship after final testing. |
 | <a href="extensions/datacenters/datacenters-map.svg"><img src="extensions/datacenters/datacenters-map.svg" alt="Nacre data centers and their fiber and power connections" width="240"></a> | **[Data centers](extensions/datacenters/README.md)**<br>Facility ownership and operation, carrier circuits, shared fiber entrances, and electricity grid connections. |
+| <a href="relationships/dns.svg"><img src="relationships/dns.svg" alt="Nacre DNS root instances and hosting facilities" width="240"></a> | **[DNS root servers and infrastructure](extensions/dns/README.md)**<br>Follow signed delegations to government portals and banks. [Explore eight anycast instances and ten tabletop exercises](relationships/dns.html). |
 | <a href="extensions/transport/transport-map.svg"><img src="extensions/transport/transport-map.svg" alt="Road, rail, ferry, and cargo routes across Nacre" width="240"></a> | **[Transport and logistics](extensions/transport/README.md)**<br>Truck and coach roads, freight and passenger rail, cargo boats, ferries, and rerouting after a berth closure. |
 | <a href="extensions/aviation/aviation-map.svg"><img src="extensions/aviation/aviation-map.svg" alt="Civil airports, air traffic control, and flight routes across Nacre" width="240"></a> | **[Civil aviation](extensions/aviation/README.md)**<br>Aircraft, airports, air traffic control, scheduled passenger and cargo routes, and an airport diversion exercise. |
 

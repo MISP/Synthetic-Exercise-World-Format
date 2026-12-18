@@ -233,6 +233,33 @@ class NavigationTests(unittest.TestCase):
         page.fill("#query", "RidgePay")
         self.assertEqual(page.input_value("#choice"), "INC-2025-0005")
 
+    def test_dns_tabletop(self):
+        page = self.page
+        page.goto(self.root + "relationships/dns.html?case=DX-03#exercise")
+        self.assertEqual(page.locator("#choice option").count(), 10)
+        self.assertIn("portal.caelum.test.", page.inner_text("#path"))
+        self.assertTrue(page.is_hidden("#answer"))
+        page.click("#reveal")
+        self.assertIn("GovCERT withholds", page.inner_text("#answer"))
+        with page.expect_download() as download:
+            page.click("#export")
+        with download.value.path().open(encoding="utf-8", newline="") as stream:
+            brief, = csv.DictReader(stream)
+        self.assertEqual(brief["code"], "DX-03")
+        self.assertFalse({"finding", "response", "sharing"}.intersection(brief))
+        page.select_option("#choice", "DX-02")
+        self.assertTrue(page.is_hidden("#answer"))
+        self.assertIn("LM-02", page.inner_text("#path"))
+        self.assertIn("Finance CSIRT", page.inner_text("#path"))
+        page.select_option("#choice", "DX-08")
+        self.assertEqual(page.input_value("#instance"), "RI-02")
+        self.assertIn("DeltaReach", page.inner_text("#siteInfo"))
+        page.set_viewport_size({"width": 390, "height": 850})
+        page.locator('[data-site="RI-08"]').last.click()
+        self.assertIn("Tidegrid Fiber", page.inner_text("#siteInfo"))
+        self.assertIn("delta-entry", page.inner_text("#siteInfo"))
+        self.assertTrue(page.evaluate("document.body.scrollWidth <= innerWidth"))
+
     def test_public_services(self):
         page = self.page
         page.goto(self.root + "relationships/government.html?review=GA-08-09")

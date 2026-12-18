@@ -64,6 +64,10 @@
       "name": "Data centers",
       "url": "../extensions/datacenters/clusters/exercise-world-datacenters.json"
     },
+    "exercise-world-dns": {
+      "name": "DNS",
+      "url": "../extensions/dns/clusters/exercise-world-dns.json"
+    },
     "exercise-world-electricity": {
       "name": "Electricity",
       "url": "../extensions/electricity/clusters/exercise-world-electricity.json"
@@ -181,6 +185,6 @@
       "url": "attack.json"
     }
   },
-  "records": 1490,
-  "relationships": 9059
+  "records": 1594,
+  "relationships": 9434
 }
