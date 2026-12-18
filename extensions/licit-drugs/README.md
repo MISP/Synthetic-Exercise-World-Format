@@ -27,6 +27,8 @@ A hospital buyer flags two suppliers after reading the [illicit production findi
 
 **Facilitator check.** Delta Formulary Works supplies Merrow to Delta General Hospital under MED-03. Linden Vale operates Hollow Reed separately. The ruling covers Hollow Reed opium and says nothing about a delivery of Merrow. Mesa Vale supplies Caldrin to Plateau General Hospital under MED-06. Ember Row used Mesa Vale’s name without permission. Both registered medicines retain active licences. Neither case establishes that an unauthorized product reached a hospital.
 
+The [criminal group reviews](../criminal-groups/README.md#registry-reviews) cite four licence holders. Two had their names copied. Check the original findings before treating a citation as evidence of involvement.
+
 ## MISP Galaxy
 
 Import the [Galaxy definition](galaxies/exercise-world-licit-drugs.json) and [cluster collection](clusters/exercise-world-licit-drugs.json) under type `exercise-world-licit-drugs`. The collection contains six producers and six products. Load the [pinned base world](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json) and [civil and humanitarian services](../civil-humanitarian/README.md#misp-galaxy) for countries and healthcare recipients. Load both drug collections together to resolve links in both directions with [illicit drug production](../illicit-drugs/README.md#misp-galaxy).

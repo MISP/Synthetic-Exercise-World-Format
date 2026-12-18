@@ -25,6 +25,8 @@ A draft bulletin names all four licence holders as operators of unauthorized pro
 
 **Facilitator check.** A signed ruling identifies Linden Vale as the operator of Hollow Reed (IP01). An ownership review establishes that Aster Bay operates Nightglass (IP03). The Ilyndor registry attributes the opium to Slate Ford, which used Fairbank’s name (IP02). The Caelum panel confirms that Ember Row claimed Mesa Vale’s identity (IP04). Remove Fairbank and Mesa Vale from the list of operators. Keep both names in the case references so that readers can trace the corrections.
 
+The [criminal group reviews](../criminal-groups/README.md#registry-reviews) connect each case to a group with a separate role. Use the original findings here to check who operated the unit.
+
 ## MISP Galaxy
 
 Import the [Galaxy definition](galaxies/exercise-world-illicit-drugs.json) and [cluster collection](clusters/exercise-world-illicit-drugs.json) under type `exercise-world-illicit-drugs`. The collection contains four cases, four producers and four products. Load the [pinned base world](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json) for registry countries and both drug collections together to resolve reciprocal links with [licit drug production](../licit-drugs/README.md#misp-galaxy).

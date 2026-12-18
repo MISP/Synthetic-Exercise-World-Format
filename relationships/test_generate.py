@@ -752,6 +752,47 @@ class RelationshipTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, reason):
                     generate.check_posts(entries, nodes, changed)
 
+    def test_criminal_group_evidence(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        nodes = data["nodes"]
+        groups = {uid for uid, item in nodes.items() if item.get("kind") == "criminal-group"}
+        partners = {dst for src, role, dst in data["edges"] if src in groups and role == "cooperates-with"}
+        self.assertEqual(len(groups), 6)
+        self.assertEqual(len(partners), 6)
+        self.assertEqual(len({nodes[p]["value"].split(" ", 1)[1] for p in partners}), 3)
+        chart = ElementTree.fromstring(generate.criminal_group_chart(data))
+        text = list(chart.itertext())
+        for partner in partners:
+            self.assertIn(nodes[partner]["value"].split()[0], text)
+        for group in groups:
+            self.assertIn(nodes[group]["value"].split(" · ")[1], text)
+        self.assertEqual(sum("Impersonation" in line for line in text), 2)
+        self.assertEqual(sum("Shared operator" in line for line in text), 2)
+
+    def test_criminal_group_review_errors(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        metadata = {}
+        for collection, _, _, cluster in generate.collections(generate.ROOT):
+            metadata.update({obj["uuid"]: obj.get("meta", {}) for obj in cluster["values"]})
+            if collection == generate.CRIME:
+                entries = cluster["values"]
+        nodes, edges = data["nodes"], set(data["edges"])
+        ids = {n["value"].split(" · ")[0]: uid for uid, n in nodes.items()}
+        group = ids["CG-01"]
+        # Sharing an alias and a malware family does not make the actors interchangeable.
+        actor, = [dst for src, role, dst in edges if src == group and role == "cooperates-with"]
+        swapped = edges - {(group, "cooperates-with", actor)}
+        swapped.add((group, "cooperates-with", ids["TA-711 Silver Mantis"]))
+        with self.assertRaisesRegex(ValueError, "inconsistent intelligence"):
+            generate.check_criminal_groups(entries, nodes, swapped, metadata)
+        # A licence holder named by an impersonator is only a reference in the review.
+        unsafe = edges | {(ids["CG-02"], "associated-with", ids["Fairbank Growers"])}
+        with self.assertRaisesRegex(ValueError, "unexpected direct"):
+            generate.check_criminal_groups(entries, nodes, unsafe, metadata)
+        metadata[ids["GR-02"]]["finding"] = ["Shared operator"]
+        with self.assertRaisesRegex(ValueError, "inconsistent registry"):
+            generate.check_criminal_groups(entries, nodes, edges, metadata)
+
     def test_pivotick_index(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
         index = generate.pivotick_index(data)

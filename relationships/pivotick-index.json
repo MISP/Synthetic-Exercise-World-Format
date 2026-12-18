@@ -48,6 +48,10 @@
       "name": "Country flags",
       "url": "../extensions/country-flags/clusters/exercise-world-country-flags.json"
     },
+    "exercise-world-criminal-groups": {
+      "name": "Criminal groups",
+      "url": "../extensions/criminal-groups/clusters/exercise-world-criminal-groups.json"
+    },
     "exercise-world-cti-reports": {
       "name": "CTI reports",
       "url": "../extensions/cti-reports/clusters/exercise-world-cti-reports.json"
@@ -165,6 +169,6 @@
       "url": "attack.json"
     }
   },
-  "records": 1301,
-  "relationships": 6459
+  "records": 1317,
+  "relationships": 6522
 }
