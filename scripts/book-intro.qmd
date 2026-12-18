@@ -11,5 +11,5 @@ Explore Nacre, a fictional world where exercise teams can share threat intellige
 [**Run a MISP exercise** Set up a training environment and practice sharing events.](misp-exercise/README.md){.guide-link}
 :::
 
-[Extension relationships](relationships/README.md) · [Download the documentation PDF](https://misp.github.io/Synthetic-Exercise-World-Format/synthetic-exercise-world.pdf) · [Acknowledgements](acknowledgements/README.md)
+[Browse Nacre in Pivotick](relationships/pivotick.html) · [Extension relationships](relationships/README.md) · [Download the documentation PDF](https://misp.github.io/Synthetic-Exercise-World-Format/synthetic-exercise-world.pdf) · [Acknowledgements](acknowledgements/README.md)
 :::
