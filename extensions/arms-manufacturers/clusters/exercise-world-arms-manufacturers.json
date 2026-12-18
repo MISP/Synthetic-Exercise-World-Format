@@ -94,7 +94,7 @@
       "description": "The plant office publishes the annual employment report for Cindrel Industries.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Velkar Republic",
         "entity-type": [
@@ -110,10 +110,10 @@
           "ea4b2b4e-13af-5a5f-9c95-d5c6e42378cb"
         ],
         "latitude": [
-          "28"
+          "19.0541"
         ],
         "longitude": [
-          "-10"
+          "-23.7194"
         ],
         "planet": [
           "Nacre"
@@ -140,7 +140,7 @@
       "description": "Cindrel Industries owns the depot. Tavren Manufacturing handles correspondence under a lease.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Velkar Republic",
         "entity-type": [
@@ -156,10 +156,10 @@
           "847b8698-401c-54f5-8fa3-c8a9bec70d26"
         ],
         "latitude": [
-          "13"
+          "6.2838"
         ],
         "longitude": [
-          "7"
+          "-4.964"
         ],
         "planet": [
           "Nacre"
@@ -186,7 +186,7 @@
       "description": "The Cindrel records office at Basin Compute Campus holds copies of company filings.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Velkar Republic",
         "entity-type": [
@@ -202,10 +202,10 @@
           "94f3a79d-82f5-5072-9b99-f8b25bd69df8"
         ],
         "latitude": [
-          "11.9307"
+          "2.7676"
         ],
         "longitude": [
-          "-24.5581"
+          "-42.0836"
         ],
         "planet": [
           "Nacre"
@@ -236,7 +236,7 @@
       "description": "The laboratory administers the Senvar graduate fellowship register.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -252,10 +252,10 @@
           "2b8332d0-9f9d-5fc4-bff4-33fb0c1b497d"
         ],
         "latitude": [
-          "43"
+          "46.1074"
         ],
         "longitude": [
-          "13"
+          "1.2263"
         ],
         "planet": [
           "Nacre"
@@ -282,7 +282,7 @@
       "description": "The plant office represents Senvar Industries on the district employment council.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -298,10 +298,10 @@
           "9e8f89c5-62b2-54e7-92ec-104eddc7f276"
         ],
         "latitude": [
-          "48"
+          "50.9396"
         ],
         "longitude": [
-          "39"
+          "27.9854"
         ],
         "planet": [
           "Nacre"
@@ -328,7 +328,7 @@
       "description": "Senvar Industries runs this centre in Ilyndor and hosts a careers fair with Corridor Technical School.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "entity-type": [
@@ -344,10 +344,10 @@
           "8ec57eef-e1b5-526a-b575-89cd151ee3d3"
         ],
         "latitude": [
-          "-10"
+          "-19.0909"
         ],
         "longitude": [
-          "-13"
+          "-28.8129"
         ],
         "planet": [
           "Nacre"
@@ -378,7 +378,7 @@
       "description": "The plant office compiles local employment figures for Tavren Manufacturing.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Thyros Commonwealth",
         "entity-type": [
@@ -394,10 +394,10 @@
           "a655a11b-b450-53ca-a96c-21b6cd481dca"
         ],
         "latitude": [
-          "12"
+          "12.973"
         ],
         "longitude": [
-          "41"
+          "27.3723"
         ],
         "planet": [
           "Nacre"
@@ -424,7 +424,7 @@
       "description": "Tavren Manufacturing lists Far Meadow Range as a separate site in its annual public filing.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Thyros Commonwealth",
         "entity-type": [
@@ -440,10 +440,10 @@
           "36c48a36-c753-5045-b680-197f9e1f65bc"
         ],
         "latitude": [
-          "21"
+          "22.0946"
         ],
         "longitude": [
-          "67"
+          "55.2857"
         ],
         "planet": [
           "Nacre"
@@ -470,7 +470,7 @@
       "description": "The registered office of Tavren Manufacturing handles lease enquiries for the company.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Thyros Commonwealth",
         "entity-type": [
@@ -486,10 +486,10 @@
           "1abdf495-384f-5fff-9935-0e93f1c2b899"
         ],
         "latitude": [
-          "4"
+          "4.8649"
         ],
         "longitude": [
-          "71"
+          "59.5714"
         ],
         "planet": [
           "Nacre"
@@ -513,5 +513,5 @@
       "value": "Reedgate Offices"
     }
   ],
-  "version": 1
+  "version": 2
 }

@@ -41,3 +41,61 @@ class CountryCodeTests(unittest.TestCase):
         first["meta"]["country-alpha2"] = second["meta"]["country-alpha2"]
         with self.assertRaises(AssertionError):
             validate.country_codes(self.countries, self.flags)
+
+
+class PoliticalMapTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.atlas = validate.load(validate.HERE / "nacre.geojson")
+        cls.countries = {f["properties"]["country"]: f["geometry"] for f in cls.atlas["features"]
+                         if f["properties"]["kind"] == "country"}
+
+    def test_printed_grid(self):
+        ref = self.atlas["coordinate_reference"]
+        self.assertEqual(ref["id"], "nacre-atlas-v2")
+        grid = ref["map_grid"]
+        self.assertEqual(grid["image"], "planet_nacre_official_map.png")
+        with (validate.ROOT / "images" / grid["image"]).open("rb") as image:
+            image.seek(16)  # PNG IHDR width and height in pixels
+            for key in ("width", "height"):
+                self.assertEqual(int.from_bytes(image.read(4), "big"), grid[key])
+        self.assertEqual(grid["interval_degrees"], 30)
+        self.assertEqual(grid["longitude_x"], [65, 210, 353, 519, 665, 806, 945, 1082, 1222, 1356, 1493, 1630, 1741])
+        self.assertEqual(grid["latitude_y"], [42, 184, 333, 481, 624, 765, 839])
+
+    def test_land_and_channels(self):
+        for point, expected in [
+            ([-55, 45], "Asterin Union"), ([0, 75], "Soreth Dominion"),
+            ([15, 41], "Caelum Protectorate"), ([-30, 8], "Velkar Republic"),
+            ([45, 7], "Thyros Commonwealth"), ([-18, -22], "Ilyndor"),
+            ([-48, -42], "Quenari League"), ([40, -26], "Neruva Federation"),
+            ([30, -54], "Brinax Collective"), ([64, 46], "Orinthia"),
+            ([69, 69], "Orinthia"), ([46, 44], "Orinthia"),
+            ([52, 45], None), ([73, 53], None), ([10, 0], None),
+        ]:
+            with self.subTest(point=point):
+                owners = [name for name, g in self.countries.items() if validate.contains(g, point)]
+                self.assertEqual(owners, [expected] if expected else [])
+
+    def test_coasts_and_transport(self):
+        # Shared borders appear twice, with opposite winding. The remaining
+        # edges form coasts, including the inland sea and island channels.
+        edges = set()
+        for country in self.countries.values():
+            for polygon in validate.polygons(country):
+                for ring in polygon:
+                    corners = list(map(tuple, ring))
+                    for edge in zip(corners, corners[1:]):
+                        self.assertNotIn(edge, edges)
+                        edges.add(edge)
+        coast = [(a, b) for a, b in edges if (b, a) not in edges]
+        for feature in self.atlas["features"]:
+            p = feature["properties"]
+            mode = p.get("transport_mode")
+            if mode not in {"road", "rail", "sea"}:
+                continue
+            with self.subTest(route=p["name"]):
+                points = feature["geometry"]["coordinates"]
+                crossings = sum(validate.segments_intersect(a, b, c, d)
+                                for a, b in zip(points, points[1:]) for c, d in coast)
+                self.assertEqual(crossings, 2 if mode == "sea" else 0)

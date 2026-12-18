@@ -13,7 +13,7 @@
       "description": "Licensed to produce medical opium for Delta Formulary Works. The licence covers the registered output only.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Quenari League",
         "entity-type": [
@@ -23,7 +23,7 @@
           "d49e7b5d-4f02-5968-b06c-72bcd219b0a8"
         ],
         "latitude": [
-          "-31"
+          "-32.766"
         ],
         "licence-id": [
           "MED-01"
@@ -32,7 +32,7 @@
           "Active"
         ],
         "longitude": [
-          "-45"
+          "-59.8723"
         ],
         "planet": [
           "Nacre"
@@ -98,7 +98,7 @@
       "description": "Licensed to produce medical opium for Tidewell Medicines. An independent operation has used the cooperative’s name.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "entity-type": [
@@ -108,7 +108,7 @@
           "30366e4c-fd92-56f2-99d3-0e357780e089"
         ],
         "latitude": [
-          "-9"
+          "-14.0559"
         ],
         "licence-id": [
           "MED-02"
@@ -117,7 +117,7 @@
           "Active"
         ],
         "longitude": [
-          "-29"
+          "-47.4468"
         ],
         "planet": [
           "Nacre"
@@ -179,7 +179,7 @@
       "description": "Manufactures Merrow for Delta General Hospital under a separate medicines licence.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Neruva Federation",
         "entity-type": [
@@ -189,7 +189,7 @@
           "934197f9-a78a-5ee5-8925-e5a51912aa25"
         ],
         "latitude": [
-          "-21"
+          "-25.5524"
         ],
         "licence-id": [
           "MED-03"
@@ -198,7 +198,7 @@
           "Active"
         ],
         "longitude": [
-          "76"
+          "51.0429"
         ],
         "planet": [
           "Nacre"
@@ -260,7 +260,7 @@
       "description": "Manufactures Nerelle for Tideport Community Clinic under a separate medicines licence.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Brinax Collective",
         "entity-type": [
@@ -270,7 +270,7 @@
           "2fce0634-1b04-5687-885d-aa3783933ce3"
         ],
         "latitude": [
-          "-33"
+          "-44.0426"
         ],
         "licence-id": [
           "MED-04"
@@ -279,7 +279,7 @@
           "Active"
         ],
         "longitude": [
-          "51"
+          "27.3285"
         ],
         "planet": [
           "Nacre"
@@ -341,7 +341,7 @@
       "description": "Manufactures the registered synthetic medicine Velune for Sound Community Hospital. Its licence covers Velune only.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "entity-type": [
@@ -351,7 +351,7 @@
           "4df5b550-55b6-5e6d-bbdb-041605546a78"
         ],
         "latitude": [
-          "49"
+          "48.8456"
         ],
         "licence-id": [
           "MED-05"
@@ -360,7 +360,7 @@
           "Active"
         ],
         "longitude": [
-          "72"
+          "61.1194"
         ],
         "planet": [
           "Nacre"
@@ -426,7 +426,7 @@
       "description": "Manufactures the registered synthetic medicine Caldrin for Plateau General Hospital. A copied name prompted an identity review.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -436,7 +436,7 @@
           "8fbdcf0f-0f61-5b80-ba92-01c9f7db33ec"
         ],
         "latitude": [
-          "46"
+          "49.0067"
         ],
         "licence-id": [
           "MED-06"
@@ -445,7 +445,7 @@
           "Active"
         ],
         "longitude": [
-          "22"
+          "10.4891"
         ],
         "planet": [
           "Nacre"
@@ -504,5 +504,5 @@
       "value": "Caldrin sedative"
     }
   ],
-  "version": 1
+  "version": 2
 }

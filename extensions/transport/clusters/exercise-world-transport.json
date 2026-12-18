@@ -13,7 +13,7 @@
       "description": "Truck depot and coach stop serving the northern towns.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Asterin Union",
         "entity-type": [
@@ -26,10 +26,10 @@
           "e0f89568-0d0e-5036-b6bd-d764e9e30055"
         ],
         "latitude": [
-          "53.6822"
+          "50.217"
         ],
         "longitude": [
-          "-44.9806"
+          "-58.9155"
         ],
         "passenger-modes": [
           "road"
@@ -55,7 +55,7 @@
       "description": "Road–rail terminal with pallet transloading and a passenger interchange.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Velkar Republic",
         "entity-type": [
@@ -69,10 +69,10 @@
           "4a93ab65-0a43-5658-9486-b9afa7ce4533"
         ],
         "latitude": [
-          "17.9992"
+          "8.9181"
         ],
         "longitude": [
-          "-9.5764"
+          "-23.18"
         ],
         "passenger-modes": [
           "road",
@@ -111,7 +111,7 @@
       "description": "Truck staging, through coaches, and a passenger rail platform. Road loads transfer between truck services.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -124,10 +124,10 @@
           "f050ac0f-b398-5408-b0c1-e183e7433248"
         ],
         "latitude": [
-          "42.5313"
+          "45.6544"
         ],
         "longitude": [
-          "17.4647"
+          "5.8213"
         ],
         "passenger-modes": [
           "road",
@@ -166,7 +166,7 @@
       "description": "Ferry terminal and quayside freight handling serving Orinthia's domestic island network.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "entity-type": [
@@ -179,10 +179,10 @@
           "bf7e40db-7e91-5671-8a6e-af8e49c7d32d"
         ],
         "latitude": [
-          "48.1067"
+          "42.8859"
         ],
         "longitude": [
-          "77.9585"
+          "75.2239"
         ],
         "passenger-modes": [
           "sea"
@@ -216,7 +216,7 @@
       "description": "Truck staging yard and coach stop for the eastern steppe.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Thyros Commonwealth",
         "entity-type": [
@@ -229,10 +229,10 @@
           "f0c047c4-b145-59cc-83f8-f2e15a7cb74d"
         ],
         "latitude": [
-          "11.5874"
+          "12.5548"
         ],
         "longitude": [
-          "62.0684"
+          "50.0019"
         ],
         "passenger-modes": [
           "road"
@@ -262,7 +262,7 @@
       "description": "Road–rail terminal with pallet transloading and onward passenger trains and coaches.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "entity-type": [
@@ -276,10 +276,10 @@
           "0dbdda68-7b32-5cd8-866f-298ec948c46f"
         ],
         "latitude": [
-          "-9.3206"
+          "-18.6633"
         ],
         "longitude": [
-          "7.15"
+          "-9.2428"
         ],
         "passenger-modes": [
           "road",
@@ -318,7 +318,7 @@
       "description": "Port with a roll-on/roll-off berth, freight rail yard, and a passenger station shared by rail and coaches.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Neruva Federation",
         "entity-type": [
@@ -333,10 +333,10 @@
           "7bd507fe-b88c-59b9-a4d1-d290020147f6"
         ],
         "latitude": [
-          "-25.4894"
+          "-26.6434"
         ],
         "longitude": [
-          "85.4854"
+          "64.9254"
         ],
         "passenger-modes": [
           "road",
@@ -376,7 +376,7 @@
       "description": "Foot-passenger ferry pier with onward coaches, plus a separate truck–rail freight yard.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Brinax Collective",
         "entity-type": [
@@ -390,10 +390,10 @@
           "a6a29bca-7989-509d-a8dc-d112e18747e6"
         ],
         "latitude": [
-          "-43.8885"
+          "-47.6596"
         ],
         "longitude": [
-          "65.4137"
+          "61.791"
         ],
         "passenger-modes": [
           "road",
@@ -428,7 +428,7 @@
       "description": "Agricultural truck depot with a regional coach stop.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Quenari League",
         "entity-type": [
@@ -441,10 +441,10 @@
           "a4788601-2f69-5810-ae59-aa6df5d19041"
         ],
         "latitude": [
-          "-31.6225"
+          "-33.5606"
         ],
         "longitude": [
-          "-33.5509"
+          "-43.7949"
         ],
         "passenger-modes": [
           "road"
@@ -470,7 +470,7 @@
       "description": "Coastal cargo quay with pallet handling, truck staging, and a domestic coach stop.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Soreth Dominion",
         "entity-type": [
@@ -484,10 +484,10 @@
           "7dc0c17e-8526-5503-a94b-faf0973d49a1"
         ],
         "latitude": [
-          "76.8204"
+          "74.7887"
         ],
         "longitude": [
-          "17.4647"
+          "29.3431"
         ],
         "passenger-modes": [
           "road"
@@ -517,7 +517,7 @@
       "description": "Bidirectional service between North Gate Terminal and Basin Junction using trucks and coaches.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "transport-route"
@@ -559,7 +559,7 @@
       "description": "Bidirectional service between Basin Junction and Plateau Terminal using trucks and coaches.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "transport-route"
@@ -601,7 +601,7 @@
       "description": "Bidirectional service between Plateau Terminal and North Quay using trucks and coaches.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "transport-route"
@@ -643,7 +643,7 @@
       "description": "Bidirectional service between Plateau Terminal and Steppe Yard using trucks.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "transport-route"
@@ -684,7 +684,7 @@
       "description": "Bidirectional service between Steppe Yard and Delta Port using trucks and coaches.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "transport-route"
@@ -726,7 +726,7 @@
       "description": "Bidirectional service between Corridor Interchange and Orchard Market Terminal using trucks and coaches.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "transport-route"
@@ -768,7 +768,7 @@
       "description": "Bidirectional service between Coast Terminal and Delta Port using trucks and coaches.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "transport-route"
@@ -810,7 +810,7 @@
       "description": "Bidirectional service between Basin Junction and Corridor Interchange using freight trains and passenger trains.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "transport-route"
@@ -852,7 +852,7 @@
       "description": "Bidirectional service between Corridor Interchange and Delta Port using freight trains and passenger trains.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "transport-route"
@@ -894,7 +894,7 @@
       "description": "Bidirectional service between Corridor Interchange and Coast Terminal using freight trains.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "transport-route"
@@ -935,7 +935,7 @@
       "description": "Bidirectional service between Basin Junction and Plateau Terminal using passenger trains.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "transport-route"
@@ -976,7 +976,7 @@
       "description": "Bidirectional service between North Quay and Sound Harbor using coastal cargo boats.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "transport-route"
@@ -1017,7 +1017,7 @@
       "description": "Bidirectional service between Sound Harbor and Delta Port using vehicle and passenger ferries.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "transport-route"
@@ -1059,7 +1059,7 @@
       "description": "Bidirectional service between Sound Harbor and Coast Terminal using foot-passenger ferries.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "transport-route"
@@ -1097,5 +1097,5 @@
       "value": "Brinax Island Ferry"
     }
   ],
-  "version": 2
+  "version": 3
 }

@@ -87,6 +87,33 @@ class NavigationTests(unittest.TestCase):
         page.click("#reset")
         self.assertEqual(atlas.get_attribute("viewBox"), original)
 
+    def test_map_registration(self):
+        page = self.page
+        page.goto(self.root + "geography/atlas.html")
+        page.click("#clear")
+        page.check("#overlay")
+        page.fill("#opacity", "100")
+        # Work in the original PNG's pixel space, independent of browser size.
+        for point, expected in [
+            ([-180, 90], [65, 42]), ([0, 0], [945, 481]),
+            ([75, 45], [1289, 258.5]), ([180, -90], [1741, 839]),
+        ]:
+            actual = page.evaluate("p => project(p).map(v => v * 1774 / 360)", point)
+            for value, target in zip(actual, expected):
+                self.assertAlmostEqual(value, target)
+
+        # Sample the original painting at the northern borders and islands.
+        for width in (1280, 390):
+            page.set_viewport_size({"width": width, "height": 850})
+            bounds = page.locator("#official-map").bounding_box()
+            for x, y, country in [(929, 144, "Soreth Dominion"), (1020, 244, "Caelum Protectorate"),
+                                  (1257, 149, "Orinthia"), (1218, 262, "Orinthia"), (1186, 254, None)]:
+                hit = page.evaluate("""([x, y]) => document.elementFromPoint(x, y)
+                                    ?.closest(".feature")?.querySelector("title").textContent""",
+                                    [bounds["x"] + x * bounds["width"] / 1774,
+                                     bounds["y"] + y * bounds["height"] / 887])
+                self.assertEqual(hit, country, (width, x, y))
+
     def test_missing_image(self):
         self.page.route("**/planet_nacre_official_map.png", lambda route: route.abort())
         self.page.goto(self.root + "geography/atlas.html")

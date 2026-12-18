@@ -151,7 +151,7 @@
       "description": "The smelter refines quartz into silicon for Mesa.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Velkar Republic",
         "entity-type": [
@@ -167,10 +167,10 @@
           "f4ecfb1a-0a34-5f1a-b01e-dff970e9e7b0"
         ],
         "latitude": [
-          "17"
+          "7.9054"
         ],
         "longitude": [
-          "-24"
+          "-41.383"
         ],
         "operator": [
           "Shalegate Industries"
@@ -219,7 +219,7 @@
       "description": "The plant purifies the silicon feedstock to electronic grade.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -235,10 +235,10 @@
           "ca1fe4d6-bce1-5071-9c52-55beaf3ee7f8"
         ],
         "latitude": [
-          "44"
+          "47.0738"
         ],
         "longitude": [
-          "12"
+          "0.1971"
         ],
         "operator": [
           "Mesa Semiconductor"
@@ -295,7 +295,7 @@
       "description": "The plant grows single crystals, slices the ingots and polishes blank wafers for two fabs.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -311,10 +311,10 @@
           "7287bc04-3f05-5514-be2a-0d17990e1a58"
         ],
         "latitude": [
-          "49"
+          "51.906"
         ],
         "longitude": [
-          "33"
+          "21.8102"
         ],
         "operator": [
           "Mesa Semiconductor"
@@ -375,7 +375,7 @@
       "description": "The team designs and verifies the Lumen L4 CPU and releases its layout to the mask shop.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "entity-type": [
@@ -391,10 +391,10 @@
           "e3168bb9-f7fc-525f-afd2-707d4703b604"
         ],
         "latitude": [
-          "49"
+          "48.8456"
         ],
         "longitude": [
-          "71"
+          "60.0"
         ],
         "operator": [
           "Soundline Design"
@@ -439,7 +439,7 @@
       "description": "The shop produces separate photomask sets for the two logic foundries.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "entity-type": [
@@ -455,10 +455,10 @@
           "012be645-8aed-55b7-b5bb-7cd82370787c"
         ],
         "latitude": [
-          "55"
+          "54.9664"
         ],
         "longitude": [
-          "87"
+          "80.597"
         ],
         "operator": [
           "Soundline Design"
@@ -528,7 +528,7 @@
       "description": "The 7 nm foundry patterns the processor circuits and interconnects on Crest wafers.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -544,10 +544,10 @@
           "48efd0d5-3dd9-555f-84c8-cc6c7c4e6081"
         ],
         "latitude": [
-          "36"
+          "39.3423"
         ],
         "longitude": [
-          "36"
+          "24.8978"
         ],
         "operator": [
           "Mesa Semiconductor"
@@ -615,7 +615,7 @@
       "description": "The hall tests dies on each wafer, separates them and sends passing dies to packaging.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "entity-type": [
@@ -631,10 +631,10 @@
           "3c742bf4-c821-5520-8452-f37d8b22494f"
         ],
         "latitude": [
-          "-6"
+          "-16.5734"
         ],
         "longitude": [
-          "-42"
+          "-56.5957"
         ],
         "operator": [
           "CinderFoundry Group"
@@ -683,7 +683,7 @@
       "description": "The works packages the dies and releases tested processors to both computer plants.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "entity-type": [
@@ -699,10 +699,10 @@
           "533da98c-b719-52d3-8a4d-615e58f2598e"
         ],
         "latitude": [
-          "-10"
+          "-19.0909"
         ],
         "longitude": [
-          "-25"
+          "-40.3191"
         ],
         "operator": [
           "CinderFoundry Group"
@@ -755,7 +755,7 @@
       "description": "Separate lines fabricate, package and test DRAM, NAND and graphics memory.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Neruva Federation",
         "entity-type": [
@@ -771,10 +771,10 @@
           "d1f793f6-7aa3-5ec0-8d53-1f595b692026"
         ],
         "latitude": [
-          "-14"
+          "-15.1049"
         ],
         "longitude": [
-          "58"
+          "32.7857"
         ],
         "operator": [
           "Estuary Memory"
@@ -845,7 +845,7 @@
       "description": "The plant fits DRAM to memory modules and NAND to solid-state drives and tests both products.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Neruva Federation",
         "entity-type": [
@@ -861,10 +861,10 @@
           "6630dca4-6963-553c-8335-67444cb364d6"
         ],
         "latitude": [
-          "-24"
+          "-27.9441"
         ],
         "longitude": [
-          "78"
+          "52.9286"
         ],
         "operator": [
           "Estuary Memory"
@@ -934,7 +934,7 @@
       "description": "The plant ships bare motherboards by rail and supplies graphics boards locally.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Brinax Collective",
         "entity-type": [
@@ -950,10 +950,10 @@
           "ce67e1ac-e579-5979-8794-f3a293dc5755"
         ],
         "latitude": [
-          "-34"
+          "-45.1064"
         ],
         "longitude": [
-          "50"
+          "26.2774"
         ],
         "operator": [
           "Tideglass Circuits"
@@ -1015,7 +1015,7 @@
       "description": "The plant fits sockets, connectors and other board components and tests the mainboards.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "entity-type": [
@@ -1031,10 +1031,10 @@
           "661ea6a0-fdf5-5cea-8970-bf49bc7e8c7b"
         ],
         "latitude": [
-          "-9"
+          "-18.4615"
         ],
         "longitude": [
-          "-8"
+          "-23.9568"
         ],
         "operator": [
           "CinderFoundry Group"
@@ -1091,7 +1091,7 @@
       "description": "The plant tests common power supplies for both computer plants.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Velkar Republic",
         "entity-type": [
@@ -1107,10 +1107,10 @@
           "eae9ccf9-785c-5df2-b2d6-fe51bc501072"
         ],
         "latitude": [
-          "15"
+          "5.8784"
         ],
         "longitude": [
-          "6"
+          "-3.3453"
         ],
         "operator": [
           "Shalegate Industries"
@@ -1163,7 +1163,7 @@
       "description": "The works makes tower cases for both computer plants.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Velkar Republic",
         "entity-type": [
@@ -1179,10 +1179,10 @@
           "ac20371a-311e-579e-a1a9-2c8f9ad20dcd"
         ],
         "latitude": [
-          "25"
+          "16.0135"
         ],
         "longitude": [
-          "-5"
+          "-17.3525"
         ],
         "operator": [
           "Shalegate Industries"
@@ -1235,7 +1235,7 @@
       "description": "The plant assembles and tests workstations for Corridor Technical School.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "entity-type": [
@@ -1251,10 +1251,10 @@
           "c1dde40e-5838-5b05-bb82-c07e0eaa5df4"
         ],
         "latitude": [
-          "-8"
+          "-17.8322"
         ],
         "longitude": [
-          "11"
+          "-5.5036"
         ],
         "operator": [
           "CinderHarbor Group"
@@ -1355,7 +1355,7 @@
       "description": "The plant assembles and tests tower servers for Corridor Exchange Hall.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "entity-type": [
@@ -1371,10 +1371,10 @@
           "c7e2e93f-4674-5e35-a41b-0e8108f14328"
         ],
         "latitude": [
-          "-14"
+          "-21.6084"
         ],
         "longitude": [
-          "29"
+          "12.1533"
         ],
         "operator": [
           "CinderLattice Group"
@@ -1467,7 +1467,7 @@
       "description": "The team verifies the GPU design and sends the released layout to Beacon Mask Shop.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "entity-type": [
@@ -1483,10 +1483,10 @@
           "27157372-c55d-5ab0-b212-c8cf3418e01f"
         ],
         "latitude": [
-          "67"
+          "65.7042"
         ],
         "longitude": [
-          "80"
+          "68.2836"
         ],
         "operator": [
           "Soundline Design"
@@ -1531,7 +1531,7 @@
       "description": "The 12 nm foundry uses blank wafers and G2 masks to fabricate graphics chips.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -1547,10 +1547,10 @@
           "bb9446a9-9565-5dea-b1c8-dda6b12d2c14"
         ],
         "latitude": [
-          "46"
+          "49.0067"
         ],
         "longitude": [
-          "48"
+          "37.0929"
         ],
         "operator": [
           "Mesa Semiconductor"
@@ -1618,7 +1618,7 @@
       "description": "The works screens and separates graphics dies, packages them and releases only tested GPUs.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Brinax Collective",
         "entity-type": [
@@ -1634,10 +1634,10 @@
           "6d7f6b90-7bab-52f6-92ed-c2f385935b91"
         ],
         "latitude": [
-          "-30"
+          "-49.3617"
         ],
         "longitude": [
-          "37"
+          "18.8321"
         ],
         "operator": [
           "Inlet Graphics"
@@ -1686,7 +1686,7 @@
       "description": "The plant mounts tested GPUs and GDDR6 on Reef graphics boards, tests the cards and dispatches them to Lantern Systems.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Brinax Collective",
         "entity-type": [
@@ -1702,10 +1702,10 @@
           "ea68922a-a470-522a-8010-bc59974b898d"
         ],
         "latitude": [
-          "-44"
+          "-55.7447"
         ],
         "longitude": [
-          "57"
+          "33.5571"
         ],
         "operator": [
           "Inlet Graphics"
@@ -2580,5 +2580,5 @@
       "value": "Prism G2 graphics card"
     }
   ],
-  "version": 1
+  "version": 2
 }

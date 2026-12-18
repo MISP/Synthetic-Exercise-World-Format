@@ -141,7 +141,7 @@
           "NAC-AST"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Asterin Union",
         "entity-type": [
@@ -151,10 +151,10 @@
           "1d4fe652-d202-5cc3-a501-9feca5d26a6a"
         ],
         "latitude": [
-          "54.2397"
+          "50.7782"
         ],
         "longitude": [
-          "-43.8655"
+          "-57.7293"
         ],
         "planet": [
           "Nacre"
@@ -192,7 +192,7 @@
           "local-tower"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "air-traffic-control-unit"
@@ -201,10 +201,10 @@
           "33f59468-e1e6-5c8f-acf1-a48763d0d0e1"
         ],
         "latitude": [
-          "54.2397"
+          "50.7782"
         ],
         "longitude": [
-          "-43.8655"
+          "-57.7293"
         ],
         "planet": [
           "Nacre"
@@ -230,7 +230,7 @@
           "NAC-VEL"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Velkar Republic",
         "entity-type": [
@@ -240,10 +240,10 @@
           "7d25284c-266d-586d-b450-7c10b8bc2621"
         ],
         "latitude": [
-          "17.9992"
+          "8.9181"
         ],
         "longitude": [
-          "-9.5764"
+          "-23.18"
         ],
         "planet": [
           "Nacre"
@@ -289,7 +289,7 @@
           "local-tower"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "air-traffic-control-unit"
@@ -298,10 +298,10 @@
           "afe42e26-7c0c-5392-95d7-23887907c3c3"
         ],
         "latitude": [
-          "17.9992"
+          "8.9181"
         ],
         "longitude": [
-          "-9.5764"
+          "-23.18"
         ],
         "planet": [
           "Nacre"
@@ -327,7 +327,7 @@
           "NAC-CAE"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -337,10 +337,10 @@
           "da6f38c1-48d5-59ba-a828-efe34e48301b"
         ],
         "latitude": [
-          "42.5313"
+          "45.6544"
         ],
         "longitude": [
-          "17.4647"
+          "5.8213"
         ],
         "planet": [
           "Nacre"
@@ -394,7 +394,7 @@
           "local-tower"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "air-traffic-control-unit"
@@ -403,10 +403,10 @@
           "dde4f532-0fc4-5a12-b4cf-3ed368fb118e"
         ],
         "latitude": [
-          "42.5313"
+          "45.6544"
         ],
         "longitude": [
-          "17.4647"
+          "5.8213"
         ],
         "planet": [
           "Nacre"
@@ -432,7 +432,7 @@
           "NAC-ORI"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "entity-type": [
@@ -442,10 +442,10 @@
           "227f9efe-a050-5e5a-948f-2c19c29d29ff"
         ],
         "latitude": [
-          "47.828"
+          "47.713"
         ],
         "longitude": [
-          "75.7283"
+          "65.2929"
         ],
         "planet": [
           "Nacre"
@@ -491,7 +491,7 @@
           "local-tower"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "air-traffic-control-unit"
@@ -500,10 +500,10 @@
           "fb191c9a-8449-5066-a8da-0a9fa6f5bb5d"
         ],
         "latitude": [
-          "47.828"
+          "47.713"
         ],
         "longitude": [
-          "75.7283"
+          "65.2929"
         ],
         "planet": [
           "Nacre"
@@ -529,7 +529,7 @@
           "NAC-THY"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Thyros Commonwealth",
         "entity-type": [
@@ -539,10 +539,10 @@
           "1e653f40-3e70-5b8b-88e9-ee1959a3e838"
         ],
         "latitude": [
-          "11.5874"
+          "12.5548"
         ],
         "longitude": [
-          "61.2321"
+          "49.1058"
         ],
         "planet": [
           "Nacre"
@@ -588,7 +588,7 @@
           "local-tower"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "air-traffic-control-unit"
@@ -597,10 +597,10 @@
           "95e68bf8-ffc9-5f5c-a279-7198e22b4b57"
         ],
         "latitude": [
-          "11.5874"
+          "12.5548"
         ],
         "longitude": [
-          "61.2321"
+          "49.1058"
         ],
         "planet": [
           "Nacre"
@@ -626,7 +626,7 @@
           "NAC-ILY"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "entity-type": [
@@ -636,10 +636,10 @@
           "cffbae5f-b340-5c62-b68f-65f6b7294e21"
         ],
         "latitude": [
-          "-8.763"
+          "-18.3124"
         ],
         "longitude": [
-          "6.8713"
+          "-9.5135"
         ],
         "planet": [
           "Nacre"
@@ -701,7 +701,7 @@
           "local-tower"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "air-traffic-control-unit"
@@ -710,10 +710,10 @@
           "7c55cdb7-14c9-5fe4-bc40-dbb44c17ce47"
         ],
         "latitude": [
-          "-8.763"
+          "-18.3124"
         ],
         "longitude": [
-          "6.8713"
+          "-9.5135"
         ],
         "planet": [
           "Nacre"
@@ -739,7 +739,7 @@
           "NAC-NER"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Neruva Federation",
         "entity-type": [
@@ -749,10 +749,10 @@
           "394252c7-1651-5a3a-86b0-75cc07a89819"
         ],
         "latitude": [
-          "-21.5866"
+          "-26.0201"
         ],
         "longitude": [
-          "78.516"
+          "53.4151"
         ],
         "planet": [
           "Nacre"
@@ -806,7 +806,7 @@
           "local-tower"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "air-traffic-control-unit"
@@ -815,10 +815,10 @@
           "ad774566-dc7f-5e63-b7dc-999b1ccda1a4"
         ],
         "latitude": [
-          "-21.5866"
+          "-26.0201"
         ],
         "longitude": [
-          "78.516"
+          "53.4151"
         ],
         "planet": [
           "Nacre"
@@ -844,7 +844,7 @@
           "NAC-BRI"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Brinax Collective",
         "entity-type": [
@@ -854,10 +854,10 @@
           "5692cfee-c114-5885-94cd-f7d649a39802"
         ],
         "latitude": [
-          "-36.9192"
+          "-48.2119"
         ],
         "longitude": [
-          "55.0991"
+          "31.6019"
         ],
         "planet": [
           "Nacre"
@@ -895,7 +895,7 @@
           "local-tower"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "air-traffic-control-unit"
@@ -904,10 +904,10 @@
           "3801a18b-002c-5152-b879-3fe0b9947dbe"
         ],
         "latitude": [
-          "-36.9192"
+          "-48.2119"
         ],
         "longitude": [
-          "55.0991"
+          "31.6019"
         ],
         "planet": [
           "Nacre"
@@ -933,7 +933,7 @@
           "NAC-QUE"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Quenari League",
         "entity-type": [
@@ -943,10 +943,10 @@
           "fc9a633d-9390-5609-81e7-134fb2d85054"
         ],
         "latitude": [
-          "-33.5739"
+          "-36.0518"
         ],
         "longitude": [
-          "-34.666"
+          "-45.3608"
         ],
         "planet": [
           "Nacre"
@@ -984,7 +984,7 @@
           "local-tower"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "air-traffic-control-unit"
@@ -993,10 +993,10 @@
           "64bedec8-c65c-588a-b022-07e9815e365a"
         ],
         "latitude": [
-          "-33.5739"
+          "-36.0518"
         ],
         "longitude": [
-          "-34.666"
+          "-45.3608"
         ],
         "planet": [
           "Nacre"
@@ -1022,7 +1022,7 @@
           "NAC-SOR"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Soreth Dominion",
         "entity-type": [
@@ -1032,10 +1032,10 @@
           "235ac41b-25f2-5b1b-8ebc-4e412765b945"
         ],
         "latitude": [
-          "70.6874"
+          "69.3881"
         ],
         "longitude": [
-          "17.4647"
+          "0.845"
         ],
         "planet": [
           "Nacre"
@@ -1073,7 +1073,7 @@
           "local-tower"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "air-traffic-control-unit"
@@ -1082,10 +1082,10 @@
           "5fb784b0-e046-5cd4-9773-b72325e50453"
         ],
         "latitude": [
-          "70.6874"
+          "69.3881"
         ],
         "longitude": [
-          "17.4647"
+          "0.845"
         ],
         "planet": [
           "Nacre"
@@ -1114,7 +1114,7 @@
           "en-route-center"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "air-traffic-control-unit"
@@ -1123,10 +1123,10 @@
           "3c98c2b1-4553-593f-bd31-fb83ffc83edf"
         ],
         "latitude": [
-          "42.5313"
+          "45.6544"
         ],
         "longitude": [
-          "17.4647"
+          "5.8213"
         ],
         "planet": [
           "Nacre"
@@ -1183,7 +1183,7 @@
           "en-route-center"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "air-traffic-control-unit"
@@ -1192,10 +1192,10 @@
           "156bf5c7-67a6-5067-8721-9f07d50e80ca"
         ],
         "latitude": [
-          "-8.763"
+          "-18.3124"
         ],
         "longitude": [
-          "6.8713"
+          "-9.5135"
         ],
         "planet": [
           "Nacre"
@@ -1252,7 +1252,7 @@
           "en-route-center"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "air-traffic-control-unit"
@@ -1261,10 +1261,10 @@
           "063b1752-29db-57cc-86bc-7f6524847a08"
         ],
         "latitude": [
-          "-21.5866"
+          "-26.0201"
         ],
         "longitude": [
-          "78.516"
+          "53.4151"
         ],
         "planet": [
           "Nacre"
@@ -1299,7 +1299,7 @@
       "description": "Bidirectional passengers service between Northreach Airport and Basin Airport using the Lark 42.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "scheduled-air-route"
@@ -1338,7 +1338,7 @@
       "description": "Bidirectional passengers service between Basin Airport and Corridor Airport using the Meridian 108.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "scheduled-air-route"
@@ -1377,7 +1377,7 @@
       "description": "Bidirectional passengers service between Corridor Airport and Equator Airport using the Lark 42.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "scheduled-air-route"
@@ -1416,7 +1416,7 @@
       "description": "Bidirectional passengers service between Plateau Airport and Tundra Airfield using the Lark 42.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "scheduled-air-route"
@@ -1455,7 +1455,7 @@
       "description": "Bidirectional passengers service between Plateau Airport and Sound Airport using the Lark 42.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "scheduled-air-route"
@@ -1494,7 +1494,7 @@
       "description": "Bidirectional passengers service between Sound Airport and Delta Gateway using the Meridian 108.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "scheduled-air-route"
@@ -1533,7 +1533,7 @@
       "description": "Bidirectional cargo service between Plateau Airport and Delta Gateway using the Wayfarer C12.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "scheduled-air-route"
@@ -1572,7 +1572,7 @@
       "description": "Bidirectional passengers service between Corridor Airport and Coast Airport using the Meridian 108.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "scheduled-air-route"
@@ -1611,7 +1611,7 @@
       "description": "Bidirectional cargo service between Plateau Airport and Corridor Airport using the Wayfarer C12.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "scheduled-air-route"
@@ -1650,7 +1650,7 @@
       "description": "Bidirectional passengers service between Steppe Airport and Delta Gateway using the Lark 42.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "scheduled-air-route"
@@ -1689,7 +1689,7 @@
       "description": "Bidirectional cargo service between Steppe Airport and Corridor Airport using the Wayfarer C12.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "scheduled-air-route"
@@ -1725,5 +1725,5 @@
       "value": "Steppe Cargo Link"
     }
   ],
-  "version": 2
+  "version": 3
 }

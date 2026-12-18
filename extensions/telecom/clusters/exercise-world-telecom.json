@@ -16,7 +16,7 @@
           "fixed"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Asterin Union",
         "entity-type": [
@@ -26,10 +26,10 @@
           "3d83a50d-7976-5da1-b751-203087492f8a"
         ],
         "latitude": [
-          "53.961"
+          "50.4977"
         ],
         "longitude": [
-          "-43.8655"
+          "-57.7293"
         ],
         "planet": [
           "Nacre"
@@ -56,7 +56,7 @@
           "radio"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Velkar Republic",
         "entity-type": [
@@ -66,10 +66,10 @@
           "7bf88fa9-be22-5b6a-bcd1-40879dd64602"
         ],
         "latitude": [
-          "17.9992"
+          "8.9181"
         ],
         "longitude": [
-          "-9.5764"
+          "-23.18"
         ],
         "planet": [
           "Nacre"
@@ -104,7 +104,7 @@
           "radio"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -114,10 +114,10 @@
           "9547d310-1b5d-554f-95d7-1c1e2b223adb"
         ],
         "latitude": [
-          "42.2525"
+          "45.385"
         ],
         "longitude": [
-          "20.8099"
+          "9.2642"
         ],
         "planet": [
           "Nacre"
@@ -155,7 +155,7 @@
           "radio"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "entity-type": [
@@ -165,10 +165,10 @@
           "9df1eaab-6203-51c4-bd84-c7343ae224c1"
         ],
         "latitude": [
-          "47.5492"
+          "47.4435"
         ],
         "longitude": [
-          "75.7283"
+          "65.2929"
         ],
         "planet": [
           "Nacre"
@@ -198,7 +198,7 @@
           "radio"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Thyros Commonwealth",
         "entity-type": [
@@ -208,10 +208,10 @@
           "4bf278fc-f88d-5335-bd29-a1aa6326adff"
         ],
         "latitude": [
-          "11.5874"
+          "12.5548"
         ],
         "longitude": [
-          "62.0684"
+          "50.0019"
         ],
         "planet": [
           "Nacre"
@@ -234,7 +234,7 @@
           "radio"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "entity-type": [
@@ -244,10 +244,10 @@
           "69aa2d21-8251-52f8-91c0-c33b1f684040"
         ],
         "latitude": [
-          "-9.0418"
+          "-18.4878"
         ],
         "longitude": [
-          "7.4288"
+          "-8.972"
         ],
         "planet": [
           "Nacre"
@@ -290,7 +290,7 @@
           "radio"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Neruva Federation",
         "entity-type": [
@@ -300,10 +300,10 @@
           "a8a57b75-e769-5ba1-b6b2-fdff1caa2b30"
         ],
         "latitude": [
-          "-20.4715"
+          "-25.1311"
         ],
         "longitude": [
-          "70.7104"
+          "46.0555"
         ],
         "planet": [
           "Nacre"
@@ -333,7 +333,7 @@
           "fixed"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Brinax Collective",
         "entity-type": [
@@ -343,10 +343,10 @@
           "ef987a45-cb47-50b2-a795-a561af0e2b8a"
         ],
         "latitude": [
-          "-33.5739"
+          "-44.6531"
         ],
         "longitude": [
-          "52.8689"
+          "29.2929"
         ],
         "planet": [
           "Nacre"
@@ -376,7 +376,7 @@
           "radio"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Quenari League",
         "entity-type": [
@@ -386,10 +386,10 @@
           "1747fb93-72b2-54dd-add1-8852bb420adb"
         ],
         "latitude": [
-          "-31.6225"
+          "-33.5606"
         ],
         "longitude": [
-          "-33.5509"
+          "-43.7949"
         ],
         "planet": [
           "Nacre"
@@ -415,7 +415,7 @@
           "radio"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Soreth Dominion",
         "entity-type": [
@@ -425,10 +425,10 @@
           "8f31b6a5-fa95-5e4b-bdc0-7e2c7ba3d6d6"
         ],
         "latitude": [
-          "70.1298"
+          "68.7991"
         ],
         "longitude": [
-          "17.4647"
+          "0.845"
         ],
         "planet": [
           "Nacre"
@@ -451,7 +451,7 @@
       "description": "Carries shared transit between Asterin Union and Velkar Republic.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "fiber-route"
@@ -489,7 +489,7 @@
       "description": "The direct shared-transit link between Velkar Republic and Caelum Protectorate.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "fiber-route"
@@ -527,7 +527,7 @@
       "description": "Connects Velkar Republic and Ilyndor. It forms an alternate transit path with the Ridge Bypass.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "fiber-route"
@@ -565,7 +565,7 @@
       "description": "Connects Caelum Protectorate and Ilyndor and provides a second mainland path to Velkar Republic.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "fiber-route"
@@ -603,7 +603,7 @@
       "description": "Orinthia's only shared-transit fiber link. Its island radio access uses this fiber for shared transit.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "fiber-route"
@@ -641,7 +641,7 @@
       "description": "Carries shared transit between Ilyndor and Neruva Federation.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "fiber-route"
@@ -679,7 +679,7 @@
       "description": "Carries shared transit between the delta and Brinax Collective.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "fiber-route"
@@ -717,7 +717,7 @@
       "description": "Installed spare fiber between Ilyndor and Brinax Collective. It carries no traffic until both operators approve and commission it.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "fiber-route"
@@ -755,7 +755,7 @@
       "description": "Carries approved research traffic between Orinthia and Soreth Dominion. It provides no public transit.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "fiber-route"
@@ -793,7 +793,7 @@
       "description": "Carries shared transit between the Ilyndor trade corridor and Quenari League's radio operator.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "fiber-route"
@@ -828,5 +828,5 @@
       "value": "Orchard Spur"
     }
   ],
-  "version": 2
+  "version": 3
 }

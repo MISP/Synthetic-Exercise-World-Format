@@ -16,7 +16,7 @@
           "3:2"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country-alpha2": [
           "XA"
@@ -56,7 +56,7 @@
           "3:2"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country-alpha2": [
           "XV"
@@ -96,7 +96,7 @@
           "3:2"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country-alpha2": [
           "XO"
@@ -136,7 +136,7 @@
           "3:2"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country-alpha2": [
           "XC"
@@ -176,7 +176,7 @@
           "3:2"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country-alpha2": [
           "XN"
@@ -216,7 +216,7 @@
           "3:2"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country-alpha2": [
           "XT"
@@ -256,7 +256,7 @@
           "3:2"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country-alpha2": [
           "XI"
@@ -296,7 +296,7 @@
           "3:2"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country-alpha2": [
           "XB"
@@ -336,7 +336,7 @@
           "3:2"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country-alpha2": [
           "XS"
@@ -376,7 +376,7 @@
           "3:2"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country-alpha2": [
           "XQ"
@@ -410,5 +410,5 @@
       "value": "Flag of Quenari League"
     }
   ],
-  "version": 3
+  "version": 4
 }

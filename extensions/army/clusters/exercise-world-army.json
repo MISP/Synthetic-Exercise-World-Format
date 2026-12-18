@@ -13,7 +13,7 @@
       "description": "Coordinates engineering support requests and tracks relief freight leaving the northern terminal.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Asterin Union",
         "entity-type": [
@@ -26,13 +26,13 @@
           "402beeeb-5b4b-5859-bf62-294b788c1a8f"
         ],
         "latitude": [
-          "53.6822"
+          "50.217"
         ],
         "liaison-site": [
           "North Gate Terminal"
         ],
         "longitude": [
-          "-44.9806"
+          "-58.9155"
         ],
         "planet": [
           "Nacre"
@@ -58,7 +58,7 @@
       "description": "Coordinates heavy freight documentation and handoffs between rail and road carriers.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Velkar Republic",
         "entity-type": [
@@ -71,13 +71,13 @@
           "3fcabad6-8095-5429-beb9-0c8260090ae2"
         ],
         "latitude": [
-          "17.9992"
+          "8.9181"
         ],
         "liaison-site": [
           "Basin Junction"
         ],
         "longitude": [
-          "-9.5764"
+          "-23.18"
         ],
         "planet": [
           "Nacre"
@@ -107,7 +107,7 @@
       "description": "Coordinates road-clearance requests and civil freight staging in the steppe.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Thyros Commonwealth",
         "entity-type": [
@@ -120,13 +120,13 @@
           "8140a4c5-7cff-54d0-a6d6-d0bccf74831f"
         ],
         "latitude": [
-          "11.5874"
+          "12.5548"
         ],
         "liaison-site": [
           "Steppe Yard"
         ],
         "longitude": [
-          "62.0684"
+          "50.0019"
         ],
         "planet": [
           "Nacre"
@@ -152,7 +152,7 @@
       "description": "Receives requests for civil engineering support and coordinates cross-border relief handoffs.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "entity-type": [
@@ -165,13 +165,13 @@
           "98a2e790-c5c4-54aa-8709-492d7df2d0a7"
         ],
         "latitude": [
-          "-3.4512"
+          "-14.9693"
         ],
         "liaison-site": [
           "Corridor Relief Depot"
         ],
         "longitude": [
-          "-7.4657"
+          "-23.4379"
         ],
         "planet": [
           "Nacre"
@@ -205,7 +205,7 @@
       "description": "Reconciles emergency stores and connects district requests to civilian relief dispatch.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Quenari League",
         "entity-type": [
@@ -218,13 +218,13 @@
           "678d3541-3b8d-577c-bf09-636e05d8ddf6"
         ],
         "latitude": [
-          "-37.2074"
+          "-40.6903"
         ],
         "liaison-site": [
           "Quenari Relief Store"
         ],
         "longitude": [
-          "-25.292"
+          "-32.1973"
         ],
         "planet": [
           "Nacre"
@@ -251,5 +251,5 @@
       "value": "Quenari Land Reserve"
     }
   ],
-  "version": 1
+  "version": 2
 }

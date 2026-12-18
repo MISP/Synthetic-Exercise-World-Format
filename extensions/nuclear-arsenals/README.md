@@ -35,7 +35,7 @@ A partner republishes the table under the headline “Nacre reports 180 across t
 
 Load the base Galaxy and its [pinned country records](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json), country flags and the collections in the index below. Import the [Galaxy definition](galaxies/exercise-world-nuclear-arsenals.json) and [cluster collection](clusters/exercise-world-nuclear-arsenals.json) under type `exercise-world-nuclear-arsenals`.
 
-Each `nuclear-arsenal-declaration` records a country and edition. Only records with `meta.reporting-status = ["published"]` carry `meta.declared-total`, a single nonnegative integer stored as a string in an array. An explicit zero is `["0"]`. Omit the field for both other statuses. Each `geographic-feature-id` reuses a country polygon in `nacre-atlas-v1`.
+Each `nuclear-arsenal-declaration` records a country and edition. Only records with `meta.reporting-status = ["published"]` carry `meta.declared-total`, a single nonnegative integer stored as a string in an array. An explicit zero is `["0"]`. Omit the field for both other statuses. Each `geographic-feature-id` reuses a country polygon in `nacre-atlas-v2`.
 
 | Relationship | Source | Destination |
 |---|---|---|

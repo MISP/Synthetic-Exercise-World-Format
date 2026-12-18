@@ -13,7 +13,7 @@
       "description": "Country's modeled role in the Nacre petroleum supply network: production and refining.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Asterin Union",
         "entity-type": [
@@ -54,7 +54,7 @@
       "description": "Country's modeled role in the Nacre petroleum supply network: production and refining.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Neruva Federation",
         "entity-type": [
@@ -91,7 +91,7 @@
       "description": "Country's modeled role in the Nacre petroleum supply network: production only.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Brinax Collective",
         "entity-type": [
@@ -124,7 +124,7 @@
       "description": "Country's modeled role in the Nacre petroleum supply network: production only.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Thyros Commonwealth",
         "entity-type": [
@@ -157,7 +157,7 @@
       "description": "Country's modeled role in the Nacre petroleum supply network: refining only.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "entity-type": [
@@ -190,7 +190,7 @@
       "description": "Country's modeled role in the Nacre petroleum supply network: refining only.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Velkar Republic",
         "entity-type": [
@@ -223,7 +223,7 @@
       "description": "Country's modeled role in the Nacre petroleum supply network: consumer only.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -256,7 +256,7 @@
       "description": "Country's modeled role in the Nacre petroleum supply network: consumer only.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "entity-type": [
@@ -289,7 +289,7 @@
       "description": "Country's modeled role in the Nacre petroleum supply network: consumer only.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Quenari League",
         "entity-type": [
@@ -322,7 +322,7 @@
       "description": "Country's modeled role in the Nacre petroleum supply network: consumer only.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Soreth Dominion",
         "entity-type": [
@@ -355,7 +355,7 @@
       "description": "Fictional offshore platform in Asterin Union.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Asterin Union",
         "entity-type": [
@@ -365,10 +365,10 @@
           "218cc224-9e1e-5ecd-945d-2fed74c7e1c0"
         ],
         "latitude": [
-          "49.2218"
+          "47.3154"
         ],
         "longitude": [
-          "-76.482"
+          "-107.8916"
         ],
         "planet": [
           "Nacre"
@@ -404,7 +404,7 @@
       "description": "Fictional crude terminal in Asterin Union.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Asterin Union",
         "entity-type": [
@@ -414,10 +414,10 @@
           "7d4dcaec-7016-50ae-b135-af4d90d7db73"
         ],
         "latitude": [
-          "44.4827"
+          "34.8322"
         ],
         "longitude": [
-          "-63.1009"
+          "-96.1446"
         ],
         "planet": [
           "Nacre"
@@ -462,7 +462,7 @@
       "description": "Fictional oil refinery in Asterin Union.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Asterin Union",
         "entity-type": [
@@ -472,10 +472,10 @@
           "b2808252-399f-5d62-8817-22978603eca8"
         ],
         "latitude": [
-          "58.9789"
+          "71.6197"
         ],
         "longitude": [
-          "-43.5867"
+          "-63.6986"
         ],
         "planet": [
           "Nacre"
@@ -519,7 +519,7 @@
       "description": "Fictional oil refinery in Velkar Republic.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Velkar Republic",
         "entity-type": [
@@ -529,10 +529,10 @@
           "f5033e86-9c17-54ea-953c-110d45cc0f03"
         ],
         "latitude": [
-          "18.278"
+          "9.2007"
         ],
         "longitude": [
-          "-9.2976"
+          "-22.825"
         ],
         "planet": [
           "Nacre"
@@ -576,7 +576,7 @@
       "description": "Fictional onshore oil field in Thyros Commonwealth.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Thyros Commonwealth",
         "entity-type": [
@@ -586,10 +586,10 @@
           "55f71688-4758-5a39-9fb7-64924adc6b04"
         ],
         "latitude": [
-          "13.2601"
+          "14.2501"
         ],
         "longitude": [
-          "62.6259"
+          "50.5992"
         ],
         "planet": [
           "Nacre"
@@ -629,7 +629,7 @@
       "description": "Fictional oil refinery in Ilyndor.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "entity-type": [
@@ -639,10 +639,10 @@
           "4be929f0-5526-5aa6-a76b-a831e71a40fb"
         ],
         "latitude": [
-          "-7.0904"
+          "-17.2597"
         ],
         "longitude": [
-          "4.9199"
+          "-11.4087"
         ],
         "planet": [
           "Nacre"
@@ -686,7 +686,7 @@
       "description": "Fictional offshore platform in Neruva Federation.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Neruva Federation",
         "entity-type": [
@@ -696,10 +696,10 @@
           "51e8b49c-22f5-5025-a67c-3ad214ea2517"
         ],
         "latitude": [
-          "-20.4715"
+          "-20.5594"
         ],
         "longitude": [
-          "104.1632"
+          "87.7612"
         ],
         "planet": [
           "Nacre"
@@ -740,7 +740,7 @@
       "description": "Fictional offshore platform in Brinax Collective.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Brinax Collective",
         "entity-type": [
@@ -750,10 +750,10 @@
           "d550d18f-6ba7-5bea-9a31-5270e0ba703c"
         ],
         "latitude": [
-          "-50.0215"
+          "-60.8108"
         ],
         "longitude": [
-          "77.9585"
+          "68.0597"
         ],
         "planet": [
           "Nacre"
@@ -789,7 +789,7 @@
       "description": "Fictional oil refinery in Neruva Federation.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Neruva Federation",
         "entity-type": [
@@ -799,10 +799,10 @@
           "10c97512-8748-50a9-acd6-e0f8b875bf41"
         ],
         "latitude": [
-          "-19.6352"
+          "-24.4644"
         ],
         "longitude": [
-          "74.3344"
+          "49.4724"
         ],
         "planet": [
           "Nacre"
@@ -860,7 +860,7 @@
       "description": "Fictional fuel depot in Caelum Protectorate.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -870,10 +870,10 @@
           "70aec774-d6c4-50d6-8b96-ba4e4adbf2d0"
         ],
         "latitude": [
-          "42.81"
+          "45.9238"
         ],
         "longitude": [
-          "28.3368"
+          "17.0109"
         ],
         "planet": [
           "Nacre"
@@ -909,7 +909,7 @@
       "description": "Fictional fuel depot in Orinthia.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "entity-type": [
@@ -919,10 +919,10 @@
           "bae148de-df2e-5bbb-8bae-91eee07955f4"
         ],
         "latitude": [
-          "47.5492"
+          "47.4435"
         ],
         "longitude": [
-          "76.0071"
+          "65.605"
         ],
         "planet": [
           "Nacre"
@@ -958,7 +958,7 @@
       "description": "Fictional fuel depot in Quenari League.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Quenari League",
         "entity-type": [
@@ -968,10 +968,10 @@
           "619b816a-668a-5982-b538-b9e09aa06106"
         ],
         "latitude": [
-          "-33.0163"
+          "-35.34"
         ],
         "longitude": [
-          "-32.9933"
+          "-43.0119"
         ],
         "planet": [
           "Nacre"
@@ -1007,7 +1007,7 @@
       "description": "Fictional fuel depot in Soreth Dominion.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Soreth Dominion",
         "entity-type": [
@@ -1017,10 +1017,10 @@
           "2e66c078-e36a-53b5-ad00-e828ae4d9704"
         ],
         "latitude": [
-          "75.1477"
+          "79.8592"
         ],
         "longitude": [
-          "16.3496"
+          "-42.5532"
         ],
         "planet": [
           "Nacre"
@@ -1059,7 +1059,7 @@
           "crude oil"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "petroleum-supply-route"
@@ -1097,7 +1097,7 @@
           "crude oil"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "petroleum-supply-route"
@@ -1135,7 +1135,7 @@
           "crude oil"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "petroleum-supply-route"
@@ -1173,7 +1173,7 @@
           "crude oil"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "petroleum-supply-route"
@@ -1211,7 +1211,7 @@
           "crude oil"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "petroleum-supply-route"
@@ -1249,7 +1249,7 @@
           "crude oil"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "petroleum-supply-route"
@@ -1287,7 +1287,7 @@
           "diesel"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "petroleum-supply-route"
@@ -1325,7 +1325,7 @@
           "diesel"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "petroleum-supply-route"
@@ -1363,7 +1363,7 @@
           "diesel"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "petroleum-supply-route"
@@ -1401,7 +1401,7 @@
           "diesel"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "petroleum-supply-route"
@@ -1439,7 +1439,7 @@
           "conditioned natural gas"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "petroleum-supply-route"
@@ -1471,5 +1471,5 @@
       "value": "Delta Associated Gas Feed"
     }
   ],
-  "version": 3
+  "version": 4
 }
