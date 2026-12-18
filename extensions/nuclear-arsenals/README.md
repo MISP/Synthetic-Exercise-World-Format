@@ -68,6 +68,7 @@ The `almanac-edition` record lists one example from each remaining extension. Th
 | [Electricity](../electricity/README.md#misp-galaxy) | Northwind Farms |
 | [Financial institutions](../financial-institutions/README.md#misp-galaxy) | BK-05 · HelixCore Bank |
 | [Illicit drug production](../illicit-drugs/README.md#misp-galaxy) | Ilyndor case IP02 |
+| [Intelligence organisations](../intelligence-organisations/README.md#misp-galaxy) | CI-01 · Northern Continuity Bureau |
 | [Licit drug production](../licit-drugs/README.md#misp-galaxy) | Tidewell Medicines |
 | [Malware families and tools](../malware-tools/README.md#misp-galaxy) | MF01 · Vellum Tide |
 | [Marines](../marines/README.md#misp-galaxy) | Delta Marines Detachment |
