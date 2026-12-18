@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nacre · Media review desk</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#eff4f7;color:#163248;font:16px/1.5 system-ui,sans-serif}
+header{background:#102334;color:white;padding:1.55rem max(4%,(100% - 1440px)/2)}
+header b,dt,.eyebrow{font-size:.77rem;letter-spacing:.09em;text-transform:uppercase;font-weight:700;color:#09675e}
+header b,header a{color:#92e5d3}
+h1,h2,p,dd{margin:0}
+h1{font-size:clamp(1.7rem,3vw,2.25rem)}
+h2{font-size:1.25rem}
+a{color:#075b86}
+main{width:min(92%,1440px);margin:1.25rem auto 3rem}
+form{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.8rem;margin-bottom:.75rem}
+label{font-weight:600;font-size:.9rem;min-width:0}
+select,input,button{background:white;border:1px solid #91aabb;border-radius:6px;color:inherit;font:inherit;padding:.48rem .6rem}
+select,input:not([type=checkbox]){width:100%;margin-top:.25rem;display:block;min-height:42px}
+button,select{cursor:pointer}
+button:hover{background:#ddf6f1}
+:focus-visible{outline:3px solid #d47900;outline-offset:2px}
+.bar{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;margin:1rem 0}
+.bar label{margin-right:auto}
+#export{color:white;background:#09675e}
+#export:disabled{opacity:.55}
+.layout{display:grid;grid-template-columns:1.25fr 1fr;gap:1rem;align-items:start}
+section,article{background:white;border:1px solid #c7d7e0;border-radius:10px;overflow:hidden}
+section h2{padding:.8rem 1rem}
+#list{max-height:70vh;overflow:auto}
+#list button{width:100%;border:0;border-top:1px solid #dce5eb;border-radius:0;text-align:left;display:grid;grid-template-columns:5.2rem 1fr;align-items:center;gap:.65rem;padding:.7rem 1rem}
+#list button[aria-pressed=true]{background:#e2f5ef;box-shadow:inset 5px 0 #08766b}
+#list button:focus-visible{outline-offset:-4px}
+small{display:block;color:#4a6578}
+article{padding:1.15rem;overflow-wrap:anywhere}
+article p{margin-top:.55rem}
+dl{margin:1rem 0}
+dt{margin-top:.85rem}
+.finding{border-left:4px solid #0b8176;background:#edf8f6;padding:.65rem .9rem}
+details{border-top:1px solid #dce5eb;padding-top:.85rem;margin-top:1rem}
+summary{cursor:pointer;font-weight:650}
+.note{font-size:.9rem;color:#486277;margin:.6rem 0}
+@media(max-width:980px){form{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.layout{grid-template-columns:1fr}#list{max-height:27vh}form label:first-child{grid-column:1/-1}.bar label{width:100%}}
+</style>
+<header>
+<b>Nacre · 2025 &nbsp; / &nbsp; Synthetic exercise</b>
+<h1>Media review desk</h1>
+<p>Trace a newsroom lead to the incident register and compare the source report. <a href="explorer.html?extension=media">Explore relationships</a></p>
+</header>
+<main>
+<form id="filters">
+<label>Search leads<input type="search" id="query" placeholder="Receipt, case or incident"></label>
+<label>Outlet<select id="outlet"><option value="">All outlets</option></select></label>
+<label>Community feature<select id="community"><option value="">All topics</option></select></label>
+<label>Commercial partner<select id="partner"><option value="">All suppliers</option></select></label>
+<label>As of (inclusive)<input id="cutoff" type="date"></label>
+</form>
+<div class="bar">
+<label><input type="checkbox" id="reveal" form="filters"> Show facilitator findings</label>
+<button type="reset" form="filters">Reset</button><button id="export">Download CSV</button>
+</div>
+<p class="note">A blank date includes the full year. Search and export use the visible evidence. Linked registers and the <a href="media.svg">printable answer key</a> contain the full record.</p>
+<div class="layout">
+<section><h2 id="count" aria-live="polite"></h2><div id="list"></div></section>
+<article id="detail" aria-live="polite"></article>
+</div>
+</main>
+<script type="application/json" id="data"><!-- DATA --></script>
+<script>
+const rows = JSON.parse(document.getElementById('data').textContent);
+const get = id => document.getElementById(id);
+const filters = ['outlet','community','partner'];
+const title = node => node.value.split(' · ').pop();
+for (const key of filters) {
+  const options = new Map(rows.map(row => [row[key].uuid,title(row[key])]));
+  for (const [id,label] of [...options].sort((a,b)=>a[1].localeCompare(b[1]))) {
+    get(key).add(new Option(label,id));
+  }
+}
+function element(tag,text) {
+  const el=document.createElement(tag);
+  el.textContent=text;
+  return el;
+}
+function link(text,url) {
+  const a=element('a',text);
+  a.href=url;
+  return a;
+}
+function field(root,label,value) {
+  const dd=document.createElement('dd');
+  dd.append(value);
+  root.append(element('dt',label),dd);
+}
+function available(r) {
+  const day=get('cutoff').value || '9999-12-31';
+  const review=get('reveal').checked && r['review-date']<=day;
+  const report=r.report.published<=day ? r.report : null;
+  const campaign=review ? r.campaign : null;
+  return {
+    case:r.code,lead:title(r),seen:r['first-seen'],observation:r.summary,
+    outlet:title(r.outlet),medium:r.outlet.medium,company:title(r.company),country:r.country.value,
+    carrier:r.carrier.value,partner:r.partner.value,contract:r.company.contract,
+    community:r.community.value,feature:r.outlet.feature,incident:r.incident.value,incident_uuid:r.incident.uuid,
+    report:report?.value || '',report_uuid:report?.uuid || '',published:report?.published || '',
+    reviewed:review ? r['review-date'] : '',finding:review ? r.finding : '',evidence:review ? r.evidence : '',
+    campaign:campaign?.value || '',campaign_uuid:campaign?.uuid || '',case_uuid:r.uuid,outlet_uuid:r.outlet.uuid,
+    company_uuid:r.company.uuid,partner_uuid:r.partner.uuid,carrier_uuid:r.carrier.uuid,community_uuid:r.community.uuid
+  };
+}
+let selected=new URLSearchParams(location.search).get('case'), matches=[];
+function show(r,v) {
+  const panel=get('detail');
+  panel.replaceChildren();
+  if (!r) {
+    panel.append(element('p','No leads match these filters. Change the date or reset the filters.'));
+    return;
+  }
+  const kicker=element('div',v.case+'  /  '+v.seen);
+  kicker.className='eyebrow';
+  panel.append(kicker,element('h2',v.lead),element('p',v.observation));
+  const sources=document.createElement('dl');
+  field(sources,'Incident',link(v.incident,'incidents.html?incident='+encodeURIComponent(r.incident.code)));
+  field(sources,'CTI report',v.report ? link(v.report+' · '+v.published,'reports.html?report='+encodeURIComponent(r.report.code)) : 'No report available at this date.');
+  panel.append(sources);
+  if (get('reveal').checked) {
+    const box=document.createElement('div');
+    box.className='finding';
+    box.append(element('strong',v.finding ? v.reviewed+' · '+v.finding : 'Review pending'));
+    if (v.evidence) box.append(element('p',v.evidence));
+    if (v.campaign) box.append(element('p',v.campaign),element('p',r.campaign.summary));
+    panel.append(box);
+  }
+  const context=document.createElement('details'), info=document.createElement('dl');
+  context.open=true;
+  field(info,'Outlet',v.outlet+' · '+v.medium);
+  field(info,'Operator',v.company+' · '+v.country);
+  field(info,'Connectivity',v.carrier);
+  field(info,'Purchases',v.contract+' · '+v.partner);
+  field(info,'Separate cultural feature',v.feature+' · '+v.community);
+  context.append(element('summary','Newsroom context'),info,element('p','A feature mention or supplier contract alone establishes neither editorial influence nor responsibility.'));
+  panel.append(context);
+}
+function render() {
+  const query=get('query').value.trim().toLowerCase();
+  matches=rows.filter(r=>(!get('cutoff').value || r['first-seen']<=get('cutoff').value)
+    && filters.every(key=>!get(key).value || get(key).value===r[key].uuid))
+    .map(r=>[r,available(r)]).filter(([,v])=>Object.values(v).some(x=>x.toLowerCase().includes(query)));
+  const list=get('list');
+  list.replaceChildren();
+  get('count').textContent=matches.length+(matches.length===1?' lead':' leads');
+  get('export').disabled=!matches.length;
+  if (!matches.some(([r])=>r.code===selected)) selected=matches[0]?.[0].code;
+  show();
+  for (const [r,v] of matches) {
+    const button=document.createElement('button'), left=element('b',v.case), right=element('span',v.lead);
+    left.append(element('small',v.seen.slice(5)));
+    right.append(element('small',v.outlet+' · '+r.incident.code+(v.finding?' · '+v.finding:'')));
+    button.append(left,right);
+    button.setAttribute('aria-pressed',String(selected===r.code));
+    if (selected===r.code) show(r,v);
+    button.onclick=()=>{
+      selected=r.code;
+      for (const b of list.children) b.setAttribute('aria-pressed',String(b===button));
+      show(r,v);
+    };
+    list.append(button);
+  }
+  list.querySelector('[aria-pressed=true]')?.scrollIntoView({block:'nearest',container:'nearest'});
+}
+get('filters').oninput=render;
+get('reveal').onchange=render;
+get('filters').onreset=()=>{selected=null;setTimeout(render,0)};
+get('export').onclick=()=>{
+  const matrix=[Object.keys(matches[0][1]),...matches.map(([,v])=>Object.values(v))];
+  const csv=matrix.map(row=>row.map(x=>'"'+x.replaceAll('"','""')+'"').join(',')).join('\r\n');
+  const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+  const a=link('',url);
+  a.download='nacre-media.csv';
+  a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+render();
+</script>
+</html>

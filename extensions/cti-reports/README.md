@@ -20,6 +20,8 @@ The [assessment history](../../relationships/attribution.html) tracks how the ex
 
 The [response teams](../response-teams/README.md) cite publishers and source reports. Use the [sharing matrix](../../relationships/sharing.html) to trace a report to the team that reviewed it.
 
+The [media review desk](../../relationships/media.html?case=MR-03) uses IR-003 in a newsroom exercise. Check [the clipping](../media/README.md) and the publisher’s claims separately.
+
 ## Provider directory
 
 Every provider issued five campaign reviews and five shorter publications. The public, member, academic and news desks wrote case notes. The commercial publishers wrote marketing briefs. Each cited incident with two publications has two different publishers.

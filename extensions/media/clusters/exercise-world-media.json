@@ -1,0 +1,1910 @@
+{
+  "authors": [
+    "MISP Project"
+  ],
+  "category": "context",
+  "description": "Fictional media companies and outlets on Nacre, their commercial relationships and community coverage, and reviews of possible interference and disinformation.",
+  "name": "Synthetic Exercise World - Media",
+  "source": "https://github.com/MISP/Synthetic-Exercise-World-Format",
+  "type": "exercise-world-media",
+  "uuid": "4941ab63-bf26-502e-afc3-0725d2d0cf74",
+  "values": [
+    {
+      "description": "QuantumMatrix Labs runs Equator Wire in Quenari League and buys archive drives from Estuary Memory.",
+      "meta": {
+        "contract": [
+          "Archive drives"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "entity-type": [
+          "media-company"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "54670ad5-49fe-4d0c-8a81-84b06a8b5050"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MC-01"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "operates-from"
+        },
+        {
+          "dest-uuid": "1747fb93-72b2-54dd-add1-8852bb420adb",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "4e5a8990-0ecf-508b-a606-b77b11510e59",
+          "type": "business-relations"
+        },
+        {
+          "dest-uuid": "f0ca111f-53b1-491f-9c3e-f8ef6a83e974",
+          "type": "models-role-of"
+        }
+      ],
+      "uuid": "81cde7f9-9f52-5fa6-b143-b0f77079ca64",
+      "value": "MC-01 · QuantumMatrix Labs"
+    },
+    {
+      "description": "Oral histories of the capital’s recording studios. The feature mentions Ruvellith.",
+      "meta": {
+        "entity-type": [
+          "media-outlet"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "feature": [
+          "Oral histories of the capital’s recording studios"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MO-01"
+        ],
+        "medium": [
+          "News agency"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "81cde7f9-9f52-5fa6-b143-b0f77079ca64",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "680912c7-04d6-5069-8ec5-a3ed6c3fc2da",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "a5d58133-b336-5c1f-ba46-1861ac2c0675",
+      "value": "MO-01 · Equator Wire"
+    },
+    {
+      "description": "QuantumNimbus Labs runs Orchard FM in Quenari League and buys audio hosting from Stratus Compute Services.",
+      "meta": {
+        "contract": [
+          "Audio hosting"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "entity-type": [
+          "media-company"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "54670ad5-49fe-4d0c-8a81-84b06a8b5050"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MC-02"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "operates-from"
+        },
+        {
+          "dest-uuid": "1747fb93-72b2-54dd-add1-8852bb420adb",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "8b294f14-acdd-5a8e-8e47-10128638ac5b",
+          "type": "business-relations"
+        },
+        {
+          "dest-uuid": "412eadf8-d9ff-414f-8001-9635322d4bd9",
+          "type": "models-role-of"
+        }
+      ],
+      "uuid": "84404473-4eab-5392-8874-d2b89469f6af",
+      "value": "MC-02 · QuantumNimbus Labs"
+    },
+    {
+      "description": "A reading from the local reflection journal. The feature mentions Talmurevi Accord.",
+      "meta": {
+        "entity-type": [
+          "media-outlet"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "feature": [
+          "A reading from the local reflection journal"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MO-02"
+        ],
+        "medium": [
+          "Radio"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "84404473-4eab-5392-8874-d2b89469f6af",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "538e1d1e-200b-5f2f-810f-0fef808e51d7",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "352595ee-dd45-53b4-ba94-3b7d8730bc5e",
+      "value": "MO-02 · Orchard FM"
+    },
+    {
+      "description": "QuantumBeacon Labs runs Southlight TV in Quenari League and buys editing cards from Inlet Graphics.",
+      "meta": {
+        "contract": [
+          "Editing cards"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "entity-type": [
+          "media-company"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "54670ad5-49fe-4d0c-8a81-84b06a8b5050"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MC-03"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "operates-from"
+        },
+        {
+          "dest-uuid": "1747fb93-72b2-54dd-add1-8852bb420adb",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "86a60063-d6d2-55c5-ab63-6701aed37a9a",
+          "type": "business-relations"
+        },
+        {
+          "dest-uuid": "f869e852-7648-4066-a0dc-ed743e11aa05",
+          "type": "models-role-of"
+        }
+      ],
+      "uuid": "c48566ae-df90-54a6-baa5-dfe5d3f07b89",
+      "value": "MC-03 · QuantumBeacon Labs"
+    },
+    {
+      "description": "A documentary about family film collections. The feature mentions Dresquelli.",
+      "meta": {
+        "entity-type": [
+          "media-outlet"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "feature": [
+          "A documentary about family film collections"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MO-03"
+        ],
+        "medium": [
+          "Television"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c48566ae-df90-54a6-baa5-dfe5d3f07b89",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "07a7abc3-bff1-5d89-8b56-730471bf4144",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "af2d8033-bdce-5f89-8f3b-40f68dcec1c3",
+      "value": "MO-03 · Southlight TV"
+    },
+    {
+      "description": "Northline Press runs Northline Daily in Asterin Union and buys print archive racks from NeutralGrid Colocation.",
+      "meta": {
+        "contract": [
+          "Print archive racks"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "entity-type": [
+          "media-company"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cb97ba71-e477-4acb-9470-10f3e6c9e1a9"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MC-04"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "operates-from"
+        },
+        {
+          "dest-uuid": "3d83a50d-7976-5da1-b751-203087492f8a",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "0929d577-619b-57fd-8964-612cd1b6e48a",
+          "type": "business-relations"
+        }
+      ],
+      "uuid": "5dbc40a5-1fc8-5864-89e4-3b62b24b675f",
+      "value": "MC-04 · Northline Press"
+    },
+    {
+      "description": "A photo essay on winter market traditions. The feature mentions Kelmorathi.",
+      "meta": {
+        "entity-type": [
+          "media-outlet"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "feature": [
+          "A photo essay on winter market traditions"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MO-04"
+        ],
+        "medium": [
+          "Newspaper"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "5dbc40a5-1fc8-5864-89e4-3b62b24b675f",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "be6a7554-636b-5855-b93d-da3ef3ebde7e",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "1cf21a4f-2c30-5eac-8ae8-dd03d2a9c190",
+      "value": "MO-04 · Northline Daily"
+    },
+    {
+      "description": "Basin Ledger Group runs Ledger Review in Velkar Republic and buys subscriber portal hosting from Stratus Compute Services.",
+      "meta": {
+        "contract": [
+          "Subscriber portal"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "entity-type": [
+          "media-company"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "e4cd09cc-7be7-46ef-8989-5b9a812b49fe"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MC-05"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "operates-from"
+        },
+        {
+          "dest-uuid": "7bf88fa9-be22-5b6a-bcd1-40879dd64602",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "8b294f14-acdd-5a8e-8e47-10128638ac5b",
+          "type": "business-relations"
+        }
+      ],
+      "uuid": "8c36c72e-41cd-5256-80c5-ad5e87b5f94f",
+      "value": "MC-05 · Basin Ledger Group"
+    },
+    {
+      "description": "An interview with a bookbinder about apprenticeships. The feature mentions Pelluvori.",
+      "meta": {
+        "entity-type": [
+          "media-outlet"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "feature": [
+          "An interview with a bookbinder about apprenticeships"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MO-05"
+        ],
+        "medium": [
+          "Business journal"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "8c36c72e-41cd-5256-80c5-ad5e87b5f94f",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "6c17dafb-f73e-5a6e-827e-28d487b51fd0",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "a48a1dc0-b695-589b-90fb-92bec43ebcc6",
+      "value": "MO-05 · Ledger Review"
+    },
+    {
+      "description": "Cairn Public Media runs Cairn Radio in Caelum Protectorate and buys field storage from Estuary Memory.",
+      "meta": {
+        "contract": [
+          "Field storage"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "entity-type": [
+          "media-company"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "4a600b9f-b843-446f-a234-415aded47e1b"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MC-06"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "operates-from"
+        },
+        {
+          "dest-uuid": "9547d310-1b5d-554f-95d7-1c1e2b223adb",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "4e5a8990-0ecf-508b-a606-b77b11510e59",
+          "type": "business-relations"
+        }
+      ],
+      "uuid": "0be174f7-fafc-528a-83d7-5487315e7113",
+      "value": "MC-06 · Cairn Public Media"
+    },
+    {
+      "description": "A sound diary of an evening gathering. The feature mentions Qoriveth Vigils.",
+      "meta": {
+        "entity-type": [
+          "media-outlet"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "feature": [
+          "A sound diary of an evening gathering"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MO-06"
+        ],
+        "medium": [
+          "Public radio"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "0be174f7-fafc-528a-83d7-5487315e7113",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "5ae1cb56-25c0-5dcb-bc72-63a1640b753e",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "da22d6b6-7dfa-5c54-81f5-33924ca5a7b6",
+      "value": "MO-06 · Cairn Radio"
+    },
+    {
+      "description": "Sound House Media runs Island Record in Orinthia and buys research archive storage from NeutralGrid Colocation.",
+      "meta": {
+        "contract": [
+          "Research archive"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "entity-type": [
+          "media-company"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "74d2286a-1b87-4984-8dd1-c5bd466ecca5"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MC-07"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "operates-from"
+        },
+        {
+          "dest-uuid": "9df1eaab-6203-51c4-bd84-c7343ae224c1",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "0929d577-619b-57fd-8964-612cd1b6e48a",
+          "type": "business-relations"
+        }
+      ],
+      "uuid": "6f90af2c-9698-510b-930a-358664b3de78",
+      "value": "MC-07 · Sound House Media"
+    },
+    {
+      "description": "A conversation about quiet spaces on the islands. The feature mentions Uldemori Reflection.",
+      "meta": {
+        "entity-type": [
+          "media-outlet"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "feature": [
+          "A conversation about quiet spaces on the islands"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MO-07"
+        ],
+        "medium": [
+          "Digital news"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "6f90af2c-9698-510b-930a-358664b3de78",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "0f69e543-b1de-58f8-904b-f82f229147a8",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "abb4d69b-68b3-58c6-935f-27355ddbcbfc",
+      "value": "MO-07 · Island Record"
+    },
+    {
+      "description": "Longmile Publishing runs Steppe Post in Thyros Commonwealth and buys press room power supplies from Shalegate Industries.",
+      "meta": {
+        "contract": [
+          "Press room power supplies"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "entity-type": [
+          "media-company"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "970fd807-b09e-4379-9a44-bebc5d0b9869"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MC-08"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "operates-from"
+        },
+        {
+          "dest-uuid": "4bf278fc-f88d-5335-bd29-a1aa6326adff",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "c787a02d-1a53-55a5-a84f-daca4e08389d",
+          "type": "business-relations"
+        }
+      ],
+      "uuid": "0d384e2c-579f-5357-92e4-9c72cc48d3ab",
+      "value": "MC-08 · Longmile Publishing"
+    },
+    {
+      "description": "Portraits of travelling musicians. The feature mentions Othrenuvi.",
+      "meta": {
+        "entity-type": [
+          "media-outlet"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "feature": [
+          "Portraits of travelling musicians"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MO-08"
+        ],
+        "medium": [
+          "Newspaper"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "0d384e2c-579f-5357-92e4-9c72cc48d3ab",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "8728cd90-dcf8-576e-b8c5-c4f95bc153c8",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "7e7f6dd0-eb88-517b-8987-cb133b13dbee",
+      "value": "MO-08 · Steppe Post"
+    },
+    {
+      "description": "Crossway Audio runs Junction FM in Ilyndor and buys podcast hosting from Stratus Compute Services.",
+      "meta": {
+        "contract": [
+          "Podcast hosting"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "entity-type": [
+          "media-company"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "1e875520-fb3e-4d26-a982-44a5fb7f9375"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MC-09"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "operates-from"
+        },
+        {
+          "dest-uuid": "69aa2d21-8251-52f8-91c0-c33b1f684040",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "8b294f14-acdd-5a8e-8e47-10128638ac5b",
+          "type": "business-relations"
+        }
+      ],
+      "uuid": "6f3fab65-d7f9-5953-ab61-984100245056",
+      "value": "MC-09 · Crossway Audio"
+    },
+    {
+      "description": "An oral history of rail travel. The feature mentions Dresquelli.",
+      "meta": {
+        "entity-type": [
+          "media-outlet"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "feature": [
+          "An oral history of rail travel"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MO-09"
+        ],
+        "medium": [
+          "Radio"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "6f3fab65-d7f9-5953-ab61-984100245056",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "07a7abc3-bff1-5d89-8b56-730471bf4144",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "17b5ae6b-03bf-5297-af55-b6f47c53bc66",
+      "value": "MO-09 · Junction FM"
+    },
+    {
+      "description": "Estuary Bulletin Co runs Delta Dispatch in Neruva Federation and buys newsroom storage from Estuary Memory.",
+      "meta": {
+        "contract": [
+          "Newsroom storage"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "entity-type": [
+          "media-company"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cfe1b22e-38b5-4077-bb90-b2bc5fedb965"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MC-10"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "operates-from"
+        },
+        {
+          "dest-uuid": "a8a57b75-e769-5ba1-b6b2-fdff1caa2b30",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "4e5a8990-0ecf-508b-a606-b77b11510e59",
+          "type": "business-relations"
+        }
+      ],
+      "uuid": "82b6ef48-0691-5c54-bea3-317b2abb53f7",
+      "value": "MC-10 · Estuary Bulletin Co"
+    },
+    {
+      "description": "A series of personal essays by port workers. The feature mentions Talmurevi Accord.",
+      "meta": {
+        "entity-type": [
+          "media-outlet"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "feature": [
+          "A series of personal essays by port workers"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MO-10"
+        ],
+        "medium": [
+          "News agency"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "82b6ef48-0691-5c54-bea3-317b2abb53f7",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "538e1d1e-200b-5f2f-810f-0fef808e51d7",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "0d51b18c-cce0-5200-ad6f-20928c896b88",
+      "value": "MO-10 · Delta Dispatch"
+    },
+    {
+      "description": "Breakwater Studios runs Quay TV in Brinax Collective and buys studio graphics cards from Inlet Graphics.",
+      "meta": {
+        "contract": [
+          "Studio graphics cards"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "entity-type": [
+          "media-company"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "91f273f8-66c0-446f-bdb2-4233fd0c55ef"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MC-11"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "operates-from"
+        },
+        {
+          "dest-uuid": "ef987a45-cb47-50b2-a795-a561af0e2b8a",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "86a60063-d6d2-55c5-ab63-6701aed37a9a",
+          "type": "business-relations"
+        }
+      ],
+      "uuid": "69a98d2d-ddca-5dd3-b9e0-c9367758d778",
+      "value": "MC-11 · Breakwater Studios"
+    },
+    {
+      "description": "A calendar feature on days of reflection. The feature mentions Nethavell Cycle.",
+      "meta": {
+        "entity-type": [
+          "media-outlet"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "feature": [
+          "A calendar feature on days of reflection"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MO-11"
+        ],
+        "medium": [
+          "Television"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "69a98d2d-ddca-5dd3-b9e0-c9367758d778",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "838fd585-e142-5128-8624-b7a96858802b",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "4b00e992-8410-5d08-bf07-f5653ed0b256",
+      "value": "MO-11 · Quay TV"
+    },
+    {
+      "description": "Icebridge Cooperative runs Polar Journal in Soreth Dominion and buys back issue storage from NeutralGrid Colocation.",
+      "meta": {
+        "contract": [
+          "Back issue storage"
+        ],
+        "coordinate-reference": [
+          "nacre-atlas-v1"
+        ],
+        "entity-type": [
+          "media-company"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "c4be7f53-6d08-4472-8480-49ccb7946e78"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MC-12"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "operates-from"
+        },
+        {
+          "dest-uuid": "8f31b6a5-fa95-5e4b-bdc0-7e2c7ba3d6d6",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "0929d577-619b-57fd-8964-612cd1b6e48a",
+          "type": "business-relations"
+        }
+      ],
+      "uuid": "41360239-68e0-5f74-a0cd-4a4acd307d39",
+      "value": "MC-12 · Icebridge Cooperative"
+    },
+    {
+      "description": "An illustrated history of polar markets. The feature mentions Auvessari.",
+      "meta": {
+        "entity-type": [
+          "media-outlet"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "feature": [
+          "An illustrated history of polar markets"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MO-12"
+        ],
+        "medium": [
+          "Cooperative press"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "41360239-68e0-5f74-a0cd-4a4acd307d39",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "342804d6-7d13-5834-a578-f65bb98af29c",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "62de9b42-42b7-566c-8cde-d80cd08fd624",
+      "value": "MO-12 · Polar Journal"
+    },
+    {
+      "description": "False clearance notices circulated under two newsroom names. The same paid distribution order covers both notices. Neither desk authorised publication.",
+      "meta": {
+        "entity-type": [
+          "disinformation-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MD-01"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "0d51b18c-cce0-5200-ad6f-20928c896b88",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "17b5ae6b-03bf-5297-af55-b6f47c53bc66",
+          "type": "targets"
+        }
+      ],
+      "uuid": "0102e2f3-7937-574b-954f-362a40945a75",
+      "value": "MD-01 · Borrowed Seal"
+    },
+    {
+      "description": "Two fabricated permissions appeared in separate releases. The archive review ties both documents to one commission to misrepresent consent.",
+      "meta": {
+        "entity-type": [
+          "disinformation-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MD-02"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "af2d8033-bdce-5f89-8f3b-40f68dcec1c3",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "a5d58133-b336-5c1f-ba46-1861ac2c0675",
+          "type": "targets"
+        }
+      ],
+      "uuid": "59d0dec4-62d5-5955-9c30-24e96c27e019",
+      "value": "MD-02 · Open Reel"
+    },
+    {
+      "description": "Two unauthorised schedule changes share a placement order. The order explicitly requests fictitious dates. The organisers issued neither change.",
+      "meta": {
+        "entity-type": [
+          "disinformation-campaign"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MD-03"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4b00e992-8410-5d08-bf07-f5653ed0b256",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "17b5ae6b-03bf-5297-af55-b6f47c53bc66",
+          "type": "targets"
+        }
+      ],
+      "uuid": "a48159e8-d3ce-5311-9677-aca8c56c4684",
+      "value": "MD-03 · False Calendar"
+    },
+    {
+      "description": "A presenter says the archive deleted an interview permanently.",
+      "meta": {
+        "entity-type": [
+          "media-review"
+        ],
+        "evidence": [
+          "The withdrawal receipt and preservation log identify a retained copy. The presenter confused withdrawal with deletion. A correction aired."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "error"
+        ],
+        "first-seen": [
+          "2025-01-10"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MR-01"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-01-13"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a5d58133-b336-5c1f-ba46-1861ac2c0675",
+          "type": "affects"
+        },
+        {
+          "dest-uuid": "f5f0e030-aa99-5ec3-b8d2-43cae32caf9f",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "041d954d-4a73-5e93-bce5-152a7a8e32c8",
+          "type": "references"
+        }
+      ],
+      "uuid": "2c420d71-1d31-5fc0-b861-0534e2fef012",
+      "value": "MR-01 · Missing interview"
+    },
+    {
+      "description": "The editor reports a request to hold the coverage correction until after a funding vote.",
+      "meta": {
+        "entity-type": [
+          "media-review"
+        ],
+        "evidence": [
+          "Signed meeting minutes record the request and its rejection. The correction ran on time. No sponsor is named."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "editorial pressure"
+        ],
+        "first-seen": [
+          "2025-01-25"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MR-02"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-01-28"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "da22d6b6-7dfa-5c54-81f5-33924ca5a7b6",
+          "type": "affects"
+        },
+        {
+          "dest-uuid": "4d91f0b1-ec86-5e86-9369-61d6e8e16e12",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "1f1f9f68-1d1b-52dd-bac1-b2d008257798",
+          "type": "references"
+        }
+      ],
+      "uuid": "618fda11-5bc8-5190-8f49-cce90210685f",
+      "value": "MR-02 · Map correction"
+    },
+    {
+      "description": "A clipping quotes a recovery figure from a marketing brief as an audited number.",
+      "meta": {
+        "entity-type": [
+          "media-review"
+        ],
+        "evidence": [
+          "The clipping has no byline or edition. The desk cannot confirm who published it. Compare the brief with the incident register."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "unresolved"
+        ],
+        "first-seen": [
+          "2025-02-07"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MR-03"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-02-09"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1cf21a4f-2c30-5eac-8ae8-dd03d2a9c190",
+          "type": "affects"
+        },
+        {
+          "dest-uuid": "675c849f-48e1-5c85-93c7-a8ca7bed96ec",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "66a02689-cd19-5a3d-8a4e-90db7fb15c7d",
+          "type": "references"
+        }
+      ],
+      "uuid": "654a560f-3124-5eff-a4b9-8ddd9a76d698",
+      "value": "MR-03 · Missing generation total"
+    },
+    {
+      "description": "A reader submits a reopening slip bearing the wire service masthead. The slip carries receipt H17.",
+      "meta": {
+        "entity-type": [
+          "media-review"
+        ],
+        "evidence": [
+          "The wire log has no matching issue. The port confirms the notice was suspended. Order H17 paid for false clearances under two mastheads."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "disinformation"
+        ],
+        "first-seen": [
+          "2025-02-06"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MR-04"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-03-06"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "0d51b18c-cce0-5200-ad6f-20928c896b88",
+          "type": "affects"
+        },
+        {
+          "dest-uuid": "594c4c33-9090-5f1d-be95-cca18caa2005",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "4994385c-aa0c-5828-a149-0e061db81418",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "0102e2f3-7937-574b-954f-362a40945a75",
+          "type": "part-of"
+        }
+      ],
+      "uuid": "d3079162-b5ee-5ba3-9f04-3f6c7823476d",
+      "value": "MR-04 · Port clearance"
+    },
+    {
+      "description": "An audio clip says archive access resumed. A listener asks whether the station issued it.",
+      "meta": {
+        "entity-type": [
+          "media-review"
+        ],
+        "evidence": [
+          "The station retained the programme but the clip lacks a time reference. The available recording cannot settle the sequence."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "unresolved"
+        ],
+        "first-seen": [
+          "2025-02-19"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MR-05"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-02-23"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "352595ee-dd45-53b4-ba94-3b7d8730bc5e",
+          "type": "affects"
+        },
+        {
+          "dest-uuid": "c600dc7c-1654-5eb8-b1f2-3d823ebf35c2",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "8e24ab4d-9213-57ac-be92-cd9fb9b09b94",
+          "type": "references"
+        }
+      ],
+      "uuid": "1241c583-bd8a-552d-9db8-fdaf806ddbb9",
+      "value": "MR-05 · Archive rebroadcast"
+    },
+    {
+      "description": "Two invoice totals appear in different editions of the business pages.",
+      "meta": {
+        "entity-type": [
+          "media-review"
+        ],
+        "evidence": [
+          "Both pages carry their original issue dates. The later page cites the replacement invoice. Both reports accurately describe their respective editions."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "verified"
+        ],
+        "first-seen": [
+          "2025-02-12"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MR-06"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-02-16"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a48a1dc0-b695-589b-90fb-92bec43ebcc6",
+          "type": "affects"
+        },
+        {
+          "dest-uuid": "b51e1d83-db38-500a-bc5e-103fdc39bf9d",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "7fd5c7a4-2b12-5fb5-bba0-520472ec3b9c",
+          "type": "references"
+        }
+      ],
+      "uuid": "fccb9c42-e6ca-51b1-84bb-bf5674efec11",
+      "value": "MR-06 · Reissued invoices"
+    },
+    {
+      "description": "A producer receives a supposed station transcript announcing cargo clearance. Receipt H17 appears in the margin.",
+      "meta": {
+        "entity-type": [
+          "media-review"
+        ],
+        "evidence": [
+          "The station recording contains no clearance. The freight desk confirms the notice is false. Order H17 also covers a purported wire slip."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "disinformation"
+        ],
+        "first-seen": [
+          "2025-02-28"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MR-07"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-03-06"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "17b5ae6b-03bf-5297-af55-b6f47c53bc66",
+          "type": "affects"
+        },
+        {
+          "dest-uuid": "7af2f54a-507e-5925-a5a6-760eb4f7b6bc",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "4994385c-aa0c-5828-a149-0e061db81418",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "0102e2f3-7937-574b-954f-362a40945a75",
+          "type": "part-of"
+        }
+      ],
+      "uuid": "ecfb2769-b188-5508-a71c-07e9a5b546da",
+      "value": "MR-07 · Freight clearance"
+    },
+    {
+      "description": "An editor says a caller asked the paper to leave out a hospital withdrawal.",
+      "meta": {
+        "entity-type": [
+          "media-review"
+        ],
+        "evidence": [
+          "The recorded call and the duty editor’s log agree. The editor refused the request and published the withdrawal. The caller’s identity remains open."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "editorial pressure"
+        ],
+        "first-seen": [
+          "2025-04-06"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MR-08"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-04-11"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "abb4d69b-68b3-58c6-935f-27355ddbcbfc",
+          "type": "affects"
+        },
+        {
+          "dest-uuid": "b3b0ef58-0969-56c3-855b-7608eba06b94",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "606e933d-1dc8-5ce6-99a9-88c3deae4d99",
+          "type": "references"
+        }
+      ],
+      "uuid": "f6edd037-1bcd-5878-b85f-c2676e52adad",
+      "value": "MR-08 · Hospital statement"
+    },
+    {
+      "description": "A release form labelled R42 appears beside an interview that the station has held back.",
+      "meta": {
+        "entity-type": [
+          "media-review"
+        ],
+        "evidence": [
+          "The archive has no consent entry for this release. The commissioning ledger records payment for two false permissions under R42."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "disinformation"
+        ],
+        "first-seen": [
+          "2025-05-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MR-09"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-06-19"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "af2d8033-bdce-5f89-8f3b-40f68dcec1c3",
+          "type": "affects"
+        },
+        {
+          "dest-uuid": "ce193504-b579-58b4-aa36-cdce440614aa",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "8cf2b1cd-9a36-5d30-a69d-0f3fadbb47d3",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "59d0dec4-62d5-5955-9c30-24e96c27e019",
+          "type": "part-of"
+        }
+      ],
+      "uuid": "df781cac-8dae-547c-9109-e39f253bd272",
+      "value": "MR-09 · Interview permission"
+    },
+    {
+      "description": "Two dates for a safety exercise appear in the evening captions.",
+      "meta": {
+        "entity-type": [
+          "media-review"
+        ],
+        "evidence": [
+          "The video desk transposed the day and month during transcription. The source and amendment log agree. The corrected caption aired."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "error"
+        ],
+        "first-seen": [
+          "2025-05-15"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MR-10"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-05-18"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4b00e992-8410-5d08-bf07-f5653ed0b256",
+          "type": "affects"
+        },
+        {
+          "dest-uuid": "b16924a5-6d35-5497-9523-89ab5d65ec65",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "87598e9f-06f8-58b8-8e12-e71be8ab6305",
+          "type": "references"
+        }
+      ],
+      "uuid": "fb866b6c-5697-5472-99da-dddb85df7ad9",
+      "value": "MR-10 · Maritime circular"
+    },
+    {
+      "description": "A second form labelled R42 claims that an interview may air on the disputed broadcast date.",
+      "meta": {
+        "entity-type": [
+          "media-review"
+        ],
+        "evidence": [
+          "The rights desk disowns the form. The commissioning ledger ties its false permission to R42 and a separate television release."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "disinformation"
+        ],
+        "first-seen": [
+          "2025-05-25"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MR-11"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-06-19"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a5d58133-b336-5c1f-ba46-1861ac2c0675",
+          "type": "affects"
+        },
+        {
+          "dest-uuid": "bf8101ce-9378-5153-ac6f-0e9d16c32ecc",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "f519f388-69ea-5233-878a-c47e68c63e0e",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "59d0dec4-62d5-5955-9c30-24e96c27e019",
+          "type": "part-of"
+        }
+      ],
+      "uuid": "97839128-b6d9-58a4-9681-b6380fb30ae5",
+      "value": "MR-11 · Air date permission"
+    },
+    {
+      "description": "A freight table is missing from the afternoon edition. Readers suspect a sponsor intervened.",
+      "meta": {
+        "entity-type": [
+          "media-review"
+        ],
+        "evidence": [
+          "The withdrawal reached the desk before the print deadline. The editor followed the published corrections policy. No pressure appears in the record."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "verified"
+        ],
+        "first-seen": [
+          "2025-05-26"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MR-12"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-05-29"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "7e7f6dd0-eb88-517b-8987-cb133b13dbee",
+          "type": "affects"
+        },
+        {
+          "dest-uuid": "fa4978b5-ea14-5f2a-889b-bb536a0bf5dd",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "41dbd21a-da3a-541f-b1f9-f2f9a315e77d",
+          "type": "references"
+        }
+      ],
+      "uuid": "69102eb6-ae65-57db-b284-568430dad666",
+      "value": "MR-12 · Freight figures"
+    },
+    {
+      "description": "A researcher says a buyer threatened to cancel an order unless a study credit changed.",
+      "meta": {
+        "entity-type": [
+          "media-review"
+        ],
+        "evidence": [
+          "The editor retained the signed demand and the original credits. Reviewers confirmed the pressure and restored the credit. The buyer remains unidentified."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "editorial pressure"
+        ],
+        "first-seen": [
+          "2025-07-22"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MR-13"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-07-26"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "62de9b42-42b7-566c-8cde-d80cd08fd624",
+          "type": "affects"
+        },
+        {
+          "dest-uuid": "733d818d-906f-5307-bb37-5261517ec9e1",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "cd192c1d-88c4-5f24-a850-51abeb3b8f55",
+          "type": "references"
+        }
+      ],
+      "uuid": "5e3ee0a9-b50b-5ac0-8c6f-652d1c24eecc",
+      "value": "MR-13 · Research credit"
+    },
+    {
+      "description": "A market programme listing an extra festival day bears booking slip C08.",
+      "meta": {
+        "entity-type": [
+          "media-review"
+        ],
+        "evidence": [
+          "The market office denies the extra day. Placement C08 explicitly orders two fictitious dates across different outlets."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "disinformation"
+        ],
+        "first-seen": [
+          "2025-09-17"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MR-14"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-11-11"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4b00e992-8410-5d08-bf07-f5653ed0b256",
+          "type": "affects"
+        },
+        {
+          "dest-uuid": "cf32bcb0-67cd-5030-98b6-41409620ef8a",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "09a8e5ac-58db-5c7f-af81-9ab2a104d6af",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a48159e8-d3ce-5311-9677-aca8c56c4684",
+          "type": "part-of"
+        }
+      ],
+      "uuid": "642e68b2-464e-5277-9985-bb6ab68db280",
+      "value": "MR-14 · Market timetable"
+    },
+    {
+      "description": "Two different dates appear on copies of a programme. A volunteer recalls a last-minute change.",
+      "meta": {
+        "entity-type": [
+          "media-review"
+        ],
+        "evidence": [
+          "The undated copy cannot be placed before or after the revision. No placement record connects it to the other schedule changes."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "unresolved"
+        ],
+        "first-seen": [
+          "2025-10-12"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MR-15"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-10-21"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "352595ee-dd45-53b4-ba94-3b7d8730bc5e",
+          "type": "affects"
+        },
+        {
+          "dest-uuid": "4b40ae52-abb4-56da-ba79-29d746756464",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "549bdd8d-03c9-5d70-96cc-8a799fb6e90c",
+          "type": "references"
+        }
+      ],
+      "uuid": "5e63fa50-2847-5f48-a683-95ff9fbef9a9",
+      "value": "MR-15 · Learning centre listing"
+    },
+    {
+      "description": "A listing promises a new event date while bookings are on hold. The listing references slip C08.",
+      "meta": {
+        "entity-type": [
+          "media-review"
+        ],
+        "evidence": [
+          "The organiser rejects the date. Placement C08 pays for this false listing and a separate change to the market programme."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "disinformation"
+        ],
+        "first-seen": [
+          "2025-11-08"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "media-id": [
+          "MR-16"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-11-11"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "17b5ae6b-03bf-5297-af55-b6f47c53bc66",
+          "type": "affects"
+        },
+        {
+          "dest-uuid": "1c3e80f3-39ad-525a-9682-77751550bb75",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "09a8e5ac-58db-5c7f-af81-9ab2a104d6af",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a48159e8-d3ce-5311-9677-aca8c56c4684",
+          "type": "part-of"
+        }
+      ],
+      "uuid": "d311c0e3-a8ba-5584-a0dc-fbc5fa214a24",
+      "value": "MR-16 · Event booking"
+    }
+  ],
+  "version": 1
+}

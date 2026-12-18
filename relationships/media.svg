@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 856" font-family="DejaVu Sans, sans-serif" fill="#f3f8fa">
+<title>Nacre · Media review register</title>
+<desc>Newsroom leads, the incident and report checked by each desk, and final findings. Matching MD numbers identify coordinated disinformation.</desc>
+<rect width="100%" height="100%" fill="#102334"/>
+<text x="24" y="41" font-size="28" font-weight="bold">Nacre  /  Media review register</text>
+<text x="24" y="74" font-size="17" fill="#9adfdb">2025   ·   Incident numbers omit INC-2025-   ·   Matching MD codes identify a confirmed campaign</text>
+<text x="24" y="116" fill="#a2bccf" font-size="15" font-weight="bold">CASE</text>
+<text x="112" y="116" fill="#a2bccf" font-size="15" font-weight="bold">SEEN</text>
+<text x="203" y="116" fill="#a2bccf" font-size="15" font-weight="bold">OUTLET</text>
+<text x="403" y="116" fill="#a2bccf" font-size="15" font-weight="bold">LEAD</text>
+<text x="683" y="116" fill="#a2bccf" font-size="15" font-weight="bold">INCIDENT</text>
+<text x="794" y="116" fill="#a2bccf" font-size="15" font-weight="bold">REPORT</text>
+<text x="906" y="116" fill="#a2bccf" font-size="15" font-weight="bold">FINDING</text>
+<text x="1114" y="116" fill="#a2bccf" font-size="15" font-weight="bold">CAMPAIGN</text>
+<g data-review="MR-01"><title>The withdrawal receipt and preservation log identify a retained copy. The presenter confused withdrawal with deletion. A correction aired.</title><rect x="14" y="130" width="1212" height="42" fill="#1c3547"/>
+<text x="24" y="158" font-size="17" fill="#f3f8fa">MR-01</text>
+<text x="112" y="158" font-size="17" fill="#f3f8fa">01-10</text>
+<text x="203" y="158" font-size="17" fill="#f3f8fa">Equator Wire</text>
+<text x="403" y="158" font-size="17" fill="#f3f8fa">Missing interview</text>
+<text x="683" y="158" font-size="17" fill="#f3f8fa">0002</text>
+<text x="794" y="158" font-size="17" fill="#f3f8fa">IR-001</text>
+<text x="906" y="158" font-size="17" fill="#a7ceff">Error</text>
+<text x="1114" y="158" font-size="17" fill="#a7ceff">—</text>
+</g>
+<g data-review="MR-02"><title>Signed meeting minutes record the request and its rejection. The correction ran on time. No sponsor is named.</title><rect x="14" y="174" width="1212" height="42" fill="#152c3e"/>
+<text x="24" y="202" font-size="17" fill="#f3f8fa">MR-02</text>
+<text x="112" y="202" font-size="17" fill="#f3f8fa">01-25</text>
+<text x="203" y="202" font-size="17" fill="#f3f8fa">Cairn Radio</text>
+<text x="403" y="202" font-size="17" fill="#f3f8fa">Map correction</text>
+<text x="683" y="202" font-size="17" fill="#f3f8fa">0005</text>
+<text x="794" y="202" font-size="17" fill="#f3f8fa">IR-002</text>
+<text x="906" y="202" font-size="17" fill="#ffe29d">Editorial pressure</text>
+<text x="1114" y="202" font-size="17" fill="#ffe29d">—</text>
+</g>
+<g data-review="MR-04"><title>The wire log has no matching issue. The port confirms the notice was suspended. Order H17 paid for false clearances under two mastheads.</title><rect x="14" y="218" width="1212" height="42" fill="#1c3547"/>
+<text x="24" y="246" font-size="17" fill="#f3f8fa">MR-04</text>
+<text x="112" y="246" font-size="17" fill="#f3f8fa">02-06</text>
+<text x="203" y="246" font-size="17" fill="#f3f8fa">Delta Dispatch</text>
+<text x="403" y="246" font-size="17" fill="#f3f8fa">Port clearance</text>
+<text x="683" y="246" font-size="17" fill="#f3f8fa">0010</text>
+<text x="794" y="246" font-size="17" fill="#f3f8fa">IR-009</text>
+<text x="906" y="246" font-size="17" fill="#ffbb90">Disinformation</text>
+<text x="1114" y="246" font-size="17" fill="#ffbb90">MD-01</text>
+</g>
+<g data-review="MR-03"><title>The clipping has no byline or edition. The desk cannot confirm who published it. Compare the brief with the incident register.</title><rect x="14" y="262" width="1212" height="42" fill="#152c3e"/>
+<text x="24" y="290" font-size="17" fill="#f3f8fa">MR-03</text>
+<text x="112" y="290" font-size="17" fill="#f3f8fa">02-07</text>
+<text x="203" y="290" font-size="17" fill="#f3f8fa">Northline Daily</text>
+<text x="403" y="290" font-size="17" fill="#f3f8fa">Missing generation total</text>
+<text x="683" y="290" font-size="17" fill="#f3f8fa">0008</text>
+<text x="794" y="290" font-size="17" fill="#f3f8fa">IR-003</text>
+<text x="906" y="290" font-size="17" fill="#cad7e1">Unresolved</text>
+<text x="1114" y="290" font-size="17" fill="#cad7e1">—</text>
+</g>
+<g data-review="MR-06"><title>Both pages carry their original issue dates. The later page cites the replacement invoice. Both reports accurately describe their respective editions.</title><rect x="14" y="306" width="1212" height="42" fill="#1c3547"/>
+<text x="24" y="334" font-size="17" fill="#f3f8fa">MR-06</text>
+<text x="112" y="334" font-size="17" fill="#f3f8fa">02-12</text>
+<text x="203" y="334" font-size="17" fill="#f3f8fa">Ledger Review</text>
+<text x="403" y="334" font-size="17" fill="#f3f8fa">Reissued invoices</text>
+<text x="683" y="334" font-size="17" fill="#f3f8fa">0014</text>
+<text x="794" y="334" font-size="17" fill="#f3f8fa">IR-004</text>
+<text x="906" y="334" font-size="17" fill="#89e3cc">Verified</text>
+<text x="1114" y="334" font-size="17" fill="#89e3cc">—</text>
+</g>
+<g data-review="MR-05"><title>The station retained the programme but the clip lacks a time reference. The available recording cannot settle the sequence.</title><rect x="14" y="350" width="1212" height="42" fill="#152c3e"/>
+<text x="24" y="378" font-size="17" fill="#f3f8fa">MR-05</text>
+<text x="112" y="378" font-size="17" fill="#f3f8fa">02-19</text>
+<text x="203" y="378" font-size="17" fill="#f3f8fa">Orchard FM</text>
+<text x="403" y="378" font-size="17" fill="#f3f8fa">Archive rebroadcast</text>
+<text x="683" y="378" font-size="17" fill="#f3f8fa">0016</text>
+<text x="794" y="378" font-size="17" fill="#f3f8fa">IR-005</text>
+<text x="906" y="378" font-size="17" fill="#cad7e1">Unresolved</text>
+<text x="1114" y="378" font-size="17" fill="#cad7e1">—</text>
+</g>
+<g data-review="MR-07"><title>The station recording contains no clearance. The freight desk confirms the notice is false. Order H17 also covers a purported wire slip.</title><rect x="14" y="394" width="1212" height="42" fill="#1c3547"/>
+<text x="24" y="422" font-size="17" fill="#f3f8fa">MR-07</text>
+<text x="112" y="422" font-size="17" fill="#f3f8fa">02-28</text>
+<text x="203" y="422" font-size="17" fill="#f3f8fa">Junction FM</text>
+<text x="403" y="422" font-size="17" fill="#f3f8fa">Freight clearance</text>
+<text x="683" y="422" font-size="17" fill="#f3f8fa">0021</text>
+<text x="794" y="422" font-size="17" fill="#f3f8fa">IR-009</text>
+<text x="906" y="422" font-size="17" fill="#ffbb90">Disinformation</text>
+<text x="1114" y="422" font-size="17" fill="#ffbb90">MD-01</text>
+</g>
+<g data-review="MR-08"><title>The recorded call and the duty editor’s log agree. The editor refused the request and published the withdrawal. The caller’s identity remains open.</title><rect x="14" y="438" width="1212" height="42" fill="#152c3e"/>
+<text x="24" y="466" font-size="17" fill="#f3f8fa">MR-08</text>
+<text x="112" y="466" font-size="17" fill="#f3f8fa">04-06</text>
+<text x="203" y="466" font-size="17" fill="#f3f8fa">Island Record</text>
+<text x="403" y="466" font-size="17" fill="#f3f8fa">Hospital statement</text>
+<text x="683" y="466" font-size="17" fill="#f3f8fa">0037</text>
+<text x="794" y="466" font-size="17" fill="#f3f8fa">IR-024</text>
+<text x="906" y="466" font-size="17" fill="#ffe29d">Editorial pressure</text>
+<text x="1114" y="466" font-size="17" fill="#ffe29d">—</text>
+</g>
+<g data-review="MR-09"><title>The archive has no consent entry for this release. The commissioning ledger records payment for two false permissions under R42.</title><rect x="14" y="482" width="1212" height="42" fill="#1c3547"/>
+<text x="24" y="510" font-size="17" fill="#f3f8fa">MR-09</text>
+<text x="112" y="510" font-size="17" fill="#f3f8fa">05-01</text>
+<text x="203" y="510" font-size="17" fill="#f3f8fa">Southlight TV</text>
+<text x="403" y="510" font-size="17" fill="#f3f8fa">Interview permission</text>
+<text x="683" y="510" font-size="17" fill="#f3f8fa">0048</text>
+<text x="794" y="510" font-size="17" fill="#f3f8fa">IR-032</text>
+<text x="906" y="510" font-size="17" fill="#ffbb90">Disinformation</text>
+<text x="1114" y="510" font-size="17" fill="#ffbb90">MD-02</text>
+</g>
+<g data-review="MR-10"><title>The video desk transposed the day and month during transcription. The source and amendment log agree. The corrected caption aired.</title><rect x="14" y="526" width="1212" height="42" fill="#152c3e"/>
+<text x="24" y="554" font-size="17" fill="#f3f8fa">MR-10</text>
+<text x="112" y="554" font-size="17" fill="#f3f8fa">05-15</text>
+<text x="203" y="554" font-size="17" fill="#f3f8fa">Quay TV</text>
+<text x="403" y="554" font-size="17" fill="#f3f8fa">Maritime circular</text>
+<text x="683" y="554" font-size="17" fill="#f3f8fa">0051</text>
+<text x="794" y="554" font-size="17" fill="#f3f8fa">IR-034</text>
+<text x="906" y="554" font-size="17" fill="#a7ceff">Error</text>
+<text x="1114" y="554" font-size="17" fill="#a7ceff">—</text>
+</g>
+<g data-review="MR-11"><title>The rights desk disowns the form. The commissioning ledger ties its false permission to R42 and a separate television release.</title><rect x="14" y="570" width="1212" height="42" fill="#1c3547"/>
+<text x="24" y="598" font-size="17" fill="#f3f8fa">MR-11</text>
+<text x="112" y="598" font-size="17" fill="#f3f8fa">05-25</text>
+<text x="203" y="598" font-size="17" fill="#f3f8fa">Equator Wire</text>
+<text x="403" y="598" font-size="17" fill="#f3f8fa">Air date permission</text>
+<text x="683" y="598" font-size="17" fill="#f3f8fa">0053</text>
+<text x="794" y="598" font-size="17" fill="#f3f8fa">IR-038</text>
+<text x="906" y="598" font-size="17" fill="#ffbb90">Disinformation</text>
+<text x="1114" y="598" font-size="17" fill="#ffbb90">MD-02</text>
+</g>
+<g data-review="MR-12"><title>The withdrawal reached the desk before the print deadline. The editor followed the published corrections policy. No pressure appears in the record.</title><rect x="14" y="614" width="1212" height="42" fill="#152c3e"/>
+<text x="24" y="642" font-size="17" fill="#f3f8fa">MR-12</text>
+<text x="112" y="642" font-size="17" fill="#f3f8fa">05-26</text>
+<text x="203" y="642" font-size="17" fill="#f3f8fa">Steppe Post</text>
+<text x="403" y="642" font-size="17" fill="#f3f8fa">Freight figures</text>
+<text x="683" y="642" font-size="17" fill="#f3f8fa">0054</text>
+<text x="794" y="642" font-size="17" fill="#f3f8fa">IR-035</text>
+<text x="906" y="642" font-size="17" fill="#89e3cc">Verified</text>
+<text x="1114" y="642" font-size="17" fill="#89e3cc">—</text>
+</g>
+<g data-review="MR-13"><title>The editor retained the signed demand and the original credits. Reviewers confirmed the pressure and restored the credit. The buyer remains unidentified.</title><rect x="14" y="658" width="1212" height="42" fill="#1c3547"/>
+<text x="24" y="686" font-size="17" fill="#f3f8fa">MR-13</text>
+<text x="112" y="686" font-size="17" fill="#f3f8fa">07-22</text>
+<text x="203" y="686" font-size="17" fill="#f3f8fa">Polar Journal</text>
+<text x="403" y="686" font-size="17" fill="#f3f8fa">Research credit</text>
+<text x="683" y="686" font-size="17" fill="#f3f8fa">0065</text>
+<text x="794" y="686" font-size="17" fill="#f3f8fa">IR-043</text>
+<text x="906" y="686" font-size="17" fill="#ffe29d">Editorial pressure</text>
+<text x="1114" y="686" font-size="17" fill="#ffe29d">—</text>
+</g>
+<g data-review="MR-14"><title>The market office denies the extra day. Placement C08 explicitly orders two fictitious dates across different outlets.</title><rect x="14" y="702" width="1212" height="42" fill="#152c3e"/>
+<text x="24" y="730" font-size="17" fill="#f3f8fa">MR-14</text>
+<text x="112" y="730" font-size="17" fill="#f3f8fa">09-17</text>
+<text x="203" y="730" font-size="17" fill="#f3f8fa">Quay TV</text>
+<text x="403" y="730" font-size="17" fill="#f3f8fa">Market timetable</text>
+<text x="683" y="730" font-size="17" fill="#f3f8fa">0089</text>
+<text x="794" y="730" font-size="17" fill="#f3f8fa">IR-070</text>
+<text x="906" y="730" font-size="17" fill="#ffbb90">Disinformation</text>
+<text x="1114" y="730" font-size="17" fill="#ffbb90">MD-03</text>
+</g>
+<g data-review="MR-15"><title>The undated copy cannot be placed before or after the revision. No placement record connects it to the other schedule changes.</title><rect x="14" y="746" width="1212" height="42" fill="#1c3547"/>
+<text x="24" y="774" font-size="17" fill="#f3f8fa">MR-15</text>
+<text x="112" y="774" font-size="17" fill="#f3f8fa">10-12</text>
+<text x="203" y="774" font-size="17" fill="#f3f8fa">Orchard FM</text>
+<text x="403" y="774" font-size="17" fill="#f3f8fa">Learning centre listing</text>
+<text x="683" y="774" font-size="17" fill="#f3f8fa">0098</text>
+<text x="794" y="774" font-size="17" fill="#f3f8fa">IR-064</text>
+<text x="906" y="774" font-size="17" fill="#cad7e1">Unresolved</text>
+<text x="1114" y="774" font-size="17" fill="#cad7e1">—</text>
+</g>
+<g data-review="MR-16"><title>The organiser rejects the date. Placement C08 pays for this false listing and a separate change to the market programme.</title><rect x="14" y="790" width="1212" height="42" fill="#152c3e"/>
+<text x="24" y="818" font-size="17" fill="#f3f8fa">MR-16</text>
+<text x="112" y="818" font-size="17" fill="#f3f8fa">11-08</text>
+<text x="203" y="818" font-size="17" fill="#f3f8fa">Junction FM</text>
+<text x="403" y="818" font-size="17" fill="#f3f8fa">Event booking</text>
+<text x="683" y="818" font-size="17" fill="#f3f8fa">0107</text>
+<text x="794" y="818" font-size="17" fill="#f3f8fa">IR-070</text>
+<text x="906" y="818" font-size="17" fill="#ffbb90">Disinformation</text>
+<text x="1114" y="818" font-size="17" fill="#ffbb90">MD-03</text>
+</g>
+</svg>

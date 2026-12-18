@@ -591,6 +591,56 @@ class RelationshipTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, error):
                     generate.check_vulnerabilities(entries, nodes, changed, metadata)
 
+    def test_media_review_register(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        nodes = data["nodes"]
+        media = {k: v for k, v in nodes.items() if v["group"] == generate.MEDIA}
+        self.assertEqual(Counter(v["kind"] for v in media.values()), {
+            "media-company": 12, "media-outlet": 12, "media-review": 16, "disinformation-campaign": 3,
+        })
+        files = generate.media_views(data)
+        chart = ElementTree.fromstring(files["media.svg"])
+        ids = [row.get("data-review") for row in chart.findall(".//*[@data-review]")]
+        self.assertCountEqual(ids, [v["code"] for v in media.values() if v["kind"] == "media-review"])
+        rows = json.loads(files["media.html"].split('id="data">')[1].split('</script>')[0])
+        self.assertCountEqual(ids, [r["code"] for r in rows])
+        self.assertEqual(len({r["country"]["uuid"] for r in rows}), 10)
+        self.assertEqual(len({r["incident"]["uuid"] for r in rows}), len(rows))
+        self.assertEqual({r["finding"] for r in rows if r["partner"]["value"] == "Estuary Memory"},
+                         {"error", "editorial pressure", "disinformation"})
+        for row in rows:
+            self.assertEqual(bool(row["campaign"]), row["finding"] == "disinformation")
+        notices = [r for r in rows if "H17" in r["summary"]]
+        self.assertEqual({r["code"] for r in notices}, {"MR-04", "MR-07"})
+        self.assertEqual({r["report"]["code"] for r in notices}, {"IR-009"})
+        self.assertEqual({r["campaign"]["code"] for r in notices}, {"MD-01"})
+
+    def test_media_review_errors(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        nodes, edges = data["nodes"], data["edges"]
+        metadata = {}
+        for group, _, _, cluster in generate.collections(generate.ROOT):
+            if group == generate.MEDIA:
+                entries = cluster["values"]
+            metadata.update({v["uuid"]: v.get("meta", {}) for v in cluster["values"]})
+        ids = {v["code"]: k for k, v in nodes.items() if "code" in v}
+        for source, role, target, reason in [
+            ("MR-04", "references", "IR-001", "does not cite"),
+            ("MR-15", "part-of", "MD-03", "unexpected media"),
+            ("MD-01", "targets", "MO-01", "campaign targets"),
+            ("MO-01", "mentions", "MC-01", "invalid mentions"),
+            ("MC-01", "business-relations", "MO-01", "commercial partner"),
+        ]:
+            with self.subTest(source=source, role=role):
+                changed = [e for e in edges if e[:2] != (ids[source], role)]
+                changed.append((ids[source], role, ids[target]))
+                with self.assertRaisesRegex(ValueError, reason):
+                    generate.check_media(entries, nodes, changed, metadata)
+        uid = ids["MR-04"]
+        metadata[uid] = dict(metadata[uid], **{"review-date": ["2025-03-03"]})
+        with self.assertRaisesRegex(ValueError, "chronology"):
+            generate.check_media(entries, nodes, edges, metadata)
+
     def test_all_published_outputs(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
         for filename, body in generate.render(data).items():

@@ -36,6 +36,8 @@ The [attribution history](../../relationships/attribution.html) shows how the ex
 
 The [sharing matrix](../../relationships/sharing.html) links each incident to its [assigned CERT and CSIRT](../response-teams/README.md) and shows any community bulletin.
 
+The [media review desk](../../relationships/media.html) follows 16 of these incidents into fictional newsrooms. The [exercise guide](../media/README.md) explains how to check claims about a second, separate event such as a false bulletin.
+
 ## Campaign register
 
 Read each entry as the last four digits of `INC-2025-NNNN` followed by its severity letter. The three columns follow occurrence order. Use the full TA number to distinguish actors with a shared codename.

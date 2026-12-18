@@ -21,6 +21,7 @@ INCIDENTS = PREFIX + "cyber-incidents"
 REPORTS = PREFIX + "cti-reports"
 ASSESSMENTS = PREFIX + "attribution-assessments"
 RESPONSE = PREFIX + "response-teams"
+MEDIA = PREFIX + "media"
 VULNERABILITIES = PREFIX + "vulnerabilities"
 ATTACK = "mitre-attack-pattern"
 
@@ -568,6 +569,97 @@ def check_vulnerabilities(entries, records, edges, metadata):
                             severity=severity, summary=required(entry, "description", code))
 
 
+def check_media(entries, records, edges, metadata):
+    """Keep incident citations, campaign evidence and editorial context separate."""
+    links = defaultdict(lambda: defaultdict(set))
+    for src, role, dst in edges:
+        if records[src]["group"] in {MEDIA, REPORTS}:
+            links[src][role].add(dst)
+
+    fields = {
+        "media-company": ["contract"],
+        "media-outlet": ["medium", "feature"],
+        "media-review": ["first-seen", "review-date", "finding", "evidence"],
+        "disinformation-campaign": [],
+    }
+    codes = set()
+    for entry in entries:
+        uid = entry["uuid"]
+        meta = metadata[uid]
+        code, = meta["media-id"]
+        kind, = meta["entity-type"]
+        if not code or code in codes or not entry["value"].startswith(code + " · "):
+            raise ValueError(f"{code}: invalid or duplicate media ID")
+        codes.add(code)
+        if kind not in fields or meta["mapping-status"] != ["synthetic"]:
+            raise ValueError(f"{code}: invalid media record")
+        node = records[uid]
+        node.update(code=code, kind=kind, summary=required(entry, "description", code))
+        for key in fields[kind]:
+            value, = meta[key]
+            if not value.strip():
+                raise ValueError(f"{code}: empty {key}")
+            node[key] = value
+
+    def destination(role, group, kinds=()):
+        dest, = refs[role]
+        if records[dest]["group"] != group or (kinds and metadata[dest]["entity-type"][0] not in kinds):
+            raise ValueError(f"{code}: invalid {role} destination")
+        return dest
+
+    targets = defaultdict(set)
+    for entry in entries:
+        uid = entry["uuid"]
+        node = records[uid]
+        kind, code, refs = node["kind"], node["code"], links[uid]
+        if kind == "media-company":
+            roles = {"operates-from", "uses-telecom-provider", "business-relations"}
+            country = destination("operates-from", BASE)
+            carrier = destination("uses-telecom-provider", PREFIX + "telecom", {"telecom-operator"})
+            if records[country]["value"] != metadata[carrier]["country"]:
+                raise ValueError(f"{code}: carrier country mismatch")
+            partner, = refs["business-relations"]
+            if records[partner]["group"] not in {PREFIX + "datacenters", PREFIX + "microelectronics"} or (
+                    metadata[partner]["entity-type"] != ["facility-company"]):
+                raise ValueError(f"{code}: expected a commercial partner company")
+            if "models-role-of" in refs:
+                roles.add("models-role-of")
+                parent = destination("models-role-of", BASE)
+                if records[parent]["value"] != node["value"].split(" · ", 1)[1]:
+                    raise ValueError(f"{code}: base company mismatch")
+        elif kind == "media-outlet":
+            roles = {"operated-by", "mentions"}
+            destination("operated-by", MEDIA, {"media-company"})
+            destination("mentions", PREFIX + "communities", {"fictional-ethnicity", "fictional-religion"})
+        elif kind == "media-review":
+            roles = {"affects", "documents", "references"}
+            outlet = destination("affects", MEDIA, {"media-outlet"})
+            incident = destination("documents", INCIDENTS)
+            report = destination("references", REPORTS, {"intelligence-report"})
+            if incident not in links[report]["documents"]:
+                raise ValueError(f"{code}: report does not cite incident")
+            start = date.fromisoformat(node["first-seen"])
+            end = date.fromisoformat(node["review-date"])
+            if start < date.fromisoformat(records[incident]["reported"]) or end < max(
+                    start, date.fromisoformat(records[report]["published"])):
+                raise ValueError(f"{code}: media chronology conflicts with source dates")
+            if node["finding"] == "disinformation":
+                roles.add("part-of")
+                campaign = destination("part-of", MEDIA, {"disinformation-campaign"})
+                targets[campaign].add(outlet)
+            elif node["finding"] not in {"verified", "error", "editorial pressure", "unresolved"}:
+                raise ValueError(f"{code}: unknown finding")
+        else:
+            roles = {"targets"}
+        if set(refs) != roles:
+            raise ValueError(f"{code}: unexpected media relationships")
+    for entry in entries:
+        uid = entry["uuid"]
+        if records[uid]["kind"] == "disinformation-campaign":
+            if len(targets[uid]) < 2 or targets[uid] != links[uid]["targets"]:
+                raise ValueError(f"{entry['value']}: campaign targets must match reviewed outlets")
+
+
 def audit(root, base_path, attack_path=HERE / "attack.json"):
     records, groups, owners = {}, {}, {}
     edges = set()
@@ -597,6 +689,7 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
     campaigns = []
     software = []
     incidents = []
+    media = []
     vulnerabilities = []
     reports = []
     assessments = []
@@ -648,6 +741,8 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
             software = values
         if group == INCIDENTS:
             incidents = values
+        if group == MEDIA:
+            media = values
         if group == VULNERABILITIES:
             vulnerabilities = values
         if group == REPORTS:
@@ -704,6 +799,9 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
         check_assessments(assessments, records, edges)
     if response:
         check_response_teams(response, records, edges, metadata)
+
+    if media:
+        check_media(media, records, edges, metadata)
 
     # Keep every local record, but only referenced upstream records.
     targets = {dst for _, _, dst in edges}
@@ -1531,6 +1629,67 @@ def vulnerability_views(data):
             "vulnerabilities.html": html.replace("<!-- REGISTER -->", chart).replace("<!-- DATA -->", payload)}
 
 
+def media_views(data):
+    """Resolve the evidence trails once for the print and interactive editions."""
+    nodes = data["nodes"]
+    refs = defaultdict(dict)
+    for src, role, dst in data["edges"]:
+        if nodes[src]["group"] == MEDIA and role != "targets":
+            refs[src][role] = dst
+
+    def record(uid):
+        return dict(nodes[uid], uuid=uid)
+
+    rows = []
+    for uid, node in nodes.items():
+        if node["group"] != MEDIA or node["kind"] != "media-review":
+            continue
+        outlet = refs[uid]["affects"]
+        company = refs[outlet]["operated-by"]
+        campaign = refs[uid].get("part-of")
+        rows.append(dict(record(uid), outlet=record(outlet), company=record(company),
+                         community=record(refs[outlet]["mentions"]), country=record(refs[company]["operates-from"]),
+                         partner=record(refs[company]["business-relations"]), carrier=record(refs[company]["uses-telecom-provider"]),
+                         incident=record(refs[uid]["documents"]), report=record(refs[uid]["references"]),
+                         campaign=record(campaign) if campaign else None))
+    rows.sort(key=lambda r: (r["first-seen"], r["code"]))
+    height = 152 + len(rows) * 44
+    svg = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 {height}" '
+        'font-family="DejaVu Sans, sans-serif" fill="#f3f8fa">',
+        '<title>Nacre · Media review register</title>',
+        '<desc>Newsroom leads, the incident and report checked by each desk, and final findings. '
+        'Matching MD numbers identify coordinated disinformation.</desc>',
+        '<rect width="100%" height="100%" fill="#102334"/>',
+        '<text x="24" y="41" font-size="28" font-weight="bold">Nacre  /  Media review register</text>',
+        '<text x="24" y="74" font-size="17" fill="#9adfdb">2025   ·   Incident numbers omit INC-2025-'
+        '   ·   Matching MD codes identify a confirmed campaign</text>',
+    ]
+    columns = [24, 112, 203, 403, 683, 794, 906, 1114]
+    headings = ["CASE", "SEEN", "OUTLET", "LEAD", "INCIDENT", "REPORT", "FINDING", "CAMPAIGN"]
+    for x, name in zip(columns, headings):
+        svg.append(f'<text x="{x}" y="116" fill="#a2bccf" font-size="15" font-weight="bold">{name}</text>')
+    colors = {"disinformation": "#ffbb90", "editorial pressure": "#ffe29d", "verified": "#89e3cc",
+              "unresolved": "#cad7e1", "error": "#a7ceff"}
+    for index, row in enumerate(rows):
+        y = 130 + index * 44
+        finding = row["finding"]
+        values = [row["code"], row["first-seen"][5:], row["outlet"]["value"].split(" · ", 1)[1],
+                  row["value"].split(" · ", 1)[1], row["incident"]["code"][-4:], row["report"]["code"],
+                  finding.capitalize(), row["campaign"]["code"] if row["campaign"] else "—"]
+        fill = "#1c3547" if index % 2 == 0 else "#152c3e"
+        svg.append(f'<g data-review="{escape(row["code"])}"><title>{escape(row["evidence"])}</title>'
+                   f'<rect x="14" y="{y}" width="1212" height="42" fill="{fill}"/>')
+        for x, value in zip(columns, values):
+            color = colors[finding] if x >= columns[-2] else "#f3f8fa"
+            svg.append(f'<text x="{x}" y="{y+28}" font-size="17" fill="{color}">{escape(value)}</text>')
+        svg.append('</g>')
+    chart = "\n".join(svg + ["</svg>"]) + "\n"
+    payload = json.dumps(rows, ensure_ascii=False, sort_keys=True).replace("<", r"\u003c")
+    html = (HERE / "media-template.html").read_text(encoding="utf-8")
+    return {"media.svg": chart, "media.html": html.replace("<!-- DATA -->", payload)}
+
+
 def render(data):
     svg = overview(data)
     extensions, pairs = cross_links(data)
@@ -1564,6 +1723,8 @@ def render(data):
         files.update(sharing_views(data))
     if VULNERABILITIES in charts:
         files.update(vulnerability_views(data))
+    if MEDIA in charts:
+        files.update(media_views(data))
     return files
 
 
