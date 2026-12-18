@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nacre · DNS root infrastructure</title>
+<link rel="stylesheet" href="../scripts/browser-footer.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#163448;background:#eff4f7;font:16px/1.5 system-ui,sans-serif}
+header{background:#102334;color:white;padding:22px max(3%,(100% - 1240px)/2)}
+header b,dt,label{font-size:.8rem;letter-spacing:.07em;text-transform:uppercase;font-weight:700}
+header b,header a{color:#89e3cc}
+h1,h2,p{margin:0}
+h1{font-size:clamp(1.7rem,3vw,2.1rem);margin:.12em 0}
+h2{font-size:1.26rem;margin-bottom:8px}
+main{width:min(94%,1240px);margin:18px auto 36px}
+a{color:#08635c;font-weight:600}
+section,article,aside{background:white;border:1px solid #cad7df;border-radius:10px;padding:18px;min-width:0}
+#map{overflow:auto}
+svg{display:block;width:100%;overflow:hidden}
+[data-site]{cursor:pointer}
+[data-site]:hover rect:first-child,[data-site].selected rect:first-child{stroke:#102334;stroke-width:3}
+label{display:block;flex:1;min-width:min(100%,310px)}
+select,button{font:400 1rem system-ui;cursor:pointer;border:1px solid #afc3cf;color:inherit;background:white;border-radius:5px;padding:9px}
+select{display:block;width:100%;margin-top:5px;min-height:43px}
+button{color:white;background:#09675e;border-color:#09675e;min-height:43px}
+:focus-visible{outline:3px solid #d27b12;outline-offset:2px}
+.bar{display:flex;align-items:end;gap:14px;flex-wrap:wrap}
+dl{margin:0}
+dt{color:#476476;margin-top:12px}
+dd{margin:2px 0;overflow-wrap:anywhere}
+#siteInfo,.layout{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 20px}
+.layout{grid-template-columns:1.2fr 1fr;gap:16px;margin-top:16px}
+#exercise{margin-top:18px}
+#reveal{margin-top:18px}
+#answer{margin-top:16px;border-left:4px solid #137867;background:#edf8f5;padding:2px 16px 14px}
+#prompt{border-left:4px solid #be7223;background:#fff5e3;padding:12px 16px;margin:14px 0}
+@media(max-width:760px){.layout,#siteInfo{grid-template-columns:1fr}section,article,aside{padding:12px}}
+</style>
+</head>
+<body>
+<header>
+<b>Nacre · Network operations</b>
+<h1>DNS root infrastructure</h1>
+<p>Inspect an anycast instance or <a href="#exercise">run a tabletop exercise</a>. All names and addresses belong to a fictional, private DNS hierarchy.</p>
+</header>
+<main>
+<section aria-label="Root infrastructure">
+<div id="map" aria-label="Map of root instances"><!-- MAP --></div>
+<div class="bar">
+<label>Root instance<select id="instance"></select></label>
+<a href="dns.svg">Full map</a>
+<a href="explorer.html?extension=dns">Relationship explorer</a>
+</div>
+<dl id="siteInfo" aria-live="polite"></dl>
+</section>
+<section id="exercise">
+<div class="bar">
+<label>Tabletop exercise<select id="choice"></select></label>
+<button id="export">Download player brief (CSV)</button>
+</div>
+</section>
+<div class="layout" aria-live="polite">
+<article>
+<h2 id="title"></h2>
+<p id="opening"></p>
+<dl id="clues"></dl>
+<p id="prompt">Which service is affected? What else could explain the evidence? Decide what to verify and what the response team can share.</p>
+<button id="reveal" aria-expanded="false" aria-controls="answer">Show facilitator notes</button>
+<dl id="answer" hidden></dl>
+</article>
+<aside>
+<h2>Domestic lookup and response</h2>
+<dl id="path"></dl>
+</aside>
+</div>
+</main>
+<footer class="nacre-footer">
+  <div class="nacre-context">
+    <strong>DNS root infrastructure</strong>
+    <span>Trace a delegation and assess conflicting DNS evidence.</span>
+    <a data-book="extensions/dns/index.html" href="https://misp.github.io/Synthetic-Exercise-World-Format/extensions/dns/index.html">Read the guide</a>
+  </div>
+  <div class="nacre-project">
+    <a href="https://github.com/MISP/Synthetic-Exercise-World-Format">Synthetic Exercise World on GitHub</a>
+    <span>Fictional exercise data · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>
+  </div>
+</footer>
+<script src="../scripts/browser-footer.js"></script>
+<script id="data" type="application/json"><!-- DATA --></script>
+<script>
+const {sites, cases} = JSON.parse(document.getElementById("data").textContent);
+const el = id => document.getElementById(id);
+const choice = el("choice"), instance = el("instance");
+function details(id, rows) {
+  const list = el(id);
+  list.replaceChildren();
+  for (const [label, value] of rows) {
+    const term = document.createElement("dt"), description = document.createElement("dd");
+    term.textContent = label;
+    description.textContent = value;
+    const pair = document.createElement("div");
+    pair.append(term, description);
+    list.append(pair);
+  }
+}
+function selectSite(code) {
+  instance.value = code;
+  const s = sites[instance.selectedIndex];
+  for (const item of document.querySelectorAll("[data-site]")) {
+    item.classList.toggle("selected", item.dataset.site === code);
+  }
+  details("siteInfo", [
+    ["Root operator", s.operator], ["Anycast name", s.hostname], ["Documentation addresses", s.ipv4 + " · " + s.ipv6],
+    ["Carrier and entrance", [s.carrier, s["circuit-id"], s["facility-entry"]].join(" · ")],
+    ["Normal power", s["feed-id"] + " · " + s.area], ["Same root identity", s.peer]
+  ]);
+}
+function reveal(show) {
+  el("answer").hidden = !show;
+  el("reveal").textContent = show ? "Hide facilitator notes" : "Show facilitator notes";
+  el("reveal").setAttribute("aria-expanded", String(show));
+}
+function selectCase() {
+  const c = cases[choice.selectedIndex];
+  reveal(false);
+  el("title").textContent = c.title;
+  el("opening").textContent = c.opening;
+  details("clues", [["Hypothesis to assess", c.hypothesis], ["Evidence", c.evidence], ["Subject", c.focus]]);
+  details("path", [
+    ["Service name", c.service], ["Service owner", c.owner],
+    ["Validating resolver", c.resolver + " · " + c.carrier], ["Parent zones", c.parent],
+    ["Signed delegation", ". → test. → " + c.zone], ["Registry", c.registry],
+    ["Authorities", c.authorities.join(" · ")], ["National CERT / GovCERT", c.cert],
+    ["Coordination", c.teams.join(" · ")]
+  ]);
+  details("answer", [["Finding", c.finding], ["Response", c.response], ["Sharing decision", c.sharing]]);
+  const focus = sites.find(site => c.focus.startsWith(site.code + " "));
+  if (focus) selectSite(focus.code);
+}
+const compact = matchMedia("(max-width: 930px)");
+function sizeMap() {
+  document.querySelector("#map svg").setAttribute("viewBox", compact.matches ? "15 85 740 395" : "0 0 1240 570");
+}
+compact.addEventListener("change", sizeMap);
+sizeMap();
+for (const s of sites) instance.add(new Option([s.code, s.identity, s.facility].join(" · "), s.code));
+for (const c of cases) choice.add(new Option(c.country + " · " + c.title, c.code));
+instance.onchange = () => selectSite(instance.value);
+el("map").onclick = event => {
+  const item = event.target.closest("[data-site]");
+  if (item) selectSite(item.dataset.site);
+};
+choice.onchange = () => {
+  selectCase();
+  history.replaceState(null, "", "?case=" + choice.value + "#exercise");
+};
+el("reveal").onclick = () => reveal(el("answer").hidden);
+el("export").onclick = () => {
+  const c = cases[choice.selectedIndex];
+  const fields = ["code", "country", "title", "opening", "hypothesis", "evidence", "focus", "service", "owner", "resolver", "parent", "cert", "teams"];
+  const quote = value => '"' + String(value).replaceAll('"', '""') + '"';
+  const csv = fields.join(",") + "\r\n" + fields.map(key => quote(c[key])).join(",") + "\r\n";
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([csv], {type:"text/csv;charset=utf-8"}));
+  a.download = c.code + "-player.csv";
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+};
+const requested = new URLSearchParams(location.search).get("case");
+if (cases.some(c => c.code === requested)) choice.value = requested;
+selectSite(instance.value);
+selectCase();
+</script>
+</body>
+</html>

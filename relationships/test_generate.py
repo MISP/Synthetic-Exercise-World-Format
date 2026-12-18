@@ -155,6 +155,41 @@ class RelationshipTests(unittest.TestCase):
             self.assertIn(f'<template data-group="{key}">', files["explorer.html"])
         self.assertIn(files["microelectronics.svg"], files["explorer.html"])
 
+    def test_dns_topology(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        dns = [node for node in data["nodes"].values() if node["group"] == generate.DNS]
+        self.assertEqual(len(dns), 104)
+        sites = [node["site"] for node in dns if "site" in node]
+        self.assertEqual(len(sites), 8)
+        self.assertEqual(len({s["facility-id"] for s in sites}), 7)
+        delta = [s for s in sites if s["facility-id"] == "DC05"]
+        self.assertEqual({s["circuit-id"] for s in delta}, {"C09", "C10"})
+        self.assertEqual({(s["facility-entry"], s["feed-id"]) for s in delta}, {("delta-entry", "E07")})
+        files = generate.nacre_dns.views(data, generate.HERE)
+        ElementTree.fromstring(files["dns.svg"])
+        self.assertIn(files["dns.svg"], files["dns.html"])
+
+    def test_dns_validation(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        meta = {}
+        for group, _, _, cluster in generate.collections(generate.ROOT):
+            meta.update({v["uuid"]: v.get("meta", {}) for v in cluster["values"]})
+            if group == generate.DNS:
+                entries = cluster["values"]
+        ids = {e["meta"]["dns-id"][0]: e["uuid"] for e in entries}
+        nodes, edges = data["nodes"], data["edges"]
+        for code, field, value in [("RS-01", "ipv4", "10.0.0.1"), ("DX-03", "evidence", ""),
+                                   ("DN-02-B", "hostname", "bank.invalid.")]:
+            uid = ids[code]
+            with self.subTest(code=code), self.assertRaisesRegex(ValueError, field):
+                generate.nacre_dns.check(entries, nodes, edges, {**meta, uid: {**meta[uid], field: [value]}})
+        for code, role, other in [("RI-01", "connected-via", "RI-03"), ("DN-02-G", "used-by", "DN-01-G"),
+                                  ("RC-06", "uses-root", "RC-01"), ("DZ-02", "served-by", "DZ-03")]:
+            changed = [(s, r, d) for s, r, d in edges if (s, r) != (ids[code], role)]
+            changed.extend((ids[code], r, d) for s, r, d in edges if (s, r) == (ids[other], role))
+            with self.subTest(code=code), self.assertRaises(ValueError):
+                generate.nacre_dns.check(entries, nodes, changed, meta)
+
     def test_actor_assignments(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
         nodes = data["nodes"]

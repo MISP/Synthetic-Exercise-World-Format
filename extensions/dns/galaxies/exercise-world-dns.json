@@ -1,0 +1,9 @@
+{
+  "description": "Fictional root services, signed delegations, validating resolvers and DNS incident exercises in the private Nacre namespace.",
+  "icon": "sitemap",
+  "name": "Synthetic Exercise World - DNS Infrastructure",
+  "namespace": "misp",
+  "type": "exercise-world-dns",
+  "uuid": "413107a4-b5b0-573e-8ba7-a313a641dd6c",
+  "version": 1
+}

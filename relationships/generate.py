@@ -10,6 +10,11 @@ from html import escape
 from pathlib import Path
 from uuid import UUID
 
+if __package__:
+    from . import nacre_dns
+else:
+    import nacre_dns
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 BASE = "exercise-world"
@@ -21,6 +26,7 @@ INCIDENTS = PREFIX + "cyber-incidents"
 REPORTS = PREFIX + "cti-reports"
 ASSESSMENTS = PREFIX + "attribution-assessments"
 RESPONSE = PREFIX + "response-teams"
+DNS = PREFIX + "dns"
 GOVERNMENT = PREFIX + "government"
 INTELLIGENCE = PREFIX + "intelligence-organisations"
 FINANCE = PREFIX + "financial-institutions"
@@ -1374,6 +1380,7 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
     campaigns = []
     software = []
     incidents = []
+    dns = []
     government = []
     intelligence = []
     finance = []
@@ -1436,6 +1443,8 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
             media = values
         if group == SOCIAL:
             social = values
+        if group == DNS:
+            dns = values
         if group == GOVERNMENT:
             government = values
         if group == INTELLIGENCE:
@@ -1518,6 +1527,9 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
     if finance:
         check_finance(finance, records, edges, metadata)
 
+    if dns:
+        nacre_dns.check(dns, records, edges, metadata)
+
     if government:
         check_government(government, records, edges, metadata)
 
@@ -1557,7 +1569,7 @@ def columns(pairs):
 
 def label(group):
     slug = group.removeprefix(PREFIX)
-    return {"intelligence-organisations": "Intelligence", "financial-institutions": "Finance", "datacenters": "Data centers", "civil-humanitarian": "Civil & humanitarian",
+    return {"dns": "DNS", "intelligence-organisations": "Intelligence", "financial-institutions": "Finance", "datacenters": "Data centers", "civil-humanitarian": "Civil & humanitarian",
             "malware-tools": "Malware & tools", "cti-reports": "CTI reports",
             "attribution-assessments": "Attribution", "response-teams": "Response teams"}.get(
         slug, slug.replace("-", " ").capitalize()
@@ -2991,6 +3003,8 @@ def render(data):
         files.update(media_views(data))
     if SOCIAL in charts:
         files.update(social_views(data))
+    if DNS in charts:
+        files.update(nacre_dns.views(data, HERE))
     if GOVERNMENT in charts:
         files.update(government_views(data))
     if INTELLIGENCE in charts:

@@ -1,0 +1,4557 @@
+{
+  "authors": [
+    "MISP Project"
+  ],
+  "category": "context",
+  "description": "Fictional root services, signed delegations, validating resolvers and DNS incident exercises in the private Nacre namespace.",
+  "name": "Synthetic Exercise World - DNS Infrastructure",
+  "source": "https://github.com/MISP/Synthetic-Exercise-World-Format",
+  "type": "exercise-world-dns",
+  "uuid": "8a28c90b-0a8f-5a9f-afc7-1e3623d4d9d2",
+  "values": [
+    {
+      "description": "Approves root delegations and coordinates the signed test namespace. It publishes change notices separately from the four root operators.",
+      "meta": {
+        "dns-id": [
+          "DO-00"
+        ],
+        "entity-type": [
+          "dns-operator"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "liaises-with"
+        }
+      ],
+      "uuid": "affbf275-8676-564d-bd86-353c59bcd0e6",
+      "value": "DO-00 · Nacre Names Council"
+    },
+    {
+      "description": "A public trust reference distributed to validating resolvers. The exercise tracks the approval record only. It contains no key material.",
+      "meta": {
+        "anchor-id": [
+          "NACRE-2025"
+        ],
+        "dns-id": [
+          "DT-01"
+        ],
+        "entity-type": [
+          "dns-trust-anchor"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "affbf275-8676-564d-bd86-353c59bcd0e6",
+          "type": "managed-by"
+        },
+        {
+          "dest-uuid": "78229eb1-285e-5bd4-8f28-f572037eac63",
+          "type": "authenticates"
+        }
+      ],
+      "uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+      "value": "DT-01 · Root trust anchor"
+    },
+    {
+      "description": "The private exercise root refers clients to test. and publishes its signed delegation. Root servers do not resolve end-user names recursively.",
+      "meta": {
+        "dns-id": [
+          "DZ-00"
+        ],
+        "dnssec": [
+          "signed"
+        ],
+        "entity-type": [
+          "dns-zone"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "zone": [
+          "."
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "affbf275-8676-564d-bd86-353c59bcd0e6",
+          "type": "managed-by"
+        },
+        {
+          "dest-uuid": "984cbbf5-940c-5aa1-b700-f2bc68f6fe03",
+          "type": "served-by"
+        },
+        {
+          "dest-uuid": "d46878b7-8ebd-5304-a705-46698d617535",
+          "type": "served-by"
+        },
+        {
+          "dest-uuid": "b41e0a31-6e0a-5250-a50a-c8a2a3f57be1",
+          "type": "served-by"
+        },
+        {
+          "dest-uuid": "32cf3d12-1d2e-5a90-95cc-50908eb816c9",
+          "type": "served-by"
+        },
+        {
+          "dest-uuid": "d6ca38d3-d739-57a7-a5ea-8a2582d2e61a",
+          "type": "delegates-to"
+        }
+      ],
+      "uuid": "78229eb1-285e-5bd4-8f28-f572037eac63",
+      "value": "DZ-00 · Root zone (.)"
+    },
+    {
+      "description": "The signed test. directory delegates one child zone per country. Each delegation includes a DS record for the child.",
+      "meta": {
+        "dns-id": [
+          "DZ-11"
+        ],
+        "dnssec": [
+          "signed"
+        ],
+        "entity-type": [
+          "dns-zone"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "zone": [
+          "test."
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "affbf275-8676-564d-bd86-353c59bcd0e6",
+          "type": "managed-by"
+        },
+        {
+          "dest-uuid": "b79adf5b-2d36-5105-bc08-4cc93bbecffe",
+          "type": "served-by"
+        },
+        {
+          "dest-uuid": "44b48eac-5b0c-59eb-9c75-88d911046859",
+          "type": "served-by"
+        },
+        {
+          "dest-uuid": "f3dd24e4-02be-5b18-b82b-43535a427936",
+          "type": "delegates-to"
+        },
+        {
+          "dest-uuid": "a04b6a77-6adc-5a14-be9f-07bdfb955fa8",
+          "type": "delegates-to"
+        },
+        {
+          "dest-uuid": "97ebc3a3-2ea8-5757-b003-0e1426c10de6",
+          "type": "delegates-to"
+        },
+        {
+          "dest-uuid": "4a4e4f43-866f-5d3e-8431-f2ed2ab9dd73",
+          "type": "delegates-to"
+        },
+        {
+          "dest-uuid": "956d505a-9c93-5b9c-a6d4-4805952ec31e",
+          "type": "delegates-to"
+        },
+        {
+          "dest-uuid": "e0cd5ecf-8c32-5080-9503-c8093874526b",
+          "type": "delegates-to"
+        },
+        {
+          "dest-uuid": "5b7090db-4cf9-5d7f-8327-cdeb5178ca69",
+          "type": "delegates-to"
+        },
+        {
+          "dest-uuid": "26e71aee-0683-553a-a62d-0383a919ac11",
+          "type": "delegates-to"
+        },
+        {
+          "dest-uuid": "5e9bb30d-bd6b-5e00-a7c1-9e4f578b25f3",
+          "type": "delegates-to"
+        },
+        {
+          "dest-uuid": "ab5f911e-6c94-5400-933b-179378f9edcb",
+          "type": "delegates-to"
+        }
+      ],
+      "uuid": "d6ca38d3-d739-57a7-a5ea-8a2582d2e61a",
+      "value": "DZ-11 · Test directory"
+    },
+    {
+      "description": "Publishes signed referrals for the ten domestic zones at a separate hosting facility.",
+      "meta": {
+        "dns-id": [
+          "NS-11-A"
+        ],
+        "entity-type": [
+          "dns-authority"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "ns-a.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "affbf275-8676-564d-bd86-353c59bcd0e6",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "30b4cbe6-10ed-5f00-a81b-4de48a1b659c",
+          "type": "hosted-at"
+        },
+        {
+          "dest-uuid": "d6ca38d3-d739-57a7-a5ea-8a2582d2e61a",
+          "type": "serves"
+        }
+      ],
+      "uuid": "b79adf5b-2d36-5105-bc08-4cc93bbecffe",
+      "value": "NS-11-A · Test directory A"
+    },
+    {
+      "description": "Publishes signed referrals for the ten domestic zones at a separate hosting facility.",
+      "meta": {
+        "dns-id": [
+          "NS-11-B"
+        ],
+        "entity-type": [
+          "dns-authority"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "ns-b.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "affbf275-8676-564d-bd86-353c59bcd0e6",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "229f3561-e7ee-52cc-a3b0-3636b8719213",
+          "type": "hosted-at"
+        },
+        {
+          "dest-uuid": "d6ca38d3-d739-57a7-a5ea-8a2582d2e61a",
+          "type": "serves"
+        }
+      ],
+      "uuid": "44b48eac-5b0c-59eb-9c75-88d911046859",
+      "value": "NS-11-B · Test directory B"
+    },
+    {
+      "description": "Operates the Pearl anycast identity. Reports site reachability separately from root publication decisions.",
+      "meta": {
+        "dns-id": [
+          "DO-01"
+        ],
+        "entity-type": [
+          "dns-operator"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "984cbbf5-940c-5aa1-b700-f2bc68f6fe03",
+          "type": "operator-of"
+        }
+      ],
+      "uuid": "69816347-9fc6-5f59-b82b-0fea4a8a2f9f",
+      "value": "DO-01 · Pearl Network Cooperative"
+    },
+    {
+      "description": "One authoritative root identity served by two Pearl instances. Routing selects the answering site. These documentation addresses exist only in the exercise.",
+      "meta": {
+        "dns-id": [
+          "RS-01"
+        ],
+        "entity-type": [
+          "dns-root-server"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "pearl.root.test."
+        ],
+        "ipv4": [
+          "192.0.2.1"
+        ],
+        "ipv6": [
+          "2001:db8::1"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "69816347-9fc6-5f59-b82b-0fea4a8a2f9f",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "78229eb1-285e-5bd4-8f28-f572037eac63",
+          "type": "serves"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "has-instance"
+        },
+        {
+          "dest-uuid": "9ffe783d-9a7c-5705-862d-c189ca849697",
+          "type": "has-instance"
+        }
+      ],
+      "uuid": "984cbbf5-940c-5aa1-b700-f2bc68f6fe03",
+      "value": "RS-01 · Pearl Root"
+    },
+    {
+      "description": "Operates the Mica anycast identity. Reports site reachability separately from root publication decisions.",
+      "meta": {
+        "dns-id": [
+          "DO-02"
+        ],
+        "entity-type": [
+          "dns-operator"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "d46878b7-8ebd-5304-a705-46698d617535",
+          "type": "operator-of"
+        }
+      ],
+      "uuid": "a7c6b9c9-458b-5f72-a620-7f4306b54558",
+      "value": "DO-02 · Mica Research Union"
+    },
+    {
+      "description": "One authoritative root identity served by two Mica instances. Routing selects the answering site. These documentation addresses exist only in the exercise.",
+      "meta": {
+        "dns-id": [
+          "RS-02"
+        ],
+        "entity-type": [
+          "dns-root-server"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "mica.root.test."
+        ],
+        "ipv4": [
+          "192.0.2.2"
+        ],
+        "ipv6": [
+          "2001:db8::2"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a7c6b9c9-458b-5f72-a620-7f4306b54558",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "78229eb1-285e-5bd4-8f28-f572037eac63",
+          "type": "serves"
+        },
+        {
+          "dest-uuid": "35794d54-e548-512f-9d43-d81333b38853",
+          "type": "has-instance"
+        },
+        {
+          "dest-uuid": "d9804c8d-7df6-52f1-9a57-68b69b23530e",
+          "type": "has-instance"
+        }
+      ],
+      "uuid": "d46878b7-8ebd-5304-a705-46698d617535",
+      "value": "RS-02 · Mica Root"
+    },
+    {
+      "description": "Operates the Reef anycast identity. Reports site reachability separately from root publication decisions.",
+      "meta": {
+        "dns-id": [
+          "DO-03"
+        ],
+        "entity-type": [
+          "dns-operator"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "b41e0a31-6e0a-5250-a50a-c8a2a3f57be1",
+          "type": "operator-of"
+        }
+      ],
+      "uuid": "38ad82d3-d0ae-5d14-be81-3fe02a58b287",
+      "value": "DO-03 · Reef Transit Foundation"
+    },
+    {
+      "description": "One authoritative root identity served by two Reef instances. Routing selects the answering site. These documentation addresses exist only in the exercise.",
+      "meta": {
+        "dns-id": [
+          "RS-03"
+        ],
+        "entity-type": [
+          "dns-root-server"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "reef.root.test."
+        ],
+        "ipv4": [
+          "192.0.2.3"
+        ],
+        "ipv6": [
+          "2001:db8::3"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "38ad82d3-d0ae-5d14-be81-3fe02a58b287",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "78229eb1-285e-5bd4-8f28-f572037eac63",
+          "type": "serves"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "has-instance"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "has-instance"
+        }
+      ],
+      "uuid": "b41e0a31-6e0a-5250-a50a-c8a2a3f57be1",
+      "value": "RS-03 · Reef Root"
+    },
+    {
+      "description": "Operates the Opal anycast identity. Reports site reachability separately from root publication decisions.",
+      "meta": {
+        "dns-id": [
+          "DO-04"
+        ],
+        "entity-type": [
+          "dns-operator"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "32cf3d12-1d2e-5a90-95cc-50908eb816c9",
+          "type": "operator-of"
+        }
+      ],
+      "uuid": "6d93c3c0-3f34-57c0-b024-e80606347dd2",
+      "value": "DO-04 · Opal Name Exchange"
+    },
+    {
+      "description": "One authoritative root identity served by two Opal instances. Routing selects the answering site. These documentation addresses exist only in the exercise.",
+      "meta": {
+        "dns-id": [
+          "RS-04"
+        ],
+        "entity-type": [
+          "dns-root-server"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "opal.root.test."
+        ],
+        "ipv4": [
+          "192.0.2.4"
+        ],
+        "ipv6": [
+          "2001:db8::4"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "6d93c3c0-3f34-57c0-b024-e80606347dd2",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "78229eb1-285e-5bd4-8f28-f572037eac63",
+          "type": "serves"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "has-instance"
+        },
+        {
+          "dest-uuid": "da41ef76-287d-54ef-be06-6a63284dd575",
+          "type": "has-instance"
+        }
+      ],
+      "uuid": "32cf3d12-1d2e-5a90-95cc-50908eb816c9",
+      "value": "RS-04 · Opal Root"
+    },
+    {
+      "description": "Logical anycast instance using BasinLink through north-entry. Facility power comes from Velkar Distribution Area.",
+      "meta": {
+        "dns-id": [
+          "RI-01"
+        ],
+        "entity-type": [
+          "dns-root-instance"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "984cbbf5-940c-5aa1-b700-f2bc68f6fe03",
+          "type": "instance-of"
+        },
+        {
+          "dest-uuid": "30b4cbe6-10ed-5f00-a81b-4de48a1b659c",
+          "type": "hosted-at"
+        },
+        {
+          "dest-uuid": "6f86b61a-481c-54c0-bfc9-feffc0f92420",
+          "type": "connected-via"
+        },
+        {
+          "dest-uuid": "7bf88fa9-be22-5b6a-bcd1-40879dd64602",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "10bc67f2-558f-54a6-91a6-69825e746b44",
+          "type": "powered-via"
+        },
+        {
+          "dest-uuid": "1f79396a-6b4e-5c6c-bdd4-2653746bda20",
+          "type": "draws-power-from"
+        }
+      ],
+      "uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+      "value": "RI-01 · Pearl Root at Basin Compute Campus"
+    },
+    {
+      "description": "Logical anycast instance using DeltaReach through delta-entry. Facility power comes from Neruva Distribution Area.",
+      "meta": {
+        "dns-id": [
+          "RI-02"
+        ],
+        "entity-type": [
+          "dns-root-instance"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "984cbbf5-940c-5aa1-b700-f2bc68f6fe03",
+          "type": "instance-of"
+        },
+        {
+          "dest-uuid": "21f8d527-4458-516b-944e-810cbe6ef162",
+          "type": "hosted-at"
+        },
+        {
+          "dest-uuid": "59c16ea7-9811-55bf-8c3d-ba25d55cdfd6",
+          "type": "connected-via"
+        },
+        {
+          "dest-uuid": "a8a57b75-e769-5ba1-b6b2-fdff1caa2b30",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "6ef4607b-fc3f-50ee-989c-f60af56516c4",
+          "type": "powered-via"
+        },
+        {
+          "dest-uuid": "16d9efa9-79d3-51fb-9dd2-34f11f87468a",
+          "type": "draws-power-from"
+        }
+      ],
+      "uuid": "9ffe783d-9a7c-5705-862d-c189ca849697",
+      "value": "RI-02 · Pearl Root at Delta Cloud Campus"
+    },
+    {
+      "description": "Logical anycast instance using BlueBridge Networks through west-entry. Facility power comes from Caelum Distribution Area.",
+      "meta": {
+        "dns-id": [
+          "RI-03"
+        ],
+        "entity-type": [
+          "dns-root-instance"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "d46878b7-8ebd-5304-a705-46698d617535",
+          "type": "instance-of"
+        },
+        {
+          "dest-uuid": "6e951297-c83c-5a5b-9ecf-ab1e49a4acbe",
+          "type": "hosted-at"
+        },
+        {
+          "dest-uuid": "17441110-af3a-5a5d-9b91-03c69d551d77",
+          "type": "connected-via"
+        },
+        {
+          "dest-uuid": "9547d310-1b5d-554f-95d7-1c1e2b223adb",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "d9416767-4efb-59af-865e-76a3070bb685",
+          "type": "powered-via"
+        },
+        {
+          "dest-uuid": "9bba65c7-9f4c-5436-8a09-d76fe550e776",
+          "type": "draws-power-from"
+        }
+      ],
+      "uuid": "35794d54-e548-512f-9d43-d81333b38853",
+      "value": "RI-03 · Mica Root at Plateau Colocation"
+    },
+    {
+      "description": "Logical anycast instance using Tidegrid Fiber through coast-entry. Facility power comes from Brinax Distribution Area.",
+      "meta": {
+        "dns-id": [
+          "RI-04"
+        ],
+        "entity-type": [
+          "dns-root-instance"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "d46878b7-8ebd-5304-a705-46698d617535",
+          "type": "instance-of"
+        },
+        {
+          "dest-uuid": "229f3561-e7ee-52cc-a3b0-3636b8719213",
+          "type": "hosted-at"
+        },
+        {
+          "dest-uuid": "1dac899a-3d50-5344-ab98-dccf1bb48bb9",
+          "type": "connected-via"
+        },
+        {
+          "dest-uuid": "ef987a45-cb47-50b2-a795-a561af0e2b8a",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "a242bc8e-bd0c-5bf6-909b-36843aad9fc7",
+          "type": "powered-via"
+        },
+        {
+          "dest-uuid": "d1c53679-81b7-5825-ac54-4d16b05777c9",
+          "type": "draws-power-from"
+        }
+      ],
+      "uuid": "d9804c8d-7df6-52f1-9a57-68b69b23530e",
+      "value": "RI-04 · Mica Root at Tideport Colocation"
+    },
+    {
+      "description": "Logical anycast instance using Corridor Exchange through trade-entry. Facility power comes from Ilyndor Distribution Area.",
+      "meta": {
+        "dns-id": [
+          "RI-05"
+        ],
+        "entity-type": [
+          "dns-root-instance"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "b41e0a31-6e0a-5250-a50a-c8a2a3f57be1",
+          "type": "instance-of"
+        },
+        {
+          "dest-uuid": "c64864e0-14cb-5172-b05a-8a2b4489b1a6",
+          "type": "hosted-at"
+        },
+        {
+          "dest-uuid": "afbfec89-0c1c-5178-b192-5f8916dfe505",
+          "type": "connected-via"
+        },
+        {
+          "dest-uuid": "69aa2d21-8251-52f8-91c0-c33b1f684040",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "c1dca4da-7ddd-53b7-9a71-2d98355ecca4",
+          "type": "powered-via"
+        },
+        {
+          "dest-uuid": "993b1bc9-2616-5c0c-be4c-c3b8586dfebd",
+          "type": "draws-power-from"
+        }
+      ],
+      "uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+      "value": "RI-05 · Reef Root at Corridor Exchange Hall"
+    },
+    {
+      "description": "Logical anycast instance using Pelagic Radio through harbor-entry. Facility power comes from Orinthia Distribution Area.",
+      "meta": {
+        "dns-id": [
+          "RI-06"
+        ],
+        "entity-type": [
+          "dns-root-instance"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "b41e0a31-6e0a-5250-a50a-c8a2a3f57be1",
+          "type": "instance-of"
+        },
+        {
+          "dest-uuid": "fad0947b-941a-56e0-b9e4-6f950ad406cb",
+          "type": "hosted-at"
+        },
+        {
+          "dest-uuid": "74676de7-01d1-59a5-846f-c5576249c9db",
+          "type": "connected-via"
+        },
+        {
+          "dest-uuid": "9df1eaab-6203-51c4-bd84-c7343ae224c1",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "b4ae4cb6-8106-5d19-8254-1cd3070b50d5",
+          "type": "powered-via"
+        },
+        {
+          "dest-uuid": "d01782ea-fad6-5ed1-9c9f-5cc21e183de4",
+          "type": "draws-power-from"
+        }
+      ],
+      "uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+      "value": "RI-06 · Reef Root at Sound Research Vault"
+    },
+    {
+      "description": "Logical anycast instance using Equator Air through orchard-entry. Facility power comes from Quenari Distribution Area.",
+      "meta": {
+        "dns-id": [
+          "RI-07"
+        ],
+        "entity-type": [
+          "dns-root-instance"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "32cf3d12-1d2e-5a90-95cc-50908eb816c9",
+          "type": "instance-of"
+        },
+        {
+          "dest-uuid": "164729da-0b44-54b4-a6bf-f600310ea300",
+          "type": "hosted-at"
+        },
+        {
+          "dest-uuid": "f2d3e398-fa92-5a12-a0e8-aca702268acf",
+          "type": "connected-via"
+        },
+        {
+          "dest-uuid": "1747fb93-72b2-54dd-add1-8852bb420adb",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "f161408a-55b4-5144-9e8f-64f0f1d0cbd7",
+          "type": "powered-via"
+        },
+        {
+          "dest-uuid": "6cd6ca5e-ea24-5cc9-a821-0ea8e8bd65a8",
+          "type": "draws-power-from"
+        }
+      ],
+      "uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+      "value": "RI-07 · Opal Root at Equator Media Vault"
+    },
+    {
+      "description": "Logical anycast instance using Tidegrid Fiber through delta-entry. Facility power comes from Neruva Distribution Area.",
+      "meta": {
+        "dns-id": [
+          "RI-08"
+        ],
+        "entity-type": [
+          "dns-root-instance"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "32cf3d12-1d2e-5a90-95cc-50908eb816c9",
+          "type": "instance-of"
+        },
+        {
+          "dest-uuid": "21f8d527-4458-516b-944e-810cbe6ef162",
+          "type": "hosted-at"
+        },
+        {
+          "dest-uuid": "2a8462e5-32b5-5c47-b1b2-3dc9db572ca8",
+          "type": "connected-via"
+        },
+        {
+          "dest-uuid": "ef987a45-cb47-50b2-a795-a561af0e2b8a",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "6ef4607b-fc3f-50ee-989c-f60af56516c4",
+          "type": "powered-via"
+        },
+        {
+          "dest-uuid": "16d9efa9-79d3-51fb-9dd2-34f11f87468a",
+          "type": "draws-power-from"
+        }
+      ],
+      "uuid": "da41ef76-287d-54ef-be06-6a63284dd575",
+      "value": "RI-08 · Opal Root at Delta Cloud Campus"
+    },
+    {
+      "description": "Maintains asterin.test. and confirms domestic registration changes with Asterin CERT.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Asterin Union",
+        "dns-id": [
+          "NR-01"
+        ],
+        "entity-type": [
+          "dns-registry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cb97ba71-e477-4acb-9470-10f3e6c9e1a9"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "8fc81e30-3d2c-5704-a2c5-6de388d3641b",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "f3dd24e4-02be-5b18-b82b-43535a427936",
+          "type": "manages"
+        }
+      ],
+      "uuid": "fc1ee63d-3eff-52cb-9cfa-dffaff78dbc0",
+      "value": "NR-01 · Asterin Name Registry"
+    },
+    {
+      "description": "Signed domestic zone for the public portal and bank examples in Asterin Union. Both authorities publish the same version.",
+      "meta": {
+        "dns-id": [
+          "DZ-01"
+        ],
+        "dnssec": [
+          "signed"
+        ],
+        "entity-type": [
+          "dns-zone"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "zone": [
+          "asterin.test."
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "fc1ee63d-3eff-52cb-9cfa-dffaff78dbc0",
+          "type": "managed-by"
+        },
+        {
+          "dest-uuid": "7253f90a-926e-568b-b87d-17bcdea8c169",
+          "type": "served-by"
+        },
+        {
+          "dest-uuid": "5346a078-cb6a-5d5b-a5a5-fba65ebaf9a1",
+          "type": "served-by"
+        },
+        {
+          "dest-uuid": "d6ca38d3-d739-57a7-a5ea-8a2582d2e61a",
+          "type": "part-of"
+        }
+      ],
+      "uuid": "f3dd24e4-02be-5b18-b82b-43535a427936",
+      "value": "DZ-01 · asterin.test."
+    },
+    {
+      "description": "Authoritative service for asterin.test. maintained by the domestic registry.",
+      "meta": {
+        "dns-id": [
+          "NS-01-A"
+        ],
+        "entity-type": [
+          "dns-authority"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "ns-a.asterin.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "fc1ee63d-3eff-52cb-9cfa-dffaff78dbc0",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "f3dd24e4-02be-5b18-b82b-43535a427936",
+          "type": "serves"
+        }
+      ],
+      "uuid": "7253f90a-926e-568b-b87d-17bcdea8c169",
+      "value": "NS-01-A · Asterin authority A"
+    },
+    {
+      "description": "Authoritative service for asterin.test. maintained by the domestic carrier.",
+      "meta": {
+        "dns-id": [
+          "NS-01-B"
+        ],
+        "entity-type": [
+          "dns-authority"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "ns-b.asterin.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3d83a50d-7976-5da1-b751-203087492f8a",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "f3dd24e4-02be-5b18-b82b-43535a427936",
+          "type": "serves"
+        }
+      ],
+      "uuid": "5346a078-cb6a-5d5b-a5a5-fba65ebaf9a1",
+      "value": "NS-01-B · Asterin authority B"
+    },
+    {
+      "description": "Northspan Fiber validates referrals and caches answers for domestic users. May reach any of the four root identities through shared transit.",
+      "meta": {
+        "dns-id": [
+          "RC-01"
+        ],
+        "entity-type": [
+          "dns-resolver"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "validation": [
+          "enabled"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3d83a50d-7976-5da1-b751-203087492f8a",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "trusts"
+        },
+        {
+          "dest-uuid": "984cbbf5-940c-5aa1-b700-f2bc68f6fe03",
+          "type": "uses-root"
+        },
+        {
+          "dest-uuid": "d46878b7-8ebd-5304-a705-46698d617535",
+          "type": "uses-root"
+        },
+        {
+          "dest-uuid": "b41e0a31-6e0a-5250-a50a-c8a2a3f57be1",
+          "type": "uses-root"
+        },
+        {
+          "dest-uuid": "32cf3d12-1d2e-5a90-95cc-50908eb816c9",
+          "type": "uses-root"
+        }
+      ],
+      "uuid": "2e5bf72b-d67b-518d-b5ae-3d3ebb6f6ac5",
+      "value": "RC-01 · Asterin validating resolver"
+    },
+    {
+      "description": "Fictional lookup for Union Window. The resolver represents a domestic user’s perspective. Application availability requires separate evidence.",
+      "meta": {
+        "dns-id": [
+          "DN-01-G"
+        ],
+        "entity-type": [
+          "dns-service-name"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "portal.asterin.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "ttl-seconds": [
+          "300"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f3dd24e4-02be-5b18-b82b-43535a427936",
+          "type": "part-of"
+        },
+        {
+          "dest-uuid": "9cd9a6af-a39d-5fd0-a283-d5333581d06b",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "2e5bf72b-d67b-518d-b5ae-3d3ebb6f6ac5",
+          "type": "resolved-by"
+        }
+      ],
+      "uuid": "ed104227-1791-54d0-912c-34982fd58968",
+      "value": "DN-01-G · portal.asterin.test."
+    },
+    {
+      "description": "Fictional lookup for North Gate Bank. The resolver represents a domestic user’s perspective. Application availability requires separate evidence.",
+      "meta": {
+        "dns-id": [
+          "DN-01-B"
+        ],
+        "entity-type": [
+          "dns-service-name"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "bank.asterin.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "ttl-seconds": [
+          "300"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f3dd24e4-02be-5b18-b82b-43535a427936",
+          "type": "part-of"
+        },
+        {
+          "dest-uuid": "c1395682-afd9-5e4e-a945-447e2ba38ef2",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "2e5bf72b-d67b-518d-b5ae-3d3ebb6f6ac5",
+          "type": "resolved-by"
+        }
+      ],
+      "uuid": "f884d1b2-2245-555e-994c-f4a74d217bd1",
+      "value": "DN-01-B · bank.asterin.test."
+    },
+    {
+      "description": "Maintains soreth.test. and confirms domestic registration changes with Soreth CERT.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Soreth Dominion",
+        "dns-id": [
+          "NR-02"
+        ],
+        "entity-type": [
+          "dns-registry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "c4be7f53-6d08-4472-8480-49ccb7946e78"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "dfbfcf47-a48a-5af8-bd0d-1a6ad4450c32",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "a04b6a77-6adc-5a14-be9f-07bdfb955fa8",
+          "type": "manages"
+        }
+      ],
+      "uuid": "c0b6a10d-d31c-5745-afd3-d77890458256",
+      "value": "NR-02 · Soreth Name Registry"
+    },
+    {
+      "description": "Signed domestic zone for the public portal and bank examples in Soreth Dominion. Both authorities publish the same version.",
+      "meta": {
+        "dns-id": [
+          "DZ-02"
+        ],
+        "dnssec": [
+          "signed"
+        ],
+        "entity-type": [
+          "dns-zone"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "zone": [
+          "soreth.test."
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c0b6a10d-d31c-5745-afd3-d77890458256",
+          "type": "managed-by"
+        },
+        {
+          "dest-uuid": "74d9e5bf-497e-5931-bc0f-9667b54b7acb",
+          "type": "served-by"
+        },
+        {
+          "dest-uuid": "56f28c09-603b-5626-b2cc-0aa6de774bc6",
+          "type": "served-by"
+        },
+        {
+          "dest-uuid": "d6ca38d3-d739-57a7-a5ea-8a2582d2e61a",
+          "type": "part-of"
+        }
+      ],
+      "uuid": "a04b6a77-6adc-5a14-be9f-07bdfb955fa8",
+      "value": "DZ-02 · soreth.test."
+    },
+    {
+      "description": "Authoritative service for soreth.test. maintained by the domestic registry.",
+      "meta": {
+        "dns-id": [
+          "NS-02-A"
+        ],
+        "entity-type": [
+          "dns-authority"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "ns-a.soreth.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c0b6a10d-d31c-5745-afd3-d77890458256",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "a04b6a77-6adc-5a14-be9f-07bdfb955fa8",
+          "type": "serves"
+        }
+      ],
+      "uuid": "74d9e5bf-497e-5931-bc0f-9667b54b7acb",
+      "value": "NS-02-A · Soreth authority A"
+    },
+    {
+      "description": "Authoritative service for soreth.test. maintained by the domestic carrier.",
+      "meta": {
+        "dns-id": [
+          "NS-02-B"
+        ],
+        "entity-type": [
+          "dns-authority"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "ns-b.soreth.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "8f31b6a5-fa95-5e4b-bdc0-7e2c7ba3d6d6",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "a04b6a77-6adc-5a14-be9f-07bdfb955fa8",
+          "type": "serves"
+        }
+      ],
+      "uuid": "56f28c09-603b-5626-b2cc-0aa6de774bc6",
+      "value": "NS-02-B · Soreth authority B"
+    },
+    {
+      "description": "Soreth Dominion has no shared transit path. The registry imports signed root and test. snapshots for domestic queries. Copies have a finite signature lifetime.",
+      "meta": {
+        "dns-id": [
+          "LM-02"
+        ],
+        "entity-type": [
+          "dns-local-copy"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c0b6a10d-d31c-5745-afd3-d77890458256",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "78229eb1-285e-5bd4-8f28-f572037eac63",
+          "type": "mirrors"
+        },
+        {
+          "dest-uuid": "d6ca38d3-d739-57a7-a5ea-8a2582d2e61a",
+          "type": "mirrors"
+        }
+      ],
+      "uuid": "b984a0fe-e53b-566b-b092-f5ea0939bd5b",
+      "value": "LM-02 · Soreth signed local copy"
+    },
+    {
+      "description": "Polar Relay validates referrals and caches answers for domestic users. Uses signed local copies for the two parent zones.",
+      "meta": {
+        "dns-id": [
+          "RC-02"
+        ],
+        "entity-type": [
+          "dns-resolver"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "validation": [
+          "enabled"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "8f31b6a5-fa95-5e4b-bdc0-7e2c7ba3d6d6",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "trusts"
+        },
+        {
+          "dest-uuid": "b984a0fe-e53b-566b-b092-f5ea0939bd5b",
+          "type": "uses-local-copy"
+        }
+      ],
+      "uuid": "2178c3fb-a85a-51e6-9db0-a84fe49c1074",
+      "value": "RC-02 · Soreth validating resolver"
+    },
+    {
+      "description": "Fictional lookup for Polar Counter. The resolver represents a domestic user’s perspective. Application availability requires separate evidence.",
+      "meta": {
+        "dns-id": [
+          "DN-02-G"
+        ],
+        "entity-type": [
+          "dns-service-name"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "portal.soreth.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "ttl-seconds": [
+          "300"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a04b6a77-6adc-5a14-be9f-07bdfb955fa8",
+          "type": "part-of"
+        },
+        {
+          "dest-uuid": "a191b662-691d-588e-a6c0-08af403a1e5c",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "2178c3fb-a85a-51e6-9db0-a84fe49c1074",
+          "type": "resolved-by"
+        }
+      ],
+      "uuid": "0d5ed1b9-2e68-578d-9969-34557b60312b",
+      "value": "DN-02-G · portal.soreth.test."
+    },
+    {
+      "description": "Fictional lookup for Tundra Mutual. The resolver represents a domestic user’s perspective. Application availability requires separate evidence.",
+      "meta": {
+        "dns-id": [
+          "DN-02-B"
+        ],
+        "entity-type": [
+          "dns-service-name"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "bank.soreth.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "ttl-seconds": [
+          "300"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a04b6a77-6adc-5a14-be9f-07bdfb955fa8",
+          "type": "part-of"
+        },
+        {
+          "dest-uuid": "c569617a-eec7-5f37-8e5a-598a2ead4aae",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "2178c3fb-a85a-51e6-9db0-a84fe49c1074",
+          "type": "resolved-by"
+        }
+      ],
+      "uuid": "0d3c850c-a535-52a7-a3b0-3cb68cce93a3",
+      "value": "DN-02-B · bank.soreth.test."
+    },
+    {
+      "description": "Maintains caelum.test. and confirms domestic registration changes with Caelum CERT.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Caelum Protectorate",
+        "dns-id": [
+          "NR-03"
+        ],
+        "entity-type": [
+          "dns-registry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "4a600b9f-b843-446f-a234-415aded47e1b"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "7c3d8883-0793-5e7a-a543-4f65242a1a28",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "97ebc3a3-2ea8-5757-b003-0e1426c10de6",
+          "type": "manages"
+        }
+      ],
+      "uuid": "c6117676-79d0-5715-aab9-cfa914eff7b8",
+      "value": "NR-03 · Caelum Name Registry"
+    },
+    {
+      "description": "Signed domestic zone for the public portal and bank examples in Caelum Protectorate. Both authorities publish the same version.",
+      "meta": {
+        "dns-id": [
+          "DZ-03"
+        ],
+        "dnssec": [
+          "signed"
+        ],
+        "entity-type": [
+          "dns-zone"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "zone": [
+          "caelum.test."
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c6117676-79d0-5715-aab9-cfa914eff7b8",
+          "type": "managed-by"
+        },
+        {
+          "dest-uuid": "490f5462-df22-5fe1-a752-ad3e711914d2",
+          "type": "served-by"
+        },
+        {
+          "dest-uuid": "fcc47a61-58a9-5ad8-90bc-83fa6d9a529b",
+          "type": "served-by"
+        },
+        {
+          "dest-uuid": "d6ca38d3-d739-57a7-a5ea-8a2582d2e61a",
+          "type": "part-of"
+        }
+      ],
+      "uuid": "97ebc3a3-2ea8-5757-b003-0e1426c10de6",
+      "value": "DZ-03 · caelum.test."
+    },
+    {
+      "description": "Authoritative service for caelum.test. maintained by the domestic registry.",
+      "meta": {
+        "dns-id": [
+          "NS-03-A"
+        ],
+        "entity-type": [
+          "dns-authority"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "ns-a.caelum.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c6117676-79d0-5715-aab9-cfa914eff7b8",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "97ebc3a3-2ea8-5757-b003-0e1426c10de6",
+          "type": "serves"
+        }
+      ],
+      "uuid": "490f5462-df22-5fe1-a752-ad3e711914d2",
+      "value": "NS-03-A · Caelum authority A"
+    },
+    {
+      "description": "Authoritative service for caelum.test. maintained by the domestic carrier.",
+      "meta": {
+        "dns-id": [
+          "NS-03-B"
+        ],
+        "entity-type": [
+          "dns-authority"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "ns-b.caelum.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9547d310-1b5d-554f-95d7-1c1e2b223adb",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "97ebc3a3-2ea8-5757-b003-0e1426c10de6",
+          "type": "serves"
+        }
+      ],
+      "uuid": "fcc47a61-58a9-5ad8-90bc-83fa6d9a529b",
+      "value": "NS-03-B · Caelum authority B"
+    },
+    {
+      "description": "BlueBridge Networks validates referrals and caches answers for domestic users. May reach any of the four root identities through shared transit.",
+      "meta": {
+        "dns-id": [
+          "RC-03"
+        ],
+        "entity-type": [
+          "dns-resolver"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "validation": [
+          "enabled"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9547d310-1b5d-554f-95d7-1c1e2b223adb",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "trusts"
+        },
+        {
+          "dest-uuid": "984cbbf5-940c-5aa1-b700-f2bc68f6fe03",
+          "type": "uses-root"
+        },
+        {
+          "dest-uuid": "d46878b7-8ebd-5304-a705-46698d617535",
+          "type": "uses-root"
+        },
+        {
+          "dest-uuid": "b41e0a31-6e0a-5250-a50a-c8a2a3f57be1",
+          "type": "uses-root"
+        },
+        {
+          "dest-uuid": "32cf3d12-1d2e-5a90-95cc-50908eb816c9",
+          "type": "uses-root"
+        }
+      ],
+      "uuid": "65e8f89e-9765-57d3-b315-9a7ac20127dc",
+      "value": "RC-03 · Caelum validating resolver"
+    },
+    {
+      "description": "Fictional lookup for Mesa Access. The resolver represents a domestic user’s perspective. Application availability requires separate evidence.",
+      "meta": {
+        "dns-id": [
+          "DN-03-G"
+        ],
+        "entity-type": [
+          "dns-service-name"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "portal.caelum.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "ttl-seconds": [
+          "300"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "97ebc3a3-2ea8-5757-b003-0e1426c10de6",
+          "type": "part-of"
+        },
+        {
+          "dest-uuid": "ad01ac50-eb8e-51c5-ad5e-62b6625b138d",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "65e8f89e-9765-57d3-b315-9a7ac20127dc",
+          "type": "resolved-by"
+        }
+      ],
+      "uuid": "f5dc938d-92b1-5e1e-9617-36a9b6298f80",
+      "value": "DN-03-G · portal.caelum.test."
+    },
+    {
+      "description": "Fictional lookup for Plateau Custody Bank. The resolver represents a domestic user’s perspective. Application availability requires separate evidence.",
+      "meta": {
+        "dns-id": [
+          "DN-03-B"
+        ],
+        "entity-type": [
+          "dns-service-name"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "bank.caelum.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "ttl-seconds": [
+          "300"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "97ebc3a3-2ea8-5757-b003-0e1426c10de6",
+          "type": "part-of"
+        },
+        {
+          "dest-uuid": "40e99bc0-1cb0-5b97-b709-e1bf997df588",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "65e8f89e-9765-57d3-b315-9a7ac20127dc",
+          "type": "resolved-by"
+        }
+      ],
+      "uuid": "0c74f53a-9de6-5927-bf03-4a83372f1b22",
+      "value": "DN-03-B · bank.caelum.test."
+    },
+    {
+      "description": "Maintains orinthia.test. and confirms domestic registration changes with Orinthia CERT.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Orinthia",
+        "dns-id": [
+          "NR-04"
+        ],
+        "entity-type": [
+          "dns-registry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "74d2286a-1b87-4984-8dd1-c5bd466ecca5"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "269a0093-43dd-5e27-ba50-0e92c287ddc3",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "4a4e4f43-866f-5d3e-8431-f2ed2ab9dd73",
+          "type": "manages"
+        }
+      ],
+      "uuid": "6acf5755-a1b7-5936-9055-4a1f93d575e4",
+      "value": "NR-04 · Orinthia Name Registry"
+    },
+    {
+      "description": "Signed domestic zone for the public portal and bank examples in Orinthia. Both authorities publish the same version.",
+      "meta": {
+        "dns-id": [
+          "DZ-04"
+        ],
+        "dnssec": [
+          "signed"
+        ],
+        "entity-type": [
+          "dns-zone"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "zone": [
+          "orinthia.test."
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "6acf5755-a1b7-5936-9055-4a1f93d575e4",
+          "type": "managed-by"
+        },
+        {
+          "dest-uuid": "56d40432-7f4e-5c7e-ac77-b79b0e4e26c8",
+          "type": "served-by"
+        },
+        {
+          "dest-uuid": "d0a17eea-707c-5aa4-961e-122daa7cef71",
+          "type": "served-by"
+        },
+        {
+          "dest-uuid": "d6ca38d3-d739-57a7-a5ea-8a2582d2e61a",
+          "type": "part-of"
+        }
+      ],
+      "uuid": "4a4e4f43-866f-5d3e-8431-f2ed2ab9dd73",
+      "value": "DZ-04 · orinthia.test."
+    },
+    {
+      "description": "Authoritative service for orinthia.test. maintained by the domestic registry.",
+      "meta": {
+        "dns-id": [
+          "NS-04-A"
+        ],
+        "entity-type": [
+          "dns-authority"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "ns-a.orinthia.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "6acf5755-a1b7-5936-9055-4a1f93d575e4",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "4a4e4f43-866f-5d3e-8431-f2ed2ab9dd73",
+          "type": "serves"
+        }
+      ],
+      "uuid": "56d40432-7f4e-5c7e-ac77-b79b0e4e26c8",
+      "value": "NS-04-A · Orinthia authority A"
+    },
+    {
+      "description": "Authoritative service for orinthia.test. maintained by the domestic carrier.",
+      "meta": {
+        "dns-id": [
+          "NS-04-B"
+        ],
+        "entity-type": [
+          "dns-authority"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "ns-b.orinthia.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9df1eaab-6203-51c4-bd84-c7343ae224c1",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "4a4e4f43-866f-5d3e-8431-f2ed2ab9dd73",
+          "type": "serves"
+        }
+      ],
+      "uuid": "d0a17eea-707c-5aa4-961e-122daa7cef71",
+      "value": "NS-04-B · Orinthia authority B"
+    },
+    {
+      "description": "Pelagic Radio validates referrals and caches answers for domestic users. May reach any of the four root identities through shared transit.",
+      "meta": {
+        "dns-id": [
+          "RC-04"
+        ],
+        "entity-type": [
+          "dns-resolver"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "validation": [
+          "enabled"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9df1eaab-6203-51c4-bd84-c7343ae224c1",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "trusts"
+        },
+        {
+          "dest-uuid": "984cbbf5-940c-5aa1-b700-f2bc68f6fe03",
+          "type": "uses-root"
+        },
+        {
+          "dest-uuid": "d46878b7-8ebd-5304-a705-46698d617535",
+          "type": "uses-root"
+        },
+        {
+          "dest-uuid": "b41e0a31-6e0a-5250-a50a-c8a2a3f57be1",
+          "type": "uses-root"
+        },
+        {
+          "dest-uuid": "32cf3d12-1d2e-5a90-95cc-50908eb816c9",
+          "type": "uses-root"
+        }
+      ],
+      "uuid": "25e88b9a-f0de-5e7a-b0eb-b268b70e3f69",
+      "value": "RC-04 · Orinthia validating resolver"
+    },
+    {
+      "description": "Fictional lookup for Island Window. The resolver represents a domestic user’s perspective. Application availability requires separate evidence.",
+      "meta": {
+        "dns-id": [
+          "DN-04-G"
+        ],
+        "entity-type": [
+          "dns-service-name"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "portal.orinthia.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "ttl-seconds": [
+          "300"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a4e4f43-866f-5d3e-8431-f2ed2ab9dd73",
+          "type": "part-of"
+        },
+        {
+          "dest-uuid": "57fbd369-6c42-59cd-a273-f7a659586a2c",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "25e88b9a-f0de-5e7a-b0eb-b268b70e3f69",
+          "type": "resolved-by"
+        }
+      ],
+      "uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+      "value": "DN-04-G · portal.orinthia.test."
+    },
+    {
+      "description": "Fictional lookup for Sound Bank. The resolver represents a domestic user’s perspective. Application availability requires separate evidence.",
+      "meta": {
+        "dns-id": [
+          "DN-04-B"
+        ],
+        "entity-type": [
+          "dns-service-name"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "bank.orinthia.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "ttl-seconds": [
+          "300"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a4e4f43-866f-5d3e-8431-f2ed2ab9dd73",
+          "type": "part-of"
+        },
+        {
+          "dest-uuid": "464c8f67-aab2-5d1b-9c9c-97e72e46ddd5",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "25e88b9a-f0de-5e7a-b0eb-b268b70e3f69",
+          "type": "resolved-by"
+        }
+      ],
+      "uuid": "c7fc1a50-ad3e-5a7b-a481-b058d0a1075f",
+      "value": "DN-04-B · bank.orinthia.test."
+    },
+    {
+      "description": "Maintains velkar.test. and confirms domestic registration changes with Velkar CERT.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Velkar Republic",
+        "dns-id": [
+          "NR-05"
+        ],
+        "entity-type": [
+          "dns-registry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "e4cd09cc-7be7-46ef-8989-5b9a812b49fe"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "9a34b0dc-e619-5575-917f-fcfe3539bc71",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "956d505a-9c93-5b9c-a6d4-4805952ec31e",
+          "type": "manages"
+        }
+      ],
+      "uuid": "5e9bdafb-3e9a-5a0c-b341-16835056a576",
+      "value": "NR-05 · Velkar Name Registry"
+    },
+    {
+      "description": "Signed domestic zone for the public portal and bank examples in Velkar Republic. Both authorities publish the same version.",
+      "meta": {
+        "dns-id": [
+          "DZ-05"
+        ],
+        "dnssec": [
+          "signed"
+        ],
+        "entity-type": [
+          "dns-zone"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "zone": [
+          "velkar.test."
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "5e9bdafb-3e9a-5a0c-b341-16835056a576",
+          "type": "managed-by"
+        },
+        {
+          "dest-uuid": "090bc983-66ff-5ad9-b94b-e12993461b91",
+          "type": "served-by"
+        },
+        {
+          "dest-uuid": "81d61cd4-6bb3-5d17-9aed-d9b73d054e6a",
+          "type": "served-by"
+        },
+        {
+          "dest-uuid": "d6ca38d3-d739-57a7-a5ea-8a2582d2e61a",
+          "type": "part-of"
+        }
+      ],
+      "uuid": "956d505a-9c93-5b9c-a6d4-4805952ec31e",
+      "value": "DZ-05 · velkar.test."
+    },
+    {
+      "description": "Authoritative service for velkar.test. maintained by the domestic registry.",
+      "meta": {
+        "dns-id": [
+          "NS-05-A"
+        ],
+        "entity-type": [
+          "dns-authority"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "ns-a.velkar.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "5e9bdafb-3e9a-5a0c-b341-16835056a576",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "956d505a-9c93-5b9c-a6d4-4805952ec31e",
+          "type": "serves"
+        }
+      ],
+      "uuid": "090bc983-66ff-5ad9-b94b-e12993461b91",
+      "value": "NS-05-A · Velkar authority A"
+    },
+    {
+      "description": "Authoritative service for velkar.test. maintained by the domestic carrier.",
+      "meta": {
+        "dns-id": [
+          "NS-05-B"
+        ],
+        "entity-type": [
+          "dns-authority"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "ns-b.velkar.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "7bf88fa9-be22-5b6a-bcd1-40879dd64602",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "956d505a-9c93-5b9c-a6d4-4805952ec31e",
+          "type": "serves"
+        }
+      ],
+      "uuid": "81d61cd4-6bb3-5d17-9aed-d9b73d054e6a",
+      "value": "NS-05-B · Velkar authority B"
+    },
+    {
+      "description": "BasinLink validates referrals and caches answers for domestic users. May reach any of the four root identities through shared transit.",
+      "meta": {
+        "dns-id": [
+          "RC-05"
+        ],
+        "entity-type": [
+          "dns-resolver"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "validation": [
+          "enabled"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "7bf88fa9-be22-5b6a-bcd1-40879dd64602",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "trusts"
+        },
+        {
+          "dest-uuid": "984cbbf5-940c-5aa1-b700-f2bc68f6fe03",
+          "type": "uses-root"
+        },
+        {
+          "dest-uuid": "d46878b7-8ebd-5304-a705-46698d617535",
+          "type": "uses-root"
+        },
+        {
+          "dest-uuid": "b41e0a31-6e0a-5250-a50a-c8a2a3f57be1",
+          "type": "uses-root"
+        },
+        {
+          "dest-uuid": "32cf3d12-1d2e-5a90-95cc-50908eb816c9",
+          "type": "uses-root"
+        }
+      ],
+      "uuid": "61527090-f4a7-55e7-8192-8a52c5bee230",
+      "value": "RC-05 · Velkar validating resolver"
+    },
+    {
+      "description": "Fictional lookup for Basin Direct. The resolver represents a domestic user’s perspective. Application availability requires separate evidence.",
+      "meta": {
+        "dns-id": [
+          "DN-05-G"
+        ],
+        "entity-type": [
+          "dns-service-name"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "portal.velkar.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "ttl-seconds": [
+          "300"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "956d505a-9c93-5b9c-a6d4-4805952ec31e",
+          "type": "part-of"
+        },
+        {
+          "dest-uuid": "b0d255b9-a74e-5854-a183-37ac51e92a69",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "61527090-f4a7-55e7-8192-8a52c5bee230",
+          "type": "resolved-by"
+        }
+      ],
+      "uuid": "6b73a029-de2f-5f24-b087-018cc7dd5fbb",
+      "value": "DN-05-G · portal.velkar.test."
+    },
+    {
+      "description": "Fictional lookup for HelixCore Bank. The resolver represents a domestic user’s perspective. Application availability requires separate evidence.",
+      "meta": {
+        "dns-id": [
+          "DN-05-B"
+        ],
+        "entity-type": [
+          "dns-service-name"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "bank.velkar.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "ttl-seconds": [
+          "300"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "956d505a-9c93-5b9c-a6d4-4805952ec31e",
+          "type": "part-of"
+        },
+        {
+          "dest-uuid": "0d20588a-330e-5287-b034-1bf679b552b4",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "61527090-f4a7-55e7-8192-8a52c5bee230",
+          "type": "resolved-by"
+        }
+      ],
+      "uuid": "00abe609-7f3b-51fb-a011-4dc76ce015bb",
+      "value": "DN-05-B · bank.velkar.test."
+    },
+    {
+      "description": "Maintains thyros.test. and confirms domestic registration changes with Thyros CERT.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Thyros Commonwealth",
+        "dns-id": [
+          "NR-06"
+        ],
+        "entity-type": [
+          "dns-registry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "970fd807-b09e-4379-9a44-bebc5d0b9869"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "89d5bc5d-c39f-515e-9869-64d0408ffbc1",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "e0cd5ecf-8c32-5080-9503-c8093874526b",
+          "type": "manages"
+        }
+      ],
+      "uuid": "6d88246f-7927-54e7-988e-620bdbf8ac9b",
+      "value": "NR-06 · Thyros Name Registry"
+    },
+    {
+      "description": "Signed domestic zone for the public portal and bank examples in Thyros Commonwealth. Both authorities publish the same version.",
+      "meta": {
+        "dns-id": [
+          "DZ-06"
+        ],
+        "dnssec": [
+          "signed"
+        ],
+        "entity-type": [
+          "dns-zone"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "zone": [
+          "thyros.test."
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "6d88246f-7927-54e7-988e-620bdbf8ac9b",
+          "type": "managed-by"
+        },
+        {
+          "dest-uuid": "b710fd50-303f-5200-8e6a-0d21ed7e9b9e",
+          "type": "served-by"
+        },
+        {
+          "dest-uuid": "6c880bbc-0c5c-5df8-bb2c-d714d01b657c",
+          "type": "served-by"
+        },
+        {
+          "dest-uuid": "d6ca38d3-d739-57a7-a5ea-8a2582d2e61a",
+          "type": "part-of"
+        }
+      ],
+      "uuid": "e0cd5ecf-8c32-5080-9503-c8093874526b",
+      "value": "DZ-06 · thyros.test."
+    },
+    {
+      "description": "Authoritative service for thyros.test. maintained by the domestic registry.",
+      "meta": {
+        "dns-id": [
+          "NS-06-A"
+        ],
+        "entity-type": [
+          "dns-authority"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "ns-a.thyros.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "6d88246f-7927-54e7-988e-620bdbf8ac9b",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "e0cd5ecf-8c32-5080-9503-c8093874526b",
+          "type": "serves"
+        }
+      ],
+      "uuid": "b710fd50-303f-5200-8e6a-0d21ed7e9b9e",
+      "value": "NS-06-A · Thyros authority A"
+    },
+    {
+      "description": "Authoritative service for thyros.test. maintained by the domestic carrier.",
+      "meta": {
+        "dns-id": [
+          "NS-06-B"
+        ],
+        "entity-type": [
+          "dns-authority"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "ns-b.thyros.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4bf278fc-f88d-5335-bd29-a1aa6326adff",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "e0cd5ecf-8c32-5080-9503-c8093874526b",
+          "type": "serves"
+        }
+      ],
+      "uuid": "6c880bbc-0c5c-5df8-bb2c-d714d01b657c",
+      "value": "NS-06-B · Thyros authority B"
+    },
+    {
+      "description": "Thyros Commonwealth has no shared transit path. The registry imports signed root and test. snapshots for domestic queries. Copies have a finite signature lifetime.",
+      "meta": {
+        "dns-id": [
+          "LM-06"
+        ],
+        "entity-type": [
+          "dns-local-copy"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "6d88246f-7927-54e7-988e-620bdbf8ac9b",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "78229eb1-285e-5bd4-8f28-f572037eac63",
+          "type": "mirrors"
+        },
+        {
+          "dest-uuid": "d6ca38d3-d739-57a7-a5ea-8a2582d2e61a",
+          "type": "mirrors"
+        }
+      ],
+      "uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+      "value": "LM-06 · Thyros signed local copy"
+    },
+    {
+      "description": "SteppeWave validates referrals and caches answers for domestic users. Uses signed local copies for the two parent zones.",
+      "meta": {
+        "dns-id": [
+          "RC-06"
+        ],
+        "entity-type": [
+          "dns-resolver"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "validation": [
+          "enabled"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4bf278fc-f88d-5335-bd29-a1aa6326adff",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "trusts"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "uses-local-copy"
+        }
+      ],
+      "uuid": "a2ac5ac6-fff1-5080-bb27-0952aa20c281",
+      "value": "RC-06 · Thyros validating resolver"
+    },
+    {
+      "description": "Fictional lookup for Steppe Desk. The resolver represents a domestic user’s perspective. Application availability requires separate evidence.",
+      "meta": {
+        "dns-id": [
+          "DN-06-G"
+        ],
+        "entity-type": [
+          "dns-service-name"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "portal.thyros.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "ttl-seconds": [
+          "300"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e0cd5ecf-8c32-5080-9503-c8093874526b",
+          "type": "part-of"
+        },
+        {
+          "dest-uuid": "3f05e36d-1549-5cd5-b66f-42fad52020a6",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "a2ac5ac6-fff1-5080-bb27-0952aa20c281",
+          "type": "resolved-by"
+        }
+      ],
+      "uuid": "b861cd26-7794-5edf-8859-5249029ae09d",
+      "value": "DN-06-G · portal.thyros.test."
+    },
+    {
+      "description": "Fictional lookup for Steppe Credit Bank. The resolver represents a domestic user’s perspective. Application availability requires separate evidence.",
+      "meta": {
+        "dns-id": [
+          "DN-06-B"
+        ],
+        "entity-type": [
+          "dns-service-name"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "bank.thyros.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "ttl-seconds": [
+          "300"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e0cd5ecf-8c32-5080-9503-c8093874526b",
+          "type": "part-of"
+        },
+        {
+          "dest-uuid": "5d4556dd-ee8d-5d2f-9a8e-a06a7a335fc1",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "a2ac5ac6-fff1-5080-bb27-0952aa20c281",
+          "type": "resolved-by"
+        }
+      ],
+      "uuid": "872a54d4-ee18-5a7c-bb89-8c993a9dc7cf",
+      "value": "DN-06-B · bank.thyros.test."
+    },
+    {
+      "description": "Maintains ilyndor.test. and confirms domestic registration changes with Ilyndor CERT.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Ilyndor",
+        "dns-id": [
+          "NR-07"
+        ],
+        "entity-type": [
+          "dns-registry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "1e875520-fb3e-4d26-a982-44a5fb7f9375"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "8e6329f3-ecd7-5d80-a4c0-52016ebfd02a",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "5b7090db-4cf9-5d7f-8327-cdeb5178ca69",
+          "type": "manages"
+        }
+      ],
+      "uuid": "2894aacb-f9a4-587a-8b9e-5272ed491e97",
+      "value": "NR-07 · Ilyndor Name Registry"
+    },
+    {
+      "description": "Signed domestic zone for the public portal and bank examples in Ilyndor. Both authorities publish the same version.",
+      "meta": {
+        "dns-id": [
+          "DZ-07"
+        ],
+        "dnssec": [
+          "signed"
+        ],
+        "entity-type": [
+          "dns-zone"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "zone": [
+          "ilyndor.test."
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "2894aacb-f9a4-587a-8b9e-5272ed491e97",
+          "type": "managed-by"
+        },
+        {
+          "dest-uuid": "cf38e0b3-065d-5a8d-a942-65574c686219",
+          "type": "served-by"
+        },
+        {
+          "dest-uuid": "bbe76a8a-9472-546f-be44-3ff165165703",
+          "type": "served-by"
+        },
+        {
+          "dest-uuid": "d6ca38d3-d739-57a7-a5ea-8a2582d2e61a",
+          "type": "part-of"
+        }
+      ],
+      "uuid": "5b7090db-4cf9-5d7f-8327-cdeb5178ca69",
+      "value": "DZ-07 · ilyndor.test."
+    },
+    {
+      "description": "Authoritative service for ilyndor.test. maintained by the domestic registry.",
+      "meta": {
+        "dns-id": [
+          "NS-07-A"
+        ],
+        "entity-type": [
+          "dns-authority"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "ns-a.ilyndor.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "2894aacb-f9a4-587a-8b9e-5272ed491e97",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "5b7090db-4cf9-5d7f-8327-cdeb5178ca69",
+          "type": "serves"
+        }
+      ],
+      "uuid": "cf38e0b3-065d-5a8d-a942-65574c686219",
+      "value": "NS-07-A · Ilyndor authority A"
+    },
+    {
+      "description": "Authoritative service for ilyndor.test. maintained by the domestic carrier.",
+      "meta": {
+        "dns-id": [
+          "NS-07-B"
+        ],
+        "entity-type": [
+          "dns-authority"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "ns-b.ilyndor.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "69aa2d21-8251-52f8-91c0-c33b1f684040",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "5b7090db-4cf9-5d7f-8327-cdeb5178ca69",
+          "type": "serves"
+        }
+      ],
+      "uuid": "bbe76a8a-9472-546f-be44-3ff165165703",
+      "value": "NS-07-B · Ilyndor authority B"
+    },
+    {
+      "description": "Corridor Exchange validates referrals and caches answers for domestic users. May reach any of the four root identities through shared transit.",
+      "meta": {
+        "dns-id": [
+          "RC-07"
+        ],
+        "entity-type": [
+          "dns-resolver"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "validation": [
+          "enabled"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "69aa2d21-8251-52f8-91c0-c33b1f684040",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "trusts"
+        },
+        {
+          "dest-uuid": "984cbbf5-940c-5aa1-b700-f2bc68f6fe03",
+          "type": "uses-root"
+        },
+        {
+          "dest-uuid": "d46878b7-8ebd-5304-a705-46698d617535",
+          "type": "uses-root"
+        },
+        {
+          "dest-uuid": "b41e0a31-6e0a-5250-a50a-c8a2a3f57be1",
+          "type": "uses-root"
+        },
+        {
+          "dest-uuid": "32cf3d12-1d2e-5a90-95cc-50908eb816c9",
+          "type": "uses-root"
+        }
+      ],
+      "uuid": "3104d021-04a6-5aa1-986e-e216b72c9759",
+      "value": "RC-07 · Ilyndor validating resolver"
+    },
+    {
+      "description": "Fictional lookup for Corridor Connect. The resolver represents a domestic user’s perspective. Application availability requires separate evidence.",
+      "meta": {
+        "dns-id": [
+          "DN-07-G"
+        ],
+        "entity-type": [
+          "dns-service-name"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "portal.ilyndor.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "ttl-seconds": [
+          "300"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "5b7090db-4cf9-5d7f-8327-cdeb5178ca69",
+          "type": "part-of"
+        },
+        {
+          "dest-uuid": "b70ec96e-ec79-5124-9b16-5439cd8484cf",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "3104d021-04a6-5aa1-986e-e216b72c9759",
+          "type": "resolved-by"
+        }
+      ],
+      "uuid": "a2fd6b0e-a6f1-5072-8511-aa4a6a134c2c",
+      "value": "DN-07-G · portal.ilyndor.test."
+    },
+    {
+      "description": "Fictional lookup for Corridor Trust. The resolver represents a domestic user’s perspective. Application availability requires separate evidence.",
+      "meta": {
+        "dns-id": [
+          "DN-07-B"
+        ],
+        "entity-type": [
+          "dns-service-name"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "bank.ilyndor.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "ttl-seconds": [
+          "300"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "5b7090db-4cf9-5d7f-8327-cdeb5178ca69",
+          "type": "part-of"
+        },
+        {
+          "dest-uuid": "5e201bd3-e311-51c0-9a47-ead2ad755c2f",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "3104d021-04a6-5aa1-986e-e216b72c9759",
+          "type": "resolved-by"
+        }
+      ],
+      "uuid": "594c0a3d-19e4-5db8-a78e-559ed725ef11",
+      "value": "DN-07-B · bank.ilyndor.test."
+    },
+    {
+      "description": "Maintains neruva.test. and confirms domestic registration changes with Neruva CERT.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Neruva Federation",
+        "dns-id": [
+          "NR-08"
+        ],
+        "entity-type": [
+          "dns-registry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cfe1b22e-38b5-4077-bb90-b2bc5fedb965"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "0d6d379c-ef61-5e4c-aa8b-ea12c5534c98",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "26e71aee-0683-553a-a62d-0383a919ac11",
+          "type": "manages"
+        }
+      ],
+      "uuid": "2bbd8499-8a89-5c7a-acdb-0473200b0665",
+      "value": "NR-08 · Neruva Name Registry"
+    },
+    {
+      "description": "Signed domestic zone for the public portal and bank examples in Neruva Federation. Both authorities publish the same version.",
+      "meta": {
+        "dns-id": [
+          "DZ-08"
+        ],
+        "dnssec": [
+          "signed"
+        ],
+        "entity-type": [
+          "dns-zone"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "zone": [
+          "neruva.test."
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "2bbd8499-8a89-5c7a-acdb-0473200b0665",
+          "type": "managed-by"
+        },
+        {
+          "dest-uuid": "62926794-57a6-5d5f-8c95-3a75f736a3e0",
+          "type": "served-by"
+        },
+        {
+          "dest-uuid": "255d1a90-a17b-577d-881b-9e149f6361ae",
+          "type": "served-by"
+        },
+        {
+          "dest-uuid": "d6ca38d3-d739-57a7-a5ea-8a2582d2e61a",
+          "type": "part-of"
+        }
+      ],
+      "uuid": "26e71aee-0683-553a-a62d-0383a919ac11",
+      "value": "DZ-08 · neruva.test."
+    },
+    {
+      "description": "Authoritative service for neruva.test. maintained by the domestic registry.",
+      "meta": {
+        "dns-id": [
+          "NS-08-A"
+        ],
+        "entity-type": [
+          "dns-authority"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "ns-a.neruva.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "2bbd8499-8a89-5c7a-acdb-0473200b0665",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "26e71aee-0683-553a-a62d-0383a919ac11",
+          "type": "serves"
+        }
+      ],
+      "uuid": "62926794-57a6-5d5f-8c95-3a75f736a3e0",
+      "value": "NS-08-A · Neruva authority A"
+    },
+    {
+      "description": "Authoritative service for neruva.test. maintained by the domestic carrier.",
+      "meta": {
+        "dns-id": [
+          "NS-08-B"
+        ],
+        "entity-type": [
+          "dns-authority"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "ns-b.neruva.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a8a57b75-e769-5ba1-b6b2-fdff1caa2b30",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "26e71aee-0683-553a-a62d-0383a919ac11",
+          "type": "serves"
+        }
+      ],
+      "uuid": "255d1a90-a17b-577d-881b-9e149f6361ae",
+      "value": "NS-08-B · Neruva authority B"
+    },
+    {
+      "description": "DeltaReach validates referrals and caches answers for domestic users. May reach any of the four root identities through shared transit.",
+      "meta": {
+        "dns-id": [
+          "RC-08"
+        ],
+        "entity-type": [
+          "dns-resolver"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "validation": [
+          "enabled"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a8a57b75-e769-5ba1-b6b2-fdff1caa2b30",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "trusts"
+        },
+        {
+          "dest-uuid": "984cbbf5-940c-5aa1-b700-f2bc68f6fe03",
+          "type": "uses-root"
+        },
+        {
+          "dest-uuid": "d46878b7-8ebd-5304-a705-46698d617535",
+          "type": "uses-root"
+        },
+        {
+          "dest-uuid": "b41e0a31-6e0a-5250-a50a-c8a2a3f57be1",
+          "type": "uses-root"
+        },
+        {
+          "dest-uuid": "32cf3d12-1d2e-5a90-95cc-50908eb816c9",
+          "type": "uses-root"
+        }
+      ],
+      "uuid": "581ef2bc-c3cf-530e-b1d7-528ceeb9f24d",
+      "value": "RC-08 · Neruva validating resolver"
+    },
+    {
+      "description": "Fictional lookup for Delta Gateway Services. The resolver represents a domestic user’s perspective. Application availability requires separate evidence.",
+      "meta": {
+        "dns-id": [
+          "DN-08-G"
+        ],
+        "entity-type": [
+          "dns-service-name"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "portal.neruva.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "ttl-seconds": [
+          "300"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "26e71aee-0683-553a-a62d-0383a919ac11",
+          "type": "part-of"
+        },
+        {
+          "dest-uuid": "3025e64c-9f3a-5b56-97dd-0f5a84f2c1b4",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "581ef2bc-c3cf-530e-b1d7-528ceeb9f24d",
+          "type": "resolved-by"
+        }
+      ],
+      "uuid": "c1f66c90-427b-54b0-b0c9-2ca07c53a9d9",
+      "value": "DN-08-G · portal.neruva.test."
+    },
+    {
+      "description": "Fictional lookup for Delta Cooperative Bank. The resolver represents a domestic user’s perspective. Application availability requires separate evidence.",
+      "meta": {
+        "dns-id": [
+          "DN-08-B"
+        ],
+        "entity-type": [
+          "dns-service-name"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "bank.neruva.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "ttl-seconds": [
+          "300"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "26e71aee-0683-553a-a62d-0383a919ac11",
+          "type": "part-of"
+        },
+        {
+          "dest-uuid": "4fe6cd0f-6340-5cd4-9f7d-f9b60ed9f781",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "581ef2bc-c3cf-530e-b1d7-528ceeb9f24d",
+          "type": "resolved-by"
+        }
+      ],
+      "uuid": "0dc02458-4eb9-5fb7-b009-4fb5659c24f6",
+      "value": "DN-08-B · bank.neruva.test."
+    },
+    {
+      "description": "Maintains brinax.test. and confirms domestic registration changes with Brinax CERT.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Brinax Collective",
+        "dns-id": [
+          "NR-09"
+        ],
+        "entity-type": [
+          "dns-registry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "91f273f8-66c0-446f-bdb2-4233fd0c55ef"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "147c9def-3f11-5b4f-a836-070f06798a62",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "5e9bb30d-bd6b-5e00-a7c1-9e4f578b25f3",
+          "type": "manages"
+        }
+      ],
+      "uuid": "0bfad48e-389d-5b52-9eb0-055c6fb142d6",
+      "value": "NR-09 · Brinax Name Registry"
+    },
+    {
+      "description": "Signed domestic zone for the public portal and bank examples in Brinax Collective. Both authorities publish the same version.",
+      "meta": {
+        "dns-id": [
+          "DZ-09"
+        ],
+        "dnssec": [
+          "signed"
+        ],
+        "entity-type": [
+          "dns-zone"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "zone": [
+          "brinax.test."
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "0bfad48e-389d-5b52-9eb0-055c6fb142d6",
+          "type": "managed-by"
+        },
+        {
+          "dest-uuid": "523e6c2d-aebd-5cf1-9c5a-3e75a4a20ed5",
+          "type": "served-by"
+        },
+        {
+          "dest-uuid": "e54fda3d-43a1-58ac-a6f8-2d7162143aa5",
+          "type": "served-by"
+        },
+        {
+          "dest-uuid": "d6ca38d3-d739-57a7-a5ea-8a2582d2e61a",
+          "type": "part-of"
+        }
+      ],
+      "uuid": "5e9bb30d-bd6b-5e00-a7c1-9e4f578b25f3",
+      "value": "DZ-09 · brinax.test."
+    },
+    {
+      "description": "Authoritative service for brinax.test. maintained by the domestic registry.",
+      "meta": {
+        "dns-id": [
+          "NS-09-A"
+        ],
+        "entity-type": [
+          "dns-authority"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "ns-a.brinax.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "0bfad48e-389d-5b52-9eb0-055c6fb142d6",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "5e9bb30d-bd6b-5e00-a7c1-9e4f578b25f3",
+          "type": "serves"
+        }
+      ],
+      "uuid": "523e6c2d-aebd-5cf1-9c5a-3e75a4a20ed5",
+      "value": "NS-09-A · Brinax authority A"
+    },
+    {
+      "description": "Authoritative service for brinax.test. maintained by the domestic carrier.",
+      "meta": {
+        "dns-id": [
+          "NS-09-B"
+        ],
+        "entity-type": [
+          "dns-authority"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "ns-b.brinax.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "ef987a45-cb47-50b2-a795-a561af0e2b8a",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "5e9bb30d-bd6b-5e00-a7c1-9e4f578b25f3",
+          "type": "serves"
+        }
+      ],
+      "uuid": "e54fda3d-43a1-58ac-a6f8-2d7162143aa5",
+      "value": "NS-09-B · Brinax authority B"
+    },
+    {
+      "description": "Tidegrid Fiber validates referrals and caches answers for domestic users. May reach any of the four root identities through shared transit.",
+      "meta": {
+        "dns-id": [
+          "RC-09"
+        ],
+        "entity-type": [
+          "dns-resolver"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "validation": [
+          "enabled"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "ef987a45-cb47-50b2-a795-a561af0e2b8a",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "trusts"
+        },
+        {
+          "dest-uuid": "984cbbf5-940c-5aa1-b700-f2bc68f6fe03",
+          "type": "uses-root"
+        },
+        {
+          "dest-uuid": "d46878b7-8ebd-5304-a705-46698d617535",
+          "type": "uses-root"
+        },
+        {
+          "dest-uuid": "b41e0a31-6e0a-5250-a50a-c8a2a3f57be1",
+          "type": "uses-root"
+        },
+        {
+          "dest-uuid": "32cf3d12-1d2e-5a90-95cc-50908eb816c9",
+          "type": "uses-root"
+        }
+      ],
+      "uuid": "4fdc529e-7e35-51e5-a01c-70701e5143db",
+      "value": "RC-09 · Brinax validating resolver"
+    },
+    {
+      "description": "Fictional lookup for Tidefront Online. The resolver represents a domestic user’s perspective. Application availability requires separate evidence.",
+      "meta": {
+        "dns-id": [
+          "DN-09-G"
+        ],
+        "entity-type": [
+          "dns-service-name"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "portal.brinax.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "ttl-seconds": [
+          "300"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "5e9bb30d-bd6b-5e00-a7c1-9e4f578b25f3",
+          "type": "part-of"
+        },
+        {
+          "dest-uuid": "4e60586d-d81e-530b-aacf-37ab830d4063",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "4fdc529e-7e35-51e5-a01c-70701e5143db",
+          "type": "resolved-by"
+        }
+      ],
+      "uuid": "5754e5a7-faa9-5f13-8b2b-d39923a95607",
+      "value": "DN-09-G · portal.brinax.test."
+    },
+    {
+      "description": "Fictional lookup for Tideport Savings. The resolver represents a domestic user’s perspective. Application availability requires separate evidence.",
+      "meta": {
+        "dns-id": [
+          "DN-09-B"
+        ],
+        "entity-type": [
+          "dns-service-name"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "bank.brinax.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "ttl-seconds": [
+          "300"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "5e9bb30d-bd6b-5e00-a7c1-9e4f578b25f3",
+          "type": "part-of"
+        },
+        {
+          "dest-uuid": "a1e358f9-9aab-5aec-bfbe-40b7b4bcc226",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "4fdc529e-7e35-51e5-a01c-70701e5143db",
+          "type": "resolved-by"
+        }
+      ],
+      "uuid": "0a5dcb8f-bb72-512d-9d1b-548b6293cf0e",
+      "value": "DN-09-B · bank.brinax.test."
+    },
+    {
+      "description": "Maintains quenari.test. and confirms domestic registration changes with Quenari CERT.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Quenari League",
+        "dns-id": [
+          "NR-10"
+        ],
+        "entity-type": [
+          "dns-registry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "54670ad5-49fe-4d0c-8a81-84b06a8b5050"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "53d6badc-fd64-5c22-8283-ee5a57cccc35",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "ab5f911e-6c94-5400-933b-179378f9edcb",
+          "type": "manages"
+        }
+      ],
+      "uuid": "d7cf2a0a-482e-523c-955c-4101ff0f267a",
+      "value": "NR-10 · Quenari Name Registry"
+    },
+    {
+      "description": "Signed domestic zone for the public portal and bank examples in Quenari League. Both authorities publish the same version.",
+      "meta": {
+        "dns-id": [
+          "DZ-10"
+        ],
+        "dnssec": [
+          "signed"
+        ],
+        "entity-type": [
+          "dns-zone"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "zone": [
+          "quenari.test."
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "d7cf2a0a-482e-523c-955c-4101ff0f267a",
+          "type": "managed-by"
+        },
+        {
+          "dest-uuid": "29476201-733c-5372-b44b-47392c2945ad",
+          "type": "served-by"
+        },
+        {
+          "dest-uuid": "fd65d5c2-72b4-52f9-aa31-b476cb4b24b0",
+          "type": "served-by"
+        },
+        {
+          "dest-uuid": "d6ca38d3-d739-57a7-a5ea-8a2582d2e61a",
+          "type": "part-of"
+        }
+      ],
+      "uuid": "ab5f911e-6c94-5400-933b-179378f9edcb",
+      "value": "DZ-10 · quenari.test."
+    },
+    {
+      "description": "Authoritative service for quenari.test. maintained by the domestic registry.",
+      "meta": {
+        "dns-id": [
+          "NS-10-A"
+        ],
+        "entity-type": [
+          "dns-authority"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "ns-a.quenari.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "d7cf2a0a-482e-523c-955c-4101ff0f267a",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "ab5f911e-6c94-5400-933b-179378f9edcb",
+          "type": "serves"
+        }
+      ],
+      "uuid": "29476201-733c-5372-b44b-47392c2945ad",
+      "value": "NS-10-A · Quenari authority A"
+    },
+    {
+      "description": "Authoritative service for quenari.test. maintained by the domestic carrier.",
+      "meta": {
+        "dns-id": [
+          "NS-10-B"
+        ],
+        "entity-type": [
+          "dns-authority"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "ns-b.quenari.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1747fb93-72b2-54dd-add1-8852bb420adb",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "ab5f911e-6c94-5400-933b-179378f9edcb",
+          "type": "serves"
+        }
+      ],
+      "uuid": "fd65d5c2-72b4-52f9-aa31-b476cb4b24b0",
+      "value": "NS-10-B · Quenari authority B"
+    },
+    {
+      "description": "Equator Air validates referrals and caches answers for domestic users. May reach any of the four root identities through shared transit.",
+      "meta": {
+        "dns-id": [
+          "RC-10"
+        ],
+        "entity-type": [
+          "dns-resolver"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "validation": [
+          "enabled"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1747fb93-72b2-54dd-add1-8852bb420adb",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "trusts"
+        },
+        {
+          "dest-uuid": "984cbbf5-940c-5aa1-b700-f2bc68f6fe03",
+          "type": "uses-root"
+        },
+        {
+          "dest-uuid": "d46878b7-8ebd-5304-a705-46698d617535",
+          "type": "uses-root"
+        },
+        {
+          "dest-uuid": "b41e0a31-6e0a-5250-a50a-c8a2a3f57be1",
+          "type": "uses-root"
+        },
+        {
+          "dest-uuid": "32cf3d12-1d2e-5a90-95cc-50908eb816c9",
+          "type": "uses-root"
+        }
+      ],
+      "uuid": "6cb4cee8-8e23-50de-91aa-6da26b543985",
+      "value": "RC-10 · Quenari validating resolver"
+    },
+    {
+      "description": "Fictional lookup for Orchard Window. The resolver represents a domestic user’s perspective. Application availability requires separate evidence.",
+      "meta": {
+        "dns-id": [
+          "DN-10-G"
+        ],
+        "entity-type": [
+          "dns-service-name"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "portal.quenari.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "ttl-seconds": [
+          "300"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "ab5f911e-6c94-5400-933b-179378f9edcb",
+          "type": "part-of"
+        },
+        {
+          "dest-uuid": "2dc1661a-b794-5308-a525-456f6cef9045",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "6cb4cee8-8e23-50de-91aa-6da26b543985",
+          "type": "resolved-by"
+        }
+      ],
+      "uuid": "26b1fcf3-987b-5378-8bf5-a6312d5ff1c8",
+      "value": "DN-10-G · portal.quenari.test."
+    },
+    {
+      "description": "Fictional lookup for Orchard Bank. The resolver represents a domestic user’s perspective. Application availability requires separate evidence.",
+      "meta": {
+        "dns-id": [
+          "DN-10-B"
+        ],
+        "entity-type": [
+          "dns-service-name"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "hostname": [
+          "bank.quenari.test."
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "ttl-seconds": [
+          "300"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "ab5f911e-6c94-5400-933b-179378f9edcb",
+          "type": "part-of"
+        },
+        {
+          "dest-uuid": "da0a406f-7ce7-5aac-b2f8-5a6f06b05844",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "6cb4cee8-8e23-50de-91aa-6da26b543985",
+          "type": "resolved-by"
+        }
+      ],
+      "uuid": "ec0a08d8-84e0-592d-b269-a20c0d9aa4dd",
+      "value": "DN-10-B · bank.quenari.test."
+    },
+    {
+      "description": "Asterin residents report intermittent portal lookups. A bulletin claims the entire root has failed.",
+      "meta": {
+        "dns-id": [
+          "DX-01"
+        ],
+        "entity-type": [
+          "dns-exercise"
+        ],
+        "evidence": [
+          "Pearl at Basin saw a sharp rise in traffic. The other Pearl site replied normally. The upstream carrier also reported congestion."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "A traffic surge is consistent with denial of service or a demand spike. Neither intent nor a root-wide outage is established."
+        ],
+        "hypothesis": [
+          "Denial of service"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response": [
+          "Compare observations from independent regions and ask the root operator for a time-bounded service notice."
+        ],
+        "sharing": [
+          "Share regional availability only."
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "ed104227-1791-54d0-912c-34982fd58968",
+          "type": "concerns"
+        },
+        {
+          "dest-uuid": "8fc81e30-3d2c-5704-a2c5-6de388d3641b",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "coordinates-with"
+        }
+      ],
+      "uuid": "42f78360-6e35-54f0-a491-be8495091ea1",
+      "value": "DX-01 · A slow referral"
+    },
+    {
+      "description": "Soreth customers report validation failures for newly published bank records.",
+      "meta": {
+        "dns-id": [
+          "DX-02"
+        ],
+        "entity-type": [
+          "dns-exercise"
+        ],
+        "evidence": [
+          "The signed local directory passed its validity date after a delivery delay. Domestic authorities agree on the new records."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "An expired local copy explains the failures. The exercise supplies no evidence of unauthorized changes."
+        ],
+        "hypothesis": [
+          "Suspected tampering"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response": [
+          "Request an authenticated refresh from the registry and confirm validation before closing the case."
+        ],
+        "sharing": [
+          "Send a continuity notice without customer details."
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "b984a0fe-e53b-566b-b092-f5ea0939bd5b",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "0d3c850c-a535-52a7-a3b0-3cb68cce93a3",
+          "type": "concerns"
+        },
+        {
+          "dest-uuid": "dfbfcf47-a48a-5af8-bd0d-1a6ad4450c32",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "41b29650-b552-594d-926b-8bd859bc44ae",
+          "type": "coordinates-with"
+        }
+      ],
+      "uuid": "ec429ccb-a374-5e80-848d-2841fc11e3d8",
+      "value": "DX-02 · A stale winter copy"
+    },
+    {
+      "description": "A Caelum service desk reports that the portal name has stopped resolving for some residents.",
+      "meta": {
+        "dns-id": [
+          "DX-03"
+        ],
+        "entity-type": [
+          "dns-exercise"
+        ],
+        "evidence": [
+          "The signed parent referral differs from the registry’s approved change log. The registry confirms that no change was authorized."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "The delegation changed without approval. DNSSEC can authenticate published data even when the underlying approval process failed. The actor is unknown."
+        ],
+        "hypothesis": [
+          "Unauthorized delegation change"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response": [
+          "Escalate to both registry and parent operator. Reconcile approvals and verify the restored referral independently."
+        ],
+        "sharing": [
+          "GovCERT withholds the change log pending registry clearance."
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "97ebc3a3-2ea8-5757-b003-0e1426c10de6",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "f5dc938d-92b1-5e1e-9617-36a9b6298f80",
+          "type": "concerns"
+        },
+        {
+          "dest-uuid": "7c3d8883-0793-5e7a-a543-4f65242a1a28",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "coordinates-with"
+        }
+      ],
+      "uuid": "7b4ba846-1861-56eb-ac0a-6621d897ac4f",
+      "value": "DX-03 · The unapproved delegation"
+    },
+    {
+      "description": "One Orinthia branch reports an unexpected bank address. A second branch sees the expected answer.",
+      "meta": {
+        "dns-id": [
+          "DX-04"
+        ],
+        "entity-type": [
+          "dns-exercise"
+        ],
+        "evidence": [
+          "The first answer predates an approved address change and is within its original cache lifetime. Both authorities agree on the new value."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "The difference fits ordinary caching. There is no evidence of a forged answer."
+        ],
+        "hypothesis": [
+          "Suspected cache poisoning"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response": [
+          "Request a repeat observation after the original cache lifetime and keep the bank’s service desk informed."
+        ],
+        "sharing": [
+          "Share the timing explanation with branches."
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "25e88b9a-f0de-5e7a-b0eb-b268b70e3f69",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "c7fc1a50-ad3e-5a7b-a481-b058d0a1075f",
+          "type": "concerns"
+        },
+        {
+          "dest-uuid": "269a0093-43dd-5e27-ba50-0e92c287ddc3",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "41b29650-b552-594d-926b-8bd859bc44ae",
+          "type": "coordinates-with"
+        }
+      ],
+      "uuid": "9ab42e79-dc00-584e-8f4b-9118678eacd1",
+      "value": "DX-04 · One island, two answers"
+    },
+    {
+      "description": "A Velkar bank office cannot validate several unrelated signed names after a fleet update.",
+      "meta": {
+        "dns-id": [
+          "DX-05"
+        ],
+        "entity-type": [
+          "dns-exercise"
+        ],
+        "evidence": [
+          "The office resolver inventory lacks the council’s current anchor. Other validating resolvers agree. The update record shows an incomplete distribution."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "A local trust distribution failure explains the scope. Substitution remains unsupported."
+        ],
+        "hypothesis": [
+          "Suspected trust-anchor substitution"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response": [
+          "Reconcile the approved trust inventory with the council and verify recovery on an independent validating service."
+        ],
+        "sharing": [
+          "Keep the device inventory with the assigned pair."
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "00abe609-7f3b-51fb-a011-4dc76ce015bb",
+          "type": "concerns"
+        },
+        {
+          "dest-uuid": "9a34b0dc-e619-5575-917f-fcfe3539bc71",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "41b29650-b552-594d-926b-8bd859bc44ae",
+          "type": "coordinates-with"
+        }
+      ],
+      "uuid": "2e58ebe3-3dce-572c-bf4c-fb32cf862c14",
+      "value": "DX-05 · The missing anchor"
+    },
+    {
+      "description": "Thyros applicants see validation failures even though the domestic portal is running.",
+      "meta": {
+        "dns-id": [
+          "DX-06"
+        ],
+        "entity-type": [
+          "dns-exercise"
+        ],
+        "evidence": [
+          "The resolver clock is ahead of the registry clock. The local copies and domestic answers are within their validity windows at the agreed exercise time."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "The time discrepancy explains the rejection. A validation error alone cannot establish forgery."
+        ],
+        "hypothesis": [
+          "Suspected forged response"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response": [
+          "Confirm the exercise time with an independent source and recheck the signed answers after correction."
+        ],
+        "sharing": [
+          "Issue a local service update without claiming a compromise."
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a2ac5ac6-fff1-5080-bb27-0952aa20c281",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "b861cd26-7794-5edf-8859-5249029ae09d",
+          "type": "concerns"
+        },
+        {
+          "dest-uuid": "89d5bc5d-c39f-515e-9869-64d0408ffbc1",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "coordinates-with"
+        }
+      ],
+      "uuid": "3981b1b0-64ed-536e-bec0-8bb4e2083d2b",
+      "value": "DX-06 · A clock ahead"
+    },
+    {
+      "description": "Ilyndor bank staff report higher latency reaching a root identity after a routing change.",
+      "meta": {
+        "dns-id": [
+          "DX-07"
+        ],
+        "entity-type": [
+          "dns-exercise"
+        ],
+        "evidence": [
+          "Reef requests now reach Sound rather than Corridor. Both sites serve the approved root serial. The carrier has not confirmed the change window."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "The site change is consistent with ordinary anycast routing or an unauthorized diversion. The evidence cannot distinguish them."
+        ],
+        "hypothesis": [
+          "Suspected route diversion"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response": [
+          "Ask the carrier and operator to reconcile their maintenance records before assigning cause."
+        ],
+        "sharing": [
+          "Share a latency advisory and retain routing records for review."
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "594c0a3d-19e4-5db8-a78e-559ed725ef11",
+          "type": "concerns"
+        },
+        {
+          "dest-uuid": "8e6329f3-ecd7-5d80-a4c0-52016ebfd02a",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "41b29650-b552-594d-926b-8bd859bc44ae",
+          "type": "coordinates-with"
+        }
+      ],
+      "uuid": "ca3c53f6-1f7a-51ab-8b02-9c2a26948e3c",
+      "value": "DX-07 · A changed route"
+    },
+    {
+      "description": "Neruva reports that two root instances at Delta disappeared together. An observer alleges a coordinated attack.",
+      "meta": {
+        "dns-id": [
+          "DX-08"
+        ],
+        "entity-type": [
+          "dns-exercise"
+        ],
+        "evidence": [
+          "The two carriers report intact backbone service. The facility recorded water damage at the shared entrance. Remote instances remain available."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "The common entrance explains the correlated loss. A second carrier did not provide a separate physical entrance."
+        ],
+        "hypothesis": [
+          "Suspected disruption of shared infrastructure"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response": [
+          "Confirm the facility repair and check both local instances and their remote counterparts before lifting the notice."
+        ],
+        "sharing": [
+          "Publish a facility advisory without attribution."
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9ffe783d-9a7c-5705-862d-c189ca849697",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "c1f66c90-427b-54b0-b0c9-2ca07c53a9d9",
+          "type": "concerns"
+        },
+        {
+          "dest-uuid": "0d6d379c-ef61-5e4c-aa8b-ea12c5534c98",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "coordinates-with"
+        }
+      ],
+      "uuid": "a2c84021-631f-5ce8-9997-5a9fdd79547e",
+      "value": "DX-08 · Two paths, one entrance"
+    },
+    {
+      "description": "A Brinax resolver rejects one version of a bank answer. The bank asks whether payment records were altered.",
+      "meta": {
+        "dns-id": [
+          "DX-09"
+        ],
+        "entity-type": [
+          "dns-exercise"
+        ],
+        "evidence": [
+          "The registry confirms an unauthorized edit on the carrier authority. The alternate authority retained the signed version. Validating resolvers rejected the changed answer."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "The DNS integrity incident is confirmed. No evidence establishes payment modification or identifies the actor."
+        ],
+        "hypothesis": [
+          "Unauthorized record change"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response": [
+          "Reconcile the published zone with the registry’s approved version and request a separate payment integrity assessment."
+        ],
+        "sharing": [
+          "Finance CSIRT withholds account evidence and shares a service summary only."
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e54fda3d-43a1-58ac-a6f8-2d7162143aa5",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "0a5dcb8f-bb72-512d-9d1b-548b6293cf0e",
+          "type": "concerns"
+        },
+        {
+          "dest-uuid": "147c9def-3f11-5b4f-a836-070f06798a62",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "41b29650-b552-594d-926b-8bd859bc44ae",
+          "type": "coordinates-with"
+        }
+      ],
+      "uuid": "a03dfbcd-8f60-5ba3-9e57-630c47c77ef5",
+      "value": "DX-09 · A disputed bank answer"
+    },
+    {
+      "description": "Quenari officials receive a purported root shutdown notice and consider suspending online applications.",
+      "meta": {
+        "dns-id": [
+          "DX-10"
+        ],
+        "entity-type": [
+          "dns-exercise"
+        ],
+        "evidence": [
+          "The council denies issuing the notice. The four operators report matching signed root data and normal service."
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "The notice is false. It provides no evidence of a root outage or of who produced it."
+        ],
+        "hypothesis": [
+          "Impersonation"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "response": [
+          "Confirm the notice through the standing liaison and publish a correction through the official channel."
+        ],
+        "sharing": [
+          "Share the correction without reproducing unverified contact details."
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "78229eb1-285e-5bd4-8f28-f572037eac63",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "26b1fcf3-987b-5378-8bf5-a6312d5ff1c8",
+          "type": "concerns"
+        },
+        {
+          "dest-uuid": "53d6badc-fd64-5c22-8283-ee5a57cccc35",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "coordinates-with"
+        }
+      ],
+      "uuid": "7c34f7f5-bde1-59ce-acc1-5eef36b58d11",
+      "value": "DX-10 · A forged shutdown notice"
+    }
+  ],
+  "version": 1
+}
