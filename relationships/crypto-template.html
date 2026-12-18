@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nacre · Cryptocurrency casebook</title>
+<link rel="stylesheet" href="../scripts/browser-footer.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#163448;background:#f0f5f8;font:16px/1.5 system-ui,sans-serif}
+header{background:#102334;color:white;padding:22px max(3%,(100% - 1460px)/2)}
+header b,label,dt{font-size:.8rem;letter-spacing:.07em;text-transform:uppercase;font-weight:700}
+header b{color:#89e3cc}
+h1,h2,h3,p,dl,dd{margin:0}
+h1{font-size:clamp(1.7rem,3vw,2.1rem);margin:.12em 0}
+h2{font-size:1.27rem}h3{font-size:1.05rem}
+main{width:min(94%,1460px);margin:18px auto 36px}
+a{color:#08635c;font-weight:600}
+form,article,aside,.file{background:white;border:1px solid #cad7df;border-radius:10px;padding:16px}
+form{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+label{flex:1;min-width:min(100%,165px)}
+select,button{font:400 1rem system-ui;cursor:pointer;border:1px solid #afc3cf;color:inherit;background:white;border-radius:5px;padding:9px}
+select{display:block;width:100%;margin-top:5px;min-height:43px}
+:focus-visible{outline:3px solid #d27b12;outline-offset:2px}
+#caption,nav{margin:14px 0}
+.layout{display:grid;grid-template-columns: minmax(240px,1fr) minmax(0,3fr);gap:16px;align-items:start}
+aside{padding:7px}
+aside button{display:block;width:100%;text-align:left;border:0;border-left:4px solid transparent;border-radius:3px;padding:12px}
+aside button:hover{background:#f0f5f8}
+aside button[aria-pressed=true]{background:#dff4ef;border-color:#14665f}
+aside span{display:block;font-size:.88rem;margin-top:3px}
+#match{background:#e8eff6;padding:14px;margin:14px 0;border-radius:6px}
+#match.same{background:#dff4ef;color:#0c584e}
+#match strong{display:block;font-size:1.15rem}
+.files{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.file{border-top:4px solid #315d8b}
+.file:last-child{border-top-color:#71497e}
+dt{margin-top:12px;color:#51677a}
+.file p,article>p{margin-top:9px}
+.note{margin-top:16px;font-size:.93rem}
+@media(max-width:980px){.layout{grid-template-columns:1fr}aside:not([hidden]){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}}
+@media(max-width:690px){.files{grid-template-columns:1fr}article{padding:10px}.file{padding:12px}}
+</style>
+</head>
+<body>
+<header>
+<b>Synthetic Exercise World / Cryptocurrencies</b>
+<h1>Cryptocurrency casebook</h1>
+<p>Compare a ransomware demand with a bank review at the same exchange. Check the wallet IDs before linking the evidence.</p>
+</header>
+<main>
+<form id="filters">
+<label>Demand currency<select id="currency"><option value="">All currencies</option></select></label>
+<label>Payment<select id="payment"><option value="">All outcomes</option><option value="paid">Paid</option><option value="unpaid">Unpaid</option><option value="disputed">Disputed</option></select></label>
+<label>Wallet comparison<select id="wallet"><option value="">All comparisons</option><option value="same">Same wallet</option><option value="different">Different wallets</option></select></label>
+<label>Laundering finding<select id="finding"><option value="">All findings</option><option value="confirmed">Confirmed</option><option value="under review">Under review</option><option value="excluded">Excluded</option></select></label>
+<button type="reset">Reset</button>
+</form>
+<p id="caption" role="status"></p>
+<div class="layout">
+<aside id="cases" aria-label="Ransomware demands by exchange"></aside>
+<article id="record" aria-live="polite" tabindex="-1"></article>
+</div>
+<p class="note">All identities and currencies are fictional. Wallet IDs are exercise labels. These public files include facilitator findings.</p>
+<nav><a href="crypto.svg">Printable chart</a> · <a href="finance.html?view=aml">Bank reviews</a> · <a href="explorer.html?extension=cryptocurrencies">Relationships</a> · <a href="pivotick.html?extension=cryptocurrencies">Open in Pivotick</a></nav>
+</main>
+<footer class="nacre-footer">
+  <div class="nacre-context">
+    <strong>Cryptocurrency casebook</strong>
+    <span>Compare payments, attribution and laundering findings across Nacre exchanges.</span>
+    <a data-book="extensions/cryptocurrencies/index.html" href="https://misp.github.io/Synthetic-Exercise-World-Format/extensions/cryptocurrencies/index.html">Read the guide</a>
+  </div>
+  <div class="nacre-project">
+    <a href="https://github.com/MISP/Synthetic-Exercise-World-Format">Synthetic Exercise World on GitHub</a>
+    <span>Fictional exercise data · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>
+  </div>
+</footer>
+<script src="../scripts/browser-footer.js"></script>
+<script type="application/json" id="data"><!-- DATA --></script>
+<script>
+const el = id => document.getElementById(id);
+const data = JSON.parse(el("data").textContent);
+const list = el("cases"), record = el("record");
+function append(parent, tag, text) {
+  const node = document.createElement(tag);
+  if (text) node.textContent = text;
+  parent.append(node);
+  return node;
+}
+function field(parent, title, value) {
+  append(parent, "dt", title);
+  append(parent, "dd", value);
+}
+for (const [symbol, name] of new Map(data.map(r => [r.destination.symbol, r.destination.currency]))) {
+  el("currency").add(new Option(name + " (" + symbol + ")", symbol));
+}
+function show(r, button) {
+  list.querySelector('[aria-pressed="true"]')?.setAttribute("aria-pressed", "false");
+  button.setAttribute("aria-pressed", "true");
+  record.replaceChildren();
+  append(record, "h2", r.exchange + " · " + r.country);
+  append(record, "p", r.bank + " · " + r.authority);
+  append(record, "p", "Listed currencies · " + r.listings.join(" / "));
+  const match = append(record, "div");
+  match.id = "match";
+  match.classList.toggle("same", r.same);
+  append(match, "strong", r.same ? "Same wallet · " + r.destination.code :
+    "Different wallets · " + r.destination.code + " and " + r.reviewedWallet.code);
+  append(match, "span", r.same ? "Both files cite this wallet. The bank finding does not trace a specific payment." :
+    "The exchange appears in both files. The bank reviewed a separate wallet.");
+  const files = append(record, "div");
+  files.className = "files";
+  const left = append(files, "section");
+  left.className = "file";
+  append(left, "h3", r.demand);
+  const payment = append(left, "dl");
+  field(payment, "Demand · " + r.date, r.requested + " " + r.destination.symbol + " · " + r.state);
+  field(payment, "Destination", r.destination.name);
+  if (r.receipt) {
+    field(payment, "Payer", r.receipt.sender);
+    field(payment, r.receipt.name, r.receipt.amount + " " + r.destination.symbol + " settled on " + r.receipt.date);
+  } else field(payment, "Settlement", "No confirmed payment");
+  field(payment, "Demand attribution", r.actor + " · " + r.attribution);
+  append(left, "p", r.evidence);
+  const right = append(files, "section");
+  right.className = "file";
+  append(right, "h3", r.review);
+  const review = append(right, "dl");
+  field(review, "Wallet review · " + r.reviewed, r.bankFile);
+  field(review, "Wallet reviewed", r.reviewedWallet.name + " (" + r.reviewedWallet.symbol + ")");
+  field(review, "Money laundering", r.group + " · " + r.finding);
+  append(right, "p", r.notes);
+  append(right, "p", "Exercise audience · Reporting bank and regulator");
+}
+function render() {
+  const matches = (id, value) => !el(id).value || el(id).value === value;
+  const rows = data.filter(r => matches("currency",r.destination.symbol) && matches("payment",r.state)
+    && matches("wallet",r.same ? "same" : "different") && matches("finding",r.finding));
+  el("caption").textContent = rows.length ? rows.length + " of " + data.length + " comparisons · Select a demand to inspect both files." :
+    "No matches. Change a filter or reset the casebook.";
+  list.replaceChildren();
+  record.replaceChildren();
+  list.hidden = record.hidden = !rows.length;
+  for (const row of rows) {
+    const button = append(list, "button");
+    append(button, "strong", row.demand);
+    append(button, "span", row.exchange + " · " + row.state);
+    button.setAttribute("aria-pressed", "false");
+    button.setAttribute("aria-controls", "record");
+    button.onclick = () => {
+      show(row, button);
+      if (matchMedia("(max-width:980px)").matches) record.focus();
+    };
+    if (row === rows[0]) show(row, button);
+  }
+}
+el("filters").onchange = render;
+el("filters").onreset = () => setTimeout(render, 0);
+render();
+</script>
+</body>
+</html>

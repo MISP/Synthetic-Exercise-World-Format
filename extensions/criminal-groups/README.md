@@ -57,6 +57,8 @@ A draft alert merges both Silver Mantis profiles, lists Fairbank Growers as an i
 
 The [financial reviews](../financial-institutions/README.md#review-a-laundering-referral) examine all six groups. Compare the bank findings with the registry cases. A finding of identity fraud can coexist with an exclusion from a money laundering inquiry.
 
+The [cryptocurrency casebook](../cryptocurrencies/README.md) compares these partnerships with demand attribution and bank findings. In the Loom Studio case, check which wallet the bank actually reviewed.
+
 ## MISP Galaxy
 
 Load the [Galaxy definition](galaxies/exercise-world-criminal-groups.json) and [cluster collection](clusters/exercise-world-criminal-groups.json) under `exercise-world-criminal-groups` alongside the eight collections linked above. The 16 records use `meta.group-record-id` for the printed identifier and `meta.entity-type` for the record type. Resolve relationships by destination UUID.

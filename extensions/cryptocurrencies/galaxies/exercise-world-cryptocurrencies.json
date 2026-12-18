@@ -1,0 +1,9 @@
+{
+  "description": "Fictional cryptocurrencies, exchanges, wallets and ransomware payment records for Nacre. Compare payment evidence and actor attribution with separate money laundering reviews.",
+  "icon": "coins",
+  "name": "Synthetic Exercise World - Cryptocurrencies",
+  "namespace": "misp",
+  "type": "exercise-world-cryptocurrencies",
+  "uuid": "4c5b135b-5fab-5a5a-b58f-1f63c901c203",
+  "version": 1
+}

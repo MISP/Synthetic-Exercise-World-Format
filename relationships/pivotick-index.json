@@ -52,6 +52,10 @@
       "name": "Criminal groups",
       "url": "../extensions/criminal-groups/clusters/exercise-world-criminal-groups.json"
     },
+    "exercise-world-cryptocurrencies": {
+      "name": "Cryptocurrencies",
+      "url": "../extensions/cryptocurrencies/clusters/exercise-world-cryptocurrencies.json"
+    },
     "exercise-world-cti-reports": {
       "name": "CTI reports",
       "url": "../extensions/cti-reports/clusters/exercise-world-cti-reports.json"
@@ -173,6 +177,6 @@
       "url": "attack.json"
     }
   },
-  "records": 1353,
-  "relationships": 6696
+  "records": 1389,
+  "relationships": 6802
 }

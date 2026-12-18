@@ -840,6 +840,58 @@ class RelationshipTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "identifies"):
             generate.check_finance(entries, nodes, edges, metadata)
 
+    def test_crypto_comparisons(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        views = generate.crypto_views(data)
+        rows = json.loads(views["crypto.html"].split('id="data">')[1].split('</script>')[0])
+        chart = list(ElementTree.fromstring(views["crypto.svg"]).itertext())
+        self.assertEqual(len(rows), 6)
+        self.assertEqual({r["destination"]["code"] for r in rows if r["same"]}, {"CW-01", "CW-03", "CW-05"})
+        self.assertEqual(Counter(r["state"] for r in rows), {"paid": 3, "unpaid": 2, "disputed": 1})
+        self.assertEqual({r["destination"]["symbol"]: r["receipt"]["amount"] for r in rows if r["receipt"]},
+                         {"NSHG": "84", "NKLF": "120", "NRLS": "72"})
+        for row in rows:
+            self.assertIn(row["demand"], chart)
+            self.assertIn(row["actor"], chart)
+            self.assertIn(row["group"], chart)
+            self.assertEqual(bool(row["receipt"]), row["state"] == "paid")
+        studio = next(r for r in rows if r["demand"].startswith("RD-06"))
+        self.assertEqual((studio["state"], studio["attribution"], studio["same"]), ("paid", "excluded", False))
+
+    def test_crypto_evidence_errors(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        metadata = {}
+        for collection, _, _, cluster in generate.collections(generate.ROOT):
+            metadata.update({obj["uuid"]: obj.get("meta", {}) for obj in cluster["values"]})
+            if collection == generate.CRYPTO:
+                entries = cluster["values"]
+        nodes, edges = data["nodes"], set(data["edges"])
+        ids = {n["code"]: uid for uid, n in nodes.items() if n["group"] in
+               {generate.CRYPTO, generate.CRIME, generate.FINANCE}}
+        for src, role, old, new, error in (
+                ("EX-01", "regulated-by", "FR-10", "FR-05", "jurisdiction"),
+                ("CW-01", "uses", "CC-01", "CC-03", "currency unavailable"),
+                ("CW-10", "uses", "CC-01", "CC-02", "payer currency"),
+                ("RP-01", "sends-to", "CW-01", "CW-02", "settlement evidence"),
+                ("WR-01", "identifies", "CG-01", "CG-03", "bank review"),
+                ("WR-01", "based-on", "AM-01", "AM-03", "bank review")):
+            with self.subTest(src=src, role=role):
+                changed = edges.copy()
+                changed.remove((ids[src], role, ids[old]))
+                changed.add((ids[src], role, ids[new]))
+                with self.assertRaisesRegex(ValueError, error):
+                    generate.check_crypto(entries, nodes, changed, metadata)
+        for code, field, value, error in (
+                ("RD-04", "payment-status", "paid", "payment status"),
+                ("RD-06", "attribution", "confirmed", "relationships"),
+                ("RP-01", "settlement-date", "2025-10-01", "settlement evidence"),
+                ("RP-03", "settled-units", "121", "settlement evidence"),
+                ("WR-06", "review-date", "2025-11-01", "bank review")):
+            uid = ids[code]
+            changed = {**metadata, uid: {**metadata[uid], field: [value]}}
+            with self.subTest(code=code, field=field), self.assertRaisesRegex(ValueError, error):
+                generate.check_crypto(entries, nodes, edges, changed)
+
     def test_pivotick_index(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
         index = generate.pivotick_index(data)

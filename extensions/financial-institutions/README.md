@@ -49,6 +49,8 @@ Use `identifies` for a confirmed finding, `suspected-link` for an open question 
 
 **Facilitator check.** Select **Restricted AML reviews** on 16 November. Sound Bank sends AM-03 to the Orinthia Financial Authority. Keep the court decision out of the RidgePay bulletin. All exercise files are public. The views simulate these audiences and provide no access controls.
 
+The [cryptocurrency casebook](../../relationships/crypto.html) pairs each bank review with a ransomware demand at the same exchange. Check the [wallet IDs](../cryptocurrencies/README.md#read-the-two-files) before connecting the evidence.
+
 ## MISP Galaxy
 
 [Galaxy definition](galaxies/exercise-world-financial-institutions.json) · [Cluster records](clusters/exercise-world-financial-institutions.json) · [Relationship guide](../../relationships/README.md#financial-institutions)

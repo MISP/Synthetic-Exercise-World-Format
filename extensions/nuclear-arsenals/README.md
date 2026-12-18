@@ -62,6 +62,7 @@ The `almanac-edition` record lists one example from each remaining extension. Th
 | [Coast guard](../coast-guard/README.md#misp-galaxy) | Soreth Polar Coast Guard |
 | [Communities](../communities/README.md#misp-galaxy) | Nethavell Cycle |
 | [Criminal groups](../criminal-groups/README.md#misp-galaxy) | CG-01 · Copper Loom Circle |
+| [Cryptocurrencies](../cryptocurrencies/README.md#misp-galaxy) | CC-01 · Shoreglass |
 | [CTI providers and intelligence reports](../cti-reports/README.md#misp-galaxy) | CP-01 · Harborlight Desk |
 | [Cyber incidents](../cyber-incidents/README.md#misp-galaxy) | INC-2025-0001 · Computer order reconciliation paused |
 | [Data centers](../datacenters/README.md#misp-galaxy) | NeutralGrid Colocation |

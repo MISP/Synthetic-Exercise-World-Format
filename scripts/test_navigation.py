@@ -51,6 +51,30 @@ class NavigationTests(unittest.TestCase):
                 for tool in ("geography/atlas.html", "relationships/explorer.html", "relationships/pivotick.html"):
                     self.assertIn(self.root + tool, links)
 
+    def test_crypto_casebook(self):
+        page = self.page
+        page.goto(self.root + "relationships/crypto.html")
+        cases = page.locator("#cases button")
+        self.assertEqual(cases.count(), 6)
+        page.select_option("#payment", "paid")
+        self.assertEqual(cases.count(), 3)
+        page.select_option("#wallet", "different")
+        self.assertEqual(cases.count(), 1)
+        self.assertIn("CW-06 and CW-09", page.inner_text("#match"))
+        self.assertIn("RP-06", page.inner_text("#record"))
+        self.assertIn("TA-719 Copper Drift · excluded", page.inner_text("#record"))
+        page.select_option("#finding", "confirmed")
+        self.assertEqual(cases.count(), 0)
+        self.assertTrue(page.is_hidden("#record"))
+        page.click('button[type="reset"]')
+        page.wait_for_selector("#cases button:has-text('RD-01')")
+        page.select_option("#currency", "NKLF")
+        self.assertEqual(cases.count(), 2)
+        cases.last.click()
+        self.assertIn("No confirmed payment", page.inner_text("#record"))
+        self.assertIn("TA-716 Onyx Mantis · unresolved", page.inner_text("#record"))
+        self.assertIn("CG-04 · Basalt Choir · excluded", page.inner_text("#record"))
+
     def test_finance_desk(self):
         page = self.page
         page.goto(self.root + "relationships/finance.html")
