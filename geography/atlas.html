@@ -30,8 +30,8 @@
     #map.painted .country:not(.selected) { stroke:#fff; stroke-opacity:.58; }
     #map.painted #labels, #map.painted #grid { display:none; }
     .map-toolbar button,.small-button { background:#fffdf5; color:var(--ink); border:1px solid #a9bbb9; border-radius:6px; min-height:36px; padding:5px 10px; cursor:pointer; font:inherit; }
-    #map { display:block; width:100%; aspect-ratio:2/1; background:#203947; touch-action:none; cursor:grab; }
-    #map:active { cursor:grabbing; }
+    #map { display:block; width:100%; aspect-ratio:2/1; background:#203947; touch-action:none; user-select:none; cursor:grab; }
+    #map:active, #map:active .feature { cursor:grabbing; }
     .feature { cursor:pointer; }
     .country { fill:#486564; fill-opacity:var(--country-fill,1); stroke:#a1b8bc; stroke-width:1; vector-effect:non-scaling-stroke; }
     .route { fill:none; stroke-width:1.6; opacity:.76; vector-effect:non-scaling-stroke; }
@@ -101,7 +101,7 @@
         <image id="official-map" x="0" y="0" width="360" height="180" aria-hidden="true"/>
         <g id="grid"></g><g id="geometry"></g><g id="labels"></g>
       </svg>
-      <p class="map-caption">Drag to pan. Select a feature or use search to see its location. Dashed faults are offshore. Dashed routes show logical, standby, or subsurface connections.</p>
+      <p class="map-caption">Use the mouse wheel to zoom at the cursor. Drag anywhere on the map to pan. Click a feature or use search to see its location. Dashed faults are offshore. Dashed routes show logical, standby, or subsurface connections.</p>
     </section>
     <aside class="controls" aria-label="Atlas controls">
       <h2><label for="search">Find a feature</label></h2>
@@ -983,31 +983,54 @@
     overlayStatus.hidden = false;
   });
 
-  function zoom(factor) {
+  function zoom(factor, anchorX = .5, anchorY = .5) {
     const [x, y, width, height] = view;
     const next = Math.min(480, Math.max(12, width * factor));
+    if (next === width) return;
     const nextHeight = next / 2;
-    view = [x + (width - next) / 2, y + (height - nextHeight) / 2, next, nextHeight];
+    view = [x + (width - next) * anchorX, y + (height - nextHeight) * anchorY, next, nextHeight];
     drawMap();
   }
   document.getElementById("zoom-in").onclick = () => zoom(.7);
   document.getElementById("zoom-out").onclick = () => zoom(1 / .7);
   document.getElementById("reset").onclick = () => { view = [...atlasView]; drawMap(); };
+  svg.addEventListener("wheel", event => {
+    if (event.ctrlKey || event.metaKey || !event.deltaY) return;
+    event.preventDefault();
+    const bounds = svg.getBoundingClientRect();
+    const unit = event.deltaMode === WheelEvent.DOM_DELTA_LINE ? 16 :
+      event.deltaMode === WheelEvent.DOM_DELTA_PAGE ? bounds.height : 1;
+    zoom(Math.exp(event.deltaY * unit * .002),
+      (event.clientX - bounds.left) / bounds.width, (event.clientY - bounds.top) / bounds.height);
+  }, {passive: false});
+
   let drag = null;
   svg.addEventListener("pointerdown", event => {
-    if (event.button !== 0 || event.target.closest(".feature")) return;
-    svg.setPointerCapture(event.pointerId);
-    drag = [event.clientX, event.clientY, view[0], view[1]];
+    if (event.button !== 0 || !event.isPrimary || drag) return;
+    drag = {id: event.pointerId, x: event.clientX, y: event.clientY, panning: false};
   });
   svg.addEventListener("pointermove", event => {
-    if (!drag) return;
-    const bounds = svg.getBoundingClientRect();
-    const scale = view[2] / bounds.width;
-    view[0] = drag[2] - (event.clientX - drag[0]) * scale;
-    view[1] = drag[3] - (event.clientY - drag[1]) * scale;
+    if (drag?.id !== event.pointerId) return;
+    const dx = event.clientX - drag.x, dy = event.clientY - drag.y;
+    // Leave clicks on features until the pointer has moved far enough to pan.
+    if (!drag.panning) {
+      if (Math.hypot(dx, dy) < 4) return;
+      svg.setPointerCapture(event.pointerId);
+      drag.panning = true;
+    }
+    // Apply each movement at the current scale, even if the wheel zoomed mid-drag.
+    const scale = view[2] / svg.getBoundingClientRect().width;
+    view[0] -= dx * scale;
+    view[1] -= dy * scale;
+    drag.x = event.clientX;
+    drag.y = event.clientY;
     svg.setAttribute("viewBox", view.join(" "));
   });
-  svg.addEventListener("lostpointercapture", () => { drag = null; });
+  for (const type of ["pointerup", "pointercancel", "pointerleave", "lostpointercapture"]) {
+    svg.addEventListener(type, event => {
+      if (event.pointerId === drag?.id && (type !== "lostpointercapture" || event.target === svg)) drag = null;
+    });
+  }
   drawMap();
   toggleMap();
 </script>

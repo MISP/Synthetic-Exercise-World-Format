@@ -2,6 +2,8 @@
 
 The atlas registers country boundaries, capitals, and extension features to the latitude and longitude grid printed on the official Nacre political map. The [GeoJSON](nacre.geojson) covers 386 features across 26 layers. Open the [standalone atlas](atlas.html) in a browser to filter layers, search for a feature, and inspect its coordinates or endpoints. Browsers that require HTTP can load the atlas through `python3 -m http.server --bind 127.0.0.1` from the repository root and open `/geography/atlas.html`.
 
+Point at a location and roll the mouse wheel to zoom in or out around it. Drag anywhere on the map to pan, even while zooming. Click a feature to see its details.
+
 ## Official map overlay
 
 Turn on **Official Nacre map** above the atlas to see the [labelled political map](../images/planet_nacre_official_map.png) beneath the interactive features. Adjust **Opacity** to compare borders. At 50% and above the painted names and grid replace the atlas labels and grid. The overlay starts off and loads only when selected.
