@@ -2,7 +2,9 @@
 
 [Read online](https://misp.github.io/Synthetic-Exercise-World-Format/) · [Download PDF](https://misp.github.io/Synthetic-Exercise-World-Format/synthetic-exercise-world.pdf) · [Atlas](https://misp.github.io/Synthetic-Exercise-World-Format/geography/atlas.html) · [Explorer](https://misp.github.io/Synthetic-Exercise-World-Format/relationships/explorer.html) · [MISP exercises](#run-an-exercise-in-misp) · [World extensions](#world-extensions) · [Acknowledgements](acknowledgements/README.md)
 
-**Nacre** is a fictional planet with 10 countries, 30 companies and 20 threat actors. Use it to run cyber threat intelligence (CTI) exercises, write examples for standards or test how tools exchange data. Teams can work from the same records without naming real victims or attributing incidents to real countries.
+**Nacre** is a fictional planet with 10 countries, 30 companies and 20 threat actors. Use it to run cyber threat intelligence (CTI) exercises, write examples for standards or test how tools exchange data. Teams can work from the same records without naming real victims or attributing incidents to real countries. [Why use a synthetic world?](why-nacre/README.md)
+
+[![Political map of the full planet Nacre with all ten countries labelled](images/planet_nacre_official_map.png)](images/planet_nacre_official_map.png)
 
 For a first exercise, try [Delta Port](misp-exercise/README.md). At 09:05 UTC, the dispatch queue stops moving. What can Neruva’s port team confirm, and what should it share before the next update?
 
@@ -20,13 +22,11 @@ To design your own exercise, start with a [scenario idea](#scenario-ideas), choo
 
 The [geographic atlas guide](geography/README.md) explains how to search the map, filter layers and download GeoJSON. The atlas places country boundaries, capitals, sites and routes on the same coordinate grid.
 
-![Map of Nacre showing the ten numbered countries, their capitals and transport routes](images/synthetic_exercise_world_clear_map.png)
-
-[Map in SVG](images/synthetic_exercise_world_clear_map.svg) · [Official map](images/planet_nacre_official_map.png) · [Unlabelled map](images/planet_nacre.png) · [Rotating globe](geography/README.md#rotating-nacre) · [Flag index](extensions/country-flags/README.md)
+[Unlabelled map](images/planet_nacre.png) · [Rotating globe](geography/README.md#rotating-nacre) · [Flag index](extensions/country-flags/README.md)
 
 ### Country index
 
-Each country has three companies in the listed sector and two threat actors in the base dataset. The numbers match the map above.
+Each country has three companies in the listed sector and two threat actors in the base dataset. The first column matches the numbered map ([PNG](images/synthetic_exercise_world_clear_map.png) or [SVG](images/synthetic_exercise_world_clear_map.svg)).
 
 | # | Country | Capital | Geography | Sector |
 |---:|---|---|---|---|
@@ -307,7 +307,7 @@ Each guide includes a tabletop case, a Galaxy definition and a cluster collectio
 
 ## HTML and PDF documentation
 
-[Read the searchable Quarto book](https://misp.github.io/Synthetic-Exercise-World-Format/) or [download the PDF](https://misp.github.io/Synthetic-Exercise-World-Format/synthetic-exercise-world.pdf). Both include this overview, the atlas, the exercises, the relationship and extension guides and the [acknowledgements](acknowledgements/README.md).
+[Read the searchable Quarto book](https://misp.github.io/Synthetic-Exercise-World-Format/) or [download the PDF](https://misp.github.io/Synthetic-Exercise-World-Format/synthetic-exercise-world.pdf). Both editions explain [why we use a synthetic world](why-nacre/README.md) and include the atlas, exercises, relationship and extension guides, and [acknowledgements](acknowledgements/README.md).
 
 ### Build locally
 
