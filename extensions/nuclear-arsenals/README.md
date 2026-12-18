@@ -69,6 +69,7 @@ The `almanac-edition` record lists one example from each remaining extension. Th
 | [Licit drug production](../licit-drugs/README.md#misp-galaxy) | Tidewell Medicines |
 | [Malware families and tools](../malware-tools/README.md#misp-galaxy) | MF01 · Vellum Tide |
 | [Marines](../marines/README.md#misp-galaxy) | Delta Marines Detachment |
+| [Media](../media/README.md#misp-galaxy) | MO-01 · Equator Wire |
 | [Microelectronics and computer manufacturing](../microelectronics/README.md#misp-galaxy) | Lantern W4 workstation |
 | [Military aviation](../military-aviation/README.md#misp-galaxy) | Sound Stores Service |
 | [Navy](../navy/README.md#misp-galaxy) | Orinthia Sound Navy |

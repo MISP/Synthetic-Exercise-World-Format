@@ -1,0 +1,9 @@
+{
+  "description": "Fictional media companies and outlets on Nacre, their commercial relationships and community coverage, and reviews of possible interference and disinformation.",
+  "icon": "newspaper",
+  "name": "Synthetic Exercise World - Media",
+  "namespace": "misp",
+  "type": "exercise-world-media",
+  "uuid": "f2d0afbe-eec0-5914-85ad-7e3c2fa8ecb7",
+  "version": 1
+}

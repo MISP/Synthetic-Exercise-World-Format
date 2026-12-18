@@ -21,6 +21,8 @@ Marks in the editable SVG and entries in the table indicate sample associations.
 | Thyros Commonwealth | Kelmorathi, Othrenuvi, Pelluvori | Talmurevi Accord, Uldemori Reflection |
 | Velkar Republic | Auvessari, Kelmorathi, Pelluvori | Nethavell Cycle, Qoriveth Vigils |
 
+The [media directory](../media/README.md) includes cultural features mentioning these labels. A mention describes a programme topic. It establishes no affiliation between a community, an outlet and any incident.
+
 ## Invented religions
 
 The descriptions provide optional material for scenes or character profiles.

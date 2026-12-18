@@ -14,6 +14,7 @@ ROOT = HERE.parent
 DATA_START = '<script id="atlas-data" type="application/json">\n'
 DATA_END = "\n</script>"
 NON_GEOGRAPHIC = {
+    "media-outlet", "media-review", "disinformation-campaign",
     "almanac-edition", "aircraft-type", "facility-company", "fictional-ethnicity", "fictional-religion",
     "chemical-product", "chemical-tanker", "drug-product", "illicit-drug-producer",
     "microelectronics-product", "military-aircraft-type", "navigation-coverage-snapshot", "navigation-interference-exercise",
@@ -26,6 +27,7 @@ NON_GEOGRAPHIC = {
 }
 COUNTRY_REFERENCES = {
     "country-flag": "represents",
+    "media-company": "operates-from",
     "national-cert": "operates-in",
     "nuclear-arsenal-declaration": "profiles-country",
     "petroleum-country-profile": "profiles-country",

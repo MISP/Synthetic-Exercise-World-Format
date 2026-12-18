@@ -23,7 +23,7 @@ PAGES = "https://misp.github.io/Synthetic-Exercise-World-Format/"
 RELATIONSHIP_PAGES = (
     "relationships/explorer.html", "relationships/compare.html", "relationships/campaigns.html",
     "relationships/incidents.html", "relationships/reports.html", "relationships/attribution.html", "relationships/sharing.html",
-    "relationships/vulnerabilities.html",
+    "relationships/vulnerabilities.html", "relationships/media.html",
 )
 PDF_NAME = "synthetic-exercise-world.pdf"
 PANDOC_READER = "markdown+gfm_auto_identifiers+autolink_bare_uris-blank_before_header"
