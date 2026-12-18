@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nacre · Public service agreements</title>
+<link rel="stylesheet" href="../scripts/browser-footer.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#163448;background:#f0f5f8;font:16px/1.5 system-ui,sans-serif}
+header{background:#102334;color:white;padding:22px max(3%,(100% - 1460px)/2)}
+header b,dt,label{font-size:.8rem;letter-spacing:.07em;text-transform:uppercase;font-weight:700}
+header b{color:#89e3cc}
+h1,h2,p{margin:0}
+h1{font-size:clamp(1.7rem,3vw,2.1rem);margin:.12em 0}
+h2{font-size:1.2rem}
+main{width:min(94%,1460px);margin:18px auto 36px}
+a{color:#08635c;font-weight:600}
+form,article,aside,.service{background:white;border:1px solid #cad7df;border-radius:10px;padding:16px}
+form{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+label{flex:1;min-width:min(100%,220px)}
+label:first-child{min-width:min(100%,290px)}
+select,button{font:400 1rem system-ui;cursor:pointer;border:1px solid #afc3cf;color:inherit;background:white;border-radius:5px;padding:9px}
+select{display:block;width:100%;margin-top:5px;min-height:43px}
+:focus-visible{outline:3px solid #d27b12;outline-offset:2px}
+.layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px;margin:16px 0}
+#scroll{overflow:auto}
+table{width:100%;border-spacing:3px;font-size:.92rem;margin:10px 0}
+th{font-size:.84rem;text-align:center;padding:4px 0}
+th:first-child{text-align:left;white-space:nowrap;position:sticky;left:0;background:white;z-index:1;padding-right:6px}
+td{padding:0;text-align:center;min-width:34px}
+td button,.key{font-weight:700;border:0;border-radius:5px;background:#e3eaf0;color:#445f74}
+td button{width:100%;min-height:36px;padding:4px}
+td button:hover,td button[aria-pressed=true]{box-shadow:inset 0 0 0 3px #102334,inset 0 0 0 5px white}
+[data-mark=A]{background:#10695f;color:white}
+[data-mark=S]{background:#ffe4b2;color:#734616}
+[data-mark=N]{background:#f7d8d8;color:#802d34}
+.legend,nav{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.92rem;margin-top:12px}
+.key{display:inline-block;text-align:center;min-width:24px;padding:2px;margin-right:5px}
+#code,dt{color:#51677a}
+#code{font-weight:700;letter-spacing:.06em;font-size:.9rem}
+.decision{margin-top:16px;border-top:1px solid #cad7df;padding-top:14px}
+.decision strong{display:block}
+.decision span{display:inline-block;border-radius:4px;padding:3px 9px;margin:6px 0;font-weight:650}
+#services{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.service{border-top:4px solid #10695f}
+.service:last-child{border-top-color:#315d8b}
+dt{margin-top:10px}
+dd,dl{margin:0}
+.note{font-size:.92rem;color:#425969}
+@media(max-width:1100px){.layout{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:680px){#services{grid-template-columns:minmax(0,1fr)}article,aside{padding:10px}th:first-child{white-space:normal;min-width:95px}}
+@media(max-width:540px){th:first-child{min-width:0;padding:0;text-align:center}th span{display:none}td{min-width:25px}table{border-spacing:2px}td button{padding:2px}}
+</style>
+</head>
+<body>
+<header>
+<b>Synthetic Exercise World / Nacre</b>
+<h1>Public service agreements</h1>
+<p>Compare outage notices and residence certificate checks across all ten countries.</p>
+</header>
+<main>
+<form id="filters">
+<label>Show on matrix<select id="service">
+<option value="outage-notices">Portal outage notices</option>
+<option value="certificate-checks">Residence certificate checks</option>
+</select></label>
+<label>Country<select id="country"></select></label>
+<label>Partner<select id="partner"></select></label>
+<button type="reset">Reset</button>
+</form>
+<div class="layout">
+<article>
+<h2 id="heading"></h2>
+<p class="note">Select a cell to compare both services. Each decision applies in both directions.</p>
+<div id="scroll"><table id="matrix" aria-labelledby="heading"></table></div>
+<div class="legend">
+<span><b class="key" data-mark="A">A</b>Agreement</span>
+<span><b class="key" data-mark="N">N</b>No agreement</span>
+<span><b class="key" data-mark="S">S</b>Suspended</span>
+</div>
+<p class="note" id="totals"></p>
+</article>
+<aside aria-live="polite">
+<div id="code"></div>
+<h2 id="pair"></h2>
+<p id="summary"></p>
+<div id="decisions"></div>
+</aside>
+</div>
+<div id="services"></div>
+<p class="note">These exercise decisions cover direct exchanges only. They grant no access to personal records or intelligence reports.</p>
+<nav><a href="government.svg">Printable matrices</a><a href="sharing.html">Response teams</a><a href="intelligence.html">Intelligence cooperation</a><a href="explorer.html?extension=government">Relationships</a><a href="pivotick.html?extension=government">Open in Pivotick</a></nav>
+</main>
+<footer class="nacre-footer">
+  <div class="nacre-context">
+    <strong>Government and public administration</strong>
+    <span>Check a public service agreement and find the responsible offices.</span>
+    <a data-book="extensions/government/index.html" href="https://misp.github.io/Synthetic-Exercise-World-Format/extensions/government/index.html">Read the guide</a>
+  </div>
+  <div class="nacre-project">
+    <a href="https://github.com/MISP/Synthetic-Exercise-World-Format">Synthetic Exercise World on GitHub</a>
+    <span>Fictional exercise data · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>
+  </div>
+</footer>
+<script src="../scripts/browser-footer.js"></script>
+<script type="application/json" id="data">{"directory": [{"cert": "CE-01 · Asterin CERT", "country": "Asterin Union", "offices": {"CR": "CR-01 · Northern Civil Register", "GM": "GM-01 · Asterin Ministry of Union Services", "GP": "GP-01 · Union Window", "MO": "MO-01 · Asterin Prime Municipal Office"}, "provider": "Northspan Fiber", "task": "Processes applications for heating allowances in Asterin Prime and keeps a dated paper queue during outages."}, {"cert": "CE-09 · Soreth CERT", "country": "Soreth Dominion", "offices": {"CR": "CR-02 · Polar Registry Office", "GM": "GM-02 · Soreth Dominion Ministry of Local Affairs", "GP": "GP-02 · Polar Counter", "MO": "MO-02 · Soreth Prime Municipal Office"}, "provider": "Polar Relay", "task": "Processes applications for winter food vouchers in Soreth Prime and keeps a dated paper queue during outages."}, {"cert": "CE-04 · Caelum CERT", "country": "Caelum Protectorate", "offices": {"CR": "CR-03 · Plateau Civil Register", "GM": "GM-03 · Caelum Ministry of Plateau Administration", "GP": "GP-03 · Mesa Access", "MO": "MO-03 · Caelum Prime Municipal Office"}, "provider": "BlueBridge Networks", "task": "Processes applications for mountain relay work permits in Caelum Prime and keeps a dated paper queue during outages."}, {"cert": "CE-03 · Orinthia CERT", "country": "Orinthia", "offices": {"CR": "CR-04 · Sound Registry Office", "GM": "GM-04 · Orinthia Ministry of Island Affairs", "GP": "GP-04 · Island Window", "MO": "MO-04 · Orinthia Prime Municipal Office"}, "provider": "Pelagic Radio", "task": "Processes applications for inter-island patient travel grants in Orinthia Prime and keeps a dated paper queue during outages."}, {"cert": "CE-02 · Velkar CERT", "country": "Velkar Republic", "offices": {"CR": "CR-05 · Basin Civil Register", "GM": "GM-05 · Velkar Ministry of Civic Affairs", "GP": "GP-05 · Basin Direct", "MO": "MO-05 · Velkar Prime Municipal Office"}, "provider": "BasinLink", "task": "Processes applications for household tax rebates in Velkar Prime and keeps a dated paper queue during outages."}, {"cert": "CE-06 · Thyros CERT", "country": "Thyros Commonwealth", "offices": {"CR": "CR-06 · Steppe Registry Office", "GM": "GM-06 · Thyros Commonwealth Ministry of Public Services", "GP": "GP-06 · Steppe Desk", "MO": "MO-06 · Thyros Prime Municipal Office"}, "provider": "SteppeWave", "task": "Processes applications for seasonal haulage permits in Thyros Prime and keeps a dated paper queue during outages."}, {"cert": "CE-07 · Ilyndor CERT", "country": "Ilyndor", "offices": {"CR": "CR-07 · Corridor Civil Register", "GM": "GM-07 · Ilyndor Ministry of Municipal Affairs", "GP": "GP-07 · Corridor Connect", "MO": "MO-07 · Ilyndor Prime Municipal Office"}, "provider": "Corridor Exchange", "task": "Processes applications for temporary residence in Ilyndor Prime and keeps a dated paper queue during outages."}, {"cert": "CE-05 · Neruva CERT", "country": "Neruva Federation", "offices": {"CR": "CR-08 · Delta Registry Office", "GM": "GM-08 · Neruva Federal Ministry of Public Administration", "GP": "GP-08 · Delta Gateway Services", "MO": "MO-08 · Neruva Prime Municipal Office"}, "provider": "DeltaReach", "task": "Processes applications for port worker travel passes in Neruva Prime and keeps a dated paper queue during outages."}, {"cert": "CE-08 · Brinax CERT", "country": "Brinax Collective", "offices": {"CR": "CR-09 · Coastal Civil Register", "GM": "GM-09 · Brinax Ministry of Cooperative Services", "GP": "GP-09 · Tidefront Online", "MO": "MO-09 · Brinax Prime Municipal Office"}, "provider": "Tidegrid Fiber", "task": "Processes applications for ferry fare concessions in Brinax Prime and keeps a dated paper queue during outages."}, {"cert": "CE-10 · Quenari CERT", "country": "Quenari League", "offices": {"CR": "CR-10 · Equator Registry Office", "GM": "GM-10 · Quenari League Ministry of Civic Administration", "GP": "GP-10 · Orchard Window", "MO": "MO-10 · Quenari Prime Municipal Office"}, "provider": "Equator Air", "task": "Processes applications for harvest worker allowances in Quenari Prime and keeps a dated paper queue during outages."}], "reviews": [{"code": "GA-01-02", "countries": ["Asterin Union", "Soreth Dominion"], "scopes": {"certificate-checks": "agreement", "outage-notices": "agreement"}, "summary": "The northern desks recognise residence certificates for winter relief and exchange service notices."}, {"code": "GA-01-03", "countries": ["Asterin Union", "Caelum Protectorate"], "scopes": {"certificate-checks": "no agreement", "outage-notices": "agreement"}, "summary": "The plateau accepts interruption notices but requires a locally issued certificate for work permits."}, {"code": "GA-01-04", "countries": ["Asterin Union", "Orinthia"], "scopes": {"certificate-checks": "no agreement", "outage-notices": "no agreement"}, "summary": "The island and union offices use separate intake rules and have signed neither schedule."}, {"code": "GA-01-05", "countries": ["Asterin Union", "Velkar Republic"], "scopes": {"certificate-checks": "suspended", "outage-notices": "agreement"}, "summary": "Both portals exchange notices. The registries paused checks after a district renumbering."}, {"code": "GA-01-06", "countries": ["Asterin Union", "Thyros Commonwealth"], "scopes": {"certificate-checks": "agreement", "outage-notices": "agreement"}, "summary": "Seasonal workers can present either residence certificate. Both portals report delays."}, {"code": "GA-01-07", "countries": ["Asterin Union", "Ilyndor"], "scopes": {"certificate-checks": "agreement", "outage-notices": "agreement"}, "summary": "The corridor and union offices share a continuity schedule for people moving between them."}, {"code": "GA-01-08", "countries": ["Asterin Union", "Neruva Federation"], "scopes": {"certificate-checks": "no agreement", "outage-notices": "agreement"}, "summary": "The federal desk accepts outage notices only. Its travel pass review requires local evidence."}, {"code": "GA-01-09", "countries": ["Asterin Union", "Brinax Collective"], "scopes": {"certificate-checks": "agreement", "outage-notices": "no agreement"}, "summary": "The registries recognise certificates for ferry concessions. The portals have no common notice procedure."}, {"code": "GA-01-10", "countries": ["Asterin Union", "Quenari League"], "scopes": {"certificate-checks": "no agreement", "outage-notices": "no agreement"}, "summary": "Talks on farm worker applications closed without either schedule."}, {"code": "GA-02-03", "countries": ["Soreth Dominion", "Caelum Protectorate"], "scopes": {"certificate-checks": "no agreement", "outage-notices": "agreement"}, "summary": "The polar and plateau offices agreed on disruption warnings for remote service counters only."}, {"code": "GA-02-04", "countries": ["Soreth Dominion", "Orinthia"], "scopes": {"certificate-checks": "agreement", "outage-notices": "agreement"}, "summary": "The island and polar offices accept residence checks for medical travel and exchange delay notices."}, {"code": "GA-02-05", "countries": ["Soreth Dominion", "Velkar Republic"], "scopes": {"certificate-checks": "no agreement", "outage-notices": "no agreement"}, "summary": "The two ministries could not agree on record retention or a notice desk."}, {"code": "GA-02-06", "countries": ["Soreth Dominion", "Thyros Commonwealth"], "scopes": {"certificate-checks": "no agreement", "outage-notices": "suspended"}, "summary": "The desks paused their winter notice pilot after duplicate alerts. They never agreed on certificate checks."}, {"code": "GA-02-07", "countries": ["Soreth Dominion", "Ilyndor"], "scopes": {"certificate-checks": "agreement", "outage-notices": "agreement"}, "summary": "The corridor accepts polar certificates for temporary residence. Both desks send delay notices."}, {"code": "GA-02-08", "countries": ["Soreth Dominion", "Neruva Federation"], "scopes": {"certificate-checks": "no agreement", "outage-notices": "no agreement"}, "summary": "Each ministry requires applicants to use its domestic office for both services."}, {"code": "GA-02-09", "countries": ["Soreth Dominion", "Brinax Collective"], "scopes": {"certificate-checks": "no agreement", "outage-notices": "agreement"}, "summary": "The coastal and polar desks agreed to report delays during the winter ferry season only."}, {"code": "GA-02-10", "countries": ["Soreth Dominion", "Quenari League"], "scopes": {"certificate-checks": "suspended", "outage-notices": "agreement"}, "summary": "Food voucher notices continue while the registries reconcile conflicting certificate dates."}, {"code": "GA-03-04", "countries": ["Caelum Protectorate", "Orinthia"], "scopes": {"certificate-checks": "agreement", "outage-notices": "agreement"}, "summary": "The plateau and island offices use both schedules for travelling technical staff."}, {"code": "GA-03-05", "countries": ["Caelum Protectorate", "Velkar Republic"], "scopes": {"certificate-checks": "agreement", "outage-notices": "agreement"}, "summary": "Both ministries recognise residence certificates and report delays during the annual filing period."}, {"code": "GA-03-06", "countries": ["Caelum Protectorate", "Thyros Commonwealth"], "scopes": {"certificate-checks": "no agreement", "outage-notices": "agreement"}, "summary": "Haulage counters can receive service notices. Work permit checks remain domestic."}, {"code": "GA-03-07", "countries": ["Caelum Protectorate", "Ilyndor"], "scopes": {"certificate-checks": "agreement", "outage-notices": "agreement"}, "summary": "The trade corridor and plateau desks recognise each other’s certificates and share delay notices."}, {"code": "GA-03-08", "countries": ["Caelum Protectorate", "Neruva Federation"], "scopes": {"certificate-checks": "agreement", "outage-notices": "suspended"}, "summary": "The portals stopped exchanging notices during a routing review. Registry checks continue independently."}, {"code": "GA-03-09", "countries": ["Caelum Protectorate", "Brinax Collective"], "scopes": {"certificate-checks": "no agreement", "outage-notices": "no agreement"}, "summary": "The coastal and plateau ministries declined both parts of the proposed services compact."}, {"code": "GA-03-10", "countries": ["Caelum Protectorate", "Quenari League"], "scopes": {"certificate-checks": "no agreement", "outage-notices": "agreement"}, "summary": "The two administrations exchange downtime warnings for seasonal applications only."}, {"code": "GA-04-05", "countries": ["Orinthia", "Velkar Republic"], "scopes": {"certificate-checks": "agreement", "outage-notices": "no agreement"}, "summary": "The registry agreement covers travel grant checks. No portal notice schedule was signed."}, {"code": "GA-04-06", "countries": ["Orinthia", "Thyros Commonwealth"], "scopes": {"certificate-checks": "no agreement", "outage-notices": "no agreement"}, "summary": "Neither ministry accepted the proposed notice timetable or registry safeguards."}, {"code": "GA-04-07", "countries": ["Orinthia", "Ilyndor"], "scopes": {"certificate-checks": "agreement", "outage-notices": "agreement"}, "summary": "Travellers can use residence checks at either desk. Both portals share status notices."}, {"code": "GA-04-08", "countries": ["Orinthia", "Neruva Federation"], "scopes": {"certificate-checks": "no agreement", "outage-notices": "agreement"}, "summary": "The delta and island desks exchange outage warnings. Each still requires its own residence evidence."}, {"code": "GA-04-09", "countries": ["Orinthia", "Brinax Collective"], "scopes": {"certificate-checks": "suspended", "outage-notices": "agreement"}, "summary": "The ferry offices share service alerts. A certificate numbering dispute put verification on hold."}, {"code": "GA-04-10", "countries": ["Orinthia", "Quenari League"], "scopes": {"certificate-checks": "agreement", "outage-notices": "agreement"}, "summary": "The island and league desks support both services for visiting workers and their families."}, {"code": "GA-05-06", "countries": ["Velkar Republic", "Thyros Commonwealth"], "scopes": {"certificate-checks": "agreement", "outage-notices": "agreement"}, "summary": "The basin and steppe desks exchange delay notices and recognise residence certificates for tax filing."}, {"code": "GA-05-07", "countries": ["Velkar Republic", "Ilyndor"], "scopes": {"certificate-checks": "agreement", "outage-notices": "agreement"}, "summary": "The two administrations adopted both schedules for cross-border commuters."}, {"code": "GA-05-08", "countries": ["Velkar Republic", "Neruva Federation"], "scopes": {"certificate-checks": "no agreement", "outage-notices": "agreement"}, "summary": "The basin and delta ministries agreed on filing outage notices only."}, {"code": "GA-05-09", "countries": ["Velkar Republic", "Brinax Collective"], "scopes": {"certificate-checks": "no agreement", "outage-notices": "no agreement"}, "summary": "The parties ended their pilot discussions before adopting either schedule."}, {"code": "GA-05-10", "countries": ["Velkar Republic", "Quenari League"], "scopes": {"certificate-checks": "agreement", "outage-notices": "suspended"}, "summary": "The portals paused notices after a clock discrepancy. The two registries still accept checks."}, {"code": "GA-06-07", "countries": ["Thyros Commonwealth", "Ilyndor"], "scopes": {"certificate-checks": "agreement", "outage-notices": "agreement"}, "summary": "Both schedules cover the corridor’s seasonal transport workers."}, {"code": "GA-06-08", "countries": ["Thyros Commonwealth", "Neruva Federation"], "scopes": {"certificate-checks": "agreement", "outage-notices": "agreement"}, "summary": "The steppe and delta offices share notices and verify residence for drivers moving between depots."}, {"code": "GA-06-09", "countries": ["Thyros Commonwealth", "Brinax Collective"], "scopes": {"certificate-checks": "no agreement", "outage-notices": "agreement"}, "summary": "The offices exchange ferry and road permit service delays only."}, {"code": "GA-06-10", "countries": ["Thyros Commonwealth", "Quenari League"], "scopes": {"certificate-checks": "suspended", "outage-notices": "no agreement"}, "summary": "No notice agreement exists. The registries suspended verification during a certificate redesign."}, {"code": "GA-07-08", "countries": ["Ilyndor", "Neruva Federation"], "scopes": {"certificate-checks": "agreement", "outage-notices": "agreement"}, "summary": "The corridor and delta offices check residence for temporary workers and exchange outage notices."}, {"code": "GA-07-09", "countries": ["Ilyndor", "Brinax Collective"], "scopes": {"certificate-checks": "suspended", "outage-notices": "agreement"}, "summary": "The corridor and coastal desks exchange notices. The registries suspended checks after duplicate serials appeared."}, {"code": "GA-07-10", "countries": ["Ilyndor", "Quenari League"], "scopes": {"certificate-checks": "agreement", "outage-notices": "agreement"}, "summary": "The corridor and league ministries accepted both schedules for the harvest season."}, {"code": "GA-08-09", "countries": ["Neruva Federation", "Brinax Collective"], "scopes": {"certificate-checks": "no agreement", "outage-notices": "agreement"}, "summary": "The delta and coastal desks can warn each other of portal delays. Neither registry accepts direct checks from the other."}, {"code": "GA-08-10", "countries": ["Neruva Federation", "Quenari League"], "scopes": {"certificate-checks": "no agreement", "outage-notices": "no agreement"}, "summary": "The two ministries retained local processing after talks on seasonal passes ended without agreement."}, {"code": "GA-09-10", "countries": ["Brinax Collective", "Quenari League"], "scopes": {"certificate-checks": "agreement", "outage-notices": "agreement"}, "summary": "The coastal and league offices exchange service warnings and accept residence checks for seasonal travel."}]}</script>
+<script>
+const el = id => document.getElementById(id);
+const {directory, reviews} = JSON.parse(el("data").textContent);
+const country = el("country"), partner = el("partner"), service = el("service");
+const marks = {"agreement":"A", "no agreement":"N", "suspended":"S"};
+const roles = {GM:"Ministry", MO:"Municipality", CR:"Civil registry", GP:"Public service portal"};
+const number = i => String(i + 1).padStart(2, "0");
+const review = (a, b) => reviews.find(r => r.countries.includes(a) && r.countries.includes(b));
+function add(parent, tag, text) {
+  const node = document.createElement(tag);
+  node.textContent = text;
+  parent.append(node);
+  return node;
+}
+
+const header = el("matrix").createTHead().insertRow();
+add(header, "th", "№");
+const body = el("matrix").createTBody();
+const cells = [];
+directory.forEach(({country:name}, i) => {
+  country.add(new Option(number(i) + "  " + name, name));
+  partner.add(new Option(number(i) + "  " + name, name));
+  const column = add(header, "th", number(i));
+  column.title = name;
+  column.setAttribute("aria-label", name);
+  column.scope = "col";
+  const row = body.insertRow();
+  const label = add(row, "th", number(i));
+  label.scope = "row";
+  label.title = name;
+  label.setAttribute("aria-label", name);
+  add(label, "span", "  " + name);
+  for (const {country:other} of directory) {
+    const cell = row.insertCell();
+    if (name === other) {
+      cell.textContent = "–";
+      continue;
+    }
+    const button = add(cell, "button", "");
+    button.onclick = () => selectPair(name, other);
+    cells.push({button, name, other, record:review(name, other)});
+  }
+});
+
+function showOffice(name) {
+  const row = directory.find(item => item.country === name);
+  const card = add(el("services"), "section", "");
+  card.className = "service";
+  add(card, "h2", name);
+  add(card, "p", row.task);
+  const list = add(card, "dl", "");
+  for (const [key, title] of Object.entries(roles)) {
+    add(list, "dt", title);
+    add(list, "dd", row.offices[key]);
+  }
+  add(list, "dt", "National response contact");
+  add(list, "dd", row.cert);
+  add(list, "dt", "Portal connectivity");
+  add(list, "dd", row.provider);
+}
+
+function selectPair(a, b) {
+  country.value = a;
+  partner.value = b;
+  for (const option of partner.options) option.disabled = option.value === a;
+  const selected = review(a, b);
+  el("heading").textContent = service.selectedOptions[0].text;
+  for (const {button, name, other, record} of cells) {
+    const status = record.scopes[service.value];
+    button.textContent = button.dataset.mark = marks[status];
+    button.title = name + " / " + other + " · " + status;
+    button.setAttribute("aria-label", button.title);
+    button.setAttribute("aria-pressed", record === selected);
+  }
+  const count = status => reviews.filter(r => r.scopes[service.value] === status).length;
+  el("totals").textContent = reviews.length + " pairs · " + count("agreement") + " active · " +
+    count("no agreement") + " without agreement · " + count("suspended") + " suspended";
+  el("code").textContent = selected.code;
+  el("pair").textContent = a + " / " + b;
+  el("summary").textContent = selected.summary;
+  el("decisions").replaceChildren();
+  for (const option of service.options) {
+    const status = selected.scopes[option.value];
+    const section = add(el("decisions"), "div", "");
+    section.className = "decision";
+    add(section, "strong", option.text);
+    add(section, "span", status[0].toUpperCase() + status.slice(1)).dataset.mark = marks[status];
+    const permitted = option.value === "outage-notices" ?
+      "The portals can exchange service status and the next update time." :
+      "The registries can confirm whether a presented certificate is valid.";
+    add(section, "div", status === "agreement" ? permitted : status === "suspended" ?
+      "Hold this exchange until the ministries restore the agreement." :
+      "There is no agreed channel for this exchange. Refer the request to the ministry.");
+  }
+  el("services").replaceChildren();
+  showOffice(a);
+  showOffice(b);
+}
+
+country.onchange = () => selectPair(country.value, country.value === partner.value ?
+  directory.find(row => row.country !== country.value).country : partner.value);
+partner.onchange = service.onchange = () => selectPair(country.value, partner.value);
+el("filters").onreset = event => {
+  event.preventDefault();
+  service.selectedIndex = 0;
+  selectPair(directory[0].country, directory[1].country);
+};
+const requested = new URLSearchParams(location.search).get("review");
+const initial = reviews.find(r => r.code === requested) || reviews[0];
+selectPair(...initial.countries);
+</script>
+</body>
+</html>

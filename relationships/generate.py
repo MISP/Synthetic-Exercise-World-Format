@@ -21,6 +21,7 @@ INCIDENTS = PREFIX + "cyber-incidents"
 REPORTS = PREFIX + "cti-reports"
 ASSESSMENTS = PREFIX + "attribution-assessments"
 RESPONSE = PREFIX + "response-teams"
+GOVERNMENT = PREFIX + "government"
 INTELLIGENCE = PREFIX + "intelligence-organisations"
 FINANCE = PREFIX + "financial-institutions"
 CRIME = PREFIX + "criminal-groups"
@@ -1058,6 +1059,96 @@ def check_finance(entries, records, edges, metadata):
         node.update(finding=finding, date=date.fromisoformat(reviewed).isoformat())
 
 
+GOVERNMENT_ROLES = {
+    "GM": "government-ministry", "MO": "municipal-office",
+    "CR": "civil-registry", "GP": "public-service-portal",
+}
+PUBLIC_SERVICES = {"outage-notices": "GP", "certificate-checks": "CR"}
+
+
+def check_government(entries, records, edges, metadata):
+    """Check each domestic directory and derive the only permitted links between services."""
+    links = defaultdict(lambda: defaultdict(set))
+    for src, role, dst in edges:
+        links[src][role].add(dst)
+
+    certs = {}
+    for uid, node in records.items():
+        if node["group"] == RESPONSE and node["kind"] == "national-cert":
+            country, = links[uid]["operates-in"]
+            certs[country] = uid
+
+    offices, reviews, codes = defaultdict(dict), {}, set()
+    for entry in entries:
+        uid, meta = entry["uuid"], entry["meta"]
+        code, = meta["government-id"]
+        kind, = meta["entity-type"]
+        if (not code or code in codes or not entry["value"].startswith(code + " · ")
+                or meta["mapping-status"] != ["synthetic"]):
+            raise ValueError(f"{code}: invalid government record")
+        codes.add(code)
+        records[uid].update(code=code, kind=kind, summary=entry["description"])
+        if kind == "public-service-review":
+            pair = frozenset(links[uid]["references"])
+            if len(pair) != 2 or not pair <= certs.keys() or pair in reviews:
+                raise ValueError(f"{code}: invalid or duplicate country pair")
+            reviews[pair] = uid
+            continue
+        role = code.split("-")[0]
+        country, = links[uid]["operates-in"]
+        if (GOVERNMENT_ROLES.get(role) != kind or country not in certs or role in offices[country]
+                or meta["geographic-feature-id"] != [country] or meta["country"] != records[country]["value"]):
+            raise ValueError(f"{code}: inconsistent public office or jurisdiction")
+        records[uid].update(country=country)
+        offices[country][role] = uid
+
+    if (len(certs) != 10 or offices.keys() != certs.keys()
+            or any(row.keys() != GOVERNMENT_ROLES.keys() for row in offices.values())):
+        raise ValueError("Expected four public administration records per country")
+    if len(reviews) != len(certs) * (len(certs) - 1) // 2:
+        raise ValueError("Missing bilateral public service review")
+
+    expected = defaultdict(lambda: defaultdict(set))
+    for country, row in offices.items():
+        ministry, office, registry, portal = (row[k] for k in ("GM", "MO", "CR", "GP"))
+        for uid in row.values():
+            expected[uid]["operates-in"].add(country)
+        expected[ministry]["liaises-with"].add(certs[country])
+        expected[office]["reports-to"].add(ministry)
+        expected[office]["uses"].add(portal)
+        expected[office]["consults"].add(registry)
+        expected[registry]["reports-to"].add(ministry)
+        expected[portal]["operated-by"].add(ministry)
+        provider, = links[portal]["uses-telecom-provider"]
+        if (records[provider]["group"] != PREFIX + "telecom" or metadata[provider]["entity-type"] != ["telecom-operator"]
+                or links[provider]["operates-in"] != {country}):
+            raise ValueError(f"{records[portal]['code']}: expected a domestic telecom operator")
+        expected[portal]["uses-telecom-provider"].add(provider)
+        records[ministry].update(cert=certs[country], provider=provider, offices=row)
+
+    for pair, uid in reviews.items():
+        node = records[uid]
+        expected[uid]["references"].update(pair)
+        expected[uid]["documents"].update(offices[c]["GM"] for c in pair)
+        scopes = {}
+        for service, role in PUBLIC_SERVICES.items():
+            decision = metadata[uid].get(service)
+            if decision not in (["agreement"], ["no agreement"], ["suspended"]):
+                raise ValueError(f"{node['code']}: invalid {service} decision")
+            status, = decision
+            scopes[service] = status
+            if status == "agreement":
+                left, right = (offices[c][role] for c in pair)
+                expected[left]["cooperates-with"].add(right)
+                expected[right]["cooperates-with"].add(left)
+        ordered = sorted(pair, key=lambda c: records[offices[c]["GM"]]["code"])
+        node.update(scopes=scopes, countries=ordered)
+
+    for uid, refs in expected.items():
+        if links[uid] != refs:
+            raise ValueError(f"{records[uid]['code']}: inconsistent public administration relationships")
+
+
 INTELLIGENCE_SCOPES = {
     "impact summaries": {"alert", "impact summary"},
     "alerts only": {"alert"},
@@ -1201,6 +1292,7 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
     campaigns = []
     software = []
     incidents = []
+    government = []
     intelligence = []
     finance = []
     criminal_groups = []
@@ -1262,6 +1354,8 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
             media = values
         if group == SOCIAL:
             social = values
+        if group == GOVERNMENT:
+            government = values
         if group == INTELLIGENCE:
             intelligence = values
         if group == FINANCE:
@@ -1341,6 +1435,9 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
 
     if finance:
         check_finance(finance, records, edges, metadata)
+
+    if government:
+        check_government(government, records, edges, metadata)
 
     if intelligence:
         check_intelligence(intelligence, records, edges, metadata)
@@ -2580,6 +2677,33 @@ def finance_chart(directory):
     return "\n".join([*svg, "</svg>"]) + "\n"
 
 
+def government_views(data):
+    """Show both administrative decisions alongside the desks that can act on them."""
+    nodes = data["nodes"]
+    directory, reviews = [], []
+    for node in sorted((n for n in nodes.values() if n["group"] == GOVERNMENT), key=lambda n: n["code"]):
+        if node["kind"] == "government-ministry":
+            directory.append(dict(country=nodes[node["country"]]["value"], cert=nodes[node["cert"]]["value"],
+                                  provider=nodes[node["provider"]]["value"],
+                                  offices={k: nodes[v]["value"] for k, v in node["offices"].items()},
+                                  task=nodes[node["offices"]["MO"]]["summary"]))
+        elif node["kind"] == "public-service-review":
+            reviews.append(dict(code=node["code"], countries=[nodes[k]["value"] for k in node["countries"]],
+                                scopes=node["scopes"], summary=node["summary"]))
+    template = (HERE / "government-template.html").read_text(encoding="utf-8")
+    payload = json.dumps(dict(directory=directory, reviews=reviews), sort_keys=True, ensure_ascii=False).replace("<", r"\u003c")
+    chart = bilateral_chart(
+        [row["country"] for row in directory], reviews,
+        "Public service agreements", "Each pair has separate decisions for portal outages and residence certificates.",
+        "Read across to the partner’s number. Each decision applies in both directions.",
+        (("outage-notices", "Portal outage notices"), ("certificate-checks", "Residence certificate checks")),
+        {"agreement": ("A", "#10695f", "white"), "no agreement": ("N", "#f7d8d8", "#802d34"),
+         "suspended": ("S", "#ffe4b2", "#734616")},
+        [(30, "Agreement"), (280, "No agreement"), (555, "Suspended")],
+        "The diagonal marks the home country. A certificate check returns only a validity decision. No agreement permits a registry export.")
+    return {"government.html": template.replace("<!-- DATA -->", payload), "government.svg": chart}
+
+
 def intelligence_views(data):
     """Build the same pair matrix and community rosters for the web and print guides."""
     nodes = data["nodes"]
@@ -2613,16 +2737,27 @@ def intelligence_views(data):
 def intelligence_chart(agencies, reviews):
     """Use letters as well as colours to distinguish absence, suspension and missing reviews."""
     countries = [a["country"] for a in agencies if a["branch"] == "civilian"]
-    pairs = {frozenset(r["countries"]): r["scopes"] for r in reviews}
     styles = {"impact summaries": ("I", "#10695f", "white"), "alerts only": ("A", "#305e92", "white"),
               "suspended": ("S", "#ffe4b2", "#734616"), "no agreement": ("N", "#f7d8d8", "#802d34"),
-              "unassessed": ("?", "#e3eaf0", "#445f74"), "domestic": ("–", "white", "#51677a")}
+              "unassessed": ("?", "#e3eaf0", "#445f74")}
+    return bilateral_chart(
+        countries, reviews, "Intelligence cooperation",
+        "The civilian and military matrices use the same country order. Letters mark the permitted scope for each pair. A question mark means no review.",
+        "Read across a country row to the partner’s number. Community membership is independent of bilateral scope.",
+        (("civilian", "Civilian services"), ("military", "Military services")), styles,
+        [(30, "Alerts and impact summaries"), (442, "Alerts only"), (687, "Suspended"),
+         (936, "No agreement"), (1220, "Unassessed")],
+        "The diagonal marks the home country. A missing review gives no authority to release information.")
+
+
+def bilateral_chart(countries, reviews, title, description, instruction, panels, styles, legend, note):
+    pairs = {frozenset(r["countries"]): r["scopes"] for r in reviews}
+    styles = {**styles, "domestic": ("–", "white", "#51677a")}
     height = 306 + 45 * len(countries)
     svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="{height}" viewBox="0 0 1560 {height}" '
            'font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="title desc">',
-           '<title id="title">Bilateral intelligence cooperation on Nacre</title>',
-           '<desc id="desc">The civilian and military matrices use the same country order. '
-           'Letters mark the permitted scope for each pair. A question mark means no review.</desc>',
+           f'<title id="title">Bilateral {escape(title.lower())} on Nacre</title>',
+           f'<desc id="desc">{escape(description)}</desc>',
            '<rect width="100%" height="100%" fill="#f3f6f7"/>']
 
     def label(x, y, text, size=18, weight=400, colour="#163448", anchor="start"):
@@ -2636,10 +2771,10 @@ def intelligence_chart(agencies, reviews):
         label(x+20, y+28, mark, 21, 700, fg, "middle")
         svg.append("</g>")
 
-    label(30, 48, "Nacre  /  Intelligence cooperation", 34, 700)
-    label(30, 84, "Read across a country row to the partner’s number. Community membership is independent of bilateral scope.", 21)
-    for branch, left in (("civilian", 30), ("military", 810)):
-        label(left, 133, branch.capitalize() + " services", 24, 700)
+    label(30, 48, "Nacre  /  " + title, 34, 700)
+    label(30, 84, instruction, 21)
+    for (branch, heading), left in zip(panels, (30, 810)):
+        label(left, 133, heading, 24, 700)
         for i, country in enumerate(countries):
             y = 176 + 45*i
             label(left, y+27, f"{i+1:02}  {country}", 18, 600)
@@ -2647,12 +2782,10 @@ def intelligence_chart(agencies, reviews):
             for j, other in enumerate(countries):
                 scope = "domestic" if i == j else pairs.get(frozenset((country, other)), {}).get(branch, "unassessed")
                 tile(left+282+45*j, y, scope, f"{country} / {other} · {branch} · {scope}")
-    for x, scope, caption in zip((30, 442, 687, 936, 1220), styles,
-                                 ("Alerts and impact summaries", "Alerts only", "Suspended",
-                                  "No agreement", "Unassessed")):
+    for scope, (x, caption) in zip(styles, legend):
         tile(x, height-108, scope, caption)
         label(x+52, height-81, caption, 19, 600)
-    label(30, height-25, "The diagonal marks the home country. A missing review gives no authority to release information.", 19)
+    label(30, height-25, note, 19)
     return "\n".join([*svg, "</svg>"]) + "\n"
 
 
@@ -2732,6 +2865,8 @@ def render(data):
         files.update(media_views(data))
     if SOCIAL in charts:
         files.update(social_views(data))
+    if GOVERNMENT in charts:
+        files.update(government_views(data))
     if INTELLIGENCE in charts:
         files.update(intelligence_views(data))
     if FINANCE in charts:

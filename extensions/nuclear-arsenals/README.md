@@ -67,6 +67,7 @@ The `almanac-edition` record lists one example from each remaining extension. Th
 | [Data centers](../datacenters/README.md#misp-galaxy) | NeutralGrid Colocation |
 | [Electricity](../electricity/README.md#misp-galaxy) | Northwind Farms |
 | [Financial institutions](../financial-institutions/README.md#misp-galaxy) | BK-05 · HelixCore Bank |
+| [Government and public administration](../government/README.md#misp-galaxy) | GM-08 · Neruva Federal Ministry of Public Administration |
 | [Illicit drug production](../illicit-drugs/README.md#misp-galaxy) | Ilyndor case IP02 |
 | [Intelligence organisations](../intelligence-organisations/README.md#misp-galaxy) | CI-01 · Northern Continuity Bureau |
 | [Licit drug production](../licit-drugs/README.md#misp-galaxy) | Tidewell Medicines |

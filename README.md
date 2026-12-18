@@ -214,7 +214,7 @@ references were verified against [MISP Galaxy revision `779b780`](https://github
 
 [Browse Nacre in Pivotick](relationships/pivotick.html) · [Open the explorer](relationships/explorer.html) · [View the full graph](relationships/overview.svg) · [Read the relationship guide](relationships/README.md)
 
-The graph shows **4,040 direct references across 41 extensions**. Select a line to inspect its records. Choose an extension to see incoming, outgoing, internal and base-world links.
+The graph shows **4,061 direct references across 42 extensions**. Select a line to inspect its records. Choose an extension to see incoming, outgoing, internal and base-world links.
 
 - [Open social posts in Pivotick](relationships/pivotick.html?extension=social-posts) to follow relationships across collections, simplify the graph and download a view for an exercise.
 - [Compare actor targets](relationships/compare.html?view=targets) across 15 extensions. The [target matrix](relationships/actor-targets.svg) shows where actors share a target and where they target different records in the same sector.
@@ -237,6 +237,7 @@ Each guide includes a tabletop case, a Galaxy definition and a cluster collectio
 | Map or diagram | Extension guide and coverage |
 |---|---|
 | <a href="extensions/country-flags/country-flags-map.svg"><img src="extensions/country-flags/country-flags-map.svg" alt="Map and visual index of Nacre’s ten country flags" width="240"></a> | **[Country flags](extensions/country-flags/README.md)**<br>Original flags for all ten countries, with a visual index of countries and capitals. |
+| <a href="relationships/government.svg"><img src="relationships/government.svg" alt="Bilateral public service agreements for all ten countries" width="240"></a> | **[Government and public administration](extensions/government/README.md)**<br>[Compare all 45 country pairs](relationships/government.html) for outage notices and residence certificate checks. Find each ministry, municipal office, registry and portal. |
 | <a href="extensions/communities/communities-matrix.svg"><img src="extensions/communities/communities-matrix.svg" alt="Matrix of illustrative community associations across Nacre" width="240"></a> | **[Fictional communities](extensions/communities/README.md)**<br>Invented ethnic identities and religions with illustrative associations across all ten countries. |
 
 ### Threat intelligence and response
