@@ -620,9 +620,15 @@ class RelationshipTests(unittest.TestCase):
                 reports = refs["based-on"]
                 context = {k for r in reports for k in links[r]["references"]}
                 self.assertEqual(refs["related-to"], context)
-                self.assertCountEqual([t["uuid"] for t in row["coverage"]], refs["covers"] | context)
+                self.assertEqual(refs["examines"], {incident["dns_target"]})
+                self.assertEqual(case["observation"], incident["observation"])
+                self.assertEqual(case["dns_status"], incident["dns_status"])
+                self.assertCountEqual([t["uuid"] for t in row["coverage"]],
+                                      refs["covers"] | refs["examines"] | context)
                 for t in row["coverage"]:
-                    role = "references" if t["role"] == "context" else "covers"
+                    role = {"context": "references", "dns": "examines"}.get(t["role"], "covers")
+                    if role == "examines":
+                        self.assertEqual(len(t["reports"]), len(reports))
                     if role == "covers":
                         self.assertEqual(incident[t["role"]], t["uuid"])
                     self.assertCountEqual(t["reports"], [nodes[r]["code"] for r in reports
@@ -630,8 +636,9 @@ class RelationshipTests(unittest.TestCase):
                     roles[t["role"]] += 1
                     subjects.add(t["uuid"])
                 sectors.update({t["slug"] for t in row["coverage"]})
-        self.assertEqual(roles, {"primary": 172, "secondary": 172, "context": 272})
-        self.assertEqual((len(subjects), len(sectors)), (184, 29))
+        self.assertEqual(roles, {"primary": 172, "secondary": 172, "context": 272, "dns": 172})
+        self.assertEqual((len(subjects), len(sectors)), (218, 30))
+        self.assertEqual(len({r["dns_note"] for c in cases for r in c["history"]}), 172)
         self.assertEqual((sectors["government"], sectors["financial-institutions"]), (92, 76))
 
     def test_assessment_validation(self):
@@ -641,6 +648,8 @@ class RelationshipTests(unittest.TestCase):
         nodes, edges = data["nodes"], data["edges"]
         by_code = {n["code"]: u for u, n in nodes.items() if "code" in n}
         for code, field, value, message in [
+            ("AA-0008-1", "dns-status", "degraded", "inconsistent DNS evidence"),
+            ("AA-0008-1", "dns-assessment", "", "dns-assessment"),
             ("AA-0008-1", "assessment-date", "2025-02-06", "assessment date"),
             ("AA-0008-2", "assessed-actor-id", "TA-700", "unsupported actor"),
             ("AA-0008-2", "conflict-fields", "campaign", "inconsistent assessment"),
@@ -652,7 +661,7 @@ class RelationshipTests(unittest.TestCase):
                            else v for v in entries]
                 with self.assertRaisesRegex(ValueError, message):
                     generate.check_assessments(changed, nodes, edges)
-        for role in ("supersedes", "references", "mentions", "based-on", "covers", "related-to"):
+        for role in ("supersedes", "references", "mentions", "based-on", "covers", "related-to", "examines"):
             with self.subTest(role=role):
                 changed = [e for e in edges if e[:2] != (by_code["AA-0008-3"], role)]
                 with self.assertRaisesRegex(ValueError, "evidence or revision chain"):
@@ -706,11 +715,14 @@ class RelationshipTests(unittest.TestCase):
         for src, role, dst in data["edges"]:
             links[src][role].add(dst)
         subjects, refused, released = set(), set(), set()
+        dns_counts = Counter()
         for uid, node in nodes.items():
             if node["group"] != generate.RESPONSE:
                 continue
             refs = links[uid]
             if node["kind"] == "sharing-community":
+                drill, = refs["uses"]
+                self.assertEqual(nodes[drill]["kind"], "dns-exercise")
                 released.update(refs["shares"])
                 cases = {c for a in refs["shares"] for c in links[a]["documents"]}
                 self.assertEqual({nodes[t]["group"] for t in refs["liaises-with"]},
@@ -720,14 +732,21 @@ class RelationshipTests(unittest.TestCase):
                 cases = refs["assigned"]
                 refused.update(refs["withholds"])
             self.assertEqual(refs["covers"], {t for c in cases for t in links[c]["affects"]})
+            self.assertEqual(refs["examines"], {nodes[c]["dns_target"] for c in cases})
+            self.assertTrue(node["dns_duty"])
+            dns_counts[node["kind"]] += len(refs["examines"])
             subjects.update(refs["covers"])
         self.assertEqual((len(subjects), len({nodes[t]["group"] for t in subjects})), (147, 28))
+        self.assertEqual(dns_counts, {"national-cert": 35, "cross-border-cert": 5,
+                                      "sector-csirt": 64, "sharing-community": 32})
         self.assertEqual((len(refused), len(released)), (6, 32))
         self.assertTrue(refused.isdisjoint(released))
         page = generate.sharing_views(data)["sharing.html"]
         cases = json.loads(page.split('id="data">')[1].split('</script>')[0])["cases"]
         decisions = Counter()
         for c in cases:
+            self.assertEqual(c["dns"]["uuid"], nodes[c["uuid"]]["dns_target"])
+            self.assertEqual(c["dns_status"], nodes[c["uuid"]]["dns_status"])
             for h in c["history"]:
                 if h["uuid"] in refused:
                     decisions[h["refusal"]["authority"]] += 1
@@ -748,7 +767,7 @@ class RelationshipTests(unittest.TestCase):
             metadata.update({v["uuid"]: v.get("meta", {}) for v in cluster["values"]})
         by_code = {n["code"]: u for u, n in nodes.items() if "code" in n}
         for role in ("member-of", "assigned", "coordinates-with", "references", "uses", "shares", "operator-of",
-                     "covers", "withholds", "consults"):
+                     "covers", "withholds", "consults", "examines"):
             with self.subTest(role=role):
                 missing = next(e for e in edges if e[1] == role and nodes[e[0]]["group"] == generate.RESPONSE)
                 with self.assertRaisesRegex(ValueError, "inconsistent "+role):
@@ -759,6 +778,14 @@ class RelationshipTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "inconsistent shares"):
                     generate.check_response_teams(entries, nodes, edges + [extra], metadata)
 
+        # A withheld observation cannot give a forum a DNS link, even when both desks have it.
+        extra = (by_code["IX-02"], "examines", by_code["DN-01-B"])
+        with self.assertRaisesRegex(ValueError, "inconsistent examines"):
+            generate.check_response_teams(entries, nodes, edges + [extra], metadata)
+        practice = [(s, role, by_code["DN-01-B"] if s == by_code["IX-06"] and role == "uses" else t)
+                    for s, role, t in edges]
+        with self.assertRaisesRegex(ValueError, "DNS exercise"):
+            generate.check_response_teams(entries, nodes, practice, metadata)
         extra = (by_code["IX-02"], "shares", by_code["AA-0077-2"])
         with self.assertRaisesRegex(ValueError, "inconsistent shares"):
             generate.check_response_teams(entries, nodes, edges + [extra], metadata)

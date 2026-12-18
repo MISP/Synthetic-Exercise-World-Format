@@ -44,6 +44,8 @@ The [actor profiles](../threat-actors/README.md) and [campaigns](../campaigns/RE
 
 For example, compare [Blue Receipt](../../relationships/incidents.html?campaign=NC-02) with [Basin Ledger](../../relationships/incidents.html?campaign=NC-12). Both examine Pearl at Basin. Compare the desk, timing and peer observations before inferring a common cause. The four collections contribute 280 incoming links to 34 DNS records.
 
+The [assessment desk](../attribution-assessments/README.md#assess-dns-evidence) adds an interpretation for each of the 172 dated revisions. The [sharing matrix](../../relationships/sharing.html?extension=dns) shows the observation at intake and the later decision about circulation. The 23 response and community records add 136 links to DNS subjects and six links to independent exercises. Follow the [community exercise guide](../response-teams/README.md#dns-checks-and-community-exercises) to practise a refusal without distributing a case file.
+
 ## Run a tabletop exercise
 
 Select an exercise and download the **player brief**. Give players the CSV, which contains the report, hypothesis, evidence and contacts. Keep the interactive page with the facilitator because the complete notes are embedded in it. The cases are independent of Nacre’s historical incident timeline.

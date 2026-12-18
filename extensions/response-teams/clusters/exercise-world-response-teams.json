@@ -16,6 +16,9 @@
           "nacre-atlas-v2"
         ],
         "country": "Asterin Union",
+        "dns-duty": [
+          "Verify the Union Window notice and North Gate Bank answer separately. A correct bank address gives no authority to release billing evidence."
+        ],
         "entity-type": [
           "national-cert"
         ],
@@ -246,6 +249,22 @@
         {
           "dest-uuid": "9cd9a6af-a39d-5fd0-a283-d5333581d06b",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "f884d1b2-2245-555e-994c-f4a74d217bd1",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "ed104227-1791-54d0-912c-34982fd58968",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "fc1ee63d-3eff-52cb-9cfa-dffaff78dbc0",
+          "type": "examines"
         }
       ],
       "uuid": "8fc81e30-3d2c-5704-a2c5-6de388d3641b",
@@ -258,6 +277,9 @@
           "nacre-atlas-v2"
         ],
         "country": "Velkar Republic",
+        "dns-duty": [
+          "Distinguish the Basin instance log from the Velkar zone serial and the bank’s signed answer when reviewing service credits."
+        ],
         "entity-type": [
           "national-cert"
         ],
@@ -516,6 +538,18 @@
         {
           "dest-uuid": "847b8698-401c-54f5-8fa3-c8a9bec70d26",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "00abe609-7f3b-51fb-a011-4dc76ce015bb",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "956d505a-9c93-5b9c-a6d4-4805952ec31e",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "examines"
         }
       ],
       "uuid": "9a34b0dc-e619-5575-917f-fcfe3539bc71",
@@ -528,6 +562,9 @@
           "nacre-atlas-v2"
         ],
         "country": "Orinthia",
+        "dns-duty": [
+          "Compare Island Window lookups with the public notice time. Check Sound and Corridor separately before describing a regional outage."
+        ],
         "entity-type": [
           "national-cert"
         ],
@@ -774,6 +811,14 @@
         {
           "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "examines"
         }
       ],
       "uuid": "269a0093-43dd-5e27-ba50-0e92c287ddc3",
@@ -786,6 +831,9 @@
           "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
+        "dns-duty": [
+          "Compare the carrier authority’s serial with the registry copy. Keep a gateway validation delay separate from any Mica site issue."
+        ],
         "entity-type": [
           "national-cert"
         ],
@@ -980,6 +1028,22 @@
         {
           "dest-uuid": "9e8f89c5-62b2-54e7-92ec-104eddc7f276",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "97ebc3a3-2ea8-5757-b003-0e1426c10de6",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "fcc47a61-58a9-5ad8-90bc-83fa6d9a529b",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "65e8f89e-9765-57d3-b315-9a7ac20127dc",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "35794d54-e548-512f-9d43-d81333b38853",
+          "type": "examines"
         }
       ],
       "uuid": "7c3d8883-0793-5e7a-a543-4f65242a1a28",
@@ -992,6 +1056,9 @@
           "nacre-atlas-v2"
         ],
         "country": "Neruva Federation",
+        "dns-duty": [
+          "Compare Pearl and Opal at Delta before widening a site advisory. Seek ministry clearance separately for the portal correction."
+        ],
         "entity-type": [
           "national-cert"
         ],
@@ -1254,6 +1321,26 @@
         {
           "dest-uuid": "897e79a4-6495-54a5-87e2-cda8a8b82782",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "c1f66c90-427b-54b0-b0c9-2ca07c53a9d9",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "581ef2bc-c3cf-530e-b1d7-528ceeb9f24d",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "9ffe783d-9a7c-5705-862d-c189ca849697",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "da41ef76-287d-54ef-be06-6a63284dd575",
+          "type": "examines"
         }
       ],
       "uuid": "0d6d379c-ef61-5e4c-aa8b-ea12c5534c98",
@@ -1266,6 +1353,9 @@
           "nacre-atlas-v2"
         ],
         "country": "Thyros Commonwealth",
+        "dns-duty": [
+          "Ask the domestic registry for the signed copy’s refresh and expiry times before interpreting a SteppeWave validation failure."
+        ],
         "entity-type": [
           "national-cert"
         ],
@@ -1436,6 +1526,18 @@
         {
           "dest-uuid": "eaf89ca4-3aa7-56c8-a3d3-b7114067c4df",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "872a54d4-ee18-5a7c-bb89-8c993a9dc7cf",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "a2ac5ac6-fff1-5080-bb27-0952aa20c281",
+          "type": "examines"
         }
       ],
       "uuid": "89d5bc5d-c39f-515e-9869-64d0408ffbc1",
@@ -1448,6 +1550,9 @@
           "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
+        "dns-duty": [
+          "Separate the Corridor Connect order reference from the Corridor Trust payment check. Confirm release consent for each disputed item."
+        ],
         "entity-type": [
           "national-cert"
         ],
@@ -1694,6 +1799,18 @@
         {
           "dest-uuid": "649a0848-4d0b-55d7-9f12-46d3281b36f8",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "594c0a3d-19e4-5db8-a78e-559ed725ef11",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "a2fd6b0e-a6f1-5072-8511-aa4a6a134c2c",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "examines"
         }
       ],
       "uuid": "8e6329f3-ecd7-5d80-a4c0-52016ebfd02a",
@@ -1706,6 +1823,9 @@
           "nacre-atlas-v2"
         ],
         "country": "Brinax Collective",
+        "dns-duty": [
+          "Check both Brinax authorities and the Tideport service log before connecting a portal delay to a hearing postponement."
+        ],
         "entity-type": [
           "national-cert"
         ],
@@ -1932,6 +2052,22 @@
         {
           "dest-uuid": "a1e358f9-9aab-5aec-bfbe-40b7b4bcc226",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "0a5dcb8f-bb72-512d-9d1b-548b6293cf0e",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "5754e5a7-faa9-5f13-8b2b-d39923a95607",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "e54fda3d-43a1-58ac-a6f8-2d7162143aa5",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "d9804c8d-7df6-52f1-9a57-68b69b23530e",
+          "type": "examines"
         }
       ],
       "uuid": "147c9def-3f11-5b4f-a836-070f06798a62",
@@ -1944,6 +2080,9 @@
           "nacre-atlas-v2"
         ],
         "country": "Soreth Dominion",
+        "dns-duty": [
+          "Compare Polar Relay’s validation time with the local directory’s signature window. Check registration approvals independently."
+        ],
         "entity-type": [
           "national-cert"
         ],
@@ -2158,6 +2297,22 @@
         {
           "dest-uuid": "8f31b6a5-fa95-5e4b-bdc0-7e2c7ba3d6d6",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "a04b6a77-6adc-5a14-be9f-07bdfb955fa8",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "b984a0fe-e53b-566b-b092-f5ea0939bd5b",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "c0b6a10d-d31c-5745-afd3-d77890458256",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "2178c3fb-a85a-51e6-9db0-a84fe49c1074",
+          "type": "examines"
         }
       ],
       "uuid": "dfbfcf47-a48a-5af8-bd0d-1a6ad4450c32",
@@ -2170,6 +2325,9 @@
           "nacre-atlas-v2"
         ],
         "country": "Quenari League",
+        "dns-duty": [
+          "Distinguish the station’s resolver from Opal at Equator. Keep the airport observation separate from the festival booking record."
+        ],
         "entity-type": [
           "national-cert"
         ],
@@ -2428,6 +2586,18 @@
         {
           "dest-uuid": "17b5ae6b-03bf-5297-af55-b6f47c53bc66",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "26b1fcf3-987b-5378-8bf5-a6312d5ff1c8",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "6cb4cee8-8e23-50de-91aa-6da26b543985",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "examines"
         }
       ],
       "uuid": "53d6badc-fd64-5c22-8283-ee5a57cccc35",
@@ -2436,6 +2606,9 @@
     {
       "description": "Coordinates incidents affecting satellite services spanning several countries. A named ground facility stays with its national CERT. Checks downstream advisory changes with the orbital liaison desks and the relief shelter without changing national assignments.",
       "meta": {
+        "dns-duty": [
+          "Request the domestic observer’s location and time. Satellite reception alone cannot establish what a ground resolver returned."
+        ],
         "entity-type": [
           "cross-border-cert"
         ],
@@ -2592,6 +2765,26 @@
         {
           "dest-uuid": "678d3541-3b8d-577c-bf09-636e05d8ddf6",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "c1f66c90-427b-54b0-b0c9-2ca07c53a9d9",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "0a5dcb8f-bb72-512d-9d1b-548b6293cf0e",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "fcc47a61-58a9-5ad8-90bc-83fa6d9a529b",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "a2ac5ac6-fff1-5080-bb27-0952aa20c281",
+          "type": "examines"
         }
       ],
       "uuid": "9fb562f1-4605-5c66-80c4-779a3e77a0fb",
@@ -2600,6 +2793,9 @@
     {
       "description": "The sector team compares publications about generation notices, district bulletins and service accounts. It checks the original citations with the assigned CERT. Distinguishes municipal hearing delays from interruptions to water supply.",
       "meta": {
+        "dns-duty": [
+          "Compare utility notices with dated portal answers. Verify changes in generation or water service against the operator’s own record."
+        ],
         "entity-type": [
           "sector-csirt"
         ],
@@ -2756,6 +2952,26 @@
         {
           "dest-uuid": "897e79a4-6495-54a5-87e2-cda8a8b82782",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "ed104227-1791-54d0-912c-34982fd58968",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "c1f66c90-427b-54b0-b0c9-2ca07c53a9d9",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "fc1ee63d-3eff-52cb-9cfa-dffaff78dbc0",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "examines"
         }
       ],
       "uuid": "490c72af-fa8b-5edd-be54-e4aa228c0b6c",
@@ -2769,6 +2985,9 @@
         ],
         "community-type": [
           "sector ISAC"
+        ],
+        "dns-duty": [
+          "Practise drafting a regional service notice when one Pearl instance slows down. Keep the generation and water records separate."
         ],
         "entity-type": [
           "sharing-community"
@@ -2883,6 +3102,22 @@
         {
           "dest-uuid": "78f6822a-b9ff-5b28-8fb8-ffcfd8ed5076",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "42f78360-6e35-54f0-a491-be8495091ea1",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "ed104227-1791-54d0-912c-34982fd58968",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "fc1ee63d-3eff-52cb-9cfa-dffaff78dbc0",
+          "type": "examines"
         }
       ],
       "uuid": "ffe32991-5311-5264-8632-81131606b8e3",
@@ -2891,6 +3126,9 @@
     {
       "description": "The sector team compares publications about carrier reports and shared satellite services. It checks the original citations with the assigned CERT. Separates payment processor notices from bank reconciliation and government portal corrections.",
       "meta": {
+        "dns-duty": [
+          "Compare the carrier and registry versions before assessing resolver delays. Use the reporting office’s time when reviewing corrections."
+        ],
         "entity-type": [
           "sector-csirt"
         ],
@@ -3320,6 +3558,58 @@
         {
           "dest-uuid": "678d3541-3b8d-577c-bf09-636e05d8ddf6",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "f884d1b2-2245-555e-994c-f4a74d217bd1",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "c1f66c90-427b-54b0-b0c9-2ca07c53a9d9",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "0a5dcb8f-bb72-512d-9d1b-548b6293cf0e",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "c0b6a10d-d31c-5745-afd3-d77890458256",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "fcc47a61-58a9-5ad8-90bc-83fa6d9a529b",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "65e8f89e-9765-57d3-b315-9a7ac20127dc",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "a2ac5ac6-fff1-5080-bb27-0952aa20c281",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "581ef2bc-c3cf-530e-b1d7-528ceeb9f24d",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "6cb4cee8-8e23-50de-91aa-6da26b543985",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "da41ef76-287d-54ef-be06-6a63284dd575",
+          "type": "examines"
         }
       ],
       "uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
@@ -3333,6 +3623,9 @@
         ],
         "community-type": [
           "MISP sharing group"
+        ],
+        "dns-duty": [
+          "Rehearse a limited service notice when GovCERT withholds the registry change log. Identify who can authorize a wider release."
         ],
         "entity-type": [
           "sharing-community"
@@ -3475,6 +3768,26 @@
         {
           "dest-uuid": "d1346620-7683-58d8-9242-40051fd8ea8c",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "7b4ba846-1861-56eb-ac0a-6621d897ac4f",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c1f66c90-427b-54b0-b0c9-2ca07c53a9d9",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "0a5dcb8f-bb72-512d-9d1b-548b6293cf0e",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "fcc47a61-58a9-5ad8-90bc-83fa6d9a529b",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "65e8f89e-9765-57d3-b315-9a7ac20127dc",
+          "type": "examines"
         }
       ],
       "uuid": "432146fa-78ae-5912-923f-390bb91dfbc8",
@@ -3483,6 +3796,9 @@
     {
       "description": "The sector team compares publications about airport notices, maritime reporting and freight records. It checks the original citations with the assigned CERT. Checks travel guidance and freight advances with municipal desks and banks.",
       "meta": {
+        "dns-duty": [
+          "Check the origin and destination separately. A receiving port’s manifest cannot establish the validity of an origin airport’s local copy."
+        ],
         "entity-type": [
           "sector-csirt"
         ],
@@ -4052,6 +4368,82 @@
         {
           "dest-uuid": "a191b662-691d-588e-a6c0-08af403a1e5c",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "f884d1b2-2245-555e-994c-f4a74d217bd1",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "00abe609-7f3b-51fb-a011-4dc76ce015bb",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "872a54d4-ee18-5a7c-bb89-8c993a9dc7cf",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "594c0a3d-19e4-5db8-a78e-559ed725ef11",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "5754e5a7-faa9-5f13-8b2b-d39923a95607",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "26b1fcf3-987b-5378-8bf5-a6312d5ff1c8",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "956d505a-9c93-5b9c-a6d4-4805952ec31e",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "fc1ee63d-3eff-52cb-9cfa-dffaff78dbc0",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "c0b6a10d-d31c-5745-afd3-d77890458256",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "2178c3fb-a85a-51e6-9db0-a84fe49c1074",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "581ef2bc-c3cf-530e-b1d7-528ceeb9f24d",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "9ffe783d-9a7c-5705-862d-c189ca849697",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "d9804c8d-7df6-52f1-9a57-68b69b23530e",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "examines"
         }
       ],
       "uuid": "deba9124-f60e-5146-b70c-e2d9b2932a6b",
@@ -4065,6 +4457,9 @@
         ],
         "community-type": [
           "sector ISAC"
+        ],
+        "dns-duty": [
+          "Compare the two Reef sites before advising freight operators about a route change. Ask which observation could establish a delivery delay."
         ],
         "entity-type": [
           "sharing-community"
@@ -4335,6 +4730,46 @@
         {
           "dest-uuid": "ff8048f6-be96-52c1-bddc-ad5e5a71afc7",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "ca3c53f6-1f7a-51ab-8b02-9c2a26948e3c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "594c0a3d-19e4-5db8-a78e-559ed725ef11",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "5754e5a7-faa9-5f13-8b2b-d39923a95607",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "c0b6a10d-d31c-5745-afd3-d77890458256",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "2178c3fb-a85a-51e6-9db0-a84fe49c1074",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "9ffe783d-9a7c-5705-862d-c189ca849697",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "examines"
         }
       ],
       "uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
@@ -4343,6 +4778,9 @@
     {
       "description": "The sector team compares publications about hosting operations, hardware orders and engineering records. It checks the original citations with the assigned CERT. Reviews connections between hosting disputes, tax rebates, public hearings and bank notices.",
       "meta": {
+        "dns-duty": [
+          "Compare peer instances and carrier logs before estimating availability. Keep shared entrances separate from independent service paths."
+        ],
         "entity-type": [
           "sector-csirt"
         ],
@@ -4827,6 +5265,66 @@
         {
           "dest-uuid": "a1e358f9-9aab-5aec-bfbe-40b7b4bcc226",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "00abe609-7f3b-51fb-a011-4dc76ce015bb",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "872a54d4-ee18-5a7c-bb89-8c993a9dc7cf",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "a2fd6b0e-a6f1-5072-8511-aa4a6a134c2c",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "97ebc3a3-2ea8-5757-b003-0e1426c10de6",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "e54fda3d-43a1-58ac-a6f8-2d7162143aa5",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "6cb4cee8-8e23-50de-91aa-6da26b543985",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "35794d54-e548-512f-9d43-d81333b38853",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "d9804c8d-7df6-52f1-9a57-68b69b23530e",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "da41ef76-287d-54ef-be06-6a63284dd575",
+          "type": "examines"
         }
       ],
       "uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
@@ -4840,6 +5338,9 @@
         ],
         "community-type": [
           "MISP sharing group"
+        ],
+        "dns-duty": [
+          "Trace the common entrance at Delta and compare the remote peers before drafting a hosting advisory."
         ],
         "entity-type": [
           "sharing-community"
@@ -5206,6 +5707,62 @@
         {
           "dest-uuid": "0daab841-7ad4-5be1-8c43-93b701771504",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "a2c84021-631f-5ce8-9997-5a9fdd79547e",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "00abe609-7f3b-51fb-a011-4dc76ce015bb",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "872a54d4-ee18-5a7c-bb89-8c993a9dc7cf",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "97ebc3a3-2ea8-5757-b003-0e1426c10de6",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "e54fda3d-43a1-58ac-a6f8-2d7162143aa5",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "6cb4cee8-8e23-50de-91aa-6da26b543985",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "35794d54-e548-512f-9d43-d81333b38853",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "da41ef76-287d-54ef-be06-6a63284dd575",
+          "type": "examines"
         }
       ],
       "uuid": "639d2e21-6675-569c-9fad-9a961740fb81",
@@ -5214,6 +5771,9 @@
     {
       "description": "The sector team compares publications about production records, commodity statements and packing studies. It checks the original citations with the assigned CERT. Tracks the effect of study withdrawals on public vouchers and cold storage grants.",
       "meta": {
+        "dns-duty": [
+          "Check signed publication times against the packing or manufacturing record. A late refresh cannot establish ownership of trial results."
+        ],
         "entity-type": [
           "sector-csirt"
         ],
@@ -5459,6 +6019,34 @@
         {
           "dest-uuid": "498553df-c9fb-5b9f-8694-38851604379e",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "ed104227-1791-54d0-912c-34982fd58968",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "594c0a3d-19e4-5db8-a78e-559ed725ef11",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "a04b6a77-6adc-5a14-be9f-07bdfb955fa8",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "956d505a-9c93-5b9c-a6d4-4805952ec31e",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "b984a0fe-e53b-566b-b092-f5ea0939bd5b",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "e54fda3d-43a1-58ac-a6f8-2d7162143aa5",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "2178c3fb-a85a-51e6-9db0-a84fe49c1074",
+          "type": "examines"
         }
       ],
       "uuid": "ae080a1b-c23e-5b43-8fcf-618e741b27ee",
@@ -5472,6 +6060,9 @@
         ],
         "community-type": [
           "sector ISAC"
+        ],
+        "dns-duty": [
+          "Use the expired local directory to practise separating a supplier’s lookup delay from a disputed payment."
         ],
         "entity-type": [
           "sharing-community"
@@ -5598,6 +6189,22 @@
         {
           "dest-uuid": "8c36c72e-41cd-5256-80c5-ad5e87b5f94f",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "ec429ccb-a374-5e80-848d-2841fc11e3d8",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "a04b6a77-6adc-5a14-be9f-07bdfb955fa8",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "956d505a-9c93-5b9c-a6d4-4805952ec31e",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "b984a0fe-e53b-566b-b092-f5ea0939bd5b",
+          "type": "examines"
         }
       ],
       "uuid": "e941657c-8235-5e00-b1de-b0d4600a6f32",
@@ -5606,6 +6213,9 @@
     {
       "description": "The sector team compares publications about health, education, relief and medicine distribution. It checks the original citations with the assigned CERT. Distinguishes changes to patient travel information from delays in reimbursement matching.",
       "meta": {
+        "dns-duty": [
+          "Confirm what the clinic or school actually resolved. Keep patient, consent and booking details with the assigned desks."
+        ],
         "entity-type": [
           "sector-csirt"
         ],
@@ -5782,6 +6392,26 @@
         {
           "dest-uuid": "17b5ae6b-03bf-5297-af55-b6f47c53bc66",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "0a5dcb8f-bb72-512d-9d1b-548b6293cf0e",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "26b1fcf3-987b-5378-8bf5-a6312d5ff1c8",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "examines"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "examines"
         }
       ],
       "uuid": "cb4a20b4-8258-5198-bbab-bb2ad4cd3f09",
@@ -5795,6 +6425,9 @@
         ],
         "community-type": [
           "MISP sharing group"
+        ],
+        "dns-duty": [
+          "Rehearse a reimbursement enquiry with two cached bank answers. Keep patient records out of the exercise notice."
         ],
         "entity-type": [
           "sharing-community"
@@ -5829,11 +6462,15 @@
         {
           "dest-uuid": "0ebac4d7-1758-5def-95d6-1233f12fa5c1",
           "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "9ab42e79-dc00-584e-8f4b-9118678eacd1",
+          "type": "uses"
         }
       ],
       "uuid": "3b064ba3-edd7-598e-a82f-c30eac1f4e51",
       "value": "IX-06 · Civic Exchange"
     }
   ],
-  "version": 3
+  "version": 4
 }

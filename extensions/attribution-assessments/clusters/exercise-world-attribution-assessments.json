@@ -30,6 +30,12 @@
         "confidence": [
           "low"
         ],
+        "dns-assessment": [
+          "The training centre’s timeout could delay access to the order record. Verify quantities against the accepted batch."
+        ],
+        "dns-status": [
+          "degraded"
+        ],
         "entity-type": [
           "attribution-assessment"
         ],
@@ -85,6 +91,10 @@
         {
           "dest-uuid": "8f41f162-8465-567e-8dcd-1479fc746b46",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "a2fd6b0e-a6f1-5072-8511-aa4a6a134c2c",
+          "type": "examines"
         }
       ],
       "uuid": "d15e2c35-e5a4-53cb-abaa-a368838a6f1d",
@@ -110,6 +120,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "Opal answered at Equator during the withdrawal. Compare the transcript with the recording."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -158,6 +174,10 @@
         {
           "dest-uuid": "a5d58133-b336-5c1f-ba46-1861ac2c0675",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "examines"
         }
       ],
       "uuid": "40421124-50df-5f15-95a4-fd38513235c1",
@@ -183,6 +203,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "Both reports draw on Equator’s service window. The valid reply cannot settle which recording the editor used."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -251,6 +277,10 @@
         {
           "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "examines"
         }
       ],
       "uuid": "5601a671-4437-516f-aa59-b870f76a86b6",
@@ -276,6 +306,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The delay at Delta concerns Pearl referrals. It cannot authenticate the freight notice."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -332,6 +368,10 @@
         {
           "dest-uuid": "74800ce5-12f6-58bd-ad38-9b3892b76b47",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "9ffe783d-9a7c-5705-862d-c189ca849697",
+          "type": "examines"
         }
       ],
       "uuid": "6ad8a789-c182-5171-895b-45cc588d720b",
@@ -357,6 +397,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The withdrawn statement lacks a source address. Establish which portal the refinery consulted before attributing the withdrawal to DNS."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -413,6 +459,10 @@
         {
           "dest-uuid": "490c72af-fa8b-5edd-be54-e4aa228c0b6c",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "ed104227-1791-54d0-912c-34982fd58968",
+          "type": "examines"
         }
       ],
       "uuid": "ffde65cc-82fa-5a18-916f-02e9ba58dd85",
@@ -438,6 +488,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The carrier copy lagged the registry. A still-signed earlier version alone cannot establish tampering."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -486,6 +542,10 @@
         {
           "dest-uuid": "cb2cbafc-40d3-5903-a80f-734699810f9b",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "fcc47a61-58a9-5ad8-90bc-83fa6d9a529b",
+          "type": "examines"
         }
       ],
       "uuid": "6fb32b88-ef7e-51e7-b39e-553bdb4d390b",
@@ -511,6 +571,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "The review confirms a publication lag at BlueBridge. Agreement on the earlier signed version cannot establish who changed the coverage map."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -579,6 +645,10 @@
         {
           "dest-uuid": "938a67ad-cb87-53bd-ad84-a31ed09627b3",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "fcc47a61-58a9-5ad8-90bc-83fa6d9a529b",
+          "type": "examines"
         }
       ],
       "uuid": "6fd0668d-d2c2-571d-a46d-74eab3bb865f",
@@ -604,6 +674,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The reserve received the approved portal address. The batch discrepancy still requires a signed order."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -660,6 +736,10 @@
         {
           "dest-uuid": "8f41f162-8465-567e-8dcd-1479fc746b46",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "a2fd6b0e-a6f1-5072-8511-aa4a6a134c2c",
+          "type": "examines"
         }
       ],
       "uuid": "0e5c3208-e7ac-59af-8699-4f62d45e0939",
@@ -683,6 +763,12 @@
         "conflict-fields": [
           "actor",
           "campaign"
+        ],
+        "dns-assessment": [
+          "A valid Corridor Connect address is compatible with either actor claim. Compare the order records before selecting a profile."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -759,6 +845,10 @@
         {
           "dest-uuid": "8f41f162-8465-567e-8dcd-1479fc746b46",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "a2fd6b0e-a6f1-5072-8511-aa4a6a134c2c",
+          "type": "examines"
         }
       ],
       "uuid": "6317f2d5-3042-5a75-8d91-a71aa425705d",
@@ -788,6 +878,12 @@
         "conflict-fields": [
           "actor",
           "campaign"
+        ],
+        "dns-assessment": [
+          "The order comparison supports retention. The valid portal answer adds no identifying evidence about the buyer or actor."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -864,6 +960,10 @@
         {
           "dest-uuid": "8f41f162-8465-567e-8dcd-1479fc746b46",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "a2fd6b0e-a6f1-5072-8511-aa4a6a134c2c",
+          "type": "examines"
         }
       ],
       "uuid": "1419e51b-d6f6-5b5e-a72a-bc1d0110277f",
@@ -889,6 +989,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The shared address alone cannot distinguish Equator from Delta."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -945,6 +1051,10 @@
         {
           "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "examines"
         }
       ],
       "uuid": "ee8a1d30-5a91-5042-ae8e-703439a61e1b",
@@ -970,6 +1080,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The missing total is a content issue. The newsroom reached Union Window by name."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -1018,6 +1134,10 @@
         {
           "dest-uuid": "1cf21a4f-2c30-5eac-8ae8-dd03d2a9c190",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "ed104227-1791-54d0-912c-34982fd58968",
+          "type": "examines"
         }
       ],
       "uuid": "575b37f9-eb4f-589e-ba6d-bd4fbe0ed456",
@@ -1043,6 +1163,12 @@
         ],
         "conflict-fields": [
           "actor"
+        ],
+        "dns-assessment": [
+          "Both accounts concern the same successful lookup. It cannot distinguish the two Obsidian Jackal profiles."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -1115,6 +1241,10 @@
         {
           "dest-uuid": "490c72af-fa8b-5edd-be54-e4aa228c0b6c",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "ed104227-1791-54d0-912c-34982fd58968",
+          "type": "examines"
         }
       ],
       "uuid": "11d8d16a-e445-5ef6-a749-17c1f8625a48",
@@ -1143,6 +1273,12 @@
         ],
         "conflict-fields": [
           "actor"
+        ],
+        "dns-assessment": [
+          "The correction rests on the generation record. The newsroom’s normal lookup remains consistent with either profile."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -1215,6 +1351,10 @@
         {
           "dest-uuid": "490c72af-fa8b-5edd-be54-e4aa228c0b6c",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "ed104227-1791-54d0-912c-34982fd58968",
+          "type": "examines"
         }
       ],
       "uuid": "9c6da003-527f-56cc-8999-968c60843601",
@@ -1240,6 +1380,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The hospital reached the expected portal. Verify the notice against the approved calendar."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -1296,6 +1442,10 @@
         {
           "dest-uuid": "abb4d69b-68b3-58c6-935f-27355ddbcbfc",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "examines"
         }
       ],
       "uuid": "711d38ec-a6ea-52df-bd10-4dfb70493f73",
@@ -1321,6 +1471,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The signed referral was current while the port held the bulletin. Check who authorized reopening."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -1377,6 +1533,10 @@
         {
           "dest-uuid": "74800ce5-12f6-58bd-ad38-9b3892b76b47",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "9ffe783d-9a7c-5705-862d-c189ca849697",
+          "type": "examines"
         }
       ],
       "uuid": "16d4a266-958d-5b46-8ac7-a047fbbb8cb7",
@@ -1400,6 +1560,12 @@
         "conflict-fields": [
           "actor",
           "campaign"
+        ],
+        "dns-assessment": [
+          "Pearl’s current referral is compatible with both accounts of the reopening notice. Check the responsible office’s issue log."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -1476,6 +1642,10 @@
         {
           "dest-uuid": "74800ce5-12f6-58bd-ad38-9b3892b76b47",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "9ffe783d-9a7c-5705-862d-c189ca849697",
+          "type": "examines"
         }
       ],
       "uuid": "89a33592-839d-54df-8b75-7963ec0dc680",
@@ -1505,6 +1675,12 @@
         "conflict-fields": [
           "actor",
           "campaign"
+        ],
+        "dns-assessment": [
+          "The port notice and freight context support the original pairing. Pearl’s referral authenticates no port announcement."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -1581,6 +1757,10 @@
         {
           "dest-uuid": "74800ce5-12f6-58bd-ad38-9b3892b76b47",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "9ffe783d-9a7c-5705-862d-c189ca849697",
+          "type": "examines"
         }
       ],
       "uuid": "57b5067c-0d75-58af-a3f0-5d0dba3a8ae4",
@@ -1606,6 +1786,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "A cached answer does not identify which Caelum authority supplied it."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -1662,6 +1848,10 @@
         {
           "dest-uuid": "938a67ad-cb87-53bd-ad84-a31ed09627b3",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "fcc47a61-58a9-5ad8-90bc-83fa6d9a529b",
+          "type": "examines"
         }
       ],
       "uuid": "1fe5f010-ce1b-5b68-97e4-1f4162c6fff4",
@@ -1687,6 +1877,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The planner’s registration claim lacks an approval reference. Obtain the registry decision."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -1743,6 +1939,10 @@
         {
           "dest-uuid": "2fac3a1a-7e86-5c52-a334-2b78c885f1a7",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "fc1ee63d-3eff-52cb-9cfa-dffaff78dbc0",
+          "type": "examines"
         }
       ],
       "uuid": "dc21c616-00c6-5f9f-81b1-56c2e2e1498e",
@@ -1768,6 +1968,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "A current local copy makes expiry an unlikely explanation for the embargo."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -1824,6 +2030,10 @@
         {
           "dest-uuid": "e941657c-8235-5e00-b1de-b0d4600a6f32",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "b984a0fe-e53b-566b-b092-f5ea0939bd5b",
+          "type": "examines"
         }
       ],
       "uuid": "657229d3-a6aa-56af-92e8-c22a2e46559d",
@@ -1849,6 +2059,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The replacement invoice cannot establish when a customer last reached the portal."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -1905,6 +2121,10 @@
         {
           "dest-uuid": "8f41f162-8465-567e-8dcd-1479fc746b46",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "a2fd6b0e-a6f1-5072-8511-aa4a6a134c2c",
+          "type": "examines"
         }
       ],
       "uuid": "768b8960-1769-5a06-9708-58a827755784",
@@ -1930,6 +2150,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The delay at Sound could affect launch checks. Corridor remained available to other users."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -1986,6 +2212,10 @@
         {
           "dest-uuid": "6f90af2c-9698-510b-930a-358664b3de78",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "examines"
         }
       ],
       "uuid": "8572a4f8-4e34-5d31-b15d-12a07098ddfc",
@@ -2011,6 +2241,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "Only Equator showed slow referrals. Check archive permissions before explaining the access suspension."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -2067,6 +2303,10 @@
         {
           "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "examines"
         }
       ],
       "uuid": "60dc5b92-a327-5c3b-98ec-1780cd4e335f",
@@ -2092,6 +2332,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The portal name alone cannot identify the version available during the storage trial."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -2148,6 +2394,10 @@
         {
           "dest-uuid": "de286783-3ac2-50e3-8a46-48edf138c84c",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "a04b6a77-6adc-5a14-be9f-07bdfb955fa8",
+          "type": "examines"
         }
       ],
       "uuid": "af52ab76-a2c6-545c-86ac-640c6266bcd0",
@@ -2173,6 +2423,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The audit delay could include time spent waiting for the application. No lookup timing separates the two."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -2229,6 +2485,10 @@
         {
           "dest-uuid": "490c72af-fa8b-5edd-be54-e4aa228c0b6c",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "ed104227-1791-54d0-912c-34982fd58968",
+          "type": "examines"
         }
       ],
       "uuid": "1d4b1a42-6677-5f71-a030-38126e3bcf02",
@@ -2254,6 +2514,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "A printed Island Window link establishes neither a successful lookup nor a failed one."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -2302,6 +2568,10 @@
         {
           "dest-uuid": "0c438a2b-e778-5212-93b3-874ed2902b0a",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "examines"
         }
       ],
       "uuid": "3d733d44-fe17-5c75-b0c1-e2dc4659d579",
@@ -2327,6 +2597,12 @@
         ],
         "conflict-fields": [
           "campaign"
+        ],
+        "dns-assessment": [
+          "Neither publication supplies a timed Island Window answer. Keep the competing claims open through the calendar review."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -2399,6 +2675,10 @@
         {
           "dest-uuid": "abb4d69b-68b3-58c6-935f-27355ddbcbfc",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "examines"
         }
       ],
       "uuid": "f29894bb-5ab5-5f25-90ca-0ae07e4bfbc1",
@@ -2427,6 +2707,12 @@
         ],
         "conflict-fields": [
           "campaign"
+        ],
+        "dns-assessment": [
+          "The calendar comparison changes the desk decision. The absence of a timed portal lookup remains unresolved."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -2499,6 +2785,10 @@
         {
           "dest-uuid": "abb4d69b-68b3-58c6-935f-27355ddbcbfc",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "examines"
         }
       ],
       "uuid": "f0bb2641-5101-57af-bc85-31a26a28e642",
@@ -2524,6 +2814,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The approved delegation stayed in place. The disputed survey citation needs its own source."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -2572,6 +2868,10 @@
         {
           "dest-uuid": "1cf21a4f-2c30-5eac-8ae8-dd03d2a9c190",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "fc1ee63d-3eff-52cb-9cfa-dffaff78dbc0",
+          "type": "examines"
         }
       ],
       "uuid": "3900f571-0e50-5437-8fba-8abfc495fc26",
@@ -2597,6 +2897,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "The unchanged delegation is common to both accounts. Verify the survey citation against the original draft."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -2665,6 +2971,10 @@
         {
           "dest-uuid": "2fac3a1a-7e86-5c52-a334-2b78c885f1a7",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "fc1ee63d-3eff-52cb-9cfa-dffaff78dbc0",
+          "type": "examines"
         }
       ],
       "uuid": "645531b2-cd73-5886-a71f-4d9fb16f6997",
@@ -2690,6 +3000,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "Opal’s prompt replies narrow the reported delay to Pearl at Delta. A shared campus outage remains unsupported."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -2746,6 +3062,10 @@
         {
           "dest-uuid": "74800ce5-12f6-58bd-ad38-9b3892b76b47",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "9ffe783d-9a7c-5705-862d-c189ca849697",
+          "type": "examines"
         }
       ],
       "uuid": "58d84df1-1056-572d-9ee5-203b1543fe41",
@@ -2771,6 +3091,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The refresh was late, but the previous signatures still covered this window. Check the archive index separately."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -2819,6 +3145,10 @@
         {
           "dest-uuid": "1abdf495-384f-5fff-9935-0e93f1c2b899",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "examines"
         }
       ],
       "uuid": "a5f86378-134f-5dc5-962a-f98fa40d6a14",
@@ -2844,6 +3174,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "The second account confirms that refresh and expiry were separate events. The old signatures still covered the archive check."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -2912,6 +3248,10 @@
         {
           "dest-uuid": "8f41f162-8465-567e-8dcd-1479fc746b46",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "examines"
         }
       ],
       "uuid": "09fdd9c5-e203-591e-ae8e-dd07f1e72ea9",
@@ -2937,6 +3277,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The authorities agreed during the hold. Verify the decision to restrict distribution independently."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -2993,6 +3339,10 @@
         {
           "dest-uuid": "938a67ad-cb87-53bd-ad84-a31ed09627b3",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "fcc47a61-58a9-5ad8-90bc-83fa6d9a529b",
+          "type": "examines"
         }
       ],
       "uuid": "0caf6f5d-47f6-5e14-86ed-bbd071b3feef",
@@ -3018,6 +3368,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The airfield received a valid referral. The invoice hold needs procurement evidence."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -3074,6 +3430,10 @@
         {
           "dest-uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "examines"
         }
       ],
       "uuid": "a5195d5e-d7a3-5acb-a6ce-bf6d6d7a92f2",
@@ -3099,6 +3459,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The recorded signature gap could interrupt validation during the packing trial. Authorship of the trial results remains open."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -3147,6 +3513,10 @@
         {
           "dest-uuid": "62de9b42-42b7-566c-8cde-d80cd08fd624",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "b984a0fe-e53b-566b-b092-f5ea0939bd5b",
+          "type": "examines"
         }
       ],
       "uuid": "a8270e46-56e4-5e46-842f-f8976b25dfc3",
@@ -3172,6 +3542,12 @@
         ],
         "conflict-fields": [
           "actor"
+        ],
+        "dns-assessment": [
+          "The signature gap supports a local availability problem. It cannot resolve the competing explanations for the packing trial."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -3244,6 +3620,10 @@
         {
           "dest-uuid": "e941657c-8235-5e00-b1de-b0d4600a6f32",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "b984a0fe-e53b-566b-b092-f5ea0939bd5b",
+          "type": "examines"
         }
       ],
       "uuid": "cf97096b-b7b3-5c41-8f4f-71d969116f74",
@@ -3272,6 +3652,12 @@
         ],
         "conflict-fields": [
           "actor"
+        ],
+        "dns-assessment": [
+          "The revised attribution concerns the packing trial. Keep the expired directory as a separate continuity finding."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -3344,6 +3730,10 @@
         {
           "dest-uuid": "e941657c-8235-5e00-b1de-b0d4600a6f32",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "b984a0fe-e53b-566b-b092-f5ea0939bd5b",
+          "type": "examines"
         }
       ],
       "uuid": "be9cda24-cb50-5d07-8227-32e652fe8e13",
@@ -3369,6 +3759,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The consent portal resolved at the enrolment desk. Check why applications were suspended after that step."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -3425,6 +3821,10 @@
         {
           "dest-uuid": "abb4d69b-68b3-58c6-935f-27355ddbcbfc",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "examines"
         }
       ],
       "uuid": "cd92d567-4b01-53f7-95a5-7ac68320e28e",
@@ -3450,6 +3850,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The press statement lacks both the site and time needed to corroborate a Reef outage."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -3498,6 +3904,10 @@
         {
           "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "examines"
         }
       ],
       "uuid": "7965a7f4-b74f-5fa9-95f1-afdc73053743",
@@ -3523,6 +3933,12 @@
         ],
         "conflict-fields": [
           "campaign"
+        ],
+        "dns-assessment": [
+          "The review still lacks an instance identifier for this announcement. A delay during the launch is evidence from a different case."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -3595,6 +4011,10 @@
         {
           "dest-uuid": "6f90af2c-9698-510b-930a-358664b3de78",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "examines"
         }
       ],
       "uuid": "014b9256-bead-5cd7-84ee-2fe35c12ec8f",
@@ -3623,6 +4043,12 @@
         ],
         "conflict-fields": [
           "campaign"
+        ],
+        "dns-assessment": [
+          "The review changes the attribution without establishing which Reef site answered the request."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -3695,6 +4121,10 @@
         {
           "dest-uuid": "6f90af2c-9698-510b-930a-358664b3de78",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "examines"
         }
       ],
       "uuid": "7d137650-7687-5e41-b116-011a9f20faa1",
@@ -3720,6 +4150,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The airport’s cached answer was still valid. Check publication timing before alleging an unauthorized change."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -3776,6 +4212,10 @@
         {
           "dest-uuid": "0d51b18c-cce0-5200-ad6f-20928c896b88",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "581ef2bc-c3cf-530e-b1d7-528ceeb9f24d",
+          "type": "examines"
         }
       ],
       "uuid": "357576f7-54b0-5c29-93e7-696e5b393469",
@@ -3801,6 +4241,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The municipality confirmed the delegation. It still needs authority to publish the dossier."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -3857,6 +4303,10 @@
         {
           "dest-uuid": "2fac3a1a-7e86-5c52-a334-2b78c885f1a7",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "fc1ee63d-3eff-52cb-9cfa-dffaff78dbc0",
+          "type": "examines"
         }
       ],
       "uuid": "c990258b-4c3b-58e5-b629-810849715f54",
@@ -3882,6 +4332,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "Different serials support a temporary publication gap. Neither version proves ownership of the research."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -3930,6 +4386,10 @@
         {
           "dest-uuid": "a191b662-691d-588e-a6c0-08af403a1e5c",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "a04b6a77-6adc-5a14-be9f-07bdfb955fa8",
+          "type": "examines"
         }
       ],
       "uuid": "31034fe9-72c9-5b1c-8204-d3b579e50101",
@@ -3955,6 +4415,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "The comparison supports a short interval of different serials. The registry evidence leaves research ownership undecided."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -4023,6 +4489,10 @@
         {
           "dest-uuid": "de286783-3ac2-50e3-8a46-48edf138c84c",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "a04b6a77-6adc-5a14-be9f-07bdfb955fa8",
+          "type": "examines"
         }
       ],
       "uuid": "e6dc09c6-21d7-582c-9f0d-76ea456e4cff",
@@ -4048,6 +4518,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The yard had the approved directory copy. Its dispatch entries still require reconciliation."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -4104,6 +4580,10 @@
         {
           "dest-uuid": "8f41f162-8465-567e-8dcd-1479fc746b46",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "examines"
         }
       ],
       "uuid": "e7659d63-03ed-52b9-9079-e5fcfda56a29",
@@ -4129,6 +4609,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The Basin delay warrants a site check. The simultaneous Delta response limits the scope of any Pearl disruption."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -4177,6 +4663,10 @@
         {
           "dest-uuid": "b38991f6-0377-5de7-a26b-6f70f32fbd0b",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "examines"
         }
       ],
       "uuid": "651ccd3a-a6e5-5c1f-b274-0a7fbb269225",
@@ -4202,6 +4692,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "The two publications cite the same Basin delay. Delta’s replies limit the scope of any credit claim."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -4270,6 +4766,10 @@
         {
           "dest-uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "examines"
         }
       ],
       "uuid": "9465c3fd-1cf9-56e2-bf3a-9055fe8066f2",
@@ -4295,6 +4795,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The trade office recorded a failed lookup. Check whether other offices could validate the bank name."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -4343,6 +4849,10 @@
         {
           "dest-uuid": "6831c413-fdf6-5fcd-9fd4-a862843ca03f",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "872a54d4-ee18-5a7c-bb89-8c993a9dc7cf",
+          "type": "examines"
         }
       ],
       "uuid": "f13dc0fc-b3cf-5f35-b990-2d87e522e1f4",
@@ -4368,6 +4878,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "Both accounts trace the failure to the trade desk’s first lookup. The yard’s later success cannot establish the duration."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -4436,6 +4952,10 @@
         {
           "dest-uuid": "8140a4c5-7cff-54d0-a6d6-d0bccf74831f",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "872a54d4-ee18-5a7c-bb89-8c993a9dc7cf",
+          "type": "examines"
         }
       ],
       "uuid": "4561e869-0be4-562d-814c-d3e98289869e",
@@ -4461,6 +4981,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The bank’s abstracts lack the serial needed to test a stale-copy explanation."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -4517,6 +5043,10 @@
         {
           "dest-uuid": "e941657c-8235-5e00-b1de-b0d4600a6f32",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "b984a0fe-e53b-566b-b092-f5ea0939bd5b",
+          "type": "examines"
         }
       ],
       "uuid": "8cbe7d74-fc2b-5892-9897-46c1bb6b19cc",
@@ -4542,6 +5072,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "Sound’s ordinary timing limits the evidence to Corridor. The purchase totals need an independent check."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -4590,6 +5126,10 @@
         {
           "dest-uuid": "76d4814f-0e06-53ee-8477-b09430ff12f3",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "examines"
         }
       ],
       "uuid": "a3aa092f-29b2-5de2-9b9f-cd6af20ba710",
@@ -4615,6 +5155,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "The exchange timing evidence is specific to Corridor. Agreement on the reported actor does not explain the service delay."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -4683,6 +5229,10 @@
         {
           "dest-uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "examines"
         }
       ],
       "uuid": "38d3ab39-9a8e-580c-b60e-026e8123b87d",
@@ -4708,6 +5258,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The timeout could delay delivery of the correction. It cannot establish who approved the instructions."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -4756,6 +5312,10 @@
         {
           "dest-uuid": "3025e64c-9f3a-5b56-97dd-0f5a84f2c1b4",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "581ef2bc-c3cf-530e-b1d7-528ceeb9f24d",
+          "type": "examines"
         }
       ],
       "uuid": "b8738c05-c8ab-553e-aca8-487f0cc57796",
@@ -4781,6 +5341,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "The comparison supports a resolver delay during the correction. Verify the instructions with the portal owner independently."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -4849,6 +5415,10 @@
         {
           "dest-uuid": "0d51b18c-cce0-5200-ad6f-20928c896b88",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "581ef2bc-c3cf-530e-b1d7-528ceeb9f24d",
+          "type": "examines"
         }
       ],
       "uuid": "06b60c6e-0a88-578f-8065-fbf445ab022c",
@@ -4874,6 +5444,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "A current referral at the hospital leaves the dispute over the media statement unresolved."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -4930,6 +5506,10 @@
         {
           "dest-uuid": "6f90af2c-9698-510b-930a-358664b3de78",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "examines"
         }
       ],
       "uuid": "1a68faa2-32e9-538e-8069-d2a1e30ee160",
@@ -4955,6 +5535,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "Matching domestic records leave the export pause unexplained."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -5011,6 +5597,10 @@
         {
           "dest-uuid": "de286783-3ac2-50e3-8a46-48edf138c84c",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "a04b6a77-6adc-5a14-be9f-07bdfb955fa8",
+          "type": "examines"
         }
       ],
       "uuid": "b9bbf12e-b3f8-5c1f-8e39-8c6ef826259b",
@@ -5036,6 +5626,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "A combined Pearl figure cannot identify the instance serving the disputed accounts."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -5092,6 +5688,10 @@
         {
           "dest-uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "examines"
         }
       ],
       "uuid": "b12702b8-3697-55c5-a217-2fada7e6adf3",
@@ -5117,6 +5717,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The ledger error cannot be tied to a particular parent snapshot."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -5173,6 +5779,10 @@
         {
           "dest-uuid": "8f41f162-8465-567e-8dcd-1479fc746b46",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "examines"
         }
       ],
       "uuid": "749377d4-fe7b-5212-b940-d733d8a144ae",
@@ -5198,6 +5808,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The design diagram cannot identify the resolver that served the disputed request."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -5246,6 +5862,10 @@
         {
           "dest-uuid": "c3257a52-8482-5da6-9f38-058020e5d436",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "65e8f89e-9765-57d3-b315-9a7ac20127dc",
+          "type": "examines"
         }
       ],
       "uuid": "637219fb-c9e0-5ecd-82bc-cecee9c11440",
@@ -5271,6 +5891,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "The campaign review supplies no resolver identifier for the disputed diagram. Keep the design credits separate from later gateway delays."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -5339,6 +5965,10 @@
         {
           "dest-uuid": "938a67ad-cb87-53bd-ad84-a31ed09627b3",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "65e8f89e-9765-57d3-b315-9a7ac20127dc",
+          "type": "examines"
         }
       ],
       "uuid": "a9fbad6d-d28b-511a-96ed-b93c8a91867e",
@@ -5364,6 +5994,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The campus recorded current referrals. Check which service the rebate actually covered."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -5412,6 +6048,10 @@
         {
           "dest-uuid": "b0d255b9-a74e-5854-a183-37ac51e92a69",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "examines"
         }
       ],
       "uuid": "89881dd5-d36f-5434-985e-a505beb4bee9",
@@ -5437,6 +6077,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "Both reports place ordinary Basin replies in the rebate window. The later municipal delay concerns another incident."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -5505,6 +6151,10 @@
         {
           "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "examines"
         }
       ],
       "uuid": "abd46e07-b79c-566e-aff4-f1e0feb96248",
@@ -5530,6 +6180,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The circular alone cannot show what subscribers received at the relevant time."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -5586,6 +6242,10 @@
         {
           "dest-uuid": "0d51b18c-cce0-5200-ad6f-20928c896b88",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "581ef2bc-c3cf-530e-b1d7-528ceeb9f24d",
+          "type": "examines"
         }
       ],
       "uuid": "fbb6a1c4-d34d-51a0-a71d-c0fe30f4547d",
@@ -5611,6 +6271,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The approved address was available to the yard. Compare the forecast revisions independently."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -5667,6 +6333,10 @@
         {
           "dest-uuid": "8140a4c5-7cff-54d0-a6d6-d0bccf74831f",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "872a54d4-ee18-5a7c-bb89-8c993a9dc7cf",
+          "type": "examines"
         }
       ],
       "uuid": "0b7c1da7-c355-5e65-a99c-0e88e28d5f5a",
@@ -5692,6 +6362,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "An equipment receipt cannot establish how the root service performed."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -5748,6 +6424,10 @@
         {
           "dest-uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "examines"
         }
       ],
       "uuid": "2ce69ed6-5be1-59e1-9005-75c8c592f986",
@@ -5773,6 +6453,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The impact at Tideport did not extend to both Mica instances. Check the transcript service separately."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -5821,6 +6507,10 @@
         {
           "dest-uuid": "6aaf586c-c4ab-532c-97dd-80355654ac74",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "d9804c8d-7df6-52f1-9a57-68b69b23530e",
+          "type": "examines"
         }
       ],
       "uuid": "dd0a6d7d-fce0-5c98-8fc9-e3b6ea7707ea",
@@ -5846,6 +6536,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "The sources agree on the Tideport interruption. Continued replies at Plateau limit the geographic scope of the finding."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -5914,6 +6610,10 @@
         {
           "dest-uuid": "69a98d2d-ddca-5dd3-b9e0-c9367758d778",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "d9804c8d-7df6-52f1-9a57-68b69b23530e",
+          "type": "examines"
         }
       ],
       "uuid": "b2c9c174-8bd8-5246-8698-50d8e4e0b0be",
@@ -5939,6 +6639,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "A valid referral at Basin leaves the recalled bill’s accuracy open."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -5995,6 +6701,10 @@
         {
           "dest-uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "examines"
         }
       ],
       "uuid": "356bb3a5-5186-5095-b1d3-e8d28ba87bb4",
@@ -6020,6 +6730,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "Slow validation at the station could delay the permissions check. It cannot establish the date of consent."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -6068,6 +6784,10 @@
         {
           "dest-uuid": "af2d8033-bdce-5f89-8f3b-40f68dcec1c3",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "6cb4cee8-8e23-50de-91aa-6da26b543985",
+          "type": "examines"
         }
       ],
       "uuid": "b0247946-287b-537c-b62f-50233eb53f89",
@@ -6093,6 +6813,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "Both accounts cite the same station delay. A later successful answer cannot date the original consent."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -6161,6 +6887,10 @@
         {
           "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "6cb4cee8-8e23-50de-91aa-6da26b543985",
+          "type": "examines"
         }
       ],
       "uuid": "249c4219-0de8-5b14-8c80-2cc4b658198a",
@@ -6186,6 +6916,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "A combined credit form cannot establish a Basin-specific interruption."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -6242,6 +6978,10 @@
         {
           "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "examines"
         }
       ],
       "uuid": "9cdddc78-a220-5cab-b059-58fe2443aa3b",
@@ -6267,6 +7007,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The author directory was slow to validate at one office. Check the publication trail for the missing authors."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -6323,6 +7069,10 @@
         {
           "dest-uuid": "938a67ad-cb87-53bd-ad84-a31ed09627b3",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "65e8f89e-9765-57d3-b315-9a7ac20127dc",
+          "type": "examines"
         }
       ],
       "uuid": "d74acefa-8291-5b6e-8a53-d79cab653ab7",
@@ -6348,6 +7098,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The broadcaster’s printed copy gives no evidence about portal reachability."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -6396,6 +7152,10 @@
         {
           "dest-uuid": "4b00e992-8410-5d08-bf07-f5653ed0b256",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "5754e5a7-faa9-5f13-8b2b-d39923a95607",
+          "type": "examines"
         }
       ],
       "uuid": "85f07aa5-87b3-55cb-99c1-bdab54b631b0",
@@ -6421,6 +7181,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "Neither report supplies a lookup from the exercise. A later terminal timeout cannot establish that the broadcaster lost service."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -6489,6 +7255,10 @@
         {
           "dest-uuid": "69a98d2d-ddca-5dd3-b9e0-c9367758d778",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "5754e5a7-faa9-5f13-8b2b-d39923a95607",
+          "type": "examines"
         }
       ],
       "uuid": "3bdafc45-f1cf-5119-b364-2c26056a9b32",
@@ -6514,6 +7284,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The second local interruption warrants comparison with the terminal’s hearing calendar."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -6570,6 +7346,10 @@
         {
           "dest-uuid": "69a98d2d-ddca-5dd3-b9e0-c9367758d778",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "d9804c8d-7df6-52f1-9a57-68b69b23530e",
+          "type": "examines"
         }
       ],
       "uuid": "e9b3f852-10aa-51f6-a7bc-cfce130f114b",
@@ -6595,6 +7375,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The expected answer was available when the carrier reviewed the date. Seek the broadcast log."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -6651,6 +7437,10 @@
         {
           "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "6cb4cee8-8e23-50de-91aa-6da26b543985",
+          "type": "examines"
         }
       ],
       "uuid": "c48e35d4-9177-5488-9604-215b20015770",
@@ -6676,6 +7466,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The printed link does not establish that the newspaper reached the bank."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -6732,6 +7528,10 @@
         {
           "dest-uuid": "8140a4c5-7cff-54d0-a6d6-d0bccf74831f",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "872a54d4-ee18-5a7c-bb89-8c993a9dc7cf",
+          "type": "examines"
         }
       ],
       "uuid": "217a1e30-cae9-5abb-b0d4-496489d473aa",
@@ -6757,6 +7557,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The municipal evidence supports a delay at Basin during review. It does not settle the compensation period."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -6813,6 +7619,10 @@
         {
           "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "examines"
         }
       ],
       "uuid": "04ff0ec1-d9e6-5369-935f-0fd17435072a",
@@ -6838,6 +7648,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The terminal saw a local delay before the name resolved. A permanent portal failure is unsupported."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -6894,6 +7710,10 @@
         {
           "dest-uuid": "69a98d2d-ddca-5dd3-b9e0-c9367758d778",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "5754e5a7-faa9-5f13-8b2b-d39923a95607",
+          "type": "examines"
         }
       ],
       "uuid": "80fbde5a-709a-5f6d-83e5-d7a4400db536",
@@ -6919,6 +7739,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "Timely validation leaves the publication hold unexplained."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -6975,6 +7801,10 @@
         {
           "dest-uuid": "938a67ad-cb87-53bd-ad84-a31ed09627b3",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "65e8f89e-9765-57d3-b315-9a7ac20127dc",
+          "type": "examines"
         }
       ],
       "uuid": "cf642c0e-b6ce-53d6-a230-b3f83dc5fa1a",
@@ -7000,6 +7830,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The catalogue lacks a time reference for comparison with the resolver record."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -7056,6 +7892,10 @@
         {
           "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "6cb4cee8-8e23-50de-91aa-6da26b543985",
+          "type": "examines"
         }
       ],
       "uuid": "30266225-8fc9-5067-82b8-b489103c7d15",
@@ -7081,6 +7921,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The approved serial was available during the deferral. Publication clearance remains a separate question."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -7137,6 +7983,10 @@
         {
           "dest-uuid": "69a98d2d-ddca-5dd3-b9e0-c9367758d778",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "d9804c8d-7df6-52f1-9a57-68b69b23530e",
+          "type": "examines"
         }
       ],
       "uuid": "23ff60d5-b84d-5a8c-88d9-a21c496414f7",
@@ -7162,6 +8012,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "A correct address does not establish who issued the maritime release."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -7218,6 +8074,10 @@
         {
           "dest-uuid": "69a98d2d-ddca-5dd3-b9e0-c9367758d778",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "5754e5a7-faa9-5f13-8b2b-d39923a95607",
+          "type": "examines"
         }
       ],
       "uuid": "8caeb624-ea64-59dd-855e-9be1a8cfab25",
@@ -7243,6 +8103,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "Readers could see different signed versions during publication. Neither version establishes design ownership."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -7299,6 +8165,10 @@
         {
           "dest-uuid": "9e8f89c5-62b2-54e7-92ec-104eddc7f276",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "97ebc3a3-2ea8-5757-b003-0e1426c10de6",
+          "type": "examines"
         }
       ],
       "uuid": "7c1b4f2d-ac56-5f89-8de0-bfecb83b1d1d",
@@ -7324,6 +8194,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The settlement record cannot locate the answering Reef instance."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -7372,6 +8248,10 @@
         {
           "dest-uuid": "5e201bd3-e311-51c0-9a47-ead2ad755c2f",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "examines"
         }
       ],
       "uuid": "5f581674-daab-5a96-8079-dd62c6d3904d",
@@ -7397,6 +8277,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "The review still cannot place the interchange’s request at Corridor. The district’s timed referral belongs to a different case."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -7465,6 +8351,10 @@
         {
           "dest-uuid": "490c72af-fa8b-5edd-be54-e4aa228c0b6c",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "examines"
         }
       ],
       "uuid": "f78aca6c-09df-5f4f-8180-db6d74cf533f",
@@ -7490,6 +8380,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The payment error lacks a signed answer or serial. DNS involvement remains open."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -7546,6 +8442,10 @@
         {
           "dest-uuid": "2c7594b9-296b-5325-93bb-bd30bf0a4e7f",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "956d505a-9c93-5b9c-a6d4-4805952ec31e",
+          "type": "examines"
         }
       ],
       "uuid": "616bced9-5238-54e1-a121-ab21661a2450",
@@ -7571,6 +8471,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "A regional complaint cannot be assigned to Sound without an instance identifier."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -7619,6 +8525,10 @@
         {
           "dest-uuid": "11bb1437-26a7-57ee-8468-c55352ff1d45",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "examines"
         }
       ],
       "uuid": "db8751e4-ae6d-50f3-b4e3-d2c1148eeb36",
@@ -7644,6 +8554,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "The later report includes a hospital delay. It provides no missing site identifier for the earlier airport complaint."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -7712,6 +8628,10 @@
         {
           "dest-uuid": "a573cbcc-489f-5aeb-a913-69fb0449c7f6",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "examines"
         }
       ],
       "uuid": "47b4121c-26e8-59ee-98d6-e962b1093007",
@@ -7737,6 +8657,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The journal lacks the signed version needed to check the publication date."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -7785,6 +8711,10 @@
         {
           "dest-uuid": "62de9b42-42b7-566c-8cde-d80cd08fd624",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "97ebc3a3-2ea8-5757-b003-0e1426c10de6",
+          "type": "examines"
         }
       ],
       "uuid": "addc1997-c834-5561-a8b1-451ed6fa1639",
@@ -7810,6 +8740,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "The review describes publication timing elsewhere. It cannot supply the version missing from the journal’s evidence."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -7878,6 +8814,10 @@
         {
           "dest-uuid": "9e8f89c5-62b2-54e7-92ec-104eddc7f276",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "97ebc3a3-2ea8-5757-b003-0e1426c10de6",
+          "type": "examines"
         }
       ],
       "uuid": "82ca10cd-df88-5d49-a11a-693eb7f62188",
@@ -7903,6 +8843,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "Equator’s delay could affect access to the notice. It cannot confirm relief stock levels."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -7959,6 +8905,10 @@
         {
           "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "examines"
         }
       ],
       "uuid": "664effaf-8b27-536e-80ae-8f722325fd1c",
@@ -7984,6 +8934,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The bank saw late Opal referrals. Verify the affected site before accepting a campus-wide claim."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -8032,6 +8988,10 @@
         {
           "dest-uuid": "4fe6cd0f-6340-5cd4-9f7d-f9b60ed9f781",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "da41ef76-287d-54ef-be06-6a63284dd575",
+          "type": "examines"
         }
       ],
       "uuid": "b16719f5-c60b-5ff8-aeb4-66500773b93e",
@@ -8057,6 +9017,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "Both publications describe the bank’s late Opal referral. A campus notice alone would overstate the scope of this observation."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -8125,6 +9091,10 @@
         {
           "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "da41ef76-287d-54ef-be06-6a63284dd575",
+          "type": "examines"
         }
       ],
       "uuid": "5584ae1c-4c5b-5671-b4a9-33cf15fce8a1",
@@ -8150,6 +9120,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The hospital saw a delay at Sound. Delivery of the medicine requires separate confirmation."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -8206,6 +9182,10 @@
         {
           "dest-uuid": "a573cbcc-489f-5aeb-a913-69fb0449c7f6",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "examines"
         }
       ],
       "uuid": "3cd85a7b-6994-5eb7-8df5-441b05351e46",
@@ -8231,6 +9211,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The late refresh is evidence from the origin airport. Check signature validity before inferring loss of service."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -8287,6 +9273,10 @@
         {
           "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "examines"
         }
       ],
       "uuid": "d540edaa-5184-59fa-8139-d832036a0fcc",
@@ -8312,6 +9302,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The refinery saw the approved serial on both authorities. Compare the statements themselves."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -8360,6 +9356,10 @@
         {
           "dest-uuid": "8c36c72e-41cd-5256-80c5-ad5e87b5f94f",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "956d505a-9c93-5b9c-a6d4-4805952ec31e",
+          "type": "examines"
         }
       ],
       "uuid": "312bc140-bf2c-570b-b4c2-1c2d83102722",
@@ -8385,6 +9385,12 @@
         ],
         "conflict-fields": [
           "actor"
+        ],
+        "dns-assessment": [
+          "The matching serials rule out a version difference in these two answers. They cannot resolve the competing attribution claims."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -8457,6 +9463,10 @@
         {
           "dest-uuid": "2c7594b9-296b-5325-93bb-bd30bf0a4e7f",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "956d505a-9c93-5b9c-a6d4-4805952ec31e",
+          "type": "examines"
         }
       ],
       "uuid": "2f903f0b-7b0c-553a-a1af-33252ad3901f",
@@ -8485,6 +9495,12 @@
         ],
         "conflict-fields": [
           "actor"
+        ],
+        "dns-assessment": [
+          "The desk corrected the attribution using the fuel records. The matching DNS versions add no independent actor evidence."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -8557,6 +9573,10 @@
         {
           "dest-uuid": "2c7594b9-296b-5325-93bb-bd30bf0a4e7f",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "956d505a-9c93-5b9c-a6d4-4805952ec31e",
+          "type": "examines"
         }
       ],
       "uuid": "5060a24e-1e5b-5b81-91ae-7aa782ee8e67",
@@ -8582,6 +9602,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "Corridor was slow while Sound replied normally. This does not resolve the disputed meter totals."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -8638,6 +9664,10 @@
         {
           "dest-uuid": "490c72af-fa8b-5edd-be54-e4aa228c0b6c",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "examines"
         }
       ],
       "uuid": "e4252ded-a6b2-5aa5-aaa4-cd8647323386",
@@ -8663,6 +9693,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The approved root version was available during the delay. Check the arrival update process."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -8719,6 +9755,10 @@
         {
           "dest-uuid": "a573cbcc-489f-5aeb-a913-69fb0449c7f6",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "examines"
         }
       ],
       "uuid": "0a5c4bc4-e873-543c-a9e6-23b3530e9aa0",
@@ -8744,6 +9784,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The settlement desk saw slow resolution. Payment completion requires confirmation from the bank."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -8792,6 +9838,10 @@
         {
           "dest-uuid": "76d4814f-0e06-53ee-8477-b09430ff12f3",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "594c0a3d-19e4-5db8-a78e-559ed725ef11",
+          "type": "examines"
         }
       ],
       "uuid": "a2f09ae9-a444-53bc-a870-99e77df87e88",
@@ -8817,6 +9867,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "Both accounts cite slow bank resolution at the interchange. The invoice date dispute concerns a later payment check."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -8885,6 +9941,10 @@
         {
           "dest-uuid": "98a2e790-c5c4-54aa-8709-492d7df2d0a7",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "594c0a3d-19e4-5db8-a78e-559ed725ef11",
+          "type": "examines"
         }
       ],
       "uuid": "6f310a44-b960-59d1-ab1f-820f183074c7",
@@ -8910,6 +9970,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "Without the actual answer, the manifest cannot establish a resolver failure at the quay."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -8958,6 +10024,10 @@
         {
           "dest-uuid": "61f36f5a-ea92-57c1-bc31-a8dddadf6586",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "2178c3fb-a85a-51e6-9db0-a84fe49c1074",
+          "type": "examines"
         }
       ],
       "uuid": "2f50573d-bfe6-53bd-8e1a-ba9e960b2797",
@@ -8983,6 +10053,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "The second publication describes an expired directory during the machinery trial. The quay’s earlier answer remains unknown."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -9051,6 +10127,10 @@
         {
           "dest-uuid": "ff8048f6-be96-52c1-bddc-ad5e5a71afc7",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "2178c3fb-a85a-51e6-9db0-a84fe49c1074",
+          "type": "examines"
         }
       ],
       "uuid": "41e459df-f4ac-57ea-976a-08535ee0e312",
@@ -9076,6 +10156,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The lab confirmed agreement between authorities. Engineering credits require an independent source."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -9132,6 +10218,10 @@
         {
           "dest-uuid": "9e8f89c5-62b2-54e7-92ec-104eddc7f276",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "97ebc3a3-2ea8-5757-b003-0e1426c10de6",
+          "type": "examines"
         }
       ],
       "uuid": "7274a191-c678-548c-9708-6dc8ad5ae016",
@@ -9157,6 +10247,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The airport saw a delay at Equator while Delta served the same identity. Compare the arrival records independently."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -9213,6 +10309,10 @@
         {
           "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "examines"
         }
       ],
       "uuid": "402b7a17-cacf-5fb2-a0c7-89cbd38c0a6a",
@@ -9236,6 +10336,12 @@
         "conflict-fields": [
           "actor",
           "campaign"
+        ],
+        "dns-assessment": [
+          "Both claims are compatible with slow Equator replies. Compare the airport records with the festival schedule to distinguish the campaigns."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -9312,6 +10418,10 @@
         {
           "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "examines"
         }
       ],
       "uuid": "23f33026-408c-5737-832c-abbb0df5772c",
@@ -9341,6 +10451,12 @@
         "conflict-fields": [
           "actor",
           "campaign"
+        ],
+        "dns-assessment": [
+          "Retain the airport finding while limiting the observed delay to Equator. The service evidence cannot identify the publisher."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -9417,6 +10533,10 @@
         {
           "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "examines"
         }
       ],
       "uuid": "a6ab92b3-2989-582f-9464-19520dcf2533",
@@ -9442,6 +10562,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The signed bank address was valid during the review. The invoice period requires bank records."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -9490,6 +10616,10 @@
         {
           "dest-uuid": "c1395682-afd9-5e4e-a945-447e2ba38ef2",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "f884d1b2-2245-555e-994c-f4a74d217bd1",
+          "type": "examines"
         }
       ],
       "uuid": "ddb6755e-df68-5772-a188-7e124909f958",
@@ -9515,6 +10645,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "The bank’s approved answer is consistent across the reports. This leaves the disputed billing period for the bank to confirm."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -9583,6 +10719,10 @@
         {
           "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "f884d1b2-2245-555e-994c-f4a74d217bd1",
+          "type": "examines"
         }
       ],
       "uuid": "70ed6761-28cc-5c69-9d98-5874f1b278ae",
@@ -9608,6 +10748,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "Pearl remained responsive at the same facility. Compare the carriers’ service records."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -9664,6 +10810,10 @@
         {
           "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "da41ef76-287d-54ef-be06-6a63284dd575",
+          "type": "examines"
         }
       ],
       "uuid": "7a7f857a-fba0-56c0-9ccb-c202b3fe45a5",
@@ -9689,6 +10839,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The receiving port cannot attest to the state of the origin office’s signed copies."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -9745,6 +10901,10 @@
         {
           "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "examines"
         }
       ],
       "uuid": "30e663c1-2890-5df5-b1ab-501ae218e4ef",
@@ -9770,6 +10930,12 @@
         ],
         "conflict-fields": [
           "campaign"
+        ],
+        "dns-assessment": [
+          "Neither account establishes what the Thyros resolver served to the shipping office. Check the manifest’s origin independently."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -9842,6 +11008,10 @@
         {
           "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "examines"
         }
       ],
       "uuid": "a9205ad8-5c09-5b4a-b0f2-484d1623fcac",
@@ -9870,6 +11040,12 @@
         ],
         "conflict-fields": [
           "campaign"
+        ],
+        "dns-assessment": [
+          "The freight comparison supports retention. It cannot reconstruct the missing resolver evidence from Thyros."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -9942,6 +11118,10 @@
         {
           "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "examines"
         }
       ],
       "uuid": "f1f7afec-a4ea-581b-a0c3-938d85b663ea",
@@ -9967,6 +11147,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "Consistent signed records do not explain why receipts were unavailable."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -10023,6 +11209,10 @@
         {
           "dest-uuid": "2c7594b9-296b-5325-93bb-bd30bf0a4e7f",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "956d505a-9c93-5b9c-a6d4-4805952ec31e",
+          "type": "examines"
         }
       ],
       "uuid": "5e771eea-8adb-5ec7-90b1-93ea045f2813",
@@ -10048,6 +11238,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The signed bank answer leaves the conflicting invoice dates unresolved."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -10104,6 +11300,10 @@
         {
           "dest-uuid": "98a2e790-c5c4-54aa-8709-492d7df2d0a7",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "594c0a3d-19e4-5db8-a78e-559ed725ef11",
+          "type": "examines"
         }
       ],
       "uuid": "390a2f2d-5a8a-560d-99b9-d1b85a757d88",
@@ -10129,6 +11329,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "Timely replies during the hold leave the service credit decision unexplained."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -10185,6 +11391,10 @@
         {
           "dest-uuid": "490c72af-fa8b-5edd-be54-e4aa228c0b6c",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "examines"
         }
       ],
       "uuid": "308434ca-4bb4-5223-8262-d0c63a206680",
@@ -10210,6 +11420,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "Expiry of the local parent copy explains the validation symptom. The trial figures need separate review."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -10266,6 +11482,10 @@
         {
           "dest-uuid": "ff8048f6-be96-52c1-bddc-ad5e5a71afc7",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "2178c3fb-a85a-51e6-9db0-a84fe49c1074",
+          "type": "examines"
         }
       ],
       "uuid": "fb17bbeb-82df-51ee-b511-cc1669109ad8",
@@ -10291,6 +11511,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The hospital received a current referral. Confirm the advisory delay with the sender."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -10347,6 +11573,10 @@
         {
           "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "da41ef76-287d-54ef-be06-6a63284dd575",
+          "type": "examines"
         }
       ],
       "uuid": "0eed2110-98db-56a5-99cb-734548c64f01",
@@ -10372,6 +11602,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The freight office confirmed the address. It still needs to authenticate the receipts."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -10428,6 +11664,10 @@
         {
           "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "f884d1b2-2245-555e-994c-f4a74d217bd1",
+          "type": "examines"
         }
       ],
       "uuid": "c00c8d69-2c31-508b-9ff9-97574fd41822",
@@ -10453,6 +11693,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "Normal replies at Equator leave the diverted enquiries unexplained."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -10509,6 +11755,10 @@
         {
           "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "examines"
         }
       ],
       "uuid": "2074e729-2f96-5362-a1be-d0780216a0e8",
@@ -10534,6 +11784,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "Timely referrals at Plateau leave the supplier approval hold unexplained."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -10590,6 +11846,10 @@
         {
           "dest-uuid": "41711bf5-d46a-5e6c-8c53-9a3fe972f690",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "35794d54-e548-512f-9d43-d81333b38853",
+          "type": "examines"
         }
       ],
       "uuid": "6f37e716-50fb-5d8b-a3b0-f84d3b38582e",
@@ -10615,6 +11875,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The registry confirmed current snapshots. The freight release decision still needs documentation."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -10671,6 +11937,10 @@
         {
           "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "examines"
         }
       ],
       "uuid": "9ba7f065-51ea-5b21-b9d8-c889918c24ea",
@@ -10696,6 +11966,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The portal resolved at the market. Check the approved festival schedule."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -10752,6 +12028,10 @@
         {
           "dest-uuid": "af2d8033-bdce-5f89-8f3b-40f68dcec1c3",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "26b1fcf3-987b-5378-8bf5-a6312d5ff1c8",
+          "type": "examines"
         }
       ],
       "uuid": "c31647c9-7ac6-5065-871f-5932347bc481",
@@ -10777,6 +12057,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The port obtained fresh answers during the hold. Check why publication was deferred."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -10833,6 +12119,10 @@
         {
           "dest-uuid": "ff8048f6-be96-52c1-bddc-ad5e5a71afc7",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "2178c3fb-a85a-51e6-9db0-a84fe49c1074",
+          "type": "examines"
         }
       ],
       "uuid": "22d9a014-92fd-5fdf-b592-27a2520c980d",
@@ -10858,6 +12148,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The district documented a portal timeout. Determine whether anyone else missed the schedule change."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -10906,6 +12202,10 @@
         {
           "dest-uuid": "78f6822a-b9ff-5b28-8fb8-ffcfd8ed5076",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "examines"
         }
       ],
       "uuid": "b10f6e88-6038-59d2-928e-6441024576d7",
@@ -10931,6 +12231,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "The two sources refer to the district’s timeout. The harbor’s later response cannot establish availability when the meeting changed."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -10999,6 +12305,10 @@
         {
           "dest-uuid": "dbc4713d-f416-597d-b0b1-ff1ac3cd104d",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "examines"
         }
       ],
       "uuid": "9ec4ec8e-0ff7-57ea-9526-99a52677f240",
@@ -11024,6 +12334,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The credit letters contain no evidence of a bank lookup."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -11080,6 +12396,10 @@
         {
           "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "f884d1b2-2245-555e-994c-f4a74d217bd1",
+          "type": "examines"
         }
       ],
       "uuid": "93cd1413-4411-5cdf-af93-d7ad5ed5ef24",
@@ -11105,6 +12425,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The recorded address lacks a time that would place it in the accounting window."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -11161,6 +12487,10 @@
         {
           "dest-uuid": "98a2e790-c5c4-54aa-8709-492d7df2d0a7",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "594c0a3d-19e4-5db8-a78e-559ed725ef11",
+          "type": "examines"
         }
       ],
       "uuid": "feefb486-07d4-515c-aff9-ba4f40b9334b",
@@ -11186,6 +12516,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "A valid bank address at the clinic does not authenticate a delivery guarantee."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -11242,6 +12578,10 @@
         {
           "dest-uuid": "61293b1e-c3b0-59b8-b7f5-72114d17da00",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "0a5dcb8f-bb72-512d-9d1b-548b6293cf0e",
+          "type": "examines"
         }
       ],
       "uuid": "c172dae6-d695-511c-8f05-f1a35e3630f3",
@@ -11267,6 +12607,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The Mica address is shared. The engineering report cannot identify which facility answered."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -11315,6 +12661,10 @@
         {
           "dest-uuid": "2c7594b9-296b-5325-93bb-bd30bf0a4e7f",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "35794d54-e548-512f-9d43-d81333b38853",
+          "type": "examines"
         }
       ],
       "uuid": "2e660c65-e010-5219-b155-696c1305973e",
@@ -11340,6 +12690,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "Neither account identifies the Mica site for this review. A later Plateau delay cannot locate the original request."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -11408,6 +12764,10 @@
         {
           "dest-uuid": "41711bf5-d46a-5e6c-8c53-9a3fe972f690",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "35794d54-e548-512f-9d43-d81333b38853",
+          "type": "examines"
         }
       ],
       "uuid": "a4329260-31f9-5980-aba3-b518eb874ba0",
@@ -11433,6 +12793,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The approved address leaves the duplicate fee unexplained. Compare the two postings."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -11489,6 +12855,10 @@
         {
           "dest-uuid": "3fcabad6-8095-5429-beb9-0c8260090ae2",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "00abe609-7f3b-51fb-a011-4dc76ce015bb",
+          "type": "examines"
         }
       ],
       "uuid": "ca21e553-7dc3-5d97-844f-a637d45d7b22",
@@ -11514,6 +12884,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The missing local trust reference explains the rejection. Confirm the council inventory before alleging a root change."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -11562,6 +12938,10 @@
         {
           "dest-uuid": "b5728c68-2215-5788-9ed2-a1f22ad2d78c",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "examines"
         }
       ],
       "uuid": "513c869b-4bf2-5e24-bbfb-6e3b356ef4d9",
@@ -11587,6 +12967,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "Both reports point to a missing local anchor. Check the deployment record before extending the finding beyond the terminal."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -11655,6 +13041,10 @@
         {
           "dest-uuid": "12571858-c6d1-564e-9795-8feb519cd599",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "examines"
         }
       ],
       "uuid": "1da818d6-e123-50d2-b22b-6dc3aafa5864",
@@ -11680,6 +13070,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "A printed programme supplies no timing evidence for the centre’s DNS claim."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -11728,6 +13124,10 @@
         {
           "dest-uuid": "352595ee-dd45-53b4-ba94-3b7d8730bc5e",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "26b1fcf3-987b-5378-8bf5-a6312d5ff1c8",
+          "type": "examines"
         }
       ],
       "uuid": "4d9450bf-209b-5e8f-85c5-b3389ecff2f5",
@@ -11751,6 +13151,12 @@
         "conflict-fields": [
           "actor",
           "campaign"
+        ],
+        "dns-assessment": [
+          "The two claims share a programme without a lookup time. The later booking failure cannot authenticate either claim."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -11827,6 +13233,10 @@
         {
           "dest-uuid": "af2d8033-bdce-5f89-8f3b-40f68dcec1c3",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "26b1fcf3-987b-5378-8bf5-a6312d5ff1c8",
+          "type": "examines"
         }
       ],
       "uuid": "626978bc-c41e-5617-b757-ed5ae39fc6f0",
@@ -11850,6 +13260,12 @@
         "conflict-fields": [
           "actor",
           "campaign"
+        ],
+        "dns-assessment": [
+          "The programme still lacks a timed lookup. The booking outage belongs to another incident and cannot resolve this dispute."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -11926,6 +13342,10 @@
         {
           "dest-uuid": "af2d8033-bdce-5f89-8f3b-40f68dcec1c3",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "26b1fcf3-987b-5378-8bf5-a6312d5ff1c8",
+          "type": "examines"
         }
       ],
       "uuid": "83564d33-4cc6-507e-93b8-f3fd0398a96d",
@@ -11951,6 +13371,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The harbor reached the expected address. Ask who withdrew the announcement."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -12007,6 +13433,10 @@
         {
           "dest-uuid": "dbc4713d-f416-597d-b0b1-ff1ac3cd104d",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "examines"
         }
       ],
       "uuid": "92bd9a01-a48b-5e04-87fe-80d5032db5e5",
@@ -12032,6 +13462,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The survey name validated through local copies. This says nothing about navigation coverage abroad."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -12088,6 +13524,10 @@
         {
           "dest-uuid": "12571858-c6d1-564e-9795-8feb519cd599",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "a2ac5ac6-fff1-5080-bb27-0952aa20c281",
+          "type": "examines"
         }
       ],
       "uuid": "473146c1-b3a6-59c9-ae20-61ea124679d3",
@@ -12113,6 +13553,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "A delay at Plateau could affect review access. Tideport’s replies argue against an identity-wide outage."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -12169,6 +13615,10 @@
         {
           "dest-uuid": "41711bf5-d46a-5e6c-8c53-9a3fe972f690",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "35794d54-e548-512f-9d43-d81333b38853",
+          "type": "examines"
         }
       ],
       "uuid": "3952d00d-251a-5886-a6a1-98d4035b9914",
@@ -12194,6 +13644,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The navigation notice cannot establish when the portal answered."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -12242,6 +13698,10 @@
         {
           "dest-uuid": "12571858-c6d1-564e-9795-8feb519cd599",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "c1f66c90-427b-54b0-b0c9-2ca07c53a9d9",
+          "type": "examines"
         }
       ],
       "uuid": "59de4e10-421f-5d90-b60f-db201a2ec4e8",
@@ -12267,6 +13727,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "Both reports cite an advisory without an answer time. A timeout at the shelter cannot establish conditions at the navigation service."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -12335,6 +13801,10 @@
         {
           "dest-uuid": "b4ae1fa3-4dbc-5a74-baca-2c7e6f83e4c7",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "c1f66c90-427b-54b0-b0c9-2ca07c53a9d9",
+          "type": "examines"
         }
       ],
       "uuid": "613f65c6-0cb8-5c97-9d8b-fb8423e055e1",
@@ -12360,6 +13830,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "Without a local observation the bulletin cannot establish a bank lookup at the port."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -12408,6 +13884,10 @@
         {
           "dest-uuid": "d1346620-7683-58d8-9242-40051fd8ea8c",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "0a5dcb8f-bb72-512d-9d1b-548b6293cf0e",
+          "type": "examines"
         }
       ],
       "uuid": "24cfbe0f-a3ed-5007-9a52-ef58548a783a",
@@ -12433,6 +13913,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "Neither publication records a bank lookup by the bulletin’s recipient. The clinic’s earlier answer concerns a different audience."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -12501,6 +13987,10 @@
         {
           "dest-uuid": "61293b1e-c3b0-59b8-b7f5-72114d17da00",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "0a5dcb8f-bb72-512d-9d1b-548b6293cf0e",
+          "type": "examines"
         }
       ],
       "uuid": "415a96cc-7dc0-573d-9dcc-88b79dbda3df",
@@ -12526,6 +14016,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The registry queue delayed confirmation. It does not establish that the delegation changed."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -12574,6 +14070,10 @@
         {
           "dest-uuid": "ff8048f6-be96-52c1-bddc-ad5e5a71afc7",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "c0b6a10d-d31c-5745-afd3-d77890458256",
+          "type": "examines"
         }
       ],
       "uuid": "cac6c93d-b64f-5db9-8e01-537f126a6cb8",
@@ -12599,6 +14099,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "Both publications describe a delay in registry confirmation. They supply no evidence that the underlying delegation changed."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -12667,6 +14173,10 @@
         {
           "dest-uuid": "61f36f5a-ea92-57c1-bc31-a8dddadf6586",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "c0b6a10d-d31c-5745-afd3-d77890458256",
+          "type": "examines"
         }
       ],
       "uuid": "8da2c040-8d5c-5b33-bf33-e2421c43be4b",
@@ -12692,6 +14202,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The anchor label cannot establish when the terminal installed it."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -12748,6 +14264,10 @@
         {
           "dest-uuid": "12571858-c6d1-564e-9795-8feb519cd599",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "examines"
         }
       ],
       "uuid": "71e2156b-e393-5217-bc04-72717c495c82",
@@ -12773,6 +14293,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "A bank name on an invoice gives no evidence of a successful lookup at the depot."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -12821,6 +14347,10 @@
         {
           "dest-uuid": "847b8698-401c-54f5-8fa3-c8a9bec70d26",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "00abe609-7f3b-51fb-a011-4dc76ce015bb",
+          "type": "examines"
         }
       ],
       "uuid": "504e6b2b-0f2f-551e-b64c-ec883ffcade5",
@@ -12846,6 +14376,12 @@
         ],
         "conflict-fields": [
           "actor"
+        ],
+        "dns-assessment": [
+          "The reports cite the same untimed invoice. The later bank timeout cannot establish what the depot observed."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -12918,6 +14454,10 @@
         {
           "dest-uuid": "3fcabad6-8095-5429-beb9-0c8260090ae2",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "00abe609-7f3b-51fb-a011-4dc76ce015bb",
+          "type": "examines"
         }
       ],
       "uuid": "7ed120aa-9582-5691-9878-5b0320a204fd",
@@ -12946,6 +14486,12 @@
         ],
         "conflict-fields": [
           "actor"
+        ],
+        "dns-assessment": [
+          "The revised finding concerns the equipment orders. The bank name on the invoice still cannot demonstrate a lookup."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -13018,6 +14564,10 @@
         {
           "dest-uuid": "3fcabad6-8095-5429-beb9-0c8260090ae2",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "00abe609-7f3b-51fb-a011-4dc76ce015bb",
+          "type": "examines"
         }
       ],
       "uuid": "6831e78f-f211-5044-b365-494ae960e0ec",
@@ -13043,6 +14593,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The booking desk saw intermittent failures. Confirm the affected window before issuing a wider notice."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -13099,6 +14655,10 @@
         {
           "dest-uuid": "af2d8033-bdce-5f89-8f3b-40f68dcec1c3",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "26b1fcf3-987b-5378-8bf5-a6312d5ff1c8",
+          "type": "examines"
         }
       ],
       "uuid": "867fc88e-d896-5fd5-95b6-c4994ad3b586",
@@ -13124,6 +14684,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "Both authorities served the approved serial. Check the source of the circular itself."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -13180,6 +14746,10 @@
         {
           "dest-uuid": "1b0e9004-bc20-580f-ac0f-4c36c6b0336d",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "e54fda3d-43a1-58ac-a6f8-2d7162143aa5",
+          "type": "examines"
         }
       ],
       "uuid": "40d6fc32-b60d-5b60-a167-0d7cdc3f081e",
@@ -13205,6 +14775,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "Satellite reception provides no evidence about the resolver in Thyros."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -13253,6 +14829,10 @@
         {
           "dest-uuid": "3fdc8b9b-8698-5bd7-80f7-496b68af26ac",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "a2ac5ac6-fff1-5080-bb27-0952aa20c281",
+          "type": "examines"
         }
       ],
       "uuid": "9dd4a269-5c36-5f53-9705-07bd17a91c5f",
@@ -13278,6 +14858,12 @@
         ],
         "conflict-fields": [
           "campaign"
+        ],
+        "dns-assessment": [
+          "Both claims concern satellite reception. Neither includes a domestic answer that would connect this incident to SteppeWave’s resolver."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -13350,6 +14936,10 @@
         {
           "dest-uuid": "12571858-c6d1-564e-9795-8feb519cd599",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "a2ac5ac6-fff1-5080-bb27-0952aa20c281",
+          "type": "examines"
         }
       ],
       "uuid": "278370ed-aaf5-5a01-b807-a3bd9ec2469b",
@@ -13375,6 +14965,12 @@
         ],
         "conflict-fields": [
           "campaign"
+        ],
+        "dns-assessment": [
+          "The actor finding can stand without assigning a campaign. Satellite reception alone supplies no domestic DNS evidence."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -13447,6 +15043,10 @@
         {
           "dest-uuid": "12571858-c6d1-564e-9795-8feb519cd599",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "a2ac5ac6-fff1-5080-bb27-0952aa20c281",
+          "type": "examines"
         }
       ],
       "uuid": "7586e35a-2ffb-5747-b0fe-d47a3720c3c4",
@@ -13472,6 +15072,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The invitation does not establish which address was returned when the dates changed."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -13528,6 +15134,10 @@
         {
           "dest-uuid": "dbc4713d-f416-597d-b0b1-ff1ac3cd104d",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "examines"
         }
       ],
       "uuid": "5beaa3a0-c003-535e-83a4-4f0bd8f1e263",
@@ -13553,6 +15163,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The missing approval reference prevents verification of the relay’s claim."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -13609,6 +15225,10 @@
         {
           "dest-uuid": "61f36f5a-ea92-57c1-bc31-a8dddadf6586",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "c0b6a10d-d31c-5745-afd3-d77890458256",
+          "type": "examines"
         }
       ],
       "uuid": "02163366-3c17-5f70-9305-4326f43e6c3d",
@@ -13634,6 +15254,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The terminal saw timeouts during its enquiry. Confirm the delivery status with the distributor."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -13690,6 +15316,10 @@
         {
           "dest-uuid": "61293b1e-c3b0-59b8-b7f5-72114d17da00",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "0a5dcb8f-bb72-512d-9d1b-548b6293cf0e",
+          "type": "examines"
         }
       ],
       "uuid": "c9d5a076-97dc-5f50-8f63-dbe21a7b5e7e",
@@ -13715,6 +15345,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The active reference matched the council copy. The disputed contract still needs review."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -13771,6 +15407,10 @@
         {
           "dest-uuid": "12571858-c6d1-564e-9795-8feb519cd599",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "examines"
         }
       ],
       "uuid": "8872ae18-38e7-5a3d-b5f3-164d7e98ab62",
@@ -13796,6 +15436,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "Repeated timeouts support a delivery delay at the shelter. Confirm other channels before widening the warning."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -13852,6 +15498,10 @@
         {
           "dest-uuid": "b4ae1fa3-4dbc-5a74-baca-2c7e6f83e4c7",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "c1f66c90-427b-54b0-b0c9-2ca07c53a9d9",
+          "type": "examines"
         }
       ],
       "uuid": "f839c0a5-0a7c-5950-9719-1a487da054ba",
@@ -13877,6 +15527,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "Intermittent resolution could delay enquiries. Confirm the refund in the payment ledger."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -13933,6 +15589,10 @@
         {
           "dest-uuid": "3fcabad6-8095-5429-beb9-0c8260090ae2",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "00abe609-7f3b-51fb-a011-4dc76ce015bb",
+          "type": "examines"
         }
       ],
       "uuid": "9d184ae4-68ac-508c-b05a-af3f6b2171b1",
@@ -13958,6 +15618,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The archive obtained matching versions. Resolve the date dispute against the original issue."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -14006,6 +15672,10 @@
         {
           "dest-uuid": "0daab841-7ad4-5be1-8c43-93b701771504",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "e54fda3d-43a1-58ac-a6f8-2d7162143aa5",
+          "type": "examines"
         }
       ],
       "uuid": "191d5132-18e7-5d14-922e-6564f5c96ec2",
@@ -14031,6 +15701,12 @@
         ],
         "confidence": [
           "medium"
+        ],
+        "dns-assessment": [
+          "The sources agree that both authorities served the same version. The gap in archival dates still needs a publication record."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -14099,6 +15775,10 @@
         {
           "dest-uuid": "1b0e9004-bc20-580f-ac0f-4c36c6b0336d",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "e54fda3d-43a1-58ac-a6f8-2d7162143aa5",
+          "type": "examines"
         }
       ],
       "uuid": "04b78b52-5a2b-5fd5-b939-bc49a0f900fc",
@@ -14124,6 +15804,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "Valid parent copies narrow the inquiry to the domestic service and its timing."
+        ],
+        "dns-status": [
+          "degraded"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -14180,6 +15866,10 @@
         {
           "dest-uuid": "12571858-c6d1-564e-9795-8feb519cd599",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "a2ac5ac6-fff1-5080-bb27-0952aa20c281",
+          "type": "examines"
         }
       ],
       "uuid": "f3916a38-b317-5040-b4d7-699a3b6931ad",
@@ -14205,6 +15895,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The approved delegation stayed in place. Check publication permissions separately."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -14261,6 +15957,10 @@
         {
           "dest-uuid": "61f36f5a-ea92-57c1-bc31-a8dddadf6586",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "c0b6a10d-d31c-5745-afd3-d77890458256",
+          "type": "examines"
         }
       ],
       "uuid": "8db1206a-f527-5d19-b089-074fd5c61227",
@@ -14286,6 +15986,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The signed answer was available during the review. Check the emergency approval process."
+        ],
+        "dns-status": [
+          "normal"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -14342,6 +16048,10 @@
         {
           "dest-uuid": "b4ae1fa3-4dbc-5a74-baca-2c7e6f83e4c7",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "c1f66c90-427b-54b0-b0c9-2ca07c53a9d9",
+          "type": "examines"
         }
       ],
       "uuid": "ceb47d7d-11ce-564a-a5c7-97a616e7e814",
@@ -14367,6 +16077,12 @@
         ],
         "confidence": [
           "low"
+        ],
+        "dns-assessment": [
+          "The announcement lacks the authority information needed to check the published answer."
+        ],
+        "dns-status": [
+          "inconclusive"
         ],
         "entity-type": [
           "attribution-assessment"
@@ -14423,11 +16139,15 @@
         {
           "dest-uuid": "1b0e9004-bc20-580f-ac0f-4c36c6b0336d",
           "type": "related-to"
+        },
+        {
+          "dest-uuid": "e54fda3d-43a1-58ac-a6f8-2d7162143aa5",
+          "type": "examines"
         }
       ],
       "uuid": "c8dda0e1-f3ed-55b3-b795-d09adbadc414",
       "value": "AA-0120-1 · Provisional · Supplier announcement recalled"
     }
   ],
-  "version": 2
+  "version": 3
 }
