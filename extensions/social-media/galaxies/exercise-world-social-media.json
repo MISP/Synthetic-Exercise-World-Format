@@ -1,0 +1,9 @@
+{
+  "description": "Fictional platforms, influencers, newsroom accounts and account reviews on Nacre. Separate evidence records support identity checks, disinformation campaign links and threat actor attribution.",
+  "icon": "comments",
+  "name": "Synthetic Exercise World - Social Media",
+  "namespace": "misp",
+  "type": "exercise-world-social-media",
+  "uuid": "afe64ad4-1439-5d59-a32b-58765f05bbd5",
+  "version": 1
+}

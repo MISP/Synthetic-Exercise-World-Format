@@ -21,6 +21,7 @@ INCIDENTS = PREFIX + "cyber-incidents"
 REPORTS = PREFIX + "cti-reports"
 ASSESSMENTS = PREFIX + "attribution-assessments"
 RESPONSE = PREFIX + "response-teams"
+SOCIAL = PREFIX + "social-media"
 MEDIA = PREFIX + "media"
 VULNERABILITIES = PREFIX + "vulnerabilities"
 ATTACK = "mitre-attack-pattern"
@@ -660,6 +661,115 @@ def check_media(entries, records, edges, metadata):
                 raise ValueError(f"{entry['value']}: campaign targets must match reviewed outlets")
 
 
+def check_social(entries, records, edges, metadata):
+    """Check identity, newsroom context and independent evidence for each decision."""
+    links = defaultdict(lambda: defaultdict(set))
+    for src, role, dst in edges:
+        if records[src]["group"] in {SOCIAL, MEDIA}:
+            links[src][role].add(dst)
+
+    def one(src, role, group, kinds=()):
+        dests = links[src].get(role, set())
+        if len(dests) != 1:
+            raise ValueError(f"{records[src]['value']}: expected one {role} link")
+        dest, = dests
+        if records[dest]["group"] != group or (kinds and metadata[dest]["entity-type"][0] not in kinds):
+            raise ValueError(f"{records[src]['value']}: invalid {role} destination")
+        return dest
+
+    def operator(account):
+        if "represents" in links[account]:
+            outlet = one(account, "represents", MEDIA, {"media-outlet"})
+            company = one(account, "operated-by", MEDIA, {"media-company"})
+            if company != one(outlet, "operated-by", MEDIA):
+                raise ValueError(f"{records[account]['value']}: wrong newsroom operator")
+            return outlet, company
+        creator = one(account, "operated-by", SOCIAL, {"influencer"})
+        return creator, one(creator, "business-relations", MEDIA, {"media-company"})
+
+    seen = set()
+    for entry in entries:
+        uid = entry["uuid"]
+        meta, node = metadata[uid], records[uid]
+        code, = meta["social-id"]
+        kind, = meta["entity-type"]
+        if not code or code in seen or not entry["value"].startswith(code + " · "):
+            raise ValueError(f"{code}: invalid or duplicate social ID")
+        seen.add(code)
+        if meta["mapping-status"] != ["synthetic"]:
+            raise ValueError(f"{code}: expected synthetic record")
+        node.update(code=code, kind=kind, summary=required(entry, "description", code))
+        roles, fields = set(), []
+        if kind == "social-platform":
+            fields = ["medium"]
+        elif kind == "influencer":
+            roles = {"business-relations", "mentions"}
+            fields = ["specialty", "topic"]
+            one(uid, "business-relations", MEDIA, {"media-company"})
+            one(uid, "mentions", PREFIX + "communities", {"fictional-ethnicity", "fictional-religion"})
+        elif kind == "registered-account":
+            roles = {"hosted-by", "operated-by"}
+            if "represents" in links[uid]:
+                roles.add("represents")
+            one(uid, "hosted-by", SOCIAL, {"social-platform"})
+            subject, _ = operator(uid)
+            if node["value"].split(" · ", 1)[1] != records[subject]["value"].split(" · ", 1)[1]:
+                raise ValueError(f"{code}: mismatched directory name")
+        elif kind == "reviewed-account":
+            roles = {"hosted-by", "related-to", "references"}
+            fields = ["first-seen", "decision-date", "authenticity", "evidence"]
+            one(uid, "hosted-by", SOCIAL, {"social-platform"})
+            original = one(uid, "related-to", SOCIAL, {"registered-account"})
+            subject, company = operator(original)
+            review = one(uid, "references", MEDIA, {"media-review"})
+            outlet = one(review, "affects", MEDIA)
+            if company != one(outlet, "operated-by", MEDIA) or (
+                    "represents" in links[original] and subject != outlet):
+                raise ValueError(f"{code}: inconsistent newsroom reference")
+            first, = meta["first-seen"]
+            decision, = meta["decision-date"]
+            if not date.fromisoformat(records[review]["first-seen"]) <= date.fromisoformat(first) <= date.fromisoformat(decision):
+                raise ValueError(f"{code}: inconsistent identity dates")
+            status, = meta["authenticity"]
+            if status == "fake":
+                roles.add("impersonates")
+                if links[uid]["impersonates"] != {subject}:
+                    raise ValueError(f"{code}: wrong impersonated identity")
+            elif status == "verified":
+                roles.update(links[original].keys() & {"operated-by", "represents"})
+                if operator(uid) != (subject, company):
+                    raise ValueError(f"{code}: different verified operator")
+            elif status != "unresolved":
+                raise ValueError(f"{code}: invalid authenticity")
+
+            # A matching name, media review or cyber incident alone cannot supply either link.
+            for role, stem, group in [("part-of", "campaign", MEDIA), ("attributed-to", "attribution", ACTORS)]:
+                day, evidence = stem + "-date", stem + "-evidence"
+                if role not in links[uid]:
+                    if day in meta or evidence in meta:
+                        raise ValueError(f"{code}: orphan {stem} evidence")
+                    continue
+                roles.add(role)
+                target = one(uid, role, group)
+                earliest = decision
+                if role == "part-of":
+                    if links[review].get(role) != {target}:
+                        raise ValueError(f"{code}: campaign mismatch")
+                    earliest = max(earliest, records[review]["review-date"])
+                if status != "fake" or date.fromisoformat(meta[day][0]) < date.fromisoformat(earliest):
+                    raise ValueError(f"{code}: premature or unsupported {stem}")
+                fields.extend([day, evidence])
+        else:
+            raise ValueError(f"{code}: invalid social record")
+        if set(links[uid]) != roles:
+            raise ValueError(f"{code}: unexpected social relationships")
+        for field in fields:
+            value, = meta[field]
+            if not value.strip():
+                raise ValueError(f"{code}: empty {field}")
+            node[field] = value
+
+
 def audit(root, base_path, attack_path=HERE / "attack.json"):
     records, groups, owners = {}, {}, {}
     edges = set()
@@ -689,6 +799,7 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
     campaigns = []
     software = []
     incidents = []
+    social = []
     media = []
     vulnerabilities = []
     reports = []
@@ -743,6 +854,8 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
             incidents = values
         if group == MEDIA:
             media = values
+        if group == SOCIAL:
+            social = values
         if group == VULNERABILITIES:
             vulnerabilities = values
         if group == REPORTS:
@@ -802,6 +915,9 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
 
     if media:
         check_media(media, records, edges, metadata)
+
+    if social:
+        check_social(social, records, edges, metadata)
 
     # Keep every local record, but only referenced upstream records.
     targets = {dst for _, _, dst in edges}
@@ -1690,6 +1806,80 @@ def media_views(data):
     return {"media.svg": chart, "media.html": html.replace("<!-- DATA -->", payload)}
 
 
+def social_views(data):
+    """Build the directory, account comparisons and printable facilitator chart."""
+    nodes = data["nodes"]
+    refs = defaultdict(dict)
+    for src, role, dst in data["edges"]:
+        if nodes[src]["group"] == SOCIAL:
+            refs[src][role] = dst
+
+    def item(uid):
+        node = nodes[uid]
+        return dict(uuid=uid, name=node["value"].split(" · ")[0 if node["group"] == ACTORS else -1],
+                    code=node.get("code", ""))
+
+    directory, rows = [], []
+    for uid, node in nodes.items():
+        if node["group"] != SOCIAL or node["kind"] not in {"registered-account", "reviewed-account"}:
+            continue
+        links = refs[uid]
+        row = dict(node, uuid=uid, platform=item(links["hosted-by"]))
+        if node["kind"] == "registered-account":
+            owner = links["operated-by"]
+            if "represents" in links:
+                row.update(company=item(owner), identity=item(links["represents"]))
+            else:
+                row.update(company=item(refs[owner]["business-relations"]), identity=item(owner),
+                           community=item(refs[owner]["mentions"]), specialty=nodes[owner]["specialty"],
+                           topic=nodes[owner]["topic"])
+            directory.append(row)
+        else:
+            row.update(original=links["related-to"], review=item(links["references"]))
+            for role, key in [("part-of", "campaign"), ("attributed-to", "actor")]:
+                if role in links:
+                    row[key] = item(links[role])
+            rows.append(row)
+    directory.sort(key=lambda r: r["code"])
+    rows.sort(key=lambda r: (r["first-seen"], r["code"]))
+    originals = {r["uuid"]: r for r in directory}
+    height = 152 + len(rows) * 44
+    svg = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 {height}" '
+        'font-family="DejaVu Sans, sans-serif" fill="#eff8fb">',
+        '<title>Nacre · Social account comparisons</title>',
+        '<desc>Each reviewed account is paired with its directory reference. Campaign and actor '
+        'columns show separate findings. A dash means no assignment.</desc>',
+        '<rect width="100%" height="100%" fill="#102334"/>',
+        '<text x="24" y="42" font-size="28" font-weight="bold">Nacre  /  Social account comparisons</text>',
+        '<text x="24" y="76" font-size="17" fill="#99ded7">2025   ·   Compare the two platform records'
+        '   ·   A dash means no campaign or actor assignment</text>',
+    ]
+    columns = [24, 111, 247, 444, 534, 687, 845, 945, 1095]
+    headings = ["CASE", "PLATFORM", "DISPLAY NAME", "FILE", "DIRECTORY", "IDENTITY", "REVIEW", "CAMPAIGN", "ACTOR"]
+    for x, name in zip(columns, headings):
+        svg.append(f'<text x="{x}" y="116" fill="#acc6d8" font-size="15" font-weight="bold">{name}</text>')
+    colors = {"fake": "#ffb68f", "verified": "#88e1c4", "unresolved": "#ffe39b"}
+    for i, row in enumerate(rows):
+        ref = originals[row["original"]]
+        values = [row["code"], row["platform"]["name"], ref["identity"]["name"], ref["code"],
+                  ref["platform"]["name"], row["authenticity"].capitalize(), row["review"]["code"],
+                  row.get("campaign", {}).get("code", "—"), row.get("actor", {}).get("name", "—").split()[0]]
+        y = 130 + i * 44
+        fill = "#203a4c" if i % 2 == 0 else "#152c3e"
+        accent = colors[row["authenticity"]]
+        svg.append(f'<g data-case="{escape(row["code"])}"><title>{escape(row["evidence"])}</title>'
+                   f'<rect x="14" y="{y}" width="1212" height="42" fill="{fill}"/>'
+                   f'<circle cx="671" cy="{y+21}" r="5" fill="{accent}"/>')
+        for x, value in zip(columns, values):
+            color = accent if x == columns[5] else "#eff8fb"
+            svg.append(f'<text x="{x}" y="{y+28}" font-size="17" fill="{color}">{escape(value)}</text>')
+        svg.append('</g>')
+    payload = json.dumps(dict(directory=directory, rows=rows), ensure_ascii=False, sort_keys=True).replace("<", r"\u003c")
+    html = (HERE / "social-template.html").read_text(encoding="utf-8")
+    return {"social.svg": "\n".join(svg + ["</svg>"]) + "\n", "social.html": html.replace("<!-- DATA -->", payload)}
+
+
 def render(data):
     svg = overview(data)
     extensions, pairs = cross_links(data)
@@ -1725,6 +1915,8 @@ def render(data):
         files.update(vulnerability_views(data))
     if MEDIA in charts:
         files.update(media_views(data))
+    if SOCIAL in charts:
+        files.update(social_views(data))
     return files
 
 

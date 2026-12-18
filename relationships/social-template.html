@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nacre · Social account comparisons</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#eff4f7;color:#163248;font:16px/1.5 system-ui,sans-serif}
+header{background:#102334;color:white;padding:1.55rem max(4%,(100% - 1440px)/2)}
+header b,dt,.eyebrow{font-size:.77rem;letter-spacing:.09em;text-transform:uppercase;font-weight:700;color:#09675e}
+header b,header a{color:#92e5d3}
+h1,h2,p,dd{margin:0}
+h1{font-size:clamp(1.7rem,3vw,2.25rem)}
+h2{font-size:1.25rem}
+a{color:#075b86}
+main{width:min(92%,1440px);margin:1.25rem auto 3rem}
+form{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.8rem;margin-bottom:.75rem}
+label{font-weight:600;font-size:.9rem;min-width:0}
+select,input,button{background:white;border:1px solid #91aabb;border-radius:6px;color:inherit;font:inherit;padding:.48rem .6rem}
+select,input:not([type=checkbox]){width:100%;margin-top:.25rem;display:block;min-height:42px}
+button,select{cursor:pointer}
+button:hover{background:#ddf6f1}
+:focus-visible{outline:3px solid #d47900;outline-offset:2px}
+.bar{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;margin:1rem 0}
+.bar label{margin-right:auto}
+#export{color:white;background:#09675e}
+#export:disabled{opacity:.55}
+.layout{display:grid;grid-template-columns:1fr 1.25fr;gap:1rem;align-items:start}
+section,article{background:white;border:1px solid #c7d7e0;border-radius:10px;overflow:hidden}
+section h2{padding:.8rem 1rem}
+#list{max-height:70vh;overflow:auto}
+#list button{width:100%;border:0;border-top:1px solid #dce5eb;border-radius:0;text-align:left;display:grid;grid-template-columns:5.2rem 1fr;align-items:center;gap:.65rem;padding:.7rem 1rem}
+#list button[aria-pressed=true]{background:#e2f5ef;box-shadow:inset 5px 0 #08766b}
+#list button:focus-visible{outline-offset:-4px}
+small{display:block;color:#4a6578}
+article{padding:1.15rem;overflow-wrap:anywhere}
+article p{margin-top:.55rem}
+dl{margin:1rem 0}
+dt{margin-top:.85rem}
+.note{font-size:.9rem;color:#486277;margin:.6rem 0}
+@media(max-width:980px){form{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.layout{grid-template-columns:1fr}#list{max-height:27vh}form label:first-child{grid-column:1/-1}.bar label{width:100%}}
+.pair{display:grid;grid-template-columns:1fr auto 1fr;gap:.45rem;align-items:center;margin-top:1rem}
+.pair div{padding:.8rem;background:#edf4f9;border-radius:7px}
+.pair div:last-child{background:#e2f5ef}
+.pair b{display:block}
+.trail{border-left:2px solid #93b7c1;padding-left:1rem;margin-left:.4rem}
+.trail dt{position:relative}
+.trail dt:before{content:'';position:absolute;left:-1.38rem;top:.23rem;border-radius:50%;width:.62rem;height:.62rem;background:#09675e}
+#list em{display:inline-block;font-size:.8rem;font-style:normal;font-weight:650;color:#12695e}
+#list em.fake{color:#993c19}
+#list em.unresolved{color:#765619}
+@media(max-width:480px){.pair div{padding:.5rem}.pair{font-size:.87rem}}
+</style>
+<header>
+<b>Nacre · 2025 &nbsp; / &nbsp; Synthetic exercise</b>
+<h1>Social account comparisons</h1>
+<p>Check an account against the directory. Assess the identity, campaign and actor separately. <a href="explorer.html?extension=social-media">Explore relationships</a></p>
+</header>
+<main>
+<form id="filters">
+<label>Search<input type="search" id="query" placeholder="Name, ID or receipt"></label>
+<label>Collection<select id="view"><option value="reviews">Account reviews</option><option value="directory">Registered accounts</option></select></label>
+<label>Platform<select id="platform"><option value="">All platforms</option></select></label>
+<label>Identity<select id="type"><option value="">All identities</option><option>Influencer</option><option>Newsroom</option></select></label>
+<label>As of (inclusive)<input id="cutoff" type="date"></label>
+<div class="bar" style="grid-column:1/-1;margin:0">
+<label><input type="checkbox" id="reveal"> Show facilitator findings</label>
+<button type="reset">Reset</button><button type="button" id="export">Download CSV</button>
+</div>
+</form>
+<p class="note">A blank date includes the full year. Search and CSV follow the selected view and date. The <a href="social.svg">printable key</a>, linked pages and source files contain complete records.</p>
+<div class="layout">
+<section><h2 id="count" aria-live="polite"></h2><div id="list"></div></section>
+<article id="detail" aria-live="polite"></article>
+</div>
+</main>
+<script type="application/json" id="data"><!-- DATA --></script>
+<script>
+const get=id=>document.getElementById(id);
+const {directory,rows}=JSON.parse(get('data').textContent);
+const originals=new Map(directory.map(r=>[r.uuid,r]));
+const platforms=new Map([...directory,...rows].map(r=>[r.platform.uuid,r.platform.name]));
+for(const [id,name] of platforms) get('platform').add(new Option(name,id));
+
+function element(tag,text) {
+  const el=document.createElement(tag);
+  el.textContent=text;
+  return el;
+}
+function field(root,label,value) {
+  const dd=document.createElement('dd');
+  dd.append(value);
+  root.append(element('dt',label),dd);
+}
+function available(r) {
+  const ref=originals.get(r.original) || r;
+  const day=get('cutoff').value || '9999-12-31';
+  const visible=key=>get('reveal').checked && r[key] && r[key]<=day;
+  const decision=visible('decision-date'), campaign=visible('campaign-date'), actor=visible('attribution-date');
+  const data={
+    account:r.code, platform:r.platform.name, name:ref.identity.name,
+    type:ref.community?'Influencer':'Newsroom', directory:ref.code, directory_platform:ref.platform.name,
+    company:ref.company.name, specialty:ref.specialty || '', topic:ref.topic || '', community:ref.community?.name || '',
+    account_uuid:r.uuid, platform_uuid:r.platform.uuid, directory_uuid:ref.uuid, directory_platform_uuid:ref.platform.uuid,
+    identity_uuid:ref.identity.uuid, company_uuid:ref.company.uuid, community_uuid:ref.community?.uuid || ''
+  };
+  if(!r.original) return data;
+  return {...data, seen:r['first-seen'], observation:r.summary, review:r.review.code, review_uuid:r.review.uuid,
+    decision_date:decision?r['decision-date']:'', identity_status:decision?r.authenticity:'', evidence:decision?r.evidence:'',
+    campaign_date:campaign?r['campaign-date']:'', campaign:campaign?r.campaign.code+' · '+r.campaign.name:'',
+    campaign_evidence:campaign?r['campaign-evidence']:'', campaign_uuid:campaign?r.campaign.uuid:'',
+    attribution_date:actor?r['attribution-date']:'', actor:actor?r.actor.name:'',
+    attribution_evidence:actor?r['attribution-evidence']:'', actor_uuid:actor?r.actor.uuid:''};
+}
+function tile(label,code,platform) {
+  const el=document.createElement('div');
+  el.append(element('small',label),element('b',code),element('span',platform));
+  return el;
+}
+function show(v) {
+  const panel=get('detail');
+  panel.replaceChildren();
+  if(!v) {
+    panel.append(element('p','No matches. Change a filter or reset the view.'));
+    return;
+  }
+  const kicker=element('div',v.type+' · '+(v.seen || 'Directory'));
+  kicker.className='eyebrow';
+  panel.append(kicker,element('h2',v.name));
+  if(v.review) {
+    const pair=document.createElement('div');
+    pair.className='pair';
+    pair.append(tile('Under review',v.account,v.platform),element('span','↔'),tile('Registered',v.directory,v.directory_platform));
+    const a=element('a','Open '+v.review+' at the media desk');
+    a.href='media.html?case='+encodeURIComponent(v.review);
+    const source=element('p','');
+    source.append(a);
+    panel.append(pair,element('p',v.observation),source);
+    if(get('reveal').checked) {
+      const trail=document.createElement('dl');
+      trail.className='trail';
+      field(trail,'Identity · '+(v.decision_date || 'pending'),v.identity_status?v.identity_status.toUpperCase()+' — '+v.evidence:'No identity decision yet.');
+      field(trail,'Campaign'+(v.campaign_date?' · '+v.campaign_date:''),v.campaign?v.campaign+' — '+v.campaign_evidence:'No campaign link established.');
+      field(trail,'Actor'+(v.attribution_date?' · '+v.attribution_date:''),v.actor?v.actor+' — '+v.attribution_evidence:'No actor attribution established.');
+      panel.append(trail);
+    }
+  } else panel.append(element('p',v.account+' · '+v.platform));
+  const context=document.createElement('dl');
+  field(context,v.community?'Commissioning company':'Newsroom operator',v.company);
+  if(v.community) {
+    field(context,v.specialty,v.topic+' · '+v.community);
+    const note=element('p','The registered contributor covered this topic. A mention establishes no community affiliation or involvement.');
+    note.className='note';
+    context.append(note);
+  }
+  panel.append(element('h3','Directory context'),context);
+}
+let selected=new URLSearchParams(location.search).get('case'), matches=[];
+function render() {
+  const isDirectory=get('view').value==='directory';
+  get('cutoff').disabled=get('reveal').disabled=isDirectory;
+  const query=get('query').value.trim().toLowerCase();
+  matches=(isDirectory?directory:rows)
+    .filter(r=>(isDirectory || !get('cutoff').value || r['first-seen']<=get('cutoff').value)
+            && (!get('platform').value || r.platform.uuid===get('platform').value))
+    .map(available).filter(v=>(!get('type').value || v.type===get('type').value)
+            && Object.values(v).some(x=>x.toLowerCase().includes(query)));
+  const list=get('list');
+  list.replaceChildren();
+  get('count').textContent=matches.length+(matches.length===1?' account':' accounts');
+  get('export').disabled=!matches.length;
+  const active=matches.find(v=>v.account===selected) || matches[0];
+  selected=active?.account;
+  show(active);
+  for(const v of matches) {
+    const button=document.createElement('button'), left=element('b',v.account), right=element('span',v.name);
+    left.append(element('small',v.seen?v.seen.slice(5):v.type));
+    right.append(element('small',v.platform+' · '+(v.review || v.company)));
+    if(v.identity_status) {
+      const status=element('em',[v.identity_status,v.campaign,v.actor].filter(Boolean).join(' · '));
+      status.className=v.identity_status;
+      right.append(status);
+    }
+    button.append(left,right);
+    button.setAttribute('aria-pressed',String(selected===v.account));
+    button.onclick=()=>{
+      selected=v.account;
+      for(const b of list.children) b.setAttribute('aria-pressed',String(b===button));
+      show(v);
+    };
+    list.append(button);
+  }
+  const chosen=list.querySelector('[aria-pressed=true]');
+  if(chosen) list.scrollTop+=chosen.getBoundingClientRect().top-list.getBoundingClientRect().top;
+}
+get('filters').oninput=render;
+get('filters').onreset=()=>{selected=null;setTimeout(render,0)};
+get('export').onclick=()=>{
+  const matrix=[Object.keys(matches[0]),...matches.map(Object.values)];
+  const csv=matrix.map(row=>row.map(x=>'"'+x.replaceAll('"','""')+'"').join(',')).join('\r\n');
+  const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+  const a=document.createElement('a');
+  a.href=url;
+  a.download='nacre-social-'+get('view').value+'.csv';
+  a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+render();
+</script>
+</html>

@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 856" font-family="DejaVu Sans, sans-serif" fill="#eff8fb">
+<title>Nacre · Social account comparisons</title>
+<desc>Each reviewed account is paired with its directory reference. Campaign and actor columns show separate findings. A dash means no assignment.</desc>
+<rect width="100%" height="100%" fill="#102334"/>
+<text x="24" y="42" font-size="28" font-weight="bold">Nacre  /  Social account comparisons</text>
+<text x="24" y="76" font-size="17" fill="#99ded7">2025   ·   Compare the two platform records   ·   A dash means no campaign or actor assignment</text>
+<text x="24" y="116" fill="#acc6d8" font-size="15" font-weight="bold">CASE</text>
+<text x="111" y="116" fill="#acc6d8" font-size="15" font-weight="bold">PLATFORM</text>
+<text x="247" y="116" fill="#acc6d8" font-size="15" font-weight="bold">DISPLAY NAME</text>
+<text x="444" y="116" fill="#acc6d8" font-size="15" font-weight="bold">FILE</text>
+<text x="534" y="116" fill="#acc6d8" font-size="15" font-weight="bold">DIRECTORY</text>
+<text x="687" y="116" fill="#acc6d8" font-size="15" font-weight="bold">IDENTITY</text>
+<text x="845" y="116" fill="#acc6d8" font-size="15" font-weight="bold">REVIEW</text>
+<text x="945" y="116" fill="#acc6d8" font-size="15" font-weight="bold">CAMPAIGN</text>
+<text x="1095" y="116" fill="#acc6d8" font-size="15" font-weight="bold">ACTOR</text>
+<g data-case="SR-01"><title>The historian disowns the profile. The platform confirms a copied byline. No evidence connects it to the transcript error.</title><rect x="14" y="130" width="1212" height="42" fill="#203a4c"/><circle cx="671" cy="151" r="5" fill="#ffb68f"/>
+<text x="24" y="158" font-size="17" fill="#eff8fb">SR-01</text>
+<text x="111" y="158" font-size="17" fill="#eff8fb">Tidefolio</text>
+<text x="247" y="158" font-size="17" fill="#eff8fb">Iria Venn</text>
+<text x="444" y="158" font-size="17" fill="#eff8fb">SC-01</text>
+<text x="534" y="158" font-size="17" fill="#eff8fb">Reedcast</text>
+<text x="687" y="158" font-size="17" fill="#ffb68f">Fake</text>
+<text x="845" y="158" font-size="17" fill="#eff8fb">MR-01</text>
+<text x="945" y="158" font-size="17" fill="#eff8fb">—</text>
+<text x="1095" y="158" font-size="17" fill="#eff8fb">—</text>
+</g>
+<g data-case="SR-02"><title>The station supplies the weekend service roster and confirms the additional page. The earlier request to delay coverage remains a separate matter.</title><rect x="14" y="174" width="1212" height="42" fill="#152c3e"/><circle cx="671" cy="195" r="5" fill="#88e1c4"/>
+<text x="24" y="202" font-size="17" fill="#eff8fb">SR-02</text>
+<text x="111" y="202" font-size="17" fill="#eff8fb">Tidefolio</text>
+<text x="247" y="202" font-size="17" fill="#eff8fb">Cairn Radio</text>
+<text x="444" y="202" font-size="17" fill="#eff8fb">SN-06</text>
+<text x="534" y="202" font-size="17" fill="#eff8fb">LumaLoop</text>
+<text x="687" y="202" font-size="17" fill="#88e1c4">Verified</text>
+<text x="845" y="202" font-size="17" fill="#eff8fb">MR-02</text>
+<text x="945" y="202" font-size="17" fill="#eff8fb">—</text>
+<text x="1095" y="202" font-size="17" fill="#eff8fb">—</text>
+</g>
+<g data-case="SR-04"><title>The wire desk rejects the account and the platform confirms use of its name without permission.</title><rect x="14" y="218" width="1212" height="42" fill="#203a4c"/><circle cx="671" cy="239" r="5" fill="#ffb68f"/>
+<text x="24" y="246" font-size="17" fill="#eff8fb">SR-04</text>
+<text x="111" y="246" font-size="17" fill="#eff8fb">Inkrelay</text>
+<text x="247" y="246" font-size="17" fill="#eff8fb">Delta Dispatch</text>
+<text x="444" y="246" font-size="17" fill="#eff8fb">SN-10</text>
+<text x="534" y="246" font-size="17" fill="#eff8fb">LumaLoop</text>
+<text x="687" y="246" font-size="17" fill="#ffb68f">Fake</text>
+<text x="845" y="246" font-size="17" fill="#eff8fb">MR-04</text>
+<text x="945" y="246" font-size="17" fill="#eff8fb">MD-01</text>
+<text x="1095" y="246" font-size="17" fill="#eff8fb">TA-704</text>
+</g>
+<g data-case="SR-03"><title>The retained copy lacks a platform record. Neither the photographer nor the desk can confirm who ran the page.</title><rect x="14" y="262" width="1212" height="42" fill="#152c3e"/><circle cx="671" cy="283" r="5" fill="#ffe39b"/>
+<text x="24" y="290" font-size="17" fill="#eff8fb">SR-03</text>
+<text x="111" y="290" font-size="17" fill="#eff8fb">Reedcast</text>
+<text x="247" y="290" font-size="17" fill="#eff8fb">Oren Vask</text>
+<text x="444" y="290" font-size="17" fill="#eff8fb">SC-04</text>
+<text x="534" y="290" font-size="17" fill="#eff8fb">LumaLoop</text>
+<text x="687" y="290" font-size="17" fill="#ffe39b">Unresolved</text>
+<text x="845" y="290" font-size="17" fill="#eff8fb">MR-03</text>
+<text x="945" y="290" font-size="17" fill="#eff8fb">—</text>
+<text x="1095" y="290" font-size="17" fill="#eff8fb">—</text>
+</g>
+<g data-case="SR-06"><title>The contributor confirms the second page in a signed channel inventory. Both editions of the column are authentic.</title><rect x="14" y="306" width="1212" height="42" fill="#203a4c"/><circle cx="671" cy="327" r="5" fill="#88e1c4"/>
+<text x="24" y="334" font-size="17" fill="#eff8fb">SR-06</text>
+<text x="111" y="334" font-size="17" fill="#eff8fb">Inkrelay</text>
+<text x="247" y="334" font-size="17" fill="#eff8fb">Lira Penn</text>
+<text x="444" y="334" font-size="17" fill="#eff8fb">SC-05</text>
+<text x="534" y="334" font-size="17" fill="#eff8fb">Reedcast</text>
+<text x="687" y="334" font-size="17" fill="#88e1c4">Verified</text>
+<text x="845" y="334" font-size="17" fill="#eff8fb">MR-06</text>
+<text x="945" y="334" font-size="17" fill="#eff8fb">—</text>
+<text x="1095" y="334" font-size="17" fill="#eff8fb">—</text>
+</g>
+<g data-case="SR-05"><title>The station cannot place the recording in its schedule. The profile archive has no ownership decision.</title><rect x="14" y="350" width="1212" height="42" fill="#152c3e"/><circle cx="671" cy="371" r="5" fill="#ffe39b"/>
+<text x="24" y="378" font-size="17" fill="#eff8fb">SR-05</text>
+<text x="111" y="378" font-size="17" fill="#eff8fb">Tidefolio</text>
+<text x="247" y="378" font-size="17" fill="#eff8fb">Orchard FM</text>
+<text x="444" y="378" font-size="17" fill="#eff8fb">SN-02</text>
+<text x="534" y="378" font-size="17" fill="#eff8fb">LumaLoop</text>
+<text x="687" y="378" font-size="17" fill="#ffe39b">Unresolved</text>
+<text x="845" y="378" font-size="17" fill="#eff8fb">MR-05</text>
+<text x="945" y="378" font-size="17" fill="#eff8fb">—</text>
+<text x="1095" y="378" font-size="17" fill="#eff8fb">—</text>
+</g>
+<g data-case="SR-07"><title>The rail historian disputes the page. A platform review confirms that someone else claimed the historian’s identity.</title><rect x="14" y="394" width="1212" height="42" fill="#203a4c"/><circle cx="671" cy="415" r="5" fill="#ffb68f"/>
+<text x="24" y="422" font-size="17" fill="#eff8fb">SR-07</text>
+<text x="111" y="422" font-size="17" fill="#eff8fb">Tidefolio</text>
+<text x="247" y="422" font-size="17" fill="#eff8fb">Fenn Ori</text>
+<text x="444" y="422" font-size="17" fill="#eff8fb">SC-09</text>
+<text x="534" y="422" font-size="17" fill="#eff8fb">Reedcast</text>
+<text x="687" y="422" font-size="17" fill="#ffb68f">Fake</text>
+<text x="845" y="422" font-size="17" fill="#eff8fb">MR-07</text>
+<text x="945" y="422" font-size="17" fill="#eff8fb">MD-01</text>
+<text x="1095" y="422" font-size="17" fill="#eff8fb">—</text>
+</g>
+<g data-case="SR-08"><title>The publisher and forum confirm the masthead was used without permission. No record identifies the caller who pressured the editor.</title><rect x="14" y="438" width="1212" height="42" fill="#152c3e"/><circle cx="671" cy="459" r="5" fill="#ffb68f"/>
+<text x="24" y="466" font-size="17" fill="#eff8fb">SR-08</text>
+<text x="111" y="466" font-size="17" fill="#eff8fb">LumaLoop</text>
+<text x="247" y="466" font-size="17" fill="#eff8fb">Island Record</text>
+<text x="444" y="466" font-size="17" fill="#eff8fb">SN-07</text>
+<text x="534" y="466" font-size="17" fill="#eff8fb">Reedcast</text>
+<text x="687" y="466" font-size="17" fill="#ffb68f">Fake</text>
+<text x="845" y="466" font-size="17" fill="#eff8fb">MR-08</text>
+<text x="945" y="466" font-size="17" fill="#eff8fb">—</text>
+<text x="1095" y="466" font-size="17" fill="#eff8fb">TA-714</text>
+</g>
+<g data-case="SR-09"><title>The archivist files a denial. The platform confirms the page was impersonating the contributor.</title><rect x="14" y="482" width="1212" height="42" fill="#203a4c"/><circle cx="671" cy="503" r="5" fill="#ffb68f"/>
+<text x="24" y="510" font-size="17" fill="#eff8fb">SR-09</text>
+<text x="111" y="510" font-size="17" fill="#eff8fb">LumaLoop</text>
+<text x="247" y="510" font-size="17" fill="#eff8fb">Ena Quill</text>
+<text x="444" y="510" font-size="17" fill="#eff8fb">SC-03</text>
+<text x="534" y="510" font-size="17" fill="#eff8fb">Tidefolio</text>
+<text x="687" y="510" font-size="17" fill="#ffb68f">Fake</text>
+<text x="845" y="510" font-size="17" fill="#eff8fb">MR-09</text>
+<text x="945" y="510" font-size="17" fill="#eff8fb">MD-02</text>
+<text x="1095" y="510" font-size="17" fill="#eff8fb">TA-709</text>
+</g>
+<g data-case="SR-10"><title>The broadcaster confirms the coastal channel licence. The bad date was a captioning error.</title><rect x="14" y="526" width="1212" height="42" fill="#152c3e"/><circle cx="671" cy="547" r="5" fill="#88e1c4"/>
+<text x="24" y="554" font-size="17" fill="#eff8fb">SR-10</text>
+<text x="111" y="554" font-size="17" fill="#eff8fb">Tidefolio</text>
+<text x="247" y="554" font-size="17" fill="#eff8fb">Quay TV</text>
+<text x="444" y="554" font-size="17" fill="#eff8fb">SN-11</text>
+<text x="534" y="554" font-size="17" fill="#eff8fb">Reedcast</text>
+<text x="687" y="554" font-size="17" fill="#88e1c4">Verified</text>
+<text x="845" y="554" font-size="17" fill="#eff8fb">MR-10</text>
+<text x="945" y="554" font-size="17" fill="#eff8fb">—</text>
+<text x="1095" y="554" font-size="17" fill="#eff8fb">—</text>
+</g>
+<g data-case="SR-11"><title>The company’s channel register excludes the page. Reviewers confirm that the page falsely represented the wire.</title><rect x="14" y="570" width="1212" height="42" fill="#203a4c"/><circle cx="671" cy="591" r="5" fill="#ffb68f"/>
+<text x="24" y="598" font-size="17" fill="#eff8fb">SR-11</text>
+<text x="111" y="598" font-size="17" fill="#eff8fb">Inkrelay</text>
+<text x="247" y="598" font-size="17" fill="#eff8fb">Equator Wire</text>
+<text x="444" y="598" font-size="17" fill="#eff8fb">SN-01</text>
+<text x="534" y="598" font-size="17" fill="#eff8fb">Tidefolio</text>
+<text x="687" y="598" font-size="17" fill="#ffb68f">Fake</text>
+<text x="845" y="598" font-size="17" fill="#eff8fb">MR-11</text>
+<text x="945" y="598" font-size="17" fill="#eff8fb">MD-02</text>
+<text x="1095" y="598" font-size="17" fill="#eff8fb">TA-719</text>
+</g>
+<g data-case="SR-12"><title>The columnist’s signed denial and the platform ruling establish impersonation. The published newspaper edition remains accurate.</title><rect x="14" y="614" width="1212" height="42" fill="#152c3e"/><circle cx="671" cy="635" r="5" fill="#ffb68f"/>
+<text x="24" y="642" font-size="17" fill="#eff8fb">SR-12</text>
+<text x="111" y="642" font-size="17" fill="#eff8fb">Reedcast</text>
+<text x="247" y="642" font-size="17" fill="#eff8fb">Vela Marr</text>
+<text x="444" y="642" font-size="17" fill="#eff8fb">SC-08</text>
+<text x="534" y="642" font-size="17" fill="#eff8fb">LumaLoop</text>
+<text x="687" y="642" font-size="17" fill="#ffb68f">Fake</text>
+<text x="845" y="642" font-size="17" fill="#eff8fb">MR-12</text>
+<text x="945" y="642" font-size="17" fill="#eff8fb">—</text>
+<text x="1095" y="642" font-size="17" fill="#eff8fb">—</text>
+</g>
+<g data-case="SR-13"><title>The cooperative denies running this page. The platform confirms a false claim of authority. The buyer remains unidentified.</title><rect x="14" y="658" width="1212" height="42" fill="#203a4c"/><circle cx="671" cy="679" r="5" fill="#ffb68f"/>
+<text x="24" y="686" font-size="17" fill="#eff8fb">SR-13</text>
+<text x="111" y="686" font-size="17" fill="#eff8fb">LumaLoop</text>
+<text x="247" y="686" font-size="17" fill="#eff8fb">Polar Journal</text>
+<text x="444" y="686" font-size="17" fill="#eff8fb">SN-12</text>
+<text x="534" y="686" font-size="17" fill="#eff8fb">Inkrelay</text>
+<text x="687" y="686" font-size="17" fill="#ffb68f">Fake</text>
+<text x="845" y="686" font-size="17" fill="#eff8fb">MR-13</text>
+<text x="945" y="686" font-size="17" fill="#eff8fb">—</text>
+<text x="1095" y="686" font-size="17" fill="#eff8fb">—</text>
+</g>
+<g data-case="SR-14"><title>The editor disclaims the listing. The review confirms misuse of the editor’s identity.</title><rect x="14" y="702" width="1212" height="42" fill="#152c3e"/><circle cx="671" cy="723" r="5" fill="#ffb68f"/>
+<text x="24" y="730" font-size="17" fill="#eff8fb">SR-14</text>
+<text x="111" y="730" font-size="17" fill="#eff8fb">Inkrelay</text>
+<text x="247" y="730" font-size="17" fill="#eff8fb">Rian Pell</text>
+<text x="444" y="730" font-size="17" fill="#eff8fb">SC-11</text>
+<text x="534" y="730" font-size="17" fill="#eff8fb">Tidefolio</text>
+<text x="687" y="730" font-size="17" fill="#ffb68f">Fake</text>
+<text x="845" y="730" font-size="17" fill="#eff8fb">MR-14</text>
+<text x="945" y="730" font-size="17" fill="#eff8fb">MD-03</text>
+<text x="1095" y="730" font-size="17" fill="#eff8fb">—</text>
+</g>
+<g data-case="SR-15"><title>The listing has no placement receipt and no ownership decision. A similar subject does not establish a connection to C08.</title><rect x="14" y="746" width="1212" height="42" fill="#203a4c"/><circle cx="671" cy="767" r="5" fill="#ffe39b"/>
+<text x="24" y="774" font-size="17" fill="#eff8fb">SR-15</text>
+<text x="111" y="774" font-size="17" fill="#eff8fb">Tidefolio</text>
+<text x="247" y="774" font-size="17" fill="#eff8fb">Miro Talen</text>
+<text x="444" y="774" font-size="17" fill="#eff8fb">SC-02</text>
+<text x="534" y="774" font-size="17" fill="#eff8fb">Inkrelay</text>
+<text x="687" y="774" font-size="17" fill="#ffe39b">Unresolved</text>
+<text x="845" y="774" font-size="17" fill="#eff8fb">MR-15</text>
+<text x="945" y="774" font-size="17" fill="#eff8fb">—</text>
+<text x="1095" y="774" font-size="17" fill="#eff8fb">—</text>
+</g>
+<g data-case="SR-16"><title>The station and platform agree that the additional channel falsely claimed station authority.</title><rect x="14" y="790" width="1212" height="42" fill="#152c3e"/><circle cx="671" cy="811" r="5" fill="#ffb68f"/>
+<text x="24" y="818" font-size="17" fill="#eff8fb">SR-16</text>
+<text x="111" y="818" font-size="17" fill="#eff8fb">Reedcast</text>
+<text x="247" y="818" font-size="17" fill="#eff8fb">Junction FM</text>
+<text x="444" y="818" font-size="17" fill="#eff8fb">SN-09</text>
+<text x="534" y="818" font-size="17" fill="#eff8fb">Tidefolio</text>
+<text x="687" y="818" font-size="17" fill="#ffb68f">Fake</text>
+<text x="845" y="818" font-size="17" fill="#eff8fb">MR-16</text>
+<text x="945" y="818" font-size="17" fill="#eff8fb">MD-03</text>
+<text x="1095" y="818" font-size="17" fill="#eff8fb">—</text>
+</g>
+</svg>

@@ -23,6 +23,8 @@ Marks in the editable SVG and entries in the table indicate sample associations.
 
 The [media directory](../media/README.md) includes cultural features mentioning these labels. A mention describes a programme topic. It establishes no affiliation between a community, an outlet and any incident.
 
+The [social media directory](../social-media/README.md) records which topics influencers covered on commission. Each mention belongs to the contributor’s work. A profile copying a contributor’s name inherits none of those relationships.
+
 ## Invented religions
 
 The descriptions provide optional material for scenes or character profiles.
