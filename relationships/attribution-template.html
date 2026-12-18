@@ -45,6 +45,10 @@ aside{background:white;border:1px solid #d5e0e6;border-radius:12px;padding:17px;
 aside p{margin:8px 0}
 .eyebrow{color:#496479}
 .facts{background:#e8f4f4;border-left:4px solid #096a61;padding:9px 12px;margin:12px 0}
+form label:last-child{grid-column:span 2}
+.subject{margin:8px 0;padding-left:9px;border-left:3px solid #c8dce6}
+.subject small{display:block;color:#496479}
+.subject.match{background:#e2faf3;border-color:#096a61}
 .source{border-top:1px solid #d5e0e6;padding:10px 0}
 .source span,.source a{display:block}
 .source b{color:#8e311c;background:#fff0e7}
@@ -75,6 +79,9 @@ a{color:#096a61}
 <label>Source report<select id="report"><option value="">All reports</option></select></label>
 <label>Named actor<select id="actor"><option value="">All actors</option></select></label>
 <label>Named campaign<select id="campaign"><option value="">All campaigns</option></select></label>
+<label>Extension<select id="extension"><option value="">All extensions</option></select></label>
+<label>Coverage<select id="role"><option value="">All roles</option><option value="primary">Primary impact</option><option value="secondary">Secondary impact</option><option value="context">Campaign only</option></select></label>
+<label>Covered record<select id="record"><option value="">All records</option></select></label>
 </form>
 <div class="bar">
 <strong id="counts" role="status"></strong>
@@ -88,7 +95,7 @@ a{color:#096a61}
 <div id="rows"></div>
 </div>
 <p class="note">Select any dated finding to see the evidence used at that point. A dash means no assessment at that stage by the cutoff. Open means the desk withheld a finding. Amber marks contested or unresolved findings.</p>
-<p class="note">Source filters must match the same report. Matching histories include all earlier evidence through the cutoff. The linked registers and <a href="attribution.svg">printable conflict chart</a> cover the full exercise year.</p>
+<p class="note">Source and coverage filters must match the same report. A campaign-only record has no documented impact in this incident. Matching histories and CSV exports include earlier revisions through the cutoff. The linked registers and <a href="attribution.svg">printable conflict chart</a> cover the full exercise year.</p>
 </div>
 <aside aria-live="polite" id="detail"></aside>
 </div>
@@ -116,6 +123,22 @@ const result = r => (r.decision.actor || 'Open')+' · '+(r.decision.campaign || 
 const last = c => c.history[c.history.length-1];
 const conflicts = r => r.disputed.join(' + ') || 'none';
 const shortDate = new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
+const roles = {primary:'Primary impact',secondary:'Secondary impact',context:'Campaign only'};
+const extensions = new Map(cases.flatMap(c => last(c).coverage.map(t => [t.slug,t.extension])));
+for (const [slug,label] of [...extensions].sort((a,b) => a[1].localeCompare(b[1]))) {
+  el('extension').add(new Option(label,slug));
+}
+const extension = new URLSearchParams(location.search).get('extension');
+if (extensions.has(extension)) el('extension').value = extension;
+function inScope(t) {
+  return (!el('extension').value || el('extension').value === t.slug) &&
+    (!el('role').value || el('role').value === t.role);
+}
+function matches(r,t) {
+  return inScope(t) && (!el('record').value || el('record').value === t.uuid) &&
+    r.sources.some(s => t.reports.includes(s.code) && fields.every(k => !el(k).value || el(k).value === key(s,k)));
+}
+const matchesEvidence = r => r.coverage.some(t => matches(r,t));
 let visible;
 function add(parent,tag,text) {
   const item = document.createElement(tag);
@@ -142,6 +165,16 @@ function select(c,r,button) {
   add(facts,'div','Disputed fields · '+conflicts(r));
   add(box,'p',r.summary);
   link(box,'incidents','incident',c.code,c.name).title = c.uuid;
+  add(box,'p','Coverage at this stage').className = 'eyebrow';
+  for (const t of r.coverage) {
+    const item = add(box,'div',t.name);
+    item.title = t.uuid;
+    item.className = 'subject';
+    if ((el('extension').value || el('role').value || el('record').value) && matches(r,t)) {
+      item.classList.add('match');
+    }
+    add(item,'small',roles[t.role]+' · '+t.extension+' · '+t.reports.join(', '));
+  }
   add(box,'p','Reports available at this stage').className = 'eyebrow';
   for (const s of r.sources) {
     const source = add(box,'div','');
@@ -166,6 +199,12 @@ function filter() {
     for (const [id,label] of [...values].sort((a,b) => a[1].localeCompare(b[1]))) select.add(new Option(label,id));
     if (values.has(previous)) select.value = previous;
   }
+  const record = el('record'), previous = record.value;
+  const subjects = available.flatMap(c => last(c).coverage).filter(inScope);
+  const values = new Map(subjects.map(t => [t.uuid,t.name]));
+  record.length = 1;
+  for (const [id,label] of [...values].sort((a,b) => a[1].localeCompare(b[1]))) record.add(new Option(label,id));
+  if (values.has(previous)) record.value = previous;
   const query = el('query').value.trim().toLowerCase(), conflict = el('conflict').value;
   visible = available.filter(c => {
     const r = last(c), n = r.disputed.length;
@@ -173,10 +212,12 @@ function filter() {
       (!conflict || (conflict === 'any' && n) || (conflict === 'none' && !n) ||
        (conflict === 'both' && n === 2) || r.disputed.includes(conflict)) &&
       (c.name.toLowerCase().includes(query) || c.history.some(v => v.code.toLowerCase().includes(query))) &&
-      r.sources.some(s => fields.every(k => !el(k).value || el(k).value === key(s,k)));
+      matchesEvidence(r);
   });
   const count = visible.reduce((n,c) => n+c.history.length,0);
-  el('counts').textContent = visible.length+' incidents · '+count+' assessments · '+
+  const matching = visible.reduce((n,c) => n+c.history.filter(matchesEvidence).length,0);
+  el('counts').textContent = visible.length+' incidents · '+matching+' assessments'+
+    (matching < count ? ' + '+(count-matching)+' earlier revisions' : '')+' · '+
     visible.filter(c => last(c).disputed.length).length+' with disagreements';
   el('export').disabled = !count;
   el('disputes').textContent = conflict === 'any' ? 'Clear disagreement filter' : 'Show disagreements';
@@ -222,12 +263,15 @@ el('filters').onreset = () => setTimeout(filter,0);
 el('export').onclick = () => {
   const lines = [['incident','incident_uuid','assessment','assessment_uuid','date','status','confidence',
     'assessed_actor','assessed_campaign','conflict_fields','reports','report_uuids','providers','provider_uuids',
-    'named_actors','named_campaigns','supersedes','rationale']];
+    'named_actors','named_campaigns','supersedes','rationale','covered_records','covered_uuids','extensions',
+    'coverage_roles','coverage_reports','matches_evidence_filters']];
   for (const c of visible) for (const r of c.history) {
     const sources = field => r.sources.map(s => s[field]).join(' | ');
     lines.push([c.name,c.uuid,r.code,r.uuid,r.assessed,r.status,r.confidence,r.decision.actor || '',
       r.decision.campaign || '',r.disputed.join(' | '),sources('code'),sources('uuid'),sources('provider'),
-      sources('provider_uuid'),sources('actor'),sources('campaign'),c.history[r.revision-2]?.code || '',r.summary]);
+      sources('provider_uuid'),sources('actor'),sources('campaign'),c.history[r.revision-2]?.code || '',r.summary,
+      ...['name','uuid','slug','role'].map(k => r.coverage.map(t => t[k]).join(' | ')),
+      r.coverage.map(t => t.reports.join(', ')).join(' | '),matchesEvidence(r) ? 'yes' : 'no']);
   }
   const csv = lines.map(row => row.map(v => '"'+v.replaceAll('"','""')+'"').join(',')).join('\r\n');
   const a = document.createElement('a');

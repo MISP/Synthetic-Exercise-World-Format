@@ -18,6 +18,58 @@ The date includes all assessments issued that day. Leave it blank for the whole 
 
 The [sharing matrix](../../relationships/sharing.html) shows which findings the [response teams](../response-teams/README.md) kept within the assigned pair and which reached community members.
 
+## Trace a record through the evidence
+
+Each assessment covers the primary and secondary impacts of **one incident**. A campaign review may discuss three cases. The desk keeps the impacts of the other two cases in their own histories. A revision can also include the two other targets named in a campaign review once the desk has cited it.
+
+1. Choose an **Extension** and a **Covered record**. Use **Coverage** to separate the primary impact, the secondary impact and records named in the campaign only.
+2. Select a dated assessment. **Coverage at this stage** lists the report IDs behind each record. A campaign-only reference establishes neither an incident at that organization nor an attribution decision.
+3. Combine the record with a **Source report** or provider. The same publication must support both filters. The result count separates matching assessments from earlier revisions kept for comparison.
+
+In the history CSV, read `covered_records`, `covered_uuids`, `extensions`, `coverage_roles` and `coverage_reports` in parallel. A vertical bar separates records and a comma separates reports about the same record. The `matches_evidence_filters` column marks revisions that match the source and coverage filters. Earlier revisions keep only the evidence available on their own dates.
+
+### Exercise · A map recall and a ministry
+
+**Participant task.** Open [AA-0005-1](../../relationships/attribution.html?assessment=AA-0005-1) and identify the consequence for RidgePay. Compare [AA-0005-2](../../relationships/attribution.html?assessment=AA-0005-2). Which source first names a ministry? Decide whether to include a payment outage or a ministry incident in the briefing.
+
+**Facilitator check.** On 26 January, IR-002 records that RidgePay checked which BlueBridge Networks maps its client banks had used. On 3 March, IR-008 adds the Caelum Ministry of Plateau Administration and the Plateau Information Office as campaign context. Both reports cite the same map recall. Neither supports a payment outage or an incident at the ministry.
+
+### Coverage by extension
+
+Across the year the desk discusses **184 records in 29 extensions**. The [government histories](../../relationships/attribution.html?extension=government) include 92 matching assessments for 72 incidents. The [financial histories](../../relationships/attribution.html?extension=financial-institutions) include 76 for 68 incidents. Each column counts distinct assessments. A revision can include both an affected record and a separate campaign-only record in the same extension. The total counts that revision once.
+
+| Extension | Primary | Secondary | Campaign only | Total |
+|---|---:|---:|---:|---:|
+| [Agriculture](../agriculture/README.md) | 9 | 0 | 0 | 9 |
+| [Air force](../air-force/README.md) | 0 | 7 | 7 | 14 |
+| [Army](../army/README.md) | 0 | 10 | 10 | 20 |
+| [Arms manufacturers](../arms-manufacturers/README.md) | 0 | 12 | 14 | 22 |
+| [Aviation](../aviation/README.md) | 15 | 0 | 0 | 15 |
+| [Chemical industry](../chemical-industry/README.md) | 3 | 0 | 0 | 3 |
+| [Civil and humanitarian](../civil-humanitarian/README.md) | 9 | 5 | 0 | 14 |
+| [Coast guard](../coast-guard/README.md) | 2 | 0 | 0 | 2 |
+| [Data centers](../datacenters/README.md) | 34 | 0 | 0 | 34 |
+| [Electricity](../electricity/README.md) | 5 | 0 | 0 | 5 |
+| [Financial institutions](../financial-institutions/README.md) | 0 | 20 | 63 | 76 |
+| [Government](../government/README.md) | 0 | 23 | 73 | 92 |
+| [Intelligence organisations](../intelligence-organisations/README.md) | 0 | 24 | 15 | 36 |
+| [Licit drugs](../licit-drugs/README.md) | 2 | 0 | 0 | 2 |
+| [Marines](../marines/README.md) | 0 | 6 | 3 | 9 |
+| [Media](../media/README.md) | 0 | 33 | 21 | 48 |
+| [Microelectronics](../microelectronics/README.md) | 13 | 0 | 0 | 13 |
+| [Military aviation](../military-aviation/README.md) | 0 | 5 | 3 | 8 |
+| [Navy](../navy/README.md) | 0 | 6 | 8 | 14 |
+| [Oil refining](../oil-refining/README.md) | 6 | 0 | 0 | 6 |
+| [Response teams](../response-teams/README.md) | 0 | 0 | 28 | 28 |
+| [Satellite communications](../satellite-communications/README.md) | 5 | 0 | 0 | 5 |
+| [Satellite navigation](../satellite-navigation/README.md) | 10 | 0 | 0 | 10 |
+| [Seismic](../seismic/README.md) | 0 | 5 | 6 | 11 |
+| [Social media](../social-media/README.md) | 0 | 6 | 14 | 18 |
+| [Space force](../space-force/README.md) | 0 | 9 | 7 | 14 |
+| [Telecom](../telecom/README.md) | 20 | 0 | 0 | 20 |
+| [Transport](../transport/README.md) | 34 | 1 | 0 | 35 |
+| [Water supply](../water-supply/README.md) | 5 | 0 | 0 | 5 |
+
 ## How the desk decides
 
 | Finding | Assessments | Exercise rule |
@@ -43,7 +95,7 @@ The chart compares actor and campaign identifiers. Use the [CTI report matrix](.
 
 ## MISP Galaxy
 
-Load the [CTI providers and intelligence reports](../cti-reports/README.md#misp-galaxy), [cyber incidents](../cyber-incidents/README.md#misp-galaxy), [campaigns](../campaigns/README.md#misp-galaxy) and [threat actor profiles](../threat-actors/README.md#misp-galaxy) with their dependencies. Import the [Galaxy definition](galaxies/exercise-world-attribution-assessments.json) and [cluster collection](clusters/exercise-world-attribution-assessments.json).
+Version 2 preserves the 172 assessment UUIDs, dates, source citations, decisions and confidence levels. Load the [CTI providers and intelligence reports](../cti-reports/README.md#misp-galaxy) version 2, [cyber incidents](../cyber-incidents/README.md#misp-galaxy), [campaigns](../campaigns/README.md#misp-galaxy) and [threat actor profiles](../threat-actors/README.md#misp-galaxy) with their dependencies and the [covered collections](#coverage-by-extension). Import the [Galaxy definition](galaxies/exercise-world-attribution-assessments.json) and [cluster collection](clusters/exercise-world-attribution-assessments.json).
 
 | Relationship | Links | Destination |
 |---|---:|---|
@@ -51,7 +103,11 @@ Load the [CTI providers and intelligence reports](../cti-reports/README.md#misp-
 | `based-on` | 224 | Reports available to the desk for this incident at this revision |
 | `references` | 224 | CTI providers that published those reports |
 | `mentions` | 376 | All actor and campaign candidates in the cited reports, including disputed alternatives |
+| `covers` | 344 | Both records affected in this assessment’s incident |
+| `related-to` | 272 | Additional targets from campaign reviews cited by this revision |
 | `supersedes` | 52 | The immediately preceding assessment of the same incident |
+
+Match `covers` to the documented incident’s `affects` links and use the incident’s `secondary-record-uuid` to identify the secondary impact. For `related-to`, follow `based-on` to the review and check that review’s `references` links. At the assessment level, `references` remains reserved for providers.
 
 Use UUIDs to join records. The label `AA-0008-3` means the third assessment of INC-2025-0008. The fields `assessment-id`, `incident-id`, `assessment-date` and `revision` identify the record in its history. Each revision has a distinct UUID and carries `mapping-status` set to `synthetic`.
 

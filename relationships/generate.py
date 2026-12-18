@@ -430,9 +430,14 @@ def check_assessments(entries, records, edges):
             evidence = reports[:revision]
             expected = {
                 "documents": {case}, "based-on": set(evidence),
+                "covers": {incident["primary"], incident["secondary"]},
                 "references": {p for report in evidence for p in links[report]["published-by"]},
                 "mentions": {m for report in evidence for m in links[report]["mentions"]},
             }
+            # A review may also cover other incidents. Bring over only its campaign context.
+            context = {t for report in evidence for t in links[report].get("references", ())}
+            if context:
+                expected["related-to"] = context
             if previous:
                 expected["supersedes"] = {previous}
             if meta["revision"] != [str(revision)] or links[uid] != expected:
@@ -2096,12 +2101,22 @@ def assessment_views(data):
                 "actor": nodes[actor]["value"].split(" · ")[0], "actor_uuid": actor,
                 "campaign": nodes[campaign]["value"], "campaign_uuid": campaign}
 
+    def subject(uid, role, sources):
+        group = nodes[uid]["group"]
+        report_role = "references" if role == "context" else "covers"
+        return {"uuid": uid, "name": nodes[uid]["value"], "role": role, "extension": label(group),
+                "slug": group.removeprefix(PREFIX),
+                "reports": [s["code"] for s in sources if uid in refs[s["uuid"]][report_role]]}
+
     histories = defaultdict(list)
     for uid, node in nodes.items():
         if node["group"] == ASSESSMENTS:
             incident, = refs[uid]["documents"]
             sources = sorted(map(publication, refs[uid]["based-on"]), key=lambda p: (p["published"], p["code"]))
-            histories[incident].append({**node, "uuid": uid, "sources": sources})
+            coverage = [subject(nodes[incident][role], role, sources) for role in ("primary", "secondary")]
+            coverage.extend(subject(k, "context", sources)
+                            for k in sorted(refs[uid]["related-to"], key=lambda u: nodes[u]["value"]))
+            histories[incident].append({**node, "uuid": uid, "sources": sources, "coverage": coverage})
     cases = [{"uuid": k, "name": nodes[k]["value"], "code": nodes[k]["code"],
               "history": sorted(v, key=lambda row: row["revision"])} for k, v in histories.items()]
     cases.sort(key=lambda c: c["code"])
