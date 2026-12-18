@@ -1,0 +1,2114 @@
+{
+  "authors": [
+    "MISP Project"
+  ],
+  "category": "context",
+  "description": "Fictional national police agencies, financial intelligence units, bank and exchange disclosures, FIU assessments, intelligence briefs and ransomware inquiries on Nacre.",
+  "name": "Synthetic Exercise World - Law Enforcement and Financial Intelligence",
+  "source": "https://github.com/MISP/Synthetic-Exercise-World-Format",
+  "type": "exercise-world-law-enforcement",
+  "uuid": "d7c59f85-87b5-565c-a930-5fb82f794cf7",
+  "values": [
+    {
+      "description": "The national criminal police investigate extortion in Asterin Union. Their financial crime desk can receive intelligence briefs from the national FIU.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Asterin Union",
+        "enforcement-id": [
+          "LE-01"
+        ],
+        "entity-type": [
+          "law-enforcement-agency"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cb97ba71-e477-4acb-9470-10f3e6c9e1a9"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "d2d18883-4fe0-5cc8-9604-aae0ada520fe",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "8fc81e30-3d2c-5704-a2c5-6de388d3641b",
+          "type": "liaises-with"
+        }
+      ],
+      "uuid": "55819189-278e-566a-8c9b-d3eda7eca2d8",
+      "value": "LE-01 · Asterin Criminal Police"
+    },
+    {
+      "description": "The independent financial intelligence unit in Asterin Union analyses disclosures from local reporting institutions and decides what financial intelligence to release.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Asterin Union",
+        "enforcement-id": [
+          "FIU-01"
+        ],
+        "entity-type": [
+          "financial-intelligence-unit"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cb97ba71-e477-4acb-9470-10f3e6c9e1a9"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "55819189-278e-566a-8c9b-d3eda7eca2d8",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "cfe290dc-a628-578d-abc7-0f4a1ad5fc74",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "c1395682-afd9-5e4e-a945-447e2ba38ef2",
+          "type": "contact-for"
+        }
+      ],
+      "uuid": "d2d18883-4fe0-5cc8-9604-aae0ada520fe",
+      "value": "FIU-01 · Asterin Financial Intelligence Unit"
+    },
+    {
+      "description": "The national criminal police investigate extortion in Soreth Dominion. Their financial crime desk can receive intelligence briefs from the national FIU.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Soreth Dominion",
+        "enforcement-id": [
+          "LE-02"
+        ],
+        "entity-type": [
+          "law-enforcement-agency"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "c4be7f53-6d08-4472-8480-49ccb7946e78"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "d10689be-43e6-59d4-bfe2-08bfe7a628a6",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "dfbfcf47-a48a-5af8-bd0d-1a6ad4450c32",
+          "type": "liaises-with"
+        }
+      ],
+      "uuid": "bbd45bfc-698f-501b-8029-66c4ab2452b6",
+      "value": "LE-02 · Soreth Criminal Police"
+    },
+    {
+      "description": "The independent financial intelligence unit in Soreth Dominion analyses disclosures from local reporting institutions and decides what financial intelligence to release.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Soreth Dominion",
+        "enforcement-id": [
+          "FIU-02"
+        ],
+        "entity-type": [
+          "financial-intelligence-unit"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "c4be7f53-6d08-4472-8480-49ccb7946e78"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "bbd45bfc-698f-501b-8029-66c4ab2452b6",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "6bc575b3-a468-5dc3-9b14-0bd000b8e636",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "c569617a-eec7-5f37-8e5a-598a2ead4aae",
+          "type": "contact-for"
+        }
+      ],
+      "uuid": "d10689be-43e6-59d4-bfe2-08bfe7a628a6",
+      "value": "FIU-02 · Soreth Financial Intelligence Unit"
+    },
+    {
+      "description": "The national criminal police investigate extortion in Caelum Protectorate. Their financial crime desk can receive intelligence briefs from the national FIU.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Caelum Protectorate",
+        "enforcement-id": [
+          "LE-03"
+        ],
+        "entity-type": [
+          "law-enforcement-agency"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "4a600b9f-b843-446f-a234-415aded47e1b"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "789626e9-35e2-5ddc-ba2d-c1226389cbe0",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "7c3d8883-0793-5e7a-a543-4f65242a1a28",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "ad5b846d-f4da-52f0-b8b2-b9406e447e34",
+          "type": "assigned"
+        }
+      ],
+      "uuid": "2693baa7-163d-568e-90e7-73550ece70be",
+      "value": "LE-03 · Caelum Criminal Police"
+    },
+    {
+      "description": "The independent financial intelligence unit in Caelum Protectorate analyses disclosures from local reporting institutions and decides what financial intelligence to release.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Caelum Protectorate",
+        "enforcement-id": [
+          "FIU-03"
+        ],
+        "entity-type": [
+          "financial-intelligence-unit"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "4a600b9f-b843-446f-a234-415aded47e1b"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "2693baa7-163d-568e-90e7-73550ece70be",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "7708628d-72f4-50b7-8bbc-37db0e7aaf4e",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "40e99bc0-1cb0-5b97-b709-e1bf997df588",
+          "type": "contact-for"
+        },
+        {
+          "dest-uuid": "32320777-9ea6-5d8a-be34-5f27a700fc4b",
+          "type": "contact-for"
+        }
+      ],
+      "uuid": "789626e9-35e2-5ddc-ba2d-c1226389cbe0",
+      "value": "FIU-03 · Caelum Financial Intelligence Unit"
+    },
+    {
+      "description": "The national criminal police investigate extortion in Orinthia. Their financial crime desk can receive intelligence briefs from the national FIU.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Orinthia",
+        "enforcement-id": [
+          "LE-04"
+        ],
+        "entity-type": [
+          "law-enforcement-agency"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "74d2286a-1b87-4984-8dd1-c5bd466ecca5"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "813e3aa9-5149-570c-a607-8bddd5e1ab18",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "269a0093-43dd-5e27-ba50-0e92c287ddc3",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "564f53e3-5a33-5dc1-8d78-d8317c24f4b5",
+          "type": "assigned"
+        }
+      ],
+      "uuid": "8558041a-7637-5b82-a21f-07f3f00e2696",
+      "value": "LE-04 · Orinthia Criminal Police"
+    },
+    {
+      "description": "The independent financial intelligence unit in Orinthia analyses disclosures from local reporting institutions and decides what financial intelligence to release.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Orinthia",
+        "enforcement-id": [
+          "FIU-04"
+        ],
+        "entity-type": [
+          "financial-intelligence-unit"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "74d2286a-1b87-4984-8dd1-c5bd466ecca5"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "8558041a-7637-5b82-a21f-07f3f00e2696",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "0ebac4d7-1758-5def-95d6-1233f12fa5c1",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "464c8f67-aab2-5d1b-9c9c-97e72e46ddd5",
+          "type": "contact-for"
+        },
+        {
+          "dest-uuid": "5c6ca889-b7d7-57f5-9f63-46ec4836e8ee",
+          "type": "contact-for"
+        },
+        {
+          "dest-uuid": "8b51dcee-5e65-5525-9045-0e5c4e58d1d0",
+          "type": "shares"
+        }
+      ],
+      "uuid": "813e3aa9-5149-570c-a607-8bddd5e1ab18",
+      "value": "FIU-04 · Orinthia Financial Intelligence Unit"
+    },
+    {
+      "description": "The national criminal police investigate extortion in Velkar Republic. Their financial crime desk can receive intelligence briefs from the national FIU.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Velkar Republic",
+        "enforcement-id": [
+          "LE-05"
+        ],
+        "entity-type": [
+          "law-enforcement-agency"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "e4cd09cc-7be7-46ef-8989-5b9a812b49fe"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "f3ed5f1c-b644-53ab-87f4-d22a740de7cf",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "9a34b0dc-e619-5575-917f-fcfe3539bc71",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "9045c858-3413-5c7c-94e7-7d0a078b004f",
+          "type": "assigned"
+        }
+      ],
+      "uuid": "b4284c80-ec4f-59d7-9ed1-d7328bf2b42c",
+      "value": "LE-05 · Velkar Criminal Police"
+    },
+    {
+      "description": "The independent financial intelligence unit in Velkar Republic analyses disclosures from local reporting institutions and decides what financial intelligence to release.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Velkar Republic",
+        "enforcement-id": [
+          "FIU-05"
+        ],
+        "entity-type": [
+          "financial-intelligence-unit"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "e4cd09cc-7be7-46ef-8989-5b9a812b49fe"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "b4284c80-ec4f-59d7-9ed1-d7328bf2b42c",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "ac6055a0-c665-53cd-b787-d875f50f8977",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "0d20588a-330e-5287-b034-1bf679b552b4",
+          "type": "contact-for"
+        },
+        {
+          "dest-uuid": "fd4dea8b-dc8d-5991-a3df-61ebd3987828",
+          "type": "contact-for"
+        }
+      ],
+      "uuid": "f3ed5f1c-b644-53ab-87f4-d22a740de7cf",
+      "value": "FIU-05 · Velkar Financial Intelligence Unit"
+    },
+    {
+      "description": "The national criminal police investigate extortion in Thyros Commonwealth. Their financial crime desk can receive intelligence briefs from the national FIU.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Thyros Commonwealth",
+        "enforcement-id": [
+          "LE-06"
+        ],
+        "entity-type": [
+          "law-enforcement-agency"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "970fd807-b09e-4379-9a44-bebc5d0b9869"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "22f1ae78-9d16-5971-a1b9-df4e4be0288a",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "89d5bc5d-c39f-515e-9869-64d0408ffbc1",
+          "type": "liaises-with"
+        }
+      ],
+      "uuid": "235f4059-c0f8-5844-9662-965a4f600f15",
+      "value": "LE-06 · Thyros Criminal Police"
+    },
+    {
+      "description": "The independent financial intelligence unit in Thyros Commonwealth analyses disclosures from local reporting institutions and decides what financial intelligence to release.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Thyros Commonwealth",
+        "enforcement-id": [
+          "FIU-06"
+        ],
+        "entity-type": [
+          "financial-intelligence-unit"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "970fd807-b09e-4379-9a44-bebc5d0b9869"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "235f4059-c0f8-5844-9662-965a4f600f15",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "9e28efca-acb7-560f-9337-b3d9b4c6bed4",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "5d4556dd-ee8d-5d2f-9a8e-a06a7a335fc1",
+          "type": "contact-for"
+        }
+      ],
+      "uuid": "22f1ae78-9d16-5971-a1b9-df4e4be0288a",
+      "value": "FIU-06 · Thyros Financial Intelligence Unit"
+    },
+    {
+      "description": "The national criminal police investigate extortion in Ilyndor. Their financial crime desk can receive intelligence briefs from the national FIU.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Ilyndor",
+        "enforcement-id": [
+          "LE-07"
+        ],
+        "entity-type": [
+          "law-enforcement-agency"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "1e875520-fb3e-4d26-a982-44a5fb7f9375"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "08288b66-95a0-5d64-8dc9-fb0f4eaca59e",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "8e6329f3-ecd7-5d80-a4c0-52016ebfd02a",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "de1fe40a-56f3-5ec8-a257-dfc8ab2c32a2",
+          "type": "assigned"
+        }
+      ],
+      "uuid": "da372629-e59b-508d-aa90-3570a3ed4bef",
+      "value": "LE-07 · Ilyndor Criminal Police"
+    },
+    {
+      "description": "The independent financial intelligence unit in Ilyndor analyses disclosures from local reporting institutions and decides what financial intelligence to release.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Ilyndor",
+        "enforcement-id": [
+          "FIU-07"
+        ],
+        "entity-type": [
+          "financial-intelligence-unit"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "1e875520-fb3e-4d26-a982-44a5fb7f9375"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "da372629-e59b-508d-aa90-3570a3ed4bef",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "21067771-24c4-5816-8707-d7862a751966",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "5e201bd3-e311-51c0-9a47-ead2ad755c2f",
+          "type": "contact-for"
+        },
+        {
+          "dest-uuid": "053978fe-1712-5167-9f68-310659c55aa6",
+          "type": "contact-for"
+        }
+      ],
+      "uuid": "08288b66-95a0-5d64-8dc9-fb0f4eaca59e",
+      "value": "FIU-07 · Ilyndor Financial Intelligence Unit"
+    },
+    {
+      "description": "The national criminal police investigate extortion in Neruva Federation. Their financial crime desk can receive intelligence briefs from the national FIU.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Neruva Federation",
+        "enforcement-id": [
+          "LE-08"
+        ],
+        "entity-type": [
+          "law-enforcement-agency"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cfe1b22e-38b5-4077-bb90-b2bc5fedb965"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "c36d85f9-f559-5a37-ab26-b904176cb3af",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "0d6d379c-ef61-5e4c-aa8b-ea12c5534c98",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "7ba7d363-7f9b-5ad9-bfbf-e954984c038b",
+          "type": "assigned"
+        }
+      ],
+      "uuid": "72f5c37c-aa6a-5a24-9acc-5f6984af4283",
+      "value": "LE-08 · Neruva Criminal Police"
+    },
+    {
+      "description": "The independent financial intelligence unit in Neruva Federation analyses disclosures from local reporting institutions and decides what financial intelligence to release.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Neruva Federation",
+        "enforcement-id": [
+          "FIU-08"
+        ],
+        "entity-type": [
+          "financial-intelligence-unit"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cfe1b22e-38b5-4077-bb90-b2bc5fedb965"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "72f5c37c-aa6a-5a24-9acc-5f6984af4283",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "0c76e163-2b3a-5cc0-b1be-4da0099b576b",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "4fe6cd0f-6340-5cd4-9f7d-f9b60ed9f781",
+          "type": "contact-for"
+        },
+        {
+          "dest-uuid": "c6ee77dc-9223-5fb2-928a-13b32d40100a",
+          "type": "contact-for"
+        }
+      ],
+      "uuid": "c36d85f9-f559-5a37-ab26-b904176cb3af",
+      "value": "FIU-08 · Neruva Financial Intelligence Unit"
+    },
+    {
+      "description": "The national criminal police investigate extortion in Brinax Collective. Their financial crime desk can receive intelligence briefs from the national FIU.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Brinax Collective",
+        "enforcement-id": [
+          "LE-09"
+        ],
+        "entity-type": [
+          "law-enforcement-agency"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "91f273f8-66c0-446f-bdb2-4233fd0c55ef"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "9761c0ab-405a-5378-8688-3cae5a870431",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "147c9def-3f11-5b4f-a836-070f06798a62",
+          "type": "liaises-with"
+        }
+      ],
+      "uuid": "831b1a54-f948-5e91-9e80-347f72269efb",
+      "value": "LE-09 · Brinax Criminal Police"
+    },
+    {
+      "description": "The independent financial intelligence unit in Brinax Collective analyses disclosures from local reporting institutions and decides what financial intelligence to release.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Brinax Collective",
+        "enforcement-id": [
+          "FIU-09"
+        ],
+        "entity-type": [
+          "financial-intelligence-unit"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "91f273f8-66c0-446f-bdb2-4233fd0c55ef"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "831b1a54-f948-5e91-9e80-347f72269efb",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "e763f7ad-1625-5bcc-b427-eaa1dd5e1662",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "a1e358f9-9aab-5aec-bfbe-40b7b4bcc226",
+          "type": "contact-for"
+        }
+      ],
+      "uuid": "9761c0ab-405a-5378-8688-3cae5a870431",
+      "value": "FIU-09 · Brinax Financial Intelligence Unit"
+    },
+    {
+      "description": "The national criminal police investigate extortion in Quenari League. Their financial crime desk can receive intelligence briefs from the national FIU.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Quenari League",
+        "enforcement-id": [
+          "LE-10"
+        ],
+        "entity-type": [
+          "law-enforcement-agency"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "54670ad5-49fe-4d0c-8a81-84b06a8b5050"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "536a545e-a58f-57ed-b1a1-ba02eebaf369",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "53d6badc-fd64-5c22-8283-ee5a57cccc35",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "649c5fd0-e0c3-51b9-8252-95510460d5fe",
+          "type": "assigned"
+        }
+      ],
+      "uuid": "1426c28a-c2e5-5fd0-a7bb-31e905986299",
+      "value": "LE-10 · Quenari Criminal Police"
+    },
+    {
+      "description": "The independent financial intelligence unit in Quenari League analyses disclosures from local reporting institutions and decides what financial intelligence to release.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Quenari League",
+        "enforcement-id": [
+          "FIU-10"
+        ],
+        "entity-type": [
+          "financial-intelligence-unit"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "54670ad5-49fe-4d0c-8a81-84b06a8b5050"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "1426c28a-c2e5-5fd0-a7bb-31e905986299",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "2db87a43-32bf-5e76-8b32-f880457a2a7a",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "da0a406f-7ce7-5aac-b2f8-5a6f06b05844",
+          "type": "contact-for"
+        },
+        {
+          "dest-uuid": "2cec0b6a-0172-5804-8fe0-0e2642c86f70",
+          "type": "contact-for"
+        },
+        {
+          "dest-uuid": "285ca546-b5f5-5e44-9616-d13b9c1fdd12",
+          "type": "shares"
+        }
+      ],
+      "uuid": "536a545e-a58f-57ed-b1a1-ba02eebaf369",
+      "value": "FIU-10 · Quenari Financial Intelligence Unit"
+    },
+    {
+      "description": "The reporting desk flags an asset named in the orchard proceeds order.",
+      "meta": {
+        "audience": [
+          "FIU only"
+        ],
+        "enforcement-id": [
+          "BD-01"
+        ],
+        "entity-type": [
+          "financial-disclosure"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2025-12-01"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "da0a406f-7ce7-5aac-b2f8-5a6f06b05844",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "536a545e-a58f-57ed-b1a1-ba02eebaf369",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "f6d70126-ab5d-5dfa-9550-2ebd50963940",
+          "type": "references"
+        }
+      ],
+      "uuid": "806bfdb3-1a8c-50d4-81fc-d5032e855384",
+      "value": "BD-01 · Glass Ledger bank disclosure"
+    },
+    {
+      "description": "The custodian confirms a credit to the destination in the cooperative complaint.",
+      "meta": {
+        "audience": [
+          "FIU only"
+        ],
+        "enforcement-id": [
+          "XD-01"
+        ],
+        "entity-type": [
+          "financial-disclosure"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2025-12-07"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "2cec0b6a-0172-5804-8fe0-0e2642c86f70",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "536a545e-a58f-57ed-b1a1-ba02eebaf369",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "f6d70126-ab5d-5dfa-9550-2ebd50963940",
+          "type": "references"
+        }
+      ],
+      "uuid": "1d5e8861-eff9-5a07-ba7b-d221afc92395",
+      "value": "XD-01 · Glass Ledger exchange disclosure"
+    },
+    {
+      "description": "The confiscation finding and matching wallet justify a limited brief. The order does not trace the cooperative payment.",
+      "meta": {
+        "audience": [
+          "FIU only"
+        ],
+        "disposition": [
+          "disseminate"
+        ],
+        "enforcement-id": [
+          "FAI-01"
+        ],
+        "entity-type": [
+          "fiu-assessment"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "confirmed"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2025-12-13"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "536a545e-a58f-57ed-b1a1-ba02eebaf369",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "806bfdb3-1a8c-50d4-81fc-d5032e855384",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "1d5e8861-eff9-5a07-ba7b-d221afc92395",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "c38dd7d5-46e8-5283-94fd-4422905ca9cf",
+          "type": "identifies"
+        }
+      ],
+      "uuid": "609ebc2f-efcc-506c-bf50-08b8eb425f1b",
+      "value": "FAI-01 · Glass Ledger assessment"
+    },
+    {
+      "description": "The cooperative supplied a receipt. A separate tribunal finding supports the attribution of the demand.",
+      "meta": {
+        "attribution": [
+          "confirmed"
+        ],
+        "enforcement-id": [
+          "PI-01"
+        ],
+        "entity-type": [
+          "police-investigation"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2025-12-01"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1a1ce09a-fcef-534e-8633-33a77e8097fe",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "80b3aebd-cb37-534b-ae17-7c6f196a045a",
+          "type": "identifies"
+        }
+      ],
+      "uuid": "649c5fd0-e0c3-51b9-8252-95510460d5fe",
+      "value": "PI-01 · Glass Ledger inquiry"
+    },
+    {
+      "description": "The court schedule links Copper Loom Circle to a wallet in the Glass Ledger inquiry. The origin of the specific credit remains open.",
+      "meta": {
+        "audience": [
+          "assigned police agency"
+        ],
+        "enforcement-id": [
+          "FB-01"
+        ],
+        "entity-type": [
+          "financial-intelligence-brief"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2025-12-19"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "536a545e-a58f-57ed-b1a1-ba02eebaf369",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "609ebc2f-efcc-506c-bf50-08b8eb425f1b",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "1426c28a-c2e5-5fd0-a7bb-31e905986299",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "649c5fd0-e0c3-51b9-8252-95510460d5fe",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "c38dd7d5-46e8-5283-94fd-4422905ca9cf",
+          "type": "identifies"
+        }
+      ],
+      "uuid": "285ca546-b5f5-5e44-9616-d13b9c1fdd12",
+      "value": "FB-01 · Glass Ledger brief"
+    },
+    {
+      "description": "The compliance desk challenges the ownership declaration for a custody account.",
+      "meta": {
+        "audience": [
+          "FIU only"
+        ],
+        "enforcement-id": [
+          "BD-02"
+        ],
+        "entity-type": [
+          "financial-disclosure"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2025-12-02"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "5e201bd3-e311-51c0-9a47-ead2ad755c2f",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "08288b66-95a0-5d64-8dc9-fb0f4eaca59e",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "0de9b3bc-ea68-591e-b023-8de4715e5a94",
+          "type": "references"
+        }
+      ],
+      "uuid": "fc4782ab-033d-5d4b-ac13-a821ff472c47",
+      "value": "BD-02 · Winter Catalogue bank disclosure"
+    },
+    {
+      "description": "The publisher declined the demand. Its destination is a different custody account.",
+      "meta": {
+        "audience": [
+          "FIU only"
+        ],
+        "enforcement-id": [
+          "XD-02"
+        ],
+        "entity-type": [
+          "financial-disclosure"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2025-12-08"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "053978fe-1712-5167-9f68-310659c55aa6",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "08288b66-95a0-5d64-8dc9-fb0f4eaca59e",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "95cff4e7-19e8-5f38-b953-fe14213e0ab6",
+          "type": "references"
+        }
+      ],
+      "uuid": "6fe6fdad-3586-5ba4-bc13-8033476d4153",
+      "value": "XD-02 · Winter Catalogue exchange disclosure"
+    },
+    {
+      "description": "Keep the ownership question open pending independent evidence. The two disclosures concern different wallets.",
+      "meta": {
+        "audience": [
+          "FIU only"
+        ],
+        "disposition": [
+          "retain"
+        ],
+        "enforcement-id": [
+          "FAI-02"
+        ],
+        "entity-type": [
+          "fiu-assessment"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "under review"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2025-12-14"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "08288b66-95a0-5d64-8dc9-fb0f4eaca59e",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "fc4782ab-033d-5d4b-ac13-a821ff472c47",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "6fe6fdad-3586-5ba4-bc13-8033476d4153",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "06c01c41-1225-521f-af62-94decfe29e05",
+          "type": "suspected-link"
+        }
+      ],
+      "uuid": "51b099d2-dcc4-50c6-82db-212eb9ab11d2",
+      "value": "FAI-02 · Winter Catalogue assessment"
+    },
+    {
+      "description": "The publisher declined the demand. A name in a statement cannot distinguish the two Silver Mantis profiles.",
+      "meta": {
+        "attribution": [
+          "unresolved"
+        ],
+        "enforcement-id": [
+          "PI-02"
+        ],
+        "entity-type": [
+          "police-investigation"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2025-12-02"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3557ef79-7b48-592e-8146-24f599364294",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "270cb30a-a47a-5f06-bcdc-e96fdb166643",
+          "type": "suspected-link"
+        }
+      ],
+      "uuid": "de1fe40a-56f3-5ec8-a257-dfc8ab2c32a2",
+      "value": "PI-02 · Winter Catalogue inquiry"
+    },
+    {
+      "description": "A court notice lists a wallet in a commercial bribery finding.",
+      "meta": {
+        "audience": [
+          "FIU only"
+        ],
+        "enforcement-id": [
+          "BD-03"
+        ],
+        "entity-type": [
+          "financial-disclosure"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2025-12-03"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "464c8f67-aab2-5d1b-9c9c-97e72e46ddd5",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "813e3aa9-5149-570c-a607-8bddd5e1ab18",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "922c1ccd-e80f-541c-a336-2df2186fd090",
+          "type": "references"
+        }
+      ],
+      "uuid": "ab87a121-5447-5709-a02b-8aede2ed15b0",
+      "value": "BD-03 · Bell Archive bank disclosure"
+    },
+    {
+      "description": "The exchange confirms the archive credit and its destination.",
+      "meta": {
+        "audience": [
+          "FIU only"
+        ],
+        "enforcement-id": [
+          "XD-03"
+        ],
+        "entity-type": [
+          "financial-disclosure"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2025-12-09"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "5c6ca889-b7d7-57f5-9f63-46ec4836e8ee",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "813e3aa9-5149-570c-a607-8bddd5e1ab18",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "922c1ccd-e80f-541c-a336-2df2186fd090",
+          "type": "references"
+        }
+      ],
+      "uuid": "4cc98858-b32e-5b0f-af45-d31e7ddbcd43",
+      "value": "XD-03 · Bell Archive exchange disclosure"
+    },
+    {
+      "description": "The court finding and common wallet support a brief restricted to the scope of the ruling.",
+      "meta": {
+        "audience": [
+          "FIU only"
+        ],
+        "disposition": [
+          "disseminate"
+        ],
+        "enforcement-id": [
+          "FAI-03"
+        ],
+        "entity-type": [
+          "fiu-assessment"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "confirmed"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2025-12-15"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "813e3aa9-5149-570c-a607-8bddd5e1ab18",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "ab87a121-5447-5709-a02b-8aede2ed15b0",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "4cc98858-b32e-5b0f-af45-d31e7ddbcd43",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "a2846720-c1de-58f1-a3ff-347c1443af91",
+          "type": "identifies"
+        }
+      ],
+      "uuid": "788a9835-7b52-544f-989d-20f95f837b22",
+      "value": "FAI-03 · Bell Archive assessment"
+    },
+    {
+      "description": "The archive receipt confirms settlement. An adjudicator reviewed the correspondence separately to establish authorship.",
+      "meta": {
+        "attribution": [
+          "confirmed"
+        ],
+        "enforcement-id": [
+          "PI-03"
+        ],
+        "entity-type": [
+          "police-investigation"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2025-12-03"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1065226e-cd26-5359-9059-cd770942b950",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "dd3440e2-e19e-5529-8aee-a8e59c4180d8",
+          "type": "identifies"
+        }
+      ],
+      "uuid": "564f53e3-5a33-5dc1-8d78-d8317c24f4b5",
+      "value": "PI-03 · Bell Archive inquiry"
+    },
+    {
+      "description": "The Lacquer Finch ruling covers a wallet cited in Bell Archive. The ruling leaves the source of the archive credit unresolved.",
+      "meta": {
+        "audience": [
+          "assigned police agency"
+        ],
+        "enforcement-id": [
+          "FB-03"
+        ],
+        "entity-type": [
+          "financial-intelligence-brief"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2025-12-21"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "813e3aa9-5149-570c-a607-8bddd5e1ab18",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "788a9835-7b52-544f-989d-20f95f837b22",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "8558041a-7637-5b82-a21f-07f3f00e2696",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "564f53e3-5a33-5dc1-8d78-d8317c24f4b5",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a2846720-c1de-58f1-a3ff-347c1443af91",
+          "type": "identifies"
+        }
+      ],
+      "uuid": "8b51dcee-5e65-5525-9045-0e5c4e58d1d0",
+      "value": "FB-03 · Bell Archive brief"
+    },
+    {
+      "description": "The bank submits a correction to an earlier identity claim.",
+      "meta": {
+        "audience": [
+          "FIU only"
+        ],
+        "enforcement-id": [
+          "BD-04"
+        ],
+        "entity-type": [
+          "financial-disclosure"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2025-12-04"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "40e99bc0-1cb0-5b97-b709-e1bf997df588",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "789626e9-35e2-5ddc-ba2d-c1226389cbe0",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "3b53559a-b4bb-5f14-bd7a-cdc92a8a7508",
+          "type": "references"
+        }
+      ],
+      "uuid": "f44270bb-59a9-5e05-86a4-b0875b088543",
+      "value": "BD-04 · Cloud Lease bank disclosure"
+    },
+    {
+      "description": "The custodian cannot authenticate the tenant’s purported receipt.",
+      "meta": {
+        "audience": [
+          "FIU only"
+        ],
+        "enforcement-id": [
+          "XD-04"
+        ],
+        "entity-type": [
+          "financial-disclosure"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2025-12-10"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "32320777-9ea6-5d8a-be34-5f27a700fc4b",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "789626e9-35e2-5ddc-ba2d-c1226389cbe0",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "213b006b-0472-5e41-a80c-0e6ecc4ed816",
+          "type": "references"
+        }
+      ],
+      "uuid": "837fcfc9-edbb-58a5-8720-4020d1b8fc8e",
+      "value": "XD-04 · Cloud Lease exchange disclosure"
+    },
+    {
+      "description": "Close the financial lead after the identity correction. The receipt dispute belongs to the separate police inquiry.",
+      "meta": {
+        "audience": [
+          "FIU only"
+        ],
+        "disposition": [
+          "close"
+        ],
+        "enforcement-id": [
+          "FAI-04"
+        ],
+        "entity-type": [
+          "fiu-assessment"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "excluded"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2025-12-16"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "789626e9-35e2-5ddc-ba2d-c1226389cbe0",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "f44270bb-59a9-5e05-86a4-b0875b088543",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "837fcfc9-edbb-58a5-8720-4020d1b8fc8e",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "aa5f6512-e920-516c-8878-fbb1a1673128",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "2c051c67-26d0-54a7-aa9d-24f377bbcdf3",
+      "value": "FAI-04 · Cloud Lease assessment"
+    },
+    {
+      "description": "The receipt image remains unverified. Keep both payment and authorship questions open.",
+      "meta": {
+        "attribution": [
+          "unresolved"
+        ],
+        "enforcement-id": [
+          "PI-04"
+        ],
+        "entity-type": [
+          "police-investigation"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2025-12-04"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "3e3bd07f-ea5d-5fa4-aae1-c427a9794ed3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "4411fb6c-cfeb-5a92-a28d-1f00cfbb1a5f",
+          "type": "suspected-link"
+        }
+      ],
+      "uuid": "ad5b846d-f4da-52f0-b8b2-b9406e447e34",
+      "value": "PI-04 · Cloud Lease inquiry"
+    },
+    {
+      "description": "The bank disputes ownership in an endorsement file.",
+      "meta": {
+        "audience": [
+          "FIU only"
+        ],
+        "enforcement-id": [
+          "BD-05"
+        ],
+        "entity-type": [
+          "financial-disclosure"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2025-12-05"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4fe6cd0f-6340-5cd4-9f7d-f9b60ed9f781",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "c36d85f9-f559-5a37-ab26-b904176cb3af",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "f2094132-3efc-54cb-ba71-3f6cb0b8830e",
+          "type": "references"
+        }
+      ],
+      "uuid": "4d7b263c-a93d-58e6-a68a-2da236e0e249",
+      "value": "BD-05 · Harbour Reel bank disclosure"
+    },
+    {
+      "description": "The broadcaster declined the demand naming this wallet.",
+      "meta": {
+        "audience": [
+          "FIU only"
+        ],
+        "enforcement-id": [
+          "XD-05"
+        ],
+        "entity-type": [
+          "financial-disclosure"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2025-12-11"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c6ee77dc-9223-5fb2-928a-13b32d40100a",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "c36d85f9-f559-5a37-ab26-b904176cb3af",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "f2094132-3efc-54cb-ba71-3f6cb0b8830e",
+          "type": "references"
+        }
+      ],
+      "uuid": "f9ebf895-004c-549f-914d-b8a9d0718b9d",
+      "value": "XD-05 · Harbour Reel exchange disclosure"
+    },
+    {
+      "description": "Retain the lead pending evidence of ownership. A wallet match alone cannot resolve the dispute.",
+      "meta": {
+        "audience": [
+          "FIU only"
+        ],
+        "disposition": [
+          "retain"
+        ],
+        "enforcement-id": [
+          "FAI-05"
+        ],
+        "entity-type": [
+          "fiu-assessment"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "under review"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2025-12-17"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c36d85f9-f559-5a37-ab26-b904176cb3af",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "4d7b263c-a93d-58e6-a68a-2da236e0e249",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "f9ebf895-004c-549f-914d-b8a9d0718b9d",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "777a2493-44ba-5da5-83b7-be2a7df8de53",
+          "type": "suspected-link"
+        }
+      ],
+      "uuid": "8561b756-3185-5cfa-af46-022cd7b9182b",
+      "value": "FAI-05 · Harbour Reel assessment"
+    },
+    {
+      "description": "The broadcaster declined the demand. The witness withdrew the identification and independent evidence excluded the named profile.",
+      "meta": {
+        "attribution": [
+          "excluded"
+        ],
+        "enforcement-id": [
+          "PI-05"
+        ],
+        "entity-type": [
+          "police-investigation"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2025-12-05"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e118c3dd-3f6a-51ff-95db-0df53ee15bd4",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "49bde2da-ab2d-5ee6-86c2-6128345c5b4a",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "7ba7d363-7f9b-5ad9-bfbf-e954984c038b",
+      "value": "PI-05 · Harbour Reel inquiry"
+    },
+    {
+      "description": "The bank corrects a namesake match in a rights dispute.",
+      "meta": {
+        "audience": [
+          "FIU only"
+        ],
+        "enforcement-id": [
+          "BD-06"
+        ],
+        "entity-type": [
+          "financial-disclosure"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2025-12-06"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "0d20588a-330e-5287-b034-1bf679b552b4",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "f3ed5f1c-b644-53ab-87f4-d22a740de7cf",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "b34cd523-4445-500c-9316-cb053caf779b",
+          "type": "references"
+        }
+      ],
+      "uuid": "534a5197-c7c0-5bf4-b645-1af34e95b9ff",
+      "value": "BD-06 · Loom Studio bank disclosure"
+    },
+    {
+      "description": "The studio payment settled to a separate wallet at the exchange.",
+      "meta": {
+        "audience": [
+          "FIU only"
+        ],
+        "enforcement-id": [
+          "XD-06"
+        ],
+        "entity-type": [
+          "financial-disclosure"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2025-12-12"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "fd4dea8b-dc8d-5991-a3df-61ebd3987828",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "f3ed5f1c-b644-53ab-87f4-d22a740de7cf",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "3ab99895-0427-5f24-83bd-e77b21550f21",
+          "type": "references"
+        }
+      ],
+      "uuid": "0afe0e36-bdcb-5249-acd4-cdf8c1651687",
+      "value": "XD-06 · Loom Studio exchange disclosure"
+    },
+    {
+      "description": "Close the financial lead. The corrected name and different wallet leave no basis for a group referral.",
+      "meta": {
+        "audience": [
+          "FIU only"
+        ],
+        "disposition": [
+          "close"
+        ],
+        "enforcement-id": [
+          "FAI-06"
+        ],
+        "entity-type": [
+          "fiu-assessment"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "excluded"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2025-12-18"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "f3ed5f1c-b644-53ab-87f4-d22a740de7cf",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "534a5197-c7c0-5bf4-b645-1af34e95b9ff",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "0afe0e36-bdcb-5249-acd4-cdf8c1651687",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "bfd28bf8-0107-56cb-bf71-3b4fe7bfe366",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "32d8d492-1acb-587a-a57b-e6ad5fc7ecb1",
+      "value": "FAI-06 · Loom Studio assessment"
+    },
+    {
+      "description": "The studio receipt establishes payment. A later ruling excluded the named candidate and the author remains unknown.",
+      "meta": {
+        "attribution": [
+          "excluded"
+        ],
+        "enforcement-id": [
+          "PI-06"
+        ],
+        "entity-type": [
+          "police-investigation"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "record-date": [
+          "2025-12-06"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "99747963-a9ce-5cba-aa69-c02b85ed093c",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "fb17aaeb-c9b6-5d9c-9b6a-33ddea5b2639",
+          "type": "mentions"
+        }
+      ],
+      "uuid": "9045c858-3413-5c7c-94e7-7d0a078b004f",
+      "value": "PI-06 · Loom Studio inquiry"
+    }
+  ],
+  "version": 1
+}

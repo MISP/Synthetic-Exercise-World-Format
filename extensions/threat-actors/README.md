@@ -154,6 +154,8 @@ The [criminal group register](../criminal-groups/README.md#group-register) disti
 
 The [cryptocurrency casebook](../cryptocurrencies/README.md) distinguishes six profiles across three shared actor names. Compare the evidence for the two Silver Mantis profiles before attributing a ransomware demand.
 
+The [police inquiries](../law-enforcement/README.md) examine six actor profiles separately from the FIU findings about criminal groups.
+
 ## MISP Galaxy
 
 Load the [base world](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json) and the [MITRE ATT&CK pattern collection](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/mitre-attack-pattern.json) from the same pinned MISP Galaxy revision. Import the [Galaxy definition](galaxies/exercise-world-threat-actors.json) and [cluster collection](clusters/exercise-world-threat-actors.json) under type `exercise-world-threat-actors`.

@@ -892,6 +892,58 @@ class RelationshipTests(unittest.TestCase):
             with self.subTest(code=code, field=field), self.assertRaisesRegex(ValueError, error):
                 generate.check_crypto(entries, nodes, edges, changed)
 
+    def test_enforcement_directory_and_briefs(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        views = generate.enforcement_views(data)
+        directory = json.loads(views["enforcement.html"].split('id="data">')[1].split('</script>')[0])
+        offices, cases = directory["offices"], directory["cases"]
+        self.assertEqual(len({o["country"] for o in offices}), 10)
+        self.assertEqual(len({o["cert"] for o in offices}), 10)
+        self.assertEqual(sum(bool(o["exchanges"]) for o in offices), 6)
+        self.assertEqual(Counter(c["decision"] for c in cases), {"disseminate": 2, "retain": 2, "close": 2})
+        self.assertEqual({c["brief"]["code"] for c in cases if c["brief"]}, {"FB-01", "FB-03"})
+        chart = list(ElementTree.fromstring(views["enforcement.svg"]).itertext())
+        for case in cases:
+            self.assertIn(case["subject"], chart)
+            self.assertIn(case["actor"], chart)
+            self.assertEqual(bool(case["brief"]), case["decision"] == "disseminate")
+        self.assertEqual(chart.count("No brief"), 4)
+
+    def test_enforcement_reporting_errors(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        metadata = {}
+        for collection, _, _, cluster in generate.collections(generate.ROOT):
+            metadata.update({obj["uuid"]: obj.get("meta", {}) for obj in cluster["values"]})
+            if collection == generate.ENFORCEMENT:
+                entries = cluster["values"]
+        nodes, edges = data["nodes"], set(data["edges"])
+        ids = {n["value"].split()[0]: uid for uid, n in nodes.items() if n["group"] in
+               {generate.ENFORCEMENT, generate.ACTORS, generate.CRIME, generate.CRYPTO}}
+        for src, role, old, new in (
+                ("BD-01", "reports-to", "FIU-10", "FIU-04"),
+                ("XD-02", "references", "CW-02", "CW-07"),
+                ("FAI-02", "based-on", "XD-02", "XD-01"),
+                ("FAI-04", "mentions", "CG-04", "CG-03"),
+                ("FIU-10", "shares", "FB-01", "BD-01"),
+                ("FB-01", "reports-to", "LE-10", "LE-04"),
+                ("PI-01", "identifies", "TA-701", "TA-711")):
+            with self.subTest(src=src, role=role):
+                changed = edges.copy()
+                changed.remove((ids[src], role, ids[old]))
+                changed.add((ids[src], role, ids[new]))
+                with self.assertRaisesRegex(ValueError, "incorrect law enforcement relationships"):
+                    generate.check_enforcement(entries, nodes, changed, metadata)
+        for code, field, value, error in (
+                ("FAI-01", "record-date", "2025-12-06", "FIU finding"),
+                ("FAI-05", "disposition", "disseminate", "FIU finding"),
+                ("PI-06", "attribution", "confirmed", "inquiry date or attribution"),
+                ("FB-03", "record-date", "2025-12-14", "Brief precedes"),
+                ("XD-03", "audience", "police", "incorrect audience")):
+            uid = ids[code]
+            changed = {**metadata, uid: {**metadata[uid], field: [value]}}
+            with self.subTest(code=code, field=field), self.assertRaisesRegex(ValueError, error):
+                generate.check_enforcement(entries, nodes, edges, changed)
+
     def test_pivotick_index(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
         index = generate.pivotick_index(data)

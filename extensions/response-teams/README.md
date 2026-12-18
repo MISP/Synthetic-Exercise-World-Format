@@ -63,6 +63,8 @@ The year ends with **38 member bulletins** and **82 cases held by the assigned t
 
 **Facilitator check.** Asterin CERT and Utilities CSIRT receive INC-2025-0008 on 3 February. Signal Loom’s IR-003 supports a provisional finding on 7 February. Northglass Labs’ IR-007 introduces a conflicting actor on 3 March. The Grid and Water ISAC can circulate the revised assessment AA-0008-3 on 10 March. The earlier claims remain in the history. In contrast, the desk leaves both identifiers open for INC-2025-0098. Quenari CERT and Care CSIRT retain the case and Civic Exchange issues no bulletin.
 
+The [national police directory](../law-enforcement/README.md) pairs each criminal police agency with its national CERT for technical liaison. Use **National contacts** in the [desk browser](../../relationships/enforcement.html) to find the local teams.
+
 ## MISP Galaxy
 
 Load the [base world](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json), [cyber incidents](../cyber-incidents/README.md#misp-galaxy), [CTI providers and intelligence reports](../cti-reports/README.md#misp-galaxy), [attribution assessments](../attribution-assessments/README.md#misp-galaxy) and their dependencies. Import the [Galaxy definition](galaxies/exercise-world-response-teams.json) and [cluster collection](clusters/exercise-world-response-teams.json).

@@ -51,6 +51,8 @@ Use `identifies` for a confirmed finding, `suspected-link` for an open question 
 
 The [cryptocurrency casebook](../../relationships/crypto.html) pairs each bank review with a ransomware demand at the same exchange. Check the [wallet IDs](../cryptocurrencies/README.md#read-the-two-files) before connecting the evidence.
 
+The [financial intelligence units](../law-enforcement/README.md) receive dedicated bank disclosures. The original reviews remain with the reporting bank and regulator.
+
 ## MISP Galaxy
 
 [Galaxy definition](galaxies/exercise-world-financial-institutions.json) · [Cluster records](clusters/exercise-world-financial-institutions.json) · [Relationship guide](../../relationships/README.md#financial-institutions)

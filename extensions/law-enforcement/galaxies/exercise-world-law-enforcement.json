@@ -1,0 +1,9 @@
+{
+  "description": "Fictional national police agencies, financial intelligence units, bank and exchange disclosures, FIU assessments, intelligence briefs and ransomware inquiries on Nacre.",
+  "icon": "balance-scale",
+  "name": "Synthetic Exercise World - Law Enforcement and Financial Intelligence",
+  "namespace": "misp",
+  "type": "exercise-world-law-enforcement",
+  "uuid": "001559f0-4f9e-547a-bedd-a16ddac008ea",
+  "version": 1
+}
