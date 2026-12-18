@@ -12,7 +12,7 @@ In this exercise a **computer emergency response team (CERT)** coordinates intak
 
 Read across a row to see a CERT’s partners. Each cell gives the number of incidents assigned to that pair followed by the number with a member bulletin. A dash means no assignment. A zero on the right means the pair worked on a case without circulating its assessment.
 
-Select a cell and choose a matching incident. Expand **member teams** to see the community roster. Follow a source report or an assessment to inspect the evidence. **Clear teams** removes the team and community selections. **Reset** clears all filters.
+Select a cell and choose a matching incident. Expand **members** to see the community roster. Follow a source report or an assessment to inspect the evidence. **Clear teams** removes the team and community selections. **Reset** clears all filters.
 
 The **As of** date includes the selected day. A case enters the matrix on its incident reporting date. Assessment revisions and their sources appear as they become available. Source filters must match the same publication. The matrix keeps the other teams visible for comparison when a pair is selected. **Download CSV** exports one row per matching incident with the team, community, evidence and bulletin identifiers available by the cutoff.
 
@@ -48,6 +48,8 @@ Six CSIRTs cover the 15 extensions containing affected records. Each operates on
 | SC-06 · Care | Civil and humanitarian services and licit drugs | IX-06 · Civic Exchange | 9 | 0 |
 
 The [financial institutions](../financial-institutions/README.md) extension adds Finance CSIRT and the Nacre Financial ISAC. Use the [finance desk](../../relationships/finance.html) to see their downstream service notices. The original matrix retains the team assigned to each incident.
+
+The [intelligence organisations](../intelligence-organisations/README.md) add 24 memberships across these six communities. Their liaison contacts can coordinate with a team. Only members receive its approved bulletins. The assigned teams retain their original cases and working notes.
 
 ## Circulation rules
 

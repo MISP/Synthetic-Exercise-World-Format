@@ -86,6 +86,8 @@ jobs:
           cmp relationships/sharing.svg _site/relationships/sharing.svg
           cmp relationships/finance.html _site/relationships/finance.html
           cmp relationships/finance.svg _site/relationships/finance.svg
+          cmp relationships/intelligence.html _site/relationships/intelligence.html
+          cmp relationships/intelligence.svg _site/relationships/intelligence.svg
           cmp relationships/vulnerabilities.html _site/relationships/vulnerabilities.html
           cmp relationships/vulnerabilities.svg _site/relationships/vulnerabilities.svg
           cmp relationships/software.svg _site/relationships/software.svg

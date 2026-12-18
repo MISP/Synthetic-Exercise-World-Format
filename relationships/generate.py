@@ -21,6 +21,7 @@ INCIDENTS = PREFIX + "cyber-incidents"
 REPORTS = PREFIX + "cti-reports"
 ASSESSMENTS = PREFIX + "attribution-assessments"
 RESPONSE = PREFIX + "response-teams"
+INTELLIGENCE = PREFIX + "intelligence-organisations"
 FINANCE = PREFIX + "financial-institutions"
 CRIME = PREFIX + "criminal-groups"
 POSTS = PREFIX + "social-posts"
@@ -1057,6 +1058,120 @@ def check_finance(entries, records, edges, metadata):
         node.update(finding=finding, date=date.fromisoformat(reviewed).isoformat())
 
 
+INTELLIGENCE_SCOPES = {
+    "impact summaries": {"alert", "impact summary"},
+    "alerts only": {"alert"},
+    "suspended": set(),
+    "no agreement": set(),
+}
+
+
+def check_intelligence(entries, records, edges, metadata):
+    """Keep liaison, forum membership, bilateral scope and release decisions independent."""
+    links = defaultdict(lambda: defaultdict(set))
+    for src, role, dst in edges:
+        links[src][role].add(dst)
+
+    certs, teams, forums = {}, set(), {}
+    for uid, node in records.items():
+        if node["group"] not in (RESPONSE, FINANCE):
+            continue
+        if node["kind"] == "national-cert":
+            country, = links[uid]["operates-in"]
+            certs[country] = uid
+        elif node["kind"] == "sector-csirt":
+            teams.add(uid)
+        elif node["kind"] == "sharing-community":
+            forums[uid], = links[uid]["operated-by"]
+
+    ids, by_kind = set(), defaultdict(set)
+    for entry in entries:
+        uid = entry["uuid"]
+        code, = metadata[uid]["intelligence-id"]
+        kind, = metadata[uid]["entity-type"]
+        if not code or code in ids or not entry["value"].startswith(code + " · ") or metadata[uid]["mapping-status"] != ["synthetic"]:
+            raise ValueError(f"{code}: invalid intelligence record")
+        ids.add(code)
+        records[uid].update(code=code, kind=kind, summary=entry["description"])
+        by_kind[kind].add(uid)
+
+    services, partners = {}, defaultdict(set)
+    branches = ("civilian", "military")
+    for branch in branches:
+        for uid in by_kind.pop(branch + "-intelligence-service", ()):
+            node, refs = records[uid], links[uid]
+            country, = refs["operates-in"]
+            if (country not in certs or (country, branch) in services
+                    or metadata[uid]["geographic-feature-id"] != [country]
+                    or metadata[uid]["country"] != records[country]["value"]):
+                raise ValueError(f"{node['code']}: inconsistent intelligence jurisdiction")
+            services[country, branch] = uid
+            contacts = refs["liaises-with"] - {certs[country]}
+            memberships = refs.get("member-of", set())
+            if (certs[country] not in refs["liaises-with"] or not contacts or not contacts <= teams
+                    or any(forums.get(f) not in contacts for f in memberships)):
+                raise ValueError(f"{node['code']}: inconsistent CERT, CSIRT or membership")
+            roles = {"operates-in", "liaises-with", "member-of", "cooperates-with"}
+            force = None
+            if branch == "military":
+                roles.add("coordinates-with")
+                force, = refs["coordinates-with"]
+                if (metadata[force].get("entity-type") != ["force-organization"]
+                        or links[force]["located-in"] != {country}):
+                    raise ValueError(f"{node['code']}: expected a domestic military service")
+            if set(refs) - roles:
+                raise ValueError(f"{node['code']}: unexpected intelligence service role")
+            node.update(country=country, branch=branch, cert=certs[country], force=force,
+                        contacts=sorted(contacts), memberships=sorted(memberships))
+    if len(services) != 2 * len(certs):
+        raise ValueError("Expected civilian and military services for each country")
+
+    reviewed = {}
+    for uid in by_kind.pop("cooperation-review", ()):
+        node, refs = records[uid], links[uid]
+        pair = frozenset(refs["references"])
+        if (len(pair) != 2 or not pair <= certs.keys() or pair in reviewed
+                or set(refs) != {"references", "documents"}
+                or refs["documents"] != {services[c, b] for c in pair for b in branches}):
+            raise ValueError(f"{node['code']}: inconsistent or duplicate cooperation review")
+        reviewed[pair] = uid
+        scopes = {}
+        for branch in branches:
+            scope, = metadata[uid][branch + "-scope"]
+            if scope not in INTELLIGENCE_SCOPES:
+                raise ValueError(f"{node['code']}: unknown cooperation scope")
+            scopes[branch] = scope
+            if INTELLIGENCE_SCOPES[scope]:
+                first, second = (services[c, branch] for c in pair)
+                partners[first].add(second)
+                partners[second].add(first)
+        node.update(countries=sorted(pair), scopes=scopes)
+    for uid in services.values():
+        if links[uid].get("cooperates-with", set()) != partners[uid]:
+            raise ValueError(f"{records[uid]['code']}: bilateral links disagree with the reviews")
+
+    for uid in by_kind.pop("intelligence-release-review", ()):
+        node, refs = records[uid], links[uid]
+        source, = refs["authored-by"]
+        recipient, = refs["references"]
+        review, = refs["based-on"]
+        if (source not in services.values() or recipient not in services.values()
+                or records[source]["branch"] != records[recipient]["branch"]
+                or reviewed.get(frozenset(records[u]["country"] for u in (source, recipient))) != review):
+            raise ValueError(f"{node['code']}: inconsistent release participants or review")
+        product, = metadata[uid]["product"]
+        scope = records[review]["scopes"][records[source]["branch"]]
+        eligible = product in INTELLIGENCE_SCOPES[scope]
+        decision = "eligible" if eligible else "withheld"
+        if (product not in {"alert", "impact summary"} or metadata[uid]["decision"] != [decision]
+                or refs.get("releasable-to", set()) != ({recipient} if eligible else set())
+                or set(refs) - {"authored-by", "references", "based-on", "releasable-to"}):
+            raise ValueError(f"{node['code']}: invalid release decision")
+        node.update(source=source, recipient=recipient, review=review, product=product, decision=decision)
+    if by_kind:
+        raise ValueError("Unexpected intelligence record type")
+
+
 def audit(root, base_path, attack_path=HERE / "attack.json"):
     records, groups, owners = {}, {}, {}
     edges = set()
@@ -1086,6 +1201,7 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
     campaigns = []
     software = []
     incidents = []
+    intelligence = []
     finance = []
     criminal_groups = []
     posts = []
@@ -1146,6 +1262,8 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
             media = values
         if group == SOCIAL:
             social = values
+        if group == INTELLIGENCE:
+            intelligence = values
         if group == FINANCE:
             finance = values
         if group == CRIME:
@@ -1224,6 +1342,9 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
     if finance:
         check_finance(finance, records, edges, metadata)
 
+    if intelligence:
+        check_intelligence(intelligence, records, edges, metadata)
+
     # Keep every local record, but only referenced upstream records.
     targets = {dst for _, _, dst in edges}
     nodes = {k: v for k, v in records.items() if v["group"] not in (BASE, ATTACK) or k in targets}
@@ -1257,7 +1378,7 @@ def columns(pairs):
 
 def label(group):
     slug = group.removeprefix(PREFIX)
-    return {"financial-institutions": "Finance", "datacenters": "Data centers", "civil-humanitarian": "Civil & humanitarian",
+    return {"intelligence-organisations": "Intelligence", "financial-institutions": "Finance", "datacenters": "Data centers", "civil-humanitarian": "Civil & humanitarian",
             "malware-tools": "Malware & tools", "cti-reports": "CTI reports",
             "attribution-assessments": "Attribution", "response-teams": "Response teams"}.get(
         slug, slug.replace("-", " ").capitalize()
@@ -1893,11 +2014,10 @@ def sharing_views(data):
     assigned, revisions, members = defaultdict(list), defaultdict(list), defaultdict(list)
     for src, role, dst in data["edges"]:
         refs[src][role].append(dst)
-        if nodes[src]["group"] == RESPONSE:
-            if role == "assigned":
-                assigned[dst].append(src)
-            if role == "member-of":
-                members[dst].append(src)
+        if nodes[src]["group"] == RESPONSE and role == "assigned":
+            assigned[dst].append(src)
+        if role == "member-of" and nodes[dst]["group"] == RESPONSE:
+            members[dst].append(src)
         if nodes[src]["group"] == ASSESSMENTS and role == "documents":
             revisions[dst].append(src)
 
@@ -1911,6 +2031,7 @@ def sharing_views(data):
     forums = {}
     for team in teams:
         forum, = refs[team]["operator-of"]
+        directory.update({uid: nodes[uid] for uid in members[forum]})
         forums[team] = {"uuid": forum, "members": sorted(members[forum], key=lambda k: nodes[k]["code"])}
     cases, reports = [], {}
     counts, shared = Counter(), Counter()
@@ -2404,10 +2525,13 @@ def finance_views(data):
                             summary=node["summary"], bank=name(target(uid, "authored-by")),
                             recipient=name(target(uid, "reports-to")), registry=list(map(name, links[uid]["references"]))))
     team, = ids("sector-csirt")
+    forum = target(team, "operator-of")
     directory = dict(banks=banks, notices=notices, reviews=reviews, settlement=operator(ids("settlement-system")[0]),
-                     team=name(team), forum=name(target(team, "operator-of")),
+                     team=name(team), forum=name(forum),
                      association=name(ids("banking-association")[0]),
-                     partners=sorted(map(name, links[team]["coordinates-with"])))
+                     partners=sorted(map(name, links[team]["coordinates-with"])),
+                     intelligence=sorted(name(uid) for uid, node in nodes.items() if node["group"] == INTELLIGENCE
+                                         and forum in links[uid]["member-of"]))
     template = (HERE / "finance-template.html").read_text(encoding="utf-8")
     payload = json.dumps(directory, sort_keys=True, ensure_ascii=False).replace("<", r"\u003c")
     return {"finance.html": template.replace("<!-- DATA -->", payload),
@@ -2453,6 +2577,82 @@ def finance_chart(directory):
         top += h
     label(32, top + 32, directory["team"] + " operates " + directory["forum"], 19, 700)
     label(32, top + 62, "The ISAC circulates approved service notices. Money laundering reviews stay with the bank and its regulator.", 17, 400, grey)
+    return "\n".join([*svg, "</svg>"]) + "\n"
+
+
+def intelligence_views(data):
+    """Build the same pair matrix and community rosters for the web and print guides."""
+    nodes = data["nodes"]
+
+    def name(uid):
+        return nodes[uid]["value"]
+
+    agencies, reviews, examples = [], [], []
+    for node in sorted((n for n in nodes.values() if n["group"] == INTELLIGENCE), key=lambda n: n["code"]):
+        if node["kind"] == "cooperation-review":
+            reviews.append(dict(code=node["code"], countries=sorted(map(name, node["countries"])),
+                                scopes=node["scopes"], summary=node["summary"]))
+        elif node["kind"] == "intelligence-release-review":
+            examples.append(dict(title=node["value"], summary=node["summary"], decision=node["decision"],
+                                 source=nodes[node["source"]]["code"], recipient=nodes[node["recipient"]]["code"],
+                                 product=node["product"]))
+        else:
+            agencies.append(dict(name=node["value"], code=node["code"], country=name(node["country"]),
+                                 branch=node["branch"], summary=node["summary"], cert=name(node["cert"]),
+                                 force=name(node["force"]) if node["force"] else None,
+                                 contacts=sorted(map(name, node["contacts"])),
+                                 memberships=sorted(map(name, node["memberships"]))))
+    register = dict(agencies=agencies, reviews=reviews, examples=examples,
+                    scopes={key: sorted(products) for key, products in INTELLIGENCE_SCOPES.items()})
+    payload = json.dumps(register, sort_keys=True, ensure_ascii=False).replace("<", r"\u003c")
+    template = (HERE / "intelligence-template.html").read_text(encoding="utf-8")
+    return {"intelligence.html": template.replace("<!-- DATA -->", payload),
+            "intelligence.svg": intelligence_chart(agencies, reviews)}
+
+
+def intelligence_chart(agencies, reviews):
+    """Use letters as well as colours to distinguish absence, suspension and missing reviews."""
+    countries = [a["country"] for a in agencies if a["branch"] == "civilian"]
+    pairs = {frozenset(r["countries"]): r["scopes"] for r in reviews}
+    styles = {"impact summaries": ("I", "#10695f", "white"), "alerts only": ("A", "#305e92", "white"),
+              "suspended": ("S", "#ffe4b2", "#734616"), "no agreement": ("N", "#f7d8d8", "#802d34"),
+              "unassessed": ("?", "#e3eaf0", "#445f74"), "domestic": ("–", "white", "#51677a")}
+    height = 306 + 45 * len(countries)
+    svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="{height}" viewBox="0 0 1560 {height}" '
+           'font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="title desc">',
+           '<title id="title">Bilateral intelligence cooperation on Nacre</title>',
+           '<desc id="desc">The civilian and military matrices use the same country order. '
+           'Letters mark the permitted scope for each pair. A question mark means no review.</desc>',
+           '<rect width="100%" height="100%" fill="#f3f6f7"/>']
+
+    def label(x, y, text, size=18, weight=400, colour="#163448", anchor="start"):
+        svg.append(f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" '
+                   f'fill="{colour}" text-anchor="{anchor}">{escape(text)}</text>')
+
+    def tile(x, y, scope, title):
+        mark, bg, fg = styles[scope]
+        svg.append(f'<g><title>{escape(title)}</title><rect x="{x}" y="{y}" width="41" height="41" '
+                   f'rx="4" fill="{bg}"/>')
+        label(x+20, y+28, mark, 21, 700, fg, "middle")
+        svg.append("</g>")
+
+    label(30, 48, "Nacre  /  Intelligence cooperation", 34, 700)
+    label(30, 84, "Read across a country row to the partner’s number. Community membership is independent of bilateral scope.", 21)
+    for branch, left in (("civilian", 30), ("military", 810)):
+        label(left, 133, branch.capitalize() + " services", 24, 700)
+        for i, country in enumerate(countries):
+            y = 176 + 45*i
+            label(left, y+27, f"{i+1:02}  {country}", 18, 600)
+            label(left+302+45*i, 164, f"{i+1:02}", 17, 700, anchor="middle")
+            for j, other in enumerate(countries):
+                scope = "domestic" if i == j else pairs.get(frozenset((country, other)), {}).get(branch, "unassessed")
+                tile(left+282+45*j, y, scope, f"{country} / {other} · {branch} · {scope}")
+    for x, scope, caption in zip((30, 442, 687, 936, 1220), styles,
+                                 ("Alerts and impact summaries", "Alerts only", "Suspended",
+                                  "No agreement", "Unassessed")):
+        tile(x, height-108, scope, caption)
+        label(x+52, height-81, caption, 19, 600)
+    label(30, height-25, "The diagonal marks the home country. A missing review gives no authority to release information.", 19)
     return "\n".join([*svg, "</svg>"]) + "\n"
 
 
@@ -2532,6 +2732,8 @@ def render(data):
         files.update(media_views(data))
     if SOCIAL in charts:
         files.update(social_views(data))
+    if INTELLIGENCE in charts:
+        files.update(intelligence_views(data))
     if FINANCE in charts:
         files.update(finance_views(data))
     if CRIME in charts:

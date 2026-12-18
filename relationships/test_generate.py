@@ -840,6 +840,54 @@ class RelationshipTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "identifies"):
             generate.check_finance(entries, nodes, edges, metadata)
 
+    def test_intelligence_directory(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        views = generate.intelligence_views(data)
+        directory = json.loads(views["intelligence.html"].split('id="data">')[1].split('</script>')[0])
+        agencies = directory["agencies"]
+        self.assertEqual(Counter(a["branch"] for a in agencies), {"civilian": 10, "military": 10})
+        self.assertEqual(len(directory["reviews"]), 24)
+        self.assertEqual(Counter(e["decision"] for e in directory["examples"]), {"eligible": 4, "withheld": 4})
+        chart = list(ElementTree.fromstring(views["intelligence.svg"]).itertext())
+        for agency in agencies:
+            self.assertTrue(any(agency["country"] in line for line in chart))
+            self.assertEqual(bool(agency["force"]), agency["branch"] == "military")
+        sharing = json.loads(generate.sharing_views(data)["sharing.html"].split('id="data">')[1].split('</script>')[0])
+        finance = json.loads(generate.finance_views(data)["finance.html"].split('id="data">')[1].split('</script>')[0])
+        roster = Counter(sharing["directory"][uid]["code"] for forum in sharing["forums"].values()
+                         for uid in forum["members"] if data["nodes"][uid]["group"] == generate.INTELLIGENCE)
+        self.assertEqual(sum(roster.values()), 24)
+        self.assertEqual([name.split()[0] for name in finance["intelligence"]], ["CI-05", "CI-07"])
+        roster.update(name.split()[0] for name in finance["intelligence"])
+        self.assertEqual(roster, Counter(a["code"] for a in agencies for _ in a["memberships"]))
+
+    def test_intelligence_sharing_errors(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        metadata = {}
+        for collection, _, _, cluster in generate.collections(generate.ROOT):
+            metadata.update({obj["uuid"]: obj.get("meta", {}) for obj in cluster["values"]})
+            if collection == generate.INTELLIGENCE:
+                entries = cluster["values"]
+        nodes, edges = data["nodes"], set(data["edges"])
+        ids = {n["code"]: uid for uid, n in nodes.items()
+               if n["group"] in {generate.INTELLIGENCE, generate.FINANCE, generate.RESPONSE}}
+        for src, role, dst, error in (
+                ("CI-01", "cooperates-with", "CI-08", "bilateral"),
+                ("MI-01", "cooperates-with", "MI-02", "bilateral"),
+                ("CI-01", "cooperates-with", "CI-04", "bilateral"),
+                ("CI-02", "cooperates-with", "CI-01", "bilateral"),
+                ("MI-07", "member-of", "IX-07", "membership"),
+                ("CI-02", "liaises-with", "CE-01", "CERT"),
+                ("IC-01", "documents", "CI-03", "cooperation review"),
+                ("ID-08", "releasable-to", "CI-01", "release decision"),
+                ("ID-01", "releasable-to", "CI-02", "release decision")):
+            with self.subTest(src=src, role=role, dst=dst), self.assertRaisesRegex(ValueError, error):
+                changed = edges ^ {(ids[src], role, ids[dst])}
+                generate.check_intelligence(entries, nodes, changed, metadata)
+        metadata[ids["ID-01"]]["product"] = ["impact summary"]
+        with self.assertRaisesRegex(ValueError, "release decision"):
+            generate.check_intelligence(entries, nodes, edges, metadata)
+
     def test_pivotick_index(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
         index = generate.pivotick_index(data)

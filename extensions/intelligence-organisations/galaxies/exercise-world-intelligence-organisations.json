@@ -1,0 +1,9 @@
+{
+  "description": "Fictional civilian and military intelligence services on Nacre, their bilateral cooperation limits, cyber community memberships and decisions on sharing continuity information.",
+  "icon": "binoculars",
+  "name": "Synthetic Exercise World - Intelligence Organisations",
+  "namespace": "misp",
+  "type": "exercise-world-intelligence-organisations",
+  "uuid": "99b63617-00b8-5ff5-ac09-a8091b8741d5",
+  "version": 1
+}

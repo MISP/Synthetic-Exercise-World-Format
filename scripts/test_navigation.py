@@ -51,6 +51,26 @@ class NavigationTests(unittest.TestCase):
                 for tool in ("geography/atlas.html", "relationships/explorer.html", "relationships/pivotick.html"):
                     self.assertIn(self.root + tool, links)
 
+    def test_intelligence_matrix(self):
+        page = self.page
+        page.goto(self.root + "relationships/intelligence.html")
+        self.assertEqual(page.locator("#matrix button").count(), 90)
+        self.assertIn("Eligible for direct release", page.inner_text("#result"))
+        page.select_option("#product", "impact summary")
+        self.assertIn("Withhold direct release", page.inner_text("#result"))
+        page.select_option("#branch", "military")
+        self.assertIn("Military · suspended", page.inner_text("#detail"))
+        self.assertIn("Asterin Orbital Service", page.inner_text("#services"))
+        page.click('button[title="Asterin Union → Orinthia · unassessed"]')
+        self.assertIn("No recorded authority", page.inner_text("#result"))
+        for index, community in ((6, "IX-04"), (8, "IX-01")):
+            page.select_option("#example", index=index)
+            self.assertIn("Withhold direct release", page.inner_text("#result"))
+            self.assertIn("Shared communities · " + community, page.inner_text("#detail"))
+        page.click('button[type="reset"]')
+        page.wait_for_selector("#result.eligible")
+        self.assertIn("CI-01 → CI-02", page.inner_text("#result"))
+
     def test_finance_desk(self):
         page = self.page
         page.goto(self.root + "relationships/finance.html")

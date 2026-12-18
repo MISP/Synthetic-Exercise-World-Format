@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nacre · Intelligence cooperation</title>
+<link rel="stylesheet" href="../scripts/browser-footer.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#163448;background:#f0f5f8;font:16px/1.5 system-ui,sans-serif}
+header{background:#102334;color:white;padding:22px max(3%,(100% - 1460px)/2)}
+header b,dt,label{font-size:.8rem;letter-spacing:.07em;text-transform:uppercase;font-weight:700}
+header b{color:#89e3cc}
+h1,h2,p{margin:0}
+h1{font-size:clamp(1.7rem,3vw,2.1rem);margin:.12em 0}
+h2{font-size:1.2rem}
+main{width:min(94%,1460px);margin:18px auto 36px}
+a{color:#08635c;font-weight:600}
+form,article,aside,.service{background:white;border:1px solid #cad7df;border-radius:10px;padding:16px}
+form{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+label{flex:1;min-width:min(100%,170px)}
+select,button{font:400 1rem system-ui;cursor:pointer;border:1px solid #afc3cf;color:inherit;background:white;border-radius:5px;padding:9px}
+select{display:block;width:100%;margin-top:5px;min-height:43px}
+:focus-visible{outline:3px solid #d27b12;outline-offset:2px}
+.layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px;margin:16px 0}
+#scroll{overflow:auto}
+table{width:100%;border-spacing:3px;font-size:.92rem;margin:10px 0}
+th{font-size:.84rem;text-align:center;padding:4px 0}
+th:first-child{text-align:left;white-space:nowrap;position:sticky;left:0;background:white;z-index:1;padding-right:6px}
+td{padding:0;text-align:center;min-width:32px}
+td button,.key{font-weight:700;border:0;border-radius:5px;background:#e3eaf0;color:#445f74}
+td button{width:100%;min-height:36px;padding:4px}
+td button:hover{box-shadow:inset 0 0 0 2px #102334}
+td button[aria-pressed=true]{box-shadow:inset 0 0 0 3px #102334,inset 0 0 0 5px white}
+[data-mark=I]{background:#10695f;color:white}
+[data-mark=A]{background:#305e92;color:white}
+[data-mark=S]{background:#ffe4b2;color:#734616}
+[data-mark=N]{background:#f7d8d8;color:#802d34}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:.88rem}
+.key{display:inline-block;text-align:center;min-width:24px;padding:2px;margin-right:4px}
+#result{padding:14px;margin:12px 0;background:#e8eff6;border-radius:6px}
+#result.eligible{background:#dff4ef;color:#0c584e}
+#result strong{display:block;font-size:1.13rem}
+h3{margin:0;font-size:1.08rem}
+p{margin-top:8px}
+#services{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.service{border-top:4px solid #315d8b}
+.service:last-child{border-top-color:#10695f}
+dt{margin-top:12px;color:#51677a}
+dd{margin:2px 0}
+dl{margin:0}
+nav{margin:14px 0}
+.note{font-size:.92rem;color:#425969}
+@media(max-width:1100px){.layout{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:680px){#services{grid-template-columns:minmax(0,1fr)}article,aside{padding:10px}th:first-child{white-space:normal;min-width:95px}}
+</style>
+</head>
+<body>
+<header>
+<b>Synthetic Exercise World / Intelligence</b>
+<h1>Intelligence cooperation</h1>
+<p>Choose two countries to compare bilateral sharing rules, national contacts and cybersecurity memberships.</p>
+</header>
+<main>
+<form id="filters">
+<label>Services<select id="branch"><option value="civilian">Civilian</option><option value="military">Military</option></select></label>
+<label>From<select id="from"></select></label>
+<label>To<select id="to"></select></label>
+<label>Product<select id="product"><option value="alert">Service alert</option><option value="impact summary">Impact summary</option></select></label>
+<button type="reset">Reset</button>
+</form>
+<div class="layout">
+<article>
+<h2 id="heading">Bilateral scope</h2>
+<p class="note">Select a cell. Rows give the sender and column numbers identify the recipient. The diagonal marks the home country.</p>
+<div id="scroll"><table aria-labelledby="heading" id="matrix"></table></div>
+<div class="legend">
+<span><b class="key" data-mark="I">I</b>Alerts and impact summaries</span>
+<span><b class="key" data-mark="A">A</b>Alerts only</span>
+<span><b class="key" data-mark="S">S</b>Suspended</span>
+<span><b class="key" data-mark="N">N</b>No agreement</span>
+<span><b class="key">?</b>Unassessed</span>
+</div>
+</article>
+<aside>
+<label>Exercise file<select id="example"><option value="">Explore a country pair</option></select></label>
+<div id="detail" aria-live="polite"></div>
+</aside>
+</div>
+<div id="services"></div>
+<p class="note">These rules simulate sharing between fictional services. The register never transmits data or grants access. Member bulletins stay in their community.</p>
+<nav><a href="intelligence.svg">Printable matrices</a> · <a href="sharing.html">CSIRTs and communities</a> · <a href="finance.html?view=members">Financial ISAC</a> · <a href="explorer.html?extension=intelligence-organisations">Relationships</a> · <a href="pivotick.html?extension=intelligence-organisations">Open in Pivotick</a></nav>
+</main>
+<footer class="nacre-footer">
+  <div class="nacre-context">
+    <strong>Intelligence cooperation</strong>
+    <span>Compare civilian and military liaison, membership and release decisions.</span>
+    <a data-book="extensions/intelligence-organisations/index.html" href="https://misp.github.io/Synthetic-Exercise-World-Format/extensions/intelligence-organisations/index.html">Read the guide</a>
+  </div>
+  <div class="nacre-project">
+    <a href="https://github.com/MISP/Synthetic-Exercise-World-Format">Synthetic Exercise World on GitHub</a>
+    <span>Fictional exercise data · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>
+  </div>
+</footer>
+<script src="../scripts/browser-footer.js"></script>
+<script type="application/json" id="data"><!-- DATA --></script>
+<script>
+const el = id => document.getElementById(id);
+const {agencies, reviews, examples, scopes} = JSON.parse(el("data").textContent);
+const branch = el("branch"), from = el("from"), to = el("to"), product = el("product"), example = el("example");
+const countries = agencies.filter(a => a.branch === "civilian").map(a => a.country);
+const marks = {"impact summaries":"I","alerts only":"A","suspended":"S","no agreement":"N","unassessed":"?"};
+const number = i => String(i+1).padStart(2,"0");
+const service = country => agencies.find(a => a.country === country && a.branch === branch.value);
+const review = (a,b) => reviews.find(r => r.countries.includes(a) && r.countries.includes(b));
+function add(parent, tag, text) {
+  const node = document.createElement(tag);
+  if (text) node.textContent = text;
+  parent.append(node);
+  return node;
+}
+countries.forEach((name,i) => {
+  from.add(new Option(name,name,i===0,i===0));
+  to.add(new Option(name,name,i===1,i===1));
+});
+examples.forEach(item => example.add(new Option(item.title, item.title)));
+function showMatrix() {
+  const matrix = el("matrix");
+  el("heading").textContent = branch.selectedOptions[0].textContent + " cooperation";
+  matrix.replaceChildren();
+  const header = matrix.createTHead().insertRow();
+  add(header,"th","Country").scope = "col";
+  countries.forEach((country,i) => {
+    const th = add(header,"th",number(i));
+    th.scope = "col";
+    th.title = country;
+  });
+  const body = matrix.createTBody();
+  countries.forEach((a,i) => {
+    const row = body.insertRow();
+    add(row,"th",number(i)+" "+a).scope = "row";
+    countries.forEach((b,j) => {
+      const cell = row.insertCell();
+      if (i===j) {cell.textContent = "–"; return;}
+      const scope = review(a,b)?.scopes[branch.value] || "unassessed";
+      const button = add(cell,"button",marks[scope]);
+      button.dataset.mark = marks[scope];
+      button.title = a + " → " + b + " · " + scope;
+      button.setAttribute("aria-label",button.title);
+      button.setAttribute("aria-pressed",String(a===from.value && b===to.value));
+      button.onclick = () => {
+        from.value = a;
+        to.value = b;
+        example.value = "";
+        matrix.querySelector('[aria-pressed="true"]').setAttribute("aria-pressed","false");
+        button.setAttribute("aria-pressed","true");
+        showDetails();
+      };
+    });
+  });
+}
+let previousFrom, previousTo;
+function showDetails() {
+  previousFrom = from.value;
+  previousTo = to.value;
+  const a = service(from.value), b = service(to.value);
+  const pair = review(a.country,b.country);
+  const scope = pair?.scopes[branch.value] || "unassessed";
+  const allowed = scopes[scope]?.includes(product.value);
+  const detail = el("detail");
+  detail.replaceChildren();
+  const result = add(detail,"div");
+  result.id = "result";
+  result.classList.toggle("eligible",Boolean(allowed));
+  add(result,"strong",!pair ? "No recorded authority" : allowed ? "Eligible for direct release" : "Withhold direct release");
+  add(result,"p",a.code+" → "+b.code+" · "+product.selectedOptions[0].textContent);
+  const item = examples.find(e => e.title === example.value);
+  if (item) add(detail,"p",item.summary);
+  add(detail,"p",pair ? pair.code+" · "+pair.summary : "There is no review for this pair. Their relationship is unknown.");
+  if (pair) add(detail,"p","Civilian · "+pair.scopes.civilian+" / Military · "+pair.scopes.military);
+  const common = a.memberships.filter(f => b.memberships.includes(f));
+  add(detail,"p","Shared communities · "+(common.join(", ") || "None"));
+  add(detail,"p","Community membership covers approved bulletins only. Bilateral rules apply to independently prepared products.").className = "note";
+  const cards = el("services");
+  cards.replaceChildren();
+  for (const desk of [a,b]) {
+    const panel = add(cards,"div");
+    panel.className = "service";
+    add(panel,"h3",desk.name);
+    add(panel,"p",desk.summary);
+    const dl = add(panel,"dl");
+    for (const [label,value] of [["National contact",desk.cert],["Defence liaison",desk.force],
+         ["CSIRT contacts",desk.contacts.join(", ")],["Community memberships",desk.memberships.join(", ") || "None"]]) {
+      if (!value) continue;
+      add(dl,"dt",label);
+      add(dl,"dd",value);
+    }
+  }
+}
+function render() {
+  showMatrix();
+  showDetails();
+}
+example.onchange = () => {
+  const item = examples.find(e => e.title === example.value);
+  if (!item) {showDetails();return;}
+  const a = agencies.find(d => d.code === item.source);
+  branch.value = a.branch;
+  from.value = a.country;
+  to.value = agencies.find(d => d.code === item.recipient).country;
+  product.value = item.product;
+  render();
+};
+el("filters").onchange = e => {
+  if (from.value === to.value) {
+    if (e.target === to) from.value = previousTo;
+    else to.value = previousFrom;
+  }
+  example.value = "";
+  render();
+};
+el("filters").onreset = () => {example.value = "";setTimeout(render,0);};
+render();
+</script>
+</body>
+</html>

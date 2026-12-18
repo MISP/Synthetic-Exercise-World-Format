@@ -1,0 +1,2978 @@
+{
+  "authors": [
+    "MISP Project"
+  ],
+  "category": "context",
+  "description": "Fictional civilian and military intelligence services on Nacre, their bilateral cooperation limits, cyber community memberships and decisions on sharing continuity information.",
+  "name": "Synthetic Exercise World - Intelligence Organisations",
+  "source": "https://github.com/MISP/Synthetic-Exercise-World-Format",
+  "type": "exercise-world-intelligence-organisations",
+  "uuid": "6c82d047-4dcd-5cc7-8dc0-6c4fc46de5cb",
+  "values": [
+    {
+      "description": "Checks regional power interruptions against civil supply forecasts.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Asterin Union",
+        "entity-type": [
+          "civilian-intelligence-service"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cb97ba71-e477-4acb-9470-10f3e6c9e1a9"
+        ],
+        "intelligence-id": [
+          "CI-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "8fc81e30-3d2c-5704-a2c5-6de388d3641b",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "490c72af-fa8b-5edd-be54-e4aa228c0b6c",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "ffe32991-5311-5264-8632-81131606b8e3",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "432146fa-78ae-5912-923f-390bb91dfbc8",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "de286783-3ac2-50e3-8a46-48edf138c84c",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "938a67ad-cb87-53bd-ad84-a31ed09627b3",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "266a1d5e-c7d0-5def-8cc2-bb982c2a2840",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "76d4814f-0e06-53ee-8477-b09430ff12f3",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "b5728c68-2215-5788-9ed2-a1f22ad2d78c",
+      "value": "CI-01 · Northern Continuity Bureau"
+    },
+    {
+      "description": "Reconciles timing observations for relief flights and orbital service continuity.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Asterin Union",
+        "entity-type": [
+          "military-intelligence-service"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cb97ba71-e477-4acb-9470-10f3e6c9e1a9"
+        ],
+        "intelligence-id": [
+          "MI-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "8fc81e30-3d2c-5704-a2c5-6de388d3641b",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "12571858-c6d1-564e-9795-8feb519cd599",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "deba9124-f60e-5146-b70c-e2d9b2932a6b",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "432146fa-78ae-5912-923f-390bb91dfbc8",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "51c4f326-bb90-5c96-8a5d-2909773afa92",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "032b2b15-99cb-554d-84e9-cdcd01c1eb71",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "2fac3a1a-7e86-5c52-a334-2b78c885f1a7",
+      "value": "MI-01 · Northern Defence Analysis Office"
+    },
+    {
+      "description": "Assesses interruptions to cold storage and northern port schedules.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Soreth Dominion",
+        "entity-type": [
+          "civilian-intelligence-service"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "c4be7f53-6d08-4472-8480-49ccb7946e78"
+        ],
+        "intelligence-id": [
+          "CI-02"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "dfbfcf47-a48a-5af8-bd0d-1a6ad4450c32",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "deba9124-f60e-5146-b70c-e2d9b2932a6b",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "ae080a1b-c23e-5b43-8fcf-618e741b27ee",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "b5728c68-2215-5788-9ed2-a1f22ad2d78c",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "938a67ad-cb87-53bd-ad84-a31ed09627b3",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "9b93fde7-cc4b-5c7c-a42f-ba5cbc242e59",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "de286783-3ac2-50e3-8a46-48edf138c84c",
+      "value": "CI-02 · Polar Civil Assessment Service"
+    },
+    {
+      "description": "Compares maritime supply warnings with cold-chain transport needs.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Soreth Dominion",
+        "entity-type": [
+          "military-intelligence-service"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "c4be7f53-6d08-4472-8480-49ccb7946e78"
+        ],
+        "intelligence-id": [
+          "MI-02"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "dfbfcf47-a48a-5af8-bd0d-1a6ad4450c32",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "61f36f5a-ea92-57c1-bc31-a8dddadf6586",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "deba9124-f60e-5146-b70c-e2d9b2932a6b",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "51c4f326-bb90-5c96-8a5d-2909773afa92",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "1c8ee0cc-3f65-58ba-8925-198228606de2",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "ff8048f6-be96-52c1-bddc-ad5e5a71afc7",
+      "value": "MI-02 · Northern Fleet Intelligence Desk"
+    },
+    {
+      "description": "Assesses how relay outages affect public services in the highlands.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Caelum Protectorate",
+        "entity-type": [
+          "civilian-intelligence-service"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "4a600b9f-b843-446f-a234-415aded47e1b"
+        ],
+        "intelligence-id": [
+          "CI-03"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "7c3d8883-0793-5e7a-a543-4f65242a1a28",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "432146fa-78ae-5912-923f-390bb91dfbc8",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "639d2e21-6675-569c-9fad-9a961740fb81",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "b5728c68-2215-5788-9ed2-a1f22ad2d78c",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "de286783-3ac2-50e3-8a46-48edf138c84c",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "9b93fde7-cc4b-5c7c-a42f-ba5cbc242e59",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "6831c413-fdf6-5fcd-9fd4-a862843ca03f",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "938a67ad-cb87-53bd-ad84-a31ed09627b3",
+      "value": "CI-03 · Plateau Information Office"
+    },
+    {
+      "description": "Maintains an assessment of airlift availability and timing service disruptions.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Caelum Protectorate",
+        "entity-type": [
+          "military-intelligence-service"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "4a600b9f-b843-446f-a234-415aded47e1b"
+        ],
+        "intelligence-id": [
+          "MI-03"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "7c3d8883-0793-5e7a-a543-4f65242a1a28",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "2c7594b9-296b-5325-93bb-bd30bf0a4e7f",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "432146fa-78ae-5912-923f-390bb91dfbc8",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "2fac3a1a-7e86-5c52-a334-2b78c885f1a7",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "ff8048f6-be96-52c1-bddc-ad5e5a71afc7",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "1c8ee0cc-3f65-58ba-8925-198228606de2",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "88885e40-aef8-5020-98e5-8f82e0d3f1b2",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "51c4f326-bb90-5c96-8a5d-2909773afa92",
+      "value": "MI-03 · Mesa Air Intelligence Branch"
+    },
+    {
+      "description": "Reviews the continuity of health research and island computing services.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Orinthia",
+        "entity-type": [
+          "civilian-intelligence-service"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "74d2286a-1b87-4984-8dd1-c5bd466ecca5"
+        ],
+        "intelligence-id": [
+          "CI-04"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "269a0093-43dd-5e27-ba50-0e92c287ddc3",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "cb4a20b4-8258-5198-bbab-bb2ad4cd3f09",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "639d2e21-6675-569c-9fad-9a961740fb81",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "3b064ba3-edd7-598e-a82f-c30eac1f4e51",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "de286783-3ac2-50e3-8a46-48edf138c84c",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "938a67ad-cb87-53bd-ad84-a31ed09627b3",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "6831c413-fdf6-5fcd-9fd4-a862843ca03f",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "5fbb799a-ad2d-5ae4-8063-d6c58f93a9e5",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "9b93fde7-cc4b-5c7c-a42f-ba5cbc242e59",
+      "value": "CI-04 · Sound Research Intelligence Bureau"
+    },
+    {
+      "description": "Assesses disruption to inter-island relief sailings.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Orinthia",
+        "entity-type": [
+          "military-intelligence-service"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "74d2286a-1b87-4984-8dd1-c5bd466ecca5"
+        ],
+        "intelligence-id": [
+          "MI-04"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "269a0093-43dd-5e27-ba50-0e92c287ddc3",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "ac0920a9-1b8f-544a-91ff-90c2221d80f9",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "deba9124-f60e-5146-b70c-e2d9b2932a6b",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "ff8048f6-be96-52c1-bddc-ad5e5a71afc7",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "51c4f326-bb90-5c96-8a5d-2909773afa92",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "c6efcff1-069a-5d7b-a95c-924816470147",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "0daab841-7ad4-5be1-8c43-93b701771504",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "1c8ee0cc-3f65-58ba-8925-198228606de2",
+      "value": "MI-04 · Sound Maritime Analysis Office"
+    },
+    {
+      "description": "Evaluates the economic effects of interrupted industrial and payment services.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Velkar Republic",
+        "entity-type": [
+          "civilian-intelligence-service"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "e4cd09cc-7be7-46ef-8989-5b9a812b49fe"
+        ],
+        "intelligence-id": [
+          "CI-05"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "9a34b0dc-e619-5575-917f-fcfe3539bc71",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "41b29650-b552-594d-926b-8bd859bc44ae",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "639d2e21-6675-569c-9fad-9a961740fb81",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "f8c3cd70-7592-5ebe-be09-466ca51a4157",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "b5728c68-2215-5788-9ed2-a1f22ad2d78c",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "6831c413-fdf6-5fcd-9fd4-a862843ca03f",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "76d4814f-0e06-53ee-8477-b09430ff12f3",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "266a1d5e-c7d0-5def-8cc2-bb982c2a2840",
+      "value": "CI-05 · Basin Economic Intelligence Service"
+    },
+    {
+      "description": "Assesses delays to land service freight and relief consignments.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Velkar Republic",
+        "entity-type": [
+          "military-intelligence-service"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "e4cd09cc-7be7-46ef-8989-5b9a812b49fe"
+        ],
+        "intelligence-id": [
+          "MI-05"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "9a34b0dc-e619-5575-917f-fcfe3539bc71",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "3fcabad6-8095-5429-beb9-0c8260090ae2",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "deba9124-f60e-5146-b70c-e2d9b2932a6b",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "ae080a1b-c23e-5b43-8fcf-618e741b27ee",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "e941657c-8235-5e00-b1de-b0d4600a6f32",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "2fac3a1a-7e86-5c52-a334-2b78c885f1a7",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "88885e40-aef8-5020-98e5-8f82e0d3f1b2",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "032b2b15-99cb-554d-84e9-cdcd01c1eb71",
+      "value": "MI-05 · Basin Defence Assessment Staff"
+    },
+    {
+      "description": "Combines road access notices with freight service forecasts.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Thyros Commonwealth",
+        "entity-type": [
+          "civilian-intelligence-service"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "970fd807-b09e-4379-9a44-bebc5d0b9869"
+        ],
+        "intelligence-id": [
+          "CI-06"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "89d5bc5d-c39f-515e-9869-64d0408ffbc1",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "deba9124-f60e-5146-b70c-e2d9b2932a6b",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "ae080a1b-c23e-5b43-8fcf-618e741b27ee",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "e941657c-8235-5e00-b1de-b0d4600a6f32",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "938a67ad-cb87-53bd-ad84-a31ed09627b3",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "9b93fde7-cc4b-5c7c-a42f-ba5cbc242e59",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "266a1d5e-c7d0-5def-8cc2-bb982c2a2840",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "76d4814f-0e06-53ee-8477-b09430ff12f3",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "5fbb799a-ad2d-5ae4-8063-d6c58f93a9e5",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "6831c413-fdf6-5fcd-9fd4-a862843ca03f",
+      "value": "CI-06 · Steppe Civil Intelligence Bureau"
+    },
+    {
+      "description": "Reviews road clearance and staging capacity for civil support requests.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Thyros Commonwealth",
+        "entity-type": [
+          "military-intelligence-service"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "970fd807-b09e-4379-9a44-bebc5d0b9869"
+        ],
+        "intelligence-id": [
+          "MI-06"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "89d5bc5d-c39f-515e-9869-64d0408ffbc1",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "8140a4c5-7cff-54d0-a6d6-d0bccf74831f",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "deba9124-f60e-5146-b70c-e2d9b2932a6b",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "51c4f326-bb90-5c96-8a5d-2909773afa92",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "032b2b15-99cb-554d-84e9-cdcd01c1eb71",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "c6efcff1-069a-5d7b-a95c-924816470147",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "88885e40-aef8-5020-98e5-8f82e0d3f1b2",
+      "value": "MI-06 · Steppe Field Assessment Office"
+    },
+    {
+      "description": "Prepares neutral assessments of cross-border transport and payment disruptions.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Ilyndor",
+        "entity-type": [
+          "civilian-intelligence-service"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "1e875520-fb3e-4d26-a982-44a5fb7f9375"
+        ],
+        "intelligence-id": [
+          "CI-07"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "8e6329f3-ecd7-5d80-a4c0-52016ebfd02a",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "deba9124-f60e-5146-b70c-e2d9b2932a6b",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "41b29650-b552-594d-926b-8bd859bc44ae",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "f8c3cd70-7592-5ebe-be09-466ca51a4157",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "b5728c68-2215-5788-9ed2-a1f22ad2d78c",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "266a1d5e-c7d0-5def-8cc2-bb982c2a2840",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "6831c413-fdf6-5fcd-9fd4-a862843ca03f",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "5fbb799a-ad2d-5ae4-8063-d6c58f93a9e5",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "63dbb108-3258-5189-af85-e43c899a8e3a",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "95433d64-5d9d-55ba-ae85-3fbdabd2e15d",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "76d4814f-0e06-53ee-8477-b09430ff12f3",
+      "value": "CI-07 · Corridor Assessment Secretariat"
+    },
+    {
+      "description": "Reviews domestic engineering and reserve airlift requests.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Ilyndor",
+        "entity-type": [
+          "military-intelligence-service"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "1e875520-fb3e-4d26-a982-44a5fb7f9375"
+        ],
+        "intelligence-id": [
+          "MI-07"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "8e6329f3-ecd7-5d80-a4c0-52016ebfd02a",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "98a2e790-c5c4-54aa-8709-492d7df2d0a7",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "deba9124-f60e-5146-b70c-e2d9b2932a6b",
+          "type": "liaises-with"
+        }
+      ],
+      "uuid": "d31bf628-b879-5336-abf9-f5e321eb7c40",
+      "value": "MI-07 · Territorial Reserve Intelligence Desk"
+    },
+    {
+      "description": "Assesses continuity of drainage, power and port access for delta cities.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Neruva Federation",
+        "entity-type": [
+          "civilian-intelligence-service"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cfe1b22e-38b5-4077-bb90-b2bc5fedb965"
+        ],
+        "intelligence-id": [
+          "CI-08"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "0d6d379c-ef61-5e4c-aa8b-ea12c5534c98",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "490c72af-fa8b-5edd-be54-e4aa228c0b6c",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "deba9124-f60e-5146-b70c-e2d9b2932a6b",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "ffe32991-5311-5264-8632-81131606b8e3",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "9b93fde7-cc4b-5c7c-a42f-ba5cbc242e59",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "6831c413-fdf6-5fcd-9fd4-a862843ca03f",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "76d4814f-0e06-53ee-8477-b09430ff12f3",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "63dbb108-3258-5189-af85-e43c899a8e3a",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "95433d64-5d9d-55ba-ae85-3fbdabd2e15d",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "5fbb799a-ad2d-5ae4-8063-d6c58f93a9e5",
+      "value": "CI-08 · Delta Civil Intelligence Office"
+    },
+    {
+      "description": "Compares berth availability with regional maritime relief demand.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Neruva Federation",
+        "entity-type": [
+          "military-intelligence-service"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cfe1b22e-38b5-4077-bb90-b2bc5fedb965"
+        ],
+        "intelligence-id": [
+          "MI-08"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "0d6d379c-ef61-5e4c-aa8b-ea12c5534c98",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "74800ce5-12f6-58bd-ad38-9b3892b76b47",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "deba9124-f60e-5146-b70c-e2d9b2932a6b",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "1c8ee0cc-3f65-58ba-8925-198228606de2",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "88885e40-aef8-5020-98e5-8f82e0d3f1b2",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "0daab841-7ad4-5be1-8c43-93b701771504",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "e699ed70-5f81-56bb-8170-c338b6379228",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "c6efcff1-069a-5d7b-a95c-924816470147",
+      "value": "MI-08 · Delta Naval Intelligence Staff"
+    },
+    {
+      "description": "Estimates the impact of grid and cold-storage disruptions at coastal terminals.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Brinax Collective",
+        "entity-type": [
+          "civilian-intelligence-service"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "91f273f8-66c0-446f-bdb2-4233fd0c55ef"
+        ],
+        "intelligence-id": [
+          "CI-09"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "147c9def-3f11-5b4f-a836-070f06798a62",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "490c72af-fa8b-5edd-be54-e4aa228c0b6c",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "ffe32991-5311-5264-8632-81131606b8e3",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "76d4814f-0e06-53ee-8477-b09430ff12f3",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "5fbb799a-ad2d-5ae4-8063-d6c58f93a9e5",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "95433d64-5d9d-55ba-ae85-3fbdabd2e15d",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "63dbb108-3258-5189-af85-e43c899a8e3a",
+      "value": "CI-09 · Coastal Infrastructure Bureau"
+    },
+    {
+      "description": "Reviews maritime handoffs and reporting continuity at coastal ports.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Brinax Collective",
+        "entity-type": [
+          "military-intelligence-service"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "91f273f8-66c0-446f-bdb2-4233fd0c55ef"
+        ],
+        "intelligence-id": [
+          "MI-09"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "147c9def-3f11-5b4f-a836-070f06798a62",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "498553df-c9fb-5b9f-8694-38851604379e",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "deba9124-f60e-5146-b70c-e2d9b2932a6b",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "1c8ee0cc-3f65-58ba-8925-198228606de2",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "c6efcff1-069a-5d7b-a95c-924816470147",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "0daab841-7ad4-5be1-8c43-93b701771504",
+      "value": "MI-09 · Cooperative Fleet Analysis Desk"
+    },
+    {
+      "description": "Reviews agriculture, public communications and rural service continuity.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Quenari League",
+        "entity-type": [
+          "civilian-intelligence-service"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "54670ad5-49fe-4d0c-8a81-84b06a8b5050"
+        ],
+        "intelligence-id": [
+          "CI-10"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "53d6badc-fd64-5c22-8283-ee5a57cccc35",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "ae080a1b-c23e-5b43-8fcf-618e741b27ee",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "cb4a20b4-8258-5198-bbab-bb2ad4cd3f09",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "e941657c-8235-5e00-b1de-b0d4600a6f32",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "3b064ba3-edd7-598e-a82f-c30eac1f4e51",
+          "type": "member-of"
+        },
+        {
+          "dest-uuid": "76d4814f-0e06-53ee-8477-b09430ff12f3",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "5fbb799a-ad2d-5ae4-8063-d6c58f93a9e5",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "63dbb108-3258-5189-af85-e43c899a8e3a",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "95433d64-5d9d-55ba-ae85-3fbdabd2e15d",
+      "value": "CI-10 · Equatorial Analysis Service"
+    },
+    {
+      "description": "Assesses emergency stock availability for relief dispatch.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Quenari League",
+        "entity-type": [
+          "military-intelligence-service"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "54670ad5-49fe-4d0c-8a81-84b06a8b5050"
+        ],
+        "intelligence-id": [
+          "MI-10"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "53d6badc-fd64-5c22-8283-ee5a57cccc35",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "678d3541-3b8d-577c-bf09-636e05d8ddf6",
+          "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "ae080a1b-c23e-5b43-8fcf-618e741b27ee",
+          "type": "liaises-with"
+        },
+        {
+          "dest-uuid": "c6efcff1-069a-5d7b-a95c-924816470147",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "e699ed70-5f81-56bb-8170-c338b6379228",
+      "value": "MI-10 · Land Reserve Intelligence Office"
+    },
+    {
+      "description": "The northern compact covers urgent refrigeration alerts. Defence exchanges paused after a review of release rules.",
+      "meta": {
+        "civilian-scope": [
+          "alerts only"
+        ],
+        "entity-type": [
+          "cooperation-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "IC-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "military-scope": [
+          "suspended"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "b5728c68-2215-5788-9ed2-a1f22ad2d78c",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "de286783-3ac2-50e3-8a46-48edf138c84c",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "2fac3a1a-7e86-5c52-a334-2b78c885f1a7",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "ff8048f6-be96-52c1-bddc-ad5e5a71afc7",
+          "type": "documents"
+        }
+      ],
+      "uuid": "447eec6b-b827-5857-9ef7-df036a6f7691",
+      "value": "IC-01 · Asterin Union / Soreth Dominion"
+    },
+    {
+      "description": "Civil desks compare the effects of relay failures. Defence partners exchange only timing alerts.",
+      "meta": {
+        "civilian-scope": [
+          "impact summaries"
+        ],
+        "entity-type": [
+          "cooperation-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "IC-02"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "military-scope": [
+          "alerts only"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "b5728c68-2215-5788-9ed2-a1f22ad2d78c",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "938a67ad-cb87-53bd-ad84-a31ed09627b3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "2fac3a1a-7e86-5c52-a334-2b78c885f1a7",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "51c4f326-bb90-5c96-8a5d-2909773afa92",
+          "type": "documents"
+        }
+      ],
+      "uuid": "88a0ab59-d350-5c8a-9252-965d257530b8",
+      "value": "IC-02 · Asterin Union / Caelum Protectorate"
+    },
+    {
+      "description": "Both services compare the regional impact of interrupted power and freight services.",
+      "meta": {
+        "civilian-scope": [
+          "impact summaries"
+        ],
+        "entity-type": [
+          "cooperation-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "IC-03"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "military-scope": [
+          "impact summaries"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "b5728c68-2215-5788-9ed2-a1f22ad2d78c",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "266a1d5e-c7d0-5def-8cc2-bb982c2a2840",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "2fac3a1a-7e86-5c52-a334-2b78c885f1a7",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "032b2b15-99cb-554d-84e9-cdcd01c1eb71",
+          "type": "documents"
+        }
+      ],
+      "uuid": "a37220af-bafe-5cc3-98df-be4b886d50d6",
+      "value": "IC-03 · Asterin Union / Velkar Republic"
+    },
+    {
+      "description": "The neutral corridor accepts civilian disruption alerts. The reserve has no bilateral mandate.",
+      "meta": {
+        "civilian-scope": [
+          "alerts only"
+        ],
+        "entity-type": [
+          "cooperation-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "IC-04"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "military-scope": [
+          "no agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "b5728c68-2215-5788-9ed2-a1f22ad2d78c",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "76d4814f-0e06-53ee-8477-b09430ff12f3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "2fac3a1a-7e86-5c52-a334-2b78c885f1a7",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "d31bf628-b879-5336-abf9-f5e321eb7c40",
+          "type": "documents"
+        }
+      ],
+      "uuid": "a8db3ceb-519f-55e6-a412-dcc1a487f676",
+      "value": "IC-04 · Asterin Union / Ilyndor"
+    },
+    {
+      "description": "Both desks can warn of interruptions affecting polar deliveries.",
+      "meta": {
+        "civilian-scope": [
+          "alerts only"
+        ],
+        "entity-type": [
+          "cooperation-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "IC-05"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "military-scope": [
+          "alerts only"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "de286783-3ac2-50e3-8a46-48edf138c84c",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "938a67ad-cb87-53bd-ad84-a31ed09627b3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "ff8048f6-be96-52c1-bddc-ad5e5a71afc7",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "51c4f326-bb90-5c96-8a5d-2909773afa92",
+          "type": "documents"
+        }
+      ],
+      "uuid": "4d20b931-e437-5b0d-93dc-472fe6cd6157",
+      "value": "IC-05 · Soreth Dominion / Caelum Protectorate"
+    },
+    {
+      "description": "The island supply arrangement covers summaries of cold-chain and maritime service impacts.",
+      "meta": {
+        "civilian-scope": [
+          "impact summaries"
+        ],
+        "entity-type": [
+          "cooperation-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "IC-06"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "military-scope": [
+          "impact summaries"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "de286783-3ac2-50e3-8a46-48edf138c84c",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "9b93fde7-cc4b-5c7c-a42f-ba5cbc242e59",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "ff8048f6-be96-52c1-bddc-ad5e5a71afc7",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "1c8ee0cc-3f65-58ba-8925-198228606de2",
+          "type": "documents"
+        }
+      ],
+      "uuid": "a53cb830-6095-5501-a3b1-8fbffb9d1979",
+      "value": "IC-06 · Soreth Dominion / Orinthia"
+    },
+    {
+      "description": "A civilian assurance review has paused exchanges. There is no defence arrangement.",
+      "meta": {
+        "civilian-scope": [
+          "suspended"
+        ],
+        "entity-type": [
+          "cooperation-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "IC-07"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "military-scope": [
+          "no agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "de286783-3ac2-50e3-8a46-48edf138c84c",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "266a1d5e-c7d0-5def-8cc2-bb982c2a2840",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "ff8048f6-be96-52c1-bddc-ad5e5a71afc7",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "032b2b15-99cb-554d-84e9-cdcd01c1eb71",
+          "type": "documents"
+        }
+      ],
+      "uuid": "a96edc09-5015-5513-812b-67de95c2f274",
+      "value": "IC-07 · Soreth Dominion / Velkar Republic"
+    },
+    {
+      "description": "Civilian research partners compare service impacts. Defence liaison is limited to alerts.",
+      "meta": {
+        "civilian-scope": [
+          "impact summaries"
+        ],
+        "entity-type": [
+          "cooperation-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "IC-08"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "military-scope": [
+          "alerts only"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "938a67ad-cb87-53bd-ad84-a31ed09627b3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "9b93fde7-cc4b-5c7c-a42f-ba5cbc242e59",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "51c4f326-bb90-5c96-8a5d-2909773afa92",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "1c8ee0cc-3f65-58ba-8925-198228606de2",
+          "type": "documents"
+        }
+      ],
+      "uuid": "7df58263-59be-5859-b797-834f2e77df8b",
+      "value": "IC-08 · Caelum Protectorate / Orinthia"
+    },
+    {
+      "description": "Both channels are paused pending agreement on how to correct earlier notices. Community rosters are unchanged.",
+      "meta": {
+        "civilian-scope": [
+          "suspended"
+        ],
+        "entity-type": [
+          "cooperation-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "IC-09"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "military-scope": [
+          "suspended"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "938a67ad-cb87-53bd-ad84-a31ed09627b3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "266a1d5e-c7d0-5def-8cc2-bb982c2a2840",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "51c4f326-bb90-5c96-8a5d-2909773afa92",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "032b2b15-99cb-554d-84e9-cdcd01c1eb71",
+          "type": "documents"
+        }
+      ],
+      "uuid": "9892fc26-8d21-58a1-b4b3-f5c9f8f0ba50",
+      "value": "IC-09 · Caelum Protectorate / Velkar Republic"
+    },
+    {
+      "description": "Civil desks pass urgent warnings. Defence partners compare staging delays along the plateau route.",
+      "meta": {
+        "civilian-scope": [
+          "alerts only"
+        ],
+        "entity-type": [
+          "cooperation-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "IC-10"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "military-scope": [
+          "impact summaries"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "938a67ad-cb87-53bd-ad84-a31ed09627b3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "6831c413-fdf6-5fcd-9fd4-a862843ca03f",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "51c4f326-bb90-5c96-8a5d-2909773afa92",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "88885e40-aef8-5020-98e5-8f82e0d3f1b2",
+          "type": "documents"
+        }
+      ],
+      "uuid": "4eb3a3ee-200f-5f3b-a00b-62c1b7d8344a",
+      "value": "IC-10 · Caelum Protectorate / Thyros Commonwealth"
+    },
+    {
+      "description": "Civilian contacts cover interruptions on the island route. Defence talks produced no agreement.",
+      "meta": {
+        "civilian-scope": [
+          "alerts only"
+        ],
+        "entity-type": [
+          "cooperation-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "IC-11"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "military-scope": [
+          "no agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "9b93fde7-cc4b-5c7c-a42f-ba5cbc242e59",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "6831c413-fdf6-5fcd-9fd4-a862843ca03f",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "1c8ee0cc-3f65-58ba-8925-198228606de2",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "88885e40-aef8-5020-98e5-8f82e0d3f1b2",
+          "type": "documents"
+        }
+      ],
+      "uuid": "5e5de3fd-2c75-52fb-92be-9cbc9eff322e",
+      "value": "IC-11 · Orinthia / Thyros Commonwealth"
+    },
+    {
+      "description": "Maritime relief partners compare disruptions to port transfers and island deliveries.",
+      "meta": {
+        "civilian-scope": [
+          "impact summaries"
+        ],
+        "entity-type": [
+          "cooperation-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "IC-12"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "military-scope": [
+          "impact summaries"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "9b93fde7-cc4b-5c7c-a42f-ba5cbc242e59",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "5fbb799a-ad2d-5ae4-8063-d6c58f93a9e5",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "1c8ee0cc-3f65-58ba-8925-198228606de2",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "c6efcff1-069a-5d7b-a95c-924816470147",
+          "type": "documents"
+        }
+      ],
+      "uuid": "79df5f87-b942-5b9f-955d-bb6fb072d2ad",
+      "value": "IC-12 · Orinthia / Neruva Federation"
+    },
+    {
+      "description": "An airlift exercise provides a defence warning channel only. Civilian desks have no arrangement.",
+      "meta": {
+        "civilian-scope": [
+          "no agreement"
+        ],
+        "entity-type": [
+          "cooperation-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "IC-13"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "military-scope": [
+          "alerts only"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "9b93fde7-cc4b-5c7c-a42f-ba5cbc242e59",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "63dbb108-3258-5189-af85-e43c899a8e3a",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "1c8ee0cc-3f65-58ba-8925-198228606de2",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "0daab841-7ad4-5be1-8c43-93b701771504",
+          "type": "documents"
+        }
+      ],
+      "uuid": "66d8b78c-0fc2-562a-9a71-575b3f4e9faa",
+      "value": "IC-13 · Orinthia / Brinax Collective"
+    },
+    {
+      "description": "The basin and steppe exchange industrial impact summaries and limit defence traffic to alerts.",
+      "meta": {
+        "civilian-scope": [
+          "impact summaries"
+        ],
+        "entity-type": [
+          "cooperation-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "IC-14"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "military-scope": [
+          "alerts only"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "266a1d5e-c7d0-5def-8cc2-bb982c2a2840",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "6831c413-fdf6-5fcd-9fd4-a862843ca03f",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "032b2b15-99cb-554d-84e9-cdcd01c1eb71",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "88885e40-aef8-5020-98e5-8f82e0d3f1b2",
+          "type": "documents"
+        }
+      ],
+      "uuid": "20c77d91-0ce8-59c2-b44e-e2b5f46d4664",
+      "value": "IC-14 · Velkar Republic / Thyros Commonwealth"
+    },
+    {
+      "description": "Civilian desks compare payment continuity across the corridor. The reserve remains outside the arrangement.",
+      "meta": {
+        "civilian-scope": [
+          "impact summaries"
+        ],
+        "entity-type": [
+          "cooperation-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "IC-15"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "military-scope": [
+          "no agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "266a1d5e-c7d0-5def-8cc2-bb982c2a2840",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "76d4814f-0e06-53ee-8477-b09430ff12f3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "032b2b15-99cb-554d-84e9-cdcd01c1eb71",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "d31bf628-b879-5336-abf9-f5e321eb7c40",
+          "type": "documents"
+        }
+      ],
+      "uuid": "ef38e1dd-a6d1-585c-a267-c3df2afc475e",
+      "value": "IC-15 · Velkar Republic / Ilyndor"
+    },
+    {
+      "description": "The corridor accepts civil road warnings only. Reserve support remains domestic.",
+      "meta": {
+        "civilian-scope": [
+          "alerts only"
+        ],
+        "entity-type": [
+          "cooperation-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "IC-16"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "military-scope": [
+          "no agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "6831c413-fdf6-5fcd-9fd4-a862843ca03f",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "76d4814f-0e06-53ee-8477-b09430ff12f3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "88885e40-aef8-5020-98e5-8f82e0d3f1b2",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "d31bf628-b879-5336-abf9-f5e321eb7c40",
+          "type": "documents"
+        }
+      ],
+      "uuid": "8d646827-ee14-57b0-b9d1-7567594c78a6",
+      "value": "IC-16 · Thyros Commonwealth / Ilyndor"
+    },
+    {
+      "description": "Civil desks compare delta freight impacts. The defence channel covers urgent access warnings.",
+      "meta": {
+        "civilian-scope": [
+          "impact summaries"
+        ],
+        "entity-type": [
+          "cooperation-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "IC-17"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "military-scope": [
+          "alerts only"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "6831c413-fdf6-5fcd-9fd4-a862843ca03f",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "5fbb799a-ad2d-5ae4-8063-d6c58f93a9e5",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "88885e40-aef8-5020-98e5-8f82e0d3f1b2",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "c6efcff1-069a-5d7b-a95c-924816470147",
+          "type": "documents"
+        }
+      ],
+      "uuid": "4011cc34-9e48-5275-b78c-534a6fcf1e42",
+      "value": "IC-17 · Thyros Commonwealth / Neruva Federation"
+    },
+    {
+      "description": "The civil port agreement includes delivery impact estimates. The reserve has no foreign sharing mandate.",
+      "meta": {
+        "civilian-scope": [
+          "impact summaries"
+        ],
+        "entity-type": [
+          "cooperation-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "IC-18"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "military-scope": [
+          "no agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "76d4814f-0e06-53ee-8477-b09430ff12f3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "5fbb799a-ad2d-5ae4-8063-d6c58f93a9e5",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "d31bf628-b879-5336-abf9-f5e321eb7c40",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "c6efcff1-069a-5d7b-a95c-924816470147",
+          "type": "documents"
+        }
+      ],
+      "uuid": "8b545a16-6187-517d-8c46-f9e3e1e344a8",
+      "value": "IC-18 · Ilyndor / Neruva Federation"
+    },
+    {
+      "description": "Cross-border terminal alerts use a civilian channel only.",
+      "meta": {
+        "civilian-scope": [
+          "alerts only"
+        ],
+        "entity-type": [
+          "cooperation-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "IC-19"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "military-scope": [
+          "no agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "76d4814f-0e06-53ee-8477-b09430ff12f3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "63dbb108-3258-5189-af85-e43c899a8e3a",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "d31bf628-b879-5336-abf9-f5e321eb7c40",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "0daab841-7ad4-5be1-8c43-93b701771504",
+          "type": "documents"
+        }
+      ],
+      "uuid": "79874b1f-cc8d-50ae-9ad2-bdb7e2933065",
+      "value": "IC-19 · Ilyndor / Brinax Collective"
+    },
+    {
+      "description": "Civilian agencies compare delays in seasonal supplies. The two reserve offices have no direct arrangement.",
+      "meta": {
+        "civilian-scope": [
+          "impact summaries"
+        ],
+        "entity-type": [
+          "cooperation-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "IC-20"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "military-scope": [
+          "no agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "76d4814f-0e06-53ee-8477-b09430ff12f3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "95433d64-5d9d-55ba-ae85-3fbdabd2e15d",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "d31bf628-b879-5336-abf9-f5e321eb7c40",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "e699ed70-5f81-56bb-8170-c338b6379228",
+          "type": "documents"
+        }
+      ],
+      "uuid": "413e4ed1-0511-5686-a611-cf14bf4e2170",
+      "value": "IC-20 · Ilyndor / Quenari League"
+    },
+    {
+      "description": "The coastal compact covers disruption summaries for both public utilities and maritime relief.",
+      "meta": {
+        "civilian-scope": [
+          "impact summaries"
+        ],
+        "entity-type": [
+          "cooperation-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "IC-21"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "military-scope": [
+          "impact summaries"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "5fbb799a-ad2d-5ae4-8063-d6c58f93a9e5",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "63dbb108-3258-5189-af85-e43c899a8e3a",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "c6efcff1-069a-5d7b-a95c-924816470147",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "0daab841-7ad4-5be1-8c43-93b701771504",
+          "type": "documents"
+        }
+      ],
+      "uuid": "b1d5bfa1-13d9-5a4f-ba94-53d68d7385d4",
+      "value": "IC-21 · Neruva Federation / Brinax Collective"
+    },
+    {
+      "description": "Flood response arrangements permit service alerts in both channels.",
+      "meta": {
+        "civilian-scope": [
+          "alerts only"
+        ],
+        "entity-type": [
+          "cooperation-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "IC-22"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "military-scope": [
+          "alerts only"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "5fbb799a-ad2d-5ae4-8063-d6c58f93a9e5",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "95433d64-5d9d-55ba-ae85-3fbdabd2e15d",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "c6efcff1-069a-5d7b-a95c-924816470147",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "e699ed70-5f81-56bb-8170-c338b6379228",
+          "type": "documents"
+        }
+      ],
+      "uuid": "6858306f-0e20-5017-aaea-d3e5cf3f77c3",
+      "value": "IC-22 · Neruva Federation / Quenari League"
+    },
+    {
+      "description": "Civilian partners exchange grid impact summaries. The defence channel is suspended during a custody review.",
+      "meta": {
+        "civilian-scope": [
+          "impact summaries"
+        ],
+        "entity-type": [
+          "cooperation-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "IC-23"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "military-scope": [
+          "suspended"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "63dbb108-3258-5189-af85-e43c899a8e3a",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "95433d64-5d9d-55ba-ae85-3fbdabd2e15d",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "0daab841-7ad4-5be1-8c43-93b701771504",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "e699ed70-5f81-56bb-8170-c338b6379228",
+          "type": "documents"
+        }
+      ],
+      "uuid": "b1b4a7b2-5ee0-532c-9e51-3d712d8ccd6c",
+      "value": "IC-23 · Brinax Collective / Quenari League"
+    },
+    {
+      "description": "Neither service has a direct agreement. Civilian desks independently participate in the Grid and Water ISAC.",
+      "meta": {
+        "civilian-scope": [
+          "no agreement"
+        ],
+        "entity-type": [
+          "cooperation-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "IC-24"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "military-scope": [
+          "no agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "b5728c68-2215-5788-9ed2-a1f22ad2d78c",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "5fbb799a-ad2d-5ae4-8063-d6c58f93a9e5",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "2fac3a1a-7e86-5c52-a334-2b78c885f1a7",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "c6efcff1-069a-5d7b-a95c-924816470147",
+          "type": "documents"
+        }
+      ],
+      "uuid": "3fe1e396-8c4e-5e8c-926e-23e5259ca2c1",
+      "value": "IC-24 · Asterin Union / Neruva Federation"
+    },
+    {
+      "description": "The northern desk requests an urgent service warning for the polar desk.",
+      "meta": {
+        "decision": [
+          "eligible"
+        ],
+        "entity-type": [
+          "intelligence-release-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "ID-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "alert"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "b5728c68-2215-5788-9ed2-a1f22ad2d78c",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "447eec6b-b827-5857-9ef7-df036a6f7691",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "de286783-3ac2-50e3-8a46-48edf138c84c",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "de286783-3ac2-50e3-8a46-48edf138c84c",
+          "type": "releasable-to"
+        }
+      ],
+      "uuid": "8a98fd51-a2b8-51e8-bd4c-3bc7e9b14969",
+      "value": "ID-01 · Northern refrigeration interruption"
+    },
+    {
+      "description": "The polar desk proposes a combined estimate of delayed consignments.",
+      "meta": {
+        "decision": [
+          "withheld"
+        ],
+        "entity-type": [
+          "intelligence-release-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "ID-02"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "impact summary"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "de286783-3ac2-50e3-8a46-48edf138c84c",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "447eec6b-b827-5857-9ef7-df036a6f7691",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "b5728c68-2215-5788-9ed2-a1f22ad2d78c",
+          "type": "references"
+        }
+      ],
+      "uuid": "85f7d1bf-ec89-5755-8410-36c88a7056b6",
+      "value": "ID-02 · Cold storage estimate"
+    },
+    {
+      "description": "The defence office proposes a warning during a pause in direct exchange.",
+      "meta": {
+        "decision": [
+          "withheld"
+        ],
+        "entity-type": [
+          "intelligence-release-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "ID-03"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "alert"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "2fac3a1a-7e86-5c52-a334-2b78c885f1a7",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "447eec6b-b827-5857-9ef7-df036a6f7691",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "ff8048f6-be96-52c1-bddc-ad5e5a71afc7",
+          "type": "references"
+        }
+      ],
+      "uuid": "72445844-8a50-5a21-aca9-a638fab9c431",
+      "value": "ID-03 · Fleet timing warning"
+    },
+    {
+      "description": "The plateau desk prepares an aggregate estimate of service interruptions.",
+      "meta": {
+        "decision": [
+          "eligible"
+        ],
+        "entity-type": [
+          "intelligence-release-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "ID-04"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "impact summary"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "938a67ad-cb87-53bd-ad84-a31ed09627b3",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "88a0ab59-d350-5c8a-9252-965d257530b8",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "b5728c68-2215-5788-9ed2-a1f22ad2d78c",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "b5728c68-2215-5788-9ed2-a1f22ad2d78c",
+          "type": "releasable-to"
+        }
+      ],
+      "uuid": "f4977bb1-08a5-5923-b5a9-61ee749e7001",
+      "value": "ID-04 · Plateau relay assessment"
+    },
+    {
+      "description": "The land service desk prepares a summary of relief freight disruptions.",
+      "meta": {
+        "decision": [
+          "eligible"
+        ],
+        "entity-type": [
+          "intelligence-release-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "ID-05"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "impact summary"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "032b2b15-99cb-554d-84e9-cdcd01c1eb71",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "a37220af-bafe-5cc3-98df-be4b886d50d6",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "2fac3a1a-7e86-5c52-a334-2b78c885f1a7",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "2fac3a1a-7e86-5c52-a334-2b78c885f1a7",
+          "type": "releasable-to"
+        }
+      ],
+      "uuid": "8e4c40e4-6f0b-519d-8d64-eb324f5bd273",
+      "value": "ID-05 · Basin freight assessment"
+    },
+    {
+      "description": "Two Compute Exchange members consider sending a separate bilateral alert.",
+      "meta": {
+        "decision": [
+          "withheld"
+        ],
+        "entity-type": [
+          "intelligence-release-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "ID-06"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "alert"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "266a1d5e-c7d0-5def-8cc2-bb982c2a2840",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "9892fc26-8d21-58a1-b4b3-f5c9f8f0ba50",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "938a67ad-cb87-53bd-ad84-a31ed09627b3",
+          "type": "references"
+        }
+      ],
+      "uuid": "ad9225ee-d97e-509c-8c35-013b362b25b1",
+      "value": "ID-06 · Compute service warning"
+    },
+    {
+      "description": "The coastal desk prepares an airlift service warning for its island counterpart.",
+      "meta": {
+        "decision": [
+          "eligible"
+        ],
+        "entity-type": [
+          "intelligence-release-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "ID-07"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "alert"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "0daab841-7ad4-5be1-8c43-93b701771504",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "66d8b78c-0fc2-562a-9a71-575b3f4e9faa",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "1c8ee0cc-3f65-58ba-8925-198228606de2",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "1c8ee0cc-3f65-58ba-8925-198228606de2",
+          "type": "releasable-to"
+        }
+      ],
+      "uuid": "12df9a3c-0788-59ea-9f91-d6143fcbbbd1",
+      "value": "ID-07 · Island airlift warning"
+    },
+    {
+      "description": "The delta desk considers a direct warning to another Grid and Water ISAC member.",
+      "meta": {
+        "decision": [
+          "withheld"
+        ],
+        "entity-type": [
+          "intelligence-release-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "intelligence-id": [
+          "ID-08"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "alert"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "5fbb799a-ad2d-5ae4-8063-d6c58f93a9e5",
+          "type": "authored-by"
+        },
+        {
+          "dest-uuid": "3fe1e396-8c4e-5e8c-926e-23e5259ca2c1",
+          "type": "based-on"
+        },
+        {
+          "dest-uuid": "b5728c68-2215-5788-9ed2-a1f22ad2d78c",
+          "type": "references"
+        }
+      ],
+      "uuid": "e5bd9449-8f71-565c-835d-804d12ee459c",
+      "value": "ID-08 · Delta power interruption"
+    }
+  ],
+  "version": 1
+}

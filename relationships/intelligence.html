@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nacre · Intelligence cooperation</title>
+<link rel="stylesheet" href="../scripts/browser-footer.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#163448;background:#f0f5f8;font:16px/1.5 system-ui,sans-serif}
+header{background:#102334;color:white;padding:22px max(3%,(100% - 1460px)/2)}
+header b,dt,label{font-size:.8rem;letter-spacing:.07em;text-transform:uppercase;font-weight:700}
+header b{color:#89e3cc}
+h1,h2,p{margin:0}
+h1{font-size:clamp(1.7rem,3vw,2.1rem);margin:.12em 0}
+h2{font-size:1.2rem}
+main{width:min(94%,1460px);margin:18px auto 36px}
+a{color:#08635c;font-weight:600}
+form,article,aside,.service{background:white;border:1px solid #cad7df;border-radius:10px;padding:16px}
+form{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+label{flex:1;min-width:min(100%,170px)}
+select,button{font:400 1rem system-ui;cursor:pointer;border:1px solid #afc3cf;color:inherit;background:white;border-radius:5px;padding:9px}
+select{display:block;width:100%;margin-top:5px;min-height:43px}
+:focus-visible{outline:3px solid #d27b12;outline-offset:2px}
+.layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px;margin:16px 0}
+#scroll{overflow:auto}
+table{width:100%;border-spacing:3px;font-size:.92rem;margin:10px 0}
+th{font-size:.84rem;text-align:center;padding:4px 0}
+th:first-child{text-align:left;white-space:nowrap;position:sticky;left:0;background:white;z-index:1;padding-right:6px}
+td{padding:0;text-align:center;min-width:32px}
+td button,.key{font-weight:700;border:0;border-radius:5px;background:#e3eaf0;color:#445f74}
+td button{width:100%;min-height:36px;padding:4px}
+td button:hover{box-shadow:inset 0 0 0 2px #102334}
+td button[aria-pressed=true]{box-shadow:inset 0 0 0 3px #102334,inset 0 0 0 5px white}
+[data-mark=I]{background:#10695f;color:white}
+[data-mark=A]{background:#305e92;color:white}
+[data-mark=S]{background:#ffe4b2;color:#734616}
+[data-mark=N]{background:#f7d8d8;color:#802d34}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:.88rem}
+.key{display:inline-block;text-align:center;min-width:24px;padding:2px;margin-right:4px}
+#result{padding:14px;margin:12px 0;background:#e8eff6;border-radius:6px}
+#result.eligible{background:#dff4ef;color:#0c584e}
+#result strong{display:block;font-size:1.13rem}
+h3{margin:0;font-size:1.08rem}
+p{margin-top:8px}
+#services{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.service{border-top:4px solid #315d8b}
+.service:last-child{border-top-color:#10695f}
+dt{margin-top:12px;color:#51677a}
+dd{margin:2px 0}
+dl{margin:0}
+nav{margin:14px 0}
+.note{font-size:.92rem;color:#425969}
+@media(max-width:1100px){.layout{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:680px){#services{grid-template-columns:minmax(0,1fr)}article,aside{padding:10px}th:first-child{white-space:normal;min-width:95px}}
+</style>
+</head>
+<body>
+<header>
+<b>Synthetic Exercise World / Intelligence</b>
+<h1>Intelligence cooperation</h1>
+<p>Choose two countries to compare bilateral sharing rules, national contacts and cybersecurity memberships.</p>
+</header>
+<main>
+<form id="filters">
+<label>Services<select id="branch"><option value="civilian">Civilian</option><option value="military">Military</option></select></label>
+<label>From<select id="from"></select></label>
+<label>To<select id="to"></select></label>
+<label>Product<select id="product"><option value="alert">Service alert</option><option value="impact summary">Impact summary</option></select></label>
+<button type="reset">Reset</button>
+</form>
+<div class="layout">
+<article>
+<h2 id="heading">Bilateral scope</h2>
+<p class="note">Select a cell. Rows give the sender and column numbers identify the recipient. The diagonal marks the home country.</p>
+<div id="scroll"><table aria-labelledby="heading" id="matrix"></table></div>
+<div class="legend">
+<span><b class="key" data-mark="I">I</b>Alerts and impact summaries</span>
+<span><b class="key" data-mark="A">A</b>Alerts only</span>
+<span><b class="key" data-mark="S">S</b>Suspended</span>
+<span><b class="key" data-mark="N">N</b>No agreement</span>
+<span><b class="key">?</b>Unassessed</span>
+</div>
+</article>
+<aside>
+<label>Exercise file<select id="example"><option value="">Explore a country pair</option></select></label>
+<div id="detail" aria-live="polite"></div>
+</aside>
+</div>
+<div id="services"></div>
+<p class="note">These rules simulate sharing between fictional services. The register never transmits data or grants access. Member bulletins stay in their community.</p>
+<nav><a href="intelligence.svg">Printable matrices</a> · <a href="sharing.html">CSIRTs and communities</a> · <a href="finance.html?view=members">Financial ISAC</a> · <a href="explorer.html?extension=intelligence-organisations">Relationships</a> · <a href="pivotick.html?extension=intelligence-organisations">Open in Pivotick</a></nav>
+</main>
+<footer class="nacre-footer">
+  <div class="nacre-context">
+    <strong>Intelligence cooperation</strong>
+    <span>Compare civilian and military liaison, membership and release decisions.</span>
+    <a data-book="extensions/intelligence-organisations/index.html" href="https://misp.github.io/Synthetic-Exercise-World-Format/extensions/intelligence-organisations/index.html">Read the guide</a>
+  </div>
+  <div class="nacre-project">
+    <a href="https://github.com/MISP/Synthetic-Exercise-World-Format">Synthetic Exercise World on GitHub</a>
+    <span>Fictional exercise data · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>
+  </div>
+</footer>
+<script src="../scripts/browser-footer.js"></script>
+<script type="application/json" id="data">{"agencies": [{"branch": "civilian", "cert": "CE-01 · Asterin CERT", "code": "CI-01", "contacts": ["SC-01 · Utilities CSIRT", "SC-02 · Connectivity CSIRT"], "country": "Asterin Union", "force": null, "memberships": ["IX-01 · Grid and Water ISAC", "IX-02 · Signal Exchange"], "name": "CI-01 · Northern Continuity Bureau", "summary": "Checks regional power interruptions against civil supply forecasts."}, {"branch": "civilian", "cert": "CE-09 · Soreth CERT", "code": "CI-02", "contacts": ["SC-03 · Transport CSIRT", "SC-05 · Industry CSIRT"], "country": "Soreth Dominion", "force": null, "memberships": ["IX-03 · Transit ISAC"], "name": "CI-02 · Polar Civil Assessment Service", "summary": "Assesses interruptions to cold storage and northern port schedules."}, {"branch": "civilian", "cert": "CE-04 · Caelum CERT", "code": "CI-03", "contacts": ["SC-02 · Connectivity CSIRT", "SC-04 · Computing CSIRT"], "country": "Caelum Protectorate", "force": null, "memberships": ["IX-02 · Signal Exchange", "IX-04 · Compute Exchange"], "name": "CI-03 · Plateau Information Office", "summary": "Assesses how relay outages affect public services in the highlands."}, {"branch": "civilian", "cert": "CE-03 · Orinthia CERT", "code": "CI-04", "contacts": ["SC-04 · Computing CSIRT", "SC-06 · Care CSIRT"], "country": "Orinthia", "force": null, "memberships": ["IX-04 · Compute Exchange", "IX-06 · Civic Exchange"], "name": "CI-04 · Sound Research Intelligence Bureau", "summary": "Reviews the continuity of health research and island computing services."}, {"branch": "civilian", "cert": "CE-02 · Velkar CERT", "code": "CI-05", "contacts": ["SC-04 · Computing CSIRT", "SC-07 · Finance CSIRT"], "country": "Velkar Republic", "force": null, "memberships": ["IX-04 · Compute Exchange", "IX-07 · Nacre Financial ISAC"], "name": "CI-05 · Basin Economic Intelligence Service", "summary": "Evaluates the economic effects of interrupted industrial and payment services."}, {"branch": "civilian", "cert": "CE-06 · Thyros CERT", "code": "CI-06", "contacts": ["SC-03 · Transport CSIRT", "SC-05 · Industry CSIRT"], "country": "Thyros Commonwealth", "force": null, "memberships": ["IX-03 · Transit ISAC", "IX-05 · Supply ISAC"], "name": "CI-06 · Steppe Civil Intelligence Bureau", "summary": "Combines road access notices with freight service forecasts."}, {"branch": "civilian", "cert": "CE-07 · Ilyndor CERT", "code": "CI-07", "contacts": ["SC-03 · Transport CSIRT", "SC-07 · Finance CSIRT"], "country": "Ilyndor", "force": null, "memberships": ["IX-03 · Transit ISAC", "IX-07 · Nacre Financial ISAC"], "name": "CI-07 · Corridor Assessment Secretariat", "summary": "Prepares neutral assessments of cross-border transport and payment disruptions."}, {"branch": "civilian", "cert": "CE-05 · Neruva CERT", "code": "CI-08", "contacts": ["SC-01 · Utilities CSIRT", "SC-03 · Transport CSIRT"], "country": "Neruva Federation", "force": null, "memberships": ["IX-01 · Grid and Water ISAC", "IX-03 · Transit ISAC"], "name": "CI-08 · Delta Civil Intelligence Office", "summary": "Assesses continuity of drainage, power and port access for delta cities."}, {"branch": "civilian", "cert": "CE-08 · Brinax CERT", "code": "CI-09", "contacts": ["SC-01 · Utilities CSIRT", "SC-02 · Connectivity CSIRT"], "country": "Brinax Collective", "force": null, "memberships": ["IX-01 · Grid and Water ISAC"], "name": "CI-09 · Coastal Infrastructure Bureau", "summary": "Estimates the impact of grid and cold-storage disruptions at coastal terminals."}, {"branch": "civilian", "cert": "CE-10 · Quenari CERT", "code": "CI-10", "contacts": ["SC-05 · Industry CSIRT", "SC-06 · Care CSIRT"], "country": "Quenari League", "force": null, "memberships": ["IX-05 · Supply ISAC", "IX-06 · Civic Exchange"], "name": "CI-10 · Equatorial Analysis Service", "summary": "Reviews agriculture, public communications and rural service continuity."}, {"branch": "military", "cert": "CE-01 · Asterin CERT", "code": "MI-01", "contacts": ["SC-02 · Connectivity CSIRT", "SC-03 · Transport CSIRT"], "country": "Asterin Union", "force": "Asterin Orbital Service", "memberships": ["IX-02 · Signal Exchange"], "name": "MI-01 · Northern Defence Analysis Office", "summary": "Reconciles timing observations for relief flights and orbital service continuity."}, {"branch": "military", "cert": "CE-09 · Soreth CERT", "code": "MI-02", "contacts": ["SC-03 · Transport CSIRT"], "country": "Soreth Dominion", "force": "Soreth Northern Fleet", "memberships": ["IX-03 · Transit ISAC"], "name": "MI-02 · Northern Fleet Intelligence Desk", "summary": "Compares maritime supply warnings with cold-chain transport needs."}, {"branch": "military", "cert": "CE-04 · Caelum CERT", "code": "MI-03", "contacts": ["SC-02 · Connectivity CSIRT"], "country": "Caelum Protectorate", "force": "Caelum Air Service", "memberships": ["IX-02 · Signal Exchange"], "name": "MI-03 · Mesa Air Intelligence Branch", "summary": "Maintains an assessment of airlift availability and timing service disruptions."}, {"branch": "military", "cert": "CE-03 · Orinthia CERT", "code": "MI-04", "contacts": ["SC-03 · Transport CSIRT"], "country": "Orinthia", "force": "Orinthia Sound Navy", "memberships": ["IX-03 · Transit ISAC"], "name": "MI-04 · Sound Maritime Analysis Office", "summary": "Assesses disruption to inter-island relief sailings."}, {"branch": "military", "cert": "CE-02 · Velkar CERT", "code": "MI-05", "contacts": ["SC-03 · Transport CSIRT", "SC-05 · Industry CSIRT"], "country": "Velkar Republic", "force": "Velkar Land Service", "memberships": ["IX-05 · Supply ISAC"], "name": "MI-05 · Basin Defence Assessment Staff", "summary": "Assesses delays to land service freight and relief consignments."}, {"branch": "military", "cert": "CE-06 · Thyros CERT", "code": "MI-06", "contacts": ["SC-03 · Transport CSIRT"], "country": "Thyros Commonwealth", "force": "Thyros Field Service", "memberships": ["IX-03 · Transit ISAC"], "name": "MI-06 · Steppe Field Assessment Office", "summary": "Reviews road clearance and staging capacity for civil support requests."}, {"branch": "military", "cert": "CE-07 · Ilyndor CERT", "code": "MI-07", "contacts": ["SC-03 · Transport CSIRT"], "country": "Ilyndor", "force": "Ilyndor Territorial Reserve", "memberships": [], "name": "MI-07 · Territorial Reserve Intelligence Desk", "summary": "Reviews domestic engineering and reserve airlift requests."}, {"branch": "military", "cert": "CE-05 · Neruva CERT", "code": "MI-08", "contacts": ["SC-03 · Transport CSIRT", "SC-04 · Computing CSIRT"], "country": "Neruva Federation", "force": "Neruva Delta Navy", "memberships": ["IX-03 · Transit ISAC"], "name": "MI-08 · Delta Naval Intelligence Staff", "summary": "Compares berth availability with regional maritime relief demand."}, {"branch": "military", "cert": "CE-08 · Brinax CERT", "code": "MI-09", "contacts": ["SC-02 · Connectivity CSIRT", "SC-03 · Transport CSIRT"], "country": "Brinax Collective", "force": "Brinax Cooperative Navy", "memberships": ["IX-03 · Transit ISAC"], "name": "MI-09 · Cooperative Fleet Analysis Desk", "summary": "Reviews maritime handoffs and reporting continuity at coastal ports."}, {"branch": "military", "cert": "CE-10 · Quenari CERT", "code": "MI-10", "contacts": ["SC-05 · Industry CSIRT"], "country": "Quenari League", "force": "Quenari Land Reserve", "memberships": [], "name": "MI-10 · Land Reserve Intelligence Office", "summary": "Assesses emergency stock availability for relief dispatch."}], "examples": [{"decision": "eligible", "product": "alert", "recipient": "CI-02", "source": "CI-01", "summary": "The northern desk requests an urgent service warning for the polar desk.", "title": "ID-01 · Northern refrigeration interruption"}, {"decision": "withheld", "product": "impact summary", "recipient": "CI-01", "source": "CI-02", "summary": "The polar desk proposes a combined estimate of delayed consignments.", "title": "ID-02 · Cold storage estimate"}, {"decision": "withheld", "product": "alert", "recipient": "MI-02", "source": "MI-01", "summary": "The defence office proposes a warning during a pause in direct exchange.", "title": "ID-03 · Fleet timing warning"}, {"decision": "eligible", "product": "impact summary", "recipient": "CI-01", "source": "CI-03", "summary": "The plateau desk prepares an aggregate estimate of service interruptions.", "title": "ID-04 · Plateau relay assessment"}, {"decision": "eligible", "product": "impact summary", "recipient": "MI-01", "source": "MI-05", "summary": "The land service desk prepares a summary of relief freight disruptions.", "title": "ID-05 · Basin freight assessment"}, {"decision": "withheld", "product": "alert", "recipient": "CI-03", "source": "CI-05", "summary": "Two Compute Exchange members consider sending a separate bilateral alert.", "title": "ID-06 · Compute service warning"}, {"decision": "eligible", "product": "alert", "recipient": "MI-04", "source": "MI-09", "summary": "The coastal desk prepares an airlift service warning for its island counterpart.", "title": "ID-07 · Island airlift warning"}, {"decision": "withheld", "product": "alert", "recipient": "CI-01", "source": "CI-08", "summary": "The delta desk considers a direct warning to another Grid and Water ISAC member.", "title": "ID-08 · Delta power interruption"}], "reviews": [{"code": "IC-01", "countries": ["Asterin Union", "Soreth Dominion"], "scopes": {"civilian": "alerts only", "military": "suspended"}, "summary": "The northern compact covers urgent refrigeration alerts. Defence exchanges paused after a review of release rules."}, {"code": "IC-02", "countries": ["Asterin Union", "Caelum Protectorate"], "scopes": {"civilian": "impact summaries", "military": "alerts only"}, "summary": "Civil desks compare the effects of relay failures. Defence partners exchange only timing alerts."}, {"code": "IC-03", "countries": ["Asterin Union", "Velkar Republic"], "scopes": {"civilian": "impact summaries", "military": "impact summaries"}, "summary": "Both services compare the regional impact of interrupted power and freight services."}, {"code": "IC-04", "countries": ["Asterin Union", "Ilyndor"], "scopes": {"civilian": "alerts only", "military": "no agreement"}, "summary": "The neutral corridor accepts civilian disruption alerts. The reserve has no bilateral mandate."}, {"code": "IC-05", "countries": ["Caelum Protectorate", "Soreth Dominion"], "scopes": {"civilian": "alerts only", "military": "alerts only"}, "summary": "Both desks can warn of interruptions affecting polar deliveries."}, {"code": "IC-06", "countries": ["Orinthia", "Soreth Dominion"], "scopes": {"civilian": "impact summaries", "military": "impact summaries"}, "summary": "The island supply arrangement covers summaries of cold-chain and maritime service impacts."}, {"code": "IC-07", "countries": ["Soreth Dominion", "Velkar Republic"], "scopes": {"civilian": "suspended", "military": "no agreement"}, "summary": "A civilian assurance review has paused exchanges. There is no defence arrangement."}, {"code": "IC-08", "countries": ["Caelum Protectorate", "Orinthia"], "scopes": {"civilian": "impact summaries", "military": "alerts only"}, "summary": "Civilian research partners compare service impacts. Defence liaison is limited to alerts."}, {"code": "IC-09", "countries": ["Caelum Protectorate", "Velkar Republic"], "scopes": {"civilian": "suspended", "military": "suspended"}, "summary": "Both channels are paused pending agreement on how to correct earlier notices. Community rosters are unchanged."}, {"code": "IC-10", "countries": ["Caelum Protectorate", "Thyros Commonwealth"], "scopes": {"civilian": "alerts only", "military": "impact summaries"}, "summary": "Civil desks pass urgent warnings. Defence partners compare staging delays along the plateau route."}, {"code": "IC-11", "countries": ["Orinthia", "Thyros Commonwealth"], "scopes": {"civilian": "alerts only", "military": "no agreement"}, "summary": "Civilian contacts cover interruptions on the island route. Defence talks produced no agreement."}, {"code": "IC-12", "countries": ["Neruva Federation", "Orinthia"], "scopes": {"civilian": "impact summaries", "military": "impact summaries"}, "summary": "Maritime relief partners compare disruptions to port transfers and island deliveries."}, {"code": "IC-13", "countries": ["Brinax Collective", "Orinthia"], "scopes": {"civilian": "no agreement", "military": "alerts only"}, "summary": "An airlift exercise provides a defence warning channel only. Civilian desks have no arrangement."}, {"code": "IC-14", "countries": ["Thyros Commonwealth", "Velkar Republic"], "scopes": {"civilian": "impact summaries", "military": "alerts only"}, "summary": "The basin and steppe exchange industrial impact summaries and limit defence traffic to alerts."}, {"code": "IC-15", "countries": ["Ilyndor", "Velkar Republic"], "scopes": {"civilian": "impact summaries", "military": "no agreement"}, "summary": "Civilian desks compare payment continuity across the corridor. The reserve remains outside the arrangement."}, {"code": "IC-16", "countries": ["Ilyndor", "Thyros Commonwealth"], "scopes": {"civilian": "alerts only", "military": "no agreement"}, "summary": "The corridor accepts civil road warnings only. Reserve support remains domestic."}, {"code": "IC-17", "countries": ["Neruva Federation", "Thyros Commonwealth"], "scopes": {"civilian": "impact summaries", "military": "alerts only"}, "summary": "Civil desks compare delta freight impacts. The defence channel covers urgent access warnings."}, {"code": "IC-18", "countries": ["Ilyndor", "Neruva Federation"], "scopes": {"civilian": "impact summaries", "military": "no agreement"}, "summary": "The civil port agreement includes delivery impact estimates. The reserve has no foreign sharing mandate."}, {"code": "IC-19", "countries": ["Brinax Collective", "Ilyndor"], "scopes": {"civilian": "alerts only", "military": "no agreement"}, "summary": "Cross-border terminal alerts use a civilian channel only."}, {"code": "IC-20", "countries": ["Ilyndor", "Quenari League"], "scopes": {"civilian": "impact summaries", "military": "no agreement"}, "summary": "Civilian agencies compare delays in seasonal supplies. The two reserve offices have no direct arrangement."}, {"code": "IC-21", "countries": ["Brinax Collective", "Neruva Federation"], "scopes": {"civilian": "impact summaries", "military": "impact summaries"}, "summary": "The coastal compact covers disruption summaries for both public utilities and maritime relief."}, {"code": "IC-22", "countries": ["Neruva Federation", "Quenari League"], "scopes": {"civilian": "alerts only", "military": "alerts only"}, "summary": "Flood response arrangements permit service alerts in both channels."}, {"code": "IC-23", "countries": ["Brinax Collective", "Quenari League"], "scopes": {"civilian": "impact summaries", "military": "suspended"}, "summary": "Civilian partners exchange grid impact summaries. The defence channel is suspended during a custody review."}, {"code": "IC-24", "countries": ["Asterin Union", "Neruva Federation"], "scopes": {"civilian": "no agreement", "military": "no agreement"}, "summary": "Neither service has a direct agreement. Civilian desks independently participate in the Grid and Water ISAC."}], "scopes": {"alerts only": ["alert"], "impact summaries": ["alert", "impact summary"], "no agreement": [], "suspended": []}}</script>
+<script>
+const el = id => document.getElementById(id);
+const {agencies, reviews, examples, scopes} = JSON.parse(el("data").textContent);
+const branch = el("branch"), from = el("from"), to = el("to"), product = el("product"), example = el("example");
+const countries = agencies.filter(a => a.branch === "civilian").map(a => a.country);
+const marks = {"impact summaries":"I","alerts only":"A","suspended":"S","no agreement":"N","unassessed":"?"};
+const number = i => String(i+1).padStart(2,"0");
+const service = country => agencies.find(a => a.country === country && a.branch === branch.value);
+const review = (a,b) => reviews.find(r => r.countries.includes(a) && r.countries.includes(b));
+function add(parent, tag, text) {
+  const node = document.createElement(tag);
+  if (text) node.textContent = text;
+  parent.append(node);
+  return node;
+}
+countries.forEach((name,i) => {
+  from.add(new Option(name,name,i===0,i===0));
+  to.add(new Option(name,name,i===1,i===1));
+});
+examples.forEach(item => example.add(new Option(item.title, item.title)));
+function showMatrix() {
+  const matrix = el("matrix");
+  el("heading").textContent = branch.selectedOptions[0].textContent + " cooperation";
+  matrix.replaceChildren();
+  const header = matrix.createTHead().insertRow();
+  add(header,"th","Country").scope = "col";
+  countries.forEach((country,i) => {
+    const th = add(header,"th",number(i));
+    th.scope = "col";
+    th.title = country;
+  });
+  const body = matrix.createTBody();
+  countries.forEach((a,i) => {
+    const row = body.insertRow();
+    add(row,"th",number(i)+" "+a).scope = "row";
+    countries.forEach((b,j) => {
+      const cell = row.insertCell();
+      if (i===j) {cell.textContent = "–"; return;}
+      const scope = review(a,b)?.scopes[branch.value] || "unassessed";
+      const button = add(cell,"button",marks[scope]);
+      button.dataset.mark = marks[scope];
+      button.title = a + " → " + b + " · " + scope;
+      button.setAttribute("aria-label",button.title);
+      button.setAttribute("aria-pressed",String(a===from.value && b===to.value));
+      button.onclick = () => {
+        from.value = a;
+        to.value = b;
+        example.value = "";
+        matrix.querySelector('[aria-pressed="true"]').setAttribute("aria-pressed","false");
+        button.setAttribute("aria-pressed","true");
+        showDetails();
+      };
+    });
+  });
+}
+let previousFrom, previousTo;
+function showDetails() {
+  previousFrom = from.value;
+  previousTo = to.value;
+  const a = service(from.value), b = service(to.value);
+  const pair = review(a.country,b.country);
+  const scope = pair?.scopes[branch.value] || "unassessed";
+  const allowed = scopes[scope]?.includes(product.value);
+  const detail = el("detail");
+  detail.replaceChildren();
+  const result = add(detail,"div");
+  result.id = "result";
+  result.classList.toggle("eligible",Boolean(allowed));
+  add(result,"strong",!pair ? "No recorded authority" : allowed ? "Eligible for direct release" : "Withhold direct release");
+  add(result,"p",a.code+" → "+b.code+" · "+product.selectedOptions[0].textContent);
+  const item = examples.find(e => e.title === example.value);
+  if (item) add(detail,"p",item.summary);
+  add(detail,"p",pair ? pair.code+" · "+pair.summary : "There is no review for this pair. Their relationship is unknown.");
+  if (pair) add(detail,"p","Civilian · "+pair.scopes.civilian+" / Military · "+pair.scopes.military);
+  const common = a.memberships.filter(f => b.memberships.includes(f));
+  add(detail,"p","Shared communities · "+(common.join(", ") || "None"));
+  add(detail,"p","Community membership covers approved bulletins only. Bilateral rules apply to independently prepared products.").className = "note";
+  const cards = el("services");
+  cards.replaceChildren();
+  for (const desk of [a,b]) {
+    const panel = add(cards,"div");
+    panel.className = "service";
+    add(panel,"h3",desk.name);
+    add(panel,"p",desk.summary);
+    const dl = add(panel,"dl");
+    for (const [label,value] of [["National contact",desk.cert],["Defence liaison",desk.force],
+         ["CSIRT contacts",desk.contacts.join(", ")],["Community memberships",desk.memberships.join(", ") || "None"]]) {
+      if (!value) continue;
+      add(dl,"dt",label);
+      add(dl,"dd",value);
+    }
+  }
+}
+function render() {
+  showMatrix();
+  showDetails();
+}
+example.onchange = () => {
+  const item = examples.find(e => e.title === example.value);
+  if (!item) {showDetails();return;}
+  const a = agencies.find(d => d.code === item.source);
+  branch.value = a.branch;
+  from.value = a.country;
+  to.value = agencies.find(d => d.code === item.recipient).country;
+  product.value = item.product;
+  render();
+};
+el("filters").onchange = e => {
+  if (from.value === to.value) {
+    if (e.target === to) from.value = previousTo;
+    else to.value = previousFrom;
+  }
+  example.value = "";
+  render();
+};
+el("filters").onreset = () => {example.value = "";setTimeout(render,0);};
+render();
+</script>
+</body>
+</html>

@@ -49,6 +49,10 @@ Use `identifies` for a confirmed finding, `suspected-link` for an open question 
 
 **Facilitator check.** Select **Restricted AML reviews** on 16 November. Sound Bank sends AM-03 to the Orinthia Financial Authority. Keep the court decision out of the RidgePay bulletin. All exercise files are public. The views simulate these audiences and provide no access controls.
 
+## Intelligence liaison
+
+Two [civilian intelligence services](../intelligence-organisations/README.md) also belong to IX-07. Velkar’s CI-05 and Ilyndor’s CI-07 can receive member notices. Their membership excludes CSIRT working notes and restricted laundering reviews.
+
 ## MISP Galaxy
 
 [Galaxy definition](galaxies/exercise-world-financial-institutions.json) · [Cluster records](clusters/exercise-world-financial-institutions.json) · [Relationship guide](../../relationships/README.md#financial-institutions)
