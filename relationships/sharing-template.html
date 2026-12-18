@@ -26,7 +26,7 @@ button:disabled{opacity:.55;cursor:default}
 .primary:hover{background:#05544d}
 .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 10px}
 #counts{margin-right:auto}
-.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(325px,28%);gap:16px;align-items:start}
+.layout{margin-top:12px;display:grid;grid-template-columns:minmax(0,1fr) minmax(325px,28%);gap:16px;align-items:start}
 #matrix{overflow:auto;border-radius:12px;background:#102334}
 svg{display:block;width:100%;min-width:880px}
 g[data-cert]{cursor:pointer}
@@ -47,6 +47,8 @@ a{color:#096a61}
 .route span{display:inline-block;margin:2px 6px}
 .route span+span::before{content:'→';padding-right:12px;color:#57778b}
 .status{background:#fff0dc;border-left:4px solid #995708;padding:9px 12px}
+.refused{background:#ffede7;border-color:#ab3a1c;color:#792711}
+#recordLabel{grid-column:span 2}
 .shared{background:#e2f6ec;border-color:#096a61}
 dt{margin-top:14px}
 dd a{display:block}
@@ -66,22 +68,26 @@ summary{cursor:pointer;color:#096a61}
 <label>Coordination desk<select id="cert"><option value="">All CERTs</option></select></label>
 <label>Sector team<select id="team"><option value="">All CSIRTs</option></select></label>
 <label>Community<select id="community"><option value="">All communities</option></select></label>
-<label>Circulation<select id="audience"><option value="">All cases</option><option value="shared">Member bulletin</option><option value="pair">Team pair only</option><option value="pending">Awaiting assessment</option></select></label>
+<label>Circulation<select id="audience"><option value="">All cases</option><option value="shared">Member bulletin</option><option value="refused">Sharing refused</option><option value="GovCERT">GovCERT refusal</option><option value="Ministry">Ministry refusal</option><option value="pair">Team pair only</option><option value="pending">Awaiting assessment</option></select></label>
 <label>CTI provider<select id="provider"><option value="">All providers</option></select></label>
 <label>Source report<select id="report"><option value="">All reports</option></select></label>
 <label>As of (inclusive)<input id="cutoff" type="date"></label>
-<label>Incident or primary target<input type="search" id="query" placeholder="ID, title or name"></label>
+<label>Incident or affected record<input type="search" id="query" placeholder="ID, title or name"></label>
+<label>Affected extension<select id="extension"><option value="">All extensions</option></select></label>
+<label>Impact role<select id="role"><option value="">Either impact</option><option value="primary">Primary impact</option><option value="secondary">Secondary impact</option></select></label>
+<label id="recordLabel">Affected record<select id="record"><option value="">All records</option></select></label>
 </form>
 <div class="bar"><strong id="counts" role="status"></strong>
 <button id="clear">Clear teams</button>
-<button type="reset" form="filters">Reset</button><button class="primary" id="export">Download CSV</button></div>
+<button type="reset" form="filters">Reset</button><button id="export">Facilitator CSV</button><button class="primary" id="members">Member CSV</button></div>
+<p class="note">Select one community for a <b>Member CSV</b> of approved bulletins only. The <b>Facilitator CSV</b> includes private case details and refusal reasons.</p>
 <div class="layout">
 <div>
 <div id="matrix"><!-- MATRIX --></div>
 <div class="route" id="route" aria-live="polite"></div>
 <p class="note">Select a cell to inspect the pair or select it again to clear. The matrix keeps other teams visible for comparison. The date, circulation, source and incident filters update the counts. Provider and report filters must match the same publication.</p>
-<p class="note">Teams see the case from its reporting date. Community members receive only aligned, revised or retained assessment summaries. Membership alone never grants access to the source files. Linked registers cover the full exercise.</p>
-<p class="note"><a href="intelligence.html">Intelligence cooperation</a> · <a href="finance.html?view=members">Financial ISAC</a> · <a href="incidents.html">Incident register</a> · <a href="reports.html">CTI reports</a> · <a href="attribution.html">Assessment history</a> · <a href="explorer.html?extension=response-teams">Relationship explorer</a></p>
+<p class="note">Teams see the case from its reporting date. A GovCERT or ministry can refuse release even after an aligned, revised or retained finding. Membership alone never grants access to the source files. Linked registers cover the full exercise.</p>
+<p class="note"><a href="government.html">Government</a> · <a href="intelligence.html">Intelligence cooperation</a> · <a href="finance.html?view=members">Financial ISAC</a> · <a href="incidents.html">Incident register</a> · <a href="reports.html">CTI reports</a> · <a href="attribution.html">Assessment history</a> · <a href="explorer.html?extension=response-teams">Relationship explorer</a></p>
 </div>
 <aside>
 <label>Matching incidents<select id="choice"></select></label>
@@ -108,9 +114,14 @@ const {directory,forums,cases,reports} = JSON.parse(el('data').textContent);
 const cells = document.querySelectorAll('g[data-cert]');
 const nameOf = uid => directory[uid].value;
 const groupOf = c => forums[c.team].uuid;
-const label = {shared:'Member bulletin',pair:'Team pair only',pending:'Awaiting assessment'};
+const label = {shared:'Member bulletin',refused:'Sharing refused',pair:'Team pair only',pending:'Awaiting assessment'};
 const sources = c => c.history.length ? c.history[c.history.length-1].reports : [];
-const circulation = c => c.history.some(h => h.shared) ? 'shared' : c.history.length ? 'pair' : 'pending';
+const refusal = c => c.history.find(h => h.refusal)?.refusal;
+const circulation = c => refusal(c) ? 'refused' : c.history.some(h => h.shared) ? 'shared' : c.history.length ? 'pair' : 'pending';
+function inScope(t) {
+  return (!el('extension').value || t.slug === el('extension').value) &&
+    (!el('role').value || t.role === el('role').value);
+}
 const bulletins = list => list.filter(c => circulation(c)==='shared').length;
 let visible;
 function add(parent,tag,text) {
@@ -133,6 +144,12 @@ function options(field,pairs) {
 }
 for (const k of ['cert','team']) options(k,cases.map(c => [c[k],nameOf(c[k])]));
 options('community',Object.values(forums).map(f => [f.uuid,nameOf(f.uuid)]));
+const params = new URLSearchParams(location.search);
+options('extension',cases.flatMap(c => c.impacts.map(t => [t.slug,t.extension])));
+for (const field of ['extension','audience']) {
+  if ([...el(field).options].some(o => o.value === params.get(field))) el(field).value = params.get(field);
+}
+if (cases.some(c => c.code === params.get('incident'))) el('query').value = params.get('incident');
 function select(code) {
   const c = visible.find(item => item.code === code);
   const box = el('details'), route = el('route');
@@ -149,9 +166,25 @@ function select(code) {
   add(route,'span',nameOf(c.cert).split(' · ')[1]+' + '+nameOf(c.team).split(' · ')[1]);
   add(route,'span',audience === 'shared' ? nameOf(forum.uuid).split(' · ')[1] : 'No member bulletin');
   add(box,'h2',c.name).title = c.uuid;
-  add(box,'p',c.target+' · Reported '+c.reported);
-  add(box,'p',label[audience]).className = 'status '+audience;
+  add(box,'p','Reported '+c.reported);
+  const decision = refusal(c);
+  const status = add(box,'div','');
+  status.className = 'status '+audience;
+  add(status,'strong',label[audience]);
+  if (decision) {
+    const held = c.history.find(h => h.refusal);
+    add(status,'small',held.date+' · '+held.code+' · '+held.status);
+    add(status,'p',decision.authority+' · '+decision.name).title = decision.issuer;
+    add(status,'p',decision.reason);
+    add(status,'strong','Before reconsideration');
+    add(status,'p',decision.review);
+  }
   const list = add(box,'dl','');
+  for (const t of c.impacts) {
+    add(list,'dt',(t.role === 'primary' ? 'Primary' : 'Secondary')+' impact · '+t.extension);
+    add(list,'dd',t.name).title = t.uuid;
+  }
+  add(list,'dd',c.consequence);
   add(list,'dt','Assigned teams');
   for (const uid of [c.cert,c.team]) add(list,'dd',nameOf(uid)).title = uid;
   add(list,'dt','Sharing community');
@@ -160,13 +193,18 @@ function select(code) {
   const roster = add(box,'details','');
   add(roster,'summary',forum.members.length+' members');
   for (const uid of forum.members) add(roster,'div',nameOf(uid));
+  const contacts = add(box,'details','');
+  add(contacts,'summary','Exercise contacts');
+  for (const name of forum.contacts) add(contacts,'div',name);
+  add(contacts,'p',directory[forum.uuid].summary);
+  add(contacts,'p','Liaison alone gives no access to this case or its bulletin.');
   const history = add(box,'dl','');
   add(history,'dt','Assessment history');
   if (!c.history.length) add(history,'dd','No assessment available on this date.');
   for (const h of c.history) {
     const row = add(history,'dd','');
     link(row,'attribution','assessment',h.code,h.code+' · '+h.status).title = h.uuid;
-    add(row,'small',h.date+' · '+(h.shared ? 'Member bulletin' : 'Team pair only'));
+    add(row,'small',h.date+' · '+(h.refusal ? h.refusal.authority+' refusal' : h.shared ? 'Member bulletin' : 'Team pair only'));
   }
   if (sources(c).length) add(history,'dt','Sources used by the CSIRT');
   for (const id of sources(c)) {
@@ -180,19 +218,23 @@ function filter() {
   const date = el('cutoff').value, q = el('query').value.trim().toLowerCase();
   const available = cases.filter(c => !date || c.reported <= date)
     .map(c => ({...c,history:c.history.filter(h => !date || h.date <= date)}));
+  const impacts = available.flatMap(c => c.impacts).filter(inScope);
+  options('record',impacts.map(t => [t.uuid,t.name]));
   const ids = available.flatMap(sources);
   options('report',ids.map(id => [id,reports[id].name]));
   options('provider',ids.map(id => [reports[id].provider_uuid,reports[id].provider]));
   const provider = el('provider').value, report = el('report').value;
   const matches = available.filter(c =>
-    (!el('audience').value || circulation(c) === el('audience').value) &&
+    (!el('audience').value || circulation(c) === el('audience').value || refusal(c)?.authority === el('audience').value) &&
+    c.impacts.some(t => inScope(t) && (!el('record').value || t.uuid === el('record').value)) &&
     (!provider && !report || sources(c).some(id => (!provider || provider===reports[id].provider_uuid) && (!report || id===report))) &&
-    (c.name+' '+c.target).toLowerCase().includes(q));
+    (c.name+' '+c.impacts.map(t => t.name).join(' ')).toLowerCase().includes(q));
   visible = matches.filter(c => (!el('cert').value || c.cert===el('cert').value) &&
     (!el('team').value || c.team===el('team').value) && (!el('community').value || groupOf(c)===el('community').value));
   const counts = list => list.length+' incidents · '+bulletins(list)+' member bulletins';
   el('matrixTotal').textContent = counts(matches);
-  el('counts').textContent = counts(visible);
+  el('counts').textContent = counts(visible)+' · '+visible.filter(refusal).length+' refusals';
+  el('members').disabled = !el('community').value || !bulletins(visible);
   for (const cell of cells) {
     const {cert,team} = cell.dataset;
     const records = matches.filter(c => c.cert===cert && c.team===team);
@@ -242,22 +284,41 @@ el('filters').onreset = () => setTimeout(filter,0);
 el('export').onclick = () => {
   const lines = [['incident','incident_uuid','reported','target','cert','cert_uuid','csirt','csirt_uuid',
     'community','community_uuid','circulation','member_bulletin','assessments','assessment_uuids',
-    'reports','report_uuids','providers','provider_uuids']];
+    'reports','report_uuids','providers','provider_uuids','primary_uuid','primary_extension',
+    'secondary_record','secondary_uuid','secondary_extension','secondary_impact','withheld_assessment',
+    'decision_date','refusal_authority','authority_name','authority_uuid','refusal_reason','reconsideration']];
   for (const c of visible) {
     const ids = sources(c), providers = new Map(ids.map(id => [reports[id].provider_uuid,reports[id].provider]));
+    const [primary,secondary] = c.impacts, held = c.history.find(h => h.refusal), decision = held?.refusal;
     lines.push([c.name,c.uuid,c.reported,c.target,nameOf(c.cert),c.cert,nameOf(c.team),c.team,
       nameOf(groupOf(c)),groupOf(c),label[circulation(c)],c.history.find(h => h.shared)?.code || '',
       c.history.map(h => h.code).join(' | '),c.history.map(h => h.uuid).join(' | '),
       ids.map(id => reports[id].code).join(' | '),ids.join(' | '),
-      [...providers.values()].join(' | '),[...providers.keys()].join(' | ')]);
+      [...providers.values()].join(' | '),[...providers.keys()].join(' | '),
+      primary.uuid,primary.slug,secondary.name,secondary.uuid,secondary.slug,c.consequence,
+      held?.code || '',held?.date || '',decision?.authority || '',decision?.name || '',decision?.issuer || '',
+      decision?.reason || '',decision?.review || '']);
   }
+  download(lines,'nacre-sharing.csv');
+};
+el('members').onclick = () => {
+  const forum = el('community').value;
+  const lines = [['community','issued','incident','primary_record','secondary_record','finding','actor','campaign','confidence']];
+  for (const c of visible) {
+    if (groupOf(c) !== forum || circulation(c) !== 'shared') continue;
+    const h = c.history.find(h => h.shared);
+    lines.push([nameOf(forum),h.date,c.code,c.target,c.impacts[1].name,h.status,h.decision.actor,h.decision.campaign,h.confidence]);
+  }
+  if (lines.length > 1) download(lines,'nacre-'+directory[forum].code+'-bulletins.csv');
+};
+function download(lines,filename) {
   const csv = lines.map(row => row.map(v => '"'+v.replaceAll('"','""')+'"').join(',')).join('\r\n');
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
-  a.download = 'nacre-sharing.csv';
+  a.download = filename;
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href),1000);
-};
+}
 filter();
 </script>
 </body>

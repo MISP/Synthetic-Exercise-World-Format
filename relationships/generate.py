@@ -485,6 +485,8 @@ def check_response_teams(entries, records, edges, metadata):
             assessments[dst].add(src)
 
     expected = defaultdict(lambda: defaultdict(set))
+    refusals = {}
+    decision_fields = ("withheld-assessment-id", "refusal-authority", "refusal-reason", "reconsideration")
     countries, sectors, forums = {}, {}, {}
     codes, regional, teams = set(), set(), set()
     for entry in entries:
@@ -497,7 +499,19 @@ def check_response_teams(entries, records, edges, metadata):
         if meta["mapping-status"] != ["synthetic"]:
             raise ValueError(f"{code}: expected synthetic response record")
         records[uid].update(code=code, kind=kind, summary=entry["description"])
+        if any(field in meta for field in decision_fields):
+            if kind != "national-cert" or any(
+                not isinstance(meta.get(k), list) or len(meta[k]) != 1
+                or not isinstance(meta[k][0], str) or not meta[k][0].strip() for k in decision_fields
+            ):
+                raise ValueError(f"{code}: incomplete or invalid refusal")
+            finding, authority, reason, review = (meta[k][0] for k in decision_fields)
+            if finding in refusals:
+                raise ValueError(f"{code}: duplicate refusal for {finding}")
+            refusals[finding] = (uid, authority, reason, review)
         if kind == "national-cert":
+            if meta.get("government-role") != ["GovCERT"]:
+                raise ValueError(f"{code}: missing GovCERT role")
             country, = meta["geographic-feature-id"]
             name = meta["country"]
             if name in countries or records[country]["group"] != BASE or records[country]["value"] != name:
@@ -520,6 +534,14 @@ def check_response_teams(entries, records, edges, metadata):
             records[uid].update(category=meta["community-type"][0])
             expected[uid]["operated-by"].add(operator)
             expected[operator]["operator-of"].add(uid)
+            contacts = refs[uid]["liaises-with"]
+            if Counter(records[k]["group"] for k in contacts) != {GOVERNMENT: 1, FINANCE: 1} or any(
+                metadata[k]["entity-type"][0] not in {"government-ministry", "sector-csirt",
+                                                      "banking-association", "financial-regulator"}
+                for k in contacts
+            ):
+                raise ValueError(f"{code}: invalid government or finance liaison")
+            expected[uid]["liaises-with"].update(contacts)
         else:
             raise ValueError(f"{code}: unknown response entity")
     if len(regional) != 1 or set(forums) != teams or set(sectors.values()) != teams:
@@ -540,6 +562,7 @@ def check_response_teams(entries, records, edges, metadata):
         forum = forums[team]
         for desk, partner in ((cert, team), (team, cert)):
             expected[desk]["assigned"].add(case)
+            expected[desk]["covers"].update((target, node["secondary"]))
             expected[desk]["coordinates-with"].add(partner)
             expected[desk]["member-of"].add(forum)
         for finding in assessments[case]:
@@ -548,9 +571,32 @@ def check_response_teams(entries, records, edges, metadata):
             expected[cert]["uses"].add(finding)
             expected[team]["uses"].update(reports)
             expected[team]["references"].update(providers)
-            if records[finding]["status"] in SHAREABLE:
+            assessment = records[finding]
+            eligible = assessment["status"] in SHAREABLE
+            refusal = refusals.pop(assessment["code"], None)
+            if refusal:
+                owner, authority, reason, review = refusal
+                if owner != cert or not eligible:
+                    raise ValueError(f"{assessment['code']}: refusal requires an eligible finding and assigned CERT")
+                issuer = cert
+                if authority != "GovCERT":
+                    service = node["secondary"]
+                    ministries = refs[service]["operated-by"] | refs[service]["reports-to"]
+                    if records[service]["group"] != GOVERNMENT or len(ministries) != 1:
+                        raise ValueError(f"{assessment['code']}: no responsible ministry")
+                    issuer, = ministries
+                    if (metadata[issuer].get("government-id") != [authority]
+                            or cert not in refs[issuer]["liaises-with"]):
+                        raise ValueError(f"{assessment['code']}: wrong ministry for refusal")
+                    expected[cert]["consults"].add(issuer)
+                expected[cert]["withholds"].add(finding)
+                records[cert]["refusal"] = {"issuer": issuer, "reason": reason, "review": review}
+            elif eligible:
                 expected[forum]["shares"].add(finding)
+                expected[forum]["covers"].update((target, node["secondary"]))
                 expected[forum]["references"].update({case} | reports | providers)
+    if refusals:
+        raise ValueError(f"Unknown withheld assessment: {sorted(refusals)}")
     for entry in entries:
         uid = entry["uuid"]
         for role in sorted(set(refs[uid]) | set(expected[uid])):
@@ -2186,12 +2232,20 @@ def sharing_views(data):
 
     certs = desks("national-cert", "cross-border-cert")
     teams = desks("sector-csirt")
-    directory = {u: n for u, n in nodes.items() if n["group"] == RESPONSE}
+    directory = {u: {k: v for k, v in n.items() if k != "refusal"}
+                 for u, n in nodes.items() if n["group"] == RESPONSE}
     forums = {}
     for team in teams:
         forum, = refs[team]["operator-of"]
         directory.update({uid: nodes[uid] for uid in members[forum]})
-        forums[team] = {"uuid": forum, "members": sorted(members[forum], key=lambda k: nodes[k]["code"])}
+        forums[team] = {"uuid": forum, "members": sorted(members[forum], key=lambda k: nodes[k]["code"]),
+                        "contacts": sorted(nodes[k]["value"] for k in refs[forum]["liaises-with"])}
+
+    def impact(uid, role):
+        group = nodes[uid]["group"]
+        return {"uuid": uid, "name": nodes[uid]["value"], "role": role,
+                "extension": label(group), "slug": group.removeprefix(PREFIX)}
+
     cases, reports = [], {}
     counts, shared = Counter(), Counter()
     for case in sorted(assigned, key=lambda u: nodes[u]["code"]):
@@ -2207,13 +2261,23 @@ def sharing_views(data):
                 provider, = refs[report]["published-by"]
                 reports[report] = {"name": nodes[report]["value"], "code": nodes[report]["code"],
                                    "provider": nodes[provider]["value"], "provider_uuid": provider}
-            history.append({"uuid": uid, "code": finding["code"], "date": finding["assessed"],
-                            "status": finding["status"], "reports": sources,
-                            "shared": uid in refs[forum]["shares"]})
+            step = {"uuid": uid, "code": finding["code"], "date": finding["assessed"],
+                    "status": finding["status"], "reports": sources, "shared": uid in refs[forum]["shares"]}
+            if uid in refs[cert]["withholds"]:
+                refusal = nodes[cert]["refusal"]
+                issuer = refusal["issuer"]
+                step["refusal"] = {**refusal, "authority": "GovCERT" if issuer == cert else "Ministry",
+                                   "name": nodes[issuer]["value"]}
+            if step["shared"]:
+                step["decision"] = finding["decision"]
+                step["confidence"] = finding["confidence"]
+            history.append(step)
         counts[cert, team] += 1
         shared[cert, team] += any(h["shared"] for h in history)
         cases.append({"uuid": case, "code": nodes[case]["code"], "name": nodes[case]["value"],
                       "target": nodes[target]["value"], "reported": nodes[case]["reported"],
+                      "impacts": [impact(target, "primary"), impact(nodes[case]["secondary"], "secondary")],
+                      "consequence": nodes[case]["consequence"],
                       "cert": cert, "team": team, "history": history})
 
     width, height = 306 + 160*len(teams), 275 + 51*len(certs)
@@ -2256,7 +2320,7 @@ def sharing_views(data):
                        f'<text x="{x}" y="{y+32}" text-anchor="middle" font-size="20" font-weight="700">'
                        f'<tspan fill="#89e3cc">{total}</tspan> / <tspan fill="#ffcb81">{sent}</tspan></text></g>')
     svg.append(f'<text x="24" y="{height-56}" font-size="17">A dash means no assignment. Zero bulletins means the pair handled cases without circulating a finding.</text>'
-               f'<text x="24" y="{height-26}" font-size="17">Only aligned, revised and retained findings go to members. The original source reports stay with the response teams.</text>')
+               f'<text x="24" y="{height-26}" font-size="17">An eligible finding can still be withheld by a GovCERT or ministry. Source reports stay with the assigned pair.</text>')
     matrix = "\n".join([*svg, "</svg>", ""])
     payload = json.dumps({"directory": directory, "forums": forums, "cases": cases, "reports": reports},
                          ensure_ascii=False, sort_keys=True).replace("<", r"\u003c")

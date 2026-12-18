@@ -636,7 +636,46 @@ class RelationshipTests(unittest.TestCase):
                              [len(cases), len(cases & released)])
         self.assertIn(files["sharing.svg"], files["sharing.html"])
         self.assertEqual(Counter(nodes[t]["status"] for u in desks for t in refs[u]["shares"]),
-                         {"aligned": 28, "retained": 4, "revised": 6})
+                         {"aligned": 24, "retained": 2, "revised": 6})
+
+    def test_response_coverage_and_refusals(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        nodes = data["nodes"]
+        links = defaultdict(lambda: defaultdict(set))
+        for src, role, dst in data["edges"]:
+            links[src][role].add(dst)
+        subjects, refused, released = set(), set(), set()
+        for uid, node in nodes.items():
+            if node["group"] != generate.RESPONSE:
+                continue
+            refs = links[uid]
+            if node["kind"] == "sharing-community":
+                released.update(refs["shares"])
+                cases = {c for a in refs["shares"] for c in links[a]["documents"]}
+                self.assertEqual({nodes[t]["group"] for t in refs["liaises-with"]},
+                                 {generate.GOVERNMENT, generate.FINANCE})
+                self.assertFalse(any(uid in links[t]["member-of"] for t in refs["liaises-with"]))
+            else:
+                cases = refs["assigned"]
+                refused.update(refs["withholds"])
+            self.assertEqual(refs["covers"], {t for c in cases for t in links[c]["affects"]})
+            subjects.update(refs["covers"])
+        self.assertEqual((len(subjects), len({nodes[t]["group"] for t in subjects})), (147, 28))
+        self.assertEqual((len(refused), len(released)), (6, 32))
+        self.assertTrue(refused.isdisjoint(released))
+        page = generate.sharing_views(data)["sharing.html"]
+        cases = json.loads(page.split('id="data">')[1].split('</script>')[0])["cases"]
+        decisions = Counter()
+        for c in cases:
+            for h in c["history"]:
+                if h["uuid"] in refused:
+                    decisions[h["refusal"]["authority"]] += 1
+                    self.assertFalse(h["shared"])
+                    forum, = links[c["team"]]["operator-of"]
+                    self.assertTrue(links[forum]["references"].isdisjoint({c["uuid"], *h["reports"]}))
+                else:
+                    self.assertNotIn("refusal", h)
+        self.assertEqual(decisions, {"GovCERT": 4, "Ministry": 2})
 
     def test_response_assignment_and_circulation_errors(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
@@ -647,7 +686,8 @@ class RelationshipTests(unittest.TestCase):
                 entries = cluster["values"]
             metadata.update({v["uuid"]: v.get("meta", {}) for v in cluster["values"]})
         by_code = {n["code"]: u for u, n in nodes.items() if "code" in n}
-        for role in ("member-of", "assigned", "coordinates-with", "references", "uses", "shares", "operator-of"):
+        for role in ("member-of", "assigned", "coordinates-with", "references", "uses", "shares", "operator-of",
+                     "covers", "withholds", "consults"):
             with self.subTest(role=role):
                 missing = next(e for e in edges if e[1] == role and nodes[e[0]]["group"] == generate.RESPONSE)
                 with self.assertRaisesRegex(ValueError, "inconsistent "+role):
@@ -657,6 +697,21 @@ class RelationshipTests(unittest.TestCase):
                 extra = (by_code["IX-01"], "shares", by_code[code])
                 with self.assertRaisesRegex(ValueError, "inconsistent shares"):
                     generate.check_response_teams(entries, nodes, edges + [extra], metadata)
+
+        extra = (by_code["IX-02"], "shares", by_code["AA-0077-2"])
+        with self.assertRaisesRegex(ValueError, "inconsistent shares"):
+            generate.check_response_teams(entries, nodes, edges + [extra], metadata)
+        for cert, field, value, message in [
+            ("CE-01", "refusal-reason", "", "invalid refusal"),
+            ("CE-01", "withheld-assessment-id", "AA-0077-1", "eligible finding"),
+            ("CE-01", "withheld-assessment-id", "AA-0005-2", "assigned CERT"),
+            ("CE-05", "refusal-authority", "GM-09", "wrong ministry"),
+        ]:
+            with self.subTest(cert=cert, field=field):
+                changed = [{**v, "meta": {**v["meta"], field: [value]}} if v["uuid"] == by_code[cert]
+                           else v for v in entries]
+                with self.assertRaisesRegex(ValueError, message):
+                    generate.check_response_teams(changed, nodes, edges, metadata)
 
     def test_vulnerability_register(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
