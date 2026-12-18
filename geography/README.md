@@ -29,22 +29,22 @@ For a looping GIF, run `python3 scripts/rotate_nacre.py --output nacre.gif --siz
 
 ## Country name pronunciation
 
-Use these suggested English pronunciations for briefings and radio calls. Stress the syllables in **bold capitals**. For example, stress the middle syllable of nuh-**ROO**-vuh in both Neruva and Neruva Prime.
+The planet [Nacre](pronunciation/nacre.mp3) is pronounced **NAY**-ker /ˈneɪ.kɚ/. In the web guide, select a name to hear its suggested English pronunciation. The clips use a synthetic voice. Stress the syllables in **bold capitals**. For example, stress the middle syllable of nuh-**ROO**-vuh in both Neruva and Neruva Prime.
 
 The **th** in Soreth, Orinthia and Thyros sounds like the **th** in *thin*. The first syllable of Caelum rhymes with *day*. The last column gives the full name in the International Phonetic Alphabet (IPA).
 
 | Country | Say it aloud | IPA |
 |---|---|---|
-| Asterin Union | **AS**-tuh-rin **YOO**-nyuhn | /ˈæs.tə.ɹɪn ˈjuːn.jən/ |
-| Soreth Dominion | **SORE**-eth duh-**MIN**-yuhn | /ˈsɔɹ.ɛθ dəˈmɪn.jən/ |
-| Caelum Protectorate | **KAY**-luhm pruh-**TEK**-tuh-ruht | /ˈkeɪ.ləm pɹəˈtɛk.tə.ɹət/ |
-| Orinthia | oh-**RIN**-thee-uh | /oʊˈɹɪn.θi.ə/ |
-| Velkar Republic | **VEL**-kar rih-**PUB**-lik | /ˈvɛl.kɑɹ ɹɪˈpʌb.lɪk/ |
-| Thyros Commonwealth | **THIGH**-ross **KOM**-uhn-welth | /ˈθaɪ.ɹɑs ˈkɑ.mən.wɛlθ/ |
-| Ilyndor | ih-**LIN**-dor | /ɪˈlɪn.dɔɹ/ |
-| Neruva Federation | nuh-**ROO**-vuh fed-uh-**RAY**-shuhn | /nəˈɹuː.və ˌfɛd.əˈɹeɪ.ʃən/ |
-| Brinax Collective | **BRIN**-aks kuh-**LEK**-tiv | /ˈbɹɪn.æks kəˈlɛk.tɪv/ |
-| Quenari League | kweh-**NAH**-ree **LEEG** | /kwɛˈnɑ.ɹi liːɡ/ |
+| [Asterin Union](pronunciation/asterin-union.mp3) | **AS**-tuh-rin **YOO**-nyuhn | /ˈæs.tə.ɹɪn ˈjuːn.jən/ |
+| [Soreth Dominion](pronunciation/soreth-dominion.mp3) | **SORE**-eth duh-**MIN**-yuhn | /ˈsɔɹ.ɛθ dəˈmɪn.jən/ |
+| [Caelum Protectorate](pronunciation/caelum-protectorate.mp3) | **KAY**-luhm pruh-**TEK**-tuh-ruht | /ˈkeɪ.ləm pɹəˈtɛk.tə.ɹət/ |
+| [Orinthia](pronunciation/orinthia.mp3) | oh-**RIN**-thee-uh | /oʊˈɹɪn.θi.ə/ |
+| [Velkar Republic](pronunciation/velkar-republic.mp3) | **VEL**-kar rih-**PUB**-lik | /ˈvɛl.kɑɹ ɹɪˈpʌb.lɪk/ |
+| [Thyros Commonwealth](pronunciation/thyros-commonwealth.mp3) | **THIGH**-ross **KOM**-uhn-welth | /ˈθaɪ.ɹɑs ˈkɑ.mən.wɛlθ/ |
+| [Ilyndor](pronunciation/ilyndor.mp3) | ih-**LIN**-dor | /ɪˈlɪn.dɔɹ/ |
+| [Neruva Federation](pronunciation/neruva-federation.mp3) | nuh-**ROO**-vuh fed-uh-**RAY**-shuhn | /nəˈɹuː.və ˌfɛd.əˈɹeɪ.ʃən/ |
+| [Brinax Collective](pronunciation/brinax-collective.mp3) | **BRIN**-aks kuh-**LEK**-tiv | /ˈbɹɪn.æks kəˈlɛk.tɪv/ |
+| [Quenari League](pronunciation/quenari-league.mp3) | kweh-**NAH**-ree **LEEG** | /kwɛˈnɑ.ɹi liːɡ/ |
 
 **Practice call.** In the [ferry exercise](../extensions/transport/README.md#exercise-case--a-ferry-berth-closes), a dispatcher could say “Take the ferry from Orinthia to Brinax, then the coach to Neruva.”
 

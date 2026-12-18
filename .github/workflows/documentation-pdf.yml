@@ -100,6 +100,12 @@ jobs:
           cmp images/planet_nacre_official_map.png _site/images/planet_nacre_official_map.png
           cmp images/planet_nacre_rotation.mp4 _site/images/planet_nacre_rotation.mp4
           cmp geography/atlas.html _site/geography/atlas.html
+          grep -Fq 'src="pronunciation.js"' _site/geography/index.html
+          cmp geography/pronunciation.js _site/geography/pronunciation.js
+          for clip in geography/pronunciation/*.mp3; do
+            cmp "$clip" "_site/$clip"
+            grep -Fq "href=\"${clip#geography/}\"" _site/geography/index.html
+          done
           cmp geography/nacre.geojson _site/geography/nacre.geojson
           cmp geography/country-codes.json _site/geography/country-codes.json
           for map in extensions/*/*-map.svg; do

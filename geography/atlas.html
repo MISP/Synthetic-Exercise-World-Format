@@ -11,6 +11,8 @@
     body { margin:0; font-family:system-ui,sans-serif; color:var(--ink); background:var(--paper); }
     main { max-width:1480px; margin:auto; padding:24px clamp(16px,4vw,54px) 40px; }
     header { display:flex; justify-content:space-between; align-items:end; gap:16px; margin-bottom:20px; }
+    header .pronunciation { font:inherit; font-weight:650; color:#21655e; cursor:pointer; padding:4px 0; background:none; border:0; }
+    header .pronunciation:hover { text-decoration:underline; }
     h1 { margin:0; font-size:clamp(30px,5vw,56px); letter-spacing:-.045em; line-height:1.05; }
     p { margin:8px 0; color:var(--muted); }
     a { color:#21655e; font-weight:650; }
@@ -71,7 +73,8 @@
 <main>
   <header>
     <div><h1>Nacre geographic atlas</h1><p>Country boundaries, facilities, routes, seismic hazards, and satellite footprints on the same fictional grid.</p></div>
-    <nav aria-label="Downloads">
+    <nav aria-label="Pronunciation and downloads">
+      <a href="pronunciation/nacre.mp3">Nacre</a><br>
       <a href="nacre.geojson" download>Download GeoJSON</a><br>
       <a href="country-codes.json" download>Country codes (JSON)</a>
     </nav>
@@ -127,6 +130,7 @@
   </div>
 </footer>
 <script src="../scripts/browser-footer.js"></script>
+<script src="pronunciation.js"></script>
 <script id="atlas-data" type="application/json">
 {
   "type": "FeatureCollection",
@@ -794,7 +798,13 @@
     heading.textContent = props.name;
     const list = document.createElement("dl");
     addDetail(list, "Layer", data.layers[props.layer]);
-    if (props.country) addDetail(list, "Country", props.country);
+    if (props.country) {
+      const country = document.createElement("a");
+      country.textContent = props.country;
+      country.href = "pronunciation/" + props.country.toLowerCase().replaceAll(" ", "-") + ".mp3";
+      addDetail(list, "Country", country);
+      if (window.enablePronunciation) enablePronunciation(country);
+    }
     const codes = codesByCountry.get(props.country);
     if (codes) addDetail(list, "Nacre codes", codes.join(" · "));
     if (props.map_id) addDetail(list, "Map ID", props.map_id);
