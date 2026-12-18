@@ -214,10 +214,10 @@ references were verified against [MISP Galaxy revision `779b780`](https://github
 
 [Browse Nacre in Pivotick](relationships/pivotick.html) · [Open the explorer](relationships/explorer.html) · [View the full graph](relationships/overview.svg) · [Read the relationship guide](relationships/README.md)
 
-The graph shows **4,181 direct references across 42 extensions**. Select a line to inspect its records. Choose an extension to see incoming, outgoing, internal and base-world links.
+The graph shows **4,341 direct references across 42 extensions**. Select a line to inspect its records. Choose an extension to see incoming, outgoing, internal and base-world links.
 
 - [Open social posts in Pivotick](relationships/pivotick.html?extension=social-posts) to follow relationships across collections, simplify the graph and download a view for an exercise.
-- [Compare actor targets](relationships/compare.html?view=targets) across 15 extensions. The [target matrix](relationships/actor-targets.svg) shows where actors share a target and where they target different records in the same sector.
+- [Compare actor targets](relationships/compare.html?view=targets) across 29 extensions, including [government](relationships/campaigns.html?extension=government) and [financial institutions](relationships/campaigns.html?extension=financial-institutions). The [target matrix](relationships/actor-targets.svg) shows where actors share a target and where they target different records in the same sector.
 - [Explore microelectronics](relationships/explorer.html?extension=microelectronics) to trace 20 sites to utilities, transport and customers. The [site diagram](relationships/microelectronics.svg) shows 52 outgoing links, including 10 to terminals and six to freight routes.
 
 ## World extensions

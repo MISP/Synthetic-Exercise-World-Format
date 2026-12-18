@@ -22,9 +22,9 @@ Use the [attribution history](../../relationships/attribution.html) to compare [
 
 ## Targeted extensions
 
-[Open the interactive target matrix](../../relationships/compare.html?view=targets). Each profile names four records in other extensions. Across 15 extensions, **35 records are unique to one actor** and **22 are shared**. The 80 assignments are fictional. They describe the subject of an exercise report. They establish neither an incident nor the use of a particular technique against a target.
+[Open the interactive target matrix](../../relationships/compare.html?view=targets). Each profile names eight records across its two campaigns, including one government record and one financial institution. Across 29 extensions, **86 records are unique to one actor** and **36 are shared**. The 160 assignments are fictional. They describe the subject of an exercise report. They establish neither an incident nor the use of a particular technique against a target.
 
-[![Target matrix for TA-700 through TA-719 showing unique and shared records in 15 extensions](../../relationships/actor-targets.svg)](../../relationships/actor-targets.svg)
+[![Target matrix for TA-700 through TA-719 showing unique and shared records in 29 extensions](../../relationships/actor-targets.svg)](../../relationships/actor-targets.svg)
 
 A column represents one actor. Each letter represents one record in the extension named on that row. **U** means only this actor names that record. **S** means at least two actors name the same UUID. For example, TA-706 and TA-716 both name microelectronics records, but they name different manufacturers. Both name the same data center, Corridor Exchange Hall. Blank cells mean the roster makes no assignment.
 
@@ -34,22 +34,40 @@ The [social media exercise](../social-media/README.md) adds four incoming accoun
 
 ### Target register
 
-The numbers in parentheses are TA numbers. Follow an extension name to load its Galaxy records. This register covers all extension targets.
+The numbers in parentheses are TA numbers. Follow an extension name to load its Galaxy records. This register covers all extension targets. Each link count applies to the records on that row.
 
 | Extension | Links | Record and actor numbers |
 |---|---:|---|
 | [Agriculture](../agriculture/README.md#misp-galaxy) | 4 | Aurora Cold Store (708, 718) · Frostleaf Packing Hall (708) · Longlight Glasshouses (718) |
+| [Air force](../air-force/README.md#misp-galaxy) | 2 | Caelum Air Service (711) · Copper Coast Air Service (717) |
+| [Arms manufacturers](../arms-manufacturers/README.md#misp-galaxy) | 4 | Cindrel Industries (707) · Glassfold Works (713) · Tavren Manufacturing (705, 716) |
+| [Army](../army/README.md#misp-galaxy) | 3 | Ilyndor Territorial Reserve (706) · Thyros Field Service (715) · Velkar Land Service (701) |
 | [Aviation](../aviation/README.md#misp-galaxy) | 7 | Basin Airport (711) · Delta Gateway (704, 714) · Equator Airport (719) · Northreach Airport (710) · Sound Airport (702) · Steppe Airport (715) |
 | [Chemical industry](../chemical-industry/README.md#misp-galaxy) | 3 | Brinax Coatings (707) · Corridor Film Works (706) · Polar Service Oils (708) |
 | [Civil and humanitarian](../civil-humanitarian/README.md#misp-galaxy) | 4 | Orchard Learning Center (709) · Quenari Relief Store (719) · Sound Community Hospital (702, 712) |
 | [Coast guard](../coast-guard/README.md#misp-galaxy) | 1 | Brinax Maritime Safety Guard (707) |
 | [Data centers](../datacenters/README.md#misp-galaxy) | 15 | Basin Compute Campus (701, 711) · Corridor Exchange Hall (706, 716) · Delta Cloud Campus (704) · Equator Media Vault (709, 719) · Plateau Colocation (703, 713) · Sound Research Vault (702, 712) · Steppe Edge Room (705, 715) · Tideport Colocation (707, 717) |
 | [Electricity](../electricity/README.md#misp-galaxy) | 2 | Northwind Farms (700, 710) |
+| [Financial institutions](../financial-institutions/README.md#misp-galaxy) | 6 | Asterin Financial Authority (700) · Brinax Financial Authority (707) · Caelum Financial Authority (703) · Estuary Switch (714) · HelixForge Settlement (711) · Neruva Financial Authority (704) |
+| [Financial institutions](../financial-institutions/README.md#misp-galaxy) | 9 | North Gate Bank (710) · Orchard Bank (709, 719) · Orinthia Financial Authority (702) · Plateau Custody Bank (713) · RidgePay (706, 708, 716) · Soreth Financial Authority (718) |
+| [Financial institutions](../financial-institutions/README.md#misp-galaxy) | 5 | Sound Bank (712) · Steppe Credit Bank (715) · Thyros Financial Authority (705) · Tideport Savings (717) · Velkar Financial Authority (701) |
+| [Government](../government/README.md#misp-galaxy) | 8 | Asterin Ministry of Union Services (700, 710) · Brinax Ministry of Cooperative Services (717) · Caelum Ministry of Plateau Administration (703, 713) · Corridor Connect (716) · Delta Gateway Services (704) · Ilyndor Ministry of Municipal Affairs (706) |
+| [Government](../government/README.md#misp-galaxy) | 7 | Neruva Federal Ministry of Public Administration (714) · Orinthia Ministry of Island Affairs (702, 712) · Quenari League Ministry of Civic Administration (719) · Quenari Prime Municipal Office (709) · Soreth Dominion Ministry of Local Affairs (708) · Soreth Prime Municipal Office (718) |
+| [Government](../government/README.md#misp-galaxy) | 5 | Thyros Commonwealth Ministry of Public Services (705, 715) · Tidefront Online (707) · Velkar Ministry of Civic Affairs (701, 711) |
+| [Intelligence organisations](../intelligence-organisations/README.md#misp-galaxy) | 5 | Northern Defence Analysis Office (710) · Northern Fleet Intelligence Desk (708) · Plateau Information Office (703, 713) · Polar Civil Assessment Service (718) |
 | [Licit drug production](../licit-drugs/README.md#misp-galaxy) | 2 | Aster Bay Therapeutics (702) · Tidewell Medicines (717) |
+| [Marines](../marines/README.md#misp-galaxy) | 1 | Sound Marines Group (702) |
+| [Media](../media/README.md#misp-galaxy) | 6 | Breakwater Studios (707, 717) · Delta Dispatch (714) · Island Record (702) · Sound House Media (712) · Southlight TV (709) |
 | [Microelectronics](../microelectronics/README.md#misp-galaxy) | 5 | Arbor Power Works (701) · Beacon Systems (716) · Crest Wafer Works (713) · Lantern Systems (706) · Mesa Semiconductor (703) |
+| [Military aviation](../military-aviation/README.md#misp-galaxy) | 1 | High Mesa Air Base (703) |
+| [Navy](../navy/README.md#misp-galaxy) | 2 | Neruva Delta Navy (704) · Soreth Northern Fleet (718) |
 | [Oil refining](../oil-refining/README.md#misp-galaxy) | 2 | Basin Refinery (711) · Northhaven Refinery (700) |
+| [Response teams](../response-teams/README.md#misp-galaxy) | 8 | Computing CSIRT (701, 706) · Connectivity CSIRT (711) · Supply ISAC (708) · Transit ISAC (700, 715) · Utilities CSIRT (700, 716) |
 | [Satellite communications](../satellite-communications/README.md#misp-galaxy) | 3 | Anchor GEO VSAT (710) · Caelum MEO Gateway (703) · Swift LEO Mesh (713) |
 | [Satellite navigation](../satellite-navigation/README.md#misp-galaxy) | 3 | Waymark Navigation Service (705, 714, 717) |
+| [Seismic monitoring](../seismic/README.md#misp-galaxy) | 2 | Delta Shelf Seismometer (714) · Sound Harbor Tide Gauge (712) |
+| [Social media](../social-media/README.md#misp-galaxy) | 4 | Inkrelay (704) · LumaLoop (709) · Reedcast (719) · Tidefolio (719) |
+| [Space force](../space-force/README.md#misp-galaxy) | 2 | Asterin Orbital Service (705, 710) |
 | [Telecommunications](../telecom/README.md#misp-galaxy) | 11 | BasinLink (701, 711) · BlueBridge Networks (703, 713) · DeltaReach (704, 714) · Equator Air (709, 719) · Northspan Fiber (700) · Polar Relay (718) · SteppeWave (705) |
 | [Transport](../transport/README.md#misp-galaxy) | 15 | Basin Junction (701) · Coast Terminal (707, 717) · Corridor Interchange (706, 716) · Delta Port (704, 715) · North Gate Terminal (700, 710) · North Quay (708, 718) · Orchard Market Terminal (709) · Sound Harbor (712) · Steppe Yard (705, 715) |
 | [Water supply](../water-supply/README.md#misp-galaxy) | 3 | Ilyndor Water District (716) · Neruva Water District (714) · Orinthia Water District (712) |
@@ -69,7 +87,7 @@ An exercise report names Aurora Cold Store and “Sable Hydra”. A second repor
 3. Tick technique IDs. The candidate list shows every actor matching **all** ticked clues. Changing filters keeps the clues. Use **Clear clues** to start a new case.
 4. Choose **Download CSV** for a facilitator key. It contains every actor assignment for the visible techniques, including unselected actors. The selected actor and clue flags identify your choices. With all actors and techniques visible the file contains 140 data rows.
 
-In **Targets**, select a filled matrix cell to filter by actor and extension. Choose **All** to restore the full actor roster and extension list. The filters apply to exact target records. **Every selected actor** lists records common to all selected profiles. The clues stay active when you switch views. The target CSV includes the extension type, record UUID and actor name for each assignment. The unfiltered target export contains 80 rows.
+In **Targets**, select a filled matrix cell to filter by actor and extension. Choose **All** to restore the full actor roster and extension list. The filters apply to exact target records. **Every selected actor** lists records common to all selected profiles. The clues stay active when you switch views. The target CSV includes the extension type, record UUID and actor name for each assignment. The unfiltered target export contains 160 rows.
 
 The comparison uses exact IDs. Sibling sub-techniques count separately. A parent ID is never inferred. Missing assignments mean only that the exercise profile omits the technique.
 
@@ -156,7 +174,7 @@ The [criminal group register](../criminal-groups/README.md#group-register) disti
 
 Load the [base world](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json) and the [MITRE ATT&CK pattern collection](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/mitre-attack-pattern.json) from the same pinned MISP Galaxy revision. Import the [Galaxy definition](galaxies/exercise-world-threat-actors.json) and [cluster collection](clusters/exercise-world-threat-actors.json) under type `exercise-world-threat-actors`.
 
-Version 2 keeps the 20 profile UUIDs and the original 140 technique links. Load the collections in the [target register](#target-register) to resolve the new `targets` links. Each destination is a cluster value UUID in the named extension.
+Version 3 keeps the 20 profile UUIDs, 140 technique links and 80 original target links. It adds 80 target links from [campaigns version 2](../campaigns/README.md#reported-targets-without-incidents). Load the collections in the [target register](#target-register) to resolve the new `targets` links. Each destination is a cluster value UUID in the named extension.
 
 Each profile has a distinct UUID. Follow `models-role-of` to the original actor UUID for its existing `targets` and `operates-from` relationships. Each `uses` link points directly to a `mitre-attack-pattern` UUID. The profile’s `meta.technique-id` list mirrors those destinations by external ID. The `mapping-status` field marks every assignment as synthetic.
 

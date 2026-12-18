@@ -132,7 +132,8 @@ def check_campaigns(campaigns, records, edges):
     for src, role, dst in edges:
         links[src][role].add(dst)
     profiles = {uid for uid, node in records.items() if node["group"] == ACTORS}
-    seen, covered = set(), set()
+    seen = set()
+    actor_targets = defaultdict(set)
     for entry in campaigns:
         meta = entry["meta"]
         uid = entry["uuid"]
@@ -150,18 +151,24 @@ def check_campaigns(campaigns, records, edges):
         if len(attrs) != 1 or not attrs <= profiles:
             raise ValueError(f"{code}: expected one actor profile")
         actor, = attrs
-        covered.add(actor)
         if meta["actor-id"] != [records[actor]["value"].split()[0]]:
             raise ValueError(f"{code}: actor ID and UUID mismatch")
         for role in ("targets", "uses"):
             if not links[uid][role] or not links[uid][role] <= links[actor][role]:
                 raise ValueError(f"{code}: missing or out-of-profile {role} links")
+        targets = links[uid]["targets"]
+        if len(targets) != 4 or actor_targets[actor] & targets:
+            raise ValueError(f"{code}: expected four targets distinct from the actor's other campaign")
+        actor_targets[actor].update(targets)
         ids = sorted(records[t]["external_id"] for t in links[uid]["uses"])
         if ids != sorted(meta["technique-id"]):
             raise ValueError(f"{code}: technique ID and UUID mismatch")
         records[uid].update(code=code, start=start, end=end, summary=entry["description"])
-    if covered != profiles:
+    if actor_targets.keys() != profiles:
         raise ValueError("Missing campaigns for one or more actors")
+    for actor, targets in actor_targets.items():
+        if targets != links[actor]["targets"]:
+            raise ValueError(f"{records[actor]['value']}: profile targets missing from campaigns")
 
 
 def check_software(entries, records, edges):
@@ -292,8 +299,8 @@ def check_incidents(entries, records, edges):
                             primary=target, secondary=other, consequence=impact[0],
                             confidence=confidence, status=status, hours=int(hours), summary=entry["description"])
     for uid, node in records.items():
-        if node["group"] == CAMPAIGNS and (counts[uid] != 3 or affected[uid] != links[uid]["targets"]):
-            raise ValueError(f"{node['code']}: expected three incidents covering both targets")
+        if node["group"] == CAMPAIGNS and (counts[uid] != 3 or len(affected[uid]) != 2):
+            raise ValueError(f"{node['code']}: expected three incidents covering two distinct campaign targets")
 
 
 def check_reports(entries, records, edges, expected):
@@ -1820,15 +1827,19 @@ def campaign_views(data):
     """Render a printable timeline and the same selectable bars in the standalone view."""
     nodes = data["nodes"]
     links = defaultdict(lambda: defaultdict(list))
+    incident_counts = Counter()
     for src, role, dst in data["edges"]:
         if nodes[src]["group"] == CAMPAIGNS:
             links[src][role].append(dst)
+        elif nodes[src]["group"] == INCIDENTS and role == "part-of":
+            incident_counts[dst, nodes[src]["primary"]] += 1
         elif nodes[src]["group"] == SOFTWARE and role == "used-by" and nodes[dst]["group"] == CAMPAIGNS:
             links[dst]["software"].append({**nodes[src], "uuid": src})
     rows = []
     for uid, refs in links.items():
         actor, = refs["attributed-to"]
-        targets = [{"uuid": k, "name": nodes[k]["value"], "extension": label(nodes[k]["group"])}
+        targets = [{"uuid": k, "name": nodes[k]["value"], "extension": label(nodes[k]["group"]),
+                    "slug": nodes[k]["group"].removeprefix(PREFIX), "incidents": incident_counts[uid, k]}
                    for k in refs["targets"]]
         techniques = [{"uuid": k, "id": nodes[k]["external_id"], "name": nodes[k]["value"].rsplit(" - ", 1)[0]}
                       for k in refs["uses"]]

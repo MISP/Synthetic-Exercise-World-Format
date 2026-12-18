@@ -10,7 +10,7 @@
   "uuid": "3b0650df-793b-5859-a0ce-896a0ce6f472",
   "values": [
     {
-      "description": "Fictional techniques and targets for TA-700 Obsidian Jackal in Nacre comparison exercises. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-700 Obsidian Jackal in Nacre comparison exercises. The two campaigns concern public oversight of energy supply and freight billing. No incident attribution is implied.",
       "meta": {
         "actor-id": [
           "TA-700"
@@ -94,13 +94,29 @@
         {
           "dest-uuid": "e0f89568-0d0e-5036-b6bd-d764e9e30055",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "893f6744-bafa-5e4f-9732-66f5939eb9e3",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "490c72af-fa8b-5edd-be54-e4aa228c0b6c",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "cfe290dc-a628-578d-abc7-0f4a1ad5fc74",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
+          "type": "targets"
         }
       ],
       "uuid": "6080bedc-03c8-59f0-824a-77d813f3aa27",
       "value": "TA-700 Obsidian Jackal · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-701 Silver Mantis in Nacre comparison exercises. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-701 Silver Mantis in Nacre comparison exercises. The two campaigns concern service credits and duplicate equipment charges. No incident attribution is implied.",
       "meta": {
         "actor-id": [
           "TA-701"
@@ -184,13 +200,29 @@
         {
           "dest-uuid": "eae9ccf9-785c-5df2-b2d6-fe51bc501072",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "ac6055a0-c665-53cd-b787-d875f50f8977",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "66484b4a-966f-55be-bffb-1e00d6394b94",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "3fcabad6-8095-5429-beb9-0c8260090ae2",
+          "type": "targets"
         }
       ],
       "uuid": "80b3aebd-cb37-534b-ae17-7c6f196a045a",
       "value": "TA-701 Silver Mantis · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-702 Crimson Rook in Nacre comparison exercises. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-702 Crimson Rook in Nacre comparison exercises. The two campaigns concern public reporting on medical studies and medicine deliveries. No incident attribution is implied.",
       "meta": {
         "actor-id": [
           "TA-702"
@@ -274,13 +306,29 @@
         {
           "dest-uuid": "227f9efe-a050-5e5a-948f-2c19c29d29ff",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "9d41fdc9-9599-583a-86af-454297def702",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "abb4d69b-68b3-58c6-935f-27355ddbcbfc",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "0ebac4d7-1758-5def-95d6-1233f12fa5c1",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "a573cbcc-489f-5aeb-a913-69fb0449c7f6",
+          "type": "targets"
         }
       ],
       "uuid": "36974e92-71c4-5d9b-a643-5da9fe4eed91",
       "value": "TA-702 Crimson Rook · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-703 Violet Hydra in Nacre comparison exercises. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-703 Violet Hydra in Nacre comparison exercises. The two campaigns concern ownership of communications designs and supplier assessments. No incident attribution is implied.",
       "meta": {
         "actor-id": [
           "TA-703"
@@ -364,13 +412,29 @@
         {
           "dest-uuid": "a03e6843-a202-51cb-9f33-411c663ca1ef",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "7708628d-72f4-50b7-8bbc-37db0e7aaf4e",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "938a67ad-cb87-53bd-ad84-a31ed09627b3",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "83f8e242-d046-5b87-bce9-9bf05e11946a",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "41711bf5-d46a-5e6c-8c53-9a3fe972f690",
+          "type": "targets"
         }
       ],
       "uuid": "ca7653f3-56d9-515f-9be3-3232e9534354",
       "value": "TA-703 Violet Hydra · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-704 Amber Drift in Nacre comparison exercises. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-704 Amber Drift in Nacre comparison exercises. The two campaigns concern conflicting announcements about transport and cloud services. No incident attribution is implied.",
       "meta": {
         "actor-id": [
           "TA-704"
@@ -454,13 +518,29 @@
         {
           "dest-uuid": "7bd507fe-b88c-59b9-a4d1-d290020147f6",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "3025e64c-9f3a-5b56-97dd-0f5a84f2c1b4",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "74800ce5-12f6-58bd-ad38-9b3892b76b47",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "0c76e163-2b3a-5cc0-b1be-4da0099b576b",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
+          "type": "targets"
         }
       ],
       "uuid": "1c18de2d-e8d3-5372-940b-c9ee62fda85b",
       "value": "TA-704 Amber Drift · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-705 Cobalt Jackal in Nacre comparison exercises. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-705 Cobalt Jackal in Nacre comparison exercises. The two campaigns concern the provenance of freight archives and satellite coverage surveys. No incident attribution is implied.",
       "meta": {
         "actor-id": [
           "TA-705"
@@ -544,13 +624,29 @@
         {
           "dest-uuid": "dbb7f07f-235b-5790-846b-ec27510d542e",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "55a56174-5e03-5037-8aec-f22860ab01cc",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "8f41f162-8465-567e-8dcd-1479fc746b46",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "9e28efca-acb7-560f-9337-b3d9b4c6bed4",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "12571858-c6d1-564e-9795-8feb519cd599",
+          "type": "targets"
         }
       ],
       "uuid": "237d1596-0174-5dfc-b015-874dc6b0ed30",
       "value": "TA-705 Cobalt Jackal · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-706 Onyx Mantis in Nacre comparison exercises. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-706 Onyx Mantis in Nacre comparison exercises. The two campaigns concern settlement disputes in hardware and packaging procurement. No incident attribution is implied.",
       "meta": {
         "actor-id": [
           "TA-706"
@@ -634,13 +730,29 @@
         {
           "dest-uuid": "e9bcd432-f264-57d3-99a1-cfe82505ae53",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "cb2cbafc-40d3-5903-a80f-734699810f9b",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "006f0383-9f80-5265-b593-54e6fa09a321",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "98a2e790-c5c4-54aa-8709-492d7df2d0a7",
+          "type": "targets"
         }
       ],
       "uuid": "dd3440e2-e19e-5529-8aee-a8e59c4180d8",
       "value": "TA-706 Onyx Mantis · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-707 Ivory Rook in Nacre comparison exercises. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-707 Ivory Rook in Nacre comparison exercises. The two campaigns concern public accounts of maritime exercises and industrial trade. No incident attribution is implied.",
       "meta": {
         "actor-id": [
           "TA-707"
@@ -724,13 +836,29 @@
         {
           "dest-uuid": "017651c7-78d0-5ed8-bddf-13771aa01491",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "4e60586d-d81e-530b-aacf-37ab830d4063",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "69a98d2d-ddca-5dd3-b9e0-c9367758d778",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "e763f7ad-1625-5bcc-b427-eaa1dd5e1662",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "1b0e9004-bc20-580f-ac0f-4c36c6b0336d",
+          "type": "targets"
         }
       ],
       "uuid": "82fcf48f-7f09-50e6-9ebc-79e0cedbb0a0",
       "value": "TA-707 Ivory Rook · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-708 Sable Hydra in Nacre comparison exercises. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-708 Sable Hydra in Nacre comparison exercises. The two campaigns concern ownership claims over food preservation research and machinery trials. No incident attribution is implied.",
       "meta": {
         "actor-id": [
           "TA-708"
@@ -814,13 +942,29 @@
         {
           "dest-uuid": "daeca253-6188-59b2-8111-6bf9b4bff821",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "a8ee73e6-9546-51f6-b622-488729c087e3",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "e941657c-8235-5e00-b1de-b0d4600a6f32",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "cb2cbafc-40d3-5903-a80f-734699810f9b",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "ff8048f6-be96-52c1-bddc-ad5e5a71afc7",
+          "type": "targets"
         }
       ],
       "uuid": "8c28643b-74bc-5b01-9f2f-fb6038df4d9f",
       "value": "TA-708 Sable Hydra · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-709 Copper Drift in Nacre comparison exercises. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-709 Copper Drift in Nacre comparison exercises. The two campaigns concern sponsorship and distribution of interviews and festival programmes. No incident attribution is implied.",
       "meta": {
         "actor-id": [
           "TA-709"
@@ -904,13 +1048,29 @@
         {
           "dest-uuid": "a4788601-2f69-5810-ae59-aa6df5d19041",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "da0a406f-7ce7-5aac-b2f8-5a6f06b05844",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "38fff364-fe24-5174-83df-1044f97ad6e1",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "af2d8033-bdce-5f89-8f3b-40f68dcec1c3",
+          "type": "targets"
         }
       ],
       "uuid": "49bde2da-ab2d-5ee6-86c2-6128345c5b4a",
       "value": "TA-709 Copper Drift · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-710 Obsidian Jackal in Nacre comparison exercises. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-710 Obsidian Jackal in Nacre comparison exercises. The two campaigns concern survey evidence and service contracts in transport planning. No incident attribution is implied.",
       "meta": {
         "actor-id": [
           "TA-710"
@@ -994,13 +1154,29 @@
         {
           "dest-uuid": "ea139803-dd7b-59fa-a3bd-58f8f05b1fe1",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "c1395682-afd9-5e4e-a945-447e2ba38ef2",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "2fac3a1a-7e86-5c52-a334-2b78c885f1a7",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "893f6744-bafa-5e4f-9732-66f5939eb9e3",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "12571858-c6d1-564e-9795-8feb519cd599",
+          "type": "targets"
         }
       ],
       "uuid": "9fa233c9-5ae3-537d-97b6-165652ee2887",
       "value": "TA-710 Obsidian Jackal · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-711 Silver Mantis in Nacre comparison exercises. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-711 Silver Mantis in Nacre comparison exercises. The two campaigns concern disputed credits for connectivity and aviation fuel. No incident attribution is implied.",
       "meta": {
         "actor-id": [
           "TA-711"
@@ -1084,13 +1260,29 @@
         {
           "dest-uuid": "f5033e86-9c17-54ea-953c-110d45cc0f03",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "a07e7ca1-8fa4-54bf-80cc-7b6644228379",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "66484b4a-966f-55be-bffb-1e00d6394b94",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "2c7594b9-296b-5325-93bb-bd30bf0a4e7f",
+          "type": "targets"
         }
       ],
       "uuid": "270cb30a-a47a-5f06-bcdc-e96fdb166643",
       "value": "TA-711 Silver Mantis · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-712 Crimson Rook in Nacre comparison exercises. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-712 Crimson Rook in Nacre comparison exercises. The two campaigns concern public health statements and coastal safety bulletins. No incident attribution is implied.",
       "meta": {
         "actor-id": [
           "TA-712"
@@ -1174,13 +1366,29 @@
         {
           "dest-uuid": "73ca00e7-02ce-5b60-8832-dec02c43b624",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "9d41fdc9-9599-583a-86af-454297def702",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "6f90af2c-9698-510b-930a-358664b3de78",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "464c8f67-aab2-5d1b-9c9c-97e72e46ddd5",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "dbc4713d-f416-597d-b0b1-ff1ac3cd104d",
+          "type": "targets"
         }
       ],
       "uuid": "a9487216-749b-53cb-9207-101b7a602f2c",
       "value": "TA-712 Crimson Rook · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-713 Violet Hydra in Nacre comparison exercises. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-713 Violet Hydra in Nacre comparison exercises. The two campaigns concern custody of satellite coverage studies and semiconductor research. No incident attribution is implied.",
       "meta": {
         "actor-id": [
           "TA-713"
@@ -1264,13 +1472,29 @@
         {
           "dest-uuid": "7287bc04-3f05-5514-be2a-0d17990e1a58",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "83f8e242-d046-5b87-bce9-9bf05e11946a",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "938a67ad-cb87-53bd-ad84-a31ed09627b3",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "40e99bc0-1cb0-5b97-b709-e1bf997df588",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "9e8f89c5-62b2-54e7-92ec-104eddc7f276",
+          "type": "targets"
         }
       ],
       "uuid": "bceb762e-7dd6-5d36-b00d-9bf896c45850",
       "value": "TA-713 Violet Hydra · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-714 Amber Drift in Nacre comparison exercises. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-714 Amber Drift in Nacre comparison exercises. The two campaigns concern the publishers of flight and emergency notices. No incident attribution is implied.",
       "meta": {
         "actor-id": [
           "TA-714"
@@ -1354,13 +1578,29 @@
         {
           "dest-uuid": "fd510da1-f942-5112-bbdf-888da49b8b0b",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "2f7e3dbc-06d8-59d9-932e-42411bc584f3",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "0d51b18c-cce0-5200-ad6f-20928c896b88",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "7c72dd74-2355-5f81-ac9e-0ba1c36f68c9",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "b4ae1fa3-4dbc-5a74-baca-2c7e6f83e4c7",
+          "type": "targets"
         }
       ],
       "uuid": "9db3d53f-9020-5303-b8d1-adc31608509c",
       "value": "TA-714 Amber Drift · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-715 Cobalt Jackal in Nacre comparison exercises. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-715 Cobalt Jackal in Nacre comparison exercises. The two campaigns concern conflicting revisions of trade forecasts and cargo registers. No incident attribution is implied.",
       "meta": {
         "actor-id": [
           "TA-715"
@@ -1444,13 +1684,29 @@
         {
           "dest-uuid": "7bd507fe-b88c-59b9-a4d1-d290020147f6",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "5d4556dd-ee8d-5d2f-9a8e-a06a7a335fc1",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "8140a4c5-7cff-54d0-a6d6-d0bccf74831f",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "55a56174-5e03-5037-8aec-f22860ab01cc",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
+          "type": "targets"
         }
       ],
       "uuid": "dfa8a924-ea38-503c-b1de-d02e6ce7646d",
       "value": "TA-715 Cobalt Jackal · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-716 Onyx Mantis in Nacre comparison exercises. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-716 Onyx Mantis in Nacre comparison exercises. The two campaigns concern public procurement and disputed utility balances. No incident attribution is implied.",
       "meta": {
         "actor-id": [
           "TA-716"
@@ -1534,13 +1790,29 @@
         {
           "dest-uuid": "31c6340b-f548-53a8-b107-20a6ea249021",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "b70ec96e-ec79-5124-9b16-5439cd8484cf",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "8f41f162-8465-567e-8dcd-1479fc746b46",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "cb2cbafc-40d3-5903-a80f-734699810f9b",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "490c72af-fa8b-5edd-be54-e4aa228c0b6c",
+          "type": "targets"
         }
       ],
       "uuid": "4411fb6c-cfeb-5a92-a28d-1f00cfbb1a5f",
       "value": "TA-716 Onyx Mantis · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-717 Ivory Rook in Nacre comparison exercises. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-717 Ivory Rook in Nacre comparison exercises. The two campaigns concern public hearing records and medicine delivery notices. No incident attribution is implied.",
       "meta": {
         "actor-id": [
           "TA-717"
@@ -1624,13 +1896,29 @@
         {
           "dest-uuid": "dbb7f07f-235b-5790-846b-ec27510d542e",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "e58341c7-df25-5c37-855e-c4574b432f35",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "69a98d2d-ddca-5dd3-b9e0-c9367758d778",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "a1e358f9-9aab-5aec-bfbe-40b7b4bcc226",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "61293b1e-c3b0-59b8-b7f5-72114d17da00",
+          "type": "targets"
         }
       ],
       "uuid": "efeedda9-25eb-52d4-b8a6-93bb2d0d4244",
       "value": "TA-717 Ivory Rook · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-718 Sable Hydra in Nacre comparison exercises. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-718 Sable Hydra in Nacre comparison exercises. The two campaigns concern ownership of cold storage research and logistics surveys. No incident attribution is implied.",
       "meta": {
         "actor-id": [
           "TA-718"
@@ -1714,13 +2002,29 @@
         {
           "dest-uuid": "8f31b6a5-fa95-5e4b-bdc0-7e2c7ba3d6d6",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "6bc575b3-a468-5dc3-9b14-0bd000b8e636",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "de286783-3ac2-50e3-8a46-48edf138c84c",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "2ffab42a-a8f6-5be7-9956-9955d3742a41",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "61f36f5a-ea92-57c1-bc31-a8dddadf6586",
+          "type": "targets"
         }
       ],
       "uuid": "cbdb0a63-f5b7-51f6-acad-494dbe2043ab",
       "value": "TA-718 Sable Hydra · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-719 Copper Drift in Nacre comparison exercises. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-719 Copper Drift in Nacre comparison exercises. The two campaigns concern the release dates of interviews and relief announcements. No incident attribution is implied.",
       "meta": {
         "actor-id": [
           "TA-719"
@@ -1804,11 +2108,27 @@
         {
           "dest-uuid": "3fd35d50-0700-54a8-bf6a-018e6107c290",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "3690857b-3998-53ef-8e29-9f2ad67a1d97",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "da0a406f-7ce7-5aac-b2f8-5a6f06b05844",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
+          "type": "targets"
         }
       ],
       "uuid": "fb17aaeb-c9b6-5d9c-9b6a-33ddea5b2639",
       "value": "TA-719 Copper Drift · exercise profile"
     }
   ],
-  "version": 2
+  "version": 3
 }

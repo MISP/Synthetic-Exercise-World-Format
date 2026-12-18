@@ -52,6 +52,34 @@ class NavigationTests(unittest.TestCase):
                 for tool in ("geography/atlas.html", "relationships/explorer.html", "relationships/pivotick.html"):
                     self.assertIn(self.root + tool, links)
 
+    def test_campaign_targets(self):
+        page = self.page
+        page.goto(self.root + "relationships/campaigns.html?extension=government")
+        self.assertEqual(page.locator("#choice option").count(), 20)
+        page.select_option("#target", label="GM-01 · Asterin Ministry of Union Services · Government")
+        self.assertEqual(page.locator("#choice option").count(), 2)
+        page.select_option("#choice", "NC-01")
+        self.assertIn("Government · Reported only", page.inner_text("#details"))
+        self.assertIn("Electricity · 1 incident", page.inner_text("#details"))
+        page.select_option("#coverage", "affected")
+        self.assertTrue(page.is_disabled("#export"))
+        page.select_option("#coverage", "reported")
+        page.select_option("#extension", "financial-institutions")
+        self.assertEqual(page.input_value("#target"), "")
+        self.assertEqual(page.locator("#choice option").count(), 20)
+        page.select_option("#target", label="BK-01 · North Gate Bank · Finance")
+        self.assertEqual(page.input_value("#choice"), "NC-11")
+        with page.expect_download() as download:
+            page.click("#export")
+        with download.value.path().open(encoding="utf-8", newline="") as stream:
+            row, = csv.DictReader(stream)
+        index = row["target_uuids"].split(" | ").index(page.input_value("#target"))
+        self.assertEqual(row["target_extensions"].split(" | ")[index], "financial-institutions")
+        self.assertEqual(row["target_incident_counts"].split(" | ")[index], "0")
+        page.click('button[type="reset"]')
+        page.wait_for_function("document.querySelector('#choice').length === 40")
+        self.assertEqual(page.locator("#target option").count(), 123)
+
     def test_incident_impacts(self):
         page = self.page
         page.goto(self.root + "relationships/incidents.html")

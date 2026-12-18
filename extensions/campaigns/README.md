@@ -6,7 +6,7 @@ Two reports name Northwind Farms and the codename Obsidian Jackal. The dates ove
 
 [![Reporting windows for two fictional campaigns per Nacre actor in 2025](../../relationships/campaigns.svg)](../../relationships/campaigns.svg)
 
-This extension assigns **40 fictional campaigns** to the 20 [Nacre actor profiles](../threat-actors/README.md). Each campaign names two target records and four MITRE ATT&CK® techniques or sub-techniques. The dates, names and attributions belong to a fictional 2025 exercise calendar. They have no bearing on the attribution of other Nacre incidents.
+This extension assigns **40 fictional campaigns** to the 20 [Nacre actor profiles](../threat-actors/README.md). Each campaign names four target records and four MITRE ATT&CK® techniques or sub-techniques. The dates, names and attributions belong to a fictional 2025 exercise calendar. They have no bearing on the attribution of other Nacre incidents.
 
 ## Read the timeline
 
@@ -14,7 +14,8 @@ Each row shows one actor. The first and last reported dates are inclusive. A bar
 
 1. Select a bar or choose a record under **Matching campaigns**. The panel shows the actor, report summary, targets and technique IDs.
 2. Select **Pin for comparison**, then choose another campaign. The comparison checks exact target and technique UUIDs and the overlap between reporting windows. You can change filters while keeping the first campaign pinned.
-3. Filter by actor, target, technique, software, date or campaign name. All conditions must match one campaign. **Download CSV** exports one row per match with the source and destination UUIDs. **Reset** clears the filters and pin.
+3. Choose a **Target extension** and **Incident coverage** to narrow the list of records. All three target filters apply to the same record. You can also filter by actor, technique, software, date or campaign name. **Reset** clears the filters and pin.
+4. **Download CSV** exports one row per matching campaign with all four targets. Read `targets`, `target_uuids`, `target_extensions` and `target_incident_counts` in the same order. A zero means the record appears only in campaign reporting for that window.
 
 Open the [software matrix](../../relationships/campaigns.html?view=software) to compare [malware families and tools](../malware-tools/README.md) by campaign. Each software record links back to the reporting campaigns and their attributed profiles.
 
@@ -28,13 +29,13 @@ The [attribution assessments](../attribution-assessments/README.md) distinguish 
 
 ## Campaign register
 
-NC-01 through NC-20 cover the first half of the exercise year. NC-21 through NC-40 cover the second half. Each actor’s two campaigns together cover all four of its target records and all seven of its technique IDs. One technique recurs across the pair. The two sets of targets are disjoint.
+NC-01 through NC-20 cover the first half of the exercise year. NC-21 through NC-40 cover the second half. Each actor’s two campaigns together cover all eight of its target records and all seven of its technique IDs. One technique recurs across the pair. The two sets of targets are disjoint.
 
-The IDs in each row form an unordered set. A campaign record makes no assertion about which technique applies to which individual target. See the [technique index](../threat-actors/README.md#technique-index) for names.
+The two half-year tables list the targets with recorded incidents. The [reported targets table](#reported-targets-without-incidents) lists the other two for each campaign. The technique IDs in each row form an unordered set. A campaign record makes no assertion about which technique applies to which individual target. See the [technique index](../threat-actors/README.md#technique-index) for names.
 
 ### January to June
 
-| Campaign | Actor | Dates (MM-DD) | Targets | ATT&CK IDs |
+| Campaign | Actor | Dates (MM-DD) | Targets with incidents | ATT&CK IDs |
 |---|---|---|---|---|
 | NC-01 · Slate Almanac | TA-700 | 01-14 to 02-22 | Northwind Farms and Northhaven Refinery | T1005, T1039, T1560.001, T1656 |
 | NC-02 · Blue Receipt | TA-701 | 03-20 to 05-04 | Basin Compute Campus and BasinLink | T1489, T1531, T1565.001, T1656 |
@@ -59,7 +60,7 @@ The IDs in each row form an unordered set. A campaign record makes no assertion 
 
 ### July to December
 
-| Campaign | Actor | Dates (MM-DD) | Targets | ATT&CK IDs |
+| Campaign | Actor | Dates (MM-DD) | Targets with incidents | ATT&CK IDs |
 |---|---|---|---|---|
 | NC-21 · Quiet Turnstile | TA-700 | 08-12 to 09-25 | Northspan Fiber and North Gate Terminal | T1039, T1113, T1114.001, T1566.001 |
 | NC-22 · Copper Fare | TA-701 | 10-03 to 11-22 | Basin Junction and Arbor Power Works | T1491.002, T1531, T1566.002, T1657 |
@@ -82,6 +83,59 @@ The IDs in each row form an unordered set. A campaign record makes no assertion 
 | NC-39 · Polar Margin | TA-718 | 10-22 to 12-05 | North Quay and Polar Relay | T1039, T1119, T1213.006, T1560.001 |
 | NC-40 · Citrus Press | TA-719 | 07-21 to 09-06 | Equator Airport and Quenari Relief Store | T1213.004, T1491.002, T1566.002, T1656 |
 
+### Reported targets without incidents
+
+Each report also names a government or financial record and one other record. The three incidents in that campaign cover neither of these two targets. Check the campaign description for the connection and the [incident register](../cyber-incidents/README.md) for documented impacts. A secondary impact alone does not establish targeting.
+
+| Campaign | Government or finance | Other reported target |
+|---|---|---|
+| NC-01 | GM-01 · Asterin Ministry of Union Services | SC-01 · Utilities CSIRT |
+| NC-02 | FR-05 · Velkar Financial Authority | SC-04 · Computing CSIRT |
+| NC-03 | GM-04 · Orinthia Ministry of Island Affairs | MO-07 · Island Record |
+| NC-04 | FR-03 · Caelum Financial Authority | CI-03 · Plateau Information Office |
+| NC-05 | GP-08 · Delta Gateway Services | Neruva Delta Navy |
+| NC-06 | GM-06 · Thyros Commonwealth Ministry of Public Services | Tavren Manufacturing |
+| NC-07 | PP-02 · RidgePay | SC-04 · Computing CSIRT |
+| NC-08 | GP-09 · Tidefront Online | MC-11 · Breakwater Studios |
+| NC-09 | GM-02 · Soreth Dominion Ministry of Local Affairs | IX-05 · Supply ISAC |
+| NC-10 | BK-10 · Orchard Bank | SP-02 · LumaLoop |
+| NC-11 | BK-01 · North Gate Bank | MI-01 · Northern Defence Analysis Office |
+| NC-12 | ST-01 · HelixForge Settlement | SC-02 · Connectivity CSIRT |
+| NC-13 | GM-04 · Orinthia Ministry of Island Affairs | MC-07 · Sound House Media |
+| NC-14 | GM-03 · Caelum Ministry of Plateau Administration | CI-03 · Plateau Information Office |
+| NC-15 | PP-03 · Estuary Switch | MO-10 · Delta Dispatch |
+| NC-16 | BK-06 · Steppe Credit Bank | Thyros Field Service |
+| NC-17 | GP-07 · Corridor Connect | Tavren Manufacturing |
+| NC-18 | GM-09 · Brinax Ministry of Cooperative Services | MC-11 · Breakwater Studios |
+| NC-19 | FR-02 · Soreth Financial Authority | CI-02 · Polar Civil Assessment Service |
+| NC-20 | GM-10 · Quenari League Ministry of Civic Administration | SP-03 · Reedcast |
+| NC-21 | FR-01 · Asterin Financial Authority | IX-03 · Transit ISAC |
+| NC-22 | GM-05 · Velkar Ministry of Civic Affairs | Velkar Land Service |
+| NC-23 | FR-04 · Orinthia Financial Authority | Sound Marines Group |
+| NC-24 | GM-03 · Caelum Ministry of Plateau Administration | High Mesa Air Base |
+| NC-25 | FR-08 · Neruva Financial Authority | SP-04 · Inkrelay |
+| NC-26 | FR-06 · Thyros Financial Authority | Asterin Orbital Service |
+| NC-27 | GM-07 · Ilyndor Ministry of Municipal Affairs | Ilyndor Territorial Reserve |
+| NC-28 | FR-09 · Brinax Financial Authority | Cindrel Industries |
+| NC-29 | PP-02 · RidgePay | MI-02 · Northern Fleet Intelligence Desk |
+| NC-30 | MO-10 · Quenari Prime Municipal Office | MO-03 · Southlight TV |
+| NC-31 | GM-01 · Asterin Ministry of Union Services | Asterin Orbital Service |
+| NC-32 | GM-05 · Velkar Ministry of Civic Affairs | Caelum Air Service |
+| NC-33 | BK-04 · Sound Bank | Sound Harbor Tide Gauge |
+| NC-34 | BK-03 · Plateau Custody Bank | Glassfold Works |
+| NC-35 | GM-08 · Neruva Federal Ministry of Public Administration | Delta Shelf Seismometer |
+| NC-36 | GM-06 · Thyros Commonwealth Ministry of Public Services | IX-03 · Transit ISAC |
+| NC-37 | PP-02 · RidgePay | SC-01 · Utilities CSIRT |
+| NC-38 | BK-09 · Tideport Savings | Copper Coast Air Service |
+| NC-39 | MO-02 · Soreth Prime Municipal Office | Soreth Northern Fleet |
+| NC-40 | BK-10 · Orchard Bank | SP-01 · Tidefolio |
+
+## Exercise case · Two roles for North Gate Bank
+
+Compare [financial reporting](../../relationships/campaigns.html?extension=financial-institutions) for NC-11 with the incidents in NC-21. Which report names North Gate Bank as a target? Which one documents a consequence for the bank?
+
+**Facilitator check.** NC-11 names the bank as a lender in the airport review. Its incidents concern Northwind Farms and Northreach Airport. NC-21 records a secondary impact at the bank in a separate billing dispute. Keep the two assessments separate even though both actors use the name Obsidian Jackal.
+
 ## Exercise case · Two reports from Northwind
 
 An analyst proposes merging Slate Almanac and North Window. The reports share the same codename, mention Northwind Farms and include T1039. A partner later supplies a report dated 23 February.
@@ -92,13 +146,15 @@ An analyst proposes merging Slate Almanac and North Window. The reports share th
 
 ## MISP Galaxy
 
-Load the [threat actor extension](../threat-actors/README.md#misp-galaxy) version 2 and its [base world](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json) and [MITRE ATT&CK pattern collection](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/mitre-attack-pattern.json). Import the [Galaxy definition](galaxies/exercise-world-campaigns.json) and [cluster collection](clusters/exercise-world-campaigns.json) under type `exercise-world-campaigns`.
+Load the [threat actor extension](../threat-actors/README.md#misp-galaxy) version 3 and its [base world](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json) and [MITRE ATT&CK pattern collection](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/mitre-attack-pattern.json). Import the [Galaxy definition](galaxies/exercise-world-campaigns.json) and [cluster collection](clusters/exercise-world-campaigns.json) under type `exercise-world-campaigns`.
 
 | Relationship | Destination | Meaning |
 |---|---|---|
 | `attributed-to` | One threat actor profile | Follow the profile’s `models-role-of` link to the original actor. The full TA number distinguishes identical codenames. |
-| `targets` | Two extension records | Each UUID belongs to the actor’s target register. |
+| `targets` | Four extension records | Each UUID belongs to the actor’s target register. |
 | `uses` | Four ATT&CK patterns | Each UUID belongs to the actor’s technique set. The external IDs appear in `meta.technique-id`. |
+
+Version 2 adds 80 target links and retains the original 40 campaign UUIDs. Count incidents by following `part-of` back to the campaign and matching the primary `affects` UUID to a `targets` UUID. Relationship order has no meaning.
 
 Each campaign carries a stable UUID, `campaign-id`, `actor-id`, `primary-motivation`, `first-seen` and `last-seen`. The `mapping-status` field marks every campaign as synthetic. Campaigns have no single geographic position.
 
@@ -106,6 +162,9 @@ Each campaign carries a stable UUID, `campaign-id`, `actor-id`, `primary-motivat
 
 The following collections resolve the target UUIDs. The [actor target register](../threat-actors/README.md#target-register) lists each record and its matching profiles.
 
+- **Public services and finance** · [government](../government/README.md#misp-galaxy), [financial institutions](../financial-institutions/README.md#misp-galaxy) and [response teams](../response-teams/README.md#misp-galaxy).
+- **Information and observation** · [media](../media/README.md#misp-galaxy), [social media](../social-media/README.md#misp-galaxy), [intelligence organisations](../intelligence-organisations/README.md#misp-galaxy) and [seismic monitoring](../seismic/README.md#misp-galaxy).
+- **Defence** · [air force](../air-force/README.md#misp-galaxy), [army](../army/README.md#misp-galaxy), [marines](../marines/README.md#misp-galaxy), [navy](../navy/README.md#misp-galaxy), [space force](../space-force/README.md#misp-galaxy), [military aviation](../military-aviation/README.md#misp-galaxy) and [arms manufacturers](../arms-manufacturers/README.md#misp-galaxy).
 - **Production** · [agriculture](../agriculture/README.md#misp-galaxy), [chemical industry](../chemical-industry/README.md#misp-galaxy), [licit drug production](../licit-drugs/README.md#misp-galaxy), [microelectronics](../microelectronics/README.md#misp-galaxy) and [oil refining](../oil-refining/README.md#misp-galaxy).
 - **Utilities and communications** · [electricity](../electricity/README.md#misp-galaxy), [water supply](../water-supply/README.md#misp-galaxy), [telecom](../telecom/README.md#misp-galaxy), [satellite communications](../satellite-communications/README.md#misp-galaxy) and [satellite navigation](../satellite-navigation/README.md#misp-galaxy).
 - **Services and transport** · [aviation](../aviation/README.md#misp-galaxy), [civil and humanitarian services](../civil-humanitarian/README.md#misp-galaxy), [coast guard](../coast-guard/README.md#misp-galaxy), [data centers](../datacenters/README.md#misp-galaxy) and [transport](../transport/README.md#misp-galaxy).
