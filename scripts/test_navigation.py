@@ -51,6 +51,28 @@ class NavigationTests(unittest.TestCase):
                 for tool in ("geography/atlas.html", "relationships/explorer.html", "relationships/pivotick.html"):
                     self.assertIn(self.root + tool, links)
 
+    def test_public_services(self):
+        page = self.page
+        page.goto(self.root + "relationships/government.html?review=GA-08-09")
+        self.assertEqual(page.locator("#matrix button").count(), 90)
+        self.assertEqual(page.inner_text("#code"), "GA-08-09")
+        self.assertEqual(page.locator("#decisions span").all_text_contents(), ["Agreement", "No agreement"])
+        self.assertIn("CE-05 · Neruva CERT", page.inner_text("#services"))
+        self.assertIn("DeltaReach", page.inner_text("#services"))
+        page.select_option("#service", "certificate-checks")
+        self.assertEqual(page.locator('#matrix button[aria-pressed=true]').all_text_contents(), ["N", "N"])
+        page.click('button[title="Brinax Collective / Ilyndor · suspended"]')
+        self.assertEqual(page.inner_text("#code"), "GA-07-09")
+        self.assertIn("Suspended", page.inner_text("#decisions"))
+        page.set_viewport_size({"width": 390, "height": 850})
+        page.select_option("#country", "Neruva Federation")
+        page.select_option("#partner", "Quenari League")
+        self.assertEqual(page.locator("#decisions span").all_text_contents(), ["No agreement", "No agreement"])
+        self.assertEqual(page.evaluate("document.documentElement.scrollWidth"), 390)
+        page.click('button[type="reset"]')
+        self.assertEqual(page.inner_text("#code"), "GA-01-02")
+        self.assertEqual(page.input_value("#service"), "outage-notices")
+
     def test_intelligence_matrix(self):
         page = self.page
         page.goto(self.root + "relationships/intelligence.html")

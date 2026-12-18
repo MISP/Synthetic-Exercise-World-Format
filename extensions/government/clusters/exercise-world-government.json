@@ -1,0 +1,4180 @@
+{
+  "authors": [
+    "MISP Project"
+  ],
+  "category": "context",
+  "description": "Fictional ministries, municipal offices, civil registries and public service portals on Nacre, with bilateral decisions on outage notices and certificate checks.",
+  "name": "Synthetic Exercise World - Government and Public Administration",
+  "source": "https://github.com/MISP/Synthetic-Exercise-World-Format",
+  "type": "exercise-world-government",
+  "uuid": "c7989164-12a5-5eb8-ba27-effffb08a7d1",
+  "values": [
+    {
+      "description": "Sets national rules for residence certificates and reviews cross-border service arrangements for Asterin Union.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Asterin Union",
+        "entity-type": [
+          "government-ministry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cb97ba71-e477-4acb-9470-10f3e6c9e1a9"
+        ],
+        "government-id": [
+          "GM-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "8fc81e30-3d2c-5704-a2c5-6de388d3641b",
+          "type": "liaises-with"
+        }
+      ],
+      "uuid": "893f6744-bafa-5e4f-9732-66f5939eb9e3",
+      "value": "GM-01 · Asterin Ministry of Union Services"
+    },
+    {
+      "description": "Processes applications for heating allowances in Asterin Prime and keeps a dated paper queue during outages.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Asterin Union",
+        "entity-type": [
+          "municipal-office"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cb97ba71-e477-4acb-9470-10f3e6c9e1a9"
+        ],
+        "government-id": [
+          "MO-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "893f6744-bafa-5e4f-9732-66f5939eb9e3",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "9cd9a6af-a39d-5fd0-a283-d5333581d06b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "6ce33e03-d51b-54a6-8fd6-e7828854283c",
+          "type": "consults"
+        }
+      ],
+      "uuid": "36f2bc49-2710-5771-8036-c06d97bc076d",
+      "value": "MO-01 · Asterin Prime Municipal Office"
+    },
+    {
+      "description": "Maintains the residence register for Asterin Union. Confirms whether a presented certificate is valid when a check is authorised.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Asterin Union",
+        "entity-type": [
+          "civil-registry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cb97ba71-e477-4acb-9470-10f3e6c9e1a9"
+        ],
+        "government-id": [
+          "CR-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "893f6744-bafa-5e4f-9732-66f5939eb9e3",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "19d2cbfb-b28f-5ba8-8260-795579bc23d9",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "7b916936-bc1c-5be8-b044-0810afbe0b8d",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "3feced7f-8140-5962-bb8f-4d87115ff5e1",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "7583b3d0-0811-5689-ad98-9a4ca3f787dd",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "6ce33e03-d51b-54a6-8fd6-e7828854283c",
+      "value": "CR-01 · Northern Civil Register"
+    },
+    {
+      "description": "Receives online applications for heating allowances and issues service interruption notices for Asterin Union.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Asterin Union",
+        "entity-type": [
+          "public-service-portal"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cb97ba71-e477-4acb-9470-10f3e6c9e1a9"
+        ],
+        "government-id": [
+          "GP-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "893f6744-bafa-5e4f-9732-66f5939eb9e3",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "3d83a50d-7976-5da1-b751-203087492f8a",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "a191b662-691d-588e-a6c0-08af403a1e5c",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "ad01ac50-eb8e-51c5-ad5e-62b6625b138d",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "b0d255b9-a74e-5854-a183-37ac51e92a69",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "3f05e36d-1549-5cd5-b66f-42fad52020a6",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "b70ec96e-ec79-5124-9b16-5439cd8484cf",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "3025e64c-9f3a-5b56-97dd-0f5a84f2c1b4",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "9cd9a6af-a39d-5fd0-a283-d5333581d06b",
+      "value": "GP-01 · Union Window"
+    },
+    {
+      "description": "Sets national rules for residence certificates and reviews cross-border service arrangements for Soreth Dominion.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Soreth Dominion",
+        "entity-type": [
+          "government-ministry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "c4be7f53-6d08-4472-8480-49ccb7946e78"
+        ],
+        "government-id": [
+          "GM-02"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "dfbfcf47-a48a-5af8-bd0d-1a6ad4450c32",
+          "type": "liaises-with"
+        }
+      ],
+      "uuid": "a8ee73e6-9546-51f6-b622-488729c087e3",
+      "value": "GM-02 · Soreth Dominion Ministry of Local Affairs"
+    },
+    {
+      "description": "Processes applications for winter food vouchers in Soreth Prime and keeps a dated paper queue during outages.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Soreth Dominion",
+        "entity-type": [
+          "municipal-office"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "c4be7f53-6d08-4472-8480-49ccb7946e78"
+        ],
+        "government-id": [
+          "MO-02"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "a8ee73e6-9546-51f6-b622-488729c087e3",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "a191b662-691d-588e-a6c0-08af403a1e5c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "19d2cbfb-b28f-5ba8-8260-795579bc23d9",
+          "type": "consults"
+        }
+      ],
+      "uuid": "2ffab42a-a8f6-5be7-9956-9955d3742a41",
+      "value": "MO-02 · Soreth Prime Municipal Office"
+    },
+    {
+      "description": "Maintains the residence register for Soreth Dominion. Confirms whether a presented certificate is valid when a check is authorised.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Soreth Dominion",
+        "entity-type": [
+          "civil-registry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "c4be7f53-6d08-4472-8480-49ccb7946e78"
+        ],
+        "government-id": [
+          "CR-02"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "a8ee73e6-9546-51f6-b622-488729c087e3",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "6ce33e03-d51b-54a6-8fd6-e7828854283c",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "64bfbaf9-8a22-5298-b421-9cc8c8c3c1dc",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "3feced7f-8140-5962-bb8f-4d87115ff5e1",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "19d2cbfb-b28f-5ba8-8260-795579bc23d9",
+      "value": "CR-02 · Polar Registry Office"
+    },
+    {
+      "description": "Receives online applications for winter food vouchers and issues service interruption notices for Soreth Dominion.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Soreth Dominion",
+        "entity-type": [
+          "public-service-portal"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "c4be7f53-6d08-4472-8480-49ccb7946e78"
+        ],
+        "government-id": [
+          "GP-02"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "a8ee73e6-9546-51f6-b622-488729c087e3",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "8f31b6a5-fa95-5e4b-bdc0-7e2c7ba3d6d6",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "9cd9a6af-a39d-5fd0-a283-d5333581d06b",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "ad01ac50-eb8e-51c5-ad5e-62b6625b138d",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "57fbd369-6c42-59cd-a273-f7a659586a2c",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "b70ec96e-ec79-5124-9b16-5439cd8484cf",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "4e60586d-d81e-530b-aacf-37ab830d4063",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "2dc1661a-b794-5308-a525-456f6cef9045",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "a191b662-691d-588e-a6c0-08af403a1e5c",
+      "value": "GP-02 · Polar Counter"
+    },
+    {
+      "description": "Sets national rules for residence certificates and reviews cross-border service arrangements for Caelum Protectorate.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Caelum Protectorate",
+        "entity-type": [
+          "government-ministry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "4a600b9f-b843-446f-a234-415aded47e1b"
+        ],
+        "government-id": [
+          "GM-03"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "7c3d8883-0793-5e7a-a543-4f65242a1a28",
+          "type": "liaises-with"
+        }
+      ],
+      "uuid": "83f8e242-d046-5b87-bce9-9bf05e11946a",
+      "value": "GM-03 · Caelum Ministry of Plateau Administration"
+    },
+    {
+      "description": "Processes applications for mountain relay work permits in Caelum Prime and keeps a dated paper queue during outages.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Caelum Protectorate",
+        "entity-type": [
+          "municipal-office"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "4a600b9f-b843-446f-a234-415aded47e1b"
+        ],
+        "government-id": [
+          "MO-03"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "83f8e242-d046-5b87-bce9-9bf05e11946a",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "ad01ac50-eb8e-51c5-ad5e-62b6625b138d",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "c5cd0c16-87d1-5b17-82db-b868c55d7ee7",
+          "type": "consults"
+        }
+      ],
+      "uuid": "4d22d372-f279-5e78-806d-8a10b48c9b16",
+      "value": "MO-03 · Caelum Prime Municipal Office"
+    },
+    {
+      "description": "Maintains the residence register for Caelum Protectorate. Confirms whether a presented certificate is valid when a check is authorised.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Caelum Protectorate",
+        "entity-type": [
+          "civil-registry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "4a600b9f-b843-446f-a234-415aded47e1b"
+        ],
+        "government-id": [
+          "CR-03"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "83f8e242-d046-5b87-bce9-9bf05e11946a",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "64bfbaf9-8a22-5298-b421-9cc8c8c3c1dc",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "9f30343d-9eb0-580b-b1a3-320b1984ad66",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "3feced7f-8140-5962-bb8f-4d87115ff5e1",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "206b85ce-bdb2-5321-826f-0f9eadcd2927",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "c5cd0c16-87d1-5b17-82db-b868c55d7ee7",
+      "value": "CR-03 · Plateau Civil Register"
+    },
+    {
+      "description": "Receives online applications for mountain relay work permits and issues service interruption notices for Caelum Protectorate.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Caelum Protectorate",
+        "entity-type": [
+          "public-service-portal"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "4a600b9f-b843-446f-a234-415aded47e1b"
+        ],
+        "government-id": [
+          "GP-03"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "83f8e242-d046-5b87-bce9-9bf05e11946a",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "9547d310-1b5d-554f-95d7-1c1e2b223adb",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "9cd9a6af-a39d-5fd0-a283-d5333581d06b",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "a191b662-691d-588e-a6c0-08af403a1e5c",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "57fbd369-6c42-59cd-a273-f7a659586a2c",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "b0d255b9-a74e-5854-a183-37ac51e92a69",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "3f05e36d-1549-5cd5-b66f-42fad52020a6",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "b70ec96e-ec79-5124-9b16-5439cd8484cf",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "2dc1661a-b794-5308-a525-456f6cef9045",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "ad01ac50-eb8e-51c5-ad5e-62b6625b138d",
+      "value": "GP-03 · Mesa Access"
+    },
+    {
+      "description": "Sets national rules for residence certificates and reviews cross-border service arrangements for Orinthia.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Orinthia",
+        "entity-type": [
+          "government-ministry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "74d2286a-1b87-4984-8dd1-c5bd466ecca5"
+        ],
+        "government-id": [
+          "GM-04"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "269a0093-43dd-5e27-ba50-0e92c287ddc3",
+          "type": "liaises-with"
+        }
+      ],
+      "uuid": "9d41fdc9-9599-583a-86af-454297def702",
+      "value": "GM-04 · Orinthia Ministry of Island Affairs"
+    },
+    {
+      "description": "Processes applications for inter-island patient travel grants in Orinthia Prime and keeps a dated paper queue during outages.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Orinthia",
+        "entity-type": [
+          "municipal-office"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "74d2286a-1b87-4984-8dd1-c5bd466ecca5"
+        ],
+        "government-id": [
+          "MO-04"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "9d41fdc9-9599-583a-86af-454297def702",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "57fbd369-6c42-59cd-a273-f7a659586a2c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "64bfbaf9-8a22-5298-b421-9cc8c8c3c1dc",
+          "type": "consults"
+        }
+      ],
+      "uuid": "78f6822a-b9ff-5b28-8fb8-ffcfd8ed5076",
+      "value": "MO-04 · Orinthia Prime Municipal Office"
+    },
+    {
+      "description": "Maintains the residence register for Orinthia. Confirms whether a presented certificate is valid when a check is authorised.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Orinthia",
+        "entity-type": [
+          "civil-registry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "74d2286a-1b87-4984-8dd1-c5bd466ecca5"
+        ],
+        "government-id": [
+          "CR-04"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "9d41fdc9-9599-583a-86af-454297def702",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "19d2cbfb-b28f-5ba8-8260-795579bc23d9",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "c5cd0c16-87d1-5b17-82db-b868c55d7ee7",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "9f30343d-9eb0-580b-b1a3-320b1984ad66",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "3feced7f-8140-5962-bb8f-4d87115ff5e1",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "e102a170-b262-5d63-96e0-13f84c6af5ce",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "64bfbaf9-8a22-5298-b421-9cc8c8c3c1dc",
+      "value": "CR-04 · Sound Registry Office"
+    },
+    {
+      "description": "Receives online applications for inter-island patient travel grants and issues service interruption notices for Orinthia.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Orinthia",
+        "entity-type": [
+          "public-service-portal"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "74d2286a-1b87-4984-8dd1-c5bd466ecca5"
+        ],
+        "government-id": [
+          "GP-04"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "9d41fdc9-9599-583a-86af-454297def702",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "9df1eaab-6203-51c4-bd84-c7343ae224c1",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "a191b662-691d-588e-a6c0-08af403a1e5c",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "ad01ac50-eb8e-51c5-ad5e-62b6625b138d",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "b70ec96e-ec79-5124-9b16-5439cd8484cf",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "3025e64c-9f3a-5b56-97dd-0f5a84f2c1b4",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "4e60586d-d81e-530b-aacf-37ab830d4063",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "2dc1661a-b794-5308-a525-456f6cef9045",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "57fbd369-6c42-59cd-a273-f7a659586a2c",
+      "value": "GP-04 · Island Window"
+    },
+    {
+      "description": "Sets national rules for residence certificates and reviews cross-border service arrangements for Velkar Republic.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Velkar Republic",
+        "entity-type": [
+          "government-ministry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "e4cd09cc-7be7-46ef-8989-5b9a812b49fe"
+        ],
+        "government-id": [
+          "GM-05"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "9a34b0dc-e619-5575-917f-fcfe3539bc71",
+          "type": "liaises-with"
+        }
+      ],
+      "uuid": "66484b4a-966f-55be-bffb-1e00d6394b94",
+      "value": "GM-05 · Velkar Ministry of Civic Affairs"
+    },
+    {
+      "description": "Processes applications for household tax rebates in Velkar Prime and keeps a dated paper queue during outages.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Velkar Republic",
+        "entity-type": [
+          "municipal-office"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "e4cd09cc-7be7-46ef-8989-5b9a812b49fe"
+        ],
+        "government-id": [
+          "MO-05"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "66484b4a-966f-55be-bffb-1e00d6394b94",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "b0d255b9-a74e-5854-a183-37ac51e92a69",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "9f30343d-9eb0-580b-b1a3-320b1984ad66",
+          "type": "consults"
+        }
+      ],
+      "uuid": "bbd88adf-0be2-553e-86f1-68d2776c4b2d",
+      "value": "MO-05 · Velkar Prime Municipal Office"
+    },
+    {
+      "description": "Maintains the residence register for Velkar Republic. Confirms whether a presented certificate is valid when a check is authorised.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Velkar Republic",
+        "entity-type": [
+          "civil-registry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "e4cd09cc-7be7-46ef-8989-5b9a812b49fe"
+        ],
+        "government-id": [
+          "CR-05"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "66484b4a-966f-55be-bffb-1e00d6394b94",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "c5cd0c16-87d1-5b17-82db-b868c55d7ee7",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "64bfbaf9-8a22-5298-b421-9cc8c8c3c1dc",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "7b916936-bc1c-5be8-b044-0810afbe0b8d",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "3feced7f-8140-5962-bb8f-4d87115ff5e1",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "e102a170-b262-5d63-96e0-13f84c6af5ce",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "9f30343d-9eb0-580b-b1a3-320b1984ad66",
+      "value": "CR-05 · Basin Civil Register"
+    },
+    {
+      "description": "Receives online applications for household tax rebates and issues service interruption notices for Velkar Republic.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Velkar Republic",
+        "entity-type": [
+          "public-service-portal"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "e4cd09cc-7be7-46ef-8989-5b9a812b49fe"
+        ],
+        "government-id": [
+          "GP-05"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "66484b4a-966f-55be-bffb-1e00d6394b94",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "7bf88fa9-be22-5b6a-bcd1-40879dd64602",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "9cd9a6af-a39d-5fd0-a283-d5333581d06b",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "ad01ac50-eb8e-51c5-ad5e-62b6625b138d",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "3f05e36d-1549-5cd5-b66f-42fad52020a6",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "b70ec96e-ec79-5124-9b16-5439cd8484cf",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "3025e64c-9f3a-5b56-97dd-0f5a84f2c1b4",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "b0d255b9-a74e-5854-a183-37ac51e92a69",
+      "value": "GP-05 · Basin Direct"
+    },
+    {
+      "description": "Sets national rules for residence certificates and reviews cross-border service arrangements for Thyros Commonwealth.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Thyros Commonwealth",
+        "entity-type": [
+          "government-ministry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "970fd807-b09e-4379-9a44-bebc5d0b9869"
+        ],
+        "government-id": [
+          "GM-06"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "89d5bc5d-c39f-515e-9869-64d0408ffbc1",
+          "type": "liaises-with"
+        }
+      ],
+      "uuid": "55a56174-5e03-5037-8aec-f22860ab01cc",
+      "value": "GM-06 · Thyros Commonwealth Ministry of Public Services"
+    },
+    {
+      "description": "Processes applications for seasonal haulage permits in Thyros Prime and keeps a dated paper queue during outages.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Thyros Commonwealth",
+        "entity-type": [
+          "municipal-office"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "970fd807-b09e-4379-9a44-bebc5d0b9869"
+        ],
+        "government-id": [
+          "MO-06"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "55a56174-5e03-5037-8aec-f22860ab01cc",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "3f05e36d-1549-5cd5-b66f-42fad52020a6",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "7b916936-bc1c-5be8-b044-0810afbe0b8d",
+          "type": "consults"
+        }
+      ],
+      "uuid": "404c870f-6fc7-54e4-bd14-2b3481a52491",
+      "value": "MO-06 · Thyros Prime Municipal Office"
+    },
+    {
+      "description": "Maintains the residence register for Thyros Commonwealth. Confirms whether a presented certificate is valid when a check is authorised.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Thyros Commonwealth",
+        "entity-type": [
+          "civil-registry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "970fd807-b09e-4379-9a44-bebc5d0b9869"
+        ],
+        "government-id": [
+          "CR-06"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "55a56174-5e03-5037-8aec-f22860ab01cc",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "6ce33e03-d51b-54a6-8fd6-e7828854283c",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "9f30343d-9eb0-580b-b1a3-320b1984ad66",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "3feced7f-8140-5962-bb8f-4d87115ff5e1",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "206b85ce-bdb2-5321-826f-0f9eadcd2927",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "7b916936-bc1c-5be8-b044-0810afbe0b8d",
+      "value": "CR-06 · Steppe Registry Office"
+    },
+    {
+      "description": "Receives online applications for seasonal haulage permits and issues service interruption notices for Thyros Commonwealth.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Thyros Commonwealth",
+        "entity-type": [
+          "public-service-portal"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "970fd807-b09e-4379-9a44-bebc5d0b9869"
+        ],
+        "government-id": [
+          "GP-06"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "55a56174-5e03-5037-8aec-f22860ab01cc",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "4bf278fc-f88d-5335-bd29-a1aa6326adff",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "9cd9a6af-a39d-5fd0-a283-d5333581d06b",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "ad01ac50-eb8e-51c5-ad5e-62b6625b138d",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "b0d255b9-a74e-5854-a183-37ac51e92a69",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "b70ec96e-ec79-5124-9b16-5439cd8484cf",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "3025e64c-9f3a-5b56-97dd-0f5a84f2c1b4",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "4e60586d-d81e-530b-aacf-37ab830d4063",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "3f05e36d-1549-5cd5-b66f-42fad52020a6",
+      "value": "GP-06 · Steppe Desk"
+    },
+    {
+      "description": "Sets national rules for residence certificates and reviews cross-border service arrangements for Ilyndor.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Ilyndor",
+        "entity-type": [
+          "government-ministry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "1e875520-fb3e-4d26-a982-44a5fb7f9375"
+        ],
+        "government-id": [
+          "GM-07"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "8e6329f3-ecd7-5d80-a4c0-52016ebfd02a",
+          "type": "liaises-with"
+        }
+      ],
+      "uuid": "006f0383-9f80-5265-b593-54e6fa09a321",
+      "value": "GM-07 · Ilyndor Ministry of Municipal Affairs"
+    },
+    {
+      "description": "Processes applications for temporary residence in Ilyndor Prime and keeps a dated paper queue during outages.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Ilyndor",
+        "entity-type": [
+          "municipal-office"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "1e875520-fb3e-4d26-a982-44a5fb7f9375"
+        ],
+        "government-id": [
+          "MO-07"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "006f0383-9f80-5265-b593-54e6fa09a321",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "b70ec96e-ec79-5124-9b16-5439cd8484cf",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3feced7f-8140-5962-bb8f-4d87115ff5e1",
+          "type": "consults"
+        }
+      ],
+      "uuid": "399f3fb2-3b1f-5e6c-9945-d3f6e8b2ff17",
+      "value": "MO-07 · Ilyndor Prime Municipal Office"
+    },
+    {
+      "description": "Maintains the residence register for Ilyndor. Confirms whether a presented certificate is valid when a check is authorised.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Ilyndor",
+        "entity-type": [
+          "civil-registry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "1e875520-fb3e-4d26-a982-44a5fb7f9375"
+        ],
+        "government-id": [
+          "CR-07"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "006f0383-9f80-5265-b593-54e6fa09a321",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "6ce33e03-d51b-54a6-8fd6-e7828854283c",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "19d2cbfb-b28f-5ba8-8260-795579bc23d9",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "c5cd0c16-87d1-5b17-82db-b868c55d7ee7",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "64bfbaf9-8a22-5298-b421-9cc8c8c3c1dc",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "9f30343d-9eb0-580b-b1a3-320b1984ad66",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "7b916936-bc1c-5be8-b044-0810afbe0b8d",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "206b85ce-bdb2-5321-826f-0f9eadcd2927",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "e102a170-b262-5d63-96e0-13f84c6af5ce",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "3feced7f-8140-5962-bb8f-4d87115ff5e1",
+      "value": "CR-07 · Corridor Civil Register"
+    },
+    {
+      "description": "Receives online applications for temporary residence and issues service interruption notices for Ilyndor.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Ilyndor",
+        "entity-type": [
+          "public-service-portal"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "1e875520-fb3e-4d26-a982-44a5fb7f9375"
+        ],
+        "government-id": [
+          "GP-07"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "006f0383-9f80-5265-b593-54e6fa09a321",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "69aa2d21-8251-52f8-91c0-c33b1f684040",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "9cd9a6af-a39d-5fd0-a283-d5333581d06b",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "a191b662-691d-588e-a6c0-08af403a1e5c",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "ad01ac50-eb8e-51c5-ad5e-62b6625b138d",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "57fbd369-6c42-59cd-a273-f7a659586a2c",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "b0d255b9-a74e-5854-a183-37ac51e92a69",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "3f05e36d-1549-5cd5-b66f-42fad52020a6",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "3025e64c-9f3a-5b56-97dd-0f5a84f2c1b4",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "4e60586d-d81e-530b-aacf-37ab830d4063",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "2dc1661a-b794-5308-a525-456f6cef9045",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "b70ec96e-ec79-5124-9b16-5439cd8484cf",
+      "value": "GP-07 · Corridor Connect"
+    },
+    {
+      "description": "Sets national rules for residence certificates and reviews cross-border service arrangements for Neruva Federation.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Neruva Federation",
+        "entity-type": [
+          "government-ministry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cfe1b22e-38b5-4077-bb90-b2bc5fedb965"
+        ],
+        "government-id": [
+          "GM-08"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "0d6d379c-ef61-5e4c-aa8b-ea12c5534c98",
+          "type": "liaises-with"
+        }
+      ],
+      "uuid": "7c72dd74-2355-5f81-ac9e-0ba1c36f68c9",
+      "value": "GM-08 · Neruva Federal Ministry of Public Administration"
+    },
+    {
+      "description": "Processes applications for port worker travel passes in Neruva Prime and keeps a dated paper queue during outages.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Neruva Federation",
+        "entity-type": [
+          "municipal-office"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cfe1b22e-38b5-4077-bb90-b2bc5fedb965"
+        ],
+        "government-id": [
+          "MO-08"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "7c72dd74-2355-5f81-ac9e-0ba1c36f68c9",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "3025e64c-9f3a-5b56-97dd-0f5a84f2c1b4",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "206b85ce-bdb2-5321-826f-0f9eadcd2927",
+          "type": "consults"
+        }
+      ],
+      "uuid": "fcfa48b3-8b14-5410-8a66-b9d6b892be67",
+      "value": "MO-08 · Neruva Prime Municipal Office"
+    },
+    {
+      "description": "Maintains the residence register for Neruva Federation. Confirms whether a presented certificate is valid when a check is authorised.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Neruva Federation",
+        "entity-type": [
+          "civil-registry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cfe1b22e-38b5-4077-bb90-b2bc5fedb965"
+        ],
+        "government-id": [
+          "CR-08"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "7c72dd74-2355-5f81-ac9e-0ba1c36f68c9",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "c5cd0c16-87d1-5b17-82db-b868c55d7ee7",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "7b916936-bc1c-5be8-b044-0810afbe0b8d",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "3feced7f-8140-5962-bb8f-4d87115ff5e1",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "206b85ce-bdb2-5321-826f-0f9eadcd2927",
+      "value": "CR-08 · Delta Registry Office"
+    },
+    {
+      "description": "Receives online applications for port worker travel passes and issues service interruption notices for Neruva Federation.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Neruva Federation",
+        "entity-type": [
+          "public-service-portal"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "cfe1b22e-38b5-4077-bb90-b2bc5fedb965"
+        ],
+        "government-id": [
+          "GP-08"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "7c72dd74-2355-5f81-ac9e-0ba1c36f68c9",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "a8a57b75-e769-5ba1-b6b2-fdff1caa2b30",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "9cd9a6af-a39d-5fd0-a283-d5333581d06b",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "57fbd369-6c42-59cd-a273-f7a659586a2c",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "b0d255b9-a74e-5854-a183-37ac51e92a69",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "3f05e36d-1549-5cd5-b66f-42fad52020a6",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "b70ec96e-ec79-5124-9b16-5439cd8484cf",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "4e60586d-d81e-530b-aacf-37ab830d4063",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "3025e64c-9f3a-5b56-97dd-0f5a84f2c1b4",
+      "value": "GP-08 · Delta Gateway Services"
+    },
+    {
+      "description": "Sets national rules for residence certificates and reviews cross-border service arrangements for Brinax Collective.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Brinax Collective",
+        "entity-type": [
+          "government-ministry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "91f273f8-66c0-446f-bdb2-4233fd0c55ef"
+        ],
+        "government-id": [
+          "GM-09"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "147c9def-3f11-5b4f-a836-070f06798a62",
+          "type": "liaises-with"
+        }
+      ],
+      "uuid": "e58341c7-df25-5c37-855e-c4574b432f35",
+      "value": "GM-09 · Brinax Ministry of Cooperative Services"
+    },
+    {
+      "description": "Processes applications for ferry fare concessions in Brinax Prime and keeps a dated paper queue during outages.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Brinax Collective",
+        "entity-type": [
+          "municipal-office"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "91f273f8-66c0-446f-bdb2-4233fd0c55ef"
+        ],
+        "government-id": [
+          "MO-09"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "e58341c7-df25-5c37-855e-c4574b432f35",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "4e60586d-d81e-530b-aacf-37ab830d4063",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "7583b3d0-0811-5689-ad98-9a4ca3f787dd",
+          "type": "consults"
+        }
+      ],
+      "uuid": "6aaf586c-c4ab-532c-97dd-80355654ac74",
+      "value": "MO-09 · Brinax Prime Municipal Office"
+    },
+    {
+      "description": "Maintains the residence register for Brinax Collective. Confirms whether a presented certificate is valid when a check is authorised.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Brinax Collective",
+        "entity-type": [
+          "civil-registry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "91f273f8-66c0-446f-bdb2-4233fd0c55ef"
+        ],
+        "government-id": [
+          "CR-09"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "e58341c7-df25-5c37-855e-c4574b432f35",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "6ce33e03-d51b-54a6-8fd6-e7828854283c",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "e102a170-b262-5d63-96e0-13f84c6af5ce",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "7583b3d0-0811-5689-ad98-9a4ca3f787dd",
+      "value": "CR-09 · Coastal Civil Register"
+    },
+    {
+      "description": "Receives online applications for ferry fare concessions and issues service interruption notices for Brinax Collective.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Brinax Collective",
+        "entity-type": [
+          "public-service-portal"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "91f273f8-66c0-446f-bdb2-4233fd0c55ef"
+        ],
+        "government-id": [
+          "GP-09"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "e58341c7-df25-5c37-855e-c4574b432f35",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "ef987a45-cb47-50b2-a795-a561af0e2b8a",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "a191b662-691d-588e-a6c0-08af403a1e5c",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "57fbd369-6c42-59cd-a273-f7a659586a2c",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "3f05e36d-1549-5cd5-b66f-42fad52020a6",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "b70ec96e-ec79-5124-9b16-5439cd8484cf",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "3025e64c-9f3a-5b56-97dd-0f5a84f2c1b4",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "2dc1661a-b794-5308-a525-456f6cef9045",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "4e60586d-d81e-530b-aacf-37ab830d4063",
+      "value": "GP-09 · Tidefront Online"
+    },
+    {
+      "description": "Sets national rules for residence certificates and reviews cross-border service arrangements for Quenari League.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Quenari League",
+        "entity-type": [
+          "government-ministry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "54670ad5-49fe-4d0c-8a81-84b06a8b5050"
+        ],
+        "government-id": [
+          "GM-10"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "53d6badc-fd64-5c22-8283-ee5a57cccc35",
+          "type": "liaises-with"
+        }
+      ],
+      "uuid": "3690857b-3998-53ef-8e29-9f2ad67a1d97",
+      "value": "GM-10 · Quenari League Ministry of Civic Administration"
+    },
+    {
+      "description": "Processes applications for harvest worker allowances in Quenari Prime and keeps a dated paper queue during outages.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Quenari League",
+        "entity-type": [
+          "municipal-office"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "54670ad5-49fe-4d0c-8a81-84b06a8b5050"
+        ],
+        "government-id": [
+          "MO-10"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "3690857b-3998-53ef-8e29-9f2ad67a1d97",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "2dc1661a-b794-5308-a525-456f6cef9045",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "e102a170-b262-5d63-96e0-13f84c6af5ce",
+          "type": "consults"
+        }
+      ],
+      "uuid": "38fff364-fe24-5174-83df-1044f97ad6e1",
+      "value": "MO-10 · Quenari Prime Municipal Office"
+    },
+    {
+      "description": "Maintains the residence register for Quenari League. Confirms whether a presented certificate is valid when a check is authorised.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Quenari League",
+        "entity-type": [
+          "civil-registry"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "54670ad5-49fe-4d0c-8a81-84b06a8b5050"
+        ],
+        "government-id": [
+          "CR-10"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "3690857b-3998-53ef-8e29-9f2ad67a1d97",
+          "type": "reports-to"
+        },
+        {
+          "dest-uuid": "64bfbaf9-8a22-5298-b421-9cc8c8c3c1dc",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "9f30343d-9eb0-580b-b1a3-320b1984ad66",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "3feced7f-8140-5962-bb8f-4d87115ff5e1",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "7583b3d0-0811-5689-ad98-9a4ca3f787dd",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "e102a170-b262-5d63-96e0-13f84c6af5ce",
+      "value": "CR-10 · Equator Registry Office"
+    },
+    {
+      "description": "Receives online applications for harvest worker allowances and issues service interruption notices for Quenari League.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Quenari League",
+        "entity-type": [
+          "public-service-portal"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "geographic-feature-id": [
+          "54670ad5-49fe-4d0c-8a81-84b06a8b5050"
+        ],
+        "government-id": [
+          "GP-10"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "operates-in"
+        },
+        {
+          "dest-uuid": "3690857b-3998-53ef-8e29-9f2ad67a1d97",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "1747fb93-72b2-54dd-add1-8852bb420adb",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "a191b662-691d-588e-a6c0-08af403a1e5c",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "ad01ac50-eb8e-51c5-ad5e-62b6625b138d",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "57fbd369-6c42-59cd-a273-f7a659586a2c",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "b70ec96e-ec79-5124-9b16-5439cd8484cf",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "4e60586d-d81e-530b-aacf-37ab830d4063",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "2dc1661a-b794-5308-a525-456f6cef9045",
+      "value": "GP-10 · Orchard Window"
+    },
+    {
+      "description": "The northern desks recognise residence certificates for winter relief and exchange service notices.",
+      "meta": {
+        "certificate-checks": [
+          "agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-01-02"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "893f6744-bafa-5e4f-9732-66f5939eb9e3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "a8ee73e6-9546-51f6-b622-488729c087e3",
+          "type": "documents"
+        }
+      ],
+      "uuid": "560aba16-ddb1-54b5-a76e-76bfbb709a0c",
+      "value": "GA-01-02 · Asterin Union / Soreth Dominion"
+    },
+    {
+      "description": "The plateau accepts interruption notices but requires a locally issued certificate for work permits.",
+      "meta": {
+        "certificate-checks": [
+          "no agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-01-03"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "893f6744-bafa-5e4f-9732-66f5939eb9e3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "83f8e242-d046-5b87-bce9-9bf05e11946a",
+          "type": "documents"
+        }
+      ],
+      "uuid": "5bd907cc-5ed1-5c01-a25e-ff845544fcfa",
+      "value": "GA-01-03 · Asterin Union / Caelum Protectorate"
+    },
+    {
+      "description": "The island and union offices use separate intake rules and have signed neither schedule.",
+      "meta": {
+        "certificate-checks": [
+          "no agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-01-04"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "no agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "893f6744-bafa-5e4f-9732-66f5939eb9e3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "9d41fdc9-9599-583a-86af-454297def702",
+          "type": "documents"
+        }
+      ],
+      "uuid": "14da20af-91bb-50d6-b208-2be987434282",
+      "value": "GA-01-04 · Asterin Union / Orinthia"
+    },
+    {
+      "description": "Both portals exchange notices. The registries paused checks after a district renumbering.",
+      "meta": {
+        "certificate-checks": [
+          "suspended"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-01-05"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "893f6744-bafa-5e4f-9732-66f5939eb9e3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "66484b4a-966f-55be-bffb-1e00d6394b94",
+          "type": "documents"
+        }
+      ],
+      "uuid": "8de3baa1-a548-583e-b79c-71e65a1f0256",
+      "value": "GA-01-05 · Asterin Union / Velkar Republic"
+    },
+    {
+      "description": "Seasonal workers can present either residence certificate. Both portals report delays.",
+      "meta": {
+        "certificate-checks": [
+          "agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-01-06"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "893f6744-bafa-5e4f-9732-66f5939eb9e3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "55a56174-5e03-5037-8aec-f22860ab01cc",
+          "type": "documents"
+        }
+      ],
+      "uuid": "514bd1b8-c16f-58e4-bd12-ae78cff169d6",
+      "value": "GA-01-06 · Asterin Union / Thyros Commonwealth"
+    },
+    {
+      "description": "The corridor and union offices share a continuity schedule for people moving between them.",
+      "meta": {
+        "certificate-checks": [
+          "agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-01-07"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "893f6744-bafa-5e4f-9732-66f5939eb9e3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "006f0383-9f80-5265-b593-54e6fa09a321",
+          "type": "documents"
+        }
+      ],
+      "uuid": "7a316fa2-f577-57fd-8e52-4f7135296537",
+      "value": "GA-01-07 · Asterin Union / Ilyndor"
+    },
+    {
+      "description": "The federal desk accepts outage notices only. Its travel pass review requires local evidence.",
+      "meta": {
+        "certificate-checks": [
+          "no agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-01-08"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "893f6744-bafa-5e4f-9732-66f5939eb9e3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "7c72dd74-2355-5f81-ac9e-0ba1c36f68c9",
+          "type": "documents"
+        }
+      ],
+      "uuid": "68c9237e-ba58-552c-91d7-32e0a97677a2",
+      "value": "GA-01-08 · Asterin Union / Neruva Federation"
+    },
+    {
+      "description": "The registries recognise certificates for ferry concessions. The portals have no common notice procedure.",
+      "meta": {
+        "certificate-checks": [
+          "agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-01-09"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "no agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "893f6744-bafa-5e4f-9732-66f5939eb9e3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "e58341c7-df25-5c37-855e-c4574b432f35",
+          "type": "documents"
+        }
+      ],
+      "uuid": "b3d8bef0-4cab-5430-8d60-7893767f7cb8",
+      "value": "GA-01-09 · Asterin Union / Brinax Collective"
+    },
+    {
+      "description": "Talks on farm worker applications closed without either schedule.",
+      "meta": {
+        "certificate-checks": [
+          "no agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-01-10"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "no agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "893f6744-bafa-5e4f-9732-66f5939eb9e3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "3690857b-3998-53ef-8e29-9f2ad67a1d97",
+          "type": "documents"
+        }
+      ],
+      "uuid": "d6817da4-da6b-5238-b4a3-51db2787f119",
+      "value": "GA-01-10 · Asterin Union / Quenari League"
+    },
+    {
+      "description": "The polar and plateau offices agreed on disruption warnings for remote service counters only.",
+      "meta": {
+        "certificate-checks": [
+          "no agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-02-03"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a8ee73e6-9546-51f6-b622-488729c087e3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "83f8e242-d046-5b87-bce9-9bf05e11946a",
+          "type": "documents"
+        }
+      ],
+      "uuid": "57298ffd-5d73-5fee-903e-04c8c8499fe5",
+      "value": "GA-02-03 · Soreth Dominion / Caelum Protectorate"
+    },
+    {
+      "description": "The island and polar offices accept residence checks for medical travel and exchange delay notices.",
+      "meta": {
+        "certificate-checks": [
+          "agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-02-04"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a8ee73e6-9546-51f6-b622-488729c087e3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "9d41fdc9-9599-583a-86af-454297def702",
+          "type": "documents"
+        }
+      ],
+      "uuid": "6d5e7e0c-de3e-501f-9b6e-adc3d5c3fa69",
+      "value": "GA-02-04 · Soreth Dominion / Orinthia"
+    },
+    {
+      "description": "The two ministries could not agree on record retention or a notice desk.",
+      "meta": {
+        "certificate-checks": [
+          "no agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-02-05"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "no agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a8ee73e6-9546-51f6-b622-488729c087e3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "66484b4a-966f-55be-bffb-1e00d6394b94",
+          "type": "documents"
+        }
+      ],
+      "uuid": "ead4b12e-090e-503c-9717-07f45b82b08f",
+      "value": "GA-02-05 · Soreth Dominion / Velkar Republic"
+    },
+    {
+      "description": "The desks paused their winter notice pilot after duplicate alerts. They never agreed on certificate checks.",
+      "meta": {
+        "certificate-checks": [
+          "no agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-02-06"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "suspended"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a8ee73e6-9546-51f6-b622-488729c087e3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "55a56174-5e03-5037-8aec-f22860ab01cc",
+          "type": "documents"
+        }
+      ],
+      "uuid": "a57cbad0-b1ba-52d5-93da-5434b7a591d2",
+      "value": "GA-02-06 · Soreth Dominion / Thyros Commonwealth"
+    },
+    {
+      "description": "The corridor accepts polar certificates for temporary residence. Both desks send delay notices.",
+      "meta": {
+        "certificate-checks": [
+          "agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-02-07"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a8ee73e6-9546-51f6-b622-488729c087e3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "006f0383-9f80-5265-b593-54e6fa09a321",
+          "type": "documents"
+        }
+      ],
+      "uuid": "c4c82093-b477-5ea2-ad74-03d76e777bbf",
+      "value": "GA-02-07 · Soreth Dominion / Ilyndor"
+    },
+    {
+      "description": "Each ministry requires applicants to use its domestic office for both services.",
+      "meta": {
+        "certificate-checks": [
+          "no agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-02-08"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "no agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a8ee73e6-9546-51f6-b622-488729c087e3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "7c72dd74-2355-5f81-ac9e-0ba1c36f68c9",
+          "type": "documents"
+        }
+      ],
+      "uuid": "3da11096-bb41-54db-8167-1ea9da0fae5b",
+      "value": "GA-02-08 · Soreth Dominion / Neruva Federation"
+    },
+    {
+      "description": "The coastal and polar desks agreed to report delays during the winter ferry season only.",
+      "meta": {
+        "certificate-checks": [
+          "no agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-02-09"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a8ee73e6-9546-51f6-b622-488729c087e3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "e58341c7-df25-5c37-855e-c4574b432f35",
+          "type": "documents"
+        }
+      ],
+      "uuid": "606823b0-8317-5986-b723-54d341a9010c",
+      "value": "GA-02-09 · Soreth Dominion / Brinax Collective"
+    },
+    {
+      "description": "Food voucher notices continue while the registries reconcile conflicting certificate dates.",
+      "meta": {
+        "certificate-checks": [
+          "suspended"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-02-10"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "a8ee73e6-9546-51f6-b622-488729c087e3",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "3690857b-3998-53ef-8e29-9f2ad67a1d97",
+          "type": "documents"
+        }
+      ],
+      "uuid": "dc1fa6c3-9609-54a6-8243-9cb6b3727cde",
+      "value": "GA-02-10 · Soreth Dominion / Quenari League"
+    },
+    {
+      "description": "The plateau and island offices use both schedules for travelling technical staff.",
+      "meta": {
+        "certificate-checks": [
+          "agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-03-04"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "83f8e242-d046-5b87-bce9-9bf05e11946a",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "9d41fdc9-9599-583a-86af-454297def702",
+          "type": "documents"
+        }
+      ],
+      "uuid": "519ac847-ea57-5bb6-81bd-dd9c4626daaa",
+      "value": "GA-03-04 · Caelum Protectorate / Orinthia"
+    },
+    {
+      "description": "Both ministries recognise residence certificates and report delays during the annual filing period.",
+      "meta": {
+        "certificate-checks": [
+          "agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-03-05"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "83f8e242-d046-5b87-bce9-9bf05e11946a",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "66484b4a-966f-55be-bffb-1e00d6394b94",
+          "type": "documents"
+        }
+      ],
+      "uuid": "38e37b06-1c3d-5430-9a77-9c8473c1f0b5",
+      "value": "GA-03-05 · Caelum Protectorate / Velkar Republic"
+    },
+    {
+      "description": "Haulage counters can receive service notices. Work permit checks remain domestic.",
+      "meta": {
+        "certificate-checks": [
+          "no agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-03-06"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "83f8e242-d046-5b87-bce9-9bf05e11946a",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "55a56174-5e03-5037-8aec-f22860ab01cc",
+          "type": "documents"
+        }
+      ],
+      "uuid": "04eceed4-4b00-531d-959f-62247030e2c8",
+      "value": "GA-03-06 · Caelum Protectorate / Thyros Commonwealth"
+    },
+    {
+      "description": "The trade corridor and plateau desks recognise each other’s certificates and share delay notices.",
+      "meta": {
+        "certificate-checks": [
+          "agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-03-07"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "83f8e242-d046-5b87-bce9-9bf05e11946a",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "006f0383-9f80-5265-b593-54e6fa09a321",
+          "type": "documents"
+        }
+      ],
+      "uuid": "07b0587c-1d2a-57c3-bb58-de34a2e418a2",
+      "value": "GA-03-07 · Caelum Protectorate / Ilyndor"
+    },
+    {
+      "description": "The portals stopped exchanging notices during a routing review. Registry checks continue independently.",
+      "meta": {
+        "certificate-checks": [
+          "agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-03-08"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "suspended"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "83f8e242-d046-5b87-bce9-9bf05e11946a",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "7c72dd74-2355-5f81-ac9e-0ba1c36f68c9",
+          "type": "documents"
+        }
+      ],
+      "uuid": "960f7c3e-fc7c-53f2-bc80-e950379fca4c",
+      "value": "GA-03-08 · Caelum Protectorate / Neruva Federation"
+    },
+    {
+      "description": "The coastal and plateau ministries declined both parts of the proposed services compact.",
+      "meta": {
+        "certificate-checks": [
+          "no agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-03-09"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "no agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "83f8e242-d046-5b87-bce9-9bf05e11946a",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "e58341c7-df25-5c37-855e-c4574b432f35",
+          "type": "documents"
+        }
+      ],
+      "uuid": "d3e0743b-6fd4-5ab2-97ce-17c4988119db",
+      "value": "GA-03-09 · Caelum Protectorate / Brinax Collective"
+    },
+    {
+      "description": "The two administrations exchange downtime warnings for seasonal applications only.",
+      "meta": {
+        "certificate-checks": [
+          "no agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-03-10"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "83f8e242-d046-5b87-bce9-9bf05e11946a",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "3690857b-3998-53ef-8e29-9f2ad67a1d97",
+          "type": "documents"
+        }
+      ],
+      "uuid": "9e55c61a-ff43-5e3c-856b-f85b9274fe4c",
+      "value": "GA-03-10 · Caelum Protectorate / Quenari League"
+    },
+    {
+      "description": "The registry agreement covers travel grant checks. No portal notice schedule was signed.",
+      "meta": {
+        "certificate-checks": [
+          "agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-04-05"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "no agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "9d41fdc9-9599-583a-86af-454297def702",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "66484b4a-966f-55be-bffb-1e00d6394b94",
+          "type": "documents"
+        }
+      ],
+      "uuid": "76780a9d-44e7-5330-a74d-38bdc0d08f6d",
+      "value": "GA-04-05 · Orinthia / Velkar Republic"
+    },
+    {
+      "description": "Neither ministry accepted the proposed notice timetable or registry safeguards.",
+      "meta": {
+        "certificate-checks": [
+          "no agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-04-06"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "no agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "9d41fdc9-9599-583a-86af-454297def702",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "55a56174-5e03-5037-8aec-f22860ab01cc",
+          "type": "documents"
+        }
+      ],
+      "uuid": "91fe3df0-61b3-5fe2-b4d9-f434571d0d29",
+      "value": "GA-04-06 · Orinthia / Thyros Commonwealth"
+    },
+    {
+      "description": "Travellers can use residence checks at either desk. Both portals share status notices.",
+      "meta": {
+        "certificate-checks": [
+          "agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-04-07"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "9d41fdc9-9599-583a-86af-454297def702",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "006f0383-9f80-5265-b593-54e6fa09a321",
+          "type": "documents"
+        }
+      ],
+      "uuid": "1e90677c-8f3b-55ca-b3e3-6b4321532fda",
+      "value": "GA-04-07 · Orinthia / Ilyndor"
+    },
+    {
+      "description": "The delta and island desks exchange outage warnings. Each still requires its own residence evidence.",
+      "meta": {
+        "certificate-checks": [
+          "no agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-04-08"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "9d41fdc9-9599-583a-86af-454297def702",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "7c72dd74-2355-5f81-ac9e-0ba1c36f68c9",
+          "type": "documents"
+        }
+      ],
+      "uuid": "d6523634-c582-5a58-99db-945e84869ddc",
+      "value": "GA-04-08 · Orinthia / Neruva Federation"
+    },
+    {
+      "description": "The ferry offices share service alerts. A certificate numbering dispute put verification on hold.",
+      "meta": {
+        "certificate-checks": [
+          "suspended"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-04-09"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "9d41fdc9-9599-583a-86af-454297def702",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "e58341c7-df25-5c37-855e-c4574b432f35",
+          "type": "documents"
+        }
+      ],
+      "uuid": "6c0ea956-ea4f-5d52-814c-5444dd7faaae",
+      "value": "GA-04-09 · Orinthia / Brinax Collective"
+    },
+    {
+      "description": "The island and league desks support both services for visiting workers and their families.",
+      "meta": {
+        "certificate-checks": [
+          "agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-04-10"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "9d41fdc9-9599-583a-86af-454297def702",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "3690857b-3998-53ef-8e29-9f2ad67a1d97",
+          "type": "documents"
+        }
+      ],
+      "uuid": "df08ee5a-586b-5bb9-bf98-2007295ac45a",
+      "value": "GA-04-10 · Orinthia / Quenari League"
+    },
+    {
+      "description": "The basin and steppe desks exchange delay notices and recognise residence certificates for tax filing.",
+      "meta": {
+        "certificate-checks": [
+          "agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-05-06"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "66484b4a-966f-55be-bffb-1e00d6394b94",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "55a56174-5e03-5037-8aec-f22860ab01cc",
+          "type": "documents"
+        }
+      ],
+      "uuid": "cd4a6f7e-7e56-5ed4-8114-25ce76609be0",
+      "value": "GA-05-06 · Velkar Republic / Thyros Commonwealth"
+    },
+    {
+      "description": "The two administrations adopted both schedules for cross-border commuters.",
+      "meta": {
+        "certificate-checks": [
+          "agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-05-07"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "66484b4a-966f-55be-bffb-1e00d6394b94",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "006f0383-9f80-5265-b593-54e6fa09a321",
+          "type": "documents"
+        }
+      ],
+      "uuid": "8c2eb176-37d0-5aac-8dee-6189ed9c2867",
+      "value": "GA-05-07 · Velkar Republic / Ilyndor"
+    },
+    {
+      "description": "The basin and delta ministries agreed on filing outage notices only.",
+      "meta": {
+        "certificate-checks": [
+          "no agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-05-08"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "66484b4a-966f-55be-bffb-1e00d6394b94",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "7c72dd74-2355-5f81-ac9e-0ba1c36f68c9",
+          "type": "documents"
+        }
+      ],
+      "uuid": "3eafb5ae-9327-50ae-933a-26285dd67cec",
+      "value": "GA-05-08 · Velkar Republic / Neruva Federation"
+    },
+    {
+      "description": "The parties ended their pilot discussions before adopting either schedule.",
+      "meta": {
+        "certificate-checks": [
+          "no agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-05-09"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "no agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "66484b4a-966f-55be-bffb-1e00d6394b94",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "e58341c7-df25-5c37-855e-c4574b432f35",
+          "type": "documents"
+        }
+      ],
+      "uuid": "0a623bbd-19b0-5f6f-bac7-6e6dd5ee974b",
+      "value": "GA-05-09 · Velkar Republic / Brinax Collective"
+    },
+    {
+      "description": "The portals paused notices after a clock discrepancy. The two registries still accept checks.",
+      "meta": {
+        "certificate-checks": [
+          "agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-05-10"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "suspended"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "66484b4a-966f-55be-bffb-1e00d6394b94",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "3690857b-3998-53ef-8e29-9f2ad67a1d97",
+          "type": "documents"
+        }
+      ],
+      "uuid": "6fe493b9-57c0-5a53-be71-07bda2c845be",
+      "value": "GA-05-10 · Velkar Republic / Quenari League"
+    },
+    {
+      "description": "Both schedules cover the corridor’s seasonal transport workers.",
+      "meta": {
+        "certificate-checks": [
+          "agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-06-07"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "55a56174-5e03-5037-8aec-f22860ab01cc",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "006f0383-9f80-5265-b593-54e6fa09a321",
+          "type": "documents"
+        }
+      ],
+      "uuid": "344ea8fc-f11f-56c8-9633-4cae3a928a6a",
+      "value": "GA-06-07 · Thyros Commonwealth / Ilyndor"
+    },
+    {
+      "description": "The steppe and delta offices share notices and verify residence for drivers moving between depots.",
+      "meta": {
+        "certificate-checks": [
+          "agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-06-08"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "55a56174-5e03-5037-8aec-f22860ab01cc",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "7c72dd74-2355-5f81-ac9e-0ba1c36f68c9",
+          "type": "documents"
+        }
+      ],
+      "uuid": "0a815f3b-e79d-5711-bbbb-63eb62d45a1e",
+      "value": "GA-06-08 · Thyros Commonwealth / Neruva Federation"
+    },
+    {
+      "description": "The offices exchange ferry and road permit service delays only.",
+      "meta": {
+        "certificate-checks": [
+          "no agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-06-09"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "55a56174-5e03-5037-8aec-f22860ab01cc",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "e58341c7-df25-5c37-855e-c4574b432f35",
+          "type": "documents"
+        }
+      ],
+      "uuid": "e853ea5e-a8d0-522e-8951-0c7dc6ab7303",
+      "value": "GA-06-09 · Thyros Commonwealth / Brinax Collective"
+    },
+    {
+      "description": "No notice agreement exists. The registries suspended verification during a certificate redesign.",
+      "meta": {
+        "certificate-checks": [
+          "suspended"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-06-10"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "no agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "55a56174-5e03-5037-8aec-f22860ab01cc",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "3690857b-3998-53ef-8e29-9f2ad67a1d97",
+          "type": "documents"
+        }
+      ],
+      "uuid": "8b85fbb4-4b4b-53d0-92d4-87d5c057f74e",
+      "value": "GA-06-10 · Thyros Commonwealth / Quenari League"
+    },
+    {
+      "description": "The corridor and delta offices check residence for temporary workers and exchange outage notices.",
+      "meta": {
+        "certificate-checks": [
+          "agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-07-08"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "006f0383-9f80-5265-b593-54e6fa09a321",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "7c72dd74-2355-5f81-ac9e-0ba1c36f68c9",
+          "type": "documents"
+        }
+      ],
+      "uuid": "5b5545af-0cc9-5e31-abef-adc212b661ac",
+      "value": "GA-07-08 · Ilyndor / Neruva Federation"
+    },
+    {
+      "description": "The corridor and coastal desks exchange notices. The registries suspended checks after duplicate serials appeared.",
+      "meta": {
+        "certificate-checks": [
+          "suspended"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-07-09"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "006f0383-9f80-5265-b593-54e6fa09a321",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "e58341c7-df25-5c37-855e-c4574b432f35",
+          "type": "documents"
+        }
+      ],
+      "uuid": "7d2b2dc1-088f-5544-882b-10cb9e66d5d6",
+      "value": "GA-07-09 · Ilyndor / Brinax Collective"
+    },
+    {
+      "description": "The corridor and league ministries accepted both schedules for the harvest season.",
+      "meta": {
+        "certificate-checks": [
+          "agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-07-10"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "006f0383-9f80-5265-b593-54e6fa09a321",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "3690857b-3998-53ef-8e29-9f2ad67a1d97",
+          "type": "documents"
+        }
+      ],
+      "uuid": "b6f7f022-b845-575b-9748-ce0171c56923",
+      "value": "GA-07-10 · Ilyndor / Quenari League"
+    },
+    {
+      "description": "The delta and coastal desks can warn each other of portal delays. Neither registry accepts direct checks from the other.",
+      "meta": {
+        "certificate-checks": [
+          "no agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-08-09"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "7c72dd74-2355-5f81-ac9e-0ba1c36f68c9",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "e58341c7-df25-5c37-855e-c4574b432f35",
+          "type": "documents"
+        }
+      ],
+      "uuid": "b70fbb23-1813-5828-a92f-433762f76c7a",
+      "value": "GA-08-09 · Neruva Federation / Brinax Collective"
+    },
+    {
+      "description": "The two ministries retained local processing after talks on seasonal passes ended without agreement.",
+      "meta": {
+        "certificate-checks": [
+          "no agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-08-10"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "no agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "7c72dd74-2355-5f81-ac9e-0ba1c36f68c9",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "3690857b-3998-53ef-8e29-9f2ad67a1d97",
+          "type": "documents"
+        }
+      ],
+      "uuid": "a706792e-7efa-5554-8bd3-494fe66d5d4c",
+      "value": "GA-08-10 · Neruva Federation / Quenari League"
+    },
+    {
+      "description": "The coastal and league offices exchange service warnings and accept residence checks for seasonal travel.",
+      "meta": {
+        "certificate-checks": [
+          "agreement"
+        ],
+        "entity-type": [
+          "public-service-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "government-id": [
+          "GA-09-10"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "outage-notices": [
+          "agreement"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "e58341c7-df25-5c37-855e-c4574b432f35",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "3690857b-3998-53ef-8e29-9f2ad67a1d97",
+          "type": "documents"
+        }
+      ],
+      "uuid": "e954baaa-50e7-53d1-9bfd-3a27fe7247cd",
+      "value": "GA-09-10 · Brinax Collective / Quenari League"
+    }
+  ],
+  "version": 1
+}

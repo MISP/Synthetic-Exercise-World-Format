@@ -602,11 +602,15 @@
         {
           "dest-uuid": "b5728c68-2215-5788-9ed2-a1f22ad2d78c",
           "type": "has-index-entry"
+        },
+        {
+          "dest-uuid": "7c72dd74-2355-5f81-ac9e-0ba1c36f68c9",
+          "type": "has-index-entry"
         }
       ],
       "uuid": "886cbc71-855a-5635-ba7c-0f1b0d66c2df",
       "value": "Nacre Almanac · Edition 1"
     }
   ],
-  "version": 21
+  "version": 22
 }

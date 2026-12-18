@@ -1,0 +1,9 @@
+{
+  "description": "Fictional ministries, municipal offices, civil registries and public service portals on Nacre, with bilateral decisions on outage notices and certificate checks.",
+  "icon": "landmark",
+  "name": "Synthetic Exercise World - Government and Public Administration",
+  "namespace": "misp",
+  "type": "exercise-world-government",
+  "uuid": "d3d56e36-5040-51d7-b1c9-7a8bffba408b",
+  "version": 1
+}

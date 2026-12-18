@@ -840,6 +840,65 @@ class RelationshipTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "identifies"):
             generate.check_finance(entries, nodes, edges, metadata)
 
+    def test_public_service_agreements(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        views = generate.government_views(data)
+        register = json.loads(views["government.html"].split('id="data">')[1].split('</script>')[0])
+        countries = [c["name"] for c in generate.read(generate.ROOT / "geography/country-codes.json")]
+        self.assertEqual([row["country"] for row in register["directory"]], countries)
+        for i, row in enumerate(register["directory"], 1):
+            self.assertEqual(set(row["offices"]), {"GM", "MO", "CR", "GP"})
+            for role, name in row["offices"].items():
+                self.assertTrue(name.startswith(f"{role}-{i:02} · "))
+        reviews = register["reviews"]
+        self.assertEqual(len(reviews), 45)
+        for r in reviews:
+            i, j = (countries.index(c) + 1 for c in r["countries"])
+            self.assertEqual(r["code"], f"GA-{i:02}-{j:02}")
+        self.assertEqual(Counter(r["scopes"]["outage-notices"] for r in reviews),
+                         {"agreement": 31, "no agreement": 11, "suspended": 3})
+        self.assertEqual(Counter(r["scopes"]["certificate-checks"] for r in reviews),
+                         {"agreement": 21, "no agreement": 19, "suspended": 5})
+        chart = list(ElementTree.fromstring(views["government.svg"]).itertext())
+        for country in countries:
+            self.assertTrue(any(country in line for line in chart))
+
+    def test_public_service_errors(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        metadata = {}
+        for collection, _, _, cluster in generate.collections(generate.ROOT):
+            metadata.update({obj["uuid"]: obj["meta"] for obj in cluster["values"]})
+            if collection == generate.GOVERNMENT:
+                entries = cluster["values"]
+        nodes, edges = data["nodes"], set(data["edges"])
+        ids = {n["code"]: uid for uid, n in nodes.items() if n["group"] in {generate.GOVERNMENT, generate.RESPONSE}}
+        for source, role, target in (
+                ("GM-08", "liaises-with", "CE-08"),
+                ("MO-08", "consults", "CR-09"),
+                ("GA-08-09", "documents", "GM-07"),
+                ("GP-08", "cooperates-with", "GP-09"),  # missing reverse link
+                ("CR-08", "cooperates-with", "CR-09"),  # no agreement
+                ("CR-07", "cooperates-with", "CR-09")):  # suspended
+            with self.subTest(source=source, role=role, target=target), self.assertRaisesRegex(ValueError, "relationships"):
+                changed = edges ^ {(ids[source], role, ids[target])}
+                generate.check_government(entries, nodes, changed, metadata)
+        missing = [row for row in entries if row["uuid"] != ids["GA-08-09"]]
+        with self.assertRaisesRegex(ValueError, "Missing bilateral"):
+            generate.check_government(missing, nodes, edges, metadata)
+        country = {n["value"]: uid for uid, n in nodes.items() if n["group"] == generate.BASE}
+        changed = edges ^ {(ids["GA-08-09"], "references", country[name])
+                           for name in ("Brinax Collective", "Ilyndor")}
+        with self.assertRaisesRegex(ValueError, "duplicate country pair"):
+            generate.check_government(entries, nodes, changed, metadata)
+        providers = {nodes[src]["code"]: dst for src, role, dst in edges
+                     if nodes[src]["group"] == generate.GOVERNMENT and role == "uses-telecom-provider"}
+        changed = edges ^ {(ids["GP-08"], "uses-telecom-provider", providers[code]) for code in ("GP-08", "GP-09")}
+        with self.assertRaisesRegex(ValueError, "domestic telecom"):
+            generate.check_government(entries, nodes, changed, metadata)
+        with self.assertRaisesRegex(ValueError, "invalid certificate-checks"):
+            metadata[ids["GA-08-09"]]["certificate-checks"] = ["unknown"]
+            generate.check_government(entries, nodes, edges, metadata)
+
     def test_intelligence_directory(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
         views = generate.intelligence_views(data)
