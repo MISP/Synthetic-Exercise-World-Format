@@ -15,7 +15,7 @@ h2{font-size:1.2rem}
 header b,dt{letter-spacing:.08em;font-size:.8rem;text-transform:uppercase;font-weight:700}
 header b{color:#89e3cc}
 main{width:min(94%,1540px);margin:18px auto 36px}
-form{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px 14px}
+form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 14px}
 label{min-width:0;font-size:.9rem;font-weight:600}
 input,select,button{padding:.52rem .6rem;border:1px solid #9aafbd;border-radius:6px;color:inherit;background:white;font:inherit;font-weight:400;max-width:100%}
 input,select{display:block;width:100%;margin-top:4px;min-height:42px}
@@ -38,10 +38,13 @@ aside p{margin:8px 0}
 dl{margin-bottom:0}
 dt{color:#496479;margin-top:12px}
 dd{margin:2px 0}
+.record{font-size:.9rem;margin:5px 0;padding-left:9px;border-left:3px solid #c8dce6}
+.record small{display:block;color:#496479}
+.record.match{background:#e2faf3;border-color:#096a61}
 .note{font-size:.92rem;color:#486277;margin-top:12px}
 a{color:#096a61}
-@media(max-width:1270px){.layout{grid-template-columns:minmax(0,1fr)}#matrix{max-height:52vh}form{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:650px){header{padding:15px}main{width:93%}form{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}label{font-size:.82rem}button{font-size:.9rem}aside{padding:14px}}
+@media(max-width:1270px){.layout{grid-template-columns:minmax(0,1fr)}#matrix{max-height:52vh}}
+@media(max-width:650px){header{padding:15px}main{width:93%}form{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}form label:last-child{grid-column:1/-1}label{font-size:.82rem}button{font-size:.9rem}aside{padding:14px}}
 table{border-collapse:collapse;width:100%;margin-top:10px;font-size:.92rem}
 th,td{text-align:left;padding:6px;border-bottom:1px solid #d5e0e6}
 .conflict{color:#8e311c;background:#fff0e7;font-weight:600}
@@ -66,6 +69,9 @@ summary{cursor:pointer;color:#096a61}
 <label>Named campaign<select id="campaign"><option value="">All campaigns</option></select></label>
 <label>Named actor<select id="actor"><option value="">All actors</option></select></label>
 <label>Report<input type="search" id="query" placeholder="ID or headline"></label>
+<label>Extension<select id="extension"><option value="">All extensions</option></select></label>
+<label>Coverage<select id="role"><option value="">All roles</option><option value="primary">Primary impact</option><option value="secondary">Secondary impact</option><option value="context">Campaign only</option></select></label>
+<label>Covered record<select id="record"><option value="">All records</option></select></label>
 </form>
 <div class="bar">
 <strong id="counts" role="status"></strong>
@@ -77,6 +83,7 @@ summary{cursor:pointer;color:#096a61}
 <div>
 <div id="matrix"><!-- MATRIX --></div>
 <p class="note">Select a report number or choose a matching report from the list. Use the incident filter to compare coverage by different providers. Open a cited incident to verify the publisher’s claims.</p>
+<p class="note">Filter by extension, coverage and record to trace one subject across reports. Choosing a cited incident limits matches to that case’s impacts. <b>Campaign only</b> marks targets named in a campaign review without a recorded impact in its cited incidents.</p>
 <p class="note"><b>Facilitators</b> can use <b>Check claims</b> to compare actor, campaign and recovery hours against the incident register. The CSV includes reference values only while checks are visible.</p>
 <p class="note"><a href="incidents.html">Incident register</a> · <a href="campaigns.html">Campaign timeline</a> · <a href="explorer.html?extension=cti-reports">Relationship explorer</a></p>
 </div>
@@ -111,6 +118,34 @@ for (const field of ['provider','actor','campaign','incident']) {
   for (const [id,label] of [...values].sort((a,b) => a[1].localeCompare(b[1]))) el(field).add(new Option(label,id));
 }
 for (const form of [...new Set(rows.map(r => r.form))].sort()) el('form').add(new Option(form,form));
+const roles = {primary:'Primary impact',secondary:'Secondary impact',context:'Campaign only'};
+const coverage = rows.flatMap(r => r.coverage);
+const extensions = new Map(coverage.map(t => [t.slug,t.extension]));
+const incidentCodes = new Map(rows.flatMap(r => r.incidents).map(c => [c.uuid,c.name.split(' ')[0]]));
+for (const [slug,label] of [...extensions].sort((a,b) => a[1].localeCompare(b[1]))) {
+  el('extension').add(new Option(label,slug));
+}
+const extension = new URLSearchParams(location.search).get('extension');
+if (extensions.has(extension)) el('extension').value = extension;
+function inScope(t) {
+  return (!el('incident').value || t.source === incidentCodes.get(el('incident').value)) &&
+    (!el('extension').value || t.slug === el('extension').value) &&
+    (!el('role').value || t.role === el('role').value);
+}
+function updateRecords() {
+  const field = el('record'), previous = field.value;
+  const records = new Map(coverage.filter(inScope).map(t => [t.uuid,t.name]));
+  field.replaceChildren(new Option('All records',''));
+  for (const [id,label] of [...records].sort((a,b) => a[1].localeCompare(b[1]))) {
+    field.add(new Option(label,id));
+  }
+  if (records.has(previous)) field.value = previous;
+}
+updateRecords();
+el('incident').oninput = el('extension').oninput = el('role').oninput = updateRecords;
+function matchesRecord(t) {
+  return inScope(t) && (!el('record').value || t.uuid === el('record').value);
+}
 function add(parent,tag,text) {
   const item = document.createElement(tag);
   item.textContent = text;
@@ -136,11 +171,27 @@ function select(code) {
   const claims = add(box,'dl','');
   add(claims,'dt','Named actor and campaign');
   for (const t of [row.actor,row.campaign]) add(claims,'dd',t.name).title = t.uuid;
+  function showRecord(t) {
+    const item = add(claims,'dd',t.name);
+    item.title = t.uuid;
+    item.className = 'record';
+    if ((el('incident').value || el('extension').value || el('role').value || el('record').value) && matchesRecord(t)) {
+      item.classList.add('match');
+    }
+    add(item,'small',roles[t.role]+' · '+t.extension);
+  }
   add(claims,'dt','Cited incidents');
   for (const c of row.incidents) {
     const link = add(add(claims,'dd',''),'a',c.name);
     link.title = c.uuid;
-    link.href = 'incidents.html?incident='+encodeURIComponent(c.name.split(' ')[0]);
+    const code = c.name.split(' ')[0];
+    link.href = 'incidents.html?incident='+encodeURIComponent(code);
+    row.coverage.filter(t => t.source === code).forEach(showRecord);
+  }
+  const context = row.coverage.filter(t => t.role === 'context');
+  if (context.length) {
+    add(claims,'dt','Other targets in '+context[0].source);
+    context.forEach(showRecord);
   }
   if (!checking) {
     add(claims,'dt','Claimed recovery time');
@@ -169,7 +220,7 @@ function filter() {
   visible = rows.filter(r =>
     ['provider','campaign','actor'].every(k => !el(k).value || r[k].uuid === el(k).value) &&
     (!el('form').value || r.form === el('form').value) &&
-    (!el('incident').value || r.incidents.some(t => t.uuid === el('incident').value)) &&
+    r.coverage.some(matchesRecord) &&
     (!checking || !el('only').checked || differences(r).length) && r.value.toLowerCase().includes(q));
   const codes = new Set(visible.map(r => r.code));
   el('counts').textContent = visible.length+' of '+rows.length+' reports'+
@@ -210,16 +261,18 @@ el('only').onchange = filter;
 el('choice').onchange = () => select(el('choice').value);
 el('filters').oninput = filter;
 el('filters').onsubmit = e => e.preventDefault();
-el('filters').onreset = () => setTimeout(() => setChecking(false),0);
+el('filters').onreset = () => setTimeout(() => {updateRecords(); setChecking(false);},0);
 el('export').onclick = () => {
   const columns = ['report','report_uuid','published','format','provider','provider_uuid','incident_ids',
-    'incident_uuids','claimed_actor','actor_uuid','claimed_campaign','campaign_uuid','claimed_hours','summary','mapping'];
+    'incident_uuids','claimed_actor','actor_uuid','claimed_campaign','campaign_uuid','claimed_hours','summary','mapping',
+    'covered_records','covered_uuids','extensions','coverage_roles','coverage_sources'];
   if (checking) columns.push('register_actor','register_campaign','register_hours','discrepancies');
   const lines = [columns];
   for (const r of visible) {
     const line = [r.value,r.uuid,r.published,r.form,r.provider.name,r.provider.uuid,
       r.incidents.map(t => t.name.split(' ')[0]).join(' | '),r.incidents.map(t => t.uuid).join(' | '),
-      r.claims.actor,r.actor.uuid,r.claims.campaign,r.campaign.uuid,r.claims.hours,r.summary,'synthetic'];
+      r.claims.actor,r.actor.uuid,r.claims.campaign,r.campaign.uuid,r.claims.hours,r.summary,'synthetic',
+      ...['name','uuid','slug','role','source'].map(key => r.coverage.map(t => t[key]).join(' | '))];
     if (checking) line.push(r.reference.actor,r.reference.campaign,r.reference.hours,differences(r).join(' | '));
     lines.push(line);
   }

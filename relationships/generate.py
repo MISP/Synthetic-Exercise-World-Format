@@ -335,13 +335,16 @@ def check_reports(entries, records, edges, expected):
             continue
         code = records[uid]["code"]
         refs = links[uid]
-        if set(refs) != {"published-by", "documents", "mentions"}:
+        form, = meta["report-type"]
+        roles = {"published-by", "documents", "mentions", "covers"}
+        if form == "Campaign review":
+            roles.add("references")
+        if set(refs) != roles:
             raise ValueError(f"{code}: invalid report relationships")
         publisher, = refs["published-by"]
         if publisher not in providers or meta["provider-id"] != [records[publisher]["code"]]:
             raise ValueError(f"{code}: publisher mismatch")
         publications[publisher].add(uid)
-        form, = meta["report-type"]
         published, = meta["publication-date"]
         cases = refs["documents"]
         sizes = {"Campaign review": 3, "Case note": 1, "Marketing brief": 1}
@@ -363,6 +366,12 @@ def check_reports(entries, records, edges, expected):
             raise ValueError(f"{code}: invalid claim or mention mismatch")
         actor, = {u for c in cases for u in links[c]["attributed-to"]}
         campaign, = {u for c in cases for u in links[c]["part-of"]}
+        impacts = {records[c][role] for c in cases for role in ("primary", "secondary")}
+        if refs["covers"] != impacts:
+            raise ValueError(f"{code}: coverage must match cited incident impacts")
+        context = links[campaign]["targets"] - impacts if form == "Campaign review" else set()
+        if refs.get("references", set()) != context:
+            raise ValueError(f"{code}: inconsistent campaign context")
         reference = {"actor": records[actor]["value"].split()[0], "campaign": records[campaign]["code"],
                      "hours": sum(records[c]["hours"] for c in cases)}
         conflict = {k: {"claim": v, "register": reference[k]} for k, v in claims.items() if v != reference[k]}
@@ -1992,12 +2001,22 @@ def report_views(data):
     def ref(uid):
         return {"uuid": uid, "name": nodes[uid]["value"]}
 
+    def coverage(uid, role, source):
+        group = nodes[uid]["group"]
+        return {**ref(uid), "role": role, "source": source,
+                "extension": label(group), "slug": group.removeprefix(PREFIX)}
+
     rows = []
     for uid, refs in links.items():
         provider, = refs["published-by"]
         mentions = {nodes[u]["group"]: u for u in refs["mentions"]}
         actor = mentions[ACTORS]
-        rows.append({**nodes[uid], "uuid": uid, "provider": ref(provider),
+        cases = sorted((nodes[k] for k in refs["documents"]), key=lambda c: c["code"])
+        # Keep each citation even when two cases share the same covered UUID.
+        evidence = [coverage(c[role], role, c["code"]) for c in cases for role in ("primary", "secondary")]
+        evidence.extend(coverage(k, "context", nodes[mentions[CAMPAIGNS]]["code"])
+                        for k in sorted(refs["references"], key=lambda u: nodes[u]["value"]))
+        rows.append({**nodes[uid], "uuid": uid, "provider": ref(provider), "coverage": evidence,
                      "category": nodes[provider]["category"], "profile": nodes[provider]["summary"],
                      "actor": {"uuid": actor, "name": nodes[actor]["value"].split(" · ")[0]},
                      "campaign": ref(mentions[CAMPAIGNS]),

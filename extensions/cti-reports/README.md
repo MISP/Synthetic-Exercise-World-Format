@@ -22,6 +22,56 @@ The [response teams](../response-teams/README.md) cite publishers and source rep
 
 The [media review desk](../../relationships/media.html?case=MR-03) uses IR-003 in a newsroom exercise. Check [the clipping](../media/README.md) and the publisher’s claims separately.
 
+## Trace coverage across extensions
+
+The reports discuss **184 records across 29 extensions**. Open the matrix for [government](../../relationships/reports.html?extension=government) or [financial institutions](../../relationships/reports.html?extension=financial-institutions). Choose an extension, a coverage role and a record to find reports that match all three on the same record.
+
+- **Primary impact** identifies the campaign target affected in the cited incident.
+- **Secondary impact** identifies a separate consequence at another organization or service. For example, [IR-002](../../relationships/reports.html?report=IR-002) describes a map recall at BlueBridge Networks that led RidgePay to check which maps its client banks had consulted.
+- **Campaign only** identifies the other two reported targets in a campaign review. The cited cases record no impact at either one. Choosing **Cited incident** limits matches to that case’s primary and secondary impacts.
+
+The table counts distinct reports in each column. A review can include both an affected record and a separate campaign target from the same extension. Count the review once in **Total**.
+
+| Extension | Primary | Secondary | Campaign only | Total |
+|---|---:|---:|---:|---:|
+| [Agriculture](../agriculture/README.md) | 4 | 0 | 0 | 4 |
+| [Air force](../air-force/README.md) | 0 | 7 | 2 | 9 |
+| [Army](../army/README.md) | 0 | 9 | 3 | 12 |
+| [Arms manufacturers](../arms-manufacturers/README.md) | 0 | 10 | 4 | 11 |
+| [Aviation](../aviation/README.md) | 9 | 0 | 0 | 9 |
+| [Chemical industry](../chemical-industry/README.md) | 3 | 0 | 0 | 3 |
+| [Civil and humanitarian](../civil-humanitarian/README.md) | 5 | 5 | 0 | 10 |
+| [Coast guard](../coast-guard/README.md) | 2 | 0 | 0 | 2 |
+| [Data centers](../datacenters/README.md) | 28 | 0 | 0 | 28 |
+| [Electricity](../electricity/README.md) | 4 | 0 | 0 | 4 |
+| [Financial institutions](../financial-institutions/README.md) | 0 | 18 | 20 | 33 |
+| [Government](../government/README.md) | 0 | 19 | 20 | 35 |
+| [Intelligence organisations](../intelligence-organisations/README.md) | 0 | 24 | 5 | 26 |
+| [Licit drugs](../licit-drugs/README.md) | 2 | 0 | 0 | 2 |
+| [Marines](../marines/README.md) | 0 | 5 | 1 | 6 |
+| [Media](../media/README.md) | 0 | 23 | 6 | 26 |
+| [Microelectronics](../microelectronics/README.md) | 8 | 0 | 0 | 8 |
+| [Military aviation](../military-aviation/README.md) | 0 | 5 | 1 | 6 |
+| [Navy](../navy/README.md) | 0 | 5 | 2 | 7 |
+| [Oil refining](../oil-refining/README.md) | 3 | 0 | 0 | 3 |
+| [Response teams](../response-teams/README.md) | 0 | 0 | 8 | 8 |
+| [Satellite communications](../satellite-communications/README.md) | 3 | 0 | 0 | 3 |
+| [Satellite navigation](../satellite-navigation/README.md) | 6 | 0 | 0 | 6 |
+| [Seismic](../seismic/README.md) | 0 | 4 | 2 | 6 |
+| [Social media](../social-media/README.md) | 0 | 5 | 4 | 7 |
+| [Space force](../space-force/README.md) | 0 | 8 | 2 | 9 |
+| [Telecom](../telecom/README.md) | 15 | 0 | 0 | 15 |
+| [Transport](../transport/README.md) | 22 | 1 | 0 | 23 |
+| [Water supply](../water-supply/README.md) | 4 | 0 | 0 | 4 |
+
+**Download CSV** exports one row per matching report. Read `covered_records`, `covered_uuids`, `extensions`, `coverage_roles` and `coverage_sources` in parallel. Each position describes one record and the incident or campaign that supports it. A repeated UUID can refer to two different incidents. The export includes all citations for each match. Enable **Check claims** to include the facilitator’s comparison.
+
+## Exercise · A bank in three reports
+
+**Participant task.** In [financial institutions](../../relationships/reports.html?extension=financial-institutions), select **BK-01 · North Gate Bank**. Compare the three publications. Which document a consequence for the bank? How many distinct incidents support it?
+
+**Facilitator check.** IR-017 names the bank as a lender in the airport review. IR-050 and IR-060 both cite INC-2025-0077. The bank held a carrier invoice for comparison with the previous billing period. Those two publications describe a single secondary impact. Neither establishes that the bank itself suffered the carrier’s reported downtime.
+
 ## Provider directory
 
 Every provider issued five campaign reviews and five shorter publications. The public, member, academic and news desks wrote case notes. The commercial publishers wrote marketing briefs. Each cited incident with two publications has two different publishers.
@@ -68,7 +118,7 @@ The table shows only disputed values. Each entry reads from published claim to r
 
 ## MISP Galaxy
 
-Load the [actor profiles](../threat-actors/README.md#misp-galaxy), [campaigns](../campaigns/README.md#misp-galaxy), [cyber incidents](../cyber-incidents/README.md#misp-galaxy) and their dependencies. Import the [Galaxy definition](galaxies/exercise-world-cti-reports.json) and [cluster collection](clusters/exercise-world-cti-reports.json) under `exercise-world-cti-reports`.
+Version 2 preserves all eight providers, 80 report UUIDs, citations and published claims. Load the [actor profiles](../threat-actors/README.md#misp-galaxy), [campaigns](../campaigns/README.md#misp-galaxy) version 2, [cyber incidents](../cyber-incidents/README.md#misp-galaxy) version 2 and the [covered collections](#trace-coverage-across-extensions). Import the [Galaxy definition](galaxies/exercise-world-cti-reports.json) and [cluster collection](clusters/exercise-world-cti-reports.json) under `exercise-world-cti-reports`.
 
 | Source | Relationship | Destination and interpretation |
 |---|---|---|
@@ -76,6 +126,10 @@ Load the [actor profiles](../threat-actors/README.md#misp-galaxy), [campaigns](.
 | Report | `published-by` | Exactly one provider |
 | Report | `documents` | One or three cited incident UUIDs |
 | Report | `mentions` | One campaign and one actor profile as claimed by the publisher |
+| Report | `covers` | Each distinct primary or secondary record in the cited incidents |
+| Campaign review | `references` | The campaign’s two additional targets without incident impacts |
+
+Resolve `covers` through the cited incidents’ `affects` links. Use each incident’s `secondary-record-uuid` to distinguish its secondary impact. In IR-025, INC-2025-0017 and INC-2025-0030 both identify Polar Counter. One `covers` link serves both citations. The 277 coverage links and 80 campaign references add no new incidents.
 
 A `mentions` link preserves the publication’s claim even if it is false. Use the incident’s `part-of` and `attributed-to` relationships for the exercise reference. Keep those links separate when importing reports or calculating attribution statistics.
 
