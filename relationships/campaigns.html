@@ -823,7 +823,10 @@ function options(field,pairs) {
 options('actor', rows.map(r => [r.actor_uuid,r.actor]));
 const targets = rows.flatMap(r => r.targets);
 options('extension', targets.map(t => [t.slug,t.extension]));
-const extension = new URLSearchParams(location.search).get('extension');
+const params = new URLSearchParams(location.search);
+const campaign = params.get('campaign');
+if (rows.some(r => r.code === campaign)) el('query').value = campaign;
+const extension = params.get('extension');
 if (targets.some(t => t.slug === extension)) el('extension').value = extension;
 function targetRole(t) {
   return t.slug === 'dns' ? 'dns' : t.incidents ? 'affected' : 'reported';
