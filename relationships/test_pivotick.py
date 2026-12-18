@@ -65,8 +65,31 @@ class PivotickTests(unittest.TestCase):
             self.assertEqual(sum("atlas" in n["data"] for n in mapped["nodes"]), 386)
             self.assertTrue(any(e["data"]["layer"] == "Atlas" for e in mapped["edges"]))
 
+            # The atlas-only collection is derived from GeoJSON and has no cluster URL.
+            atlas_ids = {n["id"] for n in mapped["nodes"] if n["data"]["galaxy"] == "atlas"}
+            atlas_links = {e["id"] for e in mapped["edges"] if e["from"] in atlas_ids or e["to"] in atlas_ids}
+            self.assertTrue(atlas_links)
+            page.uncheck("#geo")
+            page.click("#choose")
+            page.check('#choices input[value="atlas"]')
+            page.click("#apply")
+            self.assertFalse(errors)
+            bookmark = page.url
+            self.assertIn("extension=atlas", bookmark)
+            for entry in ("chooser", "bookmark"):
+                with self.subTest(entry=entry):
+                    if entry == "bookmark":
+                        page.goto(bookmark)
+                        page.wait_for_selector("#choose:enabled")
+                    self.assertTrue(page.is_checked("#geo"))
+                    self.assertTrue(page.is_disabled("#geo"))
+                    self.assertEqual(page.get_attribute("#explorer", "href"), "explorer.html")
+                    atlas = json.loads(download("json"))
+                    self.assertEqual({e["id"] for e in atlas["edges"]}, atlas_links)
+
             page.goto(url + "?extension=microelectronics")
             page.wait_for_selector("#choose:enabled")
+            self.assertEqual(page.get_attribute("#explorer", "href"), "explorer.html?extension=microelectronics")
             page.select_option("#scope", "inside")
             selected = json.loads(download("json"))
             self.assertEqual(selected["collections"], ["exercise-world-microelectronics"])

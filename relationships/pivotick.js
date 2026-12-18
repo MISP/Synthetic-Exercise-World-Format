@@ -181,7 +181,7 @@ function draw() {
   const name = all ? 'All collections' : keys.map(k => collections.get(k).name).join(' + ');
   el('choose').querySelector('span').textContent = name;
   el('choose').title = name;
-  el('explorer').href = keys.length === 1 && collections.get(keys[0]).url.startsWith('../extensions/')
+  el('explorer').href = keys.length === 1 && collections.get(keys[0]).url?.startsWith('../extensions/')
     ? 'explorer.html?extension=' + slug(keys[0]) : 'explorer.html';
   el('geo').disabled = selected.has('atlas');
   el('fold-label').textContent = all ? 'Group by collection' : 'Group by type';
