@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="878" viewBox="0 0 1420 878" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Nacre judicial proceedings</title>
+<desc id="desc">Read each row from prosecutor and court to hearing, arrest warrant and seizure order. Only a dated police return establishes an arrest or a seizure.</desc>
+<rect width="100%" height="100%" fill="#f3f6f7"/>
+<text x="30" y="48" font-size="34" font-weight="700" fill="#163448">Nacre  /  Judicial proceedings</text>
+<text x="30" y="85" font-size="20" font-weight="400" fill="#163448">A court issues an order. A separate police record establishes whether the arrest or seizure took place.</text>
+<text x="30" y="132" font-size="16" font-weight="700" fill="#51677a">PROCEEDING</text>
+<text x="303" y="132" font-size="16" font-weight="700" fill="#51677a">PROSECUTOR / COURT</text>
+<text x="560" y="132" font-size="16" font-weight="700" fill="#51677a">HEARING</text>
+<text x="780" y="132" font-size="16" font-weight="700" fill="#51677a">ARREST WARRANT</text>
+<text x="1095" y="132" font-size="16" font-weight="700" fill="#51677a">ASSET SEIZURE</text>
+<rect x="18" y="149" width="1384" height="104" fill="white"/>
+<text x="30" y="193" font-size="17" font-weight="700" fill="#163448">JP-01 · Glass Ledger</text>
+<text x="30" y="221" font-size="17" font-weight="400" fill="#163448">Quenari League</text>
+<text x="303" y="193" font-size="17" font-weight="700" fill="#163448">PR-10 · Daro Ves</text>
+<text x="303" y="221" font-size="16" font-weight="400" fill="#163448">Quenari Criminal Court</text>
+<text x="560" y="193" font-size="17" font-weight="700" fill="#163448">JH-01</text>
+<text x="560" y="221" font-size="17" font-weight="400" fill="#163448">2026-01-13</text>
+<rect x="780" y="161" width="5" height="80" fill="#10695f"/>
+<text x="796" y="179" font-size="17" font-weight="700" fill="#163448">Lio Fenrel</text>
+<text x="796" y="205" font-size="17" font-weight="400" fill="#163448">AW-01 · Issued 2026-01-19</text>
+<text x="796" y="231" font-size="17" font-weight="700" fill="#10695f">AR-01 · Arrested 2026-01-26</text>
+<rect x="1095" y="161" width="5" height="80" fill="#10695f"/>
+<text x="1111" y="179" font-size="17" font-weight="700" fill="#163448">12 NSHG claimed balance</text>
+<text x="1111" y="205" font-size="17" font-weight="400" fill="#163448">SO-01 · Issued 2026-01-19</text>
+<text x="1111" y="231" font-size="17" font-weight="700" fill="#10695f">SZ-01 · Seized 2026-01-27</text>
+<rect x="18" y="261" width="1384" height="104" fill="white"/>
+<text x="30" y="305" font-size="17" font-weight="700" fill="#163448">JP-02 · Winter Catalogue</text>
+<text x="30" y="333" font-size="17" font-weight="400" fill="#163448">Ilyndor</text>
+<text x="303" y="305" font-size="17" font-weight="700" fill="#163448">PR-07 · Aren Kest</text>
+<text x="303" y="333" font-size="16" font-weight="400" fill="#163448">Ilyndor Criminal Court</text>
+<text x="560" y="305" font-size="17" font-weight="700" fill="#163448">JH-02</text>
+<text x="560" y="333" font-size="17" font-weight="400" fill="#163448">2026-01-14</text>
+<rect x="780" y="273" width="5" height="80" fill="#89491c"/>
+<text x="796" y="291" font-size="17" font-weight="700" fill="#163448">Nara Isven</text>
+<text x="796" y="317" font-size="17" font-weight="400" fill="#163448">WRF-02 · Refused 2026-01-20</text>
+<text x="796" y="343" font-size="17" font-weight="700" fill="#89491c">No authority to act</text>
+<text x="1095" y="317" font-size="18" font-weight="400" fill="#51677a">No application</text>
+<rect x="18" y="373" width="1384" height="104" fill="white"/>
+<text x="30" y="417" font-size="17" font-weight="700" fill="#163448">JP-03 · Bell Archive</text>
+<text x="30" y="445" font-size="17" font-weight="400" fill="#163448">Orinthia</text>
+<text x="303" y="417" font-size="17" font-weight="700" fill="#163448">PR-04 · Iven Saro</text>
+<text x="303" y="445" font-size="16" font-weight="400" fill="#163448">Orinthia Criminal Court</text>
+<text x="560" y="417" font-size="17" font-weight="700" fill="#163448">JH-03</text>
+<text x="560" y="445" font-size="17" font-weight="400" fill="#163448">2026-01-15</text>
+<rect x="780" y="385" width="5" height="80" fill="#315d8b"/>
+<text x="796" y="403" font-size="17" font-weight="700" fill="#163448">Venn Orrel</text>
+<text x="796" y="429" font-size="17" font-weight="400" fill="#163448">AW-03 · Issued 2026-01-21</text>
+<text x="796" y="455" font-size="17" font-weight="700" fill="#315d8b">No execution recorded</text>
+<rect x="1095" y="385" width="5" height="80" fill="#10695f"/>
+<text x="1111" y="403" font-size="17" font-weight="700" fill="#163448">18 NKLF claimed balance</text>
+<text x="1111" y="429" font-size="17" font-weight="400" fill="#163448">SO-03 · Issued 2026-01-21</text>
+<text x="1111" y="455" font-size="17" font-weight="700" fill="#10695f">SZ-03 · Seized 2026-01-29</text>
+<rect x="18" y="485" width="1384" height="104" fill="white"/>
+<text x="30" y="529" font-size="17" font-weight="700" fill="#163448">JP-04 · Cloud Lease</text>
+<text x="30" y="557" font-size="17" font-weight="400" fill="#163448">Caelum Protectorate</text>
+<text x="303" y="529" font-size="17" font-weight="700" fill="#163448">PR-03 · Neri Soval</text>
+<text x="303" y="557" font-size="16" font-weight="400" fill="#163448">Caelum Criminal Court</text>
+<text x="560" y="529" font-size="17" font-weight="700" fill="#163448">JH-04</text>
+<text x="560" y="557" font-size="17" font-weight="400" fill="#163448">2026-01-16</text>
+<text x="780" y="541" font-size="18" font-weight="400" fill="#51677a">No application</text>
+<rect x="1095" y="497" width="5" height="80" fill="#89491c"/>
+<text x="1111" y="515" font-size="17" font-weight="700" fill="#163448">120 NKLF claimed balance</text>
+<text x="1111" y="541" font-size="17" font-weight="400" fill="#163448">SRF-04 · Refused 2026-01-22</text>
+<text x="1111" y="567" font-size="17" font-weight="700" fill="#89491c">No authority to act</text>
+<rect x="18" y="597" width="1384" height="104" fill="white"/>
+<text x="30" y="641" font-size="17" font-weight="700" fill="#163448">JP-05 · Harbour Reel</text>
+<text x="30" y="669" font-size="17" font-weight="400" fill="#163448">Neruva Federation</text>
+<text x="303" y="641" font-size="17" font-weight="700" fill="#163448">PR-08 · Vela Torin</text>
+<text x="303" y="669" font-size="16" font-weight="400" fill="#163448">Neruva Criminal Court</text>
+<text x="560" y="641" font-size="17" font-weight="700" fill="#163448">JH-05</text>
+<text x="560" y="669" font-size="17" font-weight="400" fill="#163448">2026-01-17</text>
+<text x="780" y="653" font-size="18" font-weight="400" fill="#51677a">No application</text>
+<text x="1095" y="653" font-size="18" font-weight="400" fill="#51677a">No application</text>
+<rect x="18" y="709" width="1384" height="104" fill="white"/>
+<text x="30" y="753" font-size="17" font-weight="700" fill="#163448">JP-06 · Loom Studio</text>
+<text x="30" y="781" font-size="17" font-weight="400" fill="#163448">Velkar Republic</text>
+<text x="303" y="753" font-size="17" font-weight="700" fill="#163448">PR-05 · Mira Dalen</text>
+<text x="303" y="781" font-size="16" font-weight="400" fill="#163448">Velkar Criminal Court</text>
+<text x="560" y="753" font-size="17" font-weight="700" fill="#163448">JH-06</text>
+<text x="560" y="781" font-size="17" font-weight="400" fill="#163448">2026-01-18</text>
+<text x="780" y="765" font-size="18" font-weight="400" fill="#51677a">No application</text>
+<rect x="1095" y="721" width="5" height="80" fill="#315d8b"/>
+<text x="1111" y="739" font-size="17" font-weight="700" fill="#163448">15 NRLS claimed balance</text>
+<text x="1111" y="765" font-size="17" font-weight="400" fill="#163448">SO-06 · Issued 2026-01-24</text>
+<text x="1111" y="791" font-size="17" font-weight="700" fill="#315d8b">No execution recorded</text>
+<text x="30" y="852" font-size="18" font-weight="400" fill="#163448">All individuals are fictional. Arrest leaves guilt undecided. Provisional seizure leaves ownership undecided.</text>
+</svg>

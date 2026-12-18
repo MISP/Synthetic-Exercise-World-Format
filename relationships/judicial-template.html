@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nacre · Judicial proceedings</title>
+<link rel="stylesheet" href="../scripts/browser-footer.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#163448;background:#f0f5f8;font:16px/1.5 system-ui,sans-serif}
+header{background:#102334;color:white;padding:22px max(3%,(100% - 1460px)/2)}
+header b,label,dt{font-size:.8rem;letter-spacing:.07em;text-transform:uppercase;font-weight:700}
+header b{color:#89e3cc}
+h1,h2,h3,p,dl,dd{margin:0}
+h1{font-size:clamp(1.7rem,3vw,2.1rem);margin:.12em 0}
+h2{font-size:1.27rem}h3{font-size:1.05rem}
+main{width:min(94%,1460px);margin:18px auto 36px}
+a{color:#08635c;font-weight:600}
+form,article,aside,section{background:white;border:1px solid #cad7df;border-radius:10px;padding:16px}
+form{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+label{flex:1;min-width:min(100%,165px)}
+select,input,button{font:400 1rem system-ui;cursor:pointer;border:1px solid #afc3cf;color:inherit;background:white;border-radius:5px;padding:9px}
+select,input{display:block;width:100%;margin-top:5px;min-height:43px}
+:focus-visible{outline:3px solid #d27b12;outline-offset:2px}
+#caption,nav{margin:14px 0}
+.layout{display:grid;grid-template-columns: minmax(240px,1fr) minmax(0,3fr);gap:16px;align-items:start}
+aside{padding:7px}
+aside button{display:block;width:100%;text-align:left;border:0;border-left:4px solid transparent;border-radius:3px;padding:12px}
+aside button:hover{background:#f0f5f8}
+aside button[aria-pressed=true]{background:#dff4ef;border-color:#14665f}
+aside span{display:block;font-size:.88rem;margin-top:3px}
+#route{background:#e8eff6;padding:14px;margin:14px 0;border-radius:6px}
+article p{margin-top:7px}
+#route p:first-child{margin:0}
+.states{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+section{border-top:4px solid #51677a;padding:12px}
+section[data-state="executed"]{border-top-color:#10695f;background:#edf9f6}
+section[data-state="issued"]{border-top-color:#315d8b;background:#f3f7fd}
+section[data-state="refused"]{border-top-color:#89491c;background:#fff7ed}
+ol{list-style:none;padding-left:13px;border-left:2px solid #ccdbe4;margin-left:6px}
+li{margin:16px 0;position:relative}
+li::before{content:"";position:absolute;left:-19px;top:7px;width:10px;height:10px;border-radius:100%;background:#14665f}
+time{font-weight:600;color:#14665f;margin-right:10px;white-space:nowrap}
+dt{margin-top:12px;color:#51677a}
+.note{margin-top:16px;font-size:.93rem}
+@media(max-width:980px){.layout{grid-template-columns:1fr}aside:not([hidden]){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}}
+@media(max-width:650px){.states{grid-template-columns:1fr}article{padding:12px}}
+</style>
+</head>
+<body>
+<header>
+<b>Synthetic Exercise World / Justice</b>
+<h1>Judicial proceedings</h1>
+<p>Follow a police inquiry into court. Compare the prosecutor’s application, the court ruling and the police record of execution.</p>
+</header>
+<main>
+<form id="filters">
+<label>Register<select id="view"><option value="cases">Proceedings</option><option value="directory">Prosecutors and courts</option></select></label>
+<label>Jurisdiction<select id="country"><option value="">All countries</option></select></label>
+<label>Measure<select id="measure"><option value="">All proceedings</option><option value="arrest">Arrest warrants</option><option value="seizure">Asset seizures</option></select></label>
+<label>As of<input type="date" id="day" value="2026-01-31"></label>
+<button type="reset">Reset</button>
+</form>
+<p id="caption" role="status"></p>
+<div class="layout">
+<aside id="cases" aria-label="Select a file or jurisdiction"></aside>
+<article id="record" aria-live="polite" tabindex="-1"></article>
+</div>
+<p class="note">All people and proceedings are fictional. The date filter replays a public exercise. Arrest does not establish guilt and provisional seizure does not determine ownership.</p>
+<nav><a href="judicial.svg">Printable chart</a> · <a href="enforcement.html">Police and FIUs</a> · <a href="crypto.html">Wallet comparisons</a> · <a href="explorer.html?extension=judicial-proceedings">Relationships</a> · <a href="pivotick.html?extension=judicial-proceedings">Open in Pivotick</a></nav>
+</main>
+<footer class="nacre-footer">
+  <div class="nacre-context">
+    <strong>Judicial proceedings</strong>
+    <span>Review court applications, rulings and police actions in Nacre.</span>
+    <a data-book="extensions/judicial-proceedings/index.html" href="https://misp.github.io/Synthetic-Exercise-World-Format/extensions/judicial-proceedings/index.html">Read the guide</a>
+  </div>
+  <div class="nacre-project">
+    <a href="https://github.com/MISP/Synthetic-Exercise-World-Format">Synthetic Exercise World on GitHub</a>
+    <span>Fictional exercise data · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>
+  </div>
+</footer>
+<script src="../scripts/browser-footer.js"></script>
+<script type="application/json" id="data"><!-- DATA --></script>
+<script>
+const el = id => document.getElementById(id);
+const {offices, cases} = JSON.parse(el("data").textContent);
+const view = el("view"), country = el("country"), measure = el("measure"), day = el("day");
+const list = el("cases"), record = el("record");
+const directory = new Map(offices.map(item => [item.country, item]));
+for (const name of [...directory.keys()].sort()) country.add(new Option(name, name));
+const measures = {arrest:"Arrest warrant", seizure:"Asset seizure"};
+let selected = "";
+function append(parent, tag, text) {
+  const node = document.createElement(tag);
+  if (text) node.textContent = text;
+  parent.append(node);
+  return node;
+}
+function available(item) {
+  return item && (!day.value || item.date <= day.value);
+}
+function showContacts(office) {
+  append(record, "h2", office.country);
+  const fields = append(record, "dl");
+  for (const [label, name] of [["Public prosecutor",office.prosecutor],["Court",office.court],
+                             ["Police liaison",office.police],["FIU liaison",office.unit]]) {
+    append(fields, "dt", label);
+    append(fields, "dd", name);
+  }
+  append(record, "p", "A liaison identifies a contact. Only a brief cited in a proceeding appears in its record.");
+}
+function showCase(row, office) {
+  append(record, "h2", row.filing.value + " · " + row.country);
+  append(record, "p", office.prosecutor + " · " + office.court);
+  const route = append(record, "div");
+  route.id = "route";
+  append(route, "p", office.police + " · " + row.inquiry);
+  append(route, "p", "Police attribution · " + row.actor + " · " + row.attribution);
+  append(route, "p", row.brief ? office.unit.split(" · ")[0] + " · " + row.brief + " · mentions " + row.group : "No FIU brief cited");
+  const events = [row.filing, row.hearing];
+  const states = append(record, "div");
+  states.className = "states";
+  for (const [key, title] of Object.entries(measures)) {
+    const item = row.applications[key];
+    const section = append(states, "section");
+    append(section, "h3", title);
+    if (!available(item?.request)) {
+      append(section, "p", "No application on file");
+      continue;
+    }
+    events.push(item.request, item.ruling, item.action);
+    append(section, "p", item.target);
+    if (item.wallet) append(section, "p", item.wallet + " · " + item.exchange);
+    let status = "Application pending";
+    if (available(item.action)) {
+      section.dataset.state = "executed";
+      status = key === "arrest" ? "Arrest recorded" : "Provisional seizure recorded";
+    } else if (available(item.ruling)) {
+      const refused = item.ruling.kind === "judicial-refusal";
+      section.dataset.state = refused ? "refused" : "issued";
+      status = refused ? "Application refused" : "Issued · no execution recorded";
+    }
+    append(append(section, "p"), "strong", status);
+  }
+  append(record, "h3", "Docket entries");
+  const timeline = append(record, "ol");
+  for (const item of events.filter(available).sort((a,b) => a.date.localeCompare(b.date))) {
+    const entry = append(timeline, "li");
+    append(entry, "time", item.date).dateTime = item.date;
+    append(entry, "strong", item.value);
+    append(entry, "p", item.summary);
+  }
+}
+function render() {
+  const contacts = view.value === "directory";
+  measure.disabled = day.disabled = contacts;
+  const rows = (contacts ? offices : cases).filter(row =>
+    (!country.value || country.value === row.country) && (contacts || (available(row.filing)
+      && (!measure.value || available(row.applications[measure.value]?.request)))));
+  el("caption").textContent = rows.length ? rows.length + (rows.length === 1 ? " record" : " records") +
+    (contacts ? " · Select a jurisdiction." : " · Select a proceeding to see its complete file through the selected date.") :
+    "No matches. Change the date or filters, or check the directory.";
+  record.replaceChildren();
+  list.replaceChildren();
+  record.hidden = list.hidden = !rows.length;
+  const active = rows.find(row => row.country === selected) || rows[0];
+  for (const row of rows) {
+    const office = directory.get(row.country);
+    const button = append(list, "button");
+    append(button, "strong", contacts ? row.country : row.filing.value);
+    append(button, "span", contacts ? office.prosecutor : row.country);
+    button.setAttribute("aria-controls", "record");
+    button.setAttribute("aria-pressed", String(row === active));
+    function show() {
+      record.replaceChildren();
+      if (contacts) showContacts(office);
+      else showCase(row, office);
+    }
+    button.onclick = () => {
+      selected = row.country;
+      list.querySelector('[aria-pressed="true"]').setAttribute("aria-pressed", "false");
+      button.setAttribute("aria-pressed", "true");
+      show();
+      if (matchMedia("(max-width:980px)").matches) record.focus();
+    };
+    if (row === active) show();
+  }
+}
+el("filters").onchange = render;
+el("filters").onreset = () => { selected = ""; setTimeout(render, 0); };
+render();
+</script>
+</body>
+</html>

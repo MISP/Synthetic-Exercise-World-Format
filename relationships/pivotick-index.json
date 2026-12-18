@@ -80,6 +80,10 @@
       "name": "Illicit drugs",
       "url": "../extensions/illicit-drugs/clusters/exercise-world-illicit-drugs.json"
     },
+    "exercise-world-judicial-proceedings": {
+      "name": "Judicial proceedings",
+      "url": "../extensions/judicial-proceedings/clusters/exercise-world-judicial-proceedings.json"
+    },
     "exercise-world-law-enforcement": {
       "name": "Law enforcement",
       "url": "../extensions/law-enforcement/clusters/exercise-world-law-enforcement.json"
@@ -181,6 +185,6 @@
       "url": "attack.json"
     }
   },
-  "records": 1435,
-  "relationships": 6969
+  "records": 1491,
+  "relationships": 7109
 }

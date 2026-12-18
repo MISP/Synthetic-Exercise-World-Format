@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nacre · Judicial proceedings</title>
+<link rel="stylesheet" href="../scripts/browser-footer.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#163448;background:#f0f5f8;font:16px/1.5 system-ui,sans-serif}
+header{background:#102334;color:white;padding:22px max(3%,(100% - 1460px)/2)}
+header b,label,dt{font-size:.8rem;letter-spacing:.07em;text-transform:uppercase;font-weight:700}
+header b{color:#89e3cc}
+h1,h2,h3,p,dl,dd{margin:0}
+h1{font-size:clamp(1.7rem,3vw,2.1rem);margin:.12em 0}
+h2{font-size:1.27rem}h3{font-size:1.05rem}
+main{width:min(94%,1460px);margin:18px auto 36px}
+a{color:#08635c;font-weight:600}
+form,article,aside,section{background:white;border:1px solid #cad7df;border-radius:10px;padding:16px}
+form{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+label{flex:1;min-width:min(100%,165px)}
+select,input,button{font:400 1rem system-ui;cursor:pointer;border:1px solid #afc3cf;color:inherit;background:white;border-radius:5px;padding:9px}
+select,input{display:block;width:100%;margin-top:5px;min-height:43px}
+:focus-visible{outline:3px solid #d27b12;outline-offset:2px}
+#caption,nav{margin:14px 0}
+.layout{display:grid;grid-template-columns: minmax(240px,1fr) minmax(0,3fr);gap:16px;align-items:start}
+aside{padding:7px}
+aside button{display:block;width:100%;text-align:left;border:0;border-left:4px solid transparent;border-radius:3px;padding:12px}
+aside button:hover{background:#f0f5f8}
+aside button[aria-pressed=true]{background:#dff4ef;border-color:#14665f}
+aside span{display:block;font-size:.88rem;margin-top:3px}
+#route{background:#e8eff6;padding:14px;margin:14px 0;border-radius:6px}
+article p{margin-top:7px}
+#route p:first-child{margin:0}
+.states{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+section{border-top:4px solid #51677a;padding:12px}
+section[data-state="executed"]{border-top-color:#10695f;background:#edf9f6}
+section[data-state="issued"]{border-top-color:#315d8b;background:#f3f7fd}
+section[data-state="refused"]{border-top-color:#89491c;background:#fff7ed}
+ol{list-style:none;padding-left:13px;border-left:2px solid #ccdbe4;margin-left:6px}
+li{margin:16px 0;position:relative}
+li::before{content:"";position:absolute;left:-19px;top:7px;width:10px;height:10px;border-radius:100%;background:#14665f}
+time{font-weight:600;color:#14665f;margin-right:10px;white-space:nowrap}
+dt{margin-top:12px;color:#51677a}
+.note{margin-top:16px;font-size:.93rem}
+@media(max-width:980px){.layout{grid-template-columns:1fr}aside:not([hidden]){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}}
+@media(max-width:650px){.states{grid-template-columns:1fr}article{padding:12px}}
+</style>
+</head>
+<body>
+<header>
+<b>Synthetic Exercise World / Justice</b>
+<h1>Judicial proceedings</h1>
+<p>Follow a police inquiry into court. Compare the prosecutor’s application, the court ruling and the police record of execution.</p>
+</header>
+<main>
+<form id="filters">
+<label>Register<select id="view"><option value="cases">Proceedings</option><option value="directory">Prosecutors and courts</option></select></label>
+<label>Jurisdiction<select id="country"><option value="">All countries</option></select></label>
+<label>Measure<select id="measure"><option value="">All proceedings</option><option value="arrest">Arrest warrants</option><option value="seizure">Asset seizures</option></select></label>
+<label>As of<input type="date" id="day" value="2026-01-31"></label>
+<button type="reset">Reset</button>
+</form>
+<p id="caption" role="status"></p>
+<div class="layout">
+<aside id="cases" aria-label="Select a file or jurisdiction"></aside>
+<article id="record" aria-live="polite" tabindex="-1"></article>
+</div>
+<p class="note">All people and proceedings are fictional. The date filter replays a public exercise. Arrest does not establish guilt and provisional seizure does not determine ownership.</p>
+<nav><a href="judicial.svg">Printable chart</a> · <a href="enforcement.html">Police and FIUs</a> · <a href="crypto.html">Wallet comparisons</a> · <a href="explorer.html?extension=judicial-proceedings">Relationships</a> · <a href="pivotick.html?extension=judicial-proceedings">Open in Pivotick</a></nav>
+</main>
+<footer class="nacre-footer">
+  <div class="nacre-context">
+    <strong>Judicial proceedings</strong>
+    <span>Review court applications, rulings and police actions in Nacre.</span>
+    <a data-book="extensions/judicial-proceedings/index.html" href="https://misp.github.io/Synthetic-Exercise-World-Format/extensions/judicial-proceedings/index.html">Read the guide</a>
+  </div>
+  <div class="nacre-project">
+    <a href="https://github.com/MISP/Synthetic-Exercise-World-Format">Synthetic Exercise World on GitHub</a>
+    <span>Fictional exercise data · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>
+  </div>
+</footer>
+<script src="../scripts/browser-footer.js"></script>
+<script type="application/json" id="data">{"cases": [{"actor": "TA-701 Silver Mantis", "applications": {"arrest": {"action": {"code": "AR-01", "date": "2026-01-26", "kind": "arrest", "summary": "Police record the arrest of the person named in the warrant. The court has made no finding of guilt.", "value": "AR-01 · Glass Ledger arrest"}, "exchange": null, "request": {"code": "WA-01", "date": "2026-01-07", "kind": "judicial-application", "summary": "A sworn statement names the alleged collector. The prosecutor seeks an arrest warrant for that individual.", "value": "WA-01 · Glass Ledger arrest application"}, "ruling": {"code": "AW-01", "date": "2026-01-19", "kind": "arrest-warrant", "summary": "Two independent witnesses identify the same person. The court issues a warrant for appearance before the court.", "value": "AW-01 · Glass Ledger arrest warrant"}, "target": "JS-01 · Lio Fenrel", "wallet": null}, "seizure": {"action": {"code": "SZ-01", "date": "2026-01-27", "kind": "asset-seizure", "summary": "Police record provisional custody of 12 NSHG. The court has not ordered final forfeiture.", "value": "SZ-01 · Glass Ledger seizure"}, "exchange": "EX-01 · Canopy Market", "request": {"code": "SA-01", "date": "2026-01-07", "kind": "judicial-application", "summary": "The prosecutor seeks provisional custody of a limited balance listed in a new custodian statement.", "value": "SA-01 · Glass Ledger seizure application"}, "ruling": {"code": "SO-01", "date": "2026-01-19", "kind": "seizure-order", "summary": "A verified balance statement supports the limited order. Ownership and the origin of the funds remain open.", "value": "SO-01 · Glass Ledger seizure order"}, "target": "JA-01 · 12 NSHG claimed balance", "wallet": "CW-01 · Glass Ledger destination"}}, "attribution": "confirmed", "brief": "FB-01 · Glass Ledger brief", "country": "Quenari League", "filing": {"code": "JP-01", "date": "2026-01-01", "kind": "judicial-proceeding", "summary": "The prosecutor opens a judicial review of the Glass Ledger police inquiry. The actor finding belongs to the police record.", "value": "JP-01 · Glass Ledger"}, "group": "CG-01 · Copper Loom Circle", "hearing": {"code": "JH-01", "date": "2026-01-13", "kind": "judicial-hearing", "summary": "The court considers a witness identification separately from a custodian statement about a disputed balance. The FIU brief supplies context only.", "value": "JH-01 · Glass Ledger hearing"}, "inquiry": "PI-01 · Glass Ledger inquiry"}, {"actor": "TA-711 Silver Mantis", "applications": {"arrest": {"action": null, "exchange": null, "request": {"code": "WA-02", "date": "2026-01-08", "kind": "judicial-application", "summary": "The prosecutor asks the court to evaluate a disputed identification in a publisher statement.", "value": "WA-02 · Winter Catalogue arrest application"}, "ruling": {"code": "WRF-02", "date": "2026-01-20", "kind": "judicial-refusal", "summary": "The court refuses the warrant. A shared alias and an unverified statement do not establish the identity of the individual.", "value": "WRF-02 · Winter Catalogue arrest refusal"}, "target": "JS-02 · Nara Isven", "wallet": null}}, "attribution": "unresolved", "brief": null, "country": "Ilyndor", "filing": {"code": "JP-02", "date": "2026-01-02", "kind": "judicial-proceeding", "summary": "The prosecutor opens a judicial review of the Winter Catalogue police inquiry. The actor finding belongs to the police record.", "value": "JP-02 · Winter Catalogue"}, "group": null, "hearing": {"code": "JH-02", "date": "2026-01-14", "kind": "judicial-hearing", "summary": "The court hears a challenge to the identification. The publisher declined the demand and the shared actor name leaves the identity unresolved.", "value": "JH-02 · Winter Catalogue hearing"}, "inquiry": "PI-02 · Winter Catalogue inquiry"}, {"actor": "TA-706 Onyx Mantis", "applications": {"arrest": {"action": null, "exchange": null, "request": {"code": "WA-03", "date": "2026-01-09", "kind": "judicial-application", "summary": "An archive clerk identifies a person in signed correspondence. The prosecutor requests an arrest warrant.", "value": "WA-03 · Bell Archive arrest application"}, "ruling": {"code": "AW-03", "date": "2026-01-21", "kind": "arrest-warrant", "summary": "The clerk’s testimony and the original signed correspondence support a warrant for the named individual.", "value": "AW-03 · Bell Archive arrest warrant"}, "target": "JS-03 · Venn Orrel", "wallet": null}, "seizure": {"action": {"code": "SZ-03", "date": "2026-01-29", "kind": "asset-seizure", "summary": "Police record provisional custody of 18 NKLF. The court has not ordered final forfeiture.", "value": "SZ-03 · Bell Archive seizure"}, "exchange": "EX-03 · Bell Shoal", "request": {"code": "SA-03", "date": "2026-01-09", "kind": "judicial-application", "summary": "The prosecutor seeks temporary custody of the portion identified by a new exchange certificate.", "value": "SA-03 · Bell Archive seizure application"}, "ruling": {"code": "SO-03", "date": "2026-01-21", "kind": "seizure-order", "summary": "The court limits the order to the certified amount. The earlier ruling does not trace the individual payment.", "value": "SO-03 · Bell Archive seizure order"}, "target": "JA-03 · 18 NKLF claimed balance", "wallet": "CW-03 · Bell Archive destination"}}, "attribution": "confirmed", "brief": "FB-03 · Bell Archive brief", "country": "Orinthia", "filing": {"code": "JP-03", "date": "2026-01-03", "kind": "judicial-proceeding", "summary": "The prosecutor opens a judicial review of the Bell Archive police inquiry. The actor finding belongs to the police record.", "value": "JP-03 · Bell Archive"}, "group": "CG-03 · Lacquer Finch", "hearing": {"code": "JH-03", "date": "2026-01-15", "kind": "judicial-hearing", "summary": "The court hears separate witnesses about the alleged collector and the legal status of the disputed balance. Neither witness establishes the origin of every credit.", "value": "JH-03 · Bell Archive hearing"}, "inquiry": "PI-03 · Bell Archive inquiry"}, {"actor": "TA-716 Onyx Mantis", "applications": {"seizure": {"action": null, "exchange": "EX-04 · Summit Register", "request": {"code": "SA-04", "date": "2026-01-10", "kind": "judicial-application", "summary": "The prosecutor asks to preserve an alleged credit shown in a disputed receipt image.", "value": "SA-04 · Cloud Lease seizure application"}, "ruling": {"code": "SRF-04", "date": "2026-01-22", "kind": "judicial-refusal", "summary": "The court refuses the application because the custodian cannot confirm that the credit exists.", "value": "SRF-04 · Cloud Lease seizure refusal"}, "target": "JA-04 · 120 NKLF claimed balance", "wallet": "CW-04 · Cloud Lease destination"}}, "attribution": "unresolved", "brief": null, "country": "Caelum Protectorate", "filing": {"code": "JP-04", "date": "2026-01-04", "kind": "judicial-proceeding", "summary": "The prosecutor opens a judicial review of the Cloud Lease police inquiry. The actor finding belongs to the police record.", "value": "JP-04 · Cloud Lease"}, "group": null, "hearing": {"code": "JH-04", "date": "2026-01-16", "kind": "judicial-hearing", "summary": "The tenant presents a receipt image. The custodian cannot confirm the alleged credit. The question of authorship remains open.", "value": "JH-04 · Cloud Lease hearing"}, "inquiry": "PI-04 · Cloud Lease inquiry"}, {"actor": "TA-709 Copper Drift", "applications": {}, "attribution": "excluded", "brief": null, "country": "Neruva Federation", "filing": {"code": "JP-05", "date": "2026-01-05", "kind": "judicial-proceeding", "summary": "The prosecutor opens a judicial review of the Harbour Reel police inquiry. The actor finding belongs to the police record.", "value": "JP-05 · Harbour Reel"}, "group": null, "hearing": {"code": "JH-05", "date": "2026-01-17", "kind": "judicial-hearing", "summary": "The prosecutor presents the witness retraction. The court records the exclusion of the named profile and closes this review without an application.", "value": "JH-05 · Harbour Reel hearing"}, "inquiry": "PI-05 · Harbour Reel inquiry"}, {"actor": "TA-719 Copper Drift", "applications": {"seizure": {"action": null, "exchange": "EX-06 · Spindle Exchange", "request": {"code": "SA-06", "date": "2026-01-12", "kind": "judicial-application", "summary": "The prosecutor seeks temporary custody of part of the disputed balance while the author remains unknown.", "value": "SA-06 · Loom Studio seizure application"}, "ruling": {"code": "SO-06", "date": "2026-01-24", "kind": "seizure-order", "summary": "The court authorises temporary custody of the certified portion. The order makes no finding against the excluded candidate.", "value": "SO-06 · Loom Studio seizure order"}, "target": "JA-06 · 15 NRLS claimed balance", "wallet": "CW-06 · Loom Studio destination"}}, "attribution": "excluded", "brief": null, "country": "Velkar Republic", "filing": {"code": "JP-06", "date": "2026-01-06", "kind": "judicial-proceeding", "summary": "The prosecutor opens a judicial review of the Loom Studio police inquiry. The actor finding belongs to the police record.", "value": "JP-06 · Loom Studio"}, "group": null, "hearing": {"code": "JH-06", "date": "2026-01-18", "kind": "judicial-hearing", "summary": "The court reviews the studio receipt and the exclusion of the named candidate. It considers the property application independently of the author’s identity.", "value": "JH-06 · Loom Studio hearing"}, "inquiry": "PI-06 · Loom Studio inquiry"}], "offices": [{"country": "Asterin Union", "court": "CT-01 · Asterin Criminal Court", "police": "LE-01 · Asterin Criminal Police", "prosecutor": "PR-01 · Ena Valen", "unit": "FIU-01 · Asterin Financial Intelligence Unit"}, {"country": "Soreth Dominion", "court": "CT-02 · Soreth Criminal Court", "police": "LE-02 · Soreth Criminal Police", "prosecutor": "PR-02 · Orel Tavin", "unit": "FIU-02 · Soreth Financial Intelligence Unit"}, {"country": "Caelum Protectorate", "court": "CT-03 · Caelum Criminal Court", "police": "LE-03 · Caelum Criminal Police", "prosecutor": "PR-03 · Neri Soval", "unit": "FIU-03 · Caelum Financial Intelligence Unit"}, {"country": "Orinthia", "court": "CT-04 · Orinthia Criminal Court", "police": "LE-04 · Orinthia Criminal Police", "prosecutor": "PR-04 · Iven Saro", "unit": "FIU-04 · Orinthia Financial Intelligence Unit"}, {"country": "Velkar Republic", "court": "CT-05 · Velkar Criminal Court", "police": "LE-05 · Velkar Criminal Police", "prosecutor": "PR-05 · Mira Dalen", "unit": "FIU-05 · Velkar Financial Intelligence Unit"}, {"country": "Thyros Commonwealth", "court": "CT-06 · Thyros Criminal Court", "police": "LE-06 · Thyros Criminal Police", "prosecutor": "PR-06 · Tavi Lor", "unit": "FIU-06 · Thyros Financial Intelligence Unit"}, {"country": "Ilyndor", "court": "CT-07 · Ilyndor Criminal Court", "police": "LE-07 · Ilyndor Criminal Police", "prosecutor": "PR-07 · Aren Kest", "unit": "FIU-07 · Ilyndor Financial Intelligence Unit"}, {"country": "Neruva Federation", "court": "CT-08 · Neruva Criminal Court", "police": "LE-08 · Neruva Criminal Police", "prosecutor": "PR-08 · Vela Torin", "unit": "FIU-08 · Neruva Financial Intelligence Unit"}, {"country": "Brinax Collective", "court": "CT-09 · Brinax Criminal Court", "police": "LE-09 · Brinax Criminal Police", "prosecutor": "PR-09 · Sela Marr", "unit": "FIU-09 · Brinax Financial Intelligence Unit"}, {"country": "Quenari League", "court": "CT-10 · Quenari Criminal Court", "police": "LE-10 · Quenari Criminal Police", "prosecutor": "PR-10 · Daro Ves", "unit": "FIU-10 · Quenari Financial Intelligence Unit"}]}</script>
+<script>
+const el = id => document.getElementById(id);
+const {offices, cases} = JSON.parse(el("data").textContent);
+const view = el("view"), country = el("country"), measure = el("measure"), day = el("day");
+const list = el("cases"), record = el("record");
+const directory = new Map(offices.map(item => [item.country, item]));
+for (const name of [...directory.keys()].sort()) country.add(new Option(name, name));
+const measures = {arrest:"Arrest warrant", seizure:"Asset seizure"};
+let selected = "";
+function append(parent, tag, text) {
+  const node = document.createElement(tag);
+  if (text) node.textContent = text;
+  parent.append(node);
+  return node;
+}
+function available(item) {
+  return item && (!day.value || item.date <= day.value);
+}
+function showContacts(office) {
+  append(record, "h2", office.country);
+  const fields = append(record, "dl");
+  for (const [label, name] of [["Public prosecutor",office.prosecutor],["Court",office.court],
+                             ["Police liaison",office.police],["FIU liaison",office.unit]]) {
+    append(fields, "dt", label);
+    append(fields, "dd", name);
+  }
+  append(record, "p", "A liaison identifies a contact. Only a brief cited in a proceeding appears in its record.");
+}
+function showCase(row, office) {
+  append(record, "h2", row.filing.value + " · " + row.country);
+  append(record, "p", office.prosecutor + " · " + office.court);
+  const route = append(record, "div");
+  route.id = "route";
+  append(route, "p", office.police + " · " + row.inquiry);
+  append(route, "p", "Police attribution · " + row.actor + " · " + row.attribution);
+  append(route, "p", row.brief ? office.unit.split(" · ")[0] + " · " + row.brief + " · mentions " + row.group : "No FIU brief cited");
+  const events = [row.filing, row.hearing];
+  const states = append(record, "div");
+  states.className = "states";
+  for (const [key, title] of Object.entries(measures)) {
+    const item = row.applications[key];
+    const section = append(states, "section");
+    append(section, "h3", title);
+    if (!available(item?.request)) {
+      append(section, "p", "No application on file");
+      continue;
+    }
+    events.push(item.request, item.ruling, item.action);
+    append(section, "p", item.target);
+    if (item.wallet) append(section, "p", item.wallet + " · " + item.exchange);
+    let status = "Application pending";
+    if (available(item.action)) {
+      section.dataset.state = "executed";
+      status = key === "arrest" ? "Arrest recorded" : "Provisional seizure recorded";
+    } else if (available(item.ruling)) {
+      const refused = item.ruling.kind === "judicial-refusal";
+      section.dataset.state = refused ? "refused" : "issued";
+      status = refused ? "Application refused" : "Issued · no execution recorded";
+    }
+    append(append(section, "p"), "strong", status);
+  }
+  append(record, "h3", "Docket entries");
+  const timeline = append(record, "ol");
+  for (const item of events.filter(available).sort((a,b) => a.date.localeCompare(b.date))) {
+    const entry = append(timeline, "li");
+    append(entry, "time", item.date).dateTime = item.date;
+    append(entry, "strong", item.value);
+    append(entry, "p", item.summary);
+  }
+}
+function render() {
+  const contacts = view.value === "directory";
+  measure.disabled = day.disabled = contacts;
+  const rows = (contacts ? offices : cases).filter(row =>
+    (!country.value || country.value === row.country) && (contacts || (available(row.filing)
+      && (!measure.value || available(row.applications[measure.value]?.request)))));
+  el("caption").textContent = rows.length ? rows.length + (rows.length === 1 ? " record" : " records") +
+    (contacts ? " · Select a jurisdiction." : " · Select a proceeding to see its complete file through the selected date.") :
+    "No matches. Change the date or filters, or check the directory.";
+  record.replaceChildren();
+  list.replaceChildren();
+  record.hidden = list.hidden = !rows.length;
+  const active = rows.find(row => row.country === selected) || rows[0];
+  for (const row of rows) {
+    const office = directory.get(row.country);
+    const button = append(list, "button");
+    append(button, "strong", contacts ? row.country : row.filing.value);
+    append(button, "span", contacts ? office.prosecutor : row.country);
+    button.setAttribute("aria-controls", "record");
+    button.setAttribute("aria-pressed", String(row === active));
+    function show() {
+      record.replaceChildren();
+      if (contacts) showContacts(office);
+      else showCase(row, office);
+    }
+    button.onclick = () => {
+      selected = row.country;
+      list.querySelector('[aria-pressed="true"]').setAttribute("aria-pressed", "false");
+      button.setAttribute("aria-pressed", "true");
+      show();
+      if (matchMedia("(max-width:980px)").matches) record.focus();
+    };
+    if (row === active) show();
+  }
+}
+el("filters").onchange = render;
+el("filters").onreset = () => { selected = ""; setTimeout(render, 0); };
+render();
+</script>
+</body>
+</html>

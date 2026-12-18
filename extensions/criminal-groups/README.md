@@ -61,6 +61,8 @@ The [cryptocurrency casebook](../cryptocurrencies/README.md) compares these part
 
 Compare these partnerships with the [financial intelligence decisions](../law-enforcement/README.md#decisions-and-briefs). Only two groups appear in briefs sent to police.
 
+Only the two released FIU briefs supply group references to the [judicial proceedings](../judicial-proceedings/README.md). The property orders leave the source of individual payments open.
+
 ## MISP Galaxy
 
 Load the [Galaxy definition](galaxies/exercise-world-criminal-groups.json) and [cluster collection](clusters/exercise-world-criminal-groups.json) under `exercise-world-criminal-groups` alongside the eight collections linked above. The 16 records use `meta.group-record-id` for the printed identifier and `meta.entity-type` for the record type. Resolve relationships by destination UUID.

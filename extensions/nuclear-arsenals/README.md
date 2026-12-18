@@ -69,6 +69,7 @@ The `almanac-edition` record lists one example from each remaining extension. Th
 | [Electricity](../electricity/README.md#misp-galaxy) | Northwind Farms |
 | [Financial institutions](../financial-institutions/README.md#misp-galaxy) | BK-05 · HelixCore Bank |
 | [Illicit drug production](../illicit-drugs/README.md#misp-galaxy) | Ilyndor case IP02 |
+| [Judicial proceedings](../judicial-proceedings/README.md#misp-galaxy) | JP-01 · Glass Ledger |
 | [Law enforcement and FIUs](../law-enforcement/README.md#misp-galaxy) | FIU-10 · Quenari Financial Intelligence Unit |
 | [Licit drug production](../licit-drugs/README.md#misp-galaxy) | Tidewell Medicines |
 | [Malware families and tools](../malware-tools/README.md#misp-galaxy) | MF01 · Vellum Tide |

@@ -944,6 +944,61 @@ class RelationshipTests(unittest.TestCase):
             with self.subTest(code=code, field=field), self.assertRaisesRegex(ValueError, error):
                 generate.check_enforcement(entries, nodes, edges, changed)
 
+    def test_judicial_register(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        views = generate.judicial_views(data)
+        register = json.loads(views["judicial.html"].split('id="data">')[1].split('</script>')[0])
+        self.assertEqual(len({o["prosecutor"] for o in register["offices"]}), 10)
+        self.assertEqual(len({o["court"] for o in register["offices"]}), 10)
+        cases = register["cases"]
+        self.assertEqual(len(cases), 6)
+        self.assertEqual({c["filing"]["code"] for c in cases if c["group"]}, {"JP-01", "JP-03"})
+        applications = [a for case in cases for a in case["applications"].values()]
+        self.assertEqual(Counter(a["ruling"]["kind"] for a in applications),
+                         {"arrest-warrant": 2, "judicial-refusal": 2, "seizure-order": 3})
+        self.assertEqual({a["action"]["code"] for a in applications if a["action"]}, {"AR-01", "SZ-01", "SZ-03"})
+        chart = list(ElementTree.fromstring(views["judicial.svg"]).itertext())
+        for case in cases:
+            self.assertIn(case["filing"]["value"], chart)
+        self.assertEqual(chart.count("No execution recorded"), 2)
+
+    def test_judicial_evidence_errors(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        metadata = {}
+        for collection, _, _, cluster in generate.collections(generate.ROOT):
+            metadata.update({obj["uuid"]: obj.get("meta", {}) for obj in cluster["values"]})
+            if collection == generate.JUDICIAL:
+                entries = cluster["values"]
+        nodes, edges = data["nodes"], set(data["edges"])
+        ids = {n["value"].split()[0]: uid for uid, n in nodes.items() if n["group"] in
+               {generate.JUDICIAL, generate.ENFORCEMENT, generate.ACTORS, generate.CRIME, generate.CRYPTO}}
+        for src, role, old, new, error in (
+                ("JP-01", "references", "FB-01", "FB-03", "relationships"),
+                ("JP-01", "mentions", "TA-701", "TA-711", "relationships"),
+                ("JP-03", "mentions", "CG-03", "CG-04", "relationships"),
+                ("WA-01", "identifies", "JS-01", "TA-701", "warrant-subject"),
+                ("JA-03", "references", "CW-03", "CW-04", "relationships"),
+                ("JH-01", "authored-by", "CT-10", "CT-04", "relationships"),
+                ("AR-01", "executes", "AW-01", "WRF-02", "Invalid execution"),
+                ("SZ-03", "executed-by", "LE-04", "LE-10", "relationships"),
+                ("SZ-01", "references", "JA-01", "JA-03", "relationships")):
+            with self.subTest(src=src, role=role):
+                changed = edges.copy()
+                changed.remove((ids[src], role, ids[old]))
+                changed.add((ids[src], role, ids[new]))
+                with self.assertRaisesRegex(ValueError, error):
+                    generate.check_judicial(entries, nodes, changed, metadata)
+        for code, field, value, error in (
+                ("JP-03", "record-date", "2025-12-20", "chronology"),
+                ("AR-01", "record-date", "2026-01-18", "chronology"),
+                ("SO-03", "record-date", "2026-01-12", "chronology"),
+                ("JA-06", "units", "200", "amount"),
+                ("JP-06", "police-attribution", "confirmed", "attribution")):
+            uid = ids[code]
+            changed = {**metadata, uid: {**metadata[uid], field: [value]}}
+            with self.subTest(code=code, field=field), self.assertRaisesRegex(ValueError, error):
+                generate.check_judicial(entries, nodes, edges, changed)
+
     def test_pivotick_index(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
         index = generate.pivotick_index(data)

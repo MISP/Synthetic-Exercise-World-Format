@@ -1,0 +1,9 @@
+{
+  "description": "Fictional prosecutors, criminal courts and proceedings in Nacre. Compare arrest applications, warrants, provisional seizure orders, refusals and police execution records.",
+  "icon": "gavel",
+  "name": "Synthetic Exercise World - Judicial Proceedings",
+  "namespace": "misp",
+  "type": "exercise-world-judicial-proceedings",
+  "uuid": "9415b688-2704-5389-aaf6-111d8aaca1cc",
+  "version": 1
+}

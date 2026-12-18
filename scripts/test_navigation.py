@@ -51,6 +51,40 @@ class NavigationTests(unittest.TestCase):
                 for tool in ("geography/atlas.html", "relationships/explorer.html", "relationships/pivotick.html"):
                     self.assertIn(self.root + tool, links)
 
+    def test_judicial_register(self):
+        page = self.page
+        page.goto(self.root + "relationships/judicial.html")
+        rows = page.locator("#cases button")
+        self.assertEqual(rows.count(), 6)
+        page.select_option("#measure", "arrest")
+        self.assertEqual(rows.count(), 3)
+        page.select_option("#measure", "seizure")
+        self.assertEqual(rows.count(), 4)
+        page.select_option("#country", "Orinthia")
+        page.fill("#day", "2026-01-08")
+        self.assertTrue(page.is_hidden("#record"))
+        page.fill("#day", "2026-01-20")
+        self.assertIn("CW-03", page.inner_text("#record"))
+        self.assertIn("Application pending", page.inner_text("#record"))
+        self.assertNotIn("AW-03", page.inner_text("#record"))
+        page.fill("#day", "2026-01-21")
+        self.assertIn("AW-03", page.inner_text("#record"))
+        self.assertIn("SO-03", page.inner_text("#record"))
+        self.assertNotIn("SZ-03", page.inner_text("#record"))
+        page.fill("#day", "2026-01-29")
+        self.assertIn("SZ-03", page.inner_text("#record"))
+        self.assertIn("Issued · no execution recorded", page.inner_text("#record"))
+        page.select_option("#country", "Caelum Protectorate")
+        self.assertIn("Application refused", page.inner_text("#record"))
+        self.assertNotIn("CG-", page.inner_text("#record"))
+        page.select_option("#view", "directory")
+        page.select_option("#country", "")
+        self.assertEqual(rows.count(), 10)
+        self.assertTrue(page.is_disabled("#day"))
+        page.click('button[type="reset"]')
+        page.wait_for_selector("#cases button:has-text('JP-01')")
+        self.assertEqual(rows.count(), 6)
+
     def test_enforcement_desks(self):
         page = self.page
         page.goto(self.root + "relationships/enforcement.html")
