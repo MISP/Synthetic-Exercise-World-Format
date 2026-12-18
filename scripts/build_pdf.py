@@ -97,6 +97,8 @@ def prepare_chapters(work, readme, revision, *, resources=None):
     section_ids = {}
     for source, slug in chapters.items():
         markdown = readme if source == source_root else (ROOT / source).read_text(encoding="utf-8")
+        if website and source == atlas:
+            markdown += '\n\n<script src="pronunciation.js" defer></script>\n'
         if website and source in guides:
             title, body = markdown.split("\n", 1)
             extension = Path(source).parent.name
@@ -152,7 +154,7 @@ def prepare_chapters(work, readme, revision, *, resources=None):
             if not destination.exists():
                 shutil.copyfile(resource, destination)
             return posixpath.relpath(path, posixpath.dirname(source)) if website else path
-        if path in RELATIONSHIP_PAGES:
+        if path in RELATIONSHIP_PAGES or path.startswith("geography/pronunciation/"):
             return PAGES + url._replace(path=path).geturl()
         fragment = f"#{url.fragment}" if url.fragment else ""
         query = f"?{url.query}" if url.query else ""
@@ -229,6 +231,7 @@ def build_site(work, readme, revision, title, subtitle, pdf):
     patterns = [
         "images/*", "extensions/**/*.svg", "extensions/**/*.json", "clusters/*.json",
         "galaxies/*.json", "misp-exercise/examples/*", "misp-exercise/figures/*",
+        "geography/pronunciation.js", "geography/pronunciation/*.mp3",
         "geography/atlas.html", "geography/nacre.geojson", "geography/country-codes.json", "relationships/*.svg",
         *RELATIONSHIP_PAGES, "scripts/browser-footer.css", "scripts/browser-footer.js",
         "relationships/pivotick.js", "relationships/pivotick-index.json", "relationships/world.json",

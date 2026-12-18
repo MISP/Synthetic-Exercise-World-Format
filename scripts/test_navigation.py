@@ -51,6 +51,26 @@ class NavigationTests(unittest.TestCase):
                 for tool in ("geography/atlas.html", "relationships/explorer.html", "relationships/pivotick.html"):
                     self.assertIn(self.root + tool, links)
 
+    def test_atlas_pronunciation(self):
+        page = self.page
+        requests = []
+        page.on("request", lambda r: requests.append(r.url) if r.url.endswith(".mp3") else None)
+        page.goto(self.root + "geography/atlas.html")
+        page.fill("#search", "XAS")
+        page.locator("#results button").first.click()
+        self.assertEqual(requests, [])
+
+        def play(name):
+            page.get_by_role("button", name=f"Play pronunciation of {name}").press("Enter")
+            page.get_by_role("button", name=f"Stop pronunciation of {name}").wait_for()
+
+        play("Nacre")
+        play("Asterin Union")
+        page.get_by_role("button", name="Play pronunciation of Nacre").wait_for()
+        page.get_by_role("button", name="Play pronunciation of Asterin Union").wait_for()
+        for filename in ("nacre.mp3", "asterin-union.mp3"):
+            self.assertIn(self.root + "geography/pronunciation/" + filename, requests)
+
     def test_atlas_overlay(self):
         page = self.page
         images = []

@@ -1,6 +1,6 @@
--- Link targets make image cells wide in Markdown. Size the two image tables
--- by their contents on paper so neighboring text columns stay readable.
-local image_tables = {
+-- Size linked cells by their visible contents, since image and audio URLs
+-- otherwise take space away from neighboring columns on paper.
+local linked_tables = {
   ['Map or diagram'] = {0.42, 0.58},
   ['Flag'] = {0.22, 0.21, 0.17, 0.40},
 }
@@ -10,7 +10,10 @@ function Table(table)
   if not header then return end
   local first_cell = header.cells[1]
   if not first_cell then return end
-  local widths = image_tables[pandoc.utils.stringify(first_cell.contents)]
+  local widths = linked_tables[pandoc.utils.stringify(first_cell.contents)]
+  if header.cells[2] and pandoc.utils.stringify(header.cells[2].contents) == "Say it aloud" then
+    widths = {0.28, 0.41, 0.31}
+  end
   local columns = table.colspecs
   if not widths or #widths ~= #columns then return end
   for index, width in ipairs(widths) do

@@ -13,6 +13,14 @@ class CountryCodeTests(unittest.TestCase):
         flags = validate.load(validate.ROOT / "extensions/country-flags/clusters/exercise-world-country-flags.json")
         self.flags = {f["uuid"]: f for f in flags["values"]}
 
+    def test_pronunciation_clips(self):
+        guide = (validate.HERE / "README.md").read_text(encoding="utf-8")
+        for name in ["Nacre", *self.countries]:
+            with self.subTest(name=name):
+                clip = "pronunciation/" + name.lower().replace(" ", "-") + ".mp3"
+                self.assertIn(f"[{name}]({clip})", guide)
+                self.assertGreater((validate.HERE / clip).stat().st_size, 0)
+
     def test_codes_match_published_index(self):
         readme = (validate.ROOT / "README.md").read_text(encoding="utf-8")
         rows = validate.country_codes(self.countries, self.flags)

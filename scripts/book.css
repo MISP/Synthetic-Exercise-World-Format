@@ -33,3 +33,37 @@ main a,
     text-align: center;
   }
 }
+
+/* Keep the name and play icon together in the pronunciation guide. */
+button.pronunciation {
+  color: var(--bs-link-color);
+  background: transparent;
+  border: 0;
+  padding: .2em .25em;
+  font: inherit;
+  font-weight: 600;
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+}
+button.pronunciation:hover,
+button.pronunciation:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+
+@media (max-width: 700px) {
+  #country-name-pronunciation thead {
+    position: absolute;
+    clip-path: inset(50%);
+  }
+  #country-name-pronunciation :is(tbody, tr, td) { display: block; }
+  #country-name-pronunciation td {
+    border: 0;
+    padding: .12rem .25rem;
+  }
+  #country-name-pronunciation td:last-child {
+    border-bottom: 1px solid var(--bs-border-color);
+    padding-bottom: .6rem;
+  }
+}
