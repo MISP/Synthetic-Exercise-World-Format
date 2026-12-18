@@ -41,4 +41,4 @@ Import the [Galaxy definition](galaxies/exercise-world-licit-drugs.json) and [cl
 
 Inspect the [licensed producer relationships](../../relationships/explorer.html?extension=licit-drugs) or read the [relationship guide](../../relationships/README.md#drug-production).
 
-The map adapts the [original Nacre atlas](../../images/synthetic_exercise_world_clear_map.svg) under [CC BY 4.0](../../LICENSE).
+The map adapts the [Nacre atlas v2](../../geography/README.md#coordinate-reference) under [CC BY 4.0](../../LICENSE).

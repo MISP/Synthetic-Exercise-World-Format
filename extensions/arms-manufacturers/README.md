@@ -53,4 +53,4 @@ Load the [base world](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d
 
 Company records use `facility-company` with company type `arms-manufacturer`. Each `manufacturer-facility` record uses its UUID as the geographic feature ID. The register covers administrative roles only.
 
-The map adapts the [original Nacre atlas](../../images/synthetic_exercise_world_clear_map.svg) under [CC BY 4.0](../../LICENSE).
+The map adapts the [Nacre atlas v2](../../geography/README.md#coordinate-reference) under [CC BY 4.0](../../LICENSE).

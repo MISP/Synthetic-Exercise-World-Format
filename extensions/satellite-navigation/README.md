@@ -6,7 +6,7 @@ Waymark is a fictional, GPS-like positioning, navigation, and timing (PNT) servi
 
 ## Footprints and coverage
 
-The editable SVG shows six individual visibility outlines and a shaded map of their overlap. The directory gives the exact satellite IDs in view at each example site in snapshot `WAYMARK-A`. The footprints are schematic. Visibility changes with time, receiver location, and local obstructions.
+The editable SVG shows six individual visibility outlines and a shaded map of their overlap. The directory gives the exact satellite IDs in view at each example site in snapshot `WAYMARK-A`. The shading counts overlapping geographic footprints. At Sound Airport, Steppe Yard and Tundra, the snapshot records one fewer satellite than the number of footprints over the receiver. Use the directory for exercises that depend on the satellites in view. Visibility changes with time, receiver location, and local obstructions.
 
 A standalone 3D fix generally needs at least four independent satellite observations to solve for position and receiver clock offset. Signal quality, satellite geometry, and integrity checks still govern which fixes a receiver can trust. Timing-only services can have different acceptance criteria. In the exercise, track baseline visibility, usable observations, position availability, and timing quality separately.
 
@@ -41,10 +41,10 @@ Load the base Synthetic Exercise World and the [civil aviation](../aviation/READ
 |---|---|
 | `satellite-navigation-service` | Waymark's one-way broadcast service. `uses-satellite` identifies its space segment, and `monitored-by` identifies reference monitors. |
 | `navigation-coverage-snapshot` | The model state for the coverage map. `models-service`, `includes-satellite`, and `samples-site` identify what it includes. |
-| `navigation-satellite` | `satellite-id` matches an outline on the map. `visible-at` links to the sites within that footprint. |
+| `navigation-satellite` | `satellite-id` matches an outline on the map. `visible-at` links to the sites that record the satellite in the snapshot. |
 | `navigation-ground-site` | `located-in` links to a country, `associated-with` links to an existing host, and `sees-in-snapshot` records baseline visibility. |
 | `navigation-interference-exercise` | `observed-at` and `compares-with` identify the affected site and reference monitors. `usable-satellite-ids`, `position-state`, and `timing-state` describe the incident. |
 
 Use the shared `snapshot-id` when comparing coverage and exercise observations. Country references use the existing Nacre UUIDs. [MISP Galaxy revision `779b780`](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json)
 
-The map adapts the Nacre atlas under CC BY 4.0. [Original atlas](../../images/synthetic_exercise_world_clear_map.svg) · [License](../../LICENSE)
+The map adapts the Nacre atlas under CC BY 4.0. [Nacre atlas v2](../../geography/README.md#coordinate-reference) · [License](../../LICENSE)

@@ -1,17 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 1540 1008" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 1540 1008" role="img" aria-labelledby="title description" data-panel="main" data-coordinate-reference="nacre-atlas-v2">
   <title id="title">Nacre military aviation — airfields and support</title>
   <desc id="description">Four fictional military transport airfields, their civil airport partners, radar reporting sites, aviation kerosene pipelines, and road and maritime logistics links.</desc>
   <defs>
     <linearGradient id="sea" x2="0" y2="1">
-      <stop stop-color="#1b3946"/>
-      <stop offset="1" stop-color="#182932"/>
+      <stop stop-color="#1b3946" />
+      <stop offset="1" stop-color="#182932" />
     </linearGradient>
-    <pattern id="graticule" width="66" height="66" patternUnits="userSpaceOnUse">
-      <path d="M 66,0 H 0 V 66" fill="none" stroke="#bbcfd4" stroke-opacity=".12"/>
-    </pattern>
-    <clipPath id="map-frame"><rect x="48" y="171" width="1052" height="786" rx="12"/></clipPath>
+    <clipPath id="map-frame">
+      <rect x="48" y="171" width="1052" height="786" rx="12" />
+    </clipPath>
     <marker id="fuel-arrow" viewBox="0 0 8 8" refX="11" refY="4" markerWidth="4" markerHeight="4" orient="auto">
-      <path d="M 0,0 8,4 0,8 Z" fill="#fbb792"/>
+      <path d="M 0,0 8,4 0,8 Z" fill="#fbb792" />
     </marker>
     <style>
       text { font-family: 'DejaVu Sans', sans-serif; }
@@ -31,7 +30,7 @@
       .sidebar { fill: #fffcf5; stroke: #d1d0c7; }
       .divider { stroke: #d1d0c7; }
       .route-id { fill: #f6f6ef; font: 700 11.5px 'DejaVu Sans Mono', monospace; text-anchor: middle; }
-      .pipeline, .road, .sea-link, .liaison, .route-outline { fill: none; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+      .pipeline, .road, .sea-link, .liaison, .route-outline { fill: none; stroke-linecap: round; stroke-linejoin: round; }
       .route-outline { stroke: #162c37; stroke-width: 6.4; }
       .pipeline { stroke: #fbb792; stroke-width: 3.5; }
       .road { stroke: #98ebcf; stroke-width: 3.3; stroke-dasharray: 8 5; }
@@ -39,190 +38,239 @@
       .liaison { stroke: #e2eced; stroke-width: 1.7; stroke-dasharray: 2 5; }
     </style>
   </defs>
-
-  <rect width="1540" height="1008" fill="#f4f0e7"/>
+  <rect width="1540" height="1008" fill="#f4f0e7" />
   <text x="48" y="56" class="caps muted">SYNTHETIC EXERCISE WORLD ATLAS</text>
   <text x="48" y="115" class="title ink">Nacre military aviation</text>
   <text x="51" y="145" class="subhead muted">Airfields, radar reporting, fuel supply, and logistics</text>
   <text x="1492" y="114" text-anchor="end" class="caps muted">WORLD EXTENSION</text>
-  <path d="M 48,975 H 1492" class="divider"/>
+  <path d="M 48,975 H 1492" class="divider" />
   <text x="48" y="993" class="support muted">Schematic sites and connections · Basemap adapted from the Synthetic Exercise World atlas</text>
   <text x="1492" y="993" text-anchor="end" class="support muted">CC BY 4.0</text>
-
   <g id="nacre-basemap" inkscape:groupmode="layer" inkscape:label="Nacre basemap" clip-path="url(#map-frame)">
-    <rect x="48" y="171" width="1052" height="786" fill="url(#sea)"/>
-    <rect x="48" y="171" width="1052" height="786" fill="url(#graticule)"/>
-    <g transform="translate(-172 151) scale(1.47)" stroke="#96a8ae" stroke-width=".8" stroke-linejoin="round">
-      <path d="M 179.14 505.81 L 207.84 430.48 L 211.43 315.69 L 186.32 226.02 L 236.54 139.92 L 329.80 71.77 L 469.70 43.07 L 595.25 53.83 L 666.99 93.29 L 684.93 143.51 L 742.32 197.32 L 792.54 269.06 L 821.24 344.39 L 817.65 448.42 L 771.02 516.57 L 677.75 559.62 L 512.75 563.21 L 315.45 548.86 z" fill="#385e70" stroke="#4a7284" opacity=".38"/>
-      <path d="M 211.43 226.02 L 229.36 179.38 L 265.23 132.75 L 301.10 104.05 L 365.67 93.29 L 426.65 114.81 L 484.05 165.03 L 437.42 200.91 L 347.74 287.00 L 275.99 261.89 L 232.95 240.36 z" fill="#3e5361"/>
-      <path d="M 365.67 93.29 L 415.89 68.18 L 491.22 57.42 L 570.14 68.18 L 634.71 100.47 L 641.88 132.75 L 580.90 136.34 L 498.40 129.16 L 426.65 114.81 z" fill="#435565"/>
-      <path d="M 437.42 200.91 L 484.05 165.03 L 580.90 136.34 L 641.88 154.27 L 656.23 197.32 L 634.71 240.36 L 555.79 243.95 L 476.87 233.19 z" fill="#494d66"/>
-      <path d="M 347.74 287.00 L 437.42 200.91 L 476.87 233.19 L 555.79 243.95 L 534.27 279.82 L 509.16 337.22 L 419.48 351.57 L 354.91 333.63 L 304.69 312.11 z" fill="#594f4b"/>
-      <path d="M 555.79 243.95 L 634.71 240.36 L 656.23 197.32 L 724.39 240.36 L 763.85 308.52 L 735.15 365.91 L 702.86 387.44 L 598.84 373.09 L 534.27 279.82 z" fill="#4c554a"/>
-      <path d="M 258.06 391.02 L 304.69 312.11 L 354.91 333.63 L 419.48 351.57 L 509.16 337.22 L 598.84 373.09 L 631.12 408.96 L 559.38 437.66 L 426.65 416.13 L 326.21 423.31 z" fill="#505b5d"/>
-      <path d="M 200.66 477.12 L 258.06 391.02 L 326.21 423.31 L 426.65 416.13 L 559.38 437.66 L 570.14 512.99 L 469.70 538.10 L 329.80 527.34 L 232.95 505.81 z" fill="#3f5950"/>
-      <path d="M 570.14 512.99 L 559.38 437.66 L 631.12 408.96 L 695.69 430.48 L 735.15 477.12 L 692.10 527.34 L 609.60 534.51 z" fill="#355d5a"/>
-      <path d="M 598.84 373.09 L 702.86 387.44 L 763.85 416.13 L 778.19 462.77 L 735.15 477.12 L 695.69 430.48 L 631.12 408.96 z" fill="#3e5668"/>
-      <path d="M 681.34 172.21 L 699.28 147.10 L 735.15 154.27 L 749.50 179.38 L 731.56 204.49 L 695.69 200.91 z" fill="#5a4b60"/>
-      <path d="M 745.91 136.34 L 771.02 125.58 L 792.54 143.51 L 785.37 168.62 L 756.67 172.21 z" fill="#5a4b60"/>
-      <path d="M 717.21 111.23 L 735.15 93.29 L 763.85 100.47 L 771.02 121.99 L 749.50 136.34 L 724.39 132.75 z" fill="#5a4b60"/>
-      <path d="M 663.41 125.58 L 681.34 111.23 L 702.86 118.40 L 695.69 139.92 L 670.58 143.51 z" fill="#5a4b60"/>
-      <path d="M 788.96 211.67 L 814.07 200.91 L 828.41 222.43 L 810.48 243.95 L 785.37 236.78 z" fill="#5a4b60"/>
-      <path d="M 699.28 240.36 L 724.39 222.43 L 749.50 233.19 L 742.32 254.71 L 710.04 258.30 z" fill="#5a4b60"/>
-      <path d="M 638.30 182.97 L 656.23 168.62 L 670.58 182.97 L 663.41 200.91 L 641.88 200.91 z" fill="#5a4b60"/>
+    <rect x="48" y="171" width="1052" height="786" fill="url(#sea)" />
+    <g data-grid="plain" stroke="#bdcfdd" stroke-opacity=".14" stroke-width="1" fill="none">
+      <path d="M -152.12,201.75 L -152.12,899.12" />
+      <path d="M -25.25,201.75 L -25.25,899.12" />
+      <path d="M 99.88,201.75 L 99.88,899.12" />
+      <path d="M 245.12,201.75 L 245.12,899.12" />
+      <path d="M 372.88,201.75 L 372.88,899.12" />
+      <path d="M 496.25,201.75 L 496.25,899.12" />
+      <path d="M 617.88,201.75 L 617.88,899.12" />
+      <path d="M 737.75,201.75 L 737.75,899.12" />
+      <path d="M 860.25,201.75 L 860.25,899.12" />
+      <path d="M 977.5,201.75 L 977.5,899.12" />
+      <path d="M 1097.38,201.75 L 1097.38,899.12" />
+      <path d="M 1217.25,201.75 L 1217.25,899.12" />
+      <path d="M 1314.38,201.75 L 1314.38,899.12" />
+      <path d="M -152.12,899.12 L 1314.38,899.12" />
+      <path d="M -152.12,834.38 L 1314.38,834.38" />
+      <path d="M -152.12,711 L 1314.38,711" />
+      <path d="M -152.12,585.88 L 1314.38,585.88" />
+      <path d="M -152.12,456.38 L 1314.38,456.38" />
+      <path d="M -152.12,326 L 1314.38,326" />
+      <path d="M -152.12,201.75 L 1314.38,201.75" />
+    </g>
+    <g stroke="#96a8ae" stroke-width="1.25" stroke-linejoin="round">
+      <path d="M 411.37,263.88 L 399.13,270.87 L 387.75,274.37 L 378.13,270.87 L 372.88,275.25 L 365.88,270.87 L 347.5,264.75 L 330,268.25 L 325.62,281.38 L 313.38,285.75 L 302,283.13 L 288.88,287.5 L 282.75,305 L 273.12,310.25 L 278.37,316.38 L 274.9,326 L 274,328.62 L 266.12,339.12 L 279.25,341.75 L 269.62,355.75 L 270.5,363.62 L 261.75,364.5 L 256.5,370.63 L 245.12,374.72 L 244.25,375 L 234.62,373.25 L 225.88,377.63 L 217.13,389 L 208.37,394.25 L 207.5,402.13 L 215.37,409.12 L 212.75,425.75 L 204,428.37 L 197.88,435.38 L 211,446.75 L 214.21,456.38 L 214.5,457.25 L 228.5,464.25 L 236.38,473 L 245.12,474.29 L 258.25,476.5 L 267.88,482.63 L 281.87,485.25 L 290.62,493.12 L 300.25,494.87 L 306.38,500.12 L 312.5,498.37 L 321.25,501 L 329.12,510.63 L 337.87,514.13 L 346.62,529 L 356.25,532.5 L 363.25,530.75 L 370.25,533.37 L 372.88,532.86 L 379,531.62 L 389.5,535.12 L 392.13,532.5 L 401.75,531.62 L 412.25,523.75 L 416.63,513.25 L 423.62,507.13 L 428.87,506.25 L 432.38,498.37 L 439.37,492.25 L 449.87,487.88 L 453.38,484.38 L 463.88,481.75 L 476.13,468.62 L 478.42,456.38 L 478.75,454.62 L 489.25,441.5 L 494.5,433.62 L 496.25,432.69 L 505.87,427.5 L 506.75,424 L 516.37,415.25 L 526,414.38 L 526,407.37 L 532.12,395.12 L 537.38,387.25 L 547.87,382.87 L 552.25,374.12 L 557.5,372.37 L 567.12,362.75 L 567.12,355.75 L 572.38,353.12 L 575,345.25 L 571.5,336.5 L 563.62,331.25 L 550.5,327.75 L 548.96,326 L 540.88,317.25 L 534.75,314.62 L 525.12,305.87 L 514.63,302.38 L 505,303.25 L 496.25,300.8 L 489.25,298.87 L 482.25,291.88 L 472.62,289.25 L 461.25,293.63 L 448.13,288.38 L 445.5,284 L 435.87,279.62 L 428.87,272.63 L 421.88,271.75 Z" fill="#3e5361" data-feature="cb97ba71-e477-4acb-9470-10f3e6c9e1a9">
+        <title>Asterin Union</title>
+      </path>
+      <path d="M 411.37,263.88 L 421.88,271.75 L 428.87,272.63 L 435.87,279.62 L 445.5,284 L 448.13,288.38 L 461.25,293.63 L 472.62,289.25 L 482.25,291.88 L 489.25,298.87 L 496.25,300.8 L 505,303.25 L 514.63,302.38 L 525.12,305.87 L 534.75,314.62 L 540.88,317.25 L 548.96,326 L 550.5,327.75 L 563.62,331.25 L 571.5,336.5 L 575,345.25 L 587.25,341.75 L 600.38,347.88 L 608.25,345.25 L 617.88,337.36 L 623.13,333 L 629.25,331.25 L 634.5,326 L 657.25,317.25 L 669.5,319.87 L 680.87,326 L 696.62,327.75 L 713.25,337.37 L 732.5,333 L 736.87,326.87 L 737.75,326.87 L 744.75,326.87 L 745.42,326 L 748.25,322.5 L 759.62,323.38 L 765.37,326 L 774.5,330.37 L 783.25,326.87 L 782.55,326 L 774.5,316.38 L 771,306.75 L 760.5,305.87 L 748.25,296.25 L 744.75,287.5 L 743,276.12 L 749.12,269.12 L 740.38,262.13 L 737.75,261.04 L 723.75,255.12 L 715.87,248.13 L 703.63,247.25 L 698.38,237.63 L 675.63,231.5 L 659,223.63 L 645.88,226.25 L 639.75,219.25 L 624.87,218.38 L 617.88,215.47 L 610,212.25 L 599.5,213.13 L 590.75,203.5 L 579.38,207.88 L 557.5,202.63 L 544.37,210.5 L 523.37,210.5 L 508.5,214.87 L 505.87,220.12 L 496.25,222.74 L 483.12,226.25 L 472.62,221.88 L 454.25,225.37 L 444.62,222.75 L 439.37,229.75 L 427.13,235.87 L 431.5,246.37 L 420.13,249 L 417.5,256.88 Z" fill="#435565" data-feature="c4be7f53-6d08-4472-8480-49ccb7946e78">
+        <title>Soreth Dominion</title>
+      </path>
+      <path d="M 575,345.25 L 572.38,353.12 L 567.12,355.75 L 567.12,362.75 L 557.5,372.37 L 552.25,374.12 L 547.87,382.87 L 537.38,387.25 L 532.12,395.12 L 526,407.37 L 526,414.38 L 538.25,418.75 L 541.75,427.5 L 551.37,431 L 555.75,438 L 559.25,451.12 L 566.25,453.75 L 571.5,452 L 581.48,456.38 L 585.5,458.12 L 592.5,457.25 L 600.38,460.75 L 609.12,460.75 L 617.88,456.78 L 618.75,456.38 L 638.88,466 L 645,466 L 656.37,470.37 L 669.5,466 L 678.25,467.75 L 683.5,465.12 L 699.25,467.75 L 712.37,464.25 L 718.5,458.12 L 726.38,458.12 L 729.89,456.38 L 733.37,454.62 L 737.75,455.61 L 741.25,456.38 L 749.12,452.87 L 751.75,444.12 L 758.75,438.88 L 762.25,431 L 771.87,419.62 L 784.12,411.75 L 785,403 L 780.62,395.12 L 787.63,384.62 L 783.25,375.87 L 785,367.13 L 774.5,362.75 L 763.13,361.87 L 750,355.75 L 746.5,346.13 L 750,340.87 L 737.75,335.4 L 732.5,333 L 713.25,337.37 L 696.62,327.75 L 680.87,326 L 669.5,319.87 L 657.25,317.25 L 634.5,326 L 629.25,331.25 L 623.13,333 L 617.88,337.36 L 608.25,345.25 L 600.38,347.88 L 587.25,341.75 Z" fill="#494d66" data-feature="4a600b9f-b843-446f-a234-415aded47e1b">
+        <title>Caelum Protectorate</title>
+      </path>
+      <path d="M 526,414.38 L 516.37,415.25 L 506.75,424 L 505.87,427.5 L 496.25,432.69 L 494.5,433.62 L 489.25,441.5 L 478.75,454.62 L 478.42,456.38 L 476.13,468.62 L 463.88,481.75 L 453.38,484.38 L 449.87,487.88 L 439.37,492.25 L 432.38,498.37 L 428.87,506.25 L 423.62,507.13 L 416.63,513.25 L 412.25,523.75 L 401.75,531.62 L 392.13,532.5 L 389.5,535.12 L 379,531.62 L 372.88,532.86 L 370.25,533.37 L 363.25,530.75 L 356.25,532.5 L 349.25,536.87 L 341.37,549.13 L 336.13,567.5 L 322.13,577.13 L 324.75,585 L 324.06,585.88 L 316.87,594.62 L 309,599.87 L 302.87,619.12 L 323.88,617.37 L 337.87,620 L 358.87,614.75 L 372.88,618.04 L 373.75,618.25 L 392.13,617.37 L 411.37,620.87 L 437.63,622.63 L 450.75,626.12 L 477,628.75 L 491,629.62 L 496.25,630.53 L 511.13,633.13 L 526,637.5 L 551.37,637.5 L 582,642.75 L 606.5,645.37 L 617.88,647.71 L 631.87,650.63 L 645,657.63 L 659,659.38 L 673,662 L 686.13,666.38 L 723.75,684.75 L 725.5,677.75 L 720.25,669.88 L 708.87,659.38 L 701.88,648.88 L 698.38,641 L 689.62,632.25 L 690.5,627 L 689.62,617.37 L 682.63,613.88 L 673.88,614.75 L 662.5,611.25 L 648.5,600.75 L 635.38,599 L 622.25,590.25 L 617.88,589.27 L 606.5,586.75 L 606.25,585.88 L 603.88,577.13 L 614.38,568.37 L 616.12,556.12 L 617.88,554.4 L 626.63,545.63 L 628.37,538.63 L 624.87,532.5 L 626.63,522 L 631,509.75 L 635.38,506.25 L 641.5,497.5 L 645.88,497.5 L 647.63,485.25 L 652,480.88 L 656.37,470.37 L 645,466 L 638.88,466 L 618.75,456.38 L 617.88,456.78 L 609.12,460.75 L 600.38,460.75 L 592.5,457.25 L 585.5,458.12 L 581.48,456.38 L 571.5,452 L 566.25,453.75 L 559.25,451.12 L 555.75,438 L 551.37,431 L 541.75,427.5 L 538.25,418.75 Z" fill="#594f4b" data-feature="e4cd09cc-7be7-46ef-8989-5b9a812b49fe">
+        <title>Velkar Republic</title>
+      </path>
+      <path d="M 656.37,470.37 L 652,480.88 L 647.63,485.25 L 645.88,497.5 L 641.5,497.5 L 635.38,506.25 L 631,509.75 L 626.63,522 L 651.13,540.38 L 670.38,543.88 L 679.13,550.88 L 682.63,564 L 677.37,572.75 L 687.87,577.13 L 696.62,582.38 L 697.82,585.88 L 702.75,599.87 L 701,605.13 L 689.62,617.37 L 690.5,627 L 697.5,625.25 L 711.5,627 L 718.5,628.75 L 733.37,634.88 L 737.75,633.99 L 742.12,633.13 L 752.63,637.5 L 759.62,635.75 L 771,639.25 L 783.25,646.25 L 802.5,655 L 814.75,656.75 L 821.75,655.87 L 838.38,660.25 L 844.5,653.25 L 852.37,651.5 L 860.25,641 L 869.88,638.37 L 882.12,632.25 L 901.38,632.25 L 904.87,619.12 L 920.63,613 L 919.75,597.25 L 933.75,591.12 L 938.01,585.88 L 940.75,582.38 L 935.5,570.13 L 939.87,557 L 934.63,538.63 L 925.87,536.87 L 915.38,524.62 L 917.12,518.5 L 907.5,508.88 L 905.75,497.5 L 899.62,492.25 L 880.38,494.87 L 870.75,487.88 L 861.13,471.25 L 860.25,459.87 L 855.14,456.38 L 846.25,450.25 L 834,447.63 L 824.38,438 L 808.62,431.87 L 795.5,415.25 L 784.12,411.75 L 771.87,419.62 L 762.25,431 L 758.75,438.88 L 751.75,444.12 L 749.12,452.87 L 741.25,456.38 L 737.75,455.61 L 733.37,454.62 L 729.89,456.38 L 726.38,458.12 L 718.5,458.12 L 712.37,464.25 L 699.25,467.75 L 683.5,465.12 L 678.25,467.75 L 669.5,466 Z" fill="#4c554a" data-feature="970fd807-b09e-4379-9a44-bebc5d0b9869">
+        <title>Thyros Commonwealth</title>
+      </path>
+      <path d="M 302.87,619.12 L 294.12,628.75 L 306.38,632.25 L 310.75,634.88 L 316.87,634 L 325.62,640.13 L 334.37,655.87 L 347.5,659.38 L 357.13,665.5 L 363.25,666.38 L 372.88,671.41 L 378.13,674.25 L 387.75,670.75 L 394.75,665.5 L 400.87,667.25 L 414.88,666.38 L 421,670.75 L 426.25,669.88 L 438.5,681.25 L 446.37,691.75 L 457.75,697.87 L 469.13,695.25 L 477.87,691.75 L 495.37,694.38 L 496.25,694.85 L 505,699.62 L 517.25,698.75 L 527.75,697.87 L 547,704 L 551.37,709.25 L 555.13,711 L 562.75,714.5 L 568.88,712.75 L 575,717.13 L 588.13,718 L 606.5,723.25 L 617.88,720.73 L 622.25,719.75 L 632.75,720.62 L 647.63,714.5 L 659.87,711.88 L 671.25,712.75 L 675.32,711 L 691.38,704 L 695.75,698.75 L 702.75,698.75 L 708.87,690.87 L 720.25,689.12 L 723.75,684.75 L 686.13,666.38 L 673,662 L 659,659.38 L 645,657.63 L 631.87,650.63 L 617.88,647.71 L 606.5,645.37 L 582,642.75 L 551.37,637.5 L 526,637.5 L 511.13,633.13 L 496.25,630.53 L 491,629.62 L 477,628.75 L 450.75,626.12 L 437.63,622.63 L 411.37,620.87 L 392.13,617.37 L 373.75,618.25 L 372.88,618.04 L 358.87,614.75 L 337.87,620 L 323.88,617.37 Z" fill="#505b5d" data-feature="1e875520-fb3e-4d26-a982-44a5fb7f9375">
+        <title>Ilyndor</title>
+      </path>
+      <path d="M 294.12,628.75 L 281,634.88 L 279.25,639.25 L 259.13,645.37 L 260,654.12 L 250.38,665.5 L 245.12,666.05 L 241.62,666.38 L 225.88,682.12 L 222.37,708.37 L 214.53,711 L 211.87,711.88 L 201.38,725 L 207.5,732 L 194.38,753.87 L 176,756.5 L 169,774.87 L 189.12,782.75 L 186.5,794.13 L 204,800.25 L 204.87,816 L 223.25,819.5 L 220.63,827.38 L 235.5,833.5 L 245.12,823.6 L 248.62,819.5 L 269.62,824.75 L 273.12,830.87 L 282.98,834.38 L 292.38,836.12 L 294.12,841.37 L 321.25,852.75 L 317.75,860.63 L 335.25,864.13 L 340.5,857.12 L 359.75,858.88 L 368.5,871.12 L 372.88,870.69 L 393.88,868.5 L 398.25,875.5 L 410.5,876.38 L 427.13,871.12 L 439.37,873.75 L 443.75,881.63 L 456,880.75 L 472.62,868.5 L 487.5,862.38 L 496.25,864.55 L 501.5,865.88 L 505.87,863.25 L 517.25,864.13 L 533,860.63 L 551.37,845.75 L 562.75,841.37 L 579.38,848.38 L 594.98,834.38 L 596,832.63 L 606.5,829.12 L 606.5,823 L 615.25,813.37 L 617,792.37 L 617.88,791.94 L 622.25,789.75 L 634.5,776.62 L 645.88,768.75 L 646.75,753.87 L 654.63,746 L 648.5,735.5 L 648.5,729.38 L 642.38,723.25 L 632.75,720.62 L 622.25,719.75 L 617.88,720.73 L 606.5,723.25 L 588.13,718 L 575,717.13 L 568.88,712.75 L 562.75,714.5 L 555.13,711 L 551.37,709.25 L 547,704 L 527.75,697.87 L 517.25,698.75 L 505,699.62 L 496.25,694.85 L 495.37,694.38 L 477.87,691.75 L 469.13,695.25 L 457.75,697.87 L 446.37,691.75 L 438.5,681.25 L 426.25,669.88 L 421,670.75 L 414.88,666.38 L 400.87,667.25 L 394.75,665.5 L 387.75,670.75 L 378.13,674.25 L 372.88,671.41 L 363.25,666.38 L 357.13,665.5 L 347.5,659.38 L 334.37,655.87 L 325.62,640.13 L 316.87,634 L 310.75,634.88 L 306.38,632.25 Z" fill="#3f5950" data-feature="54670ad5-49fe-4d0c-8a81-84b06a8b5050">
+        <title>Quenari League</title>
+      </path>
+      <path d="M 622.25,789.75 L 617.88,791.94 L 617,792.37 L 615.25,813.37 L 606.5,823 L 606.5,829.12 L 610.74,834.38 L 616.12,837.87 L 617.88,840.99 L 624.87,853.62 L 638.88,856.25 L 652.87,864.13 L 677.37,872.87 L 700.12,862.38 L 722.88,863.25 L 736,858.88 L 737.75,859.57 L 763.13,869.37 L 782.38,860.63 L 805.12,864.13 L 815.62,858 L 840.12,853.62 L 823.5,834.38 L 834.87,826.5 L 830.5,809.88 L 843.63,803.75 L 848,796.75 L 860.25,794.13 L 868.12,792.37 L 879.5,782.75 L 875.13,776.62 L 860.25,775.88 L 857.62,775.75 L 837.5,766.13 L 835.75,747.75 L 826.13,745.13 L 827.87,735.5 L 815.62,730.25 L 813,723.25 L 802.5,726.75 L 793.75,722.38 L 779.75,729.38 L 763.13,733.75 L 755.25,739 L 743.88,743.37 L 737.75,749.5 L 717.62,757.38 L 702.75,765.25 L 689.62,773.13 L 681.75,782.75 L 659,787.12 L 650.25,785.37 L 638.88,789.75 Z" fill="#355d5a" data-feature="91f273f8-66c0-446f-bdb2-4233fd0c55ef">
+        <title>Brinax Collective</title>
+      </path>
+      <path d="M 723.75,684.75 L 720.25,689.12 L 708.87,690.87 L 702.75,698.75 L 695.75,698.75 L 691.38,704 L 675.32,711 L 671.25,712.75 L 659.87,711.88 L 647.63,714.5 L 632.75,720.62 L 642.38,723.25 L 648.5,729.38 L 648.5,735.5 L 654.63,746 L 646.75,753.87 L 645.88,768.75 L 634.5,776.62 L 622.25,789.75 L 638.88,789.75 L 650.25,785.37 L 659,787.12 L 681.75,782.75 L 689.62,773.13 L 702.75,765.25 L 717.62,757.38 L 737.75,749.5 L 743.88,743.37 L 755.25,739 L 763.13,733.75 L 779.75,729.38 L 793.75,722.38 L 802.5,726.75 L 813,723.25 L 815.62,730.25 L 827.87,735.5 L 826.13,745.13 L 835.75,747.75 L 849.75,735.5 L 860.25,737.22 L 865.5,738.12 L 881.25,744.25 L 890,739.88 L 877.75,714.5 L 867.25,711 L 860.25,708.63 L 856.75,707.5 L 860.25,704.72 L 861.13,704 L 884.75,699.62 L 883.88,690.87 L 873.37,687.38 L 863.75,674.25 L 860.25,673.21 L 845.37,669 L 838.38,660.25 L 821.75,655.87 L 814.75,656.75 L 802.5,655 L 783.25,646.25 L 771,639.25 L 759.62,635.75 L 752.63,637.5 L 742.12,633.13 L 737.75,633.99 L 733.37,634.88 L 718.5,628.75 L 711.5,627 L 697.5,625.25 L 690.5,627 L 689.62,632.25 L 698.38,641 L 701.88,648.88 L 708.87,659.38 L 720.25,669.88 L 725.5,677.75 Z" fill="#3e5668" data-feature="cfe1b22e-38b5-4077-bb90-b2bc5fedb965">
+        <title>Neruva Federation</title>
+      </path>
+      <path d="M 849.75,339.12 L 848.88,355.75 L 837.5,369.75 L 843.63,376.75 L 845.37,391.63 L 838.38,398.62 L 834.87,410 L 850.63,419.62 L 855,432.75 L 860.25,433.48 L 873.37,435.38 L 879.5,439.75 L 885.62,432.75 L 905.75,431.87 L 912.75,415.25 L 923.25,401.25 L 913.62,383.75 L 901.38,374.12 L 902.25,358.38 L 890.87,345.25 L 880.38,346.13 L 869,340.87 L 863.75,344.38 L 860.25,343.02 Z M 907.5,338.25 L 915.38,344.38 L 922.37,357.5 L 919.75,368 L 929.38,375 L 935.5,372.37 L 943.38,374.12 L 948.62,370.63 L 963.5,371.5 L 969.63,364.5 L 967,345.25 L 971.37,334.75 L 953.87,326.87 L 953.25,326 L 946,316.38 L 939,313.75 L 929.38,319.87 L 918.88,320.75 L 918.43,326 L 918,331.25 Z M 859.37,289.25 L 860.25,290.02 L 882.12,310.25 L 879.5,318.13 L 885.62,319 L 904,322.5 L 911,308.5 L 918.88,309.37 L 923.25,304.12 L 933.75,300.62 L 932.88,288.38 L 921.5,279.62 L 922.37,271.75 L 911.88,265.62 L 905.75,268.25 L 897,262.13 L 885.62,259.5 L 883.88,267.38 L 876,267.38 L 871.62,279.62 L 860.25,288.59 Z M 798.12,307.63 L 811.25,320.75 L 810.18,326 L 809.5,329.5 L 813,333.88 L 820.87,326 L 828.75,326.87 L 831.91,326 L 841.88,323.38 L 844.5,313.75 L 852.37,305.87 L 842.75,299.75 L 834,299.75 L 830.5,293.63 L 822.62,294.5 L 819.13,289.25 L 810.37,291 L 806.88,301.5 Z M 937.25,436.25 L 941.63,447.63 L 944.25,454.62 L 943.05,456.38 L 936.37,466 L 940.75,472.12 L 953,468.62 L 959.12,474.75 L 970.5,478.25 L 977.5,470.45 L 978.38,469.5 L 992.37,466 L 989,456.38 L 986.25,448.5 L 992.37,436.25 L 977.5,427.5 L 973.13,424.88 L 962.62,431 L 952.13,431 Z M 866.38,460.75 L 875.13,477.38 L 879.5,491.37 L 895.25,488.75 L 907.5,491.37 L 916.25,487.88 L 918.88,472.12 L 928.5,459 L 925.57,456.38 L 919.75,451.12 L 911.88,439.75 L 904,438 L 889.13,444.12 L 883,453.75 L 876.79,456.38 Z M 787.63,393.38 L 792,401.25 L 788.5,410.87 L 799.88,416.13 L 806.88,413.5 L 810.37,405.62 L 822.62,396.87 L 815.62,390.75 L 813,383.75 L 802.5,375.87 L 796.37,380.25 L 794.63,387.25 Z M 962.62,407.37 L 967.87,412.63 L 963.5,418.75 L 974.88,419.62 L 977.5,417.96 L 981.88,415.25 L 992.37,417.87 L 990.63,410.87 L 996.75,404.75 L 993.25,399.5 L 981.88,401.25 L 977.5,400.52 L 976.62,400.38 Z M 792.88,363.62 L 796.37,369.75 L 806,364.5 L 797.25,359.25 Z M 811.25,371.5 L 813.88,374.12 L 815.62,371.5 L 813,368 Z" fill="#5a4b60" data-feature="74d2286a-1b87-4984-8dd1-c5bd466ecca5">
+        <title>Orinthia</title>
+      </path>
     </g>
     <text x="77" y="204" class="caps light">NACRE · AVIATION SUPPORT NETWORK</text>
     <g transform="translate(92 260)" fill="#e8eef4">
       <text y="-20" x="0" text-anchor="middle" font-size="15" font-weight="700">N</text>
-      <path d="M 0,-12 8,11 0,6 -8,11 Z M 0,14 V 26" stroke="#e8eef4" stroke-width="1.5"/>
+      <path d="M 0,-12 8,11 0,6 -8,11 Z M 0,14 V 26" stroke="#e8eef4" stroke-width="1.5" />
     </g>
     <text x="1048" y="270" text-anchor="end" class="area">NORTHERN AZURE</text>
     <text x="82" y="790" class="area">SOUTHERN</text>
     <text x="82" y="811" class="area">AZURE</text>
   </g>
-
   <g id="pipeline-layer" inkscape:groupmode="layer" inkscape:label="Aviation kerosene pipelines" clip-path="url(#map-frame)">
-    <g transform="translate(-172 151) scale(1.47)">
+    <g>
       <g id="route-P01" data-medium="pipeline">
         <title>P01 · Plateau Kerosene Line</title>
-        <path d="M 409,284 C 457,274 517,216 567,210" class="route-outline"/>
-        <path d="M 409,284 C 457,274 517,216 567,210" class="pipeline" marker-end="url(#fuel-arrow)"/>
+        <path d="M 506.63,543.72 L 518.54,537.04 L 530.76,529.03 L 543.26,519.92 L 555.99,509.9 L 568.9,499.2 L 581.96,488.02 L 595.11,476.6 L 608.31,465.12 L 617.88,456.94 L 618.52,456.38 L 621.47,453.81 L 634.45,442.82 L 647.36,432.43 L 660.14,422.86 L 672.75,414.33 L 685.16,407.04 L 697.31,401.22" class="route-outline" data-feature="cdc0cdb8-f916-5a9d-8f8e-a67d8867266d" />
+        <path d="M 506.63,543.72 L 518.54,537.04 L 530.76,529.03 L 543.26,519.92 L 555.99,509.9 L 568.9,499.2 L 581.96,488.02 L 595.11,476.6 L 608.31,465.12 L 617.88,456.94 L 618.52,456.38 L 621.47,453.81 L 634.45,442.82 L 647.36,432.43 L 660.14,422.86 L 672.75,414.33 L 685.16,407.04 L 697.31,401.22" class="pipeline" marker-end="url(#fuel-arrow)" data-feature="cdc0cdb8-f916-5a9d-8f8e-a67d8867266d" />
       </g>
       <g id="route-P02" data-medium="pipeline">
         <title>P02 · Copper Shoal Kerosene Line</title>
-        <path d="M 681,516 Q 660,528 642,512" class="route-outline"/>
-        <path d="M 681,516 Q 660,528 642,512" class="pipeline" marker-end="url(#fuel-arrow)"/>
+        <path d="M 817.38,829.12 L 795.21,832.87 L 773.47,832.61 L 752.16,828.33 L 737.75,822.62 L 731.41,820.05" class="route-outline" data-feature="7175e23f-f3b2-5226-94ca-9339b9aa9a74" />
+        <path d="M 817.38,829.12 L 795.21,832.87 L 773.47,832.61 L 752.16,828.33 L 737.75,822.62 L 731.41,820.05" class="pipeline" marker-end="url(#fuel-arrow)" data-feature="7175e23f-f3b2-5226-94ca-9339b9aa9a74" />
       </g>
       <g id="route-P03" data-medium="pipeline">
         <title>P03 · Corridor Kerosene Line</title>
-        <path d="M 681,516 C 620,492 519,415 437,387" class="route-outline"/>
-        <path d="M 681,516 C 620,492 519,415 437,387" class="pipeline" marker-end="url(#fuel-arrow)"/>
+        <path d="M 817.38,829.12 L 807.14,824.31 L 796.38,818.8 L 785.13,812.67 L 773.43,805.99 L 761.32,798.82 L 748.83,791.22 L 737.75,784.35 L 736.04,783.27 L 723.2,775.02 L 710.1,766.55 L 696.78,757.92 L 683.28,749.19 L 669.63,740.44 L 655.88,731.72 L 642.05,723.11 L 628.19,714.66 L 622.01,711 L 617.88,708.51 L 614.28,706.39 L 600.27,698.37 L 586.33,690.72 L 572.5,683.51 L 558.83,676.8 L 545.36,670.67 L 532.11,665.18" class="route-outline" data-feature="b7112426-093b-5e5b-9abf-252a886a4296" />
+        <path d="M 817.38,829.12 L 807.14,824.31 L 796.38,818.8 L 785.13,812.67 L 773.43,805.99 L 761.32,798.82 L 748.83,791.22 L 737.75,784.35 L 736.04,783.27 L 723.2,775.02 L 710.1,766.55 L 696.78,757.92 L 683.28,749.19 L 669.63,740.44 L 655.88,731.72 L 642.05,723.11 L 628.19,714.66 L 622.01,711 L 617.88,708.51 L 614.28,706.39 L 600.27,698.37 L 586.33,690.72 L 572.5,683.51 L 558.83,676.8 L 545.36,670.67 L 532.11,665.18" class="pipeline" marker-end="url(#fuel-arrow)" data-feature="b7112426-093b-5e5b-9abf-252a886a4296" />
       </g>
     </g>
-    <g transform="translate(524.8 520.0)">
-      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#233b48" stroke="#b0c3c8" stroke-opacity=".84"/>
+    <g transform="translate(601.21 471.29)" data-feature="cdc0cdb8-f916-5a9d-8f8e-a67d8867266d" data-at="0.5">
+      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#233b48" stroke="#b0c3c8" stroke-opacity=".84" />
       <text y="4" class="route-id">P01</text>
     </g>
-    <g transform="translate(801.1 916.9)">
-      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#233b48" stroke="#b0c3c8" stroke-opacity=".84"/>
+    <g transform="translate(773.54 832.61)" data-feature="7175e23f-f3b2-5226-94ca-9339b9aa9a74" data-at="0.5">
+      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#233b48" stroke="#b0c3c8" stroke-opacity=".84" />
       <text y="4" class="route-id">P02</text>
     </g>
-    <g transform="translate(633.6 805.1)">
-      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#233b48" stroke="#b0c3c8" stroke-opacity=".84"/>
+    <g transform="translate(676.14 744.61)" data-feature="b7112426-093b-5e5b-9abf-252a886a4296" data-at="0.5">
+      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#233b48" stroke="#b0c3c8" stroke-opacity=".84" />
       <text y="4" class="route-id">P03</text>
     </g>
   </g>
-
   <g id="logistics-layer" inkscape:groupmode="layer" inkscape:label="Road and sea logistics" clip-path="url(#map-frame)">
-    <g transform="translate(-172 151) scale(1.47)">
+    <g>
       <g id="route-L01" data-medium="road">
         <title>L01 · Corridor–Mesa Road</title>
-        <path d="M 437,387 C 472,358 509,307 518,273 Q 529,235 567,210" class="route-outline"/>
-        <path d="M 437,387 C 472,358 509,307 518,273 Q 529,235 567,210" class="road"/>
+        <path d="M 532.11,665.18 L 556.63,607.75 L 566.88,585.88 L 585.5,544.75 L 617.88,504.2 L 645.88,468.62 L 655.28,456.38 L 697.31,401.22" class="route-outline" data-feature="bb6a78d1-ba25-58d2-b03b-1a8f60d7c72a" />
+        <path d="M 532.11,665.18 L 556.63,607.75 L 566.88,585.88 L 585.5,544.75 L 617.88,504.2 L 645.88,468.62 L 655.28,456.38 L 697.31,401.22" class="road" data-feature="bb6a78d1-ba25-58d2-b03b-1a8f60d7c72a" />
       </g>
       <g id="route-L02" data-medium="road">
         <title>L02 · Brinax–Corridor Supply Road</title>
-        <path d="M 642,512 C 566,485 502,445 437,387" class="route-outline"/>
-        <path d="M 642,512 C 566,485 502,445 437,387" class="road"/>
+        <path d="M 731.41,820.05 L 720.85,815 L 710.46,809.75 L 700.23,804.29 L 690.16,798.62 L 680.23,792.72 L 670.44,786.61 L 660.77,780.27 L 651.21,773.7 L 641.77,766.9 L 632.42,759.87 L 623.16,752.59 L 617.88,748.26 L 613.92,745.07 L 604.68,737.31 L 595.49,729.29 L 586.36,721.02 L 577.27,712.48 L 575.74,711 L 568.21,703.59 L 559.17,694.4 L 550.15,684.94 L 541.13,675.2 L 532.11,665.18" class="route-outline" data-feature="10e2ef65-d256-552d-85b4-5a7a6c1246e4" />
+        <path d="M 731.41,820.05 L 720.85,815 L 710.46,809.75 L 700.23,804.29 L 690.16,798.62 L 680.23,792.72 L 670.44,786.61 L 660.77,780.27 L 651.21,773.7 L 641.77,766.9 L 632.42,759.87 L 623.16,752.59 L 617.88,748.26 L 613.92,745.07 L 604.68,737.31 L 595.49,729.29 L 586.36,721.02 L 577.27,712.48 L 575.74,711 L 568.21,703.59 L 559.17,694.4 L 550.15,684.94 L 541.13,675.2 L 532.11,665.18" class="road" data-feature="10e2ef65-d256-552d-85b4-5a7a6c1246e4" />
       </g>
       <g id="route-L03" data-medium="sea">
         <title>L03 · Sound Stores Service</title>
-        <path d="M 642,512 C 665,547 727,552 785,507 S 852,392 838,311 C 860,251 852,209 820,190 Q 789,174 767,186 Q 742,200 707,186" class="route-outline"/>
-        <path d="M 642,512 C 665,547 727,552 785,507 S 852,392 838,311 C 860,251 852,209 820,190 Q 789,174 767,186 Q 742,200 707,186" class="sea-link"/>
+        <path d="M 731.41,820.05 L 737.75,818.31 L 860.25,785.58 L 867.25,783.63 L 892.63,772.25 L 918.88,735.5 L 932.2,711 L 948.62,680.37 L 962.62,630.5 L 964.38,597.25 L 964.89,585.88 L 966.13,557.87 L 947.75,519.38 L 930.25,492.25 L 933.75,465.12 L 932.95,456.38 L 932,445.88 L 934.63,424.88 L 933.75,409.12 L 919.75,400.38 L 860.25,387.21 L 856.54,386.42" class="route-outline" data-feature="7a065cd1-983d-5b0f-97b9-827f32035765" />
+        <path d="M 731.41,820.05 L 737.75,818.31 L 860.25,785.58 L 867.25,783.63 L 892.63,772.25 L 918.88,735.5 L 932.2,711 L 948.62,680.37 L 962.62,630.5 L 964.38,597.25 L 964.89,585.88 L 966.13,557.87 L 947.75,519.38 L 930.25,492.25 L 933.75,465.12 L 932.95,456.38 L 932,445.88 L 934.63,424.88 L 933.75,409.12 L 919.75,400.38 L 860.25,387.21 L 856.54,386.42" class="sea-link" data-feature="7a065cd1-983d-5b0f-97b9-827f32035765" />
       </g>
     </g>
-    <g transform="translate(582.1 586.1)">
-      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#233b48" stroke="#b0c3c8" stroke-opacity=".84"/>
+    <g transform="translate(601.16 525.14)" data-feature="bb6a78d1-ba25-58d2-b03b-1a8f60d7c72a" data-at="0.5">
+      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#233b48" stroke="#b0c3c8" stroke-opacity=".84" />
       <text y="4" class="route-id">L01</text>
     </g>
-    <g transform="translate(588.0 819.9)">
-      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#233b48" stroke="#b0c3c8" stroke-opacity=".84"/>
+    <g transform="translate(623.74 753.05)" data-feature="10e2ef65-d256-552d-85b4-5a7a6c1246e4" data-at="0.5">
+      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#233b48" stroke="#b0c3c8" stroke-opacity=".84" />
       <text y="4" class="route-id">L02</text>
     </g>
-    <g transform="translate(1056.9 631.7)">
-      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#233b48" stroke="#b0c3c8" stroke-opacity=".84"/>
+    <g transform="translate(960.52 637.98)" data-feature="7a065cd1-983d-5b0f-97b9-827f32035765" data-at="0.5">
+      <rect x="-17" y="-9" width="34" height="18" rx="4" fill="#233b48" stroke="#b0c3c8" stroke-opacity=".84" />
       <text y="4" class="route-id">L03</text>
     </g>
   </g>
-
   <g id="civil-coordination-layer" inkscape:groupmode="layer" inkscape:label="Civil airport liaison" clip-path="url(#map-frame)">
     <g id="civil-MES">
       <title>Plateau Airport · North Control</title>
-      <path d="M 589.5,443.5 L 661.5,459.7" class="liaison"/>
-      <g transform="translate(589.5 443.5)"><rect x="-6" y="-6" width="12" height="12" rx="2" fill="#e3ecf0" stroke="#182d3c" stroke-width="1.5"/><path d="M -3,2 3,-2" stroke="#293e49" stroke-width="1.4"/></g>
+      <path d="M 641.14,388.34 L 697.31,401.22" class="liaison" data-feature="da6f38c1-48d5-59ba-a828-efe34e48301b" data-to="41711bf5-d46a-5e6c-8c53-9a3fe972f690" />
+      <g transform="translate(641.14 388.34)" data-feature="da6f38c1-48d5-59ba-a828-efe34e48301b">
+        <rect x="-6" y="-6" width="12" height="12" rx="2" fill="#e3ecf0" stroke="#182d3c" stroke-width="1.5" />
+        <path d="M -3,2 3,-2" stroke="#293e49" stroke-width="1.4" />
+      </g>
     </g>
     <g id="civil-COR">
       <title>Corridor Airport · Continental Control</title>
-      <path d="M 533.6,714.0 L 470.4,719.9" class="liaison"/>
-      <g transform="translate(533.6 714.0)"><rect x="-6" y="-6" width="12" height="12" rx="2" fill="#e3ecf0" stroke="#182d3c" stroke-width="1.5"/><path d="M -3,2 3,-2" stroke="#293e49" stroke-width="1.4"/></g>
+      <path d="M 579.31,662.25 L 532.11,665.18" class="liaison" data-feature="cffbae5f-b340-5c62-b68f-65f6b7294e21" data-to="46daf5c1-7b9f-56bf-8a1b-fd162de8b6b5" />
+      <g transform="translate(579.31 662.25)" data-feature="cffbae5f-b340-5c62-b68f-65f6b7294e21">
+        <rect x="-6" y="-6" width="12" height="12" rx="2" fill="#e3ecf0" stroke="#182d3c" stroke-width="1.5" />
+        <path d="M -3,2 3,-2" stroke="#293e49" stroke-width="1.4" />
+      </g>
     </g>
     <g id="civil-COP">
       <title>Coast Airport · Coastal Control</title>
-      <path d="M 787.9,862.5 L 771.7,903.6" class="liaison"/>
-      <g transform="translate(787.9 862.5)"><rect x="-6" y="-6" width="12" height="12" rx="2" fill="#e3ecf0" stroke="#182d3c" stroke-width="1.5"/><path d="M -3,2 3,-2" stroke="#293e49" stroke-width="1.4"/></g>
+      <path d="M 744.29,785.9 L 731.41,820.05" class="liaison" data-feature="5692cfee-c114-5885-94cd-f7d649a39802" data-to="8a6b5411-9044-5185-ac39-6ad030d81376" />
+      <g transform="translate(744.29 785.9)" data-feature="5692cfee-c114-5885-94cd-f7d649a39802">
+        <rect x="-6" y="-6" width="12" height="12" rx="2" fill="#e3ecf0" stroke="#182d3c" stroke-width="1.5" />
+        <path d="M -3,2 3,-2" stroke="#293e49" stroke-width="1.4" />
+      </g>
     </g>
     <g id="civil-SND">
       <title>Sound Airport · North Control</title>
-      <path d="M 896.7,415.6 L 867.3,424.4" class="liaison"/>
-      <g transform="translate(896.7 415.6)"><rect x="-6" y="-6" width="12" height="12" rx="2" fill="#e3ecf0" stroke="#182d3c" stroke-width="1.5"/><path d="M -3,2 3,-2" stroke="#293e49" stroke-width="1.4"/></g>
+      <path d="M 880.94,379.4 L 856.54,386.42" class="liaison" data-feature="227f9efe-a050-5e5a-948f-2c19c29d29ff" data-to="11bb1437-26a7-57ee-8468-c55352ff1d45" />
+      <g transform="translate(880.94 379.4)" data-feature="227f9efe-a050-5e5a-948f-2c19c29d29ff">
+        <rect x="-6" y="-6" width="12" height="12" rx="2" fill="#e3ecf0" stroke="#182d3c" stroke-width="1.5" />
+        <path d="M -3,2 3,-2" stroke="#293e49" stroke-width="1.4" />
+      </g>
     </g>
   </g>
-
   <g id="sites-layer" inkscape:groupmode="layer" inkscape:label="Military airfields, radars and fuel terminals" clip-path="url(#map-frame)">
-    <g id="airfield-MES" transform="translate(661.5 459.7)">
+    <g id="airfield-MES" transform="translate(697.31 401.22)" data-feature="41711bf5-d46a-5e6c-8c53-9a3fe972f690">
       <title>High Mesa Air Base · Caelum Protectorate</title>
-      <path d="M 0,-9 9,7 -9,7 Z" fill="#ffe0a2" stroke="#182d3c" stroke-width="1.8"/><path d="M 0,-3 V 4" stroke="#293e49" stroke-width="1.5"/>
+      <path d="M 0,-9 9,7 -9,7 Z" fill="#ffe0a2" stroke="#182d3c" stroke-width="1.8" />
+      <path d="M 0,-3 V 4" stroke="#293e49" stroke-width="1.5" />
       <text x="15" y="4" text-anchor="start" class="place">High Mesa Air Base</text>
     </g>
-    <g id="airfield-COR" transform="translate(470.4 719.9)">
+    <g id="airfield-COR" transform="translate(532.11 665.18)" data-feature="46daf5c1-7b9f-56bf-8a1b-fd162de8b6b5">
       <title>Corridor Support Airfield · Ilyndor</title>
-      <path d="M 0,-9 9,7 -9,7 Z" fill="#ffe0a2" stroke="#182d3c" stroke-width="1.8"/><path d="M 0,-3 V 4" stroke="#293e49" stroke-width="1.5"/>
+      <path d="M 0,-9 9,7 -9,7 Z" fill="#ffe0a2" stroke="#182d3c" stroke-width="1.8" />
+      <path d="M 0,-3 V 4" stroke="#293e49" stroke-width="1.5" />
       <text x="-13" y="24" text-anchor="end" class="place">Corridor Support Airfield</text>
     </g>
-    <g id="airfield-COP" transform="translate(771.7 903.6)">
+    <g id="airfield-COP" transform="translate(731.41 820.05)" data-feature="8a6b5411-9044-5185-ac39-6ad030d81376">
       <title>Copper Shoal Air Base · Brinax Collective</title>
-      <path d="M 0,-9 9,7 -9,7 Z" fill="#ffe0a2" stroke="#182d3c" stroke-width="1.8"/><path d="M 0,-3 V 4" stroke="#293e49" stroke-width="1.5"/>
+      <path d="M 0,-9 9,7 -9,7 Z" fill="#ffe0a2" stroke="#182d3c" stroke-width="1.8" />
+      <path d="M 0,-3 V 4" stroke="#293e49" stroke-width="1.5" />
       <text x="-13" y="24" text-anchor="end" class="place">Copper Shoal Air Base</text>
     </g>
-    <g id="airfield-SND" transform="translate(867.3 424.4)">
+    <g id="airfield-SND" transform="translate(856.54 386.42)" data-feature="11bb1437-26a7-57ee-8468-c55352ff1d45">
       <title>Sound Rescue Field · Orinthia</title>
-      <path d="M 0,-9 9,7 -9,7 Z" fill="#ffe0a2" stroke="#182d3c" stroke-width="1.8"/><path d="M 0,-3 V 4" stroke="#293e49" stroke-width="1.5"/>
+      <path d="M 0,-9 9,7 -9,7 Z" fill="#ffe0a2" stroke="#182d3c" stroke-width="1.8" />
+      <path d="M 0,-3 V 4" stroke="#293e49" stroke-width="1.5" />
       <text x="-15" y="-15" text-anchor="end" class="place">Sound Rescue Field</text>
     </g>
-    <g id="radar-RM" transform="translate(646.8 399.4)">
+    <g id="radar-RM" transform="translate(685.85 353.22)" data-feature="949ff91a-2d92-5a51-87ef-25fc1af9bf74">
       <title>Mesa Ridge Radar · Caelum Protectorate</title>
-      <path d="M 0,-8 8,0 0,8 -8,0 Z" fill="#d2c5ff" stroke="#182d3c" stroke-width="1.6"/><circle r="2.3" fill="#293e49"/>
+      <path d="M 0,-8 8,0 0,8 -8,0 Z" fill="#d2c5ff" stroke="#182d3c" stroke-width="1.6" />
+      <circle r="2.3" fill="#293e49" />
       <text x="-12" y="-11" text-anchor="end" class="site-name">Mesa Ridge Radar</text>
     </g>
-    <g id="radar-RC" transform="translate(404.2 690.5)">
+    <g id="radar-RC" transform="translate(482.71 650.54)" data-feature="6e4bc029-7d9c-5e7f-9236-d472f7cf9fce">
       <title>Corridor Ridge Radar · Ilyndor</title>
-      <path d="M 0,-8 8,0 0,8 -8,0 Z" fill="#d2c5ff" stroke="#182d3c" stroke-width="1.6"/><circle r="2.3" fill="#293e49"/>
+      <path d="M 0,-8 8,0 0,8 -8,0 Z" fill="#d2c5ff" stroke="#182d3c" stroke-width="1.6" />
+      <circle r="2.3" fill="#293e49" />
       <text x="-12" y="-10" text-anchor="end" class="site-name">Corridor Ridge Radar</text>
     </g>
-    <g id="radar-RB" transform="translate(717.4 859.5)">
+    <g id="radar-RB" transform="translate(688.09 783.46)" data-feature="fb926018-32a1-5126-9429-11a4476159a7">
       <title>Shoal Radar · Brinax Collective</title>
-      <path d="M 0,-8 8,0 0,8 -8,0 Z" fill="#d2c5ff" stroke="#182d3c" stroke-width="1.6"/><circle r="2.3" fill="#293e49"/>
+      <path d="M 0,-8 8,0 0,8 -8,0 Z" fill="#d2c5ff" stroke="#182d3c" stroke-width="1.6" />
+      <circle r="2.3" fill="#293e49" />
       <text x="-12" y="1" text-anchor="end" class="site-name">Shoal Radar</text>
     </g>
-    <g id="radar-RS" transform="translate(921.7 320.0)">
+    <g id="radar-RS" transform="translate(902.25 288.38)" data-feature="00236d80-5ba5-5980-bf70-c9565eb72462">
       <title>Sound Ridge Radar · Orinthia</title>
-      <path d="M 0,-8 8,0 0,8 -8,0 Z" fill="#d2c5ff" stroke="#182d3c" stroke-width="1.6"/><circle r="2.3" fill="#293e49"/>
-      <text x="14" y="-7" text-anchor="start" class="site-name">Sound Ridge Radar</text>
+      <path d="M 0,-8 8,0 0,8 -8,0 Z" fill="#d2c5ff" stroke="#182d3c" stroke-width="1.6" />
+      <circle r="2.3" fill="#293e49" />
+      <text x="-15" y="3" text-anchor="end" class="site-name">Sound Ridge Radar</text>
     </g>
-    <g id="fuel-terminal-NBF" transform="translate(429.2 568.5)">
+    <g id="fuel-terminal-NBF" transform="translate(506.63 543.72)" data-feature="7446b0c9-2116-5b97-bb91-e236012bf18e">
       <title>North Basin Fuel Terminal · Velkar Republic</title>
-      <rect x="-7" y="-7" width="14" height="14" rx="3" fill="#fbb792" stroke="#182d3c" stroke-width="1.6"/><path d="M -3,-2 H 3 M -3,2 H 3" stroke="#293e49" stroke-width="1.4"/>
+      <rect x="-7" y="-7" width="14" height="14" rx="3" fill="#fbb792" stroke="#182d3c" stroke-width="1.6" />
+      <path d="M -3,-2 H 3 M -3,2 H 3" stroke="#293e49" stroke-width="1.4" />
       <text x="-13" y="2" text-anchor="end" class="site-name">North Basin Fuel Terminal</text>
     </g>
-    <g id="fuel-terminal-BFT" transform="translate(829.1 909.5)">
+    <g id="fuel-terminal-BFT" transform="translate(817.38 829.12)" data-feature="6cfb4f82-7f97-5db5-ba18-7b6d4539fc60">
       <title>Brinax Fuel Terminal · Brinax Collective</title>
-      <rect x="-7" y="-7" width="14" height="14" rx="3" fill="#fbb792" stroke="#182d3c" stroke-width="1.6"/><path d="M -3,-2 H 3 M -3,2 H 3" stroke="#293e49" stroke-width="1.4"/>
+      <rect x="-7" y="-7" width="14" height="14" rx="3" fill="#fbb792" stroke="#182d3c" stroke-width="1.6" />
+      <path d="M -3,-2 H 3 M -3,2 H 3" stroke="#293e49" stroke-width="1.4" />
       <text x="17" y="6" text-anchor="start" class="site-name">Brinax Fuel Terminal</text>
     </g>
   </g>
-  <rect x="48" y="171" width="1052" height="786" rx="12" fill="none" stroke="#99aeb5"/>
-
-  <rect x="1122" y="171" width="370" height="786" rx="12" class="sidebar"/>
+  <rect x="48" y="171" width="1052" height="786" rx="12" fill="none" stroke="#99aeb5" />
+  <rect x="1122" y="171" width="370" height="786" rx="12" class="sidebar" />
   <text x="1146" y="208" class="caps muted">AIRFIELDS AND CIVIL PARTNERS</text>
   <text x="1146" y="246" class="body ink">High Mesa Air Base</text>
   <text x="1146" y="263" class="support muted">Plateau Airport · North Control</text>
@@ -232,26 +280,38 @@
   <text x="1146" y="359" class="support muted">Coast Airport · Coastal Control</text>
   <text x="1146" y="390" class="body ink">Sound Rescue Field</text>
   <text x="1146" y="407" class="support muted">Sound Airport · North Control</text>
-  <path d="M 1146,432 H 1468" class="divider"/>
+  <path d="M 1146,432 H 1468" class="divider" />
   <text x="1146" y="463" class="caps muted">SITES AND CONNECTIONS</text>
-  <rect x="1146" y="478" width="64" height="245" rx="7" fill="#243c49"/>
-  <g transform="translate(1178 499)"><path d="M 0,-9 9,7 -9,7 Z" fill="#ffe0a2" stroke="#182d3c" stroke-width="1.8"/><path d="M 0,-3 V 4" stroke="#293e49" stroke-width="1.5"/></g>
+  <rect x="1146" y="478" width="64" height="245" rx="7" fill="#243c49" />
+  <g transform="translate(1178 499)">
+    <path d="M 0,-9 9,7 -9,7 Z" fill="#ffe0a2" stroke="#182d3c" stroke-width="1.8" />
+    <path d="M 0,-3 V 4" stroke="#293e49" stroke-width="1.5" />
+  </g>
   <text x="1225" y="504" class="body ink">Military airfield</text>
-  <g transform="translate(1178 528)"><rect x="-6" y="-6" width="12" height="12" rx="2" fill="#e3ecf0" stroke="#182d3c" stroke-width="1.5"/><path d="M -3,2 3,-2" stroke="#293e49" stroke-width="1.4"/></g>
+  <g transform="translate(1178 528)">
+    <rect x="-6" y="-6" width="12" height="12" rx="2" fill="#e3ecf0" stroke="#182d3c" stroke-width="1.5" />
+    <path d="M -3,2 3,-2" stroke="#293e49" stroke-width="1.4" />
+  </g>
   <text x="1225" y="533" class="body ink">Civil airport partner</text>
-  <g transform="translate(1178 557)"><path d="M 0,-8 8,0 0,8 -8,0 Z" fill="#d2c5ff" stroke="#182d3c" stroke-width="1.6"/><circle r="2.3" fill="#293e49"/></g>
+  <g transform="translate(1178 557)">
+    <path d="M 0,-8 8,0 0,8 -8,0 Z" fill="#d2c5ff" stroke="#182d3c" stroke-width="1.6" />
+    <circle r="2.3" fill="#293e49" />
+  </g>
   <text x="1225" y="562" class="body ink">Radar reporting site</text>
-  <g transform="translate(1178 586)"><rect x="-7" y="-7" width="14" height="14" rx="3" fill="#fbb792" stroke="#182d3c" stroke-width="1.6"/><path d="M -3,-2 H 3 M -3,2 H 3" stroke="#293e49" stroke-width="1.4"/></g>
+  <g transform="translate(1178 586)">
+    <rect x="-7" y="-7" width="14" height="14" rx="3" fill="#fbb792" stroke="#182d3c" stroke-width="1.6" />
+    <path d="M -3,-2 H 3 M -3,2 H 3" stroke="#293e49" stroke-width="1.4" />
+  </g>
   <text x="1225" y="591" class="body ink">Fuel terminal</text>
-  <path d="M 1157,615 H 1199" class="pipeline"/>
+  <path d="M 1157,615 H 1199" class="pipeline" />
   <text x="1225" y="620" class="body ink">Aviation kerosene pipeline</text>
-  <path d="M 1157,644 H 1199" class="road"/>
+  <path d="M 1157,644 H 1199" class="road" />
   <text x="1225" y="649" class="body ink">Road logistics</text>
-  <path d="M 1157,673 H 1199" class="sea-link"/>
+  <path d="M 1157,673 H 1199" class="sea-link" />
   <text x="1225" y="678" class="body ink">Maritime logistics</text>
-  <path d="M 1157,702 H 1199" class="liaison"/>
+  <path d="M 1157,702 H 1199" class="liaison" />
   <text x="1225" y="707" class="body ink">Civil liaison connection</text>
-  <path d="M 1146,746 H 1468" class="divider"/>
+  <path d="M 1146,746 H 1468" class="divider" />
   <text x="1146" y="779" class="caps muted">AIRCRAFT TYPES</text>
   <text x="1146" y="814" class="body ink">Alder T20</text>
   <text x="1468" y="814" class="support muted" text-anchor="end">Cargo transport</text>

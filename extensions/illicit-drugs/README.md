@@ -40,4 +40,4 @@ Import the [Galaxy definition](galaxies/exercise-world-illicit-drugs.json) and [
 
 Inspect the [illicit production relationships](../../relationships/explorer.html?extension=illicit-drugs) or read the [relationship guide](../../relationships/README.md#drug-production).
 
-The map adapts the [original Nacre atlas](../../images/synthetic_exercise_world_clear_map.svg) under [CC BY 4.0](../../LICENSE).
+The map adapts the [Nacre atlas v2](../../geography/README.md#coordinate-reference) under [CC BY 4.0](../../LICENSE).

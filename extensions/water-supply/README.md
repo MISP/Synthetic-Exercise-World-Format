@@ -52,4 +52,4 @@ Load the base Synthetic Exercise World and the [electricity Galaxy files](../ele
 
 The local records reference base countries by UUID. [MISP Galaxy revision `779b780`](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json)
 
-The map adapts the Nacre atlas under CC BY 4.0. [Original atlas](../../images/synthetic_exercise_world_clear_map.svg) · [License](../../LICENSE)
+The map adapts the Nacre atlas under CC BY 4.0. [Nacre atlas v2](../../geography/README.md#coordinate-reference) · [License](../../LICENSE)

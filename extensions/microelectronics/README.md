@@ -94,4 +94,4 @@ The collection adds six companies, 20 facilities and 25 products including two d
 
 The two logic fabs and their process-specific products carry `process-node-nm`. The two computer records carry `cpu-count`, `memory-module-count`, `drive-count` and `graphics-card-count`. Each component type has one link regardless of quantity. The stock figures apply only to the exercise.
 
-The map adapts the [original Nacre atlas](../../images/synthetic_exercise_world_clear_map.svg) under [CC BY 4.0](../../LICENSE).
+The map adapts the [Nacre atlas v2](../../geography/README.md#coordinate-reference) under [CC BY 4.0](../../LICENSE).

@@ -1,16 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
-     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 1540 990" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1540 990" role="img" aria-labelledby="title description" data-panel="flags" data-coordinate-reference="nacre-atlas-v2">
   <title id="title">Flags of Nacre — atlas and visual index</title>
   <desc id="description">Ten original flags on the Nacre atlas and a matching visual index. Every flag is labeled with its country and capital in the index.</desc>
   <defs>
     <linearGradient id="sea" x2="0" y2="1">
-      <stop stop-color="#234350"/>
-      <stop offset="1" stop-color="#1a303c"/>
+      <stop stop-color="#234350" />
+      <stop offset="1" stop-color="#1a303c" />
     </linearGradient>
-    <pattern id="graticule" width="62" height="62" patternUnits="userSpaceOnUse">
-      <path d="M 62,0 H 0 V 62" fill="none" stroke="#a8c0ce" stroke-opacity=".13"/>
-    </pattern>
-    <clipPath id="map-frame"><rect x="48" y="171" width="974" height="765" rx="12"/></clipPath>
+    <clipPath id="map-frame">
+      <rect x="48" y="171" width="974" height="765" rx="12" />
+    </clipPath>
     <style>
       text { font-family: 'DejaVu Sans', sans-serif; }
       .ink { fill: #233743; }
@@ -29,250 +27,277 @@
       .water-label { fill: #a7c3cc; font-size: 13px; letter-spacing: 2.5px; }
     </style>
     <symbol id="flag-asterin-union" viewBox="0 0 150 100">
-    <rect width="150" height="100" fill="#112b4b"/>
-    <path d="M 0,0 H 31 L 77,50 31,100 H 0 L 45,50 Z" fill="#56d2e1"/>
-    <path d="M 112,24 117,40 126,36 122,45 138,50 122,55 126,64 117,60 112,76
-             107,60 98,64 102,55 86,50 102,45 98,36 107,40 Z" fill="#ffc96a"/>
+      <rect width="150" height="100" fill="#112b4b" />
+      <path d="M 0,0 H 31 L 77,50 31,100 H 0 L 45,50 Z" fill="#56d2e1" />
+      <path d="M 112,24 117,40 126,36 122,45 138,50 122,55 126,64 117,60 112,76              107,60 98,64 102,55 86,50 102,45 98,36 107,40 Z" fill="#ffc96a" />
     </symbol>
     <symbol id="flag-velkar-republic" viewBox="0 0 150 100">
-    <rect width="150" height="100" fill="#752d49"/>
-    <path d="M 0,63 H 31 V 69 H 44 V 77 H 57 V 85 H 93 V 77 H 106 V 69 H 119 V 63 H 150 V 100 H 0 Z" fill="#df9266"/>
-    <path d="M 75,20 92,38 75,56 58,38 Z" fill="#fff2d5"/>
+      <rect width="150" height="100" fill="#752d49" />
+      <path d="M 0,63 H 31 V 69 H 44 V 77 H 57 V 85 H 93 V 77 H 106 V 69 H 119 V 63 H 150 V 100 H 0 Z" fill="#df9266" />
+      <path d="M 75,20 92,38 75,56 58,38 Z" fill="#fff2d5" />
     </symbol>
     <symbol id="flag-orinthia" viewBox="0 0 150 100">
-    <rect width="150" height="100" fill="#174d59"/>
-    <path d="M 0,76 Q 25,62 50,76 T 100,76 T 150,76 V 100 H 0 Z" fill="#69cbbb"/>
-    <path d="M 39,37 49,47 39,57 29,47 Z M 75,21 87,33 75,45 63,33 Z M 111,37 121,47 111,57 101,47 Z" fill="#fff7de"/>
+      <rect width="150" height="100" fill="#174d59" />
+      <path d="M 0,76 Q 25,62 50,76 T 100,76 T 150,76 V 100 H 0 Z" fill="#69cbbb" />
+      <path d="M 39,37 49,47 39,57 29,47 Z M 75,21 87,33 75,45 63,33 Z M 111,37 121,47 111,57 101,47 Z" fill="#fff7de" />
     </symbol>
     <symbol id="flag-caelum-protectorate" viewBox="0 0 150 100">
-    <rect width="150" height="100" fill="#45478e"/>
-    <circle cx="108" cy="31" r="11" fill="#ffcb7f"/>
-    <path d="M 0,100 52,38 73,64 87,50 130,100 Z" fill="#e6ecfa"/>
-    <path d="M 22,100 52,64 67,82 86,69 112,100 Z" fill="#94acd9"/>
+      <rect width="150" height="100" fill="#45478e" />
+      <circle cx="108" cy="31" r="11" fill="#ffcb7f" />
+      <path d="M 0,100 52,38 73,64 87,50 130,100 Z" fill="#e6ecfa" />
+      <path d="M 22,100 52,64 67,82 86,69 112,100 Z" fill="#94acd9" />
     </symbol>
     <symbol id="flag-neruva-federation" viewBox="0 0 150 100">
-    <rect width="150" height="100" fill="#8ce1df"/>
-    <path d="M 0,85 38,76 75,86 113,76 150,85 V 100 H 0 Z" fill="#f3c77b"/>
-    <path d="M 75,0 V 48 M 75,41 33,69 V 91 M 75,46 V 95 M 75,41 117,69 V 91"
-          fill="none" stroke="#195365" stroke-width="10" stroke-linejoin="round"/>
+      <rect width="150" height="100" fill="#8ce1df" />
+      <path d="M 0,85 38,76 75,86 113,76 150,85 V 100 H 0 Z" fill="#f3c77b" />
+      <path d="M 75,0 V 48 M 75,41 33,69 V 91 M 75,46 V 95 M 75,41 117,69 V 91" fill="none" stroke="#195365" stroke-width="10" stroke-linejoin="round" />
     </symbol>
     <symbol id="flag-thyros-commonwealth" viewBox="0 0 150 100">
-    <rect width="150" height="100" fill="#e8af53"/>
-    <rect y="76" width="150" height="24" fill="#2f342d"/>
-    <circle cx="75" cy="38" r="21" fill="none" stroke="#2f342d" stroke-width="6"/>
-    <path d="M 75,19 V 57 M 56,38 H 94" stroke="#2f342d" stroke-width="6"/>
-    <circle cx="75" cy="38" r="5" fill="#fff0c1"/>
+      <rect width="150" height="100" fill="#e8af53" />
+      <rect y="76" width="150" height="24" fill="#2f342d" />
+      <circle cx="75" cy="38" r="21" fill="none" stroke="#2f342d" stroke-width="6" />
+      <path d="M 75,19 V 57 M 56,38 H 94" stroke="#2f342d" stroke-width="6" />
+      <circle cx="75" cy="38" r="5" fill="#fff0c1" />
     </symbol>
     <symbol id="flag-ilyndor" viewBox="0 0 150 100">
-    <rect width="150" height="100" fill="#f3e7cc"/>
-    <path d="M 0,0 H 44 V 100 H 0 Z M 106,0 H 150 V 100 H 106 Z" fill="#648777"/>
-    <path d="M 40,65 V 50 L 75,33 110,50 V 65 M 34,64 H 116" fill="none" stroke="#223f39" stroke-width="5"/>
-    <path d="M 49,63 H 101" stroke="#dca650" stroke-width="7"/>
+      <rect width="150" height="100" fill="#f3e7cc" />
+      <path d="M 0,0 H 44 V 100 H 0 Z M 106,0 H 150 V 100 H 106 Z" fill="#648777" />
+      <path d="M 40,65 V 50 L 75,33 110,50 V 65 M 34,64 H 116" fill="none" stroke="#223f39" stroke-width="5" />
+      <path d="M 49,63 H 101" stroke="#dca650" stroke-width="7" />
     </symbol>
     <symbol id="flag-brinax-collective" viewBox="0 0 150 100">
-    <rect width="150" height="100" fill="#215145"/>
-    <rect y="81" width="150" height="19" fill="#79d2b2"/>
-    <path d="M 75,15 94,26 94,48 75,59 56,48 56,26 Z M 56,37 37,48 37,70 56,81 75,70 75,59 M 94,37 113,48 113,70 94,81 75,70"
-          fill="none" stroke="#ffde99" stroke-width="4" stroke-linejoin="round"/>
+      <rect width="150" height="100" fill="#215145" />
+      <rect y="81" width="150" height="19" fill="#79d2b2" />
+      <path d="M 75,15 94,26 94,48 75,59 56,48 56,26 Z M 56,37 37,48 37,70 56,81 75,70 75,59 M 94,37 113,48 113,70 94,81 75,70" fill="none" stroke="#ffde99" stroke-width="4" stroke-linejoin="round" />
     </symbol>
     <symbol id="flag-soreth-dominion" viewBox="0 0 150 100">
-    <rect width="150" height="100" fill="#eaf3f7"/>
-    <path d="M 0,0 51,50 0,100 Z" fill="#2b465f"/>
-    <path d="M 99,18 105,43 128,50 105,57 99,82 93,57 70,50 93,43 Z" fill="#387fa7"/>
-    <circle cx="99" cy="50" r="4" fill="#eaf3f7"/>
+      <rect width="150" height="100" fill="#eaf3f7" />
+      <path d="M 0,0 51,50 0,100 Z" fill="#2b465f" />
+      <path d="M 99,18 105,43 128,50 105,57 99,82 93,57 70,50 93,43 Z" fill="#387fa7" />
+      <circle cx="99" cy="50" r="4" fill="#eaf3f7" />
     </symbol>
     <symbol id="flag-quenari-league" viewBox="0 0 150 100">
-    <rect width="150" height="100" fill="#512a64"/>
-    <path d="M 0,100 H 150 V 56 L 0,88 Z" fill="#e47b70"/>
-    <circle cx="94" cy="37" r="17" fill="#ffd27e"/>
-    <path d="M 24,37 H 59 M 34,52 H 64" stroke="#ffd27e" stroke-width="4" stroke-linecap="round"/>
+      <rect width="150" height="100" fill="#512a64" />
+      <path d="M 0,100 H 150 V 56 L 0,88 Z" fill="#e47b70" />
+      <circle cx="94" cy="37" r="17" fill="#ffd27e" />
+      <path d="M 24,37 H 59 M 34,52 H 64" stroke="#ffd27e" stroke-width="4" stroke-linecap="round" />
     </symbol>
   </defs>
-
-  <rect width="1540" height="990" fill="#f2efe6"/>
+  <rect width="1540" height="990" fill="#f2efe6" />
   <text x="48" y="56" class="caps muted">SYNTHETIC EXERCISE WORLD ATLAS</text>
   <text x="48" y="115" class="title ink">Flags of Nacre</text>
   <text x="51" y="145" class="subtitle muted">Find each country by its flag, from the polar dominion to the equatorial league.</text>
   <text x="1492" y="56" text-anchor="end" class="caps muted">WORLD EXTENSION</text>
-  <path d="M 48,955 H 1492" class="divider"/>
+  <path d="M 48,955 H 1492" class="divider" />
   <text x="48" y="975" class="support muted">Basemap adapted from the Synthetic Exercise World atlas</text>
   <text x="1492" y="975" text-anchor="end" class="support muted">CC BY 4.0</text>
-
   <g id="nacre-basemap" inkscape:groupmode="layer" inkscape:label="Nacre basemap" clip-path="url(#map-frame)">
-    <rect x="48" y="171" width="974" height="765" fill="url(#sea)"/>
-    <rect x="48" y="171" width="974" height="765" fill="url(#graticule)"/>
-    <g transform="translate(-153 166) scale(1.36)" stroke="#a4b4bc" stroke-width=".85" stroke-linejoin="round">
-      <path d="M 179.14 505.81 L 207.84 430.48 L 211.43 315.69 L 186.32 226.02 L 236.54 139.92 L 329.80 71.77 L 469.70 43.07 L 595.25 53.83 L 666.99 93.29 L 684.93 143.51 L 742.32 197.32 L 792.54 269.06 L 821.24 344.39 L 817.65 448.42 L 771.02 516.57 L 677.75 559.62 L 512.75 563.21 L 315.45 548.86 z" fill="#3b6878" opacity=".42"/>
-      <path d="M 211.43 226.02 L 229.36 179.38 L 265.23 132.75 L 301.10 104.05 L 365.67 93.29 L 426.65 114.81 L 484.05 165.03 L 437.42 200.91 L 347.74 287.00 L 275.99 261.89 L 232.95 240.36 z" fill="#3d596a"/>
-      <path d="M 365.67 93.29 L 415.89 68.18 L 491.22 57.42 L 570.14 68.18 L 634.71 100.47 L 641.88 132.75 L 580.90 136.34 L 498.40 129.16 L 426.65 114.81 z" fill="#485b6e"/>
-      <path d="M 437.42 200.91 L 484.05 165.03 L 580.90 136.34 L 641.88 154.27 L 656.23 197.32 L 634.71 240.36 L 555.79 243.95 L 476.87 233.19 z" fill="#4d506d"/>
-      <path d="M 347.74 287.00 L 437.42 200.91 L 476.87 233.19 L 555.79 243.95 L 534.27 279.82 L 509.16 337.22 L 419.48 351.57 L 354.91 333.63 L 304.69 312.11 z" fill="#62535b"/>
-      <path d="M 555.79 243.95 L 634.71 240.36 L 656.23 197.32 L 724.39 240.36 L 763.85 308.52 L 735.15 365.91 L 702.86 387.44 L 598.84 373.09 L 534.27 279.82 z" fill="#585a47"/>
-      <path d="M 258.06 391.02 L 304.69 312.11 L 354.91 333.63 L 419.48 351.57 L 509.16 337.22 L 598.84 373.09 L 631.12 408.96 L 559.38 437.66 L 426.65 416.13 L 326.21 423.31 z" fill="#5e5d51"/>
-      <path d="M 200.66 477.12 L 258.06 391.02 L 326.21 423.31 L 426.65 416.13 L 559.38 437.66 L 570.14 512.99 L 469.70 538.10 L 329.80 527.34 L 232.95 505.81 z" fill="#435f54"/>
-      <path d="M 570.14 512.99 L 559.38 437.66 L 631.12 408.96 L 695.69 430.48 L 735.15 477.12 L 692.10 527.34 L 609.60 534.51 z" fill="#3b665e"/>
-      <path d="M 598.84 373.09 L 702.86 387.44 L 763.85 416.13 L 778.19 462.77 L 735.15 477.12 L 695.69 430.48 L 631.12 408.96 z" fill="#3f6172"/>
-      <path d="M 681.34 172.21 L 699.28 147.10 L 735.15 154.27 L 749.50 179.38 L 731.56 204.49 L 695.69 200.91 z" fill="#66546a"/>
-      <path d="M 745.91 136.34 L 771.02 125.58 L 792.54 143.51 L 785.37 168.62 L 756.67 172.21 z" fill="#66546a"/>
-      <path d="M 717.21 111.23 L 735.15 93.29 L 763.85 100.47 L 771.02 121.99 L 749.50 136.34 L 724.39 132.75 z" fill="#66546a"/>
-      <path d="M 663.41 125.58 L 681.34 111.23 L 702.86 118.40 L 695.69 139.92 L 670.58 143.51 z" fill="#66546a"/>
-      <path d="M 788.96 211.67 L 814.07 200.91 L 828.41 222.43 L 810.48 243.95 L 785.37 236.78 z" fill="#66546a"/>
-      <path d="M 699.28 240.36 L 724.39 222.43 L 749.50 233.19 L 742.32 254.71 L 710.04 258.30 z" fill="#66546a"/>
-      <path d="M 638.30 182.97 L 656.23 168.62 L 670.58 182.97 L 663.41 200.91 L 641.88 200.91 z" fill="#66546a"/>
+    <rect x="48" y="171" width="974" height="765" fill="url(#sea)" />
+    <g data-grid="plain" stroke="#bdcfdd" stroke-opacity=".14" stroke-width="1" fill="none">
+      <path d="M -191.45,205.54 L -191.45,898.93" />
+      <path d="M -65.3,205.54 L -65.3,898.93" />
+      <path d="M 59.11,205.54 L 59.11,898.93" />
+      <path d="M 203.53,205.54 L 203.53,898.93" />
+      <path d="M 330.55,205.54 L 330.55,898.93" />
+      <path d="M 453.22,205.54 L 453.22,898.93" />
+      <path d="M 574.15,205.54 L 574.15,898.93" />
+      <path d="M 693.34,205.54 L 693.34,898.93" />
+      <path d="M 815.14,205.54 L 815.14,898.93" />
+      <path d="M 931.72,205.54 L 931.72,898.93" />
+      <path d="M 1050.91,205.54 L 1050.91,898.93" />
+      <path d="M 1170.1,205.54 L 1170.1,898.93" />
+      <path d="M 1266.67,205.54 L 1266.67,898.93" />
+      <path d="M -191.45,898.93 L 1266.67,898.93" />
+      <path d="M -191.45,834.55 L 1266.67,834.55" />
+      <path d="M -191.45,711.88 L 1266.67,711.88" />
+      <path d="M -191.45,587.47 L 1266.67,587.47" />
+      <path d="M -191.45,458.71 L 1266.67,458.71" />
+      <path d="M -191.45,329.08 L 1266.67,329.08" />
+      <path d="M -191.45,205.54 L 1266.67,205.54" />
+    </g>
+    <g stroke="#a4b4bc" stroke-width="1.25" stroke-linejoin="round">
+      <path d="M 368.83,267.31 L 356.65,274.27 L 345.34,277.75 L 335.77,274.27 L 330.55,278.62 L 323.59,274.27 L 305.32,268.18 L 287.92,271.66 L 283.57,284.71 L 271.39,289.06 L 260.08,286.45 L 247.03,290.8 L 240.94,308.2 L 231.37,313.42 L 236.59,319.51 L 233.14,329.08 L 232.24,331.69 L 224.41,342.13 L 237.46,344.74 L 227.89,358.66 L 228.76,366.49 L 220.06,367.36 L 214.84,373.45 L 203.53,377.52 L 202.66,377.8 L 193.09,376.06 L 184.39,380.41 L 175.69,391.72 L 166.99,396.94 L 166.12,404.77 L 173.95,411.73 L 171.34,428.26 L 162.64,430.87 L 156.55,437.83 L 169.6,449.14 L 172.79,458.71 L 173.08,459.58 L 187,466.54 L 194.83,475.24 L 203.53,476.53 L 216.58,478.72 L 226.15,484.81 L 240.07,487.42 L 248.77,495.25 L 258.34,496.99 L 264.43,502.21 L 270.52,500.47 L 279.22,503.08 L 287.05,512.65 L 295.75,516.13 L 304.45,530.92 L 314.02,534.4 L 320.98,532.66 L 327.94,535.27 L 330.55,534.76 L 336.64,533.53 L 347.08,537.01 L 349.69,534.4 L 359.26,533.53 L 369.7,525.7 L 374.05,515.26 L 381.01,509.17 L 386.23,508.3 L 389.71,500.47 L 396.67,494.38 L 407.11,490.03 L 410.59,486.55 L 421.03,483.94 L 433.21,470.89 L 435.5,458.71 L 435.82,456.97 L 446.26,443.92 L 451.48,436.09 L 453.22,435.16 L 462.79,430 L 463.66,426.52 L 473.23,417.82 L 482.8,416.95 L 482.8,409.99 L 488.89,397.81 L 494.11,389.98 L 504.55,385.63 L 508.9,376.93 L 514.12,375.19 L 523.69,365.62 L 523.69,358.66 L 528.91,356.05 L 531.52,348.22 L 528.04,339.52 L 520.21,334.3 L 507.16,330.82 L 505.63,329.08 L 497.59,320.38 L 491.5,317.77 L 481.93,309.07 L 471.49,305.59 L 461.92,306.46 L 453.22,304.03 L 446.26,302.11 L 439.3,295.15 L 429.73,292.54 L 418.42,296.89 L 405.37,291.67 L 402.76,287.32 L 393.19,282.97 L 386.23,276.01 L 379.27,275.14 Z" fill="#3d596a" data-feature="cb97ba71-e477-4acb-9470-10f3e6c9e1a9">
+        <title>Asterin Union</title>
+      </path>
+      <path d="M 368.83,267.31 L 379.27,275.14 L 386.23,276.01 L 393.19,282.97 L 402.76,287.32 L 405.37,291.67 L 418.42,296.89 L 429.73,292.54 L 439.3,295.15 L 446.26,302.11 L 453.22,304.03 L 461.92,306.46 L 471.49,305.59 L 481.93,309.07 L 491.5,317.77 L 497.59,320.38 L 505.63,329.08 L 507.16,330.82 L 520.21,334.3 L 528.04,339.52 L 531.52,348.22 L 543.7,344.74 L 556.75,350.83 L 564.58,348.22 L 574.15,340.38 L 579.37,336.04 L 585.46,334.3 L 590.68,329.08 L 613.3,320.38 L 625.48,322.99 L 636.79,329.08 L 652.45,330.82 L 668.98,340.39 L 688.12,336.04 L 692.47,329.95 L 693.34,329.95 L 700.3,329.95 L 700.97,329.08 L 703.78,325.6 L 715.09,326.47 L 720.8,329.08 L 729.88,333.43 L 738.58,329.95 L 737.89,329.08 L 729.88,319.51 L 726.4,309.94 L 715.96,309.07 L 703.78,299.5 L 700.3,290.8 L 698.56,279.49 L 704.65,272.53 L 695.95,265.57 L 693.34,264.49 L 679.42,258.61 L 671.59,251.65 L 659.41,250.78 L 654.19,241.21 L 631.57,235.12 L 615.04,227.29 L 601.99,229.9 L 595.9,222.94 L 581.11,222.07 L 574.15,219.18 L 566.32,215.98 L 555.88,216.85 L 547.18,207.28 L 535.87,211.63 L 514.12,206.41 L 501.07,214.24 L 480.19,214.24 L 465.4,218.59 L 462.79,223.81 L 453.22,226.41 L 440.17,229.9 L 429.73,225.55 L 411.46,229.03 L 401.89,226.42 L 396.67,233.38 L 384.49,239.47 L 388.84,249.91 L 377.53,252.52 L 374.92,260.35 Z" fill="#485b6e" data-feature="c4be7f53-6d08-4472-8480-49ccb7946e78">
+        <title>Soreth Dominion</title>
+      </path>
+      <path d="M 531.52,348.22 L 528.91,356.05 L 523.69,358.66 L 523.69,365.62 L 514.12,375.19 L 508.9,376.93 L 504.55,385.63 L 494.11,389.98 L 488.89,397.81 L 482.8,409.99 L 482.8,416.95 L 494.98,421.3 L 498.46,430 L 508.03,433.48 L 512.38,440.44 L 515.86,453.49 L 522.82,456.1 L 528.04,454.36 L 537.96,458.71 L 541.96,460.45 L 548.92,459.58 L 556.75,463.06 L 565.45,463.06 L 574.15,459.11 L 575.02,458.71 L 595.03,468.28 L 601.12,468.28 L 612.43,472.63 L 625.48,468.28 L 634.18,470.02 L 639.4,467.41 L 655.06,470.02 L 668.11,466.54 L 674.2,460.45 L 682.03,460.45 L 685.52,458.71 L 688.99,456.97 L 693.34,457.95 L 696.82,458.71 L 704.65,455.23 L 707.26,446.53 L 714.22,441.31 L 717.7,433.48 L 727.27,422.17 L 739.45,414.34 L 740.32,405.64 L 735.97,397.81 L 742.93,387.37 L 738.58,378.67 L 740.32,369.97 L 729.88,365.62 L 718.57,364.75 L 705.52,358.66 L 702.04,349.09 L 705.52,343.87 L 693.34,338.42 L 688.12,336.04 L 668.98,340.39 L 652.45,330.82 L 636.79,329.08 L 625.48,322.99 L 613.3,320.38 L 590.68,329.08 L 585.46,334.3 L 579.37,336.04 L 574.15,340.38 L 564.58,348.22 L 556.75,350.83 L 543.7,344.74 Z" fill="#4d506d" data-feature="4a600b9f-b843-446f-a234-415aded47e1b">
+        <title>Caelum Protectorate</title>
+      </path>
+      <path d="M 482.8,416.95 L 473.23,417.82 L 463.66,426.52 L 462.79,430 L 453.22,435.16 L 451.48,436.09 L 446.26,443.92 L 435.82,456.97 L 435.5,458.71 L 433.21,470.89 L 421.03,483.94 L 410.59,486.55 L 407.11,490.03 L 396.67,494.38 L 389.71,500.47 L 386.23,508.3 L 381.01,509.17 L 374.05,515.26 L 369.7,525.7 L 359.26,533.53 L 349.69,534.4 L 347.08,537.01 L 336.64,533.53 L 330.55,534.76 L 327.94,535.27 L 320.98,532.66 L 314.02,534.4 L 307.06,538.75 L 299.23,550.93 L 294.01,569.2 L 280.09,578.77 L 282.7,586.6 L 282.01,587.47 L 274.87,596.17 L 267.04,601.39 L 260.95,620.53 L 281.83,618.79 L 295.75,621.4 L 316.63,616.18 L 330.55,619.45 L 331.42,619.66 L 349.69,618.79 L 368.83,622.27 L 394.93,624.01 L 407.98,627.49 L 434.08,630.1 L 448,630.97 L 453.22,631.87 L 468.01,634.45 L 482.8,638.8 L 508.03,638.8 L 538.48,644.02 L 562.84,646.63 L 574.15,648.95 L 588.07,651.85 L 601.12,658.81 L 615.04,660.55 L 628.96,663.16 L 642.01,667.51 L 679.42,685.78 L 681.16,678.82 L 675.94,670.99 L 664.63,660.55 L 657.67,650.11 L 654.19,642.28 L 645.49,633.58 L 646.36,628.36 L 645.49,618.79 L 638.53,615.31 L 629.83,616.18 L 618.52,612.7 L 604.6,602.26 L 591.55,600.52 L 578.5,591.82 L 574.15,590.84 L 562.84,588.34 L 562.6,587.47 L 560.23,578.77 L 570.67,570.07 L 572.41,557.89 L 574.15,556.17 L 582.85,547.45 L 584.59,540.49 L 581.11,534.4 L 582.85,523.96 L 587.2,511.78 L 591.55,508.3 L 597.64,499.6 L 601.99,499.6 L 603.73,487.42 L 608.08,483.07 L 612.43,472.63 L 601.12,468.28 L 595.03,468.28 L 575.02,458.71 L 574.15,459.11 L 565.45,463.06 L 556.75,463.06 L 548.92,459.58 L 541.96,460.45 L 537.96,458.71 L 528.04,454.36 L 522.82,456.1 L 515.86,453.49 L 512.38,440.44 L 508.03,433.48 L 498.46,430 L 494.98,421.3 Z" fill="#62535b" data-feature="e4cd09cc-7be7-46ef-8989-5b9a812b49fe">
+        <title>Velkar Republic</title>
+      </path>
+      <path d="M 612.43,472.63 L 608.08,483.07 L 603.73,487.42 L 601.99,499.6 L 597.64,499.6 L 591.55,508.3 L 587.2,511.78 L 582.85,523.96 L 607.21,542.23 L 626.35,545.71 L 635.05,552.67 L 638.53,565.72 L 633.31,574.42 L 643.75,578.77 L 652.45,583.99 L 653.63,587.47 L 658.54,601.39 L 656.8,606.61 L 645.49,618.79 L 646.36,628.36 L 653.32,626.62 L 667.24,628.36 L 674.2,630.1 L 688.99,636.19 L 693.34,635.31 L 697.69,634.45 L 708.13,638.8 L 715.09,637.06 L 726.4,640.54 L 738.58,647.5 L 757.72,656.2 L 769.9,657.94 L 776.86,657.07 L 793.39,661.42 L 799.48,654.46 L 807.31,652.72 L 815.14,642.28 L 824.71,639.67 L 836.89,633.58 L 856.03,633.58 L 859.51,620.53 L 875.17,614.44 L 874.3,598.78 L 888.22,592.69 L 892.45,587.47 L 895.18,583.99 L 889.96,571.81 L 894.31,558.76 L 889.09,540.49 L 880.39,538.75 L 869.95,526.57 L 871.69,520.48 L 862.12,510.91 L 860.38,499.6 L 854.29,494.38 L 835.15,496.99 L 825.58,490.03 L 816.01,473.5 L 815.14,462.19 L 810.06,458.71 L 801.22,452.62 L 789.04,450.01 L 779.47,440.44 L 763.81,434.35 L 750.76,417.82 L 739.45,414.34 L 727.27,422.17 L 717.7,433.48 L 714.22,441.31 L 707.26,446.53 L 704.65,455.23 L 696.82,458.71 L 693.34,457.95 L 688.99,456.97 L 685.52,458.71 L 682.03,460.45 L 674.2,460.45 L 668.11,466.54 L 655.06,470.02 L 639.4,467.41 L 634.18,470.02 L 625.48,468.28 Z" fill="#585a47" data-feature="970fd807-b09e-4379-9a44-bebc5d0b9869">
+        <title>Thyros Commonwealth</title>
+      </path>
+      <path d="M 260.95,620.53 L 252.25,630.1 L 264.43,633.58 L 268.78,636.19 L 274.87,635.32 L 283.57,641.41 L 292.27,657.07 L 305.32,660.55 L 314.89,666.64 L 320.98,667.51 L 330.55,672.51 L 335.77,675.34 L 345.34,671.86 L 352.3,666.64 L 358.39,668.38 L 372.31,667.51 L 378.4,671.86 L 383.62,670.99 L 395.8,682.3 L 403.63,692.74 L 414.94,698.83 L 426.25,696.22 L 434.95,692.74 L 452.35,695.35 L 453.22,695.82 L 461.92,700.57 L 474.1,699.7 L 484.54,698.83 L 503.68,704.92 L 508.03,710.14 L 511.76,711.88 L 519.34,715.36 L 525.43,713.62 L 531.52,717.97 L 544.57,718.84 L 562.84,724.06 L 574.15,721.56 L 578.5,720.58 L 588.94,721.45 L 603.73,715.36 L 615.91,712.75 L 627.22,713.62 L 631.27,711.88 L 647.23,704.92 L 651.58,699.7 L 658.54,699.7 L 664.63,691.87 L 675.94,690.13 L 679.42,685.78 L 642.01,667.51 L 628.96,663.16 L 615.04,660.55 L 601.12,658.81 L 588.07,651.85 L 574.15,648.95 L 562.84,646.63 L 538.48,644.02 L 508.03,638.8 L 482.8,638.8 L 468.01,634.45 L 453.22,631.87 L 448,630.97 L 434.08,630.1 L 407.98,627.49 L 394.93,624.01 L 368.83,622.27 L 349.69,618.79 L 331.42,619.66 L 330.55,619.45 L 316.63,616.18 L 295.75,621.4 L 281.83,618.79 Z" fill="#5e5d51" data-feature="1e875520-fb3e-4d26-a982-44a5fb7f9375">
+        <title>Ilyndor</title>
+      </path>
+      <path d="M 252.25,630.1 L 239.2,636.19 L 237.46,640.54 L 217.45,646.63 L 218.32,655.33 L 208.75,666.64 L 203.53,667.19 L 200.05,667.51 L 184.39,683.17 L 180.91,709.27 L 173.11,711.88 L 170.47,712.75 L 160.03,725.8 L 166.12,732.76 L 153.07,754.51 L 134.8,757.12 L 127.84,775.39 L 147.85,783.22 L 145.24,794.53 L 162.64,800.62 L 163.51,816.28 L 181.78,819.76 L 179.17,827.59 L 193.96,833.68 L 203.53,823.83 L 207.01,819.76 L 227.89,824.98 L 231.37,831.07 L 241.17,834.55 L 250.51,836.29 L 252.25,841.51 L 279.22,852.82 L 275.74,860.65 L 293.14,864.13 L 298.36,857.17 L 317.5,858.91 L 326.2,871.09 L 330.55,870.65 L 351.43,868.48 L 355.78,875.44 L 367.96,876.31 L 384.49,871.09 L 396.67,873.7 L 401.02,881.53 L 413.2,880.66 L 429.73,868.48 L 444.52,862.39 L 453.22,864.55 L 458.44,865.87 L 462.79,863.26 L 474.1,864.13 L 489.76,860.65 L 508.03,845.86 L 519.34,841.51 L 535.87,848.47 L 551.38,834.55 L 552.4,832.81 L 562.84,829.33 L 562.84,823.24 L 571.54,813.67 L 573.28,792.79 L 574.15,792.36 L 578.5,790.18 L 590.68,777.13 L 601.99,769.3 L 602.86,754.51 L 610.69,746.68 L 604.6,736.24 L 604.6,730.15 L 598.51,724.06 L 588.94,721.45 L 578.5,720.58 L 574.15,721.56 L 562.84,724.06 L 544.57,718.84 L 531.52,717.97 L 525.43,713.62 L 519.34,715.36 L 511.76,711.88 L 508.03,710.14 L 503.68,704.92 L 484.54,698.83 L 474.1,699.7 L 461.92,700.57 L 453.22,695.82 L 452.35,695.35 L 434.95,692.74 L 426.25,696.22 L 414.94,698.83 L 403.63,692.74 L 395.8,682.3 L 383.62,670.99 L 378.4,671.86 L 372.31,667.51 L 358.39,668.38 L 352.3,666.64 L 345.34,671.86 L 335.77,675.34 L 330.55,672.51 L 320.98,667.51 L 314.89,666.64 L 305.32,660.55 L 292.27,657.07 L 283.57,641.41 L 274.87,635.32 L 268.78,636.19 L 264.43,633.58 Z" fill="#435f54" data-feature="54670ad5-49fe-4d0c-8a81-84b06a8b5050">
+        <title>Quenari League</title>
+      </path>
+      <path d="M 578.5,790.18 L 574.15,792.36 L 573.28,792.79 L 571.54,813.67 L 562.84,823.24 L 562.84,829.33 L 567.06,834.55 L 572.41,838.03 L 574.15,841.13 L 581.11,853.69 L 595.03,856.3 L 608.95,864.13 L 633.31,872.83 L 655.93,862.39 L 678.55,863.26 L 691.6,858.91 L 693.34,859.6 L 718.57,869.35 L 737.71,860.65 L 760.33,864.13 L 770.77,858.04 L 795.13,853.69 L 778.6,834.55 L 789.91,826.72 L 785.56,810.19 L 798.61,804.1 L 802.96,797.14 L 815.14,794.54 L 822.97,792.79 L 834.28,783.22 L 829.93,777.13 L 815.14,776.39 L 812.53,776.26 L 792.52,766.69 L 790.78,748.42 L 781.21,745.81 L 782.95,736.24 L 770.77,731.02 L 768.16,724.06 L 757.72,727.54 L 749.02,723.19 L 735.1,730.15 L 718.57,734.5 L 710.74,739.72 L 699.43,744.07 L 693.34,750.16 L 673.33,757.99 L 658.54,765.82 L 645.49,773.65 L 637.66,783.22 L 615.04,787.57 L 606.34,785.83 L 595.03,790.18 Z" fill="#3b665e" data-feature="91f273f8-66c0-446f-bdb2-4233fd0c55ef">
+        <title>Brinax Collective</title>
+      </path>
+      <path d="M 679.42,685.78 L 675.94,690.13 L 664.63,691.87 L 658.54,699.7 L 651.58,699.7 L 647.23,704.92 L 631.27,711.88 L 627.22,713.62 L 615.91,712.75 L 603.73,715.36 L 588.94,721.45 L 598.51,724.06 L 604.6,730.15 L 604.6,736.24 L 610.69,746.68 L 602.86,754.51 L 601.99,769.3 L 590.68,777.13 L 578.5,790.18 L 595.03,790.18 L 606.34,785.83 L 615.04,787.57 L 637.66,783.22 L 645.49,773.65 L 658.54,765.82 L 673.33,757.99 L 693.34,750.16 L 699.43,744.07 L 710.74,739.72 L 718.57,734.5 L 735.1,730.15 L 749.02,723.19 L 757.72,727.54 L 768.16,724.06 L 770.77,731.02 L 782.95,736.24 L 781.21,745.81 L 790.78,748.42 L 804.7,736.24 L 815.14,737.95 L 820.36,738.85 L 836.02,744.94 L 844.72,740.59 L 832.54,715.36 L 822.1,711.88 L 815.14,709.53 L 811.66,708.4 L 815.14,705.64 L 816.01,704.92 L 839.5,700.57 L 838.63,691.87 L 828.19,688.39 L 818.62,675.34 L 815.14,674.31 L 800.35,670.12 L 793.39,661.42 L 776.86,657.07 L 769.9,657.94 L 757.72,656.2 L 738.58,647.5 L 726.4,640.54 L 715.09,637.06 L 708.13,638.8 L 697.69,634.45 L 693.34,635.31 L 688.99,636.19 L 674.2,630.1 L 667.24,628.36 L 653.32,626.62 L 646.36,628.36 L 645.49,633.58 L 654.19,642.28 L 657.67,650.11 L 664.63,660.55 L 675.94,670.99 L 681.16,678.82 Z" fill="#3f6172" data-feature="cfe1b22e-38b5-4077-bb90-b2bc5fedb965">
+        <title>Neruva Federation</title>
+      </path>
+      <path d="M 804.7,342.13 L 803.83,358.66 L 792.52,372.58 L 798.61,379.54 L 800.35,394.33 L 793.39,401.29 L 789.91,412.6 L 805.57,422.17 L 809.92,435.22 L 815.14,435.94 L 828.19,437.83 L 834.28,442.18 L 840.37,435.22 L 860.38,434.35 L 867.34,417.82 L 877.78,403.9 L 868.21,386.5 L 856.03,376.93 L 856.9,361.27 L 845.59,348.22 L 835.15,349.09 L 823.84,343.87 L 818.62,347.35 L 815.14,346 Z M 862.12,341.26 L 869.95,347.35 L 876.91,360.4 L 874.3,370.84 L 883.87,377.8 L 889.96,375.19 L 897.79,376.93 L 903.01,373.45 L 917.8,374.32 L 923.89,367.36 L 921.28,348.22 L 925.63,337.78 L 908.23,329.95 L 907.61,329.08 L 900.4,319.51 L 893.44,316.9 L 883.87,322.99 L 873.43,323.86 L 872.98,329.08 L 872.56,334.3 Z M 814.27,292.54 L 815.14,293.31 L 836.89,313.42 L 834.28,321.25 L 840.37,322.12 L 858.64,325.6 L 865.6,311.68 L 873.43,312.55 L 877.78,307.33 L 888.22,303.85 L 887.35,291.67 L 876.04,282.97 L 876.91,275.14 L 866.47,269.05 L 860.38,271.66 L 851.68,265.57 L 840.37,262.96 L 838.63,270.79 L 830.8,270.79 L 826.45,282.97 L 815.14,291.88 Z M 753.37,310.81 L 766.42,323.86 L 765.36,329.08 L 764.68,332.56 L 768.16,336.91 L 775.99,329.08 L 783.82,329.95 L 786.97,329.08 L 796.87,326.47 L 799.48,316.9 L 807.31,309.07 L 797.74,302.98 L 789.04,302.98 L 785.56,296.89 L 777.73,297.76 L 774.25,292.54 L 765.55,294.28 L 762.07,304.72 Z M 891.7,438.7 L 896.05,450.01 L 898.66,456.97 L 897.46,458.71 L 890.83,468.28 L 895.18,474.37 L 907.36,470.89 L 913.45,476.98 L 924.76,480.46 L 931.72,472.71 L 932.59,471.76 L 946.51,468.28 L 943.15,458.71 L 940.42,450.88 L 946.51,438.7 L 931.72,430 L 927.37,427.39 L 916.93,433.48 L 906.49,433.48 Z M 821.23,463.06 L 829.93,479.59 L 834.28,493.51 L 849.94,490.9 L 862.12,493.51 L 870.82,490.03 L 873.43,474.37 L 883,461.32 L 880.09,458.71 L 874.3,453.49 L 866.47,442.18 L 858.64,440.44 L 843.85,446.53 L 837.76,456.1 L 831.59,458.71 Z M 742.93,396.07 L 747.28,403.9 L 743.8,413.47 L 755.11,418.69 L 762.07,416.08 L 765.55,408.25 L 777.73,399.55 L 770.77,393.46 L 768.16,386.5 L 757.72,378.67 L 751.63,383.02 L 749.89,389.98 Z M 916.93,409.99 L 922.15,415.21 L 917.8,421.3 L 929.11,422.17 L 931.72,420.52 L 936.07,417.82 L 946.51,420.43 L 944.77,413.47 L 950.86,407.38 L 947.38,402.16 L 936.07,403.9 L 931.72,403.18 L 930.85,403.03 Z M 748.15,366.49 L 751.63,372.58 L 761.2,367.36 L 752.5,362.14 Z M 766.42,374.32 L 769.03,376.93 L 770.77,374.32 L 768.16,370.84 Z" fill="#66546a" data-feature="74d2286a-1b87-4984-8dd1-c5bd466ecca5">
+        <title>Orinthia</title>
+      </path>
     </g>
     <g transform="translate(90 254)" fill="#e8f2f3">
       <text y="-20" x="0" text-anchor="middle" font-size="15" font-weight="700">N</text>
-      <path d="M 0,-12 8,11 0,6 -8,11 Z M 0,14 V 26" stroke="#e8f2f3" stroke-width="1.5"/>
+      <path d="M 0,-12 8,11 0,6 -8,11 Z M 0,14 V 26" stroke="#e8f2f3" stroke-width="1.5" />
     </g>
     <text x="991" y="234" text-anchor="end" class="water-label">NORTHERN AZURE</text>
     <text x="82" y="780" class="water-label">SOUTHERN</text>
     <text x="82" y="801" class="water-label">AZURE</text>
   </g>
-
   <g id="country-flag-layer" inkscape:groupmode="layer" inkscape:label="Country flag pins" clip-path="url(#map-frame)">
-    <g id="pin-asterin-union" transform="translate(255.0 390.4)">
+    <g id="pin-asterin-union" transform="translate(347.95 369.97)" data-feature="dd0cdd7f-4ff5-5762-9246-59b7a310a576">
       <title>Asterin Union</title>
-      <path d="M 0,-10 V 0" stroke="#e7eadc" stroke-width="1.6"/>
-      <circle r="3" fill="#f9ead3"/>
-      <rect x="-30" y="-51" width="60" height="41" rx="2.5" fill="#f7eee0"/>
-      <use x="-27" y="-48.5" width="54" height="36" xlink:href="#flag-asterin-union"/>
+      <path d="M 0,-10 V 0" stroke="#e7eadc" stroke-width="1.6" />
+      <circle r="3" fill="#f9ead3" />
+      <rect x="-30" y="-51" width="60" height="41" rx="2.5" fill="#f7eee0" />
+      <use x="-27" y="-48.5" width="54" height="36" xlink:href="#flag-asterin-union" />
       <text x="0" y="22" text-anchor="middle" class="place">Asterin Union</text>
     </g>
-    <g id="pin-velkar-republic" transform="translate(426.4 540.0)">
+    <g id="pin-velkar-republic" transform="translate(483.67 540.49)" data-feature="bcf25e3b-3449-5da1-89ff-b1d3f6af25e3">
       <title>Velkar Republic</title>
-      <path d="M 0,-10 V 0" stroke="#e7eadc" stroke-width="1.6"/>
-      <circle r="3" fill="#f9ead3"/>
-      <rect x="-30" y="-51" width="60" height="41" rx="2.5" fill="#f7eee0"/>
-      <use x="-27" y="-48.5" width="54" height="36" xlink:href="#flag-velkar-republic"/>
+      <path d="M 0,-10 V 0" stroke="#e7eadc" stroke-width="1.6" />
+      <circle r="3" fill="#f9ead3" />
+      <rect x="-30" y="-51" width="60" height="41" rx="2.5" fill="#f7eee0" />
+      <use x="-27" y="-48.5" width="54" height="36" xlink:href="#flag-velkar-republic" />
       <text x="0" y="22" text-anchor="middle" class="place">Velkar Republic</text>
     </g>
-    <g id="pin-orinthia" transform="translate(833.0 417.6)">
+    <g id="pin-orinthia" transform="translate(832.54 385.63)" data-feature="67a7ee26-630c-5af5-9691-1945732de050">
       <title>Orinthia</title>
-      <path d="M 0,-10 V 0" stroke="#e7eadc" stroke-width="1.6"/>
-      <circle r="3" fill="#f9ead3"/>
-      <rect x="-30" y="-51" width="60" height="41" rx="2.5" fill="#f7eee0"/>
-      <use x="-27" y="-48.5" width="54" height="36" xlink:href="#flag-orinthia"/>
+      <path d="M 0,-10 V 0" stroke="#e7eadc" stroke-width="1.6" />
+      <circle r="3" fill="#f9ead3" />
+      <rect x="-30" y="-51" width="60" height="41" rx="2.5" fill="#f7eee0" />
+      <use x="-27" y="-48.5" width="54" height="36" xlink:href="#flag-orinthia" />
       <text x="0" y="22" text-anchor="middle" class="place">Orinthia</text>
     </g>
-    <g id="pin-caelum-protectorate" transform="translate(565.1 429.8)">
+    <g id="pin-caelum-protectorate" transform="translate(628.09 368.23)" data-feature="6a4eb836-ad32-5d48-92f0-cefc02f93d1c">
       <title>Caelum Protectorate</title>
-      <path d="M 0,-10 V 0" stroke="#e7eadc" stroke-width="1.6"/>
-      <circle r="3" fill="#f9ead3"/>
-      <rect x="-30" y="-51" width="60" height="41" rx="2.5" fill="#f7eee0"/>
-      <use x="-27" y="-48.5" width="54" height="36" xlink:href="#flag-caelum-protectorate"/>
+      <path d="M 0,-10 V 0" stroke="#e7eadc" stroke-width="1.6" />
+      <circle r="3" fill="#f9ead3" />
+      <rect x="-30" y="-51" width="60" height="41" rx="2.5" fill="#f7eee0" />
+      <use x="-27" y="-48.5" width="54" height="36" xlink:href="#flag-caelum-protectorate" />
       <text x="0" y="22" text-anchor="middle" class="place">Caelum Protectorate</text>
     </g>
-    <g id="pin-neruva-federation" transform="translate(841.2 745.4)">
+    <g id="pin-neruva-federation" transform="translate(767.29 706.66)" data-feature="ad924e90-5d98-52ac-8264-0c31d706d2de">
       <title>Neruva Federation</title>
-      <path d="M 0,-10 V 0" stroke="#e7eadc" stroke-width="1.6"/>
-      <circle r="3" fill="#f9ead3"/>
-      <rect x="-30" y="-51" width="60" height="41" rx="2.5" fill="#f7eee0"/>
-      <use x="-27" y="-48.5" width="54" height="36" xlink:href="#flag-neruva-federation"/>
+      <path d="M 0,-10 V 0" stroke="#e7eadc" stroke-width="1.6" />
+      <circle r="3" fill="#f9ead3" />
+      <rect x="-30" y="-51" width="60" height="41" rx="2.5" fill="#f7eee0" />
+      <use x="-27" y="-48.5" width="54" height="36" xlink:href="#flag-neruva-federation" />
       <text x="0" y="22" text-anchor="middle" class="place">Neruva Federation</text>
     </g>
-    <g id="pin-thyros-commonwealth" transform="translate(770.4 590.3)">
+    <g id="pin-thyros-commonwealth" transform="translate(774.25 527.44)" data-feature="d94b7fff-7348-5bec-bbc0-616049d11928">
       <title>Thyros Commonwealth</title>
-      <path d="M 0,-10 V 0" stroke="#e7eadc" stroke-width="1.6"/>
-      <circle r="3" fill="#f9ead3"/>
-      <rect x="-30" y="-51" width="60" height="41" rx="2.5" fill="#f7eee0"/>
-      <use x="-27" y="-48.5" width="54" height="36" xlink:href="#flag-thyros-commonwealth"/>
+      <path d="M 0,-10 V 0" stroke="#e7eadc" stroke-width="1.6" />
+      <circle r="3" fill="#f9ead3" />
+      <rect x="-30" y="-51" width="60" height="41" rx="2.5" fill="#f7eee0" />
+      <use x="-27" y="-48.5" width="54" height="36" xlink:href="#flag-thyros-commonwealth" />
       <text x="0" y="22" text-anchor="middle" class="place">Thyros Commonwealth</text>
     </g>
-    <g id="pin-ilyndor" transform="translate(493.0 688.2)">
+    <g id="pin-ilyndor" transform="translate(540.22 674.47)" data-feature="926e2f36-0763-5546-9fd0-8a4cfac701c8">
       <title>Ilyndor</title>
-      <path d="M 0,-10 V 0" stroke="#e7eadc" stroke-width="1.6"/>
-      <circle r="3" fill="#f9ead3"/>
-      <rect x="-30" y="-51" width="60" height="41" rx="2.5" fill="#f7eee0"/>
-      <use x="-27" y="-48.5" width="54" height="36" xlink:href="#flag-ilyndor"/>
+      <path d="M 0,-10 V 0" stroke="#e7eadc" stroke-width="1.6" />
+      <circle r="3" fill="#f9ead3" />
+      <rect x="-30" y="-51" width="60" height="41" rx="2.5" fill="#f7eee0" />
+      <use x="-27" y="-48.5" width="54" height="36" xlink:href="#flag-ilyndor" />
       <text x="0" y="22" text-anchor="middle" class="place">Ilyndor</text>
     </g>
-    <g id="pin-brinax-collective" transform="translate(720.1 822.9)">
+    <g id="pin-brinax-collective" transform="translate(699.43 786.7)" data-feature="4d52b445-489f-5cfc-b578-cc6754085b61">
       <title>Brinax Collective</title>
-      <path d="M 0,-10 V 0" stroke="#e7eadc" stroke-width="1.6"/>
-      <circle r="3" fill="#f9ead3"/>
-      <rect x="-30" y="-51" width="60" height="41" rx="2.5" fill="#f7eee0"/>
-      <use x="-27" y="-48.5" width="54" height="36" xlink:href="#flag-brinax-collective"/>
+      <path d="M 0,-10 V 0" stroke="#e7eadc" stroke-width="1.6" />
+      <circle r="3" fill="#f9ead3" />
+      <rect x="-30" y="-51" width="60" height="41" rx="2.5" fill="#f7eee0" />
+      <use x="-27" y="-48.5" width="54" height="36" xlink:href="#flag-brinax-collective" />
       <text x="0" y="22" text-anchor="middle" class="place">Brinax Collective</text>
     </g>
-    <g id="pin-soreth-dominion" transform="translate(548.8 311.5)">
+    <g id="pin-soreth-dominion" transform="translate(579.37 289.06)" data-feature="28a136cb-d69e-5a6c-8d07-3e1fda591c1d">
       <title>Soreth Dominion</title>
-      <path d="M 0,-10 V 0" stroke="#e7eadc" stroke-width="1.6"/>
-      <circle r="3" fill="#f9ead3"/>
-      <rect x="-30" y="-51" width="60" height="41" rx="2.5" fill="#f7eee0"/>
-      <use x="-27" y="-48.5" width="54" height="36" xlink:href="#flag-soreth-dominion"/>
+      <path d="M 0,-10 V 0" stroke="#e7eadc" stroke-width="1.6" />
+      <circle r="3" fill="#f9ead3" />
+      <rect x="-30" y="-51" width="60" height="41" rx="2.5" fill="#f7eee0" />
+      <use x="-27" y="-48.5" width="54" height="36" xlink:href="#flag-soreth-dominion" />
       <text x="0" y="22" text-anchor="middle" class="place">Soreth Dominion</text>
     </g>
-    <g id="pin-quenari-league" transform="translate(306.7 802.5)">
+    <g id="pin-quenari-league" transform="translate(411.46 749.29)" data-feature="167b5b52-1fbf-5935-a410-523c9a0583f0">
       <title>Quenari League</title>
-      <path d="M 0,-10 V 0" stroke="#e7eadc" stroke-width="1.6"/>
-      <circle r="3" fill="#f9ead3"/>
-      <rect x="-30" y="-51" width="60" height="41" rx="2.5" fill="#f7eee0"/>
-      <use x="-27" y="-48.5" width="54" height="36" xlink:href="#flag-quenari-league"/>
+      <path d="M 0,-10 V 0" stroke="#e7eadc" stroke-width="1.6" />
+      <circle r="3" fill="#f9ead3" />
+      <rect x="-30" y="-51" width="60" height="41" rx="2.5" fill="#f7eee0" />
+      <use x="-27" y="-48.5" width="54" height="36" xlink:href="#flag-quenari-league" />
       <text x="0" y="22" text-anchor="middle" class="place">Quenari League</text>
     </g>
   </g>
-  <rect x="48" y="171" width="974" height="765" rx="12" fill="none" stroke="#9cb1b8"/>
-
+  <rect x="48" y="171" width="974" height="765" rx="12" fill="none" stroke="#9cb1b8" />
   <g id="flag-index" inkscape:groupmode="layer" inkscape:label="Flag index">
-    <rect x="1046" y="171" width="446" height="765" rx="12" class="sidebar"/>
+    <rect x="1046" y="171" width="446" height="765" rx="12" class="sidebar" />
     <text x="1069" y="206" class="caps muted">COUNTRIES AND CAPITALS</text>
     <g id="index-asterin-union" transform="translate(1068 224)">
-      <rect width="194" height="126" rx="8" class="card"/>
-      <use x="44.5" y="11" width="105" height="70" xlink:href="#flag-asterin-union"/>
+      <rect width="194" height="126" rx="8" class="card" />
+      <use x="44.5" y="11" width="105" height="70" xlink:href="#flag-asterin-union" />
       <text x="97" y="100" text-anchor="middle" class="body ink">Asterin Union</text>
       <text x="97" y="116" text-anchor="middle" class="small muted">Asterin Prime</text>
     </g>
     <g id="index-velkar-republic" transform="translate(1272 224)">
-      <rect width="194" height="126" rx="8" class="card"/>
-      <use x="44.5" y="11" width="105" height="70" xlink:href="#flag-velkar-republic"/>
+      <rect width="194" height="126" rx="8" class="card" />
+      <use x="44.5" y="11" width="105" height="70" xlink:href="#flag-velkar-republic" />
       <text x="97" y="100" text-anchor="middle" class="body ink">Velkar Republic</text>
       <text x="97" y="116" text-anchor="middle" class="small muted">Velkar Prime</text>
     </g>
     <g id="index-orinthia" transform="translate(1068 363)">
-      <rect width="194" height="126" rx="8" class="card"/>
-      <use x="44.5" y="11" width="105" height="70" xlink:href="#flag-orinthia"/>
+      <rect width="194" height="126" rx="8" class="card" />
+      <use x="44.5" y="11" width="105" height="70" xlink:href="#flag-orinthia" />
       <text x="97" y="100" text-anchor="middle" class="body ink">Orinthia</text>
       <text x="97" y="116" text-anchor="middle" class="small muted">Orinthia Prime</text>
     </g>
     <g id="index-caelum-protectorate" transform="translate(1272 363)">
-      <rect width="194" height="126" rx="8" class="card"/>
-      <use x="44.5" y="11" width="105" height="70" xlink:href="#flag-caelum-protectorate"/>
+      <rect width="194" height="126" rx="8" class="card" />
+      <use x="44.5" y="11" width="105" height="70" xlink:href="#flag-caelum-protectorate" />
       <text x="97" y="100" text-anchor="middle" class="body ink">Caelum Protectorate</text>
       <text x="97" y="116" text-anchor="middle" class="small muted">Caelum Prime</text>
     </g>
     <g id="index-neruva-federation" transform="translate(1068 502)">
-      <rect width="194" height="126" rx="8" class="card"/>
-      <use x="44.5" y="11" width="105" height="70" xlink:href="#flag-neruva-federation"/>
+      <rect width="194" height="126" rx="8" class="card" />
+      <use x="44.5" y="11" width="105" height="70" xlink:href="#flag-neruva-federation" />
       <text x="97" y="100" text-anchor="middle" class="body ink">Neruva Federation</text>
       <text x="97" y="116" text-anchor="middle" class="small muted">Neruva Prime</text>
     </g>
     <g id="index-thyros-commonwealth" transform="translate(1272 502)">
-      <rect width="194" height="126" rx="8" class="card"/>
-      <use x="44.5" y="11" width="105" height="70" xlink:href="#flag-thyros-commonwealth"/>
+      <rect width="194" height="126" rx="8" class="card" />
+      <use x="44.5" y="11" width="105" height="70" xlink:href="#flag-thyros-commonwealth" />
       <text x="97" y="100" text-anchor="middle" class="body ink">Thyros Commonwealth</text>
       <text x="97" y="116" text-anchor="middle" class="small muted">Thyros Prime</text>
     </g>
     <g id="index-ilyndor" transform="translate(1068 641)">
-      <rect width="194" height="126" rx="8" class="card"/>
-      <use x="44.5" y="11" width="105" height="70" xlink:href="#flag-ilyndor"/>
+      <rect width="194" height="126" rx="8" class="card" />
+      <use x="44.5" y="11" width="105" height="70" xlink:href="#flag-ilyndor" />
       <text x="97" y="100" text-anchor="middle" class="body ink">Ilyndor</text>
       <text x="97" y="116" text-anchor="middle" class="small muted">Ilyndor Prime</text>
     </g>
     <g id="index-brinax-collective" transform="translate(1272 641)">
-      <rect width="194" height="126" rx="8" class="card"/>
-      <use x="44.5" y="11" width="105" height="70" xlink:href="#flag-brinax-collective"/>
+      <rect width="194" height="126" rx="8" class="card" />
+      <use x="44.5" y="11" width="105" height="70" xlink:href="#flag-brinax-collective" />
       <text x="97" y="100" text-anchor="middle" class="body ink">Brinax Collective</text>
       <text x="97" y="116" text-anchor="middle" class="small muted">Brinax Prime</text>
     </g>
     <g id="index-soreth-dominion" transform="translate(1068 780)">
-      <rect width="194" height="126" rx="8" class="card"/>
-      <use x="44.5" y="11" width="105" height="70" xlink:href="#flag-soreth-dominion"/>
+      <rect width="194" height="126" rx="8" class="card" />
+      <use x="44.5" y="11" width="105" height="70" xlink:href="#flag-soreth-dominion" />
       <text x="97" y="100" text-anchor="middle" class="body ink">Soreth Dominion</text>
       <text x="97" y="116" text-anchor="middle" class="small muted">Soreth Prime</text>
     </g>
     <g id="index-quenari-league" transform="translate(1272 780)">
-      <rect width="194" height="126" rx="8" class="card"/>
-      <use x="44.5" y="11" width="105" height="70" xlink:href="#flag-quenari-league"/>
+      <rect width="194" height="126" rx="8" class="card" />
+      <use x="44.5" y="11" width="105" height="70" xlink:href="#flag-quenari-league" />
       <text x="97" y="100" text-anchor="middle" class="body ink">Quenari League</text>
       <text x="97" y="116" text-anchor="middle" class="small muted">Quenari Prime</text>
     </g>

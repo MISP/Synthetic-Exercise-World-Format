@@ -66,4 +66,4 @@ Load the base world and the [water supply](../water-supply/README.md#misp-galaxy
 | `civil-humanitarian-facility` | `located-in` points to a base country. `receives-water-from`, `draws-power-from`, and `uses-telecom-provider` point to the respective utility records. `stages-supplies-via` links a relief facility to its transport terminal. |
 | `humanitarian-support-arrangement` | `dispatches-from` and `delivers-to` connect the relief facilities. `uses-transport-route` identifies the transport leg. |
 
-The map adapts the Nacre atlas and the water supply overlay under CC BY 4.0. [Original atlas](../../images/synthetic_exercise_world_clear_map.svg) · [Water supply map](../water-supply/water-supply-map.svg) · [License](../../LICENSE)
+The map adapts the Nacre atlas and the water supply overlay under CC BY 4.0. [Nacre atlas v2](../../geography/README.md#coordinate-reference) · [Water supply map](../water-supply/water-supply-map.svg) · [License](../../LICENSE)

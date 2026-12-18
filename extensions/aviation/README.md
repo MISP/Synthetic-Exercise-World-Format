@@ -4,7 +4,7 @@ This extension adds civilian aircraft types, towered airports in all ten Nacre c
 
 [![Map of Nacre showing towered airports, regional control centers and boundaries, and scheduled passenger and cargo routes](aviation-map.svg)](aviation-map.svg)
 
-The editable SVG separates the basemap, airspace, passenger routes, cargo routes, and airports into layers. A ring marks an airport that also hosts a regional control center. Route IDs match the guide and Galaxy records. Routes and airspace boundaries are schematic.
+The editable SVG separates the basemap, airspace, passenger routes, cargo routes, and airports into layers. A ring marks an airport that also hosts a regional control center. Route IDs match the guide and Galaxy records. Routes follow the Nacre atlas. The dashed regional boundaries are schematic and group airports by their assigned control center.
 
 ## Aircraft
 
@@ -80,4 +80,4 @@ To match an aircraft to a route or a diversion airport, follow the aircraft UUID
 
 The country UUIDs were verified against [MISP Galaxy revision `779b780`](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json).
 
-The map uses recolored country outlines from the Synthetic Exercise World atlas and adds the aviation layers. The extension is licensed under CC BY 4.0. [Original atlas](../../images/synthetic_exercise_world_clear_map.svg) · [License](../../LICENSE)
+The map uses recolored country outlines from the Synthetic Exercise World atlas and adds the aviation layers. The extension is licensed under CC BY 4.0. [Nacre atlas v2](../../geography/README.md#coordinate-reference) · [License](../../LICENSE)
