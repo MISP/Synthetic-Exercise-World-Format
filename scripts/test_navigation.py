@@ -80,6 +80,41 @@ class NavigationTests(unittest.TestCase):
         page.wait_for_function("document.querySelector('#choice').length === 40")
         self.assertEqual(page.locator("#target option").count(), 123)
 
+    def test_attribution_coverage_by_date(self):
+        page = self.page
+        page.goto(self.root + "relationships/attribution.html?extension=financial-institutions")
+        self.assertIn("68 incidents · 76 assessments", page.inner_text("#counts"))
+        page.fill("#query", "0005")
+        page.fill("#cutoff", "2025-01-26")
+        self.assertEqual(page.locator(".step").count(), 1)
+        self.assertIn("RidgePay", page.inner_text(".subject.match"))
+        self.assertNotIn("IR-008", page.inner_text("#detail"))
+        page.select_option("#extension", "government")
+        self.assertTrue(page.is_disabled("#export"))
+        self.assertNotIn("Caelum Ministry", page.inner_text("#record"))
+        page.fill("#cutoff", "2025-03-03")
+        page.select_option("#role", "context")
+        page.select_option("#record", label="GM-03 · Caelum Ministry of Plateau Administration")
+        self.assertIn("Campaign only · Government · IR-008", page.inner_text(".subject.match"))
+        self.assertEqual(page.locator(".step").count(), 2)
+        with page.expect_download() as download:
+            page.click("#export")
+        with download.value.path().open(encoding="utf-8", newline="") as stream:
+            early, later = csv.DictReader(stream)
+        self.assertEqual(early["matches_evidence_filters"], "no")
+        self.assertEqual(early["coverage_roles"], "primary | secondary")
+        self.assertNotIn("IR-008", early["coverage_reports"])
+        self.assertEqual(later["matches_evidence_filters"], "yes")
+        pos = later["covered_uuids"].split(" | ").index(page.input_value("#record"))
+        self.assertEqual(later["coverage_reports"].split(" | ")[pos], "IR-008")
+        page.click('[data-assessment="AA-0005-1"]')
+        self.assertNotIn("Caelum Ministry", page.inner_text("#detail"))
+        page.select_option("#report", label="IR-002 · Coverage maps recalled")
+        self.assertTrue(page.is_disabled("#export"))
+        page.click('button[type="reset"]')
+        page.wait_for_function("document.querySelectorAll('.step').length === 172")
+        self.assertEqual(page.locator("#record option").count(), 185)
+
     def test_report_coverage(self):
         page = self.page
         page.goto(self.root + "relationships/reports.html?extension=financial-institutions")

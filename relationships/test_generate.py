@@ -542,6 +542,37 @@ class RelationshipTests(unittest.TestCase):
         self.assertCountEqual([row.get("data-case") for row in chart.findall(".//*[@data-case]")], contested)
         self.assertNotIn("<!-- DATA -->", files["attribution.html"])
 
+    def test_assessment_coverage_by_revision(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        nodes = data["nodes"]
+        links = defaultdict(lambda: defaultdict(set))
+        for src, role, dst in data["edges"]:
+            links[src][role].add(dst)
+        page = generate.assessment_views(data)["attribution.html"]
+        cases = json.loads(page.split('id="data">')[1].split('</script>')[0])
+        subjects, sectors, roles = set(), Counter(), Counter()
+        for case in cases:
+            incident = nodes[case["uuid"]]
+            for row in case["history"]:
+                refs = links[row["uuid"]]
+                self.assertEqual(refs["covers"], {incident["primary"], incident["secondary"]})
+                reports = refs["based-on"]
+                context = {k for r in reports for k in links[r]["references"]}
+                self.assertEqual(refs["related-to"], context)
+                self.assertCountEqual([t["uuid"] for t in row["coverage"]], refs["covers"] | context)
+                for t in row["coverage"]:
+                    role = "references" if t["role"] == "context" else "covers"
+                    if role == "covers":
+                        self.assertEqual(incident[t["role"]], t["uuid"])
+                    self.assertCountEqual(t["reports"], [nodes[r]["code"] for r in reports
+                                                        if t["uuid"] in links[r][role]])
+                    roles[t["role"]] += 1
+                    subjects.add(t["uuid"])
+                sectors.update({t["slug"] for t in row["coverage"]})
+        self.assertEqual(roles, {"primary": 172, "secondary": 172, "context": 272})
+        self.assertEqual((len(subjects), len(sectors)), (184, 29))
+        self.assertEqual((sectors["government"], sectors["financial-institutions"]), (92, 76))
+
     def test_assessment_validation(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
         path = generate.ROOT / "extensions/attribution-assessments/clusters/exercise-world-attribution-assessments.json"
@@ -560,13 +591,17 @@ class RelationshipTests(unittest.TestCase):
                            else v for v in entries]
                 with self.assertRaisesRegex(ValueError, message):
                     generate.check_assessments(changed, nodes, edges)
-        for role in ("supersedes", "references", "mentions", "based-on"):
+        for role in ("supersedes", "references", "mentions", "based-on", "covers", "related-to"):
             with self.subTest(role=role):
                 changed = [e for e in edges if e[:2] != (by_code["AA-0008-3"], role)]
                 with self.assertRaisesRegex(ValueError, "evidence or revision chain"):
                     generate.check_assessments(entries, nodes, changed)
         with self.assertRaisesRegex(ValueError, "evidence or revision chain"):
             generate.check_assessments(entries, nodes, edges + [(by_code["AA-0008-1"], "based-on", by_code["IR-007"])])
+        # Campaign context from IR-007 must be absent until the second assessment.
+        later = next(t for s, r, t in edges if s == by_code["AA-0008-2"] and r == "related-to")
+        with self.assertRaisesRegex(ValueError, "evidence or revision chain"):
+            generate.check_assessments(entries, nodes, edges + [(by_code["AA-0008-1"], "related-to", later)])
         with self.assertRaisesRegex(ValueError, "incomplete or extra"):
             generate.check_assessments([e for e in entries if e["uuid"] != by_code["AA-0008-2"]], nodes, edges)
 
