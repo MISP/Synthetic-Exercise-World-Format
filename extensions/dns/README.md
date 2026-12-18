@@ -48,6 +48,8 @@ The [assessment desk](../attribution-assessments/README.md#assess-dns-evidence) 
 
 The [software and hardware advisories](../vulnerabilities/README.md) add 25 review links to 22 DNS records. One additional link records confirmed deployment of the affected [Shoal Recursor release](../../relationships/vulnerabilities.html?gcve=GCVE-65534-2025-00013) at RC-03. Compare the inventory at RC-08 before grouping the two delays.
 
+The [malware and tool catalogue](../malware-tools/README.md) adds 74 links to the 34 DNS records examined in those software reports. Compare the [two resolver inventories](../../relationships/campaigns.html?view=software&evidence=supply) with the software named in each incident before assessing responsibility for the altered release.
+
 ## Run a tabletop exercise
 
 Select an exercise and download the **player brief**. Give players the CSV, which contains the report, hypothesis, evidence and contacts. Keep the interactive page with the facilitator because the complete notes are embedded in it. The cases are independent of Nacre’s historical incident timeline.

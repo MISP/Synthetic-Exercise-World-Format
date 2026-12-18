@@ -47,6 +47,16 @@ small{display:block;color:#4a6477}
 #comparison{margin-top:14px;background:#e4f5ef;border-left:4px solid #09806f;padding:12px;font-size:.92rem}
 #comparison p{margin:5px 0}
 #count{font-weight:700}
+#evidence{background:white;border:1px solid #d5e0e6;border-radius:12px;padding:14px 18px;margin-bottom:16px}
+#evidence h2{font-size:1.04rem}
+#evidence a{color:#096a61;font-weight:600}
+#cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,268px),1fr));gap:14px;margin-top:12px}
+#cases article{border-left:3px solid #7bbdb4;padding-left:12px;font-size:.94rem}
+#cases article p{margin:5px 0}
+#cases .release{background:#e4f5ef;padding:10px;border-radius:6px;margin-top:8px}
+#cases .release p:last-child{margin-bottom:0}
+#details details{font-size:.92rem;margin:5px 0}
+summary{cursor:pointer;color:#096a61}
 .note{font-size:.9rem;color:#486277;margin-top:12px}
 @media(max-width:1050px){form{grid-template-columns:repeat(2,minmax(0,1fr))}.layout{grid-template-columns:minmax(0,1fr)}#timeline{max-height:54vh}}
 @media(max-width:520px){header{padding:15px}main{width:93%}form{gap:8px}label{font-size:.82rem}button{font-size:.9rem}aside{padding:14px}}
@@ -69,12 +79,21 @@ small{display:block;color:#4a6477}
 <label>Reported on<input id="when" type="date"></label>
 <label>Campaign<input id="query" type="search" placeholder="ID or name"></label>
 </form>
-<div class="bar"><button type="reset" form="filters">Reset</button><span id="count" role="status"></span><button id="switchView" aria-controls="softwareView timeline">Show software matrix</button><button class="primary" id="export">Download CSV</button></div>
+<div class="bar"><button type="reset" form="filters">Reset</button><span id="count" role="status"></span>
+<label>DNS evidence<select id="dnsStatus" form="filters">
+<option value="">All observations</option><option value="normal">Normal</option><option value="degraded">Degraded</option>
+<option value="inconclusive">Inconclusive</option><option value="supply">Resolver supply chain</option>
+</select></label>
+<button id="exportEvidence">Download evidence CSV</button><button id="switchView" aria-controls="softwareView timeline">Show software matrix</button><button class="primary" id="export">Download CSV</button></div>
+<section id="evidence" aria-live="polite" hidden>
+<h2 id="subject"></h2>
+<div id="cases"></div>
+</section>
 <div class="layout">
 <div>
 <section id="softwareView" hidden>
 <div id="matrix"><!-- MATRIX --></div>
-<p class="note">The matrix shows all reports. Select a row to filter by family or tool. Select it again to clear that filter. Numbers identify campaigns. The details list only the software technique IDs shared with the selected campaign.</p>
+<p class="note">The matrix shows all reports. Select a row to filter by family or tool. Select it again to clear that filter. Numbers identify campaigns. Cases and DNS count distinct incidents and DNS subjects per row. Open DNS review in the software details to compare observations across campaigns.</p>
 </section>
 <div id="timeline"><!-- TIMELINE --></div>
 <p class="note">Select a campaign under <b>Matching campaigns</b> and pin it. Choose a second campaign to compare exact records, software, technique IDs and dates. Filters apply to the same campaign. A pinned campaign stays available when you change filters.</p>
@@ -143,14 +162,18 @@ updateTargets();
 el('extension').oninput = el('coverage').oninput = updateTargets;
 options('technique', rows.flatMap(r => r.techniques.map(t => [t.uuid,t.id+' · '+t.name])));
 options('software', rows.flatMap(r => r.software.map(s => [s.uuid,s.value+' · '+(s.vendor || s.context)])));
+const requested = rows.flatMap(r => r.software).find(s => s.code === params.get('software'));
+if (requested) el('software').value = requested.uuid;
+if (params.get('evidence') === 'supply') el('dnsStatus').value = 'supply';
 const softwareRows = document.querySelectorAll('g[data-software]');
 const timelineIntro = el('intro').textContent;
 function setView(matrix) {
   el('heading').textContent = matrix ? 'Software by actor and campaign' : 'Campaign timeline';
   document.title = 'Nacre · '+el('heading').textContent;
-  el('intro').textContent = matrix ? 'Select a row to filter the reports, then choose a matching campaign to inspect shared ATT&CK IDs.' : timelineIntro;
+  el('intro').textContent = matrix ? 'Select a row to filter the reports, then choose a campaign to see which incidents mention the software.' : timelineIntro;
   el('softwareView').hidden = !matrix;
   el('timeline').hidden = matrix;
+  showEvidence();
   el('switchView').textContent = matrix ? 'Show campaign timeline' : 'Show software matrix';
 }
 el('switchView').onclick = () => setView(el('softwareView').hidden);
@@ -194,8 +217,44 @@ function compare() {
   add(box,'p','Shared software · '+common('software','value'));
   add(box,'p','Overlap · '+(start <= end ? start+' to '+end : 'None'));
 }
+function matchingCases(row) {
+  const status = el('dnsStatus').value, software = el('software').value;
+  return row.cases.filter(c => (!software || c.software.includes(software)) &&
+    (!status || (status === 'supply' ? c.release : c.status === status)));
+}
+function citedSoftware(row,c) {
+  return row.software.filter(s => c.software.includes(s.uuid));
+}
+function showEvidence() {
+  const panel = el('evidence'), cases = el('cases');
+  panel.hidden = !selected || (el('softwareView').hidden && !el('dnsStatus').value);
+  cases.replaceChildren();
+  if (panel.hidden) return;
+  const subject = selected.targets.find(t => t.slug === 'dns');
+  el('subject').textContent = selected.value+' · '+subject.name;
+  for (const c of matchingCases(selected)) {
+    const card = add(cases,'article','');
+    add(card,'a',c.code).href = 'incidents.html?incident='+encodeURIComponent(c.code);
+    add(card,'small',c.date+' · '+c.status);
+    add(card,'p',c.observation);
+    add(card,'strong',citedSoftware(selected,c).map(s => s.value).join(' / '));
+    if (c.release) {
+      const r = c.release, box = add(card,'div','');
+      box.className = 'release';
+      add(box,'a',r.product+' '+r.version+' · '+(r.deployed ? 'Affected release confirmed' : 'Comparison release'))
+        .href = 'vulnerabilities.html?gcve='+encodeURIComponent(r.code);
+      add(box,'small',r.code+' · Published '+r.published);
+      add(box,'p',r.evidence);
+      add(box,'p','The incident report leaves responsibility for the package alteration open.');
+      const notice = add(box,'details','');
+      add(notice,'summary',r.supplier+' · Supplier notice');
+      add(notice,'p',r.notice);
+    }
+  }
+}
 function select(code) {
   selected = visible.find(r => r.code === code);
+  showEvidence();
   el('choice').value = code || '';
   for (const bar of bars) bar.setAttribute('aria-pressed',String(bar.dataset.code === code));
   const box = el('details');
@@ -224,6 +283,9 @@ function select(code) {
       row.title = s.uuid;
       add(row,'small',s.context+(s.vendor ? ' · '+s.vendor : ''));
       add(row,'small','Shared IDs · '+matches(selected,s));
+      const review = add(row,'details','');
+      add(review,'summary','DNS review · '+s.case_count+' cases across '+s.dns_count+' DNS '+(s.dns_count === 1 ? 'subject' : 'subjects'));
+      add(review,'p',s.dns_review);
     }
     add(box,'h3','MITRE ATT&CK');
     const techniques = add(box,'ul','');
@@ -236,14 +298,14 @@ function filter() {
   for (const row of softwareRows) row.setAttribute('aria-pressed',String(row.dataset.software === el('software').value));
   visible = rows.filter(r =>
     (!el('actor').value || r.actor_uuid === el('actor').value) &&
-    (!el('software').value || r.software.some(s => s.uuid === el('software').value)) &&
+    matchingCases(r).length &&
     r.targets.some(t => matchesTarget(t) && (!el('target').value || t.uuid === el('target').value)) &&
     (!el('technique').value || r.techniques.some(t => t.uuid === el('technique').value)) &&
     (!date || (r.start <= date && date <= r.end)) && r.value.toLowerCase().includes(q));
   el('count').textContent = visible.length+' of '+rows.length+' campaigns';
   el('choice').replaceChildren();
   for (const row of visible) el('choice').add(new Option(row.value,row.code));
-  el('choice').disabled = el('export').disabled = !visible.length;
+  el('choice').disabled = el('exportEvidence').disabled = el('export').disabled = !visible.length;
   for (const bar of bars) {
     const active = visible.some(r => r.code === bar.dataset.code);
     bar.setAttribute('aria-disabled',String(!active));
@@ -265,7 +327,7 @@ for (const bar of bars) {
 }
 el('choice').onchange = () => select(el('choice').value);
 el('pin').onclick = () => {pinned = pinned ? null : selected; compare();};
-el('filters').oninput = filter;
+el('dnsStatus').oninput = el('filters').oninput = filter;
 el('filters').onsubmit = e => e.preventDefault();
 el('filters').onreset = () => {selected = pinned = null; setTimeout(() => {updateTargets(); filter();},0);};
 el('export').onclick = () => {
@@ -277,13 +339,32 @@ el('export').onclick = () => {
     r.software.map(s => s.value).join(' | '),r.software.map(s => s.uuid).join(' | '),
     r.software.map(s => s.code+' · '+matches(r,s)).join(' | '),r.software.find(s => s.vendor)?.vendor || '',
     r.targets.map(t => t.slug).join(' | '),r.targets.map(t => t.incidents).join(' | '),r.targets.map(targetRole).join(' | ')]);
+  download(lines,'nacre-campaigns.csv');
+};
+el('exportEvidence').onclick = () => {
+  const lines = [['campaign','campaign_uuid','incident','incident_uuid','date','software','software_uuid',
+    'dns_subject','dns_uuid','dns_status','dns_observation','dns_review','advisory','advisory_uuid',
+    'published','product','installed_version','release_role','inventory_evidence','supplier','supplier_notice','mapping']];
+  for (const row of visible) {
+    const subject = row.targets.find(t => t.slug === 'dns');
+    for (const c of matchingCases(row)) for (const s of citedSoftware(row,c)) {
+      if (el('software').value && s.uuid !== el('software').value) continue;
+      const r = c.release;
+      lines.push([row.code,row.uuid,c.code,c.uuid,c.date,s.value,s.uuid,subject.name,subject.uuid,c.status,
+        c.observation,s.dns_review,r?.code || '',r?.uuid || '',r?.published || '',r?.product || '',r?.version || '',
+        r ? (r.deployed ? 'affected' : 'comparison') : '',r?.evidence || '',r?.supplier || '',r?.notice || '','synthetic']);
+    }
+  }
+  download(lines,'nacre-software-evidence.csv');
+};
+function download(lines,filename) {
   const csv = lines.map(row => row.map(v => '"'+v.replaceAll('"','""')+'"').join(',')).join('\r\n');
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
-  a.download = 'nacre-campaigns.csv';
+  a.download = filename;
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href),1000);
-};
+}
 filter();
 </script>
 </body>

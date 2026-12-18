@@ -298,6 +298,45 @@ class NavigationTests(unittest.TestCase):
         self.assertEqual(page.input_value("#query"), "NC-04")
         self.assertEqual(page.locator("#choice option").count(), 1)
 
+    def test_dns_software_evidence(self):
+        page = self.page
+
+        def evidence():
+            with page.expect_download() as download:
+                page.click("#exportEvidence")
+            with download.value.path().open(encoding="utf-8", newline="") as stream:
+                return list(csv.DictReader(stream))
+
+        page.goto(self.root + "relationships/campaigns.html?view=software&evidence=supply")
+        self.assertEqual(page.inner_text("#count"), "2 of 40 campaigns")
+        self.assertIn("Affected release confirmed", page.inner_text("#cases"))
+        page.click("#cases summary")
+        self.assertIn("software supply-chain compromise", page.inner_text("#cases"))
+        self.assertCountEqual([(r["campaign"], r["software"][:4], r["release_role"],
+                                r["installed_version"]) for r in evidence()],
+                              [("NC-04", "MF03", "affected", "4.7.1"), ("NC-15", "MF04", "comparison", "4.7.0")])
+        page.select_option("#choice", "NC-15")
+        self.assertIn("Comparison release", page.inner_text("#cases"))
+        page.locator('#cases a[href*="incident="]').click()
+        page.get_by_text("MF04 · Ochre Bell", exact=True).last.click()
+        self.assertEqual(page.input_value("#choice"), "NC-15")
+        self.assertEqual(page.locator("#cases article").count(), 2)
+        page.select_option("#dnsStatus", "supply")
+        page.locator('#cases a[href*="gcve="]').click()
+        self.assertEqual(page.input_value("#choice"), "GCVE-65534-2025-00013")
+        page.goto(self.root + "relationships/campaigns.html?view=software&software=TL01&evidence=supply")
+        self.assertTrue(page.is_disabled("#exportEvidence"))
+        page.select_option("#dnsStatus", "normal")
+        rows = evidence()
+        self.assertTrue(rows)
+        self.assertTrue(all(r["software"].startswith("TL01") and r["dns_status"] == "normal" for r in rows))
+        page.click("button[type=reset]")
+        page.wait_for_function("document.querySelector('#choice').options.length === 40")
+        rows = evidence()
+        self.assertEqual(len(rows), 160)
+        self.assertEqual(len({r["incident_uuid"] for r in rows}), 120)
+        self.assertEqual(sum(bool(r["advisory_uuid"]) for r in rows), 2)
+
     def test_dns_campaign_evidence(self):
         page = self.page
         page.goto(self.root + "relationships/campaigns.html?extension=dns")

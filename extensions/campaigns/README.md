@@ -17,7 +17,7 @@ Each row shows one actor. The first and last reported dates are inclusive. A bar
 3. Choose a **Target extension** and **Incident coverage** to narrow the list of records. All three target filters apply to the same record. You can also filter by actor, technique, software, date or campaign name. **Reset** clears the filters and pin.
 4. **Download CSV** exports one row per matching campaign with all five targets. Read `targets`, `target_uuids`, `target_extensions`, `target_incident_counts` and `target_roles` in the same order. A zero means there was no primary incident at that target. The role distinguishes DNS evidence from targets that appear only in campaign reporting.
 
-Open the [software matrix](../../relationships/campaigns.html?view=software) to compare [malware families and tools](../malware-tools/README.md) by campaign. Each software record links back to the reporting campaigns and their attributed profiles.
+Open the [software matrix](../../relationships/campaigns.html?view=software) to compare [malware families and tools](../malware-tools/README.md) by campaign. Each software record links back to the reporting campaigns and their attributed profiles. The [resolver comparison](../../relationships/campaigns.html?view=software&evidence=supply) shows why the tools in NC-04 and NC-15 are absent from the two incidents cited by the supplier advisory.
 
 The [actor comparison](../../relationships/compare.html?view=targets) combines clues across an actor’s whole profile. The campaign view keeps separate reports apart. For example, TA-700 has both Northwind Farms and T1114.001 in its profile. NC-01 names the target and NC-21 lists the technique. Filtering for both together returns no campaign.
 

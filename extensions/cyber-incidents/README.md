@@ -128,7 +128,7 @@ The original target determines the assigned CERT and sector CSIRT. A secondary i
 
 The incident UUID identifies a case even when reports share an actor, target or software. The `incident-id`, `campaign-id` and `actor-id` fields supply display labels. Dates use `incident-date` and `reported-date`. The remaining fields describe `operational-impact`, `recovery-hours`, `severity`, `attribution-confidence` and `investigation-status`. Every record carries `mapping-status` set to `synthetic`.
 
-Software associations record what the report mentions. They do not establish cause. Follow the campaign or software links for ATT&CK context. Assigning every campaign technique to each affected record would overstate the evidence.
+Select a reported family or tool to open its campaign in the [software matrix](../../relationships/campaigns.html?view=software). Software associations record what the report mentions. They do not establish cause. Follow the campaign or software links for ATT&CK context. Assigning every campaign technique to each affected record would overstate the evidence.
 
 ### Affected collections
 

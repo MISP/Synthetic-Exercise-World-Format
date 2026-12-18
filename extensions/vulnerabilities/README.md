@@ -34,6 +34,8 @@ Select a row or choose **Matching advisories** for the recommended action and tw
 
 **Facilitator check.** Until 16 May the incident records establish delays only. That day Lagoon Packet Works confirms that its distributed package contains an unauthorized change to the bundled validation library. BlueBridge should preserve the package records, replace 4.7.1 with the verified 4.7.2 rebuild and check DNSSEC validation and expected answers against a trusted reference. DeltaReach should investigate the April timeout separately. The inventories establish exposure at one resolver. The cause of the delays and responsibility for the software supply-chain compromise remain open.
 
+Follow the [software evidence](../../relationships/campaigns.html?view=software&evidence=supply) to see which incidents mention Lilac Folio and Ochre Bell. The [catalogue exercise](../malware-tools/README.md#exercise-who-altered-the-resolver-package) asks whether either family can be linked to the alteration.
+
 ## MISP Galaxy
 
 Load [cyber incidents](../cyber-incidents/README.md#misp-galaxy) and their dependencies, including [DNS infrastructure](../dns/README.md#misp-galaxy), [threat actor profiles](../threat-actors/README.md#misp-galaxy), [campaigns](../campaigns/README.md#misp-galaxy) and [microelectronics products](../microelectronics/README.md#misp-galaxy). Import the [Galaxy definition](galaxies/exercise-world-vulnerabilities.json) and [cluster collection](clusters/exercise-world-vulnerabilities.json) under `exercise-world-vulnerabilities`.

@@ -370,11 +370,48 @@ class RelationshipTests(unittest.TestCase):
             self.assertCountEqual(codes, reports[row.get("data-software")])
         self.assertIn(files["software.svg"], files["campaigns.html"])
 
+    def test_software_dns_evidence(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        nodes = data["nodes"]
+        expected = {(dst, src) for src, role, dst in data["edges"]
+                    if role == "associated-with" and nodes[src]["group"] == generate.INCIDENTS}
+        self.assertEqual(len(expected), 160)
+        self.assertEqual(len({case for _, case in expected}), 120)
+        subjects = {(software, nodes[case]["dns_target"]) for software, case in expected}
+        self.assertEqual(len(subjects), 74)
+        self.assertEqual(len({subject for _, subject in subjects}), 34)
+        for role, pairs in [("references", expected), ("examines", subjects)]:
+            actual = {(s, t) for s, r, t in data["edges"] if nodes[s]["group"] == generate.SOFTWARE and r == role}
+            self.assertEqual(actual, pairs)
+        page = generate.campaign_views(data)["campaigns.html"]
+        reports = json.loads(page.split('id="data">')[1].split('</script>')[0])
+        shown, reviews = set(), {}
+        for report in reports:
+            self.assertEqual(len(report["cases"]), 3)
+            for case in report["cases"]:
+                incident = nodes[case["uuid"]]
+                self.assertEqual(incident["dns_target"], report["dns_target"])
+                self.assertEqual(incident["observation"], case["observation"])
+                self.assertIn((case["uuid"], "part-of", report["uuid"]), data["edges"])
+                for uid in case["software"]:
+                    shown.add((uid, case["uuid"]))
+                    if case["release"]:
+                        release = case["release"]
+                        self.assertIn((uid, "mentions", release["uuid"]), data["edges"])
+                        reviews[case["code"]] = (report["code"], nodes[uid]["code"],
+                                                 release["version"], release["deployed"])
+        self.assertEqual(shown, expected)
+        self.assertEqual(reviews, {"INC-2025-0050": ("NC-04", "MF03", "4.7.1", True),
+                                   "INC-2025-0036": ("NC-15", "MF04", "4.7.0", False)})
+
     def test_software_validation(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
         entries = generate.read(generate.ROOT / "extensions/malware-tools/clusters/exercise-world-malware-tools.json")["values"]
         nodes = data["nodes"]
         for role, group, message in [("used-by", generate.ACTORS, "inconsistent campaign"),
+                                     ("references", generate.INCIDENTS, "incident citations"),
+                                     ("examines", generate.DNS, "DNS subjects"),
+                                     ("mentions", generate.VULNERABILITIES, "resolver advisory"),
                                      ("creates", generate.SOFTWARE, "inconsistent vendor"),
                                      ("uses", generate.ATTACK, "technique ID and UUID mismatch")]:
             with self.subTest(role=role):
@@ -383,6 +420,12 @@ class RelationshipTests(unittest.TestCase):
                                   and e[1] == role and nodes[e[2]]["group"] == group))
                 with self.assertRaisesRegex(ValueError, message):
                     generate.check_software(entries, nodes, edges)
+        # NC-04 names Larch Index, but the Shoal incident itself names only Lilac Folio.
+        ids = {n.get("code"): uid for uid, n in nodes.items()}
+        for role, target, message in [("references", "INC-2025-0050", "incident citations"),
+                                      ("mentions", "GCVE-65534-2025-00013", "resolver advisory")]:
+            with self.subTest(role=role), self.assertRaisesRegex(ValueError, message):
+                generate.check_software(entries, nodes, data["edges"] + [(ids["TL01"], role, ids[target])])
         without_tools = [v for v in entries if v["meta"]["entity-type"] != ["exercise-tool"]]
         with self.assertRaisesRegex(ValueError, "one family and one tool"):
             generate.check_software(without_tools, nodes, data["edges"])
