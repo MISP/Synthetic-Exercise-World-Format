@@ -9,6 +9,7 @@ import re
 import shutil
 import subprocess
 import tempfile
+from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 from urllib.request import urlopen
@@ -197,7 +198,7 @@ def stage_assets(work, assets):
             destination.write_bytes(response.read())
 
 
-def stage_template(work):
+def stage_template(work, generated):
     fonts = [
         "SourceSans3-Regular.otf", "SourceSans3-Semibold.otf", "SourceSans3-Bold.otf",
         "SourceSans3-It.otf", "SourceCodePro-Regular.otf", "SourceCodePro-Semibold.otf",
@@ -216,7 +217,7 @@ def stage_template(work):
     text = template.read_text(encoding="utf-8")
     for old, new in {
         "MISP USER GUIDE": "SYNTHETIC EXERCISE WORLD",
-        "MISP Intelligence Sharing Platform": "Synthetic Exercise World",
+        "MISP Intelligence Sharing Platform": f"Synthetic Exercise World · Generated {generated}",
         "USER DOCUMENTATION": "WORLD DOCUMENTATION",
         'link("https://www.misp-project.org")[www.misp-project.org]':
             f'link("{REPOSITORY}")[Synthetic Exercise World on GitHub]',
@@ -227,7 +228,7 @@ def stage_template(work):
     template.write_text(text, encoding="utf-8")
 
 
-def build_site(work, readme, revision, title, subtitle, pdf):
+def build_site(work, readme, revision, title, subtitle, pdf, generated):
     # Include standalone viewers and downloadable data as well as embedded images.
     patterns = [
         "images/*", "extensions/**/*.svg", "extensions/**/*.json", "clusters/*.json",
@@ -246,7 +247,9 @@ def build_site(work, readme, revision, title, subtitle, pdf):
         shutil.copyfile(ROOT / path, work / path)
     # The source checkout has no rendered chapters. Use the local book in built copies.
     footer = work / "scripts/browser-footer.js"
-    footer.write_text(footer.read_text(encoding="utf-8").replace(PAGES, "../"), encoding="utf-8")
+    script = footer.read_text(encoding="utf-8").replace(PAGES, "../")
+    script = script.replace("const generated = null;", f"const generated = {json.dumps(generated)};")
+    footer.write_text(script, encoding="utf-8")
     # Replace the GitHub navigation paragraph with MISP Book's home layout.
     heading, navigation, body = readme.split("\n\n", 2)
     if f"]({PAGES})" not in navigation:
@@ -259,7 +262,7 @@ def build_site(work, readme, revision, title, subtitle, pdf):
         "project": {"type": "book", "output-dir": "_site", "resources": [*resources, PDF_NAME]},
         "book": {
             "title": title, "subtitle": subtitle, "chapters": chapters,
-            "author": "The MISP Project & Contributors", "date": "today",
+            "author": "The MISP Project & Contributors", "date": generated,
             "site-url": PAGES, "favicon": MISP_LOGO, "search": True,
             "repo-url": REPOSITORY, "repo-branch": "main", "repo-actions": ["issue"],
             "sidebar": {
@@ -275,7 +278,7 @@ def build_site(work, readme, revision, title, subtitle, pdf):
                     {"text": "Pivotick", "href": "relationships/pivotick.html"},
                     {"text": "Download PDF", "href": PDF_NAME},
                 ],
-                "right": "Built with [Quarto](https://quarto.org)",
+                "right": f"Generated {generated} · Built with [Quarto](https://quarto.org)",
             },
         },
         "execute": {"enabled": False},
@@ -307,19 +310,21 @@ def main():
     if not shutil.which("quarto"):
         parser.error("Quarto 1.9.38 must be installed and on PATH")
 
+    # Both formats belong to one build, even if rendering crosses midnight.
+    generated = datetime.now(timezone.utc).date().isoformat()
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     title, _, subtitle = readme.splitlines()[0].removeprefix("# ").partition(" - ")
 
     with tempfile.TemporaryDirectory(prefix="sewf-quarto-") as temp:
         work = Path(temp)
         chapters = prepare_chapters(work, readme, args.revision)
-        stage_template(work)
+        stage_template(work, generated)
         shutil.copyfile(ROOT / "scripts" / "pdf-table-layout.lua", work / "pdf-table-layout.lua")
         config = {
             "project": {"type": "book", "output-dir": "_book"},
             "book": {
                 "title": title, "subtitle": subtitle, "author": "The MISP Project & Contributors",
-                "date": "today", "output-file": Path(PDF_NAME).stem, "chapters": chapters,
+                "date": generated, "output-file": Path(PDF_NAME).stem, "chapters": chapters,
             },
             "execute": {"enabled": False},
             "format": {"typst": {
@@ -336,16 +341,16 @@ def main():
         # JSON is also valid YAML.
         (work / "_quarto.yml").write_text(json.dumps(config, indent=2), encoding="utf-8")
         subprocess.run(["quarto", "render", "--to", "typst"], cwd=work, check=True)
-        generated = work / "_book" / PDF_NAME
+        pdf = work / "_book" / PDF_NAME
         args.output.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(generated, args.output)
+        shutil.copyfile(pdf, args.output)
         print(f"PDF written to {args.output.resolve()}")
         if args.site:
             with tempfile.TemporaryDirectory(prefix="sewf-html-") as site_temp:
                 site = Path(site_temp)
                 stage_assets(site, ["assets/misp.scss"])
                 shutil.copyfile(work / MISP_LOGO, site / MISP_LOGO)
-                build_site(site, readme, args.revision, title, subtitle, args.output)
+                build_site(site, readme, args.revision, title, subtitle, args.output, generated)
 
 
 if __name__ == "__main__":

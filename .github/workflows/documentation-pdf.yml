@@ -104,7 +104,13 @@ jobs:
           cmp relationships/explorer.html _site/relationships/explorer.html
           grep -Fq 'href="atlas.html"' _site/geography/index.html
           cmp scripts/browser-footer.css _site/scripts/browser-footer.css
-          test -s _site/scripts/browser-footer.js
+          # Use the rendered date so checks also work when a build crosses midnight.
+          stamp=$(grep -Eo 'Generated [0-9]{4}-[0-9]{2}-[0-9]{2}' _site/index.html)
+          grep -Fq "$stamp" _site/relationships/index.html
+          grep -Fq "${stamp#Generated }" _site/scripts/browser-footer.js
+          if command -v pdftotext >/dev/null; then
+            pdftotext -layout -f 2 -l 2 _book/synthetic-exercise-world.pdf - | grep -F "$stamp"
+          fi
           cmp images/planet_nacre_official_map.png _site/images/planet_nacre_official_map.png
           cmp images/planet_nacre_rotation.mp4 _site/images/planet_nacre_rotation.mp4
           cmp geography/atlas.html _site/geography/atlas.html
