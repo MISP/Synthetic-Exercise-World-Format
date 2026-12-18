@@ -59,6 +59,8 @@ The [financial reviews](../financial-institutions/README.md#review-a-laundering-
 
 The [cryptocurrency casebook](../cryptocurrencies/README.md) compares these partnerships with demand attribution and bank findings. In the Loom Studio case, check which wallet the bank actually reviewed.
 
+Compare these partnerships with the [financial intelligence decisions](../law-enforcement/README.md#decisions-and-briefs). Only two groups appear in briefs sent to police.
+
 ## MISP Galaxy
 
 Load the [Galaxy definition](galaxies/exercise-world-criminal-groups.json) and [cluster collection](clusters/exercise-world-criminal-groups.json) under `exercise-world-criminal-groups` alongside the eight collections linked above. The 16 records use `meta.group-record-id` for the printed identifier and `meta.entity-type` for the record type. Resolve relationships by destination UUID.

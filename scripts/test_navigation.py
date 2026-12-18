@@ -51,6 +51,42 @@ class NavigationTests(unittest.TestCase):
                 for tool in ("geography/atlas.html", "relationships/explorer.html", "relationships/pivotick.html"):
                     self.assertIn(self.root + tool, links)
 
+    def test_enforcement_desks(self):
+        page = self.page
+        page.goto(self.root + "relationships/enforcement.html")
+        rows = page.locator("#cases button")
+        self.assertEqual(rows.count(), 6)
+        page.select_option("#country", "Quenari League")
+        page.fill("#day", "2025-12-01")
+        self.assertIn("BD-01", page.inner_text("#record"))
+        self.assertNotIn("XD-01", page.inner_text("#record"))
+        page.fill("#day", "2025-12-07")
+        self.assertIn("XD-01", page.inner_text("#record"))
+        self.assertNotIn("CG-01", page.inner_text("#record"))
+        page.fill("#day", "2025-12-13")
+        self.assertIn("disseminate", page.inner_text("#record"))
+        self.assertNotIn("FB-01", page.inner_text("#record"))
+        page.select_option("#view", "police")
+        page.fill("#day", "2025-12-18")
+        self.assertIn("TA-701", page.inner_text("#record"))
+        self.assertNotIn("CG-01", page.inner_text("#record"))
+        page.fill("#day", "2025-12-19")
+        self.assertIn("FB-01", page.inner_text("#record"))
+        for private in ("BD-01", "XD-01", "FAI-01", "CW-01"):
+            self.assertNotIn(private, page.inner_text("#record"))
+        page.select_option("#country", "Neruva Federation")
+        self.assertIn("No brief received", page.inner_text("#record"))
+        self.assertNotIn("Mirror Wharf", page.inner_text("#record"))
+        page.select_option("#country", "Asterin Union")
+        self.assertTrue(page.is_hidden("#record"))
+        page.select_option("#view", "directory")
+        self.assertIn("CE-01", page.inner_text("#record"))
+        page.select_option("#country", "")
+        self.assertEqual(rows.count(), 10)
+        page.click('button[type="reset"]')
+        page.wait_for_selector("#cases button:has-text('FAI-01')")
+        self.assertEqual(rows.count(), 6)
+
     def test_crypto_casebook(self):
         page = self.page
         page.goto(self.root + "relationships/crypto.html")

@@ -21,6 +21,7 @@ INCIDENTS = PREFIX + "cyber-incidents"
 REPORTS = PREFIX + "cti-reports"
 ASSESSMENTS = PREFIX + "attribution-assessments"
 RESPONSE = PREFIX + "response-teams"
+ENFORCEMENT = PREFIX + "law-enforcement"
 CRYPTO = PREFIX + "cryptocurrencies"
 FINANCE = PREFIX + "financial-institutions"
 CRIME = PREFIX + "criminal-groups"
@@ -1190,6 +1191,126 @@ def check_crypto(entries, records, edges, metadata):
             raise ValueError(f"Missing exchange {key}")
 
 
+def check_enforcement(entries, records, edges, metadata):
+    """Match the two reporting channels by jurisdiction and source UUIDs."""
+    links = defaultdict(lambda: defaultdict(set))
+    for src, role, dst in edges:
+        links[src][role].add(dst)
+
+    by_kind = defaultdict(set)
+    codes = set()
+    for entry in entries:
+        uid = entry["uuid"]
+        meta = metadata[uid]
+        code, = meta["enforcement-id"]
+        kind, = meta["entity-type"]
+        if not code or code in codes or not entry["value"].startswith(code + " · ") or meta["mapping-status"] != ["synthetic"]:
+            raise ValueError(f"{code}: invalid law enforcement record")
+        codes.add(code)
+        by_kind[kind].add(uid)
+        node = records[uid]
+        node.update(code=code, kind=kind, summary=entry["description"])
+        if kind not in {"law-enforcement-agency", "financial-intelligence-unit"}:
+            day, = meta["record-date"]
+            node["date"] = date.fromisoformat(day).isoformat()
+
+    # Build the allowed graph from the bank, exchange, wallet and demand records.
+    expected = defaultdict(lambda: defaultdict(set))
+    used = set()
+
+    def select(kind, role, destination):
+        matches = [uid for uid in by_kind[kind] if destination in links[uid].get(role, ())]
+        if len(matches) != 1 or matches[0] in used:
+            raise ValueError(f"Expected one distinct {kind} for {records[destination]['value']}")
+        uid = matches[0]
+        used.add(uid)
+        expected[uid][role].add(destination)
+        return uid
+
+    def audience(uid, label):
+        if metadata[uid]["audience"] != [label]:
+            raise ValueError(f"{records[uid]['code']}: incorrect audience")
+
+    offices = {}
+    for bank, node in records.items():
+        if node["group"] != FINANCE or node.get("kind") != "bank":
+            continue
+        country, = links[bank]["operates-from"]
+        police = select("law-enforcement-agency", "operates-in", country)
+        unit = select("financial-intelligence-unit", "operates-in", country)
+        for office, peer, role in ((police, unit, "coordinates-with"), (unit, police, "regulated-by")):
+            if metadata[office]["country"] != node["country"] or metadata[office]["geographic-feature-id"] != [country]:
+                raise ValueError("Agency jurisdiction mismatch")
+            liaison, = links[bank][role]
+            expected[office]["coordinates-with"].add(peer)
+            expected[office]["liaises-with"].add(liaison)
+            records[office].update(country=node["country"], peer=peer, liaison=liaison)
+        expected[unit]["contact-for"].add(bank)
+        records[unit].update(bank=bank, exchanges=[])
+        offices[bank] = (unit, police)
+
+    for exchange, ex in records.items():
+        if ex["group"] != CRYPTO or ex.get("kind") != "cryptocurrency-exchange":
+            continue
+        bank = ex["bank"]
+        unit, police = offices[bank]
+        expected[unit]["contact-for"].add(exchange)
+        demand, review = records[ex["demand"]], records[ex["review"]]
+        inquiry = select("police-investigation", "documents", ex["demand"])
+        verdict = demand["verdict"]
+        actor_role = {"confirmed": "identifies", "unresolved": "suspected-link", "excluded": "mentions"}[verdict]
+        expected[police]["assigned"].add(inquiry)
+        expected[inquiry][actor_role].add(demand["actor"])
+        if metadata[inquiry]["attribution"] != [verdict] or records[inquiry]["date"] < demand["date"]:
+            raise ValueError("Inconsistent inquiry date or attribution")
+
+        reports = []
+        for author, source in ((bank, review), (exchange, demand)):
+            report = select("financial-disclosure", "authored-by", author)
+            audience(report, "FIU only")
+            expected[report]["reports-to"].add(unit)
+            expected[report]["references"].add(source["wallet"])
+            if records[report]["date"] < source["date"]:
+                raise ValueError("Disclosure precedes its evidence")
+            reports.append(report)
+
+        assessment = select("fiu-assessment", "based-on", reports[0])
+        audience(assessment, "FIU only")
+        finding, subject = review["finding"], review["subject"]
+        role = {"confirmed": "identifies", "under review": "suspected-link", "excluded": "mentions"}[finding]
+        decision = {"confirmed": "disseminate", "under review": "retain", "excluded": "close"}[finding]
+        expected[assessment]["based-on"].add(reports[1])
+        expected[assessment]["authored-by"].add(unit)
+        expected[assessment][role].add(subject)
+        assessed = records[assessment]["date"]
+        if (metadata[assessment]["finding"] != [finding] or metadata[assessment]["disposition"] != [decision]
+                or any(records[r]["date"] > assessed for r in reports)):
+            raise ValueError("Inconsistent FIU finding, disposition or date")
+
+        brief = None
+        if decision == "disseminate":
+            brief = select("financial-intelligence-brief", "based-on", assessment)
+            audience(brief, "assigned police agency")
+            if records[brief]["date"] < max(assessed, records[inquiry]["date"]):
+                raise ValueError("Brief precedes the assessment or inquiry")
+            expected[unit]["shares"].add(brief)
+            expected[brief]["authored-by"].add(unit)
+            expected[brief]["reports-to"].add(police)
+            expected[brief]["references"].add(inquiry)
+            expected[brief]["identifies"].add(subject)
+        records[unit]["exchanges"].append(exchange)
+        records[assessment].update(exchange=exchange, reports=reports, inquiry=inquiry, brief=brief,
+                                   decision=decision, unit=unit)
+
+    if used != {entry["uuid"] for entry in entries}:
+        raise ValueError("Unexpected or unmatched law enforcement record")
+    for uid in sorted(used):
+        if links[uid] != expected[uid]:
+            raise ValueError(f"{records[uid]['code']}: incorrect law enforcement relationships")
+    for unit, _ in offices.values():
+        records[unit]["exchanges"].sort()
+
+
 def audit(root, base_path, attack_path=HERE / "attack.json"):
     records, groups, owners = {}, {}, {}
     edges = set()
@@ -1219,6 +1340,7 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
     campaigns = []
     software = []
     incidents = []
+    enforcement = []
     crypto = []
     finance = []
     criminal_groups = []
@@ -1280,6 +1402,8 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
             media = values
         if group == SOCIAL:
             social = values
+        if group == ENFORCEMENT:
+            enforcement = values
         if group == CRYPTO:
             crypto = values
         if group == FINANCE:
@@ -1362,6 +1486,9 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
 
     if crypto:
         check_crypto(crypto, records, edges, metadata)
+
+    if enforcement:
+        check_enforcement(enforcement, records, edges, metadata)
 
     # Keep every local record, but only referenced upstream records.
     targets = {dst for _, _, dst in edges}
@@ -2668,6 +2795,84 @@ def crypto_chart(rows):
     return "\n".join([*svg, "</svg>"]) + "\n"
 
 
+def enforcement_views(data):
+    """Present dated police and FIU records separately, including countries with no case."""
+    nodes = data["nodes"]
+
+    def name(uid):
+        return nodes[uid]["value"]
+
+    def document(item):
+        return {key: item[key] for key in ("code", "value", "date", "summary")}
+
+    offices, cases = [], []
+    for node in sorted((n for n in nodes.values() if n["group"] == ENFORCEMENT), key=lambda n: n["code"]):
+        if node["kind"] == "financial-intelligence-unit":
+            police = nodes[node["peer"]]
+            offices.append(dict(country=node["country"], unit=node["value"], police=police["value"],
+                                cert=name(police["liaison"]), regulator=name(node["liaison"]),
+                                bank=name(node["bank"]), exchanges=sorted(map(name, node["exchanges"]))))
+        elif node["kind"] == "fiu-assessment":
+            ex = nodes[node["exchange"]]
+            demand, review = nodes[ex["demand"]], nodes[ex["review"]]
+            bank_report, exchange_report = node["reports"]
+            cases.append(dict(country=ex["country"], bankReport=document(nodes[bank_report]),
+                              exchangeReport=document(nodes[exchange_report]), exchange=ex["value"],
+                              bankWallet=nodes[review["wallet"]]["code"], destination=nodes[demand["wallet"]]["code"],
+                              assessment=document(node), decision=node["decision"],
+                              finding=review["finding"], subject=name(review["subject"]),
+                              inquiry=document(nodes[node["inquiry"]]), demand=demand["value"], payment=demand["state"],
+                              actor=name(demand["actor"]).split(" · ")[0], attribution=demand["verdict"],
+                              brief=document(nodes[node["brief"]]) if node["brief"] else None))
+    template = (HERE / "enforcement-template.html").read_text(encoding="utf-8")
+    payload = json.dumps(dict(offices=offices, cases=cases), sort_keys=True, ensure_ascii=False).replace("<", r"\u003c")
+    return {"enforcement.html": template.replace("<!-- DATA -->", payload),
+            "enforcement.svg": enforcement_chart(offices, cases)}
+
+
+def enforcement_chart(offices, cases):
+    """Show which assessments resulted in a separate brief to the assigned police agency."""
+    height = 206 + 103 * len(cases)
+    svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="{height}" viewBox="0 0 1400 {height}" '
+           'font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="title desc">',
+           '<title id="title">Nacre financial intelligence and police inquiries</title>',
+           '<desc id="desc">Read from the reporting bank and exchange to the FIU decision. Only named '
+           'briefs reach the police. Each police inquiry has a separate actor finding.</desc>',
+           '<rect width="100%" height="100%" fill="#f3f6f7"/>']
+
+    def label(x, y, value, size=17, weight=400, color="#163448"):
+        svg.append(f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" '
+                   f'fill="{color}">{escape(value)}</text>')
+
+    label(30, 48, "Nacre  /  Financial intelligence and police inquiries", 33, 700)
+    label(30, 84, "Banks and exchanges report to their FIU. Police investigate each demand independently.", 21)
+    for x, title in zip((30, 290, 573, 817, 1095),
+                        ("REPORTING ENTITIES", "FIU GROUP FINDING", "FIU DECISION", "POLICE INQUIRY", "ACTOR FINDING")):
+        label(x, 132, title, 16, 700, "#51677a")
+    directory = {office["country"]: office for office in offices}
+    top = 149
+    for case in cases:
+        office = directory[case["country"]]
+        brief = case["brief"]
+        color = {"disseminate": "#10695f", "retain": "#865617", "close": "#475e70"}[case["decision"]]
+        svg.append(f'<rect x="18" y="{top}" width="1364" height="95" fill="white"/>')
+        svg.append(f'<rect x="554" y="{top}" width="236" height="95" fill="{color}"/>')
+        label(30, top + 36, office["bank"].split(" · ")[1], 17, 700)
+        label(30, top + 68, case["exchange"].split(" · ")[1])
+        label(290, top + 36, case["subject"], 16, 700)
+        label(290, top + 68, office["unit"].split()[0] + " · " + case["finding"])
+        label(573, top + 36, case["decision"].capitalize(), 19, 700, "white")
+        route = brief["code"] + " → " + office["police"].split()[0] if brief else "No brief"
+        label(573, top + 68, route, 17, 400, "white")
+        label(817, top + 36, case["inquiry"]["code"] + " · " + case["country"], 16, 700)
+        label(817, top + 68, case["demand"])
+        label(1095, top + 36, case["actor"], 17, 700)
+        label(1095, top + 68, case["attribution"].capitalize())
+        top += 103
+    label(30, top + 31, "A brief conveys a limited finding about a group. It does not establish who made a demand or where a payment went.", 18)
+    return "\n".join([*svg, "</svg>"]) + "\n"
+
+
 def pivotick_index(data):
     """Point the browser at the same collections that Quarto publishes, including the full base."""
     world = read(HERE / "world.json")
@@ -2744,6 +2949,8 @@ def render(data):
         files.update(media_views(data))
     if SOCIAL in charts:
         files.update(social_views(data))
+    if ENFORCEMENT in charts:
+        files.update(enforcement_views(data))
     if CRYPTO in charts:
         files.update(crypto_views(data))
     if FINANCE in charts:

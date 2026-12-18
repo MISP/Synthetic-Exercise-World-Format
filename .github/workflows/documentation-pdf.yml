@@ -88,6 +88,8 @@ jobs:
           cmp relationships/finance.svg _site/relationships/finance.svg
           cmp relationships/crypto.html _site/relationships/crypto.html
           cmp relationships/crypto.svg _site/relationships/crypto.svg
+          cmp relationships/enforcement.html _site/relationships/enforcement.html
+          cmp relationships/enforcement.svg _site/relationships/enforcement.svg
           cmp relationships/vulnerabilities.html _site/relationships/vulnerabilities.html
           cmp relationships/vulnerabilities.svg _site/relationships/vulnerabilities.svg
           cmp relationships/software.svg _site/relationships/software.svg

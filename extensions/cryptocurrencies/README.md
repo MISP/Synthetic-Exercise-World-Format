@@ -48,6 +48,8 @@ Each demand names a [threat actor profile](../threat-actors/README.md) using `at
 
 Each wallet review cites one [bank review](../financial-institutions/README.md#review-a-laundering-referral) through `based-on`. It preserves the bank's finding about the group through `identifies`, `suspected-link` or `mentions`. Even for CW-01 and CW-03, the laundering finding covers a group and the bank file does not establish that the specific ransomware payment was laundered. Keep these reviews with the bank and regulator during the exercise. All files are public and include facilitator answers.
 
+Use the [police and FIU desks](../../relationships/enforcement.html) to follow the [disclosure exercise](../law-enforcement/README.md). Check which wallet each institution cited before drawing conclusions about the payment.
+
 ## MISP Galaxy
 
 [Galaxy definition](galaxies/exercise-world-cryptocurrencies.json) · [Cluster records](clusters/exercise-world-cryptocurrencies.json) · [Relationship guide](../../relationships/README.md#cryptocurrencies)
