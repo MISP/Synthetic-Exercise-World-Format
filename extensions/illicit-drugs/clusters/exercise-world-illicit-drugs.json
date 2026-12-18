@@ -19,7 +19,7 @@
           "Closed"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Quenari League",
         "entity-type": [
@@ -32,10 +32,10 @@
           "2b6c7550-cc34-551a-89dc-407934555394"
         ],
         "latitude": [
-          "-37"
+          "-40.4255"
         ],
         "longitude": [
-          "-21"
+          "-26.1151"
         ],
         "planet": [
           "Nacre"
@@ -147,7 +147,7 @@
           "Closed"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "entity-type": [
@@ -160,10 +160,10 @@
           "77dc3137-2f4c-5680-b767-6ec4d817717e"
         ],
         "latitude": [
-          "-12"
+          "-20.3497"
         ],
         "longitude": [
-          "1"
+          "-15.2158"
         ],
         "planet": [
           "Nacre"
@@ -275,7 +275,7 @@
           "Closed"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "entity-type": [
@@ -288,10 +288,10 @@
           "db459d82-a72c-5154-b5b7-3e8d5e7e740a"
         ],
         "latitude": [
-          "55"
+          "54.9664"
         ],
         "longitude": [
-          "87"
+          "80.597"
         ],
         "planet": [
           "Nacre"
@@ -403,7 +403,7 @@
           "Closed"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -416,10 +416,10 @@
           "0233ad74-28a8-524b-98b0-2c1ff00149d1"
         ],
         "latitude": [
-          "40"
+          "43.2081"
         ],
         "longitude": [
-          "39"
+          "27.9854"
         ],
         "planet": [
           "Nacre"
@@ -522,5 +522,5 @@
       "value": "Ember Row synthetic sedative"
     }
   ],
-  "version": 1
+  "version": 2
 }

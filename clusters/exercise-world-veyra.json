@@ -24,7 +24,7 @@
           "Veyra"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "geographic-feature-id": [
           "48e6c9eb-f3a3-47ff-81d6-0bd8446ce970"
@@ -49,16 +49,16 @@
           "0 to 1.2 km below the surface"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "geographic-feature-id": [
           "6431b08d-c7dc-4a47-b0e8-bead7ab13ce7"
         ],
         "longitude": [
-          "11.0529"
+          "-5.4522"
         ],
         "latitude": [
-          "-10.4357"
+          "-19.3651"
         ],
         "depth-km": [
           "0"
@@ -93,16 +93,16 @@
           "1.2 km below the surface"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "geographic-feature-id": [
           "73d2926d-d632-4f42-82b1-cdc5b66a81b3"
         ],
         "longitude": [
-          "11.0529"
+          "-5.4522"
         ],
         "latitude": [
-          "-10.4357"
+          "-19.3651"
         ],
         "depth-km": [
           "1.2"
@@ -141,16 +141,16 @@
           "1.6 km below the surface"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "geographic-feature-id": [
           "7e35306b-28b1-4b73-9669-795c4dd41c97"
         ],
         "longitude": [
-          "17.4647"
+          "6.1314"
         ],
         "latitude": [
-          "-16.8475"
+          "-22.8671"
         ],
         "depth-km": [
           "1.6"
@@ -193,16 +193,16 @@
           "2.1 km below the surface"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "geographic-feature-id": [
           "7650bcb4-01cc-4554-ba52-108690b364b4"
         ],
         "longitude": [
-          "19.9736"
+          "11.3869"
         ],
         "latitude": [
-          "-19.0777"
+          "-24.7552"
         ],
         "depth-km": [
           "2.1"
@@ -233,16 +233,16 @@
           "0 to 1.6 km below the surface"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "geographic-feature-id": [
           "731a7f05-709c-4ccf-85ae-a6102ff50306"
         ],
         "longitude": [
-          "66.8075"
+          "56.3571"
         ],
         "latitude": [
-          "-43.8885"
+          "-48.2979"
         ],
         "depth-km": [
           "0"
@@ -280,16 +280,16 @@
           "Kestrel Island"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "geographic-feature-id": [
           "78c054f5-db78-4dd1-899c-035bf519a0a4"
         ],
         "longitude": [
-          "55.6566"
+          "46.0714"
         ],
         "latitude": [
-          "46.9916"
+          "43.8926"
         ],
         "depth-km": [
           "0"
@@ -307,5 +307,5 @@
       ]
     }
   ],
-  "version": 3
+  "version": 4
 }

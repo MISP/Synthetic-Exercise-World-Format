@@ -13,7 +13,7 @@
       "description": "Asterin Union reports a national total of 120 in the first Nacre Almanac.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Asterin Union",
         "declared-total": [
@@ -52,7 +52,7 @@
       "description": "Brinax Collective reports a national total of 0 in the first Nacre Almanac.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Brinax Collective",
         "declared-total": [
@@ -91,7 +91,7 @@
       "description": "Caelum Protectorate reports a national total of 0 in the first Nacre Almanac.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "declared-total": [
@@ -130,7 +130,7 @@
       "description": "Ilyndor reports a national total of 0 in the first Nacre Almanac.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "declared-total": [
@@ -169,7 +169,7 @@
       "description": "Neruva Federation reports a national total of 0 in the first Nacre Almanac.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Neruva Federation",
         "declared-total": [
@@ -208,7 +208,7 @@
       "description": "Orinthia reports a national total of 0 in the first Nacre Almanac.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "declared-total": [
@@ -247,7 +247,7 @@
       "description": "The editors received no statement from Quenari League before the first edition closed.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Quenari League",
         "edition": [
@@ -283,7 +283,7 @@
       "description": "Soreth Dominion submitted a statement and withheld its national total.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Soreth Dominion",
         "edition": [
@@ -319,7 +319,7 @@
       "description": "Thyros Commonwealth reports a national total of 15 in the first Nacre Almanac.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Thyros Commonwealth",
         "declared-total": [
@@ -358,7 +358,7 @@
       "description": "Velkar Republic reports a national total of 45 in the first Nacre Almanac.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Velkar Republic",
         "declared-total": [
@@ -596,5 +596,5 @@
       "value": "Nacre Almanac · Edition 1"
     }
   ],
-  "version": 17
+  "version": 18
 }

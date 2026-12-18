@@ -16,7 +16,7 @@
           "Apples"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Quenari League",
         "entity-type": [
@@ -32,10 +32,10 @@
           "b430bbb6-5f6a-5219-a8db-f388c62ce31f"
         ],
         "latitude": [
-          "-29"
+          "-30.2128"
         ],
         "longitude": [
-          "-52"
+          "-69.3699"
         ],
         "planet": [
           "Nacre"
@@ -68,7 +68,7 @@
           "Apples"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Quenari League",
         "entity-type": [
@@ -84,10 +84,10 @@
           "55dbb74a-c482-5180-aa7d-305a1ef8c480"
         ],
         "latitude": [
-          "-41"
+          "-45.5319"
         ],
         "longitude": [
-          "-31"
+          "-40.2128"
         ],
         "planet": [
           "Nacre"
@@ -132,7 +132,7 @@
           "Apples"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Quenari League",
         "entity-type": [
@@ -148,10 +148,10 @@
           "ff560f6a-c3b1-53bc-bbbd-23dad734b815"
         ],
         "latitude": [
-          "-31"
+          "-32.766"
         ],
         "longitude": [
-          "-10"
+          "-10.446"
         ],
         "planet": [
           "Nacre"
@@ -196,7 +196,7 @@
           "Wheat"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Thyros Commonwealth",
         "entity-type": [
@@ -212,10 +212,10 @@
           "071c42ad-556b-5191-963d-f7e90463c153"
         ],
         "latitude": [
-          "21"
+          "22.0946"
         ],
         "longitude": [
-          "42"
+          "28.4672"
         ],
         "planet": [
           "Nacre"
@@ -248,7 +248,7 @@
           "Wheat"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Thyros Commonwealth",
         "entity-type": [
@@ -264,10 +264,10 @@
           "b167e97c-ccea-5d35-9896-040d77541e8f"
         ],
         "latitude": [
-          "8"
+          "8.9189"
         ],
         "longitude": [
-          "62"
+          "49.9286"
         ],
         "planet": [
           "Nacre"
@@ -312,7 +312,7 @@
           "Wheat"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Neruva Federation",
         "entity-type": [
@@ -328,10 +328,10 @@
           "321c40b9-b0f7-5a18-a02a-3ff3dd35bc6e"
         ],
         "latitude": [
-          "-26"
+          "-29.5385"
         ],
         "longitude": [
-          "83"
+          "57.6429"
         ],
         "planet": [
           "Nacre"
@@ -376,7 +376,7 @@
           "Rice"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Neruva Federation",
         "entity-type": [
@@ -392,10 +392,10 @@
           "9f38ef56-d7ee-5405-b30d-a16b91172f3f"
         ],
         "latitude": [
-          "-14"
+          "-16.993"
         ],
         "longitude": [
-          "56"
+          "30.0"
         ],
         "planet": [
           "Nacre"
@@ -428,7 +428,7 @@
           "Rice"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Neruva Federation",
         "entity-type": [
@@ -444,10 +444,10 @@
           "af0ddd0e-89cd-5c2c-81e6-d3490e868633"
         ],
         "latitude": [
-          "-19"
+          "-23.958"
         ],
         "longitude": [
-          "71"
+          "46.3286"
         ],
         "planet": [
           "Nacre"
@@ -496,7 +496,7 @@
           "Rice"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "entity-type": [
@@ -512,10 +512,10 @@
           "832bb936-c2d5-5a95-9771-1d5f1be6bb2e"
         ],
         "latitude": [
-          "-11"
+          "-19.7203"
         ],
         "longitude": [
-          "13"
+          "-3.5612"
         ],
         "planet": [
           "Nacre"
@@ -556,7 +556,7 @@
           "Leafy greens"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Soreth Dominion",
         "entity-type": [
@@ -572,10 +572,10 @@
           "e57438f7-cd55-5755-9b90-0d1b7293aa22"
         ],
         "latitude": [
-          "73"
+          "71.831"
         ],
         "longitude": [
-          "-8"
+          "-21.1511"
         ],
         "planet": [
           "Nacre"
@@ -612,7 +612,7 @@
           "Leafy greens"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Soreth Dominion",
         "entity-type": [
@@ -628,10 +628,10 @@
           "650ffbb1-f82b-54cd-8e6e-4ad93d889a76"
         ],
         "latitude": [
-          "68"
+          "66.5493"
         ],
         "longitude": [
-          "15"
+          "-1.295"
         ],
         "planet": [
           "Nacre"
@@ -672,7 +672,7 @@
           "Leafy greens"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Soreth Dominion",
         "entity-type": [
@@ -688,10 +688,10 @@
           "47526923-16b7-5aaa-ad02-9535a14187f7"
         ],
         "latitude": [
-          "71"
+          "70.7746"
         ],
         "longitude": [
-          "36"
+          "18.6131"
         ],
         "planet": [
           "Nacre"
@@ -726,5 +726,5 @@
       "value": "Aurora Cold Store"
     }
   ],
-  "version": 1
+  "version": 2
 }

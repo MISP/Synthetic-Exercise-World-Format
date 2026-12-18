@@ -16,7 +16,7 @@
           "Archive drives"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "media-company"
@@ -103,7 +103,7 @@
           "Audio hosting"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "media-company"
@@ -190,7 +190,7 @@
           "Editing cards"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "media-company"
@@ -277,7 +277,7 @@
           "Print archive racks"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "media-company"
@@ -360,7 +360,7 @@
           "Subscriber portal"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "media-company"
@@ -443,7 +443,7 @@
           "Field storage"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "media-company"
@@ -526,7 +526,7 @@
           "Research archive"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "media-company"
@@ -609,7 +609,7 @@
           "Press room power supplies"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "media-company"
@@ -692,7 +692,7 @@
           "Podcast hosting"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "media-company"
@@ -775,7 +775,7 @@
           "Newsroom storage"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "media-company"
@@ -858,7 +858,7 @@
           "Studio graphics cards"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "media-company"
@@ -941,7 +941,7 @@
           "Back issue storage"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "media-company"
@@ -1906,5 +1906,5 @@
       "value": "MR-16 · Event booking"
     }
   ],
-  "version": 1
+  "version": 2
 }

@@ -13,7 +13,7 @@
       "description": "Representative wind generation connected to Asterin Grid Hub.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Asterin Union",
         "entity-type": [
@@ -23,10 +23,10 @@
           "d7fbf9c8-d94c-5d85-a23b-7b7cc81a2362"
         ],
         "latitude": [
-          "52.6335"
+          "49.1612"
         ],
         "longitude": [
-          "-49.5547"
+          "-63.6521"
         ],
         "planet": [
           "Nacre"
@@ -51,7 +51,7 @@
       "description": "Transmission hub for Asterin Union. It connects local generation, cross-border interties, and the distribution area.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Asterin Union",
         "entity-type": [
@@ -64,10 +64,10 @@
           "interconnected"
         ],
         "latitude": [
-          "53.961"
+          "50.4977"
         ],
         "longitude": [
-          "-43.8655"
+          "-57.7293"
         ],
         "planet": [
           "Nacre"
@@ -98,7 +98,7 @@
       "description": "Aggregated distribution feeders from Asterin Grid Hub. Example priority loads include water pumping, district heating.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Asterin Union",
         "entity-type": [
@@ -108,10 +108,10 @@
           "1eb396ed-ad4d-5f7a-bd73-6f150b6bf567"
         ],
         "latitude": [
-          "56.4263"
+          "52.9795"
         ],
         "longitude": [
-          "-38.7452"
+          "-52.2821"
         ],
         "planet": [
           "Nacre"
@@ -134,7 +134,7 @@
       "description": "Representative nuclear generation connected to Velkar Grid Hub.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Velkar Republic",
         "entity-type": [
@@ -144,10 +144,10 @@
           "6c01f01d-417b-5427-9a49-b324c7c2bd39"
         ],
         "latitude": [
-          "17.9992"
+          "8.9181"
         ],
         "longitude": [
-          "-15.4553"
+          "-30.6567"
         ],
         "planet": [
           "Nacre"
@@ -172,7 +172,7 @@
       "description": "Transmission hub for Velkar Republic. It connects local generation, cross-border interties, and the distribution area.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Velkar Republic",
         "entity-type": [
@@ -185,10 +185,10 @@
           "interconnected"
         ],
         "latitude": [
-          "17.9992"
+          "8.9181"
         ],
         "longitude": [
-          "-9.5764"
+          "-23.18"
         ],
         "planet": [
           "Nacre"
@@ -227,7 +227,7 @@
       "description": "Aggregated distribution feeders from Velkar Grid Hub. Example priority loads include municipal water, heating plants.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Velkar Republic",
         "entity-type": [
@@ -237,10 +237,10 @@
           "1f79396a-6b4e-5c6c-bdd4-2653746bda20"
         ],
         "latitude": [
-          "15.1546"
+          "6.0351"
         ],
         "longitude": [
-          "-4.456"
+          "-16.6598"
         ],
         "planet": [
           "Nacre"
@@ -263,7 +263,7 @@
       "description": "Representative solar generation connected to Caelum Grid Hub.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -273,10 +273,10 @@
           "f46064ec-f599-555e-a43a-b3f4ce70d887"
         ],
         "latitude": [
-          "47.1832"
+          "50.1502"
         ],
         "longitude": [
-          "17.586"
+          "5.9462"
         ],
         "planet": [
           "Nacre"
@@ -301,7 +301,7 @@
       "description": "Transmission hub for Caelum Protectorate. It connects local generation, cross-border interties, and the distribution area.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -314,10 +314,10 @@
           "interconnected"
         ],
         "latitude": [
-          "42.2525"
+          "45.385"
         ],
         "longitude": [
-          "20.8099"
+          "9.2642"
         ],
         "planet": [
           "Nacre"
@@ -356,7 +356,7 @@
       "description": "Aggregated distribution feeders from Caelum Grid Hub. Example priority loads include telecom relay sites, water treatment.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -366,10 +366,10 @@
           "9bba65c7-9f4c-5436-8a09-d76fe550e776"
         ],
         "latitude": [
-          "37.1322"
+          "40.4365"
         ],
         "longitude": [
-          "22.896"
+          "11.4112"
         ],
         "planet": [
           "Nacre"
@@ -392,7 +392,7 @@
       "description": "Representative wind generation connected to Orinthia Grid Hub.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "entity-type": [
@@ -402,10 +402,10 @@
           "4a70347c-fb7d-5faa-943e-15441d6b1ea9"
         ],
         "latitude": [
-          "52.6695"
+          "52.392"
         ],
         "longitude": [
-          "73.4526"
+          "62.7454"
         ],
         "planet": [
           "Nacre"
@@ -430,7 +430,7 @@
       "description": "Transmission hub for Orinthia. It connects local generation, cross-border interties, and the distribution area.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "entity-type": [
@@ -443,10 +443,10 @@
           "interconnected"
         ],
         "latitude": [
-          "47.5492"
+          "47.4435"
         ],
         "longitude": [
-          "75.7283"
+          "65.2929"
         ],
         "planet": [
           "Nacre"
@@ -477,7 +477,7 @@
       "description": "Aggregated distribution feeders from Orinthia Grid Hub. Example priority loads include hospital, water pumps, island telecom core.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "entity-type": [
@@ -487,10 +487,10 @@
           "d01782ea-fad6-5ed1-9c9f-5cc21e183de4"
         ],
         "latitude": [
-          "45.2736"
+          "45.2443"
         ],
         "longitude": [
-          "79.9118"
+          "69.9759"
         ],
         "planet": [
           "Nacre"
@@ -514,7 +514,7 @@
       "description": "Representative natural gas generation connected to Thyros Grid Hub.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Thyros Commonwealth",
         "entity-type": [
@@ -524,10 +524,10 @@
           "50af2032-22a2-5ab3-afae-9b9e32343d03"
         ],
         "latitude": [
-          "15.7595"
+          "16.7833"
         ],
         "longitude": [
-          "66.2405"
+          "54.472"
         ],
         "planet": [
           "Nacre"
@@ -552,7 +552,7 @@
       "description": "Transmission hub for Thyros Commonwealth. It connects local generation, cross-border interties, and the distribution area.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Thyros Commonwealth",
         "entity-type": [
@@ -565,10 +565,10 @@
           "interconnected"
         ],
         "latitude": [
-          "11.5874"
+          "12.5548"
         ],
         "longitude": [
-          "62.0684"
+          "50.0019"
         ],
         "planet": [
           "Nacre"
@@ -603,7 +603,7 @@
       "description": "Aggregated distribution feeders from Thyros Grid Hub. Example priority loads include freight terminals, water pumping.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Thyros Commonwealth",
         "entity-type": [
@@ -613,10 +613,10 @@
           "d4f819de-4304-59ce-a095-d5e52de53b8d"
         ],
         "latitude": [
-          "8.9324"
+          "9.8639"
         ],
         "longitude": [
-          "57.517"
+          "45.1254"
         ],
         "planet": [
           "Nacre"
@@ -639,7 +639,7 @@
       "description": "Representative solar generation connected to Ilyndor Grid Hub.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "entity-type": [
@@ -649,10 +649,10 @@
           "77e1e5fb-714a-504d-be7e-13406fa9f6b6"
         ],
         "latitude": [
-          "-8.4729"
+          "-18.1298"
         ],
         "longitude": [
-          "1.1706"
+          "-15.0501"
         ],
         "planet": [
           "Nacre"
@@ -677,7 +677,7 @@
       "description": "Transmission hub for Ilyndor. It connects local generation, cross-border interties, and the distribution area.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "entity-type": [
@@ -690,10 +690,10 @@
           "interconnected"
         ],
         "latitude": [
-          "-9.0418"
+          "-18.4878"
         ],
         "longitude": [
-          "7.4288"
+          "-8.972"
         ],
         "planet": [
           "Nacre"
@@ -736,7 +736,7 @@
       "description": "Aggregated distribution feeders from Ilyndor Grid Hub. Example priority loads include rail signaling, public service buildings.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "entity-type": [
@@ -746,10 +746,10 @@
           "993b1bc9-2616-5c0c-be4c-c3b8586dfebd"
         ],
         "latitude": [
-          "-14.7311"
+          "-22.0685"
         ],
         "longitude": [
-          "8.5667"
+          "-7.8669"
         ],
         "planet": [
           "Nacre"
@@ -772,7 +772,7 @@
       "description": "Representative natural gas generation connected to Neruva Grid Hub.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Neruva Federation",
         "entity-type": [
@@ -782,10 +782,10 @@
           "11f2b65d-c4d6-564a-a69c-1955faabff55"
         ],
         "latitude": [
-          "-16.8683"
+          "-22.2586"
         ],
         "longitude": [
-          "75.4514"
+          "50.5256"
         ],
         "planet": [
           "Nacre"
@@ -810,7 +810,7 @@
       "description": "Transmission hub for Neruva Federation. It connects local generation, cross-border interties, and the distribution area.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Neruva Federation",
         "entity-type": [
@@ -823,10 +823,10 @@
           "interconnected"
         ],
         "latitude": [
-          "-20.4715"
+          "-25.1311"
         ],
         "longitude": [
-          "70.7104"
+          "46.0555"
         ],
         "planet": [
           "Nacre"
@@ -865,7 +865,7 @@
       "description": "Aggregated distribution feeders from Neruva Grid Hub. Example priority loads include flood pumps, port controls.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Neruva Federation",
         "entity-type": [
@@ -875,10 +875,10 @@
           "16d9efa9-79d3-51fb-9dd2-34f11f87468a"
         ],
         "latitude": [
-          "-22.3679"
+          "-26.6429"
         ],
         "longitude": [
-          "76.5893"
+          "51.5985"
         ],
         "planet": [
           "Nacre"
@@ -901,7 +901,7 @@
       "description": "Representative tidal generation connected to Brinax Grid Hub.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Brinax Collective",
         "entity-type": [
@@ -911,10 +911,10 @@
           "5f5c1931-d8c0-52fb-9442-8762f057bed3"
         ],
         "latitude": [
-          "-36.4185"
+          "-47.6793"
         ],
         "longitude": [
-          "47.5589"
+          "23.7115"
         ],
         "planet": [
           "Nacre"
@@ -939,7 +939,7 @@
       "description": "Transmission hub for Brinax Collective. It connects local generation, cross-border interties, and the distribution area.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Brinax Collective",
         "entity-type": [
@@ -952,10 +952,10 @@
           "interconnected"
         ],
         "latitude": [
-          "-33.5739"
+          "-44.6531"
         ],
         "longitude": [
-          "52.8689"
+          "29.2929"
         ],
         "planet": [
           "Nacre"
@@ -990,7 +990,7 @@
       "description": "Aggregated distribution feeders from Brinax Grid Hub. Example priority loads include port refrigeration, cooperative dispatch center.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Brinax Collective",
         "entity-type": [
@@ -1000,10 +1000,10 @@
           "d1c53679-81b7-5825-ac54-4d16b05777c9"
         ],
         "latitude": [
-          "-35.8496"
+          "-47.074"
         ],
         "longitude": [
-          "57.2306"
+          "33.7943"
         ],
         "planet": [
           "Nacre"
@@ -1026,7 +1026,7 @@
       "description": "Representative solar generation connected to Quenari Grid Hub.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Quenari League",
         "entity-type": [
@@ -1036,10 +1036,10 @@
           "e57f4363-b4bc-55ef-b389-fa84089c11b3"
         ],
         "latitude": [
-          "-31.0535"
+          "-32.8343"
         ],
         "longitude": [
-          "-38.8608"
+          "-51.2513"
         ],
         "planet": [
           "Nacre"
@@ -1064,7 +1064,7 @@
       "description": "Transmission hub for Quenari League. It connects local generation, cross-border interties, and the distribution area.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Quenari League",
         "entity-type": [
@@ -1077,10 +1077,10 @@
           "interconnected"
         ],
         "latitude": [
-          "-31.6225"
+          "-33.5606"
         ],
         "longitude": [
-          "-33.5509"
+          "-43.7949"
         ],
         "planet": [
           "Nacre"
@@ -1111,7 +1111,7 @@
       "description": "Aggregated distribution feeders from Quenari Grid Hub. Example priority loads include irrigation pumps, food storage.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Quenari League",
         "entity-type": [
@@ -1121,10 +1121,10 @@
           "6cd6ca5e-ea24-5cc9-a821-0ea8e8bd65a8"
         ],
         "latitude": [
-          "-35.6049"
+          "-38.6446"
         ],
         "longitude": [
-          "-29.9477"
+          "-38.7351"
         ],
         "planet": [
           "Nacre"
@@ -1147,7 +1147,7 @@
       "description": "Representative natural gas generation connected to Soreth Grid Hub.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Soreth Dominion",
         "entity-type": [
@@ -1157,10 +1157,10 @@
           "ca2321c2-f4c4-5003-8658-51945d5ce654"
         ],
         "latitude": [
-          "68.6127"
+          "67.1965"
         ],
         "longitude": [
-          "11.7754"
+          "-4.0788"
         ],
         "planet": [
           "Nacre"
@@ -1185,7 +1185,7 @@
       "description": "Transmission and distribution hub for Soreth Dominion. It serves a standalone domestic grid.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Soreth Dominion",
         "entity-type": [
@@ -1198,10 +1198,10 @@
           "standalone"
         ],
         "latitude": [
-          "70.1298"
+          "68.7991"
         ],
         "longitude": [
-          "17.4647"
+          "0.845"
         ],
         "planet": [
           "Nacre"
@@ -1228,7 +1228,7 @@
       "description": "Aggregated distribution feeders from Soreth Grid Hub. Example priority loads include heat networks, cold-chain depots.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Soreth Dominion",
         "entity-type": [
@@ -1238,10 +1238,10 @@
           "7c50efd5-c772-58cb-9741-42dc17aadfc1"
         ],
         "latitude": [
-          "68.2334"
+          "66.7958"
         ],
         "longitude": [
-          "22.585"
+          "5.3299"
         ],
         "planet": [
           "Nacre"
@@ -1264,7 +1264,7 @@
       "description": "AC intertie between Asterin Union and Velkar Republic. Available for power exchange in the exercise baseline.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "transmission-intertie"
@@ -1305,7 +1305,7 @@
       "description": "AC intertie between Velkar Republic and Caelum Protectorate. Available for power exchange in the exercise baseline.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "transmission-intertie"
@@ -1346,7 +1346,7 @@
       "description": "AC intertie between Velkar Republic and Ilyndor. Available for power exchange in the exercise baseline.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "transmission-intertie"
@@ -1387,7 +1387,7 @@
       "description": "AC intertie between Caelum Protectorate and Thyros Commonwealth. Available for power exchange in the exercise baseline.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "transmission-intertie"
@@ -1428,7 +1428,7 @@
       "description": "AC intertie between Thyros Commonwealth and Neruva Federation. Available for power exchange in the exercise baseline.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "transmission-intertie"
@@ -1469,7 +1469,7 @@
       "description": "AC intertie between Ilyndor and Neruva Federation. Available for power exchange in the exercise baseline.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "transmission-intertie"
@@ -1510,7 +1510,7 @@
       "description": "AC intertie between Neruva Federation and Brinax Collective. Available for power exchange in the exercise baseline.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "transmission-intertie"
@@ -1551,7 +1551,7 @@
       "description": "AC intertie between Ilyndor and Quenari League. Available for power exchange in the exercise baseline.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "transmission-intertie"
@@ -1592,7 +1592,7 @@
       "description": "HVDC intertie between Caelum Protectorate and Orinthia. Available for power exchange in the exercise baseline.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "transmission-intertie"
@@ -1633,7 +1633,7 @@
       "description": "AC intertie between Ilyndor and Brinax Collective. The tie is normally open and unavailable for normal power exchange.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "transmission-intertie"
@@ -1671,5 +1671,5 @@
       "value": "Cooperative Reserve Tie"
     }
   ],
-  "version": 2
+  "version": 3
 }

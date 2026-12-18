@@ -53,7 +53,7 @@
       "description": "Financial data hosting and colocation in Velkar Republic.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Velkar Republic",
         "entity-type": [
@@ -69,10 +69,10 @@
           "30b4cbe6-10ed-5f00-a81b-4de48a1b659c"
         ],
         "latitude": [
-          "11.9307"
+          "2.7676"
         ],
         "longitude": [
-          "-24.5581"
+          "-42.0836"
         ],
         "ownership-model": [
           "jointly-owned"
@@ -126,7 +126,7 @@
       "description": "Carrier colocation and regional hosting in Caelum Protectorate.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -142,10 +142,10 @@
           "6e951297-c83c-5a5b-9ecf-ab1e49a4acbe"
         ],
         "latitude": [
-          "49.6485"
+          "52.5328"
         ],
         "longitude": [
-          "11.5175"
+          "-0.2952"
         ],
         "ownership-model": [
           "telecom-owned"
@@ -191,7 +191,7 @@
       "description": "Carrier-neutral colocation and continuity hosting in Ilyndor.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "entity-type": [
@@ -207,10 +207,10 @@
           "c64864e0-14cb-5172-b05a-8a2b4489b1a6"
         ],
         "latitude": [
-          "-4.1111"
+          "-15.3846"
         ],
         "longitude": [
-          "-6.415"
+          "-22.4174"
         ],
         "ownership-model": [
           "jointly-owned"
@@ -264,7 +264,7 @@
       "description": "Health research hosting in Orinthia.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "entity-type": [
@@ -280,10 +280,10 @@
           "fad0947b-941a-56e0-b9e4-6f950ad406cb"
         ],
         "latitude": [
-          "38.8436"
+          "31.8121"
         ],
         "longitude": [
-          "93.4181"
+          "86.6418"
         ],
         "ownership-model": [
           "independently-owned"
@@ -329,7 +329,7 @@
       "description": "Regional cloud hosting in Neruva Federation.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Neruva Federation",
         "entity-type": [
@@ -345,10 +345,10 @@
           "21f8d527-4458-516b-944e-810cbe6ef162"
         ],
         "latitude": [
-          "-15.5264"
+          "-23.2867"
         ],
         "longitude": [
-          "80.2288"
+          "55.5"
         ],
         "ownership-model": [
           "independently-owned"
@@ -394,7 +394,7 @@
       "description": "Port-community colocation in Brinax Collective.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Brinax Collective",
         "entity-type": [
@@ -410,10 +410,10 @@
           "229f3561-e7ee-52cc-a3b0-3636b8719213"
         ],
         "latitude": [
-          "-41.1595"
+          "-52.7229"
         ],
         "longitude": [
-          "47.1796"
+          "23.3129"
         ],
         "ownership-model": [
           "jointly-owned"
@@ -463,7 +463,7 @@
       "description": "Domestic logistics edge services in Thyros Commonwealth.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Thyros Commonwealth",
         "entity-type": [
@@ -479,10 +479,10 @@
           "8a94d3fe-7486-5c4f-94cc-f54650c78f9e"
         ],
         "latitude": [
-          "5.3292"
+          "6.212"
         ],
         "longitude": [
-          "52.207"
+          "39.4361"
         ],
         "ownership-model": [
           "independently-owned"
@@ -524,7 +524,7 @@
       "description": "Media archives and content hosting in Quenari League.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Quenari League",
         "entity-type": [
@@ -540,10 +540,10 @@
           "164729da-0b44-54b4-a6bf-f600310ea300"
         ],
         "latitude": [
-          "-39.0185"
+          "-43.0023"
         ],
         "longitude": [
-          "-41.7055"
+          "-55.246"
         ],
         "ownership-model": [
           "independently-owned"
@@ -591,7 +591,7 @@
           "C01"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "facility-fiber-circuit"
@@ -633,7 +633,7 @@
           "C02"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "facility-fiber-circuit"
@@ -675,7 +675,7 @@
           "C03"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "facility-fiber-circuit"
@@ -717,7 +717,7 @@
           "C04"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "facility-fiber-circuit"
@@ -759,7 +759,7 @@
           "C05"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "facility-fiber-circuit"
@@ -801,7 +801,7 @@
           "C06"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "facility-fiber-circuit"
@@ -843,7 +843,7 @@
           "C07"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "facility-fiber-circuit"
@@ -885,7 +885,7 @@
           "C08"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "facility-fiber-circuit"
@@ -927,7 +927,7 @@
           "C09"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "facility-fiber-circuit"
@@ -969,7 +969,7 @@
           "C10"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "facility-fiber-circuit"
@@ -1011,7 +1011,7 @@
           "C11"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "facility-fiber-circuit"
@@ -1053,7 +1053,7 @@
           "C12"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "facility-fiber-circuit"
@@ -1095,7 +1095,7 @@
           "C13"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "facility-fiber-circuit"
@@ -1133,7 +1133,7 @@
           "C14"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "facility-fiber-circuit"
@@ -1169,7 +1169,7 @@
       "description": "Normal utility feeder to Basin Compute Campus from the Velkar Distribution Area.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "facility-power-feed"
@@ -1204,7 +1204,7 @@
       "description": "Standby utility feeder to Basin Compute Campus from the Velkar Distribution Area.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "facility-power-feed"
@@ -1239,7 +1239,7 @@
       "description": "Normal utility feeder to Plateau Colocation from the Caelum Distribution Area.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "facility-power-feed"
@@ -1274,7 +1274,7 @@
       "description": "Normal utility feeder to Corridor Exchange Hall from the Ilyndor Distribution Area.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "facility-power-feed"
@@ -1309,7 +1309,7 @@
       "description": "Standby utility feeder to Corridor Exchange Hall from the Ilyndor Distribution Area.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "facility-power-feed"
@@ -1344,7 +1344,7 @@
       "description": "Normal utility feeder to Sound Research Vault from the Orinthia Distribution Area.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "facility-power-feed"
@@ -1379,7 +1379,7 @@
       "description": "Normal utility feeder to Delta Cloud Campus from the Neruva Distribution Area.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "facility-power-feed"
@@ -1414,7 +1414,7 @@
       "description": "Normal utility feeder to Tideport Colocation from the Brinax Distribution Area.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "facility-power-feed"
@@ -1449,7 +1449,7 @@
       "description": "Normal utility feeder to Steppe Edge Room from the Thyros Distribution Area.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "facility-power-feed"
@@ -1484,7 +1484,7 @@
       "description": "Normal utility feeder to Equator Media Vault from the Quenari Distribution Area.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "facility-power-feed"
@@ -1516,5 +1516,5 @@
       "value": "Equator Media Vault feed E10"
     }
   ],
-  "version": 2
+  "version": 3
 }

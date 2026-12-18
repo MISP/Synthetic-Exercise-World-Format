@@ -13,7 +13,7 @@
       "description": "Maintains airlift and rescue liaison with northern civilian aviation.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Asterin Union",
         "entity-type": [
@@ -26,13 +26,13 @@
           "600faa07-27bc-5260-b4db-2b43498f0c7a"
         ],
         "latitude": [
-          "54.2397"
+          "50.7782"
         ],
         "liaison-site": [
           "Northreach Airport"
         ],
         "longitude": [
-          "-43.8655"
+          "-57.7293"
         ],
         "planet": [
           "Nacre"
@@ -62,7 +62,7 @@
       "description": "Coordinates airlift staging and shared-airspace requests for the plateau.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -75,13 +75,13 @@
           "2c7594b9-296b-5325-93bb-bd30bf0a4e7f"
         ],
         "latitude": [
-          "39.4648"
+          "42.6908"
         ],
         "liaison-site": [
           "High Mesa Air Base"
         ],
         "longitude": [
-          "31.1246"
+          "19.8801"
         ],
         "planet": [
           "Nacre"
@@ -111,7 +111,7 @@
       "description": "Coordinates civil support flights for the territorial reserve.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "entity-type": [
@@ -124,13 +124,13 @@
           "649a0848-4d0b-55d7-9f12-46d3281b36f8"
         ],
         "latitude": [
-          "-9.8781"
+          "-19.0142"
         ],
         "liaison-site": [
           "Corridor Support Airfield"
         ],
         "longitude": [
-          "-5.116"
+          "-21.1558"
         ],
         "planet": [
           "Nacre"
@@ -164,7 +164,7 @@
       "description": "Coordinates airlift dispatch and civil reporting for the southern coast.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Brinax Collective",
         "entity-type": [
@@ -177,13 +177,13 @@
           "61293b1e-c3b0-59b8-b7f5-72114d17da00"
         ],
         "latitude": [
-          "-44.7248"
+          "-56.5157"
         ],
         "liaison-site": [
           "Copper Shoal Air Base"
         ],
         "longitude": [
-          "52.0326"
+          "28.4138"
         ],
         "planet": [
           "Nacre"
@@ -217,7 +217,7 @@
       "description": "Coordinates island rescue aviation and arrival status with the civil airport.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "entity-type": [
@@ -230,13 +230,13 @@
           "4394c6cd-c7c5-501c-9869-fe4961832f36"
         ],
         "latitude": [
-          "46.1553"
+          "46.0964"
         ],
         "liaison-site": [
           "Sound Rescue Field"
         ],
         "longitude": [
-          "70.1528"
+          "59.0923"
         ],
         "planet": [
           "Nacre"
@@ -267,5 +267,5 @@
       "value": "Orinthia Air Rescue Service"
     }
   ],
-  "version": 1
+  "version": 2
 }

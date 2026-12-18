@@ -10,9 +10,9 @@ The editable SVG uses solid lines for onshore faults and dashed lines for offsho
 
 | ID | Fault | Setting and region | Fault motion | Trace ends `[lon, lat]` |
 |---|---|---|---|---|
-| F01 | Basin Fold Fault | Onshore, Velkar Republic | Reverse | `[-35, 12]` to `[16, 21]` |
-| F02 | Plateau Rift Fault | Onshore, Caelum Protectorate | Normal | `[2, 43]` to `[49, 49]` |
-| F03 | Steppe Shear Fault | Onshore, Thyros Commonwealth | Strike-slip | `[36, 27]` to `[80, 4]` |
+| F01 | Basin Fold Fault | Onshore, Velkar Republic | Reverse | `[-53, 7]` to `[0, 21]` |
+| F02 | Plateau Rift Fault | Onshore, Caelum Protectorate | Normal | `[-15, 43]` to `[35, 49]` |
+| F03 | Steppe Shear Fault | Onshore, Thyros Commonwealth | Strike-slip | `[18, 26]` to `[76, 4]` |
 | F04 | Sound Forearc Fault | Offshore, east of Orinthia | Thrust | `[111, 72]` to `[116, 23]` |
 | F05 | Neruva Outer Shelf Fault | Offshore, east of Neruva Federation | Normal | `[91, -34]` to `[103, -9]` |
 
@@ -22,19 +22,19 @@ The lines mark the modeled surface or seafloor traces. They show where faults ap
 
 | ID | Site | Setting | Coordinates `[lon, lat]` | Instrument and use |
 |---|---|---|---|---|
-| S01 | Velkar Basin Seismic Station | Onshore, Velkar Republic | `[-12, 16]` | Broadband seismometer for F01 |
-| S02 | Mesa Seismic Station | Onshore, Caelum Protectorate | `[27, 46]` | Broadband seismometer for F02 |
-| S03 | Steppe Seismic Station | Onshore, Thyros Commonwealth | `[63, 10]` | Broadband seismometer for F03 |
-| S04 | Vireth Observatory | Onshore, Orinthia | `[84, 65]` | Seismometer, GNSS receiver, and gas sampler for V01 |
+| S01 | Velkar Basin Seismic Station | Onshore, Velkar Republic | `[-26.2662, 6.8919]` | Broadband seismometer for F01 |
+| S02 | Mesa Seismic Station | Onshore, Caelum Protectorate | `[21, 46]` | Broadband seismometer for F02 |
+| S03 | Steppe Seismic Station | Onshore, Thyros Commonwealth | `[56, 10]` | Broadband seismometer for F03 |
+| S04 | Vireth Observatory | Onshore, Orinthia | `[74, 66]` | Seismometer, GNSS receiver, and gas sampler for V01 |
 | S05 | Sound Shelf Seismometer | Offshore, east of Orinthia | `[108, 55]` | Ocean-bottom seismometer for F04 |
-| S06 | Sound Harbor Tide Gauge | Onshore, Orinthia | `[77.9585, 48.1067]` | Water-level gauge at Sound Harbor |
+| S06 | Sound Harbor Tide Gauge | Onshore, Orinthia | `[75.2239, 42.8859]` | Water-level gauge at Sound Harbor |
 | S07 | Delta Shelf Seismometer | Offshore, east of Neruva Federation | `[95, -22]` | Ocean-bottom seismometer for F05 |
 
 Seismometers record ground motion. The harbor tide gauge records local water levels. The exercise uses both streams so participants can distinguish the earthquake report from observations on the shoreline.
 
 ## Mount Vireth
 
-V01 is a stratovolcano in the Sound volcanic arc on a northern Orinthian island, at `[80, 67]`. Its modeled summit is 2,480 m above sea level. The exercise starts with background activity. Vireth Observatory compares seismic, deformation, and gas observations with that baseline.
+V01 is a stratovolcano in the Sound volcanic arc on a northern Orinthian island, at `[69, 69]`. Its modeled summit is 2,480 m above sea level. The exercise starts with background activity. Vireth Observatory compares seismic, deformation, and gas observations with that baseline.
 
 ## Exercise case · An offshore earthquake at Sound
 
@@ -57,4 +57,4 @@ Load the base Synthetic Exercise World and the [transport](../transport/README.m
 
 `located-in` references an onshore country and `near-country` references the named coast for offshore records. `meta.map-id` matches the map labels. `meta.geographic-feature-id` joins each record to its atlas feature. [Nacre geographic atlas](../../geography/README.md)
 
-The map adapts the Nacre atlas under CC BY 4.0. [Original atlas](../../images/synthetic_exercise_world_clear_map.svg) · [License](../../LICENSE)
+The map adapts the Nacre atlas under CC BY 4.0. [Official political map](../../images/planet_nacre_official_map.png) · [License](../../LICENSE)

@@ -13,7 +13,7 @@
       "description": "The national response desk for Asterin Union registers local incidents, coordinates with sector teams and tracks changes to attribution.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Asterin Union",
         "entity-type": [
@@ -188,7 +188,7 @@
       "description": "The national response desk for Velkar Republic registers local incidents, coordinates with sector teams and tracks changes to attribution.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Velkar Republic",
         "entity-type": [
@@ -375,7 +375,7 @@
       "description": "The national response desk for Orinthia registers local incidents, coordinates with sector teams and tracks changes to attribution.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "entity-type": [
@@ -562,7 +562,7 @@
       "description": "The national response desk for Caelum Protectorate registers local incidents, coordinates with sector teams and tracks changes to attribution.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -709,7 +709,7 @@
       "description": "The national response desk for Neruva Federation registers local incidents, coordinates with sector teams and tracks changes to attribution.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Neruva Federation",
         "entity-type": [
@@ -896,7 +896,7 @@
       "description": "The national response desk for Thyros Commonwealth registers local incidents, coordinates with sector teams and tracks changes to attribution.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Thyros Commonwealth",
         "entity-type": [
@@ -1027,7 +1027,7 @@
       "description": "The national response desk for Ilyndor registers local incidents, coordinates with sector teams and tracks changes to attribution.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "entity-type": [
@@ -1210,7 +1210,7 @@
       "description": "The national response desk for Brinax Collective registers local incidents, coordinates with sector teams and tracks changes to attribution.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Brinax Collective",
         "entity-type": [
@@ -1369,7 +1369,7 @@
       "description": "The national response desk for Soreth Dominion registers local incidents, coordinates with sector teams and tracks changes to attribution.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Soreth Dominion",
         "entity-type": [
@@ -1544,7 +1544,7 @@
       "description": "The national response desk for Quenari League registers local incidents, coordinates with sector teams and tracks changes to attribution.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Quenari League",
         "entity-type": [
@@ -4261,5 +4261,5 @@
       "value": "IX-06 · Civic Exchange"
     }
   ],
-  "version": 1
+  "version": 2
 }

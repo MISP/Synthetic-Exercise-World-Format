@@ -205,7 +205,7 @@
       "description": "Representative GEO satellite in the Anchor GEO VSAT service.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "satellite"
@@ -252,7 +252,7 @@
       "description": "Representative MEO satellite in the Arc MEO Backhaul service.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "satellite"
@@ -302,7 +302,7 @@
       "description": "Representative MEO satellite in the Arc MEO Backhaul service.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "satellite"
@@ -352,7 +352,7 @@
       "description": "Representative LEO satellite in the Swift LEO Mesh service.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "satellite"
@@ -399,7 +399,7 @@
       "description": "Representative LEO satellite in the Swift LEO Mesh service.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "satellite"
@@ -450,7 +450,7 @@
       "description": "Representative LEO satellite in the Swift LEO Mesh service.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "satellite"
@@ -489,7 +489,7 @@
       "description": "Representative LEO satellite in the Swift LEO Mesh service.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "satellite"
@@ -540,7 +540,7 @@
       "description": "GEO user terminal in Soreth Dominion, with a telecom handoff to Polar Relay.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Soreth Dominion",
         "entity-type": [
@@ -553,10 +553,10 @@
           "user-terminal"
         ],
         "latitude": [
-          "70.1298"
+          "68.7991"
         ],
         "longitude": [
-          "17.4647"
+          "0.845"
         ],
         "orbit-class": [
           "GEO"
@@ -590,7 +590,7 @@
       "description": "GEO gateway in Velkar Republic, with a telecom handoff to BasinLink.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Velkar Republic",
         "entity-type": [
@@ -603,10 +603,10 @@
           "gateway"
         ],
         "latitude": [
-          "17.9992"
+          "8.9181"
         ],
         "longitude": [
-          "-9.5764"
+          "-23.18"
         ],
         "orbit-class": [
           "GEO"
@@ -640,7 +640,7 @@
       "description": "MEO user terminal in Orinthia, with a telecom handoff to Pelagic Radio.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "entity-type": [
@@ -653,10 +653,10 @@
           "user-terminal"
         ],
         "latitude": [
-          "47.5492"
+          "47.4435"
         ],
         "longitude": [
-          "76.0071"
+          "65.605"
         ],
         "orbit-class": [
           "MEO"
@@ -694,7 +694,7 @@
       "description": "MEO gateway in Caelum Protectorate, with a telecom handoff to BlueBridge Networks.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -707,10 +707,10 @@
           "gateway"
         ],
         "latitude": [
-          "42.2525"
+          "45.385"
         ],
         "longitude": [
-          "28.8944"
+          "17.5847"
         ],
         "orbit-class": [
           "MEO"
@@ -748,7 +748,7 @@
       "description": "LEO user terminal in Orinthia, with a telecom handoff to Pelagic Radio.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "entity-type": [
@@ -761,10 +761,10 @@
           "user-terminal"
         ],
         "latitude": [
-          "47.5492"
+          "47.4435"
         ],
         "longitude": [
-          "76.0071"
+          "65.605"
         ],
         "orbit-class": [
           "LEO"
@@ -798,7 +798,7 @@
       "description": "LEO gateway in Caelum Protectorate, with a telecom handoff to BlueBridge Networks.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -811,10 +811,10 @@
           "gateway"
         ],
         "latitude": [
-          "42.2525"
+          "45.385"
         ],
         "longitude": [
-          "28.8944"
+          "17.5847"
         ],
         "orbit-class": [
           "LEO"
@@ -848,7 +848,7 @@
       "description": "LEO gateway in Ilyndor, with a telecom handoff to Corridor Exchange.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "entity-type": [
@@ -861,10 +861,10 @@
           "gateway"
         ],
         "latitude": [
-          "-9.0418"
+          "-18.4878"
         ],
         "longitude": [
-          "6.8713"
+          "-9.5135"
         ],
         "orbit-class": [
           "LEO"
@@ -1411,5 +1411,5 @@
       "value": "Swift L2–L4 Crosslink"
     }
   ],
-  "version": 2
+  "version": 3
 }

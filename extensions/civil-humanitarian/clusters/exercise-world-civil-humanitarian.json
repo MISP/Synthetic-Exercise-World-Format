@@ -13,7 +13,7 @@
       "description": "Inpatient hospital and emergency care in Caelum Protectorate.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -29,10 +29,10 @@
           "8816d546-9b3a-56fc-a7ea-eff612294939"
         ],
         "latitude": [
-          "50.2174"
+          "50.7383"
         ],
         "longitude": [
-          "7.7057"
+          "-3.2374"
         ],
         "planet": [
           "Nacre"
@@ -66,7 +66,7 @@
       "description": "Secondary education and a family assistance desk during emergencies in Caelum Protectorate.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -82,10 +82,10 @@
           "7a0f8670-744b-585e-9921-cef7c8216774"
         ],
         "latitude": [
-          "54.7688"
+          "57.5839"
         ],
         "longitude": [
-          "31.2213"
+          "18.3942"
         ],
         "planet": [
           "Nacre"
@@ -119,7 +119,7 @@
       "description": "Regional storage and dispatch of relief supplies in Ilyndor.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "entity-type": [
@@ -135,10 +135,10 @@
           "329a021d-2be4-5006-801c-29b9e12dd864"
         ],
         "latitude": [
-          "-3.4512"
+          "-14.9693"
         ],
         "longitude": [
-          "-7.4657"
+          "-23.4379"
         ],
         "planet": [
           "Nacre"
@@ -176,7 +176,7 @@
       "description": "Technical education and a designated overflow reception site in Ilyndor.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "entity-type": [
@@ -192,10 +192,10 @@
           "3405a0c1-08ff-5520-95bb-ab83c348f09d"
         ],
         "latitude": [
-          "3.3703"
+          "-15.9441"
         ],
         "longitude": [
-          "11.9341"
+          "-9.9281"
         ],
         "planet": [
           "Nacre"
@@ -229,7 +229,7 @@
       "description": "Inpatient hospital and emergency care in Neruva Federation.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Neruva Federation",
         "entity-type": [
@@ -245,10 +245,10 @@
           "5a56b77c-ccd1-5fc2-aaeb-46787d4244a8"
         ],
         "latitude": [
-          "-13.0152"
+          "-19.9301"
         ],
         "longitude": [
-          "75.1186"
+          "51.0"
         ],
         "planet": [
           "Nacre"
@@ -282,7 +282,7 @@
       "description": "Temporary reception, drinking water, and family support in Neruva Federation.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Neruva Federation",
         "entity-type": [
@@ -298,10 +298,10 @@
           "897e79a4-6495-54a5-87e2-cda8a8b82782"
         ],
         "latitude": [
-          "-27.346"
+          "-30.6202"
         ],
         "longitude": [
-          "80.3385"
+          "55.1334"
         ],
         "planet": [
           "Nacre"
@@ -339,7 +339,7 @@
       "description": "Outpatient care and referrals in Brinax Collective.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Brinax Collective",
         "entity-type": [
@@ -355,10 +355,10 @@
           "e0ee3b96-1eba-5d69-a944-b40d2ee61bd3"
         ],
         "latitude": [
-          "-45.1724"
+          "-56.9919"
         ],
         "longitude": [
-          "45.634"
+          "21.6883"
         ],
         "planet": [
           "Nacre"
@@ -392,7 +392,7 @@
       "description": "Meal preparation and distribution for relief operations in Brinax Collective.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Brinax Collective",
         "entity-type": [
@@ -408,10 +408,10 @@
           "70d2ffcc-5030-517d-b496-fde3085529af"
         ],
         "latitude": [
-          "-27.1564"
+          "-47.4468"
         ],
         "longitude": [
-          "39.9448"
+          "22.9927"
         ],
         "planet": [
           "Nacre"
@@ -449,7 +449,7 @@
       "description": "Inpatient and island emergency care in Orinthia.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "entity-type": [
@@ -465,10 +465,10 @@
           "624d469d-f640-58c5-a4e4-58496d97aa03"
         ],
         "latitude": [
-          "56.286"
+          "54.1611"
         ],
         "longitude": [
-          "70.8564"
+          "60.6716"
         ],
         "planet": [
           "Nacre"
@@ -502,7 +502,7 @@
       "description": "Primary education and a family reunification point in Orinthia.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "entity-type": [
@@ -518,10 +518,10 @@
           "398122d1-ff15-551e-be34-cbd78be6d739"
         ],
         "latitude": [
-          "44.789"
+          "38.0537"
         ],
         "longitude": [
-          "79.4232"
+          "67.6119"
         ],
         "planet": [
           "Nacre"
@@ -555,7 +555,7 @@
       "description": "Primary education and community learning in Quenari League.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Quenari League",
         "entity-type": [
@@ -571,10 +571,10 @@
           "ee87470d-5286-52b6-a2f1-fa5362e6b698"
         ],
         "latitude": [
-          "-21.6568"
+          "-20.9666"
         ],
         "longitude": [
-          "-42.1701"
+          "-55.8984"
         ],
         "planet": [
           "Nacre"
@@ -608,7 +608,7 @@
       "description": "Local staging of water and essential supplies in Quenari League.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Quenari League",
         "entity-type": [
@@ -624,10 +624,10 @@
           "3fd35d50-0700-54a8-bf6a-018e6107c290"
         ],
         "latitude": [
-          "-37.2074"
+          "-40.6903"
         ],
         "longitude": [
-          "-25.292"
+          "-32.1973"
         ],
         "planet": [
           "Nacre"
@@ -669,7 +669,7 @@
           "essential supplies"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "humanitarian-support-arrangement"
@@ -699,5 +699,5 @@
       "value": "Corridor–Delta Relief Supply Arrangement"
     }
   ],
-  "version": 2
+  "version": 3
 }

@@ -1,12 +1,12 @@
 # Nacre geographic atlas
 
-The atlas registers country boundaries, capitals, and extension features to the latitude and longitude grid printed on the clear Nacre map. The [GeoJSON](nacre.geojson) covers 386 features across 26 layers. Open the [standalone atlas](atlas.html) in a browser to filter layers, search for a feature, and inspect its coordinates or endpoints. Browsers that require HTTP can load the atlas through `python3 -m http.server --bind 127.0.0.1` from the repository root and open `/geography/atlas.html`.
+The atlas registers country boundaries, capitals, and extension features to the latitude and longitude grid printed on the official Nacre political map. The [GeoJSON](nacre.geojson) covers 386 features across 26 layers. Open the [standalone atlas](atlas.html) in a browser to filter layers, search for a feature, and inspect its coordinates or endpoints. Browsers that require HTTP can load the atlas through `python3 -m http.server --bind 127.0.0.1` from the repository root and open `/geography/atlas.html`.
 
 ## Official map overlay
 
 Turn on **Official Nacre map** above the atlas to see the [labelled political map](../images/planet_nacre_official_map.png) beneath the interactive features. Adjust **Opacity** to compare borders. At 50% and above the painted names and grid replace the atlas labels and grid. The overlay starts off and loads only when selected.
 
-The painting spans the full 360° × 180° world at its original 2:1 proportions. The artist’s borders and printed grid differ from the reference geometry. Use the atlas for coordinates and feature selection. Switching the overlay preserves a zoomed or panned view. **Reset view** fits the current map.
+The map keeps its original 2:1 proportions. The same projection places the interactive features at every opacity. Zoom in on Orinthia to compare its islands with the painted coastline, then turn the overlay off to see the channels between them. **Reset view** fits the full map.
 
 ## Country codes
 
@@ -29,9 +29,17 @@ For a looping GIF, run `python3 scripts/rotate_nacre.py --output nacre.gif --siz
 
 ## Coordinate reference
 
-`nacre-atlas-v1` is a fictional latitude and longitude grid on Nacre. GeoJSON positions use `[longitude, latitude]` in decimal degrees, with east and north positive. Veyra depths are separate properties in kilometres below the local surface. The coordinate convention is familiar to GIS tools. The basemap and positions belong to Nacre.
+`nacre-atlas-v2` is a fictional latitude and longitude grid on Nacre. GeoJSON positions use `[longitude, latitude]` in decimal degrees, with east and north positive. Veyra depths are separate properties in kilometres below the local surface. The coordinate convention is familiar to GIS tools. The basemap and positions belong to Nacre.
 
-The clear SVG atlas is the reference artwork. Its zero meridian and equator are at SVG coordinates `x = 455.351786` and `y = 351.565714`. One degree is `3.587142857` SVG units along either axis. The painted planet map and Veyra cutaway are illustrations with their own framing. [Clear atlas](../images/synthetic_exercise_world_clear_map.svg)
+The [official political map](../images/planet_nacre_official_map.png) defines the grid for this edition. The printed frame sits inside the 1,774 × 887 pixel image. Its 30° intervals vary in width and height. In particular, the band from 60°S to 90°S is much shorter than the band from the equator to 30°S.
+
+The GeoJSON stores these control points in `coordinate_reference.map_grid`. Measure pixels from the top left. Longitude ticks run west to east from 180°W to 180°E. Latitude ticks run north to south from 90°N to 90°S. Interpolate linearly between adjacent ticks on each axis. For example, `[0, 0]` maps to pixel `(945, 481)` and `[75, 45]` falls halfway between the adjacent ticks at `(1289, 258.5)`.
+
+Shared borders use the same vertices on both sides. Where the painting gives no clear political line, the Velkar–Ilyndor boundary follows the mountain ridge and the Neruva–Brinax boundary follows the edge of the delta. Unlabelled outlying islands without a country colour have no assigned jurisdiction. The outlines and site positions are exercise approximations. The decimal precision lets records share a location exactly.
+
+### Migrating from the earlier grid
+
+The [clear atlas](../images/synthetic_exercise_world_clear_map.svg) and earlier extension diagrams show the original schematic layout. The earlier `nacre-atlas-v1` grid has different borders and site positions. Join records by `geographic-feature-id` to refresh old coordinates from the new GeoJSON. Update the linked Galaxy collections together. The UUIDs, elevations, depths and relationships are unchanged.
 
 ## Elevation
 
@@ -43,7 +51,7 @@ These point values do not define a continuous terrain surface. The globe keeps a
 
 | Feature | Representation |
 |---|---|
-| Countries and capitals | Country boundaries trace the clear atlas and use the original MISP country UUIDs. Capital locations come from the atlas star markers. Orinthia has seven polygon parts. |
+| Countries and capitals | Country boundaries trace the political map and use the original MISP country UUIDs. Capitals retain their relative positions within the revised countries. Orinthia has seven main islands and three smaller island groups. |
 | Ground facilities | A point places each site on the shared grid. Existing markers were registered to the grid, with placements adjusted where needed to fit the named country. Water sources and plants have representative locations near their districts. |
 | [Chemical industry](../extensions/chemical-industry/README.md) | Search by plant or delivery ID, cargo, vehicle or vessel name. Select a delivery to visit its endpoints, terminals and shared freight route. Delta Refinery and the transport records link back to the deliveries. |
 | [Agriculture and food production](../extensions/agriculture/README.md) | Search by commodity, product or map ID. Select a supplier or recipient in the details to follow a food shipment. Each point represents a facility, including farms whose fields extend beyond the marker. |
@@ -53,7 +61,7 @@ These point values do not define a continuous terrain surface. The globe keeps a
 | [Arms manufacturers](../extensions/arms-manufacturers/README.md) | Search by owner, operator, facility type or map ID. Each point represents a directory entry. Copperleaf Archive shares its host’s point at Basin Compute Campus. |
 | Utility districts and hubs | A point identifies each district's representative anchor. |
 | Force liaison points | Each point uses an existing host facility or capital. The service model identifies whether the organization is independent, a component, a reserve, or a civilian authority. |
-| Transport and utility routes | LineStrings follow the schematic corridors and terminate at registered endpoints. Data center circuits and feeds show logical handoffs, with the underlying assets identified by UUID. |
+| Transport and utility routes | LineStrings terminate at registered endpoints. Road and rail routes stay on land. Sea routes include short land connections to their terminals. Data center circuits and feeds show logical handoffs, with the underlying assets identified by UUID. |
 | Seismic hazards | LineStrings trace onshore and offshore faults. Points mark monitoring sites, Mount Vireth, and the exercise epicenter. Its depth is measured below the local seafloor. |
 | Veyra | Surface coordinates register the three crossings and underground landmarks. Depths remain separate. The Veyra access entry shows the known surface entrances. |
 | Satellite footprints | Polygons register the illustrated coverage windows or snapshot. They describe surface visibility. |
@@ -61,7 +69,7 @@ These point values do not define a continuous terrain surface. The globe keeps a
 
 ## Using the Galaxy metadata
 
-Use `meta.geographic-feature-id[0]` to join an extension record to the GeoJSON `Feature.id`. IDs are normally the original record UUID. Country flags and petroleum profiles point to the referenced country UUID instead. Point records also include `meta.latitude` and `meta.longitude` as separate single-value arrays. These fields use `meta.coordinate-reference = ["nacre-atlas-v1"]`.
+Use `meta.geographic-feature-id[0]` to join an extension record to the GeoJSON `Feature.id`. IDs are normally the original record UUID. Country flags and petroleum profiles point to the referenced country UUID instead. Point records also include `meta.latitude` and `meta.longitude` as separate single-value arrays. These fields use `meta.coordinate-reference = ["nacre-atlas-v2"]`.
 
 The local base layer gives upstream country records their geometry through the existing UUIDs. Country and capital names were checked against the pinned cluster. [MISP Galaxy revision `779b780`](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json)
 

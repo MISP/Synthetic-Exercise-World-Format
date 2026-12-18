@@ -13,7 +13,7 @@
       "description": "Consolidates civilian timing service notices and reports local navigation observations.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Asterin Union",
         "entity-type": [
@@ -26,13 +26,13 @@
           "12571858-c6d1-564e-9795-8feb519cd599"
         ],
         "latitude": [
-          "54.2397"
+          "50.7782"
         ],
         "liaison-site": [
           "Northreach Navigation Monitor"
         ],
         "longitude": [
-          "-43.8655"
+          "-57.7293"
         ],
         "planet": [
           "Nacre"
@@ -70,7 +70,7 @@
       "description": "Shares reference monitor status and consolidates plateau service advisories.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -83,13 +83,13 @@
           "3fdc8b9b-8698-5bd7-80f7-496b68af26ac"
         ],
         "latitude": [
-          "42.5313"
+          "45.6544"
         ],
         "liaison-site": [
           "Plateau Reference Station"
         ],
         "longitude": [
-          "17.4647"
+          "5.8213"
         ],
         "planet": [
           "Nacre"
@@ -123,7 +123,7 @@
       "description": "Coordinates timing advisories and service reporting with the Basin monitor.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Velkar Republic",
         "entity-type": [
@@ -136,13 +136,13 @@
           "d1346620-7683-58d8-9242-40051fd8ea8c"
         ],
         "latitude": [
-          "17.9992"
+          "8.9181"
         ],
         "liaison-site": [
           "Basin Timing Monitor"
         ],
         "longitude": [
-          "-9.5764"
+          "-23.18"
         ],
         "planet": [
           "Nacre"
@@ -169,5 +169,5 @@
       "value": "Velkar Orbital Liaison Office"
     }
   ],
-  "version": 1
+  "version": 2
 }

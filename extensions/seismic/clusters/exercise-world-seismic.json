@@ -13,7 +13,7 @@
       "description": "A reverse fault following the southern margin of Velkar’s inland basin.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Velkar Republic",
         "entity-type": [
@@ -52,7 +52,7 @@
       "description": "A normal fault across the Caelum plateau in the modeled continental rift.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -91,7 +91,7 @@
       "description": "A predominantly horizontal strike-slip fault that runs across the Thyros steppe.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Thyros Commonwealth",
         "entity-type": [
@@ -130,7 +130,7 @@
       "description": "An offshore thrust in Nacre’s fictional Sound forearc east of Orinthia. It is the source for the tabletop earthquake.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "seismic-fault"
@@ -171,7 +171,7 @@
       "description": "A normal fault in the seafloor beyond Neruva’s delta shelf.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "seismic-fault"
@@ -212,7 +212,7 @@
       "description": "Records ground motion in the Velkar basin.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Velkar Republic",
         "entity-type": [
@@ -225,10 +225,10 @@
           "Broadband seismometer"
         ],
         "latitude": [
-          "16"
+          "6.8919"
         ],
         "longitude": [
-          "-12"
+          "-26.2662"
         ],
         "map-id": [
           "S01"
@@ -257,7 +257,7 @@
       "description": "Records ground motion on the Caelum plateau.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -273,7 +273,7 @@
           "46"
         ],
         "longitude": [
-          "27"
+          "21"
         ],
         "map-id": [
           "S02"
@@ -302,7 +302,7 @@
       "description": "Records ground motion in the eastern steppe.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Thyros Commonwealth",
         "entity-type": [
@@ -318,7 +318,7 @@
           "10"
         ],
         "longitude": [
-          "63"
+          "56"
         ],
         "map-id": [
           "S03"
@@ -347,7 +347,7 @@
       "description": "Tracks earthquakes, deformation, and gas observations near Mount Vireth.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "entity-type": [
@@ -362,10 +362,10 @@
           "Gas sampler"
         ],
         "latitude": [
-          "65"
+          "66"
         ],
         "longitude": [
-          "84"
+          "74"
         ],
         "map-id": [
           "S04"
@@ -394,7 +394,7 @@
       "description": "Records seabed ground motion in the Sound forearc.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "seismic-monitoring-site"
@@ -441,7 +441,7 @@
       "description": "Records water levels from the Sound Harbor waterfront and provides the local observation used in the exercise.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "entity-type": [
@@ -454,10 +454,10 @@
           "Water-level gauge"
         ],
         "latitude": [
-          "48.1067"
+          "42.8859"
         ],
         "longitude": [
-          "77.9585"
+          "75.2239"
         ],
         "map-id": [
           "S06"
@@ -486,7 +486,7 @@
       "description": "Records seabed ground motion on the outer delta shelf.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "seismic-monitoring-site"
@@ -536,7 +536,7 @@
           "background"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "entity-type": [
@@ -546,10 +546,10 @@
           "6adf3620-ecc1-5ebc-bc39-beea48f08831"
         ],
         "latitude": [
-          "67"
+          "69"
         ],
         "longitude": [
-          "80"
+          "69"
         ],
         "map-id": [
           "V01"
@@ -584,7 +584,7 @@
       "description": "The simulated Mw 7.1 earthquake used in the Sound readiness exercise. The epicenter is placed on the schematic Sound Forearc Fault trace.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "depth-km": [
           "18"
@@ -651,5 +651,5 @@
       "value": "Sound offshore exercise earthquake"
     }
   ],
-  "version": 1
+  "version": 2
 }

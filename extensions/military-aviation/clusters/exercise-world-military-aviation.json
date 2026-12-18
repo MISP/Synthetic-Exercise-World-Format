@@ -111,7 +111,7 @@
           "NAC-MIL-MES"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -121,10 +121,10 @@
           "41711bf5-d46a-5e6c-8c53-9a3fe972f690"
         ],
         "latitude": [
-          "39.4648"
+          "42.6908"
         ],
         "longitude": [
-          "31.1246"
+          "19.8801"
         ],
         "planet": [
           "Nacre"
@@ -174,7 +174,7 @@
           "NAC-MIL-COR"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "entity-type": [
@@ -184,10 +184,10 @@
           "46daf5c1-7b9f-56bf-8a1b-fd162de8b6b5"
         ],
         "latitude": [
-          "-9.8781"
+          "-19.0142"
         ],
         "longitude": [
-          "-5.116"
+          "-21.1558"
         ],
         "planet": [
           "Nacre"
@@ -241,7 +241,7 @@
           "NAC-MIL-COP"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Brinax Collective",
         "entity-type": [
@@ -251,10 +251,10 @@
           "8a6b5411-9044-5185-ac39-6ad030d81376"
         ],
         "latitude": [
-          "-44.7248"
+          "-56.5157"
         ],
         "longitude": [
-          "52.0326"
+          "28.4138"
         ],
         "planet": [
           "Nacre"
@@ -308,7 +308,7 @@
           "NAC-MIL-SND"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "entity-type": [
@@ -318,10 +318,10 @@
           "11bb1437-26a7-57ee-8468-c55352ff1d45"
         ],
         "latitude": [
-          "46.1553"
+          "46.0964"
         ],
         "longitude": [
-          "70.1528"
+          "59.0923"
         ],
         "planet": [
           "Nacre"
@@ -364,7 +364,7 @@
       "description": "Radar reporting site supporting High Mesa Air Base. It shares availability and air traffic reports with North Control.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Caelum Protectorate",
         "entity-type": [
@@ -374,10 +374,10 @@
           "949ff91a-2d92-5a51-87ef-25fc1af9bf74"
         ],
         "latitude": [
-          "50.8945"
+          "53.737"
         ],
         "longitude": [
-          "28.3368"
+          "17.0109"
         ],
         "planet": [
           "Nacre"
@@ -407,7 +407,7 @@
       "description": "Radar reporting site supporting Corridor Support Airfield. It shares availability and air traffic reports with Continental Control.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Ilyndor",
         "entity-type": [
@@ -417,10 +417,10 @@
           "6e4bc029-7d9c-5e7f-9236-d472f7cf9fce"
         ],
         "latitude": [
-          "-4.3027"
+          "-15.5052"
         ],
         "longitude": [
-          "-17.6608"
+          "-33.2923"
         ],
         "planet": [
           "Nacre"
@@ -450,7 +450,7 @@
       "description": "Radar reporting site supporting Copper Shoal Air Base. It shares availability and air traffic reports with Coastal Control.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Brinax Collective",
         "entity-type": [
@@ -460,10 +460,10 @@
           "fb926018-32a1-5126-9429-11a4476159a7"
         ],
         "latitude": [
-          "-36.3616"
+          "-47.6187"
         ],
         "longitude": [
-          "41.7179"
+          "17.5721"
         ],
         "planet": [
           "Nacre"
@@ -493,7 +493,7 @@
       "description": "Radar reporting site supporting Sound Rescue Field. It shares availability and air traffic reports with North Control.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "entity-type": [
@@ -503,10 +503,10 @@
           "00236d80-5ba5-5980-bf70-c9565eb72462"
         ],
         "latitude": [
-          "65.9482"
+          "69.0845"
         ],
         "longitude": [
-          "80.4674"
+          "70.7463"
         ],
         "planet": [
           "Nacre"
@@ -536,7 +536,7 @@
       "description": "Bulk aviation kerosene terminal in Velkar Republic.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Velkar Republic",
         "entity-type": [
@@ -549,10 +549,10 @@
           "7446b0c9-2116-5b97-bb91-e236012bf18e"
         ],
         "latitude": [
-          "18.8355"
+          "9.7657"
         ],
         "longitude": [
-          "-12.9216"
+          "-27.4397"
         ],
         "planet": [
           "Nacre"
@@ -575,7 +575,7 @@
       "description": "Bulk aviation kerosene terminal in Brinax Collective.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Brinax Collective",
         "entity-type": [
@@ -588,10 +588,10 @@
           "6cfb4f82-7f97-5db5-ba18-7b6d4539fc60"
         ],
         "latitude": [
-          "-45.8399"
+          "-58.7234"
         ],
         "longitude": [
-          "62.9047"
+          "49.5"
         ],
         "planet": [
           "Nacre"
@@ -618,7 +618,7 @@
       "description": "Aviation kerosene supply from North Basin Fuel Terminal to High Mesa Air Base.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "aviation-fuel-pipeline"
@@ -653,7 +653,7 @@
       "description": "Aviation kerosene supply from Brinax Fuel Terminal to Copper Shoal Air Base.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "aviation-fuel-pipeline"
@@ -688,7 +688,7 @@
       "description": "Aviation kerosene supply from Brinax Fuel Terminal to Corridor Support Airfield.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "aviation-fuel-pipeline"
@@ -727,7 +727,7 @@
           "maintenance stores"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "military-logistics-route"
@@ -766,7 +766,7 @@
           "ground equipment"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "military-logistics-route"
@@ -805,7 +805,7 @@
           "aviation kerosene"
         ],
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "entity-type": [
           "military-logistics-route"
@@ -837,5 +837,5 @@
       "value": "Sound Stores Service"
     }
   ],
-  "version": 2
+  "version": 3
 }

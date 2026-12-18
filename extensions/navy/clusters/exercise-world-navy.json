@@ -13,7 +13,7 @@
       "description": "Coordinates island port liaison and maritime relief consignments departing Sound Harbor.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Orinthia",
         "entity-type": [
@@ -26,13 +26,13 @@
           "ac0920a9-1b8f-544a-91ff-90c2221d80f9"
         ],
         "latitude": [
-          "48.1067"
+          "42.8859"
         ],
         "liaison-site": [
           "Sound Harbor"
         ],
         "longitude": [
-          "77.9585"
+          "75.2239"
         ],
         "planet": [
           "Nacre"
@@ -62,7 +62,7 @@
       "description": "Coordinates terminal access and receiving arrangements for maritime relief cargo.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Brinax Collective",
         "entity-type": [
@@ -75,13 +75,13 @@
           "498553df-c9fb-5b9f-8694-38851604379e"
         ],
         "latitude": [
-          "-43.8885"
+          "-47.6596"
         ],
         "liaison-site": [
           "Coast Terminal"
         ],
         "longitude": [
-          "65.4137"
+          "61.791"
         ],
         "planet": [
           "Nacre"
@@ -107,7 +107,7 @@
       "description": "Maintains fleet administration and liaises with Delta Port on incoming relief manifests.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Neruva Federation",
         "entity-type": [
@@ -120,13 +120,13 @@
           "74800ce5-12f6-58bd-ad38-9b3892b76b47"
         ],
         "latitude": [
-          "-25.4894"
+          "-26.6434"
         ],
         "liaison-site": [
           "Delta Port"
         ],
         "longitude": [
-          "85.4854"
+          "64.9254"
         ],
         "planet": [
           "Nacre"
@@ -156,7 +156,7 @@
       "description": "Coordinates cold-chain and port availability updates for northern supply services.",
       "meta": {
         "coordinate-reference": [
-          "nacre-atlas-v1"
+          "nacre-atlas-v2"
         ],
         "country": "Soreth Dominion",
         "entity-type": [
@@ -169,13 +169,13 @@
           "61f36f5a-ea92-57c1-bc31-a8dddadf6586"
         ],
         "latitude": [
-          "76.8204"
+          "74.7887"
         ],
         "liaison-site": [
           "North Quay"
         ],
         "longitude": [
-          "17.4647"
+          "29.3431"
         ],
         "planet": [
           "Nacre"
@@ -198,5 +198,5 @@
       "value": "Soreth Northern Fleet"
     }
   ],
-  "version": 1
+  "version": 2
 }
