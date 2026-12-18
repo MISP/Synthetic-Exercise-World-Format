@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nacre · Compare threat actors</title>
+<link rel="stylesheet" href="../scripts/browser-footer.css">
 <style>
 *{box-sizing:border-box}
 body{margin:0;color:#183149;background:#f1f5f8;font:16px/1.5 system-ui,sans-serif}
@@ -99,6 +100,18 @@ details{margin-bottom:16px}
 <footer>Sources · Nacre extensions and MISP Galaxy 779b780 · MITRE ATT&amp;CK® for Enterprise. Exact target UUIDs and technique IDs only. The CSV includes all matches for visible rows and marks selected actors.</footer>
 </section>
 </main>
+<footer class="nacre-footer">
+  <div class="nacre-context">
+    <strong>Threat actors</strong>
+    <span>Compare techniques and targets across fictional actor profiles. Shared techniques alone cannot establish attribution.</span>
+    <a data-book="extensions/threat-actors/index.html" href="https://misp.github.io/Synthetic-Exercise-World-Format/extensions/threat-actors/index.html">Read the guide</a>
+  </div>
+  <div class="nacre-project">
+    <a href="https://github.com/MISP/Synthetic-Exercise-World-Format">Synthetic Exercise World on GitHub</a>
+    <span>Fictional exercise data · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>
+  </div>
+</footer>
+<script src="../scripts/browser-footer.js"></script>
 <script type="application/json" id="data"><!-- DATA --></script>
 <script>
 const el = id => document.getElementById(id);

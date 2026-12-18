@@ -94,6 +94,9 @@ jobs:
           grep -Fq 'explorer.html?extension=microelectronics' _site/relationships/index.html
           cmp relationships/explorer.html _site/relationships/explorer.html
           grep -Fq 'href="atlas.html"' _site/geography/index.html
+          cmp scripts/browser-footer.css _site/scripts/browser-footer.css
+          test -s _site/scripts/browser-footer.js
+          cmp images/planet_nacre_official_map.png _site/images/planet_nacre_official_map.png
           cmp images/planet_nacre_rotation.mp4 _site/images/planet_nacre_rotation.mp4
           cmp geography/atlas.html _site/geography/atlas.html
           cmp geography/nacre.geojson _site/geography/nacre.geojson

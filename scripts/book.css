@@ -15,3 +15,21 @@ main a,
 .pagination-link {
   overflow-wrap: anywhere;
 }
+
+/* Keep tool links together and give the book footer room to wrap on phones. */
+.nav-footer .footer-items {
+  flex-wrap: wrap;
+  justify-content: center;
+  row-gap: .4rem;
+  padding-inline: 0;
+}
+.nav-footer a { text-underline-offset: .15em; }
+@media (max-width: 1100px) {
+  .nav-footer .nav-footer-left,
+  .nav-footer .nav-footer-center,
+  .nav-footer .nav-footer-right {
+    flex: 1 1 100%;
+    margin: .25rem auto;
+    text-align: center;
+  }
+}
