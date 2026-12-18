@@ -1,0 +1,170 @@
+{
+  "collections": {
+    "exercise-world-agriculture": {
+      "name": "Agriculture",
+      "url": "../extensions/agriculture/clusters/exercise-world-agriculture.json"
+    },
+    "exercise-world-air-force": {
+      "name": "Air force",
+      "url": "../extensions/air-force/clusters/exercise-world-air-force.json"
+    },
+    "exercise-world-arms-manufacturers": {
+      "name": "Arms manufacturers",
+      "url": "../extensions/arms-manufacturers/clusters/exercise-world-arms-manufacturers.json"
+    },
+    "exercise-world-army": {
+      "name": "Army",
+      "url": "../extensions/army/clusters/exercise-world-army.json"
+    },
+    "exercise-world-attribution-assessments": {
+      "name": "Attribution",
+      "url": "../extensions/attribution-assessments/clusters/exercise-world-attribution-assessments.json"
+    },
+    "exercise-world-aviation": {
+      "name": "Aviation",
+      "url": "../extensions/aviation/clusters/exercise-world-aviation.json"
+    },
+    "exercise-world-campaigns": {
+      "name": "Campaigns",
+      "url": "../extensions/campaigns/clusters/exercise-world-campaigns.json"
+    },
+    "exercise-world-chemical-industry": {
+      "name": "Chemical industry",
+      "url": "../extensions/chemical-industry/clusters/exercise-world-chemical-industry.json"
+    },
+    "exercise-world-civil-humanitarian": {
+      "name": "Civil & humanitarian",
+      "url": "../extensions/civil-humanitarian/clusters/exercise-world-civil-humanitarian.json"
+    },
+    "exercise-world-coast-guard": {
+      "name": "Coast guard",
+      "url": "../extensions/coast-guard/clusters/exercise-world-coast-guard.json"
+    },
+    "exercise-world-communities": {
+      "name": "Communities",
+      "url": "../extensions/communities/clusters/exercise-world-communities.json"
+    },
+    "exercise-world-country-flags": {
+      "name": "Country flags",
+      "url": "../extensions/country-flags/clusters/exercise-world-country-flags.json"
+    },
+    "exercise-world-cti-reports": {
+      "name": "CTI reports",
+      "url": "../extensions/cti-reports/clusters/exercise-world-cti-reports.json"
+    },
+    "exercise-world-cyber-incidents": {
+      "name": "Cyber incidents",
+      "url": "../extensions/cyber-incidents/clusters/exercise-world-cyber-incidents.json"
+    },
+    "exercise-world-datacenters": {
+      "name": "Data centers",
+      "url": "../extensions/datacenters/clusters/exercise-world-datacenters.json"
+    },
+    "exercise-world-electricity": {
+      "name": "Electricity",
+      "url": "../extensions/electricity/clusters/exercise-world-electricity.json"
+    },
+    "exercise-world-illicit-drugs": {
+      "name": "Illicit drugs",
+      "url": "../extensions/illicit-drugs/clusters/exercise-world-illicit-drugs.json"
+    },
+    "exercise-world-licit-drugs": {
+      "name": "Licit drugs",
+      "url": "../extensions/licit-drugs/clusters/exercise-world-licit-drugs.json"
+    },
+    "exercise-world-malware-tools": {
+      "name": "Malware & tools",
+      "url": "../extensions/malware-tools/clusters/exercise-world-malware-tools.json"
+    },
+    "exercise-world-marines": {
+      "name": "Marines",
+      "url": "../extensions/marines/clusters/exercise-world-marines.json"
+    },
+    "exercise-world-media": {
+      "name": "Media",
+      "url": "../extensions/media/clusters/exercise-world-media.json"
+    },
+    "exercise-world-microelectronics": {
+      "name": "Microelectronics",
+      "url": "../extensions/microelectronics/clusters/exercise-world-microelectronics.json"
+    },
+    "exercise-world-military-aviation": {
+      "name": "Military aviation",
+      "url": "../extensions/military-aviation/clusters/exercise-world-military-aviation.json"
+    },
+    "exercise-world-navy": {
+      "name": "Navy",
+      "url": "../extensions/navy/clusters/exercise-world-navy.json"
+    },
+    "exercise-world-nuclear-arsenals": {
+      "name": "Nuclear arsenals",
+      "url": "../extensions/nuclear-arsenals/clusters/exercise-world-nuclear-arsenals.json"
+    },
+    "exercise-world-oil-refining": {
+      "name": "Oil refining",
+      "url": "../extensions/oil-refining/clusters/exercise-world-oil-refining.json"
+    },
+    "exercise-world-response-teams": {
+      "name": "Response teams",
+      "url": "../extensions/response-teams/clusters/exercise-world-response-teams.json"
+    },
+    "exercise-world-satellite-communications": {
+      "name": "Satellite communications",
+      "url": "../extensions/satellite-communications/clusters/exercise-world-satellite-communications.json"
+    },
+    "exercise-world-satellite-navigation": {
+      "name": "Satellite navigation",
+      "url": "../extensions/satellite-navigation/clusters/exercise-world-satellite-navigation.json"
+    },
+    "exercise-world-seismic": {
+      "name": "Seismic",
+      "url": "../extensions/seismic/clusters/exercise-world-seismic.json"
+    },
+    "exercise-world-social-media": {
+      "name": "Social media",
+      "url": "../extensions/social-media/clusters/exercise-world-social-media.json"
+    },
+    "exercise-world-social-posts": {
+      "name": "Social posts",
+      "url": "../extensions/social-posts/clusters/exercise-world-social-posts.json"
+    },
+    "exercise-world-space-force": {
+      "name": "Space force",
+      "url": "../extensions/space-force/clusters/exercise-world-space-force.json"
+    },
+    "exercise-world-telecom": {
+      "name": "Telecom",
+      "url": "../extensions/telecom/clusters/exercise-world-telecom.json"
+    },
+    "exercise-world-threat-actors": {
+      "name": "Threat actors",
+      "url": "../extensions/threat-actors/clusters/exercise-world-threat-actors.json"
+    },
+    "exercise-world-transport": {
+      "name": "Transport",
+      "url": "../extensions/transport/clusters/exercise-world-transport.json"
+    },
+    "exercise-world-veyra": {
+      "name": "Veyra",
+      "url": "../clusters/exercise-world-veyra.json"
+    },
+    "exercise-world-vulnerabilities": {
+      "name": "Vulnerabilities",
+      "url": "../extensions/vulnerabilities/clusters/exercise-world-vulnerabilities.json"
+    },
+    "exercise-world-water-supply": {
+      "name": "Water supply",
+      "url": "../extensions/water-supply/clusters/exercise-world-water-supply.json"
+    },
+    "exercise-world": {
+      "name": "Base world",
+      "url": "world.json"
+    },
+    "mitre-attack-pattern": {
+      "name": "MITRE ATT&CK",
+      "url": "attack.json"
+    }
+  },
+  "records": 1301,
+  "relationships": 6459
+}

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nacre · Relationship browser</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="vendor/pivotick/pivotick.css">
+<style>
+body{margin:0;color:#17364a;background:#edf3f6;font:14px/1.45 system-ui,sans-serif}
+main{height:100vh;height:100dvh;display:flex;flex-direction:column}
+#mast,#controls,dialog footer,#stats{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#mast{color:white;background:#102939;padding:11px 20px;gap:18px}
+#mast svg{color:#7ce6ca}
+#mast h1{font-size:18px;letter-spacing:-.3px;font-weight:600;margin:0 auto 0 -7px}
+#mast h1 span{color:#90e6d3;margin-right:12px;padding-right:14px;border-right:1px solid #536a7b}
+#mast a,#mast button{color:#b4efe5;background:none;border:none;font:inherit;cursor:pointer;padding:0}
+#mast :is(a,button):hover{text-decoration:underline;color:white}
+#controls{margin:0;padding:10px 18px;border:0;border-bottom:1px solid #ccdbe3;background:white;min-width:0}
+#controls :is(button,select),dialog button,dialog input[type=search]{border:1px solid #acc1cf;border-radius:6px;color:inherit;background:white;font:inherit;font-weight:550;padding:7px 10px;min-height:36px;max-width:100%;cursor:pointer}
+#controls label,dialog label{display:flex;align-items:center;gap:6px;cursor:pointer}
+#controls input,dialog input{accent-color:#077368;width:16px;height:16px}
+#controls button:hover,dialog button:hover{background:#e8f6f4}
+#controls #download,dialog button.primary{background:#087567;color:white;border:1px solid #076458}
+#controls #download:hover,dialog button.primary:hover{background:#07584f}
+#controls #download{margin-left:auto}
+#choose{display:flex;align-items:center;gap:12px}
+#choose span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:30vw}
+#stats{background:#eff5f8;border-bottom:1px solid #d5e0e7;padding:6px 20px;font-variant-numeric:tabular-nums;font-size:13px}
+#stats small{margin-left:auto;font-size:inherit;color:#456376}
+#graph{position:relative;flex:1;min-height:420px;overflow:hidden;background:white}
+#message{margin:3rem auto;max-width:40rem;padding:1rem}
+dialog{max-width:min(38rem,88vw);padding:20px;border:none;color:#18354a;border-radius:12px;box-shadow:0 12px 50px #00213a38}
+dialog::backdrop{background:#10293999}
+dialog h2{margin:0 0 8px;font-size:20px}
+dialog p{margin:8px 0 16px}
+dialog footer{margin-top:16px;justify-content:flex-end}
+dialog a{color:#036c65}
+#pick{width:44rem;max-width:86vw}
+#pick input[type=search]{width:100%;cursor:text}
+#choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:4px;max-height:48vh;overflow:auto;margin-top:12px}
+#choices label{padding:5px;border-radius:5px}
+#choices label:has(input:checked){background:#e1f4ef}
+#choices label[hidden]{display:none}
+#choices small{margin-left:auto}
+#pick footer button:first-child{margin-right:auto}
+#save label{padding:5px 0}
+#save output{color:#a12915}
+@media(max-width:820px){
+  #mast,#controls,#stats{padding:8px;gap:7px}#mast h1{font-size:16px;margin:0 auto 0 0}
+  #mast h1 span{padding-right:7px;margin-right:6px}#mast svg,#stats small{display:none}
+  #controls{font-size:13px}#controls :is(button,select){padding:6px}#choose span{max-width:53vw}
+  #mast a{display:none}#stats{font-size:12px}
+}
+</style>
+<main>
+<header id="mast">
+<svg width="26" height="26" viewBox="0 0 26 26" fill="currentColor" aria-hidden="true">
+<path d="M5 6L20 12L9 21Z" stroke="currentColor" stroke-width="1.75" fill="none"/>
+<circle cx="5" cy="6" r="4"/><circle cx="20" cy="12" r="5"/><circle cx="9" cy="21" r="3.5"/>
+</svg>
+<h1><span>Nacre</span>Relationship browser</h1>
+<a id="explorer" href="explorer.html">Explorer</a><a href="../geography/atlas.html">Atlas</a>
+<button id="help">How to use</button>
+</header>
+<fieldset id="controls" disabled aria-label="Graph scope">
+<button id="choose"><span>All collections</span> ▾</button>
+<select aria-label="Relationship scope" id="scope">
+<option value="links">Include neighbours</option>
+<option value="inside">Within selection</option>
+<option value="in">Incoming only</option>
+<option value="out">Outgoing only</option>
+</select>
+<label><input id="geo" type="checkbox"> Atlas links</label>
+<label><input id="fold" type="checkbox"><span id="fold-label">Group by collection</span></label>
+<button id="reset">Reset</button>
+<button id="download">↓ Download graph</button>
+</fieldset>
+<div id="stats"><b id="totals" aria-live="polite">Loading collections…</b>
+<small>Double-click a group to open it. Select a record for details.</small></div>
+<div id="graph"><p id="message" role="status">Loading Nacre…</p></div>
+</main>
+<dialog id="pick">
+<h2>Choose collections</h2>
+<p>Select one or more collections. Changing the scope starts a fresh graph. Download any edits first.</p>
+<input type="search" id="find" placeholder="Find an extension or collection" aria-label="Find a collection">
+<div id="choices"></div>
+<footer><button id="clear">Clear selection</button><button data-close>Cancel</button><button id="apply" class="primary">Show all</button></footer>
+</dialog>
+<dialog id="save">
+<h2>Download graph</h2>
+<p id="selection"></p>
+<form id="formats">
+<label><input name="format" type="radio" value="svg" checked> SVG · Editable picture</label>
+<label><input name="format" type="radio" value="png"> PNG · High-resolution image</label>
+<label><input name="format" type="radio" value="jpeg"> JPEG · Compressed image</label>
+<label><input name="area" type="checkbox"> Capture only the current viewport for images</label>
+<hr>
+<label><input name="format" type="radio" value="json"> JSON · Pivotick nodes, edges and notes</label>
+<label><input name="format" type="radio" value="graphml"> GraphML · Directed network for graph tools</label>
+<p>Images preserve the drawing. Data files include the filtered records inside groups, even when folded. Each relationship keeps its direction and type.</p>
+<output role="alert"></output>
+<footer><button type="button" data-close>Cancel</button><button class="primary">Download</button></footer>
+</form>
+</dialog>
+<dialog id="guide">
+<h2>Explore Nacre with Pivotick</h2>
+<p>Choose a collection to see its records and direct neighbours. Choose several and use <b>Within selection</b> to see just their internal and mutual links. Incoming and outgoing show crossings of that selection. Bookmark the URL to reopen the scope.</p>
+<p>Select a group to list members or double-click to unfold it. Use <b>Simplify</b> to group similar neighbours, chains or communities. Search, filter by relationship, inspect the table or adjust the layout in Physics.</p>
+<p>Press <b>P</b> with a record selected to follow incoming or outgoing links beyond the initial scope. Review the results before adding them. Notes and edits are local. Resetting, changing scope or leaving clears them.</p>
+<p><b>Atlas links</b> adds map features and explicit geographic references. These have a separate layer. Some records contain exercise answers.</p>
+<a href="explorer.html">Explorer</a> · <a href="../geography/atlas.html">Atlas</a> · <a href="https://github.com/Pivotick/Pivotick">Pivotick 3.1.0</a> · <a href="vendor/pivotick/LICENSE.txt">Licence</a>
+<footer><button class="primary" data-close>Got it</button></footer>
+</dialog>
+<script src="vendor/pivotick/pivotick.iife.js"></script>
+<script type="module" src="pivotick.js"></script>
+</html>

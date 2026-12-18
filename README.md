@@ -1,6 +1,6 @@
 # Synthetic Exercise World - A fictional dataset for cyber exercises and standards
 
-[Read online](https://misp.github.io/Synthetic-Exercise-World-Format/) · [Download PDF](https://misp.github.io/Synthetic-Exercise-World-Format/synthetic-exercise-world.pdf) · [Atlas](https://misp.github.io/Synthetic-Exercise-World-Format/geography/atlas.html) · [Explorer](https://misp.github.io/Synthetic-Exercise-World-Format/relationships/explorer.html) · [MISP exercises](#run-an-exercise-in-misp) · [World extensions](#world-extensions) · [Acknowledgements](acknowledgements/README.md)
+[Read online](https://misp.github.io/Synthetic-Exercise-World-Format/) · [Download PDF](https://misp.github.io/Synthetic-Exercise-World-Format/synthetic-exercise-world.pdf) · [Atlas](https://misp.github.io/Synthetic-Exercise-World-Format/geography/atlas.html) · [Pivotick](https://misp.github.io/Synthetic-Exercise-World-Format/relationships/pivotick.html) · [Explorer](https://misp.github.io/Synthetic-Exercise-World-Format/relationships/explorer.html) · [MISP exercises](#run-an-exercise-in-misp) · [World extensions](#world-extensions) · [Acknowledgements](acknowledgements/README.md)
 
 **Nacre** is a fictional planet with 10 countries, 30 companies and 20 threat actors. Use it to run cyber threat intelligence (CTI) exercises, write examples for standards or test how tools exchange data. Teams can work from the same records without naming real victims or attributing incidents to real countries. [Why use a synthetic world?](why-nacre/README.md)
 
@@ -212,10 +212,11 @@ references were verified against [MISP Galaxy revision `779b780`](https://github
 
 ## Extension relationships
 
-[Open the explorer](relationships/explorer.html) · [View the full graph](relationships/overview.svg) · [Read the relationship guide](relationships/README.md)
+[Browse Nacre in Pivotick](relationships/pivotick.html) · [Open the explorer](relationships/explorer.html) · [View the full graph](relationships/overview.svg) · [Read the relationship guide](relationships/README.md)
 
 The graph shows **3,850 direct references across 38 extensions**. Select a line to inspect its records. Choose an extension to see incoming, outgoing, internal and base-world links.
 
+- [Open social posts in Pivotick](relationships/pivotick.html?extension=social-posts) to follow relationships across collections, simplify the graph and download a view for an exercise.
 - [Compare actor targets](relationships/compare.html?view=targets) across 15 extensions. The [target matrix](relationships/actor-targets.svg) shows where actors share a target and where they target different records in the same sector.
 - [Explore microelectronics](relationships/explorer.html?extension=microelectronics) to trace 20 sites to utilities, transport and customers. The [site diagram](relationships/microelectronics.svg) shows 52 outgoing links, including 10 to terminals and six to freight routes.
 

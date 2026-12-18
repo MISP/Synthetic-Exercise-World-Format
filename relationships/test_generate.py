@@ -752,6 +752,28 @@ class RelationshipTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, reason):
                     generate.check_posts(entries, nodes, changed)
 
+    def test_pivotick_index(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        index = generate.pivotick_index(data)
+        self.assertEqual(index, generate.read(generate.HERE / "pivotick-index.json"))
+        self.assertEqual(set(index["collections"]), set(data["groups"]) | {generate.BASE, generate.ATTACK})
+        records, edges = {}, set()
+        for key, source in index["collections"].items():
+            cluster = generate.read(generate.HERE / source["url"])
+            self.assertEqual(cluster["type"], key)
+            for record in cluster["values"]:
+                uid = record["uuid"]
+                self.assertNotIn(uid, records)
+                records[uid] = key
+                for link in record.get("related", []):
+                    edges.add((uid, link["type"], link["dest-uuid"]))
+        self.assertEqual(len(records), index["records"])
+        self.assertEqual(len(edges), index["relationships"])
+        self.assertTrue(all(dst in records for _, _, dst in edges))
+        self.assertEqual({edge for edge in edges if records[edge[0]] != generate.BASE}, set(data["edges"]))
+        self.assertEqual(Counter(records.values())[generate.BASE], 60)
+        self.assertEqual(len(edges) - len(data["edges"]), 80)
+
     def test_all_published_outputs(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
         for filename, body in generate.render(data).items():

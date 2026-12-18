@@ -55,6 +55,7 @@ strong{display:inline-block;color:#10685f;background:#e1f4ef;border-radius:4px;p
 <section>
 <header>
 <h1>Trace relationships</h1>
+<a id="pivotick" href="pivotick.html">Open this collection in Pivotick ↗</a>
 <p id="hint">Select a count or line to see the records. Choose an extension to explore its suppliers, customers and other links.</p>
 <form>
 <label>Scope<select id="scope">
@@ -177,6 +178,8 @@ function sizeChart() {
 narrow.addEventListener('change', sizeChart);
 function changeView() {
   const key = focusSelect.value;
+  field('pivotick').href = 'pivotick.html' + (key ? '?extension=' + key.slice('exercise-world-'.length) : '');
+  field('pivotick').textContent = key ? 'Open ' + nameOf(key) + ' in Pivotick ↗' : 'Open all collections in Pivotick ↗';
   activeLinks = key ? links.filter(row => row.source === key || row.target === key) : links;
   graph.replaceChildren(views.get(key) || overview);
   sizeChart();

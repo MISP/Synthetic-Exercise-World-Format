@@ -1,8 +1,22 @@
 # Nacre extension relationships
 
-[Open the interactive explorer](explorer.html) · [View the full graph](overview.svg) · [Browse the inventory](#inventory)
+[Browse Nacre in Pivotick](pivotick.html) · [Open the interactive explorer](explorer.html) · [View the full graph](overview.svg) · [Browse the inventory](#inventory)
 
 Choose an extension to see its relationships in both directions. Select a total or a bar to list the matching records, then search by name, UUID or relationship type. **Reset** clears the filters for that extension. Choose **All extensions** to return to the full graph.
+
+## Explore Nacre with Pivotick
+
+[Open the whole world](pivotick.html) or [start with social posts](pivotick.html?extension=social-posts). The opening view groups 1,301 records by collection. It includes all 38 extensions, Veyra, the 60 [base records](world.json) and 35 referenced ATT&CK techniques. The 6,459 directed relationships include the 80 base-world links that the extension explorer leaves out. The [base collection](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json) comes from MISP Galaxy revision `779b780`.
+
+1. Choose one or more collections. **Include neighbours** keeps every selected record and its direct links in both directions. **Within selection** keeps links between the chosen records. **Incoming only** and **Outgoing only** show links crossing the selection boundary. Bookmark the URL to reuse this scope.
+2. The selected collections group records by type and the surrounding collections group by name. Select a group for the member list. Double-click to open it. Use **Simplify** to try shared neighbours, chains, degree, core or community grouping. Use **Filter Graph** to isolate a relationship type. The table, legend, search and sidebar work on the same records.
+3. Try [social posts and social media together](pivotick.html?extension=social-posts&extension=social-media&scope=inside). Search for PS-04-5. Select the post, press **P** and follow outgoing links. Review the additional relationships before adding the publishing company. Use undo to return to the previous graph.
+4. Turn on **Atlas links** for the 14 additional geographic features and explicit references from atlas properties and `geographic-feature-id`. These links keep the field names on a separate layer. Matching UUIDs share a node. No relationship is inferred from a similar name.
+5. Use **Download graph** for a fitted drawing or the current viewport in SVG, PNG or JPEG. JSON keeps Pivotick records, collection identifiers, coordinates and visible notes. GraphML preserves UUIDs and directed relationships for graph tools. Both data formats respect filters and include the members of folded groups. Images show the grouping as drawn.
+
+Changing scope or reloading starts a fresh local session. Edits and pivot results stay in the browser. Download your work before leaving. The graph includes exercise answers.
+
+For a local copy, serve the repository root with `python3 -m http.server --bind 127.0.0.1` and open `/relationships/pivotick.html`. The browser loads the published JSON files listed in `pivotick-index.json` and the atlas from the same site. Regenerate the index with the other relationship outputs. The browser uses [Pivotick 3.1.0](https://github.com/Pivotick/Pivotick) under its [MIT licence](vendor/pivotick/LICENSE.txt).
 
 ## Threat actors
 

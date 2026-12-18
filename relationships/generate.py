@@ -2084,6 +2084,45 @@ def post_views(data):
     return {"posts.svg": featured["chart"], "posts.html": html.replace("<!-- DATA -->", payload)}
 
 
+def pivotick_index(data):
+    """Point the browser at the same collections that Quarto publishes, including the full base."""
+    world = read(HERE / "world.json")
+    if world["type"] != BASE:
+        raise ValueError("world.json must contain the exercise world")
+    base = {}
+    links = set()
+    for entry in world["values"]:
+        uid = identifier(entry, "uuid", BASE)
+        if uid in base or data["nodes"].get(uid, {}).get("group", BASE) != BASE:
+            raise ValueError(f"{uid}: duplicate world UUID")
+        base[uid] = required(entry, "value", uid)
+        for link in entry.get("related", []):
+            edge = uid, required(link, "type", uid), identifier(link, "dest-uuid", uid)
+            if edge in links or edge[0] == edge[2]:
+                raise ValueError(f"{uid}: duplicate or self-referencing world link")
+            links.add(edge)
+    for uid, node in data["nodes"].items():
+        if node["group"] == BASE and base.get(uid) != node["value"]:
+            raise ValueError(f"{uid}: world.json does not match the audited base")
+    if any(dst not in base for _, _, dst in links):
+        raise ValueError("Unresolved world relationship")
+
+    sources = {}
+    for group, info in sorted(data["groups"].items()):
+        path = ROOT if info["scope"] == "root" else ROOT / "extensions" / group.removeprefix(PREFIX)
+        file = path / "clusters" / (group + ".json")
+        if not file.is_file():
+            raise ValueError(f"Missing browser collection {file}")
+        sources[group] = {"name": label(group), "url": "../" + file.relative_to(ROOT).as_posix()}
+    sources[BASE] = {"name": "Base world", "url": "world.json"}
+    sources[ATTACK] = {"name": "MITRE ATT&CK", "url": "attack.json"}
+    return {
+        "collections": sources,
+        "records": len(base) + sum(n["group"] != BASE for n in data["nodes"].values()),
+        "relationships": len(links) + len(data["edges"]),
+    }
+
+
 def render(data):
     svg = overview(data)
     extensions, pairs = cross_links(data)
@@ -2144,6 +2183,7 @@ def main():
         print(f"{len(extensions)} extensions, {len(pairs)} directed pairs, "
               f"{sum(sum(v.values()) for v in pairs.values())} cross-extension relationships")
         outputs = {args.output_dir / name: body for name, body in render(data).items()}
+        outputs[args.output_dir / "pivotick-index.json"] = json.dumps(pivotick_index(data), indent=2) + "\n"
         if args.json:
             if args.json.resolve() in {path.resolve() for path in [*outputs, args.base_cluster, args.attack_cluster]}:
                 raise ValueError("Choose a separate path for --json")

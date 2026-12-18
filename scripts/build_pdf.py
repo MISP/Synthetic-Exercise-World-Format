@@ -24,7 +24,7 @@ RELATIONSHIP_PAGES = (
     "relationships/explorer.html", "relationships/compare.html", "relationships/campaigns.html",
     "relationships/incidents.html", "relationships/reports.html", "relationships/attribution.html", "relationships/sharing.html",
     "relationships/vulnerabilities.html", "relationships/media.html", "relationships/social.html",
-    "relationships/posts.html",
+    "relationships/posts.html", "relationships/pivotick.html",
 )
 PDF_NAME = "synthetic-exercise-world.pdf"
 PANDOC_READER = "markdown+gfm_auto_identifiers+autolink_bare_uris-blank_before_header"
@@ -97,6 +97,11 @@ def prepare_chapters(work, readme, revision, *, resources=None):
     section_ids = {}
     for source, slug in chapters.items():
         markdown = readme if source == source_root else (ROOT / source).read_text(encoding="utf-8")
+        if website and source in guides:
+            title, body = markdown.split("\n", 1)
+            extension = Path(source).parent.name
+            link = f"[Open in Pivotick](../../relationships/pivotick.html?extension={extension})"
+            markdown = f"{title}\n\n{link}\n\n{body}"
         document = json.loads(pandoc(THUMBNAIL.sub(native_thumbnail, markdown), PANDOC_READER, "json"))
         headers = [node for node in nodes(document) if node["t"] == "Header"]
         if not headers or headers[0]["c"][0] != 1:
@@ -226,6 +231,8 @@ def build_site(work, readme, revision, title, subtitle, pdf):
         "galaxies/*.json", "misp-exercise/examples/*", "misp-exercise/figures/*",
         "geography/atlas.html", "geography/nacre.geojson", "geography/country-codes.json", "relationships/*.svg",
         *RELATIONSHIP_PAGES,
+        "relationships/pivotick.js", "relationships/pivotick-index.json", "relationships/world.json",
+        "relationships/vendor/pivotick/*",
         "relationships/base.json", "relationships/attack.json", "relationships/report-discrepancies.json",
     ]
     resources = sorted(path.relative_to(ROOT).as_posix() for pattern in patterns

@@ -1,0 +1,3 @@
+# Keep the published Pivotick bundles byte-identical across checkouts.
+relationships/vendor/pivotick/*.js -text -diff linguist-vendored
+relationships/vendor/pivotick/*.css -text -diff linguist-vendored

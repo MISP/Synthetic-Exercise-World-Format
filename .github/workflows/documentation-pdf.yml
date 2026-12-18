@@ -71,6 +71,10 @@ jobs:
           cmp relationships/reports.svg _site/relationships/reports.svg
           cmp relationships/attribution.html _site/relationships/attribution.html
           cmp relationships/attribution.svg _site/relationships/attribution.svg
+          for file in pivotick.html pivotick.js pivotick-index.json world.json vendor/pivotick/{pivotick.css,pivotick.iife.js,LICENSE.txt}; do
+            cmp "relationships/$file" "_site/relationships/$file"
+          done
+          grep -Fq 'relationships/pivotick.html' _site/index.html
           cmp relationships/posts.html _site/relationships/posts.html
           cmp relationships/posts.svg _site/relationships/posts.svg
           cmp relationships/social.html _site/relationships/social.html
