@@ -22,15 +22,17 @@ Use the [attribution history](../../relationships/attribution.html) to compare [
 
 ## Targeted extensions
 
-[Open the interactive target matrix](../../relationships/compare.html?view=targets). Each profile names eight records across its two campaigns, including one government record and one financial institution. Across 29 extensions, **86 records are unique to one actor** and **36 are shared**. The 160 assignments are fictional. They describe the subject of an exercise report. They establish neither an incident nor the use of a particular technique against a target.
+[Open the interactive target matrix](../../relationships/compare.html?view=targets). Each profile names ten records across its two campaigns, including one government record, one financial institution and two DNS records. Across 30 extensions, **114 records are unique to one actor** and **42 are shared**. The 200 assignments are fictional. They describe the subject of an exercise report. They establish neither an incident nor the use of a particular technique against a target.
 
-[![Target matrix for TA-700 through TA-719 showing unique and shared records in 29 extensions](../../relationships/actor-targets.svg)](../../relationships/actor-targets.svg)
+[![Target matrix for TA-700 through TA-719 showing unique and shared records in 30 extensions](../../relationships/actor-targets.svg)](../../relationships/actor-targets.svg)
 
 A column represents one actor. Each letter represents one record in the extension named on that row. **U** means only this actor names that record. **S** means at least two actors name the same UUID. For example, TA-706 and TA-716 both name microelectronics records, but they name different manufacturers. Both name the same data center, Corridor Exchange Hall. Blank cells mean the roster makes no assignment.
 
 The pinned base world already gives each actor three company targets. Those relationships remain on the original actor. The extension adds independent `targets` links to specific exercise records. Ownership, operation and proximity never create a link automatically. For example, the telecom record for BlueBridge Networks has its own UUID, distinct from the base company with that name.
 
 The [social media exercise](../social-media/README.md) adds four incoming account attributions. Compare TA-709 and TA-719 in the [account review](../../relationships/social.html?case=SR-09) to see why a shared codename cannot identify a profile. These findings leave the existing target assignments unchanged.
+
+**DNS exercise.** Select the DNS row for TA-701 and TA-711. Both profiles name RI-01, the Pearl instance at Basin. The second campaign for TA-701 names the HelixCore Bank service, while TA-711 names its parent zone. A shared facility and a shared DNS dependency can explain overlapping evidence. What would distinguish the two reporting windows?
 
 ### Target register
 
@@ -47,6 +49,14 @@ The numbers in parentheses are TA numbers. Follow an extension name to load its 
 | [Civil and humanitarian](../civil-humanitarian/README.md#misp-galaxy) | 4 | Orchard Learning Center (709) · Quenari Relief Store (719) · Sound Community Hospital (702, 712) |
 | [Coast guard](../coast-guard/README.md#misp-galaxy) | 1 | Brinax Maritime Safety Guard (707) |
 | [Data centers](../datacenters/README.md#misp-galaxy) | 15 | Basin Compute Campus (701, 711) · Corridor Exchange Hall (706, 716) · Delta Cloud Campus (704) · Equator Media Vault (709, 719) · Plateau Colocation (703, 713) · Sound Research Vault (702, 712) · Steppe Edge Room (705, 715) · Tideport Colocation (707, 717) |
+| [DNS](../dns/README.md) | 12 | DN-01-B (700) · DN-01-G (700) · DN-04-G (702, 712) · DN-05-B (701) · DN-06-B (715) · DN-07-B (706) · DN-07-G (716) · DN-08-G (714) · DN-09-B (717) · DN-09-G (707) · DN-10-G (709) |
+| [DNS](../dns/README.md) | 1 | DT-01 (710) |
+| [DNS](../dns/README.md) | 3 | DZ-02 (718) · DZ-03 (713) · DZ-05 (711) |
+| [DNS](../dns/README.md) | 3 | LM-02 (708) · LM-06 (705, 715) |
+| [DNS](../dns/README.md) | 2 | NR-01 (710) · NR-02 (718) |
+| [DNS](../dns/README.md) | 2 | NS-03-B (713) · NS-09-B (707) |
+| [DNS](../dns/README.md) | 5 | RC-02 (708) · RC-03 (703) · RC-06 (705) · RC-08 (714) · RC-10 (719) |
+| [DNS](../dns/README.md) | 12 | RI-01 (701, 711) · RI-02 (704) · RI-03 (703) · RI-04 (717) · RI-05 (706, 716) · RI-06 (702, 712) · RI-07 (709, 719) · RI-08 (704) |
 | [Electricity](../electricity/README.md#misp-galaxy) | 2 | Northwind Farms (700, 710) |
 | [Financial institutions](../financial-institutions/README.md#misp-galaxy) | 6 | Asterin Financial Authority (700) · Brinax Financial Authority (707) · Caelum Financial Authority (703) · Estuary Switch (714) · HelixForge Settlement (711) · Neruva Financial Authority (704) |
 | [Financial institutions](../financial-institutions/README.md#misp-galaxy) | 9 | North Gate Bank (710) · Orchard Bank (709, 719) · Orinthia Financial Authority (702) · Plateau Custody Bank (713) · RidgePay (706, 708, 716) · Soreth Financial Authority (718) |
@@ -87,7 +97,7 @@ An exercise report names Aurora Cold Store and “Sable Hydra”. A second repor
 3. Tick technique IDs. The candidate list shows every actor matching **all** ticked clues. Changing filters keeps the clues. Use **Clear clues** to start a new case.
 4. Choose **Download CSV** for a facilitator key. It contains every actor assignment for the visible techniques, including unselected actors. The selected actor and clue flags identify your choices. With all actors and techniques visible the file contains 140 data rows.
 
-In **Targets**, select a filled matrix cell to filter by actor and extension. Choose **All** to restore the full actor roster and extension list. The filters apply to exact target records. **Every selected actor** lists records common to all selected profiles. The clues stay active when you switch views. The target CSV includes the extension type, record UUID and actor name for each assignment. The unfiltered target export contains 160 rows.
+In **Targets**, select a filled matrix cell to filter by actor and extension. Choose **All** to restore the full actor roster and extension list. The filters apply to exact target records. **Every selected actor** lists records common to all selected profiles. The clues stay active when you switch views. The target CSV includes the extension type, record UUID and actor name for each assignment. The unfiltered target export contains 200 rows.
 
 The comparison uses exact IDs. Sibling sub-techniques count separately. A parent ID is never inferred. Missing assignments mean only that the exercise profile omits the technique.
 
@@ -174,7 +184,7 @@ The [criminal group register](../criminal-groups/README.md#group-register) disti
 
 Load the [base world](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json) and the [MITRE ATT&CK pattern collection](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/mitre-attack-pattern.json) from the same pinned MISP Galaxy revision. Import the [Galaxy definition](galaxies/exercise-world-threat-actors.json) and [cluster collection](clusters/exercise-world-threat-actors.json) under type `exercise-world-threat-actors`.
 
-Version 3 keeps the 20 profile UUIDs, 140 technique links and 80 original target links. It adds 80 target links from [campaigns version 2](../campaigns/README.md#reported-targets-without-incidents). Load the collections in the [target register](#target-register) to resolve the new `targets` links. Each destination is a cluster value UUID in the named extension.
+Version 4 keeps the 20 profile UUIDs, 140 technique links and 160 previous target links. It adds the 40 DNS assignments from [campaigns version 3](../campaigns/README.md#dns-observations). Load the collections in the [target register](#target-register) to resolve the new `targets` links. Each destination is a cluster value UUID in the named extension.
 
 Each profile has a distinct UUID. Follow `models-role-of` to the original actor UUID for its existing `targets` and `operates-from` relationships. Each `uses` link points directly to a `mitre-attack-pattern` UUID. The profile’s `meta.technique-id` list mirrors those destinations by external ID. The `mapping-status` field marks every assignment as synthetic.
 

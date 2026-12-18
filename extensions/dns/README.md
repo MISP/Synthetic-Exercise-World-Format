@@ -38,6 +38,12 @@ The Nacre Names Council approves root changes. Four operators independently serv
 
 The map uses the [data centers’](../datacenters/README.md) atlas coordinates. At Delta, C09 and C10 share `delta-entry` and the two instances depend on E07. Follow the feed to its [electricity distribution area](../electricity/README.md). A common dependency can explain simultaneous failures. Establish the outage scope separately for the local instances, remote peers, cached answers and applications.
 
+## Trace historical DNS observations
+
+The [actor profiles](../threat-actors/README.md) and [campaigns](../campaigns/README.md#dns-observations) identify reported targets. The [incident register](../cyber-incidents/README.md#dns-evidence) records observations separately from the two impact links. The [CTI reports](../cti-reports/README.md#trace-coverage-across-extensions) preserve the source of each observation.
+
+For example, compare [Blue Receipt](../../relationships/incidents.html?campaign=NC-02) with [Basin Ledger](../../relationships/incidents.html?campaign=NC-12). Both examine Pearl at Basin. Compare the desk, timing and peer observations before inferring a common cause. The four collections contribute 280 incoming links to 34 DNS records.
+
 ## Run a tabletop exercise
 
 Select an exercise and download the **player brief**. Give players the CSV, which contains the report, hypothesis, evidence and contacts. Keep the interactive page with the facilitator because the complete notes are embedded in it. The cases are independent of Nacre’s historical incident timeline.

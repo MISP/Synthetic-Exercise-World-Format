@@ -56,9 +56,10 @@ a{color:#096a61}
 <form id="filters">
 <label>Actor<select id="actor"><option value="">All actors</option></select></label>
 <label>Campaign<select id="campaign"><option value="">All campaigns</option></select></label>
-<label>Impact role<select id="role"><option value="">Either role</option><option value="target">Campaign target</option><option value="downstream">Secondary impact</option></select></label>
-<label>Affected extension<select id="extension"><option value="">All extensions</option></select></label>
-<label>Affected record<select id="target"><option value="">All records</option></select></label>
+<label>Record role<select id="role"><option value="">All roles</option><option value="target">Campaign target</option><option value="downstream">Secondary impact</option><option value="subject">DNS evidence</option></select></label>
+<label>Extension<select id="extension"><option value="">All extensions</option></select></label>
+<label>Record<select id="target"><option value="">All records</option></select></label>
+<label>DNS observation<select id="dns_status"><option value="">All observations</option></select></label>
 <label>Family or tool<select id="software"><option value="">All software</option></select></label>
 <label>Incident<input type="search" id="query" placeholder="ID, name or impact"></label>
 <label>Date basis<select id="date"><option value="occurred">Occurrence date</option><option value="reported">Report date</option></select></label>
@@ -72,7 +73,7 @@ a{color:#096a61}
 <div class="layout">
 <div>
 <div id="timeline"><!-- TIMELINE --></div>
-<p class="note">Each incident counts once. Secondary impact describes a consequence and does not establish a second compromise. The legend counts all incidents. Faded markers fall outside the filters. Select a marker or use the matching list to inspect an incident. The date cutoff filters a fixed exercise register. Assessments reflect the full review.</p>
+<p class="note">DNS observations describe service conditions. They do not establish cause or attribution. Each incident counts once. Secondary impact describes a consequence and does not establish a second compromise. The legend counts all incidents. Faded markers fall outside the filters. Select a marker or use the matching list to inspect an incident. The date cutoff filters a fixed exercise register. Assessments reflect the full review.</p>
 <p class="note"><a href="campaigns.html">Campaign timeline</a> · <a href="campaigns.html?view=software">Software matrix</a> · <a href="explorer.html?extension=cyber-incidents">Relationship explorer</a></p>
 </div>
 <aside>
@@ -105,7 +106,7 @@ let visible;
 // The role, extension and record filters must match the same end of the incident.
 function affected(row) {
   const role = el('role').value;
-  return [row.target, row.downstream].filter(record => !role || record === row[role]);
+  return [row.target, row.downstream, row.subject].filter(record => !role || record === row[role]);
 }
 function options(id, records) {
   const field = el(id), selected = field.value;
@@ -125,7 +126,7 @@ function inExtension(record) {
 for (const field of ['actor','campaign','software']) {
   options(field,new Map(rows.flatMap(r => r[field]).map(t => [t.uuid,t.name])));
 }
-for (const field of ['severity','confidence','status']) {
+for (const field of ['severity','confidence','status','dns_status']) {
   for (const value of [...new Set(rows.map(r => r[field]))].sort())
     el(field).add(new Option(value[0].toUpperCase()+value.slice(1),value));
 }
@@ -158,6 +159,8 @@ function select(code) {
     add(list,'dt',label);
     return add(list,'dd',text);
   }
+  detail('DNS evidence · '+row.dns_status,row.subject.name).title = row.subject.uuid;
+  add(list,'dd',row.observation);
   detail('Occurred / reported',row.occurred+' / '+row.reported);
   detail('Reporting delay',days(row)+(days(row) === 1 ? ' day' : ' days'));
   detail('Primary severity / recovery',row.severity+' · '+row.hours+' h');
@@ -172,10 +175,10 @@ function filter() {
   visible = rows.filter(r =>
     affected(r).some(t => inExtension(t) && (!el('target').value || t.uuid === el('target').value)) &&
     ['actor','campaign'].every(k => !el(k).value || r[k].uuid === el(k).value) &&
-    ['severity','confidence','status'].every(k => !el(k).value || r[k] === el(k).value) &&
+    ['severity','confidence','status','dns_status'].every(k => !el(k).value || r[k] === el(k).value) &&
     (!el('software').value || r.software.some(t => t.uuid === el('software').value)) &&
     (!el('until').value || r[date] <= el('until').value) &&
-    [r.value,r.summary,r.consequence,r.target.name,r.downstream.name].some(text => text.toLowerCase().includes(q)));
+    [r.value,r.summary,r.consequence,r.target.name,r.downstream.name,r.subject.name,r.observation].some(text => text.toLowerCase().includes(q)));
   visible.sort((a,b) => a[date].localeCompare(b[date]) || a.code.localeCompare(b.code));
   const codes = new Set(visible.map(r => r.code));
   el('basis').textContent = el('date').selectedOptions[0].text;
@@ -216,11 +219,11 @@ el('export').onclick = () => {
   const lines = [['incident','incident_uuid','occurred','reported','delay_days','severity','recovery_hours',
     'confidence','status','actor','actor_uuid','campaign','campaign_uuid','affected_record','target_uuid',
     'extension','software','software_uuids','summary','mapping',
-    'secondary_record','secondary_uuid','secondary_extension','secondary_impact']];
+    'secondary_record','secondary_uuid','secondary_extension','secondary_impact','dns_record','dns_uuid','dns_status','dns_observation']];
   for (const r of visible) lines.push([r.value,r.uuid,r.occurred,r.reported,days(r),r.severity,r.hours,
     r.confidence,r.status,r.actor.name,r.actor.uuid,r.campaign.name,r.campaign.uuid,r.target.name,r.target.uuid,
     r.target.extension,r.software.map(name).join(' | '),r.software.map(uuid).join(' | '),r.summary,'synthetic',
-    r.downstream.name,r.downstream.uuid,r.downstream.extension,r.consequence]);
+    r.downstream.name,r.downstream.uuid,r.downstream.extension,r.consequence,r.subject.name,r.subject.uuid,r.dns_status,r.observation]);
   const csv = lines.map(row => row.map(v => '"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n');
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
@@ -229,7 +232,14 @@ el('export').onclick = () => {
   setTimeout(() => URL.revokeObjectURL(a.href),1000);
 };
 updateRecords();
-const incidentCode = new URLSearchParams(location.search).get('incident');
+const params = new URLSearchParams(location.search);
+const incidentCode = params.get('incident');
+const campaign = rows.find(r => r.campaign.name.split(' ')[0] === params.get('campaign'));
+if (campaign) el('campaign').value = campaign.campaign.uuid;
+if (params.get('extension') === 'dns') {
+  el('extension').value = 'DNS';
+  updateRecords();
+}
 if (rows.some(r => r.code === incidentCode)) el('query').value = incidentCode;
 filter();
 </script>

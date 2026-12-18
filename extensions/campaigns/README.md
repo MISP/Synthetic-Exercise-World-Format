@@ -6,7 +6,7 @@ Two reports name Northwind Farms and the codename Obsidian Jackal. The dates ove
 
 [![Reporting windows for two fictional campaigns per Nacre actor in 2025](../../relationships/campaigns.svg)](../../relationships/campaigns.svg)
 
-This extension assigns **40 fictional campaigns** to the 20 [Nacre actor profiles](../threat-actors/README.md). Each campaign names four target records and four MITRE ATT&CK® techniques or sub-techniques. The dates, names and attributions belong to a fictional 2025 exercise calendar. They have no bearing on the attribution of other Nacre incidents.
+This extension assigns **40 fictional campaigns** to the 20 [Nacre actor profiles](../threat-actors/README.md). Each campaign names five target records and four MITRE ATT&CK® techniques or sub-techniques. The dates, names and attributions belong to a fictional 2025 exercise calendar. They have no bearing on the attribution of other Nacre incidents.
 
 ## Read the timeline
 
@@ -15,7 +15,7 @@ Each row shows one actor. The first and last reported dates are inclusive. A bar
 1. Select a bar or choose a record under **Matching campaigns**. The panel shows the actor, report summary, targets and technique IDs.
 2. Select **Pin for comparison**, then choose another campaign. The comparison checks exact target and technique UUIDs and the overlap between reporting windows. You can change filters while keeping the first campaign pinned.
 3. Choose a **Target extension** and **Incident coverage** to narrow the list of records. All three target filters apply to the same record. You can also filter by actor, technique, software, date or campaign name. **Reset** clears the filters and pin.
-4. **Download CSV** exports one row per matching campaign with all four targets. Read `targets`, `target_uuids`, `target_extensions` and `target_incident_counts` in the same order. A zero means the record appears only in campaign reporting for that window.
+4. **Download CSV** exports one row per matching campaign with all five targets. Read `targets`, `target_uuids`, `target_extensions`, `target_incident_counts` and `target_roles` in the same order. A zero means there was no primary incident at that target. The role distinguishes DNS evidence from targets that appear only in campaign reporting.
 
 Open the [software matrix](../../relationships/campaigns.html?view=software) to compare [malware families and tools](../malware-tools/README.md) by campaign. Each software record links back to the reporting campaigns and their attributed profiles.
 
@@ -29,9 +29,9 @@ The [attribution assessments](../attribution-assessments/README.md) distinguish 
 
 ## Campaign register
 
-NC-01 through NC-20 cover the first half of the exercise year. NC-21 through NC-40 cover the second half. Each actor’s two campaigns together cover all eight of its target records and all seven of its technique IDs. One technique recurs across the pair. The two sets of targets are disjoint.
+NC-01 through NC-20 cover the first half of the exercise year. NC-21 through NC-40 cover the second half. Each actor’s two campaigns together cover all ten of its target records and all seven of its technique IDs. One technique recurs across the pair. The two sets of targets are disjoint.
 
-The two half-year tables list the targets with recorded incidents. The [reported targets table](#reported-targets-without-incidents) lists the other two for each campaign. The technique IDs in each row form an unordered set. A campaign record makes no assertion about which technique applies to which individual target. See the [technique index](../threat-actors/README.md#technique-index) for names.
+The two half-year tables list the targets with recorded incidents. The [reported targets table](#reported-targets-without-incidents) lists two more for each campaign. The [DNS table](#dns-observations) lists the fifth. The technique IDs in each row form an unordered set. A campaign record makes no assertion about which technique applies to which individual target. See the [technique index](../threat-actors/README.md#technique-index) for names.
 
 ### January to June
 
@@ -130,6 +130,33 @@ Each report also names a government or financial record and one other record. Th
 | NC-39 | MO-02 · Soreth Prime Municipal Office | Soreth Northern Fleet |
 | NC-40 | BK-10 · Orchard Bank | SP-01 · Tidefolio |
 
+## DNS observations
+
+Each campaign names one [DNS infrastructure record](../dns/README.md) for all three cases. Select **DNS evidence** on the [campaign timeline](../../relationships/campaigns.html?extension=dns) to separate it from the two primary targets and the two targets marked **Reported only**. Follow an incident link below to compare the observations in that window. The DNS record identifies what the desk examined. A report of degraded service alone cannot establish cause or attribution.
+
+| Campaign | DNS record | Campaign | DNS record |
+|---|---|---|---|
+| [NC-01](../../relationships/incidents.html?campaign=NC-01) | DN-01-G · portal.asterin.test. | [NC-21](../../relationships/incidents.html?campaign=NC-21) | DN-01-B · bank.asterin.test. |
+| [NC-02](../../relationships/incidents.html?campaign=NC-02) | RI-01 · Pearl Root at Basin Compute Campus | [NC-22](../../relationships/incidents.html?campaign=NC-22) | DN-05-B · bank.velkar.test. |
+| [NC-03](../../relationships/incidents.html?campaign=NC-03) | DN-04-G · portal.orinthia.test. | [NC-23](../../relationships/incidents.html?campaign=NC-23) | RI-06 · Reef Root at Sound Research Vault |
+| [NC-04](../../relationships/incidents.html?campaign=NC-04) | RC-03 · Caelum validating resolver | [NC-24](../../relationships/incidents.html?campaign=NC-24) | RI-03 · Mica Root at Plateau Colocation |
+| [NC-05](../../relationships/incidents.html?campaign=NC-05) | RI-02 · Pearl Root at Delta Cloud Campus | [NC-25](../../relationships/incidents.html?campaign=NC-25) | RI-08 · Opal Root at Delta Cloud Campus |
+| [NC-06](../../relationships/incidents.html?campaign=NC-06) | LM-06 · Thyros signed local copy | [NC-26](../../relationships/incidents.html?campaign=NC-26) | RC-06 · Thyros validating resolver |
+| [NC-07](../../relationships/incidents.html?campaign=NC-07) | RI-05 · Reef Root at Corridor Exchange Hall | [NC-27](../../relationships/incidents.html?campaign=NC-27) | DN-07-B · bank.ilyndor.test. |
+| [NC-08](../../relationships/incidents.html?campaign=NC-08) | DN-09-G · portal.brinax.test. | [NC-28](../../relationships/incidents.html?campaign=NC-28) | NS-09-B · Brinax authority B |
+| [NC-09](../../relationships/incidents.html?campaign=NC-09) | LM-02 · Soreth signed local copy | [NC-29](../../relationships/incidents.html?campaign=NC-29) | RC-02 · Soreth validating resolver |
+| [NC-10](../../relationships/incidents.html?campaign=NC-10) | RI-07 · Opal Root at Equator Media Vault | [NC-30](../../relationships/incidents.html?campaign=NC-30) | DN-10-G · portal.quenari.test. |
+| [NC-11](../../relationships/incidents.html?campaign=NC-11) | NR-01 · Asterin Name Registry | [NC-31](../../relationships/incidents.html?campaign=NC-31) | DT-01 · Root trust anchor |
+| [NC-12](../../relationships/incidents.html?campaign=NC-12) | RI-01 · Pearl Root at Basin Compute Campus | [NC-32](../../relationships/incidents.html?campaign=NC-32) | DZ-05 · velkar.test. |
+| [NC-13](../../relationships/incidents.html?campaign=NC-13) | RI-06 · Reef Root at Sound Research Vault | [NC-33](../../relationships/incidents.html?campaign=NC-33) | DN-04-G · portal.orinthia.test. |
+| [NC-14](../../relationships/incidents.html?campaign=NC-14) | NS-03-B · Caelum authority B | [NC-34](../../relationships/incidents.html?campaign=NC-34) | DZ-03 · caelum.test. |
+| [NC-15](../../relationships/incidents.html?campaign=NC-15) | RC-08 · Neruva validating resolver | [NC-35](../../relationships/incidents.html?campaign=NC-35) | DN-08-G · portal.neruva.test. |
+| [NC-16](../../relationships/incidents.html?campaign=NC-16) | DN-06-B · bank.thyros.test. | [NC-36](../../relationships/incidents.html?campaign=NC-36) | LM-06 · Thyros signed local copy |
+| [NC-17](../../relationships/incidents.html?campaign=NC-17) | DN-07-G · portal.ilyndor.test. | [NC-37](../../relationships/incidents.html?campaign=NC-37) | RI-05 · Reef Root at Corridor Exchange Hall |
+| [NC-18](../../relationships/incidents.html?campaign=NC-18) | RI-04 · Mica Root at Tideport Colocation | [NC-38](../../relationships/incidents.html?campaign=NC-38) | DN-09-B · bank.brinax.test. |
+| [NC-19](../../relationships/incidents.html?campaign=NC-19) | DZ-02 · soreth.test. | [NC-39](../../relationships/incidents.html?campaign=NC-39) | NR-02 · Soreth Name Registry |
+| [NC-20](../../relationships/incidents.html?campaign=NC-20) | RC-10 · Quenari validating resolver | [NC-40](../../relationships/incidents.html?campaign=NC-40) | RI-07 · Opal Root at Equator Media Vault |
+
 ## Exercise case · Two roles for North Gate Bank
 
 Compare [financial reporting](../../relationships/campaigns.html?extension=financial-institutions) for NC-11 with the incidents in NC-21. Which report names North Gate Bank as a target? Which one documents a consequence for the bank?
@@ -146,15 +173,15 @@ An analyst proposes merging Slate Almanac and North Window. The reports share th
 
 ## MISP Galaxy
 
-Load the [threat actor extension](../threat-actors/README.md#misp-galaxy) version 3 and its [base world](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json) and [MITRE ATT&CK pattern collection](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/mitre-attack-pattern.json). Import the [Galaxy definition](galaxies/exercise-world-campaigns.json) and [cluster collection](clusters/exercise-world-campaigns.json) under type `exercise-world-campaigns`.
+Load the [threat actor extension](../threat-actors/README.md#misp-galaxy) version 4 and its [base world](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json) and [MITRE ATT&CK pattern collection](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/mitre-attack-pattern.json). Import the [Galaxy definition](galaxies/exercise-world-campaigns.json) and [cluster collection](clusters/exercise-world-campaigns.json) under type `exercise-world-campaigns`.
 
 | Relationship | Destination | Meaning |
 |---|---|---|
 | `attributed-to` | One threat actor profile | Follow the profile’s `models-role-of` link to the original actor. The full TA number distinguishes identical codenames. |
-| `targets` | Four extension records | Each UUID belongs to the actor’s target register. |
+| `targets` | Five extension records | Each UUID belongs to the actor’s target register. |
 | `uses` | Four ATT&CK patterns | Each UUID belongs to the actor’s technique set. The external IDs appear in `meta.technique-id`. |
 
-Version 2 adds 80 target links and retains the original 40 campaign UUIDs. Count incidents by following `part-of` back to the campaign and matching the primary `affects` UUID to a `targets` UUID. Relationship order has no meaning.
+Version 3 adds 40 DNS targets and retains the original 40 campaign UUIDs and 160 previous target links. Count incidents by following `part-of` back to the campaign and matching the primary `affects` UUID to a `targets` UUID. Relationship order has no meaning.
 
 Each campaign carries a stable UUID, `campaign-id`, `actor-id`, `primary-motivation`, `first-seen` and `last-seen`. The `mapping-status` field marks every campaign as synthetic. Campaigns have no single geographic position.
 

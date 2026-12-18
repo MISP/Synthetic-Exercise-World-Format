@@ -62,7 +62,7 @@ small{display:block;color:#4a6477}
 <form id="filters">
 <label>Actor<select id="actor"><option value="">All actors</option></select></label>
 <label>Target extension<select id="extension"><option value="">All extensions</option></select></label>
-<label>Incident coverage<select id="coverage"><option value="">All targets</option><option value="affected">With incidents</option><option value="reported">Reported only</option></select></label>
+<label>Incident coverage<select id="coverage"><option value="">All targets</option><option value="affected">With incidents</option><option value="dns">DNS evidence</option><option value="reported">Reported only</option></select></label>
 <label>Target record<select id="target"><option value="">All targets</option></select></label>
 <label>ATT&amp;CK technique<select id="technique"><option value="">All techniques</option></select></label>
 <label>Family or tool<select id="software"><option value="">All software</option></select></label>
@@ -86,7 +86,7 @@ small{display:block;color:#4a6477}
 <div id="comparison" aria-live="polite" hidden></div>
 </aside>
 </div>
-<p class="note">Exercise data only. “Reported only” means that none of the incidents in this campaign lists the record as its primary target. Campaign assignments do not establish which techniques were used against individual targets. Dates refer to the fictional exercise calendar. Technique names and IDs come from MITRE ATT&amp;CK® for Enterprise via MISP Galaxy 779b780.</p>
+<p class="note">Exercise data only. DNS evidence identifies the subject examined across three cases. “Reported only” identifies the two remaining targets without incident observations. Campaign assignments do not establish which techniques were used against individual targets. Dates refer to the fictional exercise calendar. Technique names and IDs come from MITRE ATT&amp;CK® for Enterprise via MISP Galaxy 779b780.</p>
 </main>
 <footer class="nacre-footer">
   <div class="nacre-context">
@@ -121,10 +121,13 @@ const targets = rows.flatMap(r => r.targets);
 options('extension', targets.map(t => [t.slug,t.extension]));
 const extension = new URLSearchParams(location.search).get('extension');
 if (targets.some(t => t.slug === extension)) el('extension').value = extension;
+function targetRole(t) {
+  return t.slug === 'dns' ? 'dns' : t.incidents ? 'affected' : 'reported';
+}
 function matchesTarget(t) {
   const coverage = el('coverage').value;
   return (!el('extension').value || el('extension').value === t.slug) &&
-    (!coverage || (coverage === 'affected' ? t.incidents > 0 : t.incidents === 0));
+    (!coverage || targetRole(t) === coverage);
 }
 function updateTargets() {
   const field = el('target'), previous = field.value;
@@ -204,8 +207,12 @@ function select(code) {
     for (const t of selected.targets) {
       const row = add(targets,'li',t.name);
       row.title = t.uuid;
-      const coverage = t.incidents ? t.incidents+' incident'+(t.incidents === 1 ? '' : 's') : 'Reported only';
+      const coverage = t.slug === 'dns' ? 'DNS evidence' : t.incidents ? t.incidents+' incident'+(t.incidents === 1 ? '' : 's') : 'Reported only';
       add(row,'small',t.extension+' · '+coverage);
+      if (t.slug === 'dns') {
+        const link = add(row,'a','Read incident observations');
+        link.href = 'incidents.html?campaign='+selected.code;
+      }
     }
     add(box,'h3','Software in this report');
     const software = add(box,'ul','');
@@ -260,13 +267,13 @@ el('filters').onsubmit = e => e.preventDefault();
 el('filters').onreset = () => {selected = pinned = null; setTimeout(() => {updateTargets(); filter();},0);};
 el('export').onclick = () => {
   const lines = [['campaign','campaign_uuid','actor','actor_uuid','first_seen','last_seen','targets','target_uuids','techniques','technique_uuids','mapping',
-    'software','software_uuids','software_shared_techniques','vendor','target_extensions','target_incident_counts']];
+    'software','software_uuids','software_shared_techniques','vendor','target_extensions','target_incident_counts','target_roles']];
   for (const r of visible) lines.push([r.value,r.uuid,r.actor,r.actor_uuid,r.start,r.end,
     r.targets.map(t => t.name).join(' | '),r.targets.map(t => t.uuid).join(' | '),
     r.techniques.map(t => t.id).join(' | '),r.techniques.map(t => t.uuid).join(' | '),'synthetic',
     r.software.map(s => s.value).join(' | '),r.software.map(s => s.uuid).join(' | '),
     r.software.map(s => s.code+' · '+matches(r,s)).join(' | '),r.software.find(s => s.vendor)?.vendor || '',
-    r.targets.map(t => t.slug).join(' | '),r.targets.map(t => t.incidents).join(' | ')]);
+    r.targets.map(t => t.slug).join(' | '),r.targets.map(t => t.incidents).join(' | '),r.targets.map(targetRole).join(' | ')]);
   const csv = lines.map(row => row.map(v => '"'+v.replaceAll('"','""')+'"').join(',')).join('\r\n');
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));

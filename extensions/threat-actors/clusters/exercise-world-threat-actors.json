@@ -10,7 +10,7 @@
   "uuid": "3b0650df-793b-5859-a0ce-896a0ce6f472",
   "values": [
     {
-      "description": "Fictional techniques and targets for TA-700 Obsidian Jackal in Nacre comparison exercises. The two campaigns concern public oversight of energy supply and freight billing. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-700 Obsidian Jackal in Nacre comparison exercises. The two campaigns concern public oversight of energy supply and freight billing. No incident attribution is implied. Slate Almanac names portal.asterin.test. (DN-01-G). Quiet Turnstile names bank.asterin.test. (DN-01-B).",
       "meta": {
         "actor-id": [
           "TA-700"
@@ -110,13 +110,21 @@
         {
           "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "ed104227-1791-54d0-912c-34982fd58968",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "f884d1b2-2245-555e-994c-f4a74d217bd1",
+          "type": "targets"
         }
       ],
       "uuid": "6080bedc-03c8-59f0-824a-77d813f3aa27",
       "value": "TA-700 Obsidian Jackal · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-701 Silver Mantis in Nacre comparison exercises. The two campaigns concern service credits and duplicate equipment charges. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-701 Silver Mantis in Nacre comparison exercises. The two campaigns concern service credits and duplicate equipment charges. No incident attribution is implied. Blue Receipt names Pearl Root at Basin Compute Campus (RI-01). Copper Fare names bank.velkar.test. (DN-05-B).",
       "meta": {
         "actor-id": [
           "TA-701"
@@ -216,13 +224,21 @@
         {
           "dest-uuid": "3fcabad6-8095-5429-beb9-0c8260090ae2",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "00abe609-7f3b-51fb-a011-4dc76ce015bb",
+          "type": "targets"
         }
       ],
       "uuid": "80b3aebd-cb37-534b-ae17-7c6f196a045a",
       "value": "TA-701 Silver Mantis · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-702 Crimson Rook in Nacre comparison exercises. The two campaigns concern public reporting on medical studies and medicine deliveries. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-702 Crimson Rook in Nacre comparison exercises. The two campaigns concern public reporting on medical studies and medicine deliveries. No incident attribution is implied. Glass Petition names portal.orinthia.test. (DN-04-G). Amber Passage names Reef Root at Sound Research Vault (RI-06).",
       "meta": {
         "actor-id": [
           "TA-702"
@@ -322,13 +338,21 @@
         {
           "dest-uuid": "a573cbcc-489f-5aeb-a913-69fb0449c7f6",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "targets"
         }
       ],
       "uuid": "36974e92-71c4-5d9b-a643-5da9fe4eed91",
       "value": "TA-702 Crimson Rook · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-703 Violet Hydra in Nacre comparison exercises. The two campaigns concern ownership of communications designs and supplier assessments. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-703 Violet Hydra in Nacre comparison exercises. The two campaigns concern ownership of communications designs and supplier assessments. No incident attribution is implied. Pale Relay names Caelum validating resolver (RC-03). Folded Silicon names Mica Root at Plateau Colocation (RI-03).",
       "meta": {
         "actor-id": [
           "TA-703"
@@ -428,13 +452,21 @@
         {
           "dest-uuid": "41711bf5-d46a-5e6c-8c53-9a3fe972f690",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "65e8f89e-9765-57d3-b315-9a7ac20127dc",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "35794d54-e548-512f-9d43-d81333b38853",
+          "type": "targets"
         }
       ],
       "uuid": "ca7653f3-56d9-515f-9be3-3232e9534354",
       "value": "TA-703 Violet Hydra · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-704 Amber Drift in Nacre comparison exercises. The two campaigns concern conflicting announcements about transport and cloud services. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-704 Amber Drift in Nacre comparison exercises. The two campaigns concern conflicting announcements about transport and cloud services. No incident attribution is implied. Delta Chorus names Pearl Root at Delta Cloud Campus (RI-02). Paper Kite names Opal Root at Delta Cloud Campus (RI-08).",
       "meta": {
         "actor-id": [
           "TA-704"
@@ -534,13 +566,21 @@
         {
           "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "9ffe783d-9a7c-5705-862d-c189ca849697",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "da41ef76-287d-54ef-be06-6a63284dd575",
+          "type": "targets"
         }
       ],
       "uuid": "1c18de2d-e8d3-5372-940b-c9ee62fda85b",
       "value": "TA-704 Amber Drift · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-705 Cobalt Jackal in Nacre comparison exercises. The two campaigns concern the provenance of freight archives and satellite coverage surveys. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-705 Cobalt Jackal in Nacre comparison exercises. The two campaigns concern the provenance of freight archives and satellite coverage surveys. No incident attribution is implied. Winter Ledger names Thyros signed local copy (LM-06). Far Meridian names Thyros validating resolver (RC-06).",
       "meta": {
         "actor-id": [
           "TA-705"
@@ -640,13 +680,21 @@
         {
           "dest-uuid": "12571858-c6d1-564e-9795-8feb519cd599",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "a2ac5ac6-fff1-5080-bb27-0952aa20c281",
+          "type": "targets"
         }
       ],
       "uuid": "237d1596-0174-5dfc-b015-874dc6b0ed30",
       "value": "TA-705 Cobalt Jackal · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-706 Onyx Mantis in Nacre comparison exercises. The two campaigns concern settlement disputes in hardware and packaging procurement. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-706 Onyx Mantis in Nacre comparison exercises. The two campaigns concern settlement disputes in hardware and packaging procurement. No incident attribution is implied. Bronze Balance names Reef Root at Corridor Exchange Hall (RI-05). Linen Mark names bank.ilyndor.test. (DN-07-B).",
       "meta": {
         "actor-id": [
           "TA-706"
@@ -746,13 +794,21 @@
         {
           "dest-uuid": "98a2e790-c5c4-54aa-8709-492d7df2d0a7",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "594c0a3d-19e4-5db8-a78e-559ed725ef11",
+          "type": "targets"
         }
       ],
       "uuid": "dd3440e2-e19e-5529-8aee-a8e59c4180d8",
       "value": "TA-706 Onyx Mantis · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-707 Ivory Rook in Nacre comparison exercises. The two campaigns concern public accounts of maritime exercises and industrial trade. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-707 Ivory Rook in Nacre comparison exercises. The two campaigns concern public accounts of maritime exercises and industrial trade. No incident attribution is implied. Harbor Lantern names portal.brinax.test. (DN-09-G). Salt Print names Brinax authority B (NS-09-B).",
       "meta": {
         "actor-id": [
           "TA-707"
@@ -852,13 +908,21 @@
         {
           "dest-uuid": "1b0e9004-bc20-580f-ac0f-4c36c6b0336d",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "5754e5a7-faa9-5f13-8b2b-d39923a95607",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "e54fda3d-43a1-58ac-a6f8-2d7162143aa5",
+          "type": "targets"
         }
       ],
       "uuid": "82fcf48f-7f09-50e6-9ebc-79e0cedbb0a0",
       "value": "TA-707 Ivory Rook · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-708 Sable Hydra in Nacre comparison exercises. The two campaigns concern ownership claims over food preservation research and machinery trials. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-708 Sable Hydra in Nacre comparison exercises. The two campaigns concern ownership claims over food preservation research and machinery trials. No incident attribution is implied. Frost Ledger names Soreth signed local copy (LM-02). White Parcel names Soreth validating resolver (RC-02).",
       "meta": {
         "actor-id": [
           "TA-708"
@@ -958,13 +1022,21 @@
         {
           "dest-uuid": "ff8048f6-be96-52c1-bddc-ad5e5a71afc7",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "b984a0fe-e53b-566b-b092-f5ea0939bd5b",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "2178c3fb-a85a-51e6-9db0-a84fe49c1074",
+          "type": "targets"
         }
       ],
       "uuid": "8c28643b-74bc-5b01-9f2f-fb6038df4d9f",
       "value": "TA-708 Sable Hydra · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-709 Copper Drift in Nacre comparison exercises. The two campaigns concern sponsorship and distribution of interviews and festival programmes. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-709 Copper Drift in Nacre comparison exercises. The two campaigns concern sponsorship and distribution of interviews and festival programmes. No incident attribution is implied. Orchard Echo names Opal Root at Equator Media Vault (RI-07). Green Poster names portal.quenari.test. (DN-10-G).",
       "meta": {
         "actor-id": [
           "TA-709"
@@ -1064,13 +1136,21 @@
         {
           "dest-uuid": "af2d8033-bdce-5f89-8f3b-40f68dcec1c3",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "26b1fcf3-987b-5378-8bf5-a6312d5ff1c8",
+          "type": "targets"
         }
       ],
       "uuid": "49bde2da-ab2d-5ee6-86c2-6128345c5b4a",
       "value": "TA-709 Copper Drift · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-710 Obsidian Jackal in Nacre comparison exercises. The two campaigns concern survey evidence and service contracts in transport planning. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-710 Obsidian Jackal in Nacre comparison exercises. The two campaigns concern survey evidence and service contracts in transport planning. No incident attribution is implied. North Window names Asterin Name Registry (NR-01). Still Orbit names Root trust anchor (DT-01).",
       "meta": {
         "actor-id": [
           "TA-710"
@@ -1170,13 +1250,21 @@
         {
           "dest-uuid": "12571858-c6d1-564e-9795-8feb519cd599",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "fc1ee63d-3eff-52cb-9cfa-dffaff78dbc0",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "targets"
         }
       ],
       "uuid": "9fa233c9-5ae3-537d-97b6-165652ee2887",
       "value": "TA-710 Obsidian Jackal · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-711 Silver Mantis in Nacre comparison exercises. The two campaigns concern disputed credits for connectivity and aviation fuel. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-711 Silver Mantis in Nacre comparison exercises. The two campaigns concern disputed credits for connectivity and aviation fuel. No incident attribution is implied. Basin Ledger names Pearl Root at Basin Compute Campus (RI-01). Apron Stamp names velkar.test. (DZ-05).",
       "meta": {
         "actor-id": [
           "TA-711"
@@ -1276,13 +1364,21 @@
         {
           "dest-uuid": "2c7594b9-296b-5325-93bb-bd30bf0a4e7f",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "956d505a-9c93-5b9c-a6d4-4805952ec31e",
+          "type": "targets"
         }
       ],
       "uuid": "270cb30a-a47a-5f06-bcdc-e96fdb166643",
       "value": "TA-711 Silver Mantis · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-712 Crimson Rook in Nacre comparison exercises. The two campaigns concern public health statements and coastal safety bulletins. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-712 Crimson Rook in Nacre comparison exercises. The two campaigns concern public health statements and coastal safety bulletins. No incident attribution is implied. Island Banner names Reef Root at Sound Research Vault (RI-06). Rain Signal names portal.orinthia.test. (DN-04-G).",
       "meta": {
         "actor-id": [
           "TA-712"
@@ -1382,13 +1478,21 @@
         {
           "dest-uuid": "dbc4713d-f416-597d-b0b1-ff1ac3cd104d",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "targets"
         }
       ],
       "uuid": "a9487216-749b-53cb-9207-101b7a602f2c",
       "value": "TA-712 Crimson Rook · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-713 Violet Hydra in Nacre comparison exercises. The two campaigns concern custody of satellite coverage studies and semiconductor research. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-713 Violet Hydra in Nacre comparison exercises. The two campaigns concern custody of satellite coverage studies and semiconductor research. No incident attribution is implied. Cloud Loom names Caelum authority B (NS-03-B). Mesa Folio names caelum.test. (DZ-03).",
       "meta": {
         "actor-id": [
           "TA-713"
@@ -1488,13 +1592,21 @@
         {
           "dest-uuid": "9e8f89c5-62b2-54e7-92ec-104eddc7f276",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "fcc47a61-58a9-5ad8-90bc-83fa6d9a529b",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "97ebc3a3-2ea8-5757-b003-0e1426c10de6",
+          "type": "targets"
         }
       ],
       "uuid": "bceb762e-7dd6-5d36-b00d-9bf896c45850",
       "value": "TA-713 Violet Hydra · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-714 Amber Drift in Nacre comparison exercises. The two campaigns concern the publishers of flight and emergency notices. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-714 Amber Drift in Nacre comparison exercises. The two campaigns concern the publishers of flight and emergency notices. No incident attribution is implied. April Dispatch names Neruva validating resolver (RC-08). Silver Rain names portal.neruva.test. (DN-08-G).",
       "meta": {
         "actor-id": [
           "TA-714"
@@ -1594,13 +1706,21 @@
         {
           "dest-uuid": "b4ae1fa3-4dbc-5a74-baca-2c7e6f83e4c7",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "581ef2bc-c3cf-530e-b1d7-528ceeb9f24d",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "c1f66c90-427b-54b0-b0c9-2ca07c53a9d9",
+          "type": "targets"
         }
       ],
       "uuid": "9db3d53f-9020-5303-b8d1-adc31608509c",
       "value": "TA-714 Amber Drift · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-715 Cobalt Jackal in Nacre comparison exercises. The two campaigns concern conflicting revisions of trade forecasts and cargo registers. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-715 Cobalt Jackal in Nacre comparison exercises. The two campaigns concern conflicting revisions of trade forecasts and cargo registers. No incident attribution is implied. Grass Calendar names bank.thyros.test. (DN-06-B). Twin Manifest names Thyros signed local copy (LM-06).",
       "meta": {
         "actor-id": [
           "TA-715"
@@ -1700,13 +1820,21 @@
         {
           "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "872a54d4-ee18-5a7c-bb89-8c993a9dc7cf",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "targets"
         }
       ],
       "uuid": "dfa8a924-ea38-503c-b1de-d02e6ce7646d",
       "value": "TA-715 Cobalt Jackal · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-716 Onyx Mantis in Nacre comparison exercises. The two campaigns concern public procurement and disputed utility balances. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-716 Onyx Mantis in Nacre comparison exercises. The two campaigns concern public procurement and disputed utility balances. No incident attribution is implied. Violet Tally names portal.ilyndor.test. (DN-07-G). Blue Meter names Reef Root at Corridor Exchange Hall (RI-05).",
       "meta": {
         "actor-id": [
           "TA-716"
@@ -1806,13 +1934,21 @@
         {
           "dest-uuid": "490c72af-fa8b-5edd-be54-e4aa228c0b6c",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "a2fd6b0e-a6f1-5072-8511-aa4a6a134c2c",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "targets"
         }
       ],
       "uuid": "4411fb6c-cfeb-5a92-a28d-1f00cfbb1a5f",
       "value": "TA-716 Onyx Mantis · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-717 Ivory Rook in Nacre comparison exercises. The two campaigns concern public hearing records and medicine delivery notices. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-717 Ivory Rook in Nacre comparison exercises. The two campaigns concern public hearing records and medicine delivery notices. No incident attribution is implied. Tidal Ribbon names Mica Root at Tideport Colocation (RI-04). Round Compass names bank.brinax.test. (DN-09-B).",
       "meta": {
         "actor-id": [
           "TA-717"
@@ -1912,13 +2048,21 @@
         {
           "dest-uuid": "61293b1e-c3b0-59b8-b7f5-72114d17da00",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "d9804c8d-7df6-52f1-9a57-68b69b23530e",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "0a5dcb8f-bb72-512d-9d1b-548b6293cf0e",
+          "type": "targets"
         }
       ],
       "uuid": "efeedda9-25eb-52d4-b8a6-93bb2d0d4244",
       "value": "TA-717 Ivory Rook · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-718 Sable Hydra in Nacre comparison exercises. The two campaigns concern ownership of cold storage research and logistics surveys. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-718 Sable Hydra in Nacre comparison exercises. The two campaigns concern ownership of cold storage research and logistics surveys. No incident attribution is implied. Snow Glass names soreth.test. (DZ-02). Polar Margin names Soreth Name Registry (NR-02).",
       "meta": {
         "actor-id": [
           "TA-718"
@@ -2018,13 +2162,21 @@
         {
           "dest-uuid": "61f36f5a-ea92-57c1-bc31-a8dddadf6586",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "a04b6a77-6adc-5a14-be9f-07bdfb955fa8",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "c0b6a10d-d31c-5745-afd3-d77890458256",
+          "type": "targets"
         }
       ],
       "uuid": "cbdb0a63-f5b7-51f6-acad-494dbe2043ab",
       "value": "TA-718 Sable Hydra · exercise profile"
     },
     {
-      "description": "Fictional techniques and targets for TA-719 Copper Drift in Nacre comparison exercises. The two campaigns concern the release dates of interviews and relief announcements. No incident attribution is implied.",
+      "description": "Fictional techniques and targets for TA-719 Copper Drift in Nacre comparison exercises. The two campaigns concern the release dates of interviews and relief announcements. No incident attribution is implied. Equator Edition names Quenari validating resolver (RC-10). Citrus Press names Opal Root at Equator Media Vault (RI-07).",
       "meta": {
         "actor-id": [
           "TA-719"
@@ -2124,11 +2276,19 @@
         {
           "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
           "type": "targets"
+        },
+        {
+          "dest-uuid": "6cb4cee8-8e23-50de-91aa-6da26b543985",
+          "type": "targets"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "targets"
         }
       ],
       "uuid": "fb17aaeb-c9b6-5d9c-9b6a-33ddea5b2639",
       "value": "TA-719 Copper Drift · exercise profile"
     }
   ],
-  "version": 3
+  "version": 4
 }

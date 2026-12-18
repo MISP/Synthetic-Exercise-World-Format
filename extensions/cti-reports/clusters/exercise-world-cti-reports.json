@@ -546,7 +546,7 @@
       "value": "CP-08 · Coral Index"
     },
     {
-      "description": "Equator Media Vault reported this case on 2025-01-10. Recovery took 12 hours. The desk records low confidence in the attribution to TA-709. Equator Wire pulled the quotation from its morning edition to check it against the audio.",
+      "description": "Equator Media Vault reported this case on 2025-01-10. Recovery took 12 hours. The desk records low confidence in the attribution to TA-709. Equator Wire pulled the quotation from its morning edition to check it against the audio. The desk checked DNS evidence for Opal Root at Equator Media Vault (RI-07). Equator’s Opal instance answered normally during the transcript withdrawal.",
       "meta": {
         "claimed-actor-id": [
           "TA-709"
@@ -609,13 +609,17 @@
         {
           "dest-uuid": "a5d58133-b336-5c1f-ba46-1861ac2c0675",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "examines"
         }
       ],
       "uuid": "041d954d-4a73-5e93-bce5-152a7a8e32c8",
       "value": "IR-001 · Interview transcript withdrawn"
     },
     {
-      "description": "BlueBridge Networks reported this case on 2025-01-25. Recovery took 16 hours. The desk records medium confidence in the attribution to TA-713. At RidgePay, the question for the continuity team was which version of the map its client banks had consulted.",
+      "description": "BlueBridge Networks reported this case on 2025-01-25. Recovery took 16 hours. The desk records medium confidence in the attribution to TA-713. At RidgePay, the question for the continuity team was which version of the map its client banks had consulted. The desk checked DNS evidence for Caelum authority B (NS-03-B). BlueBridge’s authority served the previous signed zone version while the registry had advanced.",
       "meta": {
         "claimed-actor-id": [
           "TA-713"
@@ -678,13 +682,17 @@
         {
           "dest-uuid": "cb2cbafc-40d3-5903-a80f-734699810f9b",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "fcc47a61-58a9-5ad8-90bc-83fa6d9a529b",
+          "type": "examines"
         }
       ],
       "uuid": "1f1f9f68-1d1b-52dd-bac1-b2d008257798",
       "value": "IR-002 · Coverage maps recalled"
     },
     {
-      "description": "Northwind Farms faced 20 hours of disruption. Our analysts link the case to Slate Almanac and TA-710 with high confidence. The missing total even left a gap in the energy table at Northline Daily. Get the full cost projection in our executive edition.",
+      "description": "Northwind Farms faced 20 hours of disruption. Our analysts link the case to Slate Almanac and TA-710 with high confidence. The missing total even left a gap in the energy table at Northline Daily. Get the full cost projection in our executive edition. The brief cites DNS evidence for portal.asterin.test. (DN-01-G). The newsroom resolved the portal name normally while the wind total was missing from the page.",
       "meta": {
         "claimed-actor-id": [
           "TA-710"
@@ -747,13 +755,17 @@
         {
           "dest-uuid": "d7fbf9c8-d94c-5d85-a23b-7b7cc81a2362",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "ed104227-1791-54d0-912c-34982fd58968",
+          "type": "examines"
         }
       ],
       "uuid": "66a02689-cd19-5a3d-8a4e-90db7fb15c7d",
       "value": "IR-003 · The hidden cost of a missing figure"
     },
     {
-      "description": "A customer disputes the quantity on a batch of computer orders. The review covers Corridor Exchange Hall and Beacon Systems. All three reports arrived within the campaign window. The combined recovery time was 30 hours across the three cases. Crossing Training Centre delayed workstation assignments and the Ilyndor Territorial Reserve held a server receipt. Corridor Trust checked the second invoice batch for duplicates. Compare the order on Corridor Connect with the quantities in the Tavren Manufacturing schedule.",
+      "description": "A customer disputes the quantity on a batch of computer orders. The review covers Corridor Exchange Hall and Beacon Systems. All three reports arrived within the campaign window. The combined recovery time was 30 hours across the three cases. Crossing Training Centre delayed workstation assignments and the Ilyndor Territorial Reserve held a server receipt. Corridor Trust checked the second invoice batch for duplicates. Compare the order on Corridor Connect with the quantities in the Tavren Manufacturing schedule. The review covers DNS observations for portal.ilyndor.test. (DN-07-G). Only the training centre documented a lookup delay. The reserve received the correct portal address while it disputed quantities.",
       "meta": {
         "claimed-actor-id": [
           "TA-716"
@@ -846,13 +858,17 @@
         {
           "dest-uuid": "8f41f162-8465-567e-8dcd-1479fc746b46",
           "type": "references"
+        },
+        {
+          "dest-uuid": "a2fd6b0e-a6f1-5072-8511-aa4a6a134c2c",
+          "type": "examines"
         }
       ],
       "uuid": "7fd5c7a4-2b12-5fb5-bba0-520472ec3b9c",
       "value": "IR-004 · Violet Tally in review"
     },
     {
-      "description": "A broadcaster challenges the provenance of a regional interview. The review covers Equator Media Vault and Equator Air. One of the three reports arrived after the campaign window closed. The combined recovery time was 38 hours across the three cases. Equator Wire pulled a quotation, Reedcast removed the interview and Orchard FM read a replacement segment live. The sponsor, Orchard Bank, and the platform that carried the excerpt, LumaLoop, appear in the campaign account.",
+      "description": "A broadcaster challenges the provenance of a regional interview. The review covers Equator Media Vault and Equator Air. One of the three reports arrived after the campaign window closed. The combined recovery time was 38 hours across the three cases. Equator Wire pulled a quotation, Reedcast removed the interview and Orchard FM read a replacement segment live. The sponsor, Orchard Bank, and the platform that carried the excerpt, LumaLoop, appear in the campaign account. The review covers DNS observations for Opal Root at Equator Media Vault (RI-07). Only the archive desk observed a slow Opal referral. Consent and transcript provenance still require editorial records.",
       "meta": {
         "claimed-actor-id": [
           "TA-709"
@@ -945,13 +961,17 @@
         {
           "dest-uuid": "291e6100-eb45-5c24-bd94-acb1c742ba0d",
           "type": "references"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "examines"
         }
       ],
       "uuid": "8e24ab4d-9213-57ac-be92-cd9fb9b09b94",
       "value": "IR-005 · Orchard Echo in review"
     },
     {
-      "description": "Sound Research Vault faced 12 hours of disruption. Our analysts link the case to Island Banner and TA-702 with high confidence. Even Vireth Observatory put its archive booking on hold when the research calendar disappeared. Our premium sector brief puts the entire dispute on one page.",
+      "description": "Sound Research Vault faced 12 hours of disruption. Our analysts link the case to Island Banner and TA-702 with high confidence. Even Vireth Observatory put its archive booking on hold when the research calendar disappeared. Our premium sector brief puts the entire dispute on one page. The brief cites DNS evidence for portal.orinthia.test. (DN-04-G). The archived calendar lists a link but gives no indication that a reader followed it.",
       "meta": {
         "claimed-actor-id": [
           "TA-702"
@@ -1014,13 +1034,17 @@
         {
           "dest-uuid": "0c438a2b-e778-5212-93b3-874ed2902b0a",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "examines"
         }
       ],
       "uuid": "af1da4bb-3dc6-5705-9eeb-05c8b1102598",
       "value": "IR-006 · One calendar, one verdict"
     },
     {
-      "description": "A regional energy audit groups conflicting generation and refinery statements. The review covers Northhaven Refinery and Northwind Farms. One of the three reports arrived after the campaign window closed. The combined recovery time was 76 hours across the three cases. The Northern Continuity Bureau omitted a refinery figure from its forecast. Northline Daily left a wind total blank and the Asterin Land Service kept a fuel expense file open. The campaign traces the request for a comparison to the Asterin Ministry of Union Services and names the Utilities CSIRT.",
+      "description": "A regional energy audit groups conflicting generation and refinery statements. The review covers Northhaven Refinery and Northwind Farms. One of the three reports arrived after the campaign window closed. The combined recovery time was 76 hours across the three cases. The Northern Continuity Bureau omitted a refinery figure from its forecast. Northline Daily left a wind total blank and the Asterin Land Service kept a fuel expense file open. The campaign traces the request for a comparison to the Asterin Ministry of Union Services and names the Utilities CSIRT. The review covers DNS observations for portal.asterin.test. (DN-01-G). Union Window still resolved during the generation dispute. The two missing lookup records leave the wider picture open.",
       "meta": {
         "claimed-actor-id": [
           "TA-700"
@@ -1113,13 +1137,17 @@
         {
           "dest-uuid": "490c72af-fa8b-5edd-be54-e4aa228c0b6c",
           "type": "references"
+        },
+        {
+          "dest-uuid": "ed104227-1791-54d0-912c-34982fd58968",
+          "type": "examines"
         }
       ],
       "uuid": "8a224530-512a-5ead-b1a8-0a7316d0f142",
       "value": "IR-007 · Slate Almanac in review"
     },
     {
-      "description": "Two communications providers dispute ownership of a coverage study. The review covers BlueBridge Networks and Swift LEO Mesh. All three reports arrived within the campaign window. The combined recovery time was 30 hours across the three cases. RidgePay reopened its review of maps used by banks. The Caelum Space Coordination Wing withdrew a graphic and the Mesa Air Intelligence Branch omitted a satellite comparison. For the provenance of the maps, compare the publications of the Caelum Ministry of Plateau Administration and the Plateau Information Office.",
+      "description": "Two communications providers dispute ownership of a coverage study. The review covers BlueBridge Networks and Swift LEO Mesh. All three reports arrived within the campaign window. The combined recovery time was 30 hours across the three cases. RidgePay reopened its review of maps used by banks. The Caelum Space Coordination Wing withdrew a graphic and the Mesa Air Intelligence Branch omitted a satellite comparison. For the provenance of the maps, compare the publications of the Caelum Ministry of Plateau Administration and the Plateau Information Office. The review covers DNS observations for Caelum authority B (NS-03-B). A publication delay separated the carrier and registry copies. Both authorities agreed by the distribution review.",
       "meta": {
         "claimed-actor-id": [
           "TA-713"
@@ -1212,13 +1240,17 @@
         {
           "dest-uuid": "938a67ad-cb87-53bd-ad84-a31ed09627b3",
           "type": "references"
+        },
+        {
+          "dest-uuid": "fcc47a61-58a9-5ad8-90bc-83fa6d9a529b",
+          "type": "examines"
         }
       ],
       "uuid": "dc00bf98-3aaf-5c40-94bf-c54241687886",
       "value": "IR-008 · Cloud Loom in review"
     },
     {
-      "description": "Two public notices disagree about the date of a freight reopening. The review covers Delta Gateway and Delta Port. All three reports arrived within the campaign window. The combined recovery time was 132 hours across the three cases. The Delta Marines Detachment held its transfer sheet while Delta Dispatch delayed an alert and Junction FM assigned a producer to check the date. The campaign identifies conflicting dates on Delta Gateway Services and in the notice from the Neruva Delta Navy.",
+      "description": "Two public notices disagree about the date of a freight reopening. The review covers Delta Gateway and Delta Port. All three reports arrived within the campaign window. The combined recovery time was 132 hours across the three cases. The Delta Marines Detachment held its transfer sheet while Delta Dispatch delayed an alert and Junction FM assigned a producer to check the date. The campaign identifies conflicting dates on Delta Gateway Services and in the notice from the Neruva Delta Navy. The review covers DNS observations for Pearl Root at Delta Cloud Campus (RI-02). Two observations show intermittent delays at Pearl. Opal remained available at the same campus.",
       "meta": {
         "claimed-actor-id": [
           "TA-704"
@@ -1311,13 +1343,17 @@
         {
           "dest-uuid": "74800ce5-12f6-58bd-ad38-9b3892b76b47",
           "type": "references"
+        },
+        {
+          "dest-uuid": "9ffe783d-9a7c-5705-862d-c189ca849697",
+          "type": "examines"
         }
       ],
       "uuid": "4994385c-aa0c-5828-a149-0e061db81418",
       "value": "IR-009 · Delta Chorus in review"
     },
     {
-      "description": "Northwind Farms faced 6 hours of disruption. Our analysts link the case to North Window and TA-710 with high confidence. The disputed survey lost its place in a planned science feature at Northline Daily. See our subscriber edition for the transport outlook.",
+      "description": "Northwind Farms faced 6 hours of disruption. Our analysts link the case to North Window and TA-710 with high confidence. The disputed survey lost its place in a planned science feature at Northline Daily. See our subscriber edition for the transport outlook. The brief cites DNS evidence for Asterin Name Registry (NR-01). The registry confirmed the existing delegation throughout the wind survey consultation.",
       "meta": {
         "claimed-actor-id": [
           "TA-710"
@@ -1380,13 +1416,17 @@
         {
           "dest-uuid": "d7fbf9c8-d94c-5d85-a23b-7b7cc81a2362",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "fc1ee63d-3eff-52cb-9cfa-dffaff78dbc0",
+          "type": "examines"
         }
       ],
       "uuid": "03e6533b-94e9-561a-bfe0-42ca0b444ee4",
       "value": "IR-010 · The wind survey behind the headlines"
     },
     {
-      "description": "Steppe Edge Room reported this case on 2025-03-05. Recovery took 48 hours. The desk records medium confidence in the attribution to TA-705. Staff at Reedgate Offices went back to paper copies to reconstruct the missing supplier references.",
+      "description": "Steppe Edge Room reported this case on 2025-03-05. Recovery took 48 hours. The desk records medium confidence in the attribution to TA-705. Staff at Reedgate Offices went back to paper copies to reconstruct the missing supplier references. The desk checked DNS evidence for Thyros signed local copy (LM-06). The scheduled local directory refresh missed its delivery window. The previous signatures remained valid.",
       "meta": {
         "claimed-actor-id": [
           "TA-705"
@@ -1449,13 +1489,17 @@
         {
           "dest-uuid": "8a94d3fe-7486-5c4f-94cc-f54650c78f9e",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "examines"
         }
       ],
       "uuid": "57c1771e-2a1a-57ea-a36d-842ee94a8d34",
       "value": "IR-011 · Archive references lost"
     },
     {
-      "description": "Beacon Systems faced 18 hours of disruption. Our analysts link the case to Bronze Balance and TA-706 with high confidence. The discrepancy was enough for the Ilyndor Territorial Reserve to hold a server receipt. Our paid buyer guide explains why even routine orders merit scrutiny.",
+      "description": "Beacon Systems faced 18 hours of disruption. Our analysts link the case to Bronze Balance and TA-706 with high confidence. The discrepancy was enough for the Ilyndor Territorial Reserve to hold a server receipt. Our paid buyer guide explains why even routine orders merit scrutiny. The brief cites DNS evidence for portal.ilyndor.test. (DN-07-G). The reserve obtained the approved portal address when it queried the batch totals.",
       "meta": {
         "claimed-actor-id": [
           "TA-706"
@@ -1518,13 +1562,17 @@
         {
           "dest-uuid": "98a2e790-c5c4-54aa-8709-492d7df2d0a7",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "a2fd6b0e-a6f1-5072-8511-aa4a6a134c2c",
+          "type": "examines"
         }
       ],
       "uuid": "8253fee2-0e29-508e-afc0-72d0f0871720",
       "value": "IR-012 · No small discrepancies"
     },
     {
-      "description": "A medical research notice circulates with two different publication dates. The review covers Sound Community Hospital and Sound Research Vault. One of the three reports arrived after the campaign window closed. The combined recovery time was 33 hours across the three cases. Island Window suspended a link to travel instructions and Vireth Observatory deferred an archive booking. Sound Bank delayed matching reimbursements. The Orinthia Ministry of Island Affairs and Island Record kept different editions of the research notice.",
+      "description": "A medical research notice circulates with two different publication dates. The review covers Sound Community Hospital and Sound Research Vault. One of the three reports arrived after the campaign window closed. The combined recovery time was 33 hours across the three cases. Island Window suspended a link to travel instructions and Vireth Observatory deferred an archive booking. Sound Bank delayed matching reimbursements. The Orinthia Ministry of Island Affairs and Island Record kept different editions of the research notice. The review covers DNS observations for portal.orinthia.test. (DN-04-G). The hospital and enrolment desk both received valid answers. The calendar lacks a usable observation.",
       "meta": {
         "claimed-actor-id": [
           "TA-702"
@@ -1617,13 +1665,17 @@
         {
           "dest-uuid": "abb4d69b-68b3-58c6-935f-27355ddbcbfc",
           "type": "references"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "examines"
         }
       ],
       "uuid": "3a97f990-0cae-5d4e-ba94-571af7e7c061",
       "value": "IR-013 · Glass Petition in review"
     },
     {
-      "description": "Sound Research Vault faced 240 hours of disruption. Our analysts link the case to Glass Petition and TA-712 with high confidence. The delay reached Inkrelay, where a scheduled research digest had to wait for confirmation. Our benchmark service puts research delays in financial terms.",
+      "description": "Sound Research Vault faced 240 hours of disruption. Our analysts link the case to Glass Petition and TA-712 with high confidence. The delay reached Inkrelay, where a scheduled research digest had to wait for confirmation. Our benchmark service puts research delays in financial terms. The brief cites DNS evidence for Reef Root at Sound Research Vault (RI-06). The announcement quoted Reef’s address without a site identifier or observation time.",
       "meta": {
         "claimed-actor-id": [
           "TA-712"
@@ -1686,13 +1738,17 @@
         {
           "dest-uuid": "fad0947b-941a-56e0-b9e4-6f950ad406cb",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "examines"
         }
       ],
       "uuid": "65a96aca-78c4-5d21-8862-f1f33d9a4e62",
       "value": "IR-014 · The real price of waiting"
     },
     {
-      "description": "Delta Port faced 480 hours of disruption. Our analysts link the case to April Dispatch and TA-714 with high confidence. The alert at Delta Dispatch stayed on hold while its editors waited for the port to confirm the news. Join our client briefing to see why a single notice deserves board attention.",
+      "description": "Delta Port faced 480 hours of disruption. Our analysts link the case to April Dispatch and TA-714 with high confidence. The alert at Delta Dispatch stayed on hold while its editors waited for the port to confirm the news. Join our client briefing to see why a single notice deserves board attention. The brief cites DNS evidence for Pearl Root at Delta Cloud Campus (RI-02). Delta supplied the current signed referral while the reopening bulletin was suspended.",
       "meta": {
         "claimed-actor-id": [
           "TA-714"
@@ -1755,13 +1811,17 @@
         {
           "dest-uuid": "0d51b18c-cce0-5200-ad6f-20928c896b88",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "9ffe783d-9a7c-5705-862d-c189ca849697",
+          "type": "examines"
         }
       ],
       "uuid": "5704d0d2-6dbe-51b1-8b04-5351ee9aefd7",
       "value": "IR-015 · The reopening story everyone missed"
     },
     {
-      "description": "Frostleaf Packing Hall faced 12 hours of disruption. Our analysts link the case to Frost Ledger and TA-718 with high confidence. Polar Journal held back a feature on the packing trial over missing contributor credits. Our annual subscription includes the complete food sector scorecard.",
+      "description": "Frostleaf Packing Hall faced 12 hours of disruption. Our analysts link the case to Frost Ledger and TA-718 with high confidence. Polar Journal held back a feature on the packing trial over missing contributor credits. Our annual subscription includes the complete food sector scorecard. The brief cites DNS evidence for Soreth signed local copy (LM-02). The packing hall recorded a gap between expiry of its test directory and delivery of a fresh copy.",
       "meta": {
         "claimed-actor-id": [
           "TA-718"
@@ -1824,13 +1884,17 @@
         {
           "dest-uuid": "62de9b42-42b7-566c-8cde-d80cd08fd624",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "b984a0fe-e53b-566b-b092-f5ea0939bd5b",
+          "type": "examines"
         }
       ],
       "uuid": "75442ab5-6a57-5285-b2ff-a2330b5a93a9",
       "value": "IR-016 · Who really owns the study?"
     },
     {
-      "description": "An airport planning review cites an unpublished wind survey. The review covers Northreach Airport and Northwind Farms. All three reports arrived within the campaign window. The combined recovery time was 15 hours across the three cases. The Asterin Air Service and the Asterin Prime Municipal Office postponed planning discussions. Northline Daily dropped a citation from its wind feature. Both North Gate Bank and the Northern Defence Analysis Office cited the survey in the airport review.",
+      "description": "An airport planning review cites an unpublished wind survey. The review covers Northreach Airport and Northwind Farms. All three reports arrived within the campaign window. The combined recovery time was 15 hours across the three cases. The Asterin Air Service and the Asterin Prime Municipal Office postponed planning discussions. Northline Daily dropped a citation from its wind feature. Both North Gate Bank and the Northern Defence Analysis Office cited the survey in the airport review. The review covers DNS observations for Asterin Name Registry (NR-01). The registry supplied the approved delegation history. It provides no evidence about the contents of the minutes.",
       "meta": {
         "claimed-actor-id": [
           "TA-710"
@@ -1923,13 +1987,17 @@
         {
           "dest-uuid": "2fac3a1a-7e86-5c52-a334-2b78c885f1a7",
           "type": "references"
+        },
+        {
+          "dest-uuid": "fc1ee63d-3eff-52cb-9cfa-dffaff78dbc0",
+          "type": "examines"
         }
       ],
       "uuid": "37f3124d-de1a-5e2e-ac60-0016841c41c7",
       "value": "IR-017 · North Window in review"
     },
     {
-      "description": "Steppe Edge Room reported this case on 2025-03-24. Recovery took 60 hours. The desk records low confidence in the attribution to TA-715. The Steppe Civil Intelligence Bureau published a shorter freight outlook that omitted the unavailable forecast.",
+      "description": "Steppe Edge Room reported this case on 2025-03-24. Recovery took 60 hours. The desk records low confidence in the attribution to TA-715. The Steppe Civil Intelligence Bureau published a shorter freight outlook that omitted the unavailable forecast. The desk checked DNS evidence for bank.thyros.test. (DN-06-B). The trade desk received no validated answer for the bank name during its first review.",
       "meta": {
         "claimed-actor-id": [
           "TA-715"
@@ -1992,13 +2060,17 @@
         {
           "dest-uuid": "8a94d3fe-7486-5c4f-94cc-f54650c78f9e",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "872a54d4-ee18-5a7c-bb89-8c993a9dc7cf",
+          "type": "examines"
         }
       ],
       "uuid": "129c480e-df55-55c1-bf55-f4622799bd95",
       "value": "IR-018 · Trade outlook file unavailable"
     },
     {
-      "description": "Longlight Glasshouses faced 48 hours of disruption. Our analysts link the case to Snow Glass and TA-718 with high confidence. At Polar Counter, even the information sheet for growers came down while staff checked the credits. Subscribe to our industry index for the full comparison.",
+      "description": "Longlight Glasshouses faced 48 hours of disruption. Our analysts link the case to Snow Glass and TA-718 with high confidence. At Polar Counter, even the information sheet for growers came down while staff checked the credits. Subscribe to our industry index for the full comparison. The brief cites DNS evidence for soreth.test. (DZ-02). The domestic authorities briefly published different serials for the portal update.",
       "meta": {
         "claimed-actor-id": [
           "TA-718"
@@ -2061,13 +2133,17 @@
         {
           "dest-uuid": "e57438f7-cd55-5755-9b90-0d1b7293aa22",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "a04b6a77-6adc-5a14-be9f-07bdfb955fa8",
+          "type": "examines"
         }
       ],
       "uuid": "5d3bfc3f-4694-543d-af6a-514f14672548",
       "value": "IR-019 · The next big story in cold storage"
     },
     {
-      "description": "Two food handlers dispute the ownership of a packing study. The review covers Aurora Cold Store and Frostleaf Packing Hall. All three reports arrived within the campaign window. The combined recovery time was 45 hours across the three cases. The Polar Civil Assessment Service qualified its storage estimate, Polar Journal held a feature and Tundra Mutual deferred a grant review. The campaign connects the study to a provisions review by the Soreth Dominion Ministry of Local Affairs and members of the Supply ISAC.",
+      "description": "Two food handlers dispute the ownership of a packing study. The review covers Aurora Cold Store and Frostleaf Packing Hall. All three reports arrived within the campaign window. The combined recovery time was 45 hours across the three cases. The Polar Civil Assessment Service qualified its storage estimate, Polar Journal held a feature and Tundra Mutual deferred a grant review. The campaign connects the study to a provisions review by the Soreth Dominion Ministry of Local Affairs and members of the Supply ISAC. The review covers DNS observations for Soreth signed local copy (LM-02). The packing hall received a late directory copy. The trial embargo and the later bank review had separate evidence.",
       "meta": {
         "claimed-actor-id": [
           "TA-708"
@@ -2160,13 +2236,17 @@
         {
           "dest-uuid": "e941657c-8235-5e00-b1de-b0d4600a6f32",
           "type": "references"
+        },
+        {
+          "dest-uuid": "b984a0fe-e53b-566b-b092-f5ea0939bd5b",
+          "type": "examines"
         }
       ],
       "uuid": "cef819a6-3290-5a09-8ec0-19058c644476",
       "value": "IR-020 · Frost Ledger in review"
     },
     {
-      "description": "Basin Compute Campus reported this case on 2025-03-28. Recovery took 1 hour. The desk records medium confidence in the attribution to TA-701. HelixMatrix Payments left the credit period open until it could reconcile the campus statement.",
+      "description": "Basin Compute Campus reported this case on 2025-03-28. Recovery took 1 hour. The desk records medium confidence in the attribution to TA-701. HelixMatrix Payments left the credit period open until it could reconcile the campus statement. The desk checked DNS evidence for Pearl Root at Basin Compute Campus (RI-01). Basin recorded late referrals while Delta continued to answer at its usual speed.",
       "meta": {
         "claimed-actor-id": [
           "TA-701"
@@ -2229,13 +2309,17 @@
         {
           "dest-uuid": "b38991f6-0377-5de7-a26b-6f70f32fbd0b",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "examines"
         }
       ],
       "uuid": "ecfe1c47-a644-50e2-b926-80f694dd7e16",
       "value": "IR-021 · Campus credits frozen"
     },
     {
-      "description": "Corridor Exchange Hall faced 4 hours of disruption. Our analysts link the case to Bronze Balance and TA-706 with high confidence. The disputed figure vanished from the cross-border purchasing estimate at the Corridor Assessment Secretariat. Reserve a place in our paid procurement roundtable.",
+      "description": "Corridor Exchange Hall faced 4 hours of disruption. Our analysts link the case to Bronze Balance and TA-706 with high confidence. The disputed figure vanished from the cross-border purchasing estimate at the Corridor Assessment Secretariat. Reserve a place in our paid procurement roundtable. The brief cites DNS evidence for Reef Root at Corridor Exchange Hall (RI-05). The exchange recorded a longer wait for Corridor referrals while Sound stayed within its usual range.",
       "meta": {
         "claimed-actor-id": [
           "TA-706"
@@ -2298,13 +2382,17 @@
         {
           "dest-uuid": "c64864e0-14cb-5172-b05a-8a2b4489b1a6",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "examines"
         }
       ],
       "uuid": "60d24085-71ef-54f5-a6fd-69b72328ad91",
       "value": "IR-022 · Worth more than the invoice"
     },
     {
-      "description": "DeltaReach faced 1 hour of disruption. Our analysts link the case to April Dispatch and TA-714 with high confidence. Delta Gateway Services kept the previous contact instructions online while the carrier prepared a correction. Order our full communications outlook for the implications.",
+      "description": "DeltaReach faced 1 hour of disruption. Our analysts link the case to April Dispatch and TA-714 with high confidence. Delta Gateway Services kept the previous contact instructions online while the carrier prepared a correction. Order our full communications outlook for the implications. The brief cites DNS evidence for Neruva validating resolver (RC-08). The carrier recorded validation timeouts while subscribers waited for the correction.",
       "meta": {
         "claimed-actor-id": [
           "TA-714"
@@ -2367,13 +2455,17 @@
         {
           "dest-uuid": "3025e64c-9f3a-5b56-97dd-0f5a84f2c1b4",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "581ef2bc-c3cf-530e-b1d7-528ceeb9f24d",
+          "type": "examines"
         }
       ],
       "uuid": "0a819492-4f25-5bc7-8100-7fc856e3b87e",
       "value": "IR-023 · A bulletin with a second life"
     },
     {
-      "description": "Health researchers dispute a public statement on the release of a study. The review covers Sound Community Hospital and Sound Research Vault. All three reports arrived within the campaign window. The combined recovery time was 66 hours across the three cases. The Sound Research Intelligence Bureau moved its briefing. Inkrelay held a digest and Island Record sought new wording for a column. The campaign names the Orinthia Ministry of Island Affairs and Sound House Media as distributors of the statement.",
+      "description": "Health researchers dispute a public statement on the release of a study. The review covers Sound Community Hospital and Sound Research Vault. All three reports arrived within the campaign window. The combined recovery time was 66 hours across the three cases. The Sound Research Intelligence Bureau moved its briefing. Inkrelay held a digest and Island Record sought new wording for a column. The campaign names the Orinthia Ministry of Island Affairs and Sound House Media as distributors of the statement. The review covers DNS observations for Reef Root at Sound Research Vault (RI-06). A delay at the Sound instance affected launch preparations. The hospital later received a valid referral.",
       "meta": {
         "claimed-actor-id": [
           "TA-712"
@@ -2466,13 +2558,17 @@
         {
           "dest-uuid": "6f90af2c-9698-510b-930a-358664b3de78",
           "type": "references"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "examines"
         }
       ],
       "uuid": "606e933d-1dc8-5ce6-99a9-88c3deae4d99",
       "value": "IR-024 · Island Banner in review"
     },
     {
-      "description": "A food research review disputes ownership of an unpublished storage study. The review covers Aurora Cold Store and Longlight Glasshouses. One of the three reports arrived after the campaign window closed. The combined recovery time was 78 hours across the three cases. Two cases reached Polar Counter, one concerning winter guidance and the other a grower information sheet. The Northern Fleet Intelligence Desk deferred a supply comparison. The Soreth Financial Authority and the Polar Civil Assessment Service cited the study in their valuations.",
+      "description": "A food research review disputes ownership of an unpublished storage study. The review covers Aurora Cold Store and Longlight Glasshouses. One of the three reports arrived after the campaign window closed. The combined recovery time was 78 hours across the three cases. Two cases reached Polar Counter, one concerning winter guidance and the other a grower information sheet. The Northern Fleet Intelligence Desk deferred a supply comparison. The Soreth Financial Authority and the Polar Civil Assessment Service cited the study in their valuations. The review covers DNS observations for soreth.test. (DZ-02). A delayed domestic zone publication affected the portal record. The observations say nothing about ownership of the trial results.",
       "meta": {
         "claimed-actor-id": [
           "TA-718"
@@ -2561,13 +2657,17 @@
         {
           "dest-uuid": "de286783-3ac2-50e3-8a46-48edf138c84c",
           "type": "references"
+        },
+        {
+          "dest-uuid": "a04b6a77-6adc-5a14-be9f-07bdfb955fa8",
+          "type": "examines"
         }
       ],
       "uuid": "31ff6794-c324-59a0-a720-a2d1be692465",
       "value": "IR-025 · Snow Glass in review"
     },
     {
-      "description": "BlueBridge Networks reported this case on 2025-04-16. Recovery took 4 hours. The desk records low confidence in the attribution to TA-703. Senvar Industries returned the design appendix for a correction to the author credit.",
+      "description": "BlueBridge Networks reported this case on 2025-04-16. Recovery took 4 hours. The desk records low confidence in the attribution to TA-703. Senvar Industries returned the design appendix for a correction to the author credit. The desk checked DNS evidence for Caelum validating resolver (RC-03). The disputed diagram named a resolver but omitted the service identifier needed to match it.",
       "meta": {
         "claimed-actor-id": [
           "TA-703"
@@ -2630,13 +2730,17 @@
         {
           "dest-uuid": "c3257a52-8482-5da6-9f38-058020e5d436",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "65e8f89e-9765-57d3-b315-9a7ac20127dc",
+          "type": "examines"
         }
       ],
       "uuid": "173d62c3-20e2-5404-8a0c-01c9cc18b183",
       "value": "IR-026 · Carrier design credits contested"
     },
     {
-      "description": "Basin Compute Campus reported this case on 2025-04-21. Recovery took 6 hours. The desk records low confidence in the attribution to TA-711. The tax desk at Basin Direct set aside applications that relied on the disputed rebate calculation.",
+      "description": "Basin Compute Campus reported this case on 2025-04-21. Recovery took 6 hours. The desk records low confidence in the attribution to TA-711. The tax desk at Basin Direct set aside applications that relied on the disputed rebate calculation. The desk checked DNS evidence for Pearl Root at Basin Compute Campus (RI-01). The campus recorded current Pearl answers at Basin while it recalculated rebates.",
       "meta": {
         "claimed-actor-id": [
           "TA-711"
@@ -2699,13 +2803,17 @@
         {
           "dest-uuid": "b0d255b9-a74e-5854-a183-37ac51e92a69",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "examines"
         }
       ],
       "uuid": "6cc9b2cc-2bf4-59db-b0e2-a74b2c762b41",
       "value": "IR-027 · Campus rebate calculations disputed"
     },
     {
-      "description": "A freight audit finds inconsistent references to a shipment archive. The review covers Steppe Edge Room and Steppe Yard. One of the three reports arrived after the campaign window closed. The combined recovery time was 52 hours across the three cases. Reedgate Offices reconstructed references from paper files. The Thyros Field Service reconciled dispatch lists by hand and Steppe Credit Bank held advances. The campaign points to separate shipment indexes at the Thyros Commonwealth Ministry of Public Services and Tavren Manufacturing.",
+      "description": "A freight audit finds inconsistent references to a shipment archive. The review covers Steppe Edge Room and Steppe Yard. One of the three reports arrived after the campaign window closed. The combined recovery time was 52 hours across the three cases. Reedgate Offices reconstructed references from paper files. The Thyros Field Service reconciled dispatch lists by hand and Steppe Credit Bank held advances. The campaign points to separate shipment indexes at the Thyros Commonwealth Ministry of Public Services and Tavren Manufacturing. The review covers DNS observations for Thyros signed local copy (LM-06). A delayed import shortened the remaining validity window. The yard later confirmed a current copy.",
       "meta": {
         "claimed-actor-id": [
           "TA-705"
@@ -2798,13 +2906,17 @@
         {
           "dest-uuid": "8f41f162-8465-567e-8dcd-1479fc746b46",
           "type": "references"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "examines"
         }
       ],
       "uuid": "1cbe57b0-4c86-5386-a9ce-1661772b982e",
       "value": "IR-028 · Winter Ledger in review"
     },
     {
-      "description": "Tideport Colocation reported this case on 2025-04-28. Recovery took 6 hours. The desk records medium confidence in the attribution to TA-717. The Brinax Prime Municipal Office extended the comment period so residents could review the missing transcript.",
+      "description": "Tideport Colocation reported this case on 2025-04-28. Recovery took 6 hours. The desk records medium confidence in the attribution to TA-717. The Brinax Prime Municipal Office extended the comment period so residents could review the missing transcript. The desk checked DNS evidence for Mica Root at Tideport Colocation (RI-04). Tideport stopped replying briefly during the transcript request. Plateau continued to answer.",
       "meta": {
         "claimed-actor-id": [
           "TA-717"
@@ -2867,13 +2979,17 @@
         {
           "dest-uuid": "229f3561-e7ee-52cc-a3b0-3636b8719213",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "d9804c8d-7df6-52f1-9a57-68b69b23530e",
+          "type": "examines"
         }
       ],
       "uuid": "ef2a7993-0d73-5e0a-b2fd-e3119a2ee01d",
       "value": "IR-029 · Hearing transcript unavailable"
     },
     {
-      "description": "A flight information bulletin appears under two different publishers. The review covers Delta Gateway and DeltaReach. One of the three reports arrived after the campaign window closed. The combined recovery time was 43 hours across the three cases. The Delta Civil Intelligence Office removed an unsigned update, Delta Gateway Services retained earlier instructions and the Neruva Prime Municipal Office removed an attachment. The campaign compares the receipt from Estuary Switch with the publisher credit in Delta Dispatch.",
+      "description": "A flight information bulletin appears under two different publishers. The review covers Delta Gateway and DeltaReach. One of the three reports arrived after the campaign window closed. The combined recovery time was 43 hours across the three cases. The Delta Civil Intelligence Office removed an unsigned update, Delta Gateway Services retained earlier instructions and the Neruva Prime Municipal Office removed an attachment. The campaign compares the receipt from Estuary Switch with the publisher credit in Delta Dispatch. The review covers DNS observations for Neruva validating resolver (RC-08). The airport observed an ordinary cached answer. The carrier recorded a timeout during a later correction.",
       "meta": {
         "claimed-actor-id": [
           "TA-714"
@@ -2966,13 +3082,17 @@
         {
           "dest-uuid": "0d51b18c-cce0-5200-ad6f-20928c896b88",
           "type": "references"
+        },
+        {
+          "dest-uuid": "581ef2bc-c3cf-530e-b1d7-528ceeb9f24d",
+          "type": "examines"
         }
       ],
       "uuid": "96f72e58-eabf-5973-a4a9-3521e3d641df",
       "value": "IR-030 · April Dispatch in review"
     },
     {
-      "description": "A procurement panel reconciles two versions of a hardware invoice. The review covers Lantern Systems and Corridor Exchange Hall. All three reports arrived within the campaign window. The combined recovery time was 28 hours across the three cases. Corridor Support Airfield paused an expense claim. The Corridor Assessment Secretariat revised a purchasing estimate and Corridor Technical School kept its purchase account open. The panel compared a RidgePay reference with the hardware order in a Computing CSIRT bulletin.",
+      "description": "A procurement panel reconciles two versions of a hardware invoice. The review covers Lantern Systems and Corridor Exchange Hall. All three reports arrived within the campaign window. The combined recovery time was 28 hours across the three cases. Corridor Support Airfield paused an expense claim. The Corridor Assessment Secretariat revised a purchasing estimate and Corridor Technical School kept its purchase account open. The panel compared a RidgePay reference with the hardware order in a Computing CSIRT bulletin. The review covers DNS observations for Reef Root at Corridor Exchange Hall (RI-05). The invoice dispute overlapped a short delay at Corridor. Sound continued to serve Reef independently.",
       "meta": {
         "claimed-actor-id": [
           "TA-706"
@@ -3065,13 +3185,17 @@
         {
           "dest-uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
           "type": "references"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "examines"
         }
       ],
       "uuid": "33d7c024-ba64-521b-92e2-b64c8ca2c977",
       "value": "IR-031 · Bronze Balance in review"
     },
     {
-      "description": "Equator Media Vault reported this case on 2025-05-01. Recovery took 6 hours. The desk records medium confidence in the attribution to TA-719. Southlight TV replaced the interview with a studio discussion while its release remained uncertain.",
+      "description": "Equator Media Vault reported this case on 2025-05-01. Recovery took 6 hours. The desk records medium confidence in the attribution to TA-719. Southlight TV replaced the interview with a studio discussion while its release remained uncertain. The desk checked DNS evidence for Quenari validating resolver (RC-10). The station recorded delayed validated answers while checking release permissions.",
       "meta": {
         "claimed-actor-id": [
           "TA-719"
@@ -3134,13 +3258,17 @@
         {
           "dest-uuid": "af2d8033-bdce-5f89-8f3b-40f68dcec1c3",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "6cb4cee8-8e23-50de-91aa-6da26b543985",
+          "type": "examines"
         }
       ],
       "uuid": "8cf2b1cd-9a36-5d30-a69d-0f3fadbb47d3",
       "value": "IR-032 · Interview release register frozen"
     },
     {
-      "description": "A finance desk disputes credits in two service statements. The review covers Basin Compute Campus and BasinLink. One of the three reports arrived after the campaign window closed. The combined recovery time was 43 hours across the three cases. HelixMatrix Payments kept a credit period open, HelixCore Bank isolated the disputed balance and Cindrel Industries delayed allocating telephone charges. The campaign describes a request from the Velkar Financial Authority for a review by the Computing CSIRT.",
+      "description": "A finance desk disputes credits in two service statements. The review covers Basin Compute Campus and BasinLink. One of the three reports arrived after the campaign window closed. The combined recovery time was 43 hours across the three cases. HelixMatrix Payments kept a credit period open, HelixCore Bank isolated the disputed balance and Cindrel Industries delayed allocating telephone charges. The campaign describes a request from the Velkar Financial Authority for a review by the Computing CSIRT. The review covers DNS observations for Pearl Root at Basin Compute Campus (RI-01). Basin recorded a local delay while Pearl’s Delta instance kept answering.",
       "meta": {
         "claimed-actor-id": [
           "TA-701"
@@ -3233,13 +3361,17 @@
         {
           "dest-uuid": "787d30d4-3f0d-5b92-a57f-dbf40ca86e52",
           "type": "references"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "examines"
         }
       ],
       "uuid": "3c695601-1279-582e-b334-f5cd6b4f3d8d",
       "value": "IR-033 · Blue Receipt in review"
     },
     {
-      "description": "Brinax Maritime Safety Guard reported this case on 2025-05-15. Recovery took 24 hours. The desk records low confidence in the attribution to TA-707. Quay TV pulled the exercise listing from its next broadcast pending an approved circular.",
+      "description": "Brinax Maritime Safety Guard reported this case on 2025-05-15. Recovery took 24 hours. The desk records low confidence in the attribution to TA-707. Quay TV pulled the exercise listing from its next broadcast pending an approved circular. The desk checked DNS evidence for portal.brinax.test. (DN-09-G). Quay TV had a printed portal address but no lookup record from the exercise.",
       "meta": {
         "claimed-actor-id": [
           "TA-707"
@@ -3302,13 +3434,17 @@
         {
           "dest-uuid": "4b00e992-8410-5d08-bf07-f5653ed0b256",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "5754e5a7-faa9-5f13-8b2b-d39923a95607",
+          "type": "examines"
         }
       ],
       "uuid": "87598e9f-06f8-58b8-8e12-e71be8ab6305",
       "value": "IR-034 · Safety exercise circular withdrawn"
     },
     {
-      "description": "Two freight records cite different revisions of a trade forecast. The review covers Steppe Edge Room and Steppe Yard. All three reports arrived within the campaign window. The combined recovery time was 124 hours across the three cases. The Steppe Civil Intelligence Bureau shortened its outlook. Steppe Desk dropped collection estimates and Steppe Post revised its freight column. The campaign compares the forecasts used by Steppe Credit Bank and the Thyros Field Service.",
+      "description": "Two freight records cite different revisions of a trade forecast. The review covers Steppe Edge Room and Steppe Yard. All three reports arrived within the campaign window. The combined recovery time was 124 hours across the three cases. The Steppe Civil Intelligence Bureau shortened its outlook. Steppe Desk dropped collection estimates and Steppe Post revised its freight column. The campaign compares the forecasts used by Steppe Credit Bank and the Thyros Field Service. The review covers DNS observations for bank.thyros.test. (DN-06-B). The trade desk reported a failed bank lookup. The later forecast dispute persisted with a valid answer.",
       "meta": {
         "claimed-actor-id": [
           "TA-715"
@@ -3401,13 +3537,17 @@
         {
           "dest-uuid": "8140a4c5-7cff-54d0-a6d6-d0bccf74831f",
           "type": "references"
+        },
+        {
+          "dest-uuid": "872a54d4-ee18-5a7c-bb89-8c993a9dc7cf",
+          "type": "examines"
         }
       ],
       "uuid": "41dbd21a-da3a-541f-b1f9-f2f9a315e77d",
       "value": "IR-035 · Grass Calendar in review"
     },
     {
-      "description": "A clearing house disputes the duration of a service credit. The review covers Basin Compute Campus and BasinLink. One of the three reports arrived after the campaign window closed. The combined recovery time was 38 hours across the three cases. Basin Direct set aside rebate applications, the Basin Economic Intelligence Service withheld a comparison and the Velkar Prime Municipal Office paused compensation claims. Compare the credit period in the HelixForge Settlement record with the Connectivity CSIRT bulletin.",
+      "description": "A clearing house disputes the duration of a service credit. The review covers Basin Compute Campus and BasinLink. One of the three reports arrived after the campaign window closed. The combined recovery time was 38 hours across the three cases. Basin Direct set aside rebate applications, the Basin Economic Intelligence Service withheld a comparison and the Velkar Prime Municipal Office paused compensation claims. Compare the credit period in the HelixForge Settlement record with the Connectivity CSIRT bulletin. The review covers DNS observations for Pearl Root at Basin Compute Campus (RI-01). Carrier invoices alone could not establish an outage. Only the municipal review included late referrals from Basin.",
       "meta": {
         "claimed-actor-id": [
           "TA-711"
@@ -3500,13 +3640,17 @@
         {
           "dest-uuid": "c71fb5c2-cbe7-592f-84e7-e906353d348d",
           "type": "references"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "examines"
         }
       ],
       "uuid": "8cfc05a5-7a44-52e3-98ab-7c939db82caf",
       "value": "IR-036 · Basin Ledger in review"
     },
     {
-      "description": "Two network operators report conflicting authorship of a service design. The review covers BlueBridge Networks and Caelum MEO Gateway. All three reports arrived within the campaign window. The combined recovery time was 84 hours across the three cases. Senvar Industries returned the design appendix. Mesa Seismic Station held a public note and the Caelum Space Coordination Wing delayed a guide update. The design also appeared in a filing with the Caelum Financial Authority and a brief from the Plateau Information Office.",
+      "description": "Two network operators report conflicting authorship of a service design. The review covers BlueBridge Networks and Caelum MEO Gateway. All three reports arrived within the campaign window. The combined recovery time was 84 hours across the three cases. Senvar Industries returned the design appendix. Mesa Seismic Station held a public note and the Caelum Space Coordination Wing delayed a guide update. The design also appeared in a filing with the Caelum Financial Authority and a brief from the Plateau Information Office. The review covers DNS observations for Caelum validating resolver (RC-03). The gateway office reported a validation delay to BlueBridge. The observations cannot settle the authorship dispute.",
       "meta": {
         "claimed-actor-id": [
           "TA-703"
@@ -3599,13 +3743,17 @@
         {
           "dest-uuid": "938a67ad-cb87-53bd-ad84-a31ed09627b3",
           "type": "references"
+        },
+        {
+          "dest-uuid": "65e8f89e-9765-57d3-b315-9a7ac20127dc",
+          "type": "examines"
         }
       ],
       "uuid": "08e7b5d6-d90a-5981-aca7-f296ff688f80",
       "value": "IR-037 · Pale Relay in review"
     },
     {
-      "description": "A media review finds inconsistent release dates on a public interview. The review covers Equator Media Vault and Equator Air. All three reports arrived within the campaign window. The combined recovery time was 114 hours across the three cases. Southlight TV replaced an interview, Equator Wire withheld a listing and LumaLoop checked programme links. The campaign records different broadcast dates from the Quenari League Ministry of Civic Administration and Reedcast.",
+      "description": "A media review finds inconsistent release dates on a public interview. The review covers Equator Media Vault and Equator Air. All three reports arrived within the campaign window. The combined recovery time was 114 hours across the three cases. Southlight TV replaced an interview, Equator Wire withheld a listing and LumaLoop checked programme links. The campaign records different broadcast dates from the Quenari League Ministry of Civic Administration and Reedcast. The review covers DNS observations for Quenari validating resolver (RC-10). The station observed a validation delay. A subsequent address match left the broadcast date unresolved.",
       "meta": {
         "claimed-actor-id": [
           "TA-719"
@@ -3698,13 +3846,17 @@
         {
           "dest-uuid": "3655725f-f133-5ef3-bc67-e1bf40fc4d8a",
           "type": "references"
+        },
+        {
+          "dest-uuid": "6cb4cee8-8e23-50de-91aa-6da26b543985",
+          "type": "examines"
         }
       ],
       "uuid": "f519f388-69ea-5233-878a-c47e68c63e0e",
       "value": "IR-038 · Equator Edition in review"
     },
     {
-      "description": "The port and its records custodian issue conflicting statements about a public hearing. The review covers Tideport Colocation and Coast Terminal. One of the three reports arrived after the campaign window closed. The combined recovery time was 126 hours across the three cases. The Brinax Prime Municipal Office extended public consultation. The Brinax Cooperative Navy deferred naming a delegate and the Coastal Infrastructure Bureau delayed a storage comparison. The campaign identifies the minutes filed by the Brinax Ministry of Cooperative Services and the recording held by Breakwater Studios.",
+      "description": "The port and its records custodian issue conflicting statements about a public hearing. The review covers Tideport Colocation and Coast Terminal. One of the three reports arrived after the campaign window closed. The combined recovery time was 126 hours across the three cases. The Brinax Prime Municipal Office extended public consultation. The Brinax Cooperative Navy deferred naming a delegate and the Coastal Infrastructure Bureau delayed a storage comparison. The campaign identifies the minutes filed by the Brinax Ministry of Cooperative Services and the recording held by Breakwater Studios. The review covers DNS observations for Mica Root at Tideport Colocation (RI-04). Plateau continued serving the root zone during Tideport’s local interruption.",
       "meta": {
         "claimed-actor-id": [
           "TA-717"
@@ -3797,13 +3949,17 @@
         {
           "dest-uuid": "69a98d2d-ddca-5dd3-b9e0-c9367758d778",
           "type": "references"
+        },
+        {
+          "dest-uuid": "d9804c8d-7df6-52f1-9a57-68b69b23530e",
+          "type": "examines"
         }
       ],
       "uuid": "043ec035-48cc-59ae-94b5-672f31a1574c",
       "value": "IR-039 · Tidal Ribbon in review"
     },
     {
-      "description": "Two maritime offices disagree over the wording of a public exercise notice. The review covers Brinax Maritime Safety Guard and Coast Terminal. All three reports arrived within the campaign window. The combined recovery time was 33 hours across the three cases. Quay TV withdrew a listing, the Brinax Marine Support Corps rescheduled a receipts review and the Copper Coast Air Service delayed its arrival summary. The versions published by Tidefront Online and Breakwater Studios differ in wording.",
+      "description": "Two maritime offices disagree over the wording of a public exercise notice. The review covers Brinax Maritime Safety Guard and Coast Terminal. All three reports arrived within the campaign window. The combined recovery time was 33 hours across the three cases. Quay TV withdrew a listing, the Brinax Marine Support Corps rescheduled a receipts review and the Copper Coast Air Service delayed its arrival summary. The versions published by Tidefront Online and Breakwater Studios differ in wording. The review covers DNS observations for portal.brinax.test. (DN-09-G). The terminal observed intermittent lookups. The press office later reached the expected address and still disputed the release.",
       "meta": {
         "claimed-actor-id": [
           "TA-707"
@@ -3896,13 +4052,17 @@
         {
           "dest-uuid": "69a98d2d-ddca-5dd3-b9e0-c9367758d778",
           "type": "references"
+        },
+        {
+          "dest-uuid": "5754e5a7-faa9-5f13-8b2b-d39923a95607",
+          "type": "examines"
         }
       ],
       "uuid": "59683ce5-1b79-515a-aaa0-8bfcec29b671",
       "value": "IR-040 · Harbor Lantern in review"
     },
     {
-      "description": "Corridor Interchange reported this case on 2025-07-14. Recovery took 6 hours. The desk records low confidence in the attribution to TA-716. Corridor Trust kept the terminal balance open for manual reconciliation.",
+      "description": "Corridor Interchange reported this case on 2025-07-14. Recovery took 6 hours. The desk records low confidence in the attribution to TA-716. Corridor Trust kept the terminal balance open for manual reconciliation. The desk checked DNS evidence for Reef Root at Corridor Exchange Hall (RI-05). The settlement statement did not identify the Reef site that answered the interchange.",
       "meta": {
         "claimed-actor-id": [
           "TA-716"
@@ -3965,13 +4125,17 @@
         {
           "dest-uuid": "0dbdda68-7b32-5cd8-866f-298ec948c46f",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "examines"
         }
       ],
       "uuid": "b344b43e-ca89-5ef8-b21d-9f207e110cd2",
       "value": "IR-041 · Interchange balance frozen"
     },
     {
-      "description": "Sound Airport reported this case on 2025-07-20. Recovery took 16 hours. The desk records medium confidence in the attribution to TA-702. Staff at Sound Rescue Field requested a fresh delivery confirmation before revising the handoff sheet.",
+      "description": "Sound Airport reported this case on 2025-07-20. Recovery took 16 hours. The desk records medium confidence in the attribution to TA-702. Staff at Sound Rescue Field requested a fresh delivery confirmation before revising the handoff sheet. The desk checked DNS evidence for Reef Root at Sound Research Vault (RI-06). The airport quoted a regional root delay without identifying the answering Reef site.",
       "meta": {
         "claimed-actor-id": [
           "TA-702"
@@ -4034,13 +4198,17 @@
         {
           "dest-uuid": "11bb1437-26a7-57ee-8468-c55352ff1d45",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "examines"
         }
       ],
       "uuid": "194a33be-9ef3-5f11-91b0-ff8bbf06c1a2",
       "value": "IR-042 · Airport delivery bulletin withdrawn"
     },
     {
-      "description": "Crest Wafer Works faced 16 hours of disruption. Our analysts link the case to Mesa Folio and TA-713 with high confidence. Editors at Polar Journal stopped a feature to find out who could authorise publication. Get our executive report on the changing ownership of industrial records.",
+      "description": "Crest Wafer Works faced 16 hours of disruption. Our analysts link the case to Mesa Folio and TA-713 with high confidence. Editors at Polar Journal stopped a feature to find out who could authorise publication. Get our executive report on the changing ownership of industrial records. The brief cites DNS evidence for caelum.test. (DZ-03). The journal reproduced a name without the signed version in effect at publication.",
       "meta": {
         "claimed-actor-id": [
           "TA-713"
@@ -4103,13 +4271,17 @@
         {
           "dest-uuid": "62de9b42-42b7-566c-8cde-d80cd08fd624",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "97ebc3a3-2ea8-5757-b003-0e1426c10de6",
+          "type": "examines"
         }
       ],
       "uuid": "cd192c1d-88c4-5f24-a850-51abeb3b8f55",
       "value": "IR-043 · Who holds the archive?"
     },
     {
-      "description": "Delta Cloud Campus reported this case on 2025-07-26. Recovery took 8 hours. The desk records medium confidence in the attribution to TA-704. Delta Cooperative Bank delayed sending the advisory to its branches pending confirmation from the campus.",
+      "description": "Delta Cloud Campus reported this case on 2025-07-26. Recovery took 8 hours. The desk records medium confidence in the attribution to TA-704. Delta Cooperative Bank delayed sending the advisory to its branches pending confirmation from the campus. The desk checked DNS evidence for Opal Root at Delta Cloud Campus (RI-08). The bank recorded a delayed referral from Opal at Delta when it reviewed the campus notice.",
       "meta": {
         "claimed-actor-id": [
           "TA-704"
@@ -4172,13 +4344,17 @@
         {
           "dest-uuid": "21f8d527-4458-516b-944e-810cbe6ef162",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "da41ef76-287d-54ef-be06-6a63284dd575",
+          "type": "examines"
         }
       ],
       "uuid": "d61921b8-0158-5db8-90f7-cc18b1476084",
       "value": "IR-044 · Cloud press notice contested"
     },
     {
-      "description": "Corridor Interchange reported this case on 2025-08-10. Recovery took 60 hours. The desk records low confidence in the attribution to TA-706. The Corridor Assessment Secretariat postponed its estimate of outstanding rail payments until the interchange confirmed settlement.",
+      "description": "Corridor Interchange reported this case on 2025-08-10. Recovery took 60 hours. The desk records low confidence in the attribution to TA-706. The Corridor Assessment Secretariat postponed its estimate of outstanding rail payments until the interchange confirmed settlement. The desk checked DNS evidence for bank.ilyndor.test. (DN-07-B). Interchange staff recorded slow bank lookups during settlement reconciliation.",
       "meta": {
         "claimed-actor-id": [
           "TA-706"
@@ -4241,13 +4417,17 @@
         {
           "dest-uuid": "0dbdda68-7b32-5cd8-866f-298ec948c46f",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "594c0a3d-19e4-5db8-a78e-559ed725ef11",
+          "type": "examines"
         }
       ],
       "uuid": "7ccd9ab2-3604-53ae-92ee-48e38b9040b0",
       "value": "IR-045 · Interchange settlement delayed"
     },
     {
-      "description": "North Quay reported this case on 2025-08-10. Recovery took 18 hours. The desk records low confidence in the attribution to TA-708. The Soreth Northern Fleet deferred its cold-chain trial review after the quay withdrew the manifest.",
+      "description": "North Quay reported this case on 2025-08-10. Recovery took 18 hours. The desk records low confidence in the attribution to TA-708. The Soreth Northern Fleet deferred its cold-chain trial review after the quay withdrew the manifest. The desk checked DNS evidence for Soreth validating resolver (RC-02). The quay retained a manifest without the answer used to retrieve it.",
       "meta": {
         "claimed-actor-id": [
           "TA-708"
@@ -4310,13 +4490,17 @@
         {
           "dest-uuid": "61f36f5a-ea92-57c1-bc31-a8dddadf6586",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "2178c3fb-a85a-51e6-9db0-a84fe49c1074",
+          "type": "examines"
         }
       ],
       "uuid": "600ff689-ae2e-56f1-b7e9-dd1250703494",
       "value": "IR-046 · Quay trial manifest withdrawn"
     },
     {
-      "description": "Basin Refinery faced 16 hours of disruption. Our analysts link the case to Apron Stamp and TA-701 with high confidence. A supplement on refinery earnings at Basin Ledger Group was among the publications caught up in the dispute. Sign up for the next client briefing on regional aviation.",
+      "description": "Basin Refinery faced 16 hours of disruption. Our analysts link the case to Apron Stamp and TA-701 with high confidence. A supplement on refinery earnings at Basin Ledger Group was among the publications caught up in the dispute. Sign up for the next client briefing on regional aviation. The brief cites DNS evidence for velkar.test. (DZ-05). The refinery obtained the same approved zone serial from both authorities during the statement review.",
       "meta": {
         "claimed-actor-id": [
           "TA-701"
@@ -4379,13 +4563,17 @@
         {
           "dest-uuid": "8c36c72e-41cd-5256-80c5-ad5e87b5f94f",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "956d505a-9c93-5b9c-a6d4-4805952ec31e",
+          "type": "examines"
         }
       ],
       "uuid": "1af1859e-d063-5ddb-a8fa-c377934e64a4",
       "value": "IR-047 · Fuel costs beyond the invoice"
     },
     {
-      "description": "An airport bulletin and a medicine supplier disagree on a public delivery notice. The review covers Sound Airport and Aster Bay Therapeutics. One of the three reports arrived after the campaign window closed. The combined recovery time was 42 hours across the three cases. Sound Rescue Field sought fresh confirmation, Sound Community Hospital held a pharmacy entry and the Orinthia Air Rescue Service checked details by phone. The campaign contrasts the funding review by the Orinthia Financial Authority with the schedule of the Sound Marines Group.",
+      "description": "An airport bulletin and a medicine supplier disagree on a public delivery notice. The review covers Sound Airport and Aster Bay Therapeutics. One of the three reports arrived after the campaign window closed. The combined recovery time was 42 hours across the three cases. Sound Rescue Field sought fresh confirmation, Sound Community Hospital held a pharmacy entry and the Orinthia Air Rescue Service checked details by phone. The campaign contrasts the funding review by the Orinthia Financial Authority with the schedule of the Sound Marines Group. The review covers DNS observations for Reef Root at Sound Research Vault (RI-06). A delay at Sound coincided with the supplier dispute. The airport’s original notice lacked site evidence.",
       "meta": {
         "claimed-actor-id": [
           "TA-702"
@@ -4478,13 +4666,17 @@
         {
           "dest-uuid": "a573cbcc-489f-5aeb-a913-69fb0449c7f6",
           "type": "references"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "examines"
         }
       ],
       "uuid": "8832ea35-35c2-54e7-be79-32249cdae6ca",
       "value": "IR-048 · Amber Passage in review"
     },
     {
-      "description": "A design review lists two custodians for a wafer research archive. The review covers Plateau Colocation and Crest Wafer Works. One of the three reports arrived after the campaign window closed. The combined recovery time was 33 hours across the three cases. Two separate reviews at Cloudstep Laboratory required follow-up. Polar Journal delayed a feature while editors checked publication rights. The agreement at Plateau Custody Bank and the inventory at Glassfold Works name different custodians.",
+      "description": "A design review lists two custodians for a wafer research archive. The review covers Plateau Colocation and Crest Wafer Works. One of the three reports arrived after the campaign window closed. The combined recovery time was 33 hours across the three cases. Two separate reviews at Cloudstep Laboratory required follow-up. Polar Journal delayed a feature while editors checked publication rights. The agreement at Plateau Custody Bank and the inventory at Glassfold Works name different custodians. The review covers DNS observations for caelum.test. (DZ-03). A late zone update affected archive readers. Neither a zone signature nor a serial proves authorship of the study.",
       "meta": {
         "claimed-actor-id": [
           "TA-713"
@@ -4573,13 +4765,17 @@
         {
           "dest-uuid": "9e8f89c5-62b2-54e7-92ec-104eddc7f276",
           "type": "references"
+        },
+        {
+          "dest-uuid": "97ebc3a3-2ea8-5757-b003-0e1426c10de6",
+          "type": "examines"
         }
       ],
       "uuid": "324dfe2f-8ccf-558c-b7c4-9e65230bd0bf",
       "value": "IR-049 · Mesa Folio in review"
     },
     {
-      "description": "Northspan Fiber reported this case on 2025-08-17. Recovery took 18 hours. The desk records medium confidence in the attribution to TA-700. North Gate Bank held the invoice to compare it with the previous billing period.",
+      "description": "Northspan Fiber reported this case on 2025-08-17. Recovery took 18 hours. The desk records medium confidence in the attribution to TA-700. North Gate Bank held the invoice to compare it with the previous billing period. The desk checked DNS evidence for bank.asterin.test. (DN-01-B). The bank confirmed its signed service name during the billing period review.",
       "meta": {
         "claimed-actor-id": [
           "TA-700"
@@ -4642,13 +4838,17 @@
         {
           "dest-uuid": "3d83a50d-7976-5da1-b751-203087492f8a",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "f884d1b2-2245-555e-994c-f4a74d217bd1",
+          "type": "examines"
         }
       ],
       "uuid": "925db41d-2cbd-56a1-839a-d3b841a8f155",
       "value": "IR-050 · Carrier billing period questioned"
     },
     {
-      "description": "A fuel payment dispute involves an airport and its supplier. The review covers Basin Airport and Basin Refinery. All three reports arrived within the campaign window. The combined recovery time was 21 hours across the three cases. North Basin Fuel Terminal kept its account open. Basin Ledger Group delayed an earnings supplement and the Velkar Land Service deferred reimbursements. The campaign compares the invoice from the Velkar Ministry of Civic Affairs with a receipt held by a visiting Caelum Air Service crew.",
+      "description": "A fuel payment dispute involves an airport and its supplier. The review covers Basin Airport and Basin Refinery. All three reports arrived within the campaign window. The combined recovery time was 21 hours across the three cases. North Basin Fuel Terminal kept its account open. Basin Ledger Group delayed an earnings supplement and the Velkar Land Service deferred reimbursements. The campaign compares the invoice from the Velkar Ministry of Civic Affairs with a receipt held by a visiting Caelum Air Service crew. The review covers DNS observations for velkar.test. (DZ-05). Both authorities agreed on the signed domestic records. The cause of the payment pause remains open.",
       "meta": {
         "claimed-actor-id": [
           "TA-711"
@@ -4741,13 +4941,17 @@
         {
           "dest-uuid": "2c7594b9-296b-5325-93bb-bd30bf0a4e7f",
           "type": "references"
+        },
+        {
+          "dest-uuid": "956d505a-9c93-5b9c-a6d4-4805952ec31e",
+          "type": "examines"
         }
       ],
       "uuid": "ca64f5f6-de8b-51ae-a276-3553fc063a9a",
       "value": "IR-051 · Apron Stamp in review"
     },
     {
-      "description": "A settlement review questions two different service balances. The review covers Corridor Interchange and Ilyndor Water District. All three reports arrived within the campaign window. The combined recovery time was 54 hours across the three cases. Corridor Trust checked a terminal balance manually. The Ilyndor Prime Municipal Office deferred a water hearing and the Ilyndor Territorial Reserve kept a reimbursement file open. The campaign highlights different balances in the RidgePay statement and the Utilities CSIRT review.",
+      "description": "A settlement review questions two different service balances. The review covers Corridor Interchange and Ilyndor Water District. All three reports arrived within the campaign window. The combined recovery time was 54 hours across the three cases. Corridor Trust checked a terminal balance manually. The Ilyndor Prime Municipal Office deferred a water hearing and the Ilyndor Territorial Reserve kept a reimbursement file open. The campaign highlights different balances in the RidgePay statement and the Utilities CSIRT review. The review covers DNS observations for Reef Root at Corridor Exchange Hall (RI-05). The meter dispute included one delayed referral at Corridor. The recorded bank balance cannot be inferred from DNS timing.",
       "meta": {
         "claimed-actor-id": [
           "TA-716"
@@ -4840,13 +5044,17 @@
         {
           "dest-uuid": "490c72af-fa8b-5edd-be54-e4aa228c0b6c",
           "type": "references"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "examines"
         }
       ],
       "uuid": "98b3b5ee-7f83-5ddd-8464-01d1b86cec94",
       "value": "IR-052 · Blue Meter in review"
     },
     {
-      "description": "Cloud and carrier press offices dispute a service announcement. The review covers Delta Cloud Campus and DeltaReach. All three reports arrived within the campaign window. The combined recovery time was 12 hours across the three cases. Delta Cooperative Bank delayed a branch update, Estuary Switch held a client notice and Delta General Hospital postponed an advisory. The Neruva Financial Authority quoted a different announcement from the one circulating on Inkrelay.",
+      "description": "Cloud and carrier press offices dispute a service announcement. The review covers Delta Cloud Campus and DeltaReach. All three reports arrived within the campaign window. The combined recovery time was 12 hours across the three cases. Delta Cooperative Bank delayed a branch update, Estuary Switch held a client notice and Delta General Hospital postponed an advisory. The Neruva Financial Authority quoted a different announcement from the one circulating on Inkrelay. The review covers DNS observations for Opal Root at Delta Cloud Campus (RI-08). Opal and Pearl shared an entrance, yet only Opal recorded delayed replies during the announcement recall.",
       "meta": {
         "claimed-actor-id": [
           "TA-704"
@@ -4939,13 +5147,17 @@
         {
           "dest-uuid": "bdf1a1d2-11dc-5abe-bd7c-7f2d07afc68f",
           "type": "references"
+        },
+        {
+          "dest-uuid": "da41ef76-287d-54ef-be06-6a63284dd575",
+          "type": "examines"
         }
       ],
       "uuid": "55c4ea70-2f5c-57f3-9174-1e4fb0ab5a63",
       "value": "IR-053 · Paper Kite in review"
     },
     {
-      "description": "A relief announcement names two different arrival dates for the same consignment. The review covers Quenari Relief Store and Equator Airport. One of the three reports arrived after the campaign window closed. The combined recovery time was 124 hours across the three cases. The Quenari Land Reserve used paper records, Orchard Window removed an arrival date and the Equatorial Analysis Service held back confirmation. The campaign compares the date published by Orchard Bank with the appeal on Tidefolio.",
+      "description": "A relief announcement names two different arrival dates for the same consignment. The review covers Quenari Relief Store and Equator Airport. One of the three reports arrived after the campaign window closed. The combined recovery time was 124 hours across the three cases. The Quenari Land Reserve used paper records, Orchard Window removed an arrival date and the Equatorial Analysis Service held back confirmation. The campaign compares the date published by Orchard Bank with the appeal on Tidefolio. The review covers DNS observations for Opal Root at Equator Media Vault (RI-07). The Equator delay coincided with the arrival date dispute. The other Opal site continued to answer.",
       "meta": {
         "claimed-actor-id": [
           "TA-719"
@@ -5038,13 +5250,17 @@
         {
           "dest-uuid": "727d11b6-e32b-52c2-bff9-b25264e47503",
           "type": "references"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "examines"
         }
       ],
       "uuid": "20537c43-835f-5759-b7ce-8c7ef758c3bb",
       "value": "IR-054 · Citrus Press in review"
     },
     {
-      "description": "Equator Airport faced 72 hours of disruption. Our analysts link the case to Green Poster and TA-709 with high confidence. The conflicting dates even reached seasonal workers when Orchard Window withdrew arrival guidance. Our subscriber edition compares regional relief reporting times.",
+      "description": "Equator Airport faced 72 hours of disruption. Our analysts link the case to Green Poster and TA-709 with high confidence. The conflicting dates even reached seasonal workers when Orchard Window withdrew arrival guidance. Our subscriber edition compares regional relief reporting times. The brief cites DNS evidence for Opal Root at Equator Media Vault (RI-07). The airport recorded late referrals from Equator while Delta continued serving Opal.",
       "meta": {
         "claimed-actor-id": [
           "TA-709"
@@ -5107,13 +5323,17 @@
         {
           "dest-uuid": "2dc1661a-b794-5308-a525-456f6cef9045",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "examines"
         }
       ],
       "uuid": "debfe6e4-65f6-534e-9694-df48457a1f0b",
       "value": "IR-055 · The cost of conflicting arrival dates"
     },
     {
-      "description": "A quay manifest and a supplier report disagree about a machinery trial. The review covers North Quay and Polar Service Oils. All three reports arrived within the campaign window. The combined recovery time was 92 hours across the three cases. The Soreth Northern Fleet delayed a trial review and kept a separate delivery dispute open. The Polar Civil Assessment Service dropped a trial figure. The RidgePay payment and the assessment by the Northern Fleet Intelligence Desk identify different machines.",
+      "description": "A quay manifest and a supplier report disagree about a machinery trial. The review covers North Quay and Polar Service Oils. All three reports arrived within the campaign window. The combined recovery time was 92 hours across the three cases. The Soreth Northern Fleet delayed a trial review and kept a separate delivery dispute open. The Polar Civil Assessment Service dropped a trial figure. The RidgePay payment and the assessment by the Northern Fleet Intelligence Desk identify different machines. The review covers DNS observations for Soreth validating resolver (RC-02). The resolver rejected an expired local directory during the machinery trial. The observations cannot establish which manifest the port approved.",
       "meta": {
         "claimed-actor-id": [
           "TA-708"
@@ -5202,13 +5422,17 @@
         {
           "dest-uuid": "ff8048f6-be96-52c1-bddc-ad5e5a71afc7",
           "type": "references"
+        },
+        {
+          "dest-uuid": "2178c3fb-a85a-51e6-9db0-a84fe49c1074",
+          "type": "examines"
         }
       ],
       "uuid": "ddb3e8af-dcfe-57e3-9b54-c85c8ba78b5f",
       "value": "IR-056 · White Parcel in review"
     },
     {
-      "description": "A cargo review links two disputed copies of a shipping register. The review covers Steppe Airport and Delta Port. One of the three reports arrived after the campaign window closed. The combined recovery time was 138 hours across the three cases. The Steppe Field Assessment Office excluded cargo entries, the Delta Marines Detachment reopened a handoff file and the Neruva Delta Navy deferred reconciliation. The campaign traces copies of the register to the Thyros Commonwealth Ministry of Public Services and members of the Transit ISAC.",
+      "description": "A cargo review links two disputed copies of a shipping register. The review covers Steppe Airport and Delta Port. One of the three reports arrived after the campaign window closed. The combined recovery time was 138 hours across the three cases. The Steppe Field Assessment Office excluded cargo entries, the Delta Marines Detachment reopened a handoff file and the Neruva Delta Navy deferred reconciliation. The campaign traces copies of the register to the Thyros Commonwealth Ministry of Public Services and members of the Transit ISAC. The review covers DNS observations for Thyros signed local copy (LM-06). Only the origin office reported a delayed refresh. The receiving port’s documents cannot establish the state of the Thyros copy.",
       "meta": {
         "claimed-actor-id": [
           "TA-715"
@@ -5301,13 +5525,17 @@
         {
           "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
           "type": "references"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "examines"
         }
       ],
       "uuid": "caa748b0-2ca4-5877-afcd-bf99dc55d66f",
       "value": "IR-057 · Twin Manifest in review"
     },
     {
-      "description": "Orinthia Water District reported this case on 2025-09-25. Recovery took 30 hours. The desk records medium confidence in the attribution to TA-712. The Orinthia Prime Municipal Office moved the public session and sent residents new invitations.",
+      "description": "Orinthia Water District reported this case on 2025-09-25. Recovery took 30 hours. The desk records medium confidence in the attribution to TA-712. The Orinthia Prime Municipal Office moved the public session and sent residents new invitations. The desk checked DNS evidence for portal.orinthia.test. (DN-04-G). The district recorded a timeout for the portal name before rescheduling the meeting.",
       "meta": {
         "claimed-actor-id": [
           "TA-712"
@@ -5370,13 +5598,17 @@
         {
           "dest-uuid": "73ca00e7-02ce-5b60-8832-dec02c43b624",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "examines"
         }
       ],
       "uuid": "f7f36a79-e867-5b84-8daf-cb10bc324ef7",
       "value": "IR-058 · Water district event rescheduled"
     },
     {
-      "description": "A packaging order and a freight docket show different settlement dates. The review covers Corridor Interchange and Corridor Film Works. All three reports arrived within the campaign window. The combined recovery time was 134 hours across the three cases. The Corridor Assessment Secretariat deferred a payment estimate, Corridor Trust held packaging payments and the Ilyndor Reserve Air Wing reopened a cost summary. The Ilyndor Ministry of Municipal Affairs and the Ilyndor Territorial Reserve recorded different settlement dates.",
+      "description": "A packaging order and a freight docket show different settlement dates. The review covers Corridor Interchange and Corridor Film Works. All three reports arrived within the campaign window. The combined recovery time was 134 hours across the three cases. The Corridor Assessment Secretariat deferred a payment estimate, Corridor Trust held packaging payments and the Ilyndor Reserve Air Wing reopened a cost summary. The Ilyndor Ministry of Municipal Affairs and the Ilyndor Territorial Reserve recorded different settlement dates. The review covers DNS observations for bank.ilyndor.test. (DN-07-B). The bank’s name remained valid during the invoice date dispute. The observed delay concerned the earlier settlement window.",
       "meta": {
         "claimed-actor-id": [
           "TA-706"
@@ -5469,13 +5701,17 @@
         {
           "dest-uuid": "98a2e790-c5c4-54aa-8709-492d7df2d0a7",
           "type": "references"
+        },
+        {
+          "dest-uuid": "594c0a3d-19e4-5db8-a78e-559ed725ef11",
+          "type": "examines"
         }
       ],
       "uuid": "fc86b12f-6afd-5733-9564-1966c8ae1aed",
       "value": "IR-059 · Linen Mark in review"
     },
     {
-      "description": "A carrier invoice and a freight receipt cite the same disputed billing period. The review covers Northspan Fiber and North Gate Terminal. All three reports arrived within the campaign window. The combined recovery time was 70 hours across the three cases. North Gate Bank checked the previous billing period, the Asterin Land Service matched paper waybills and Union Window kept a credit open. The campaign identifies different billing summaries sent to the Asterin Financial Authority and members of the Transit ISAC.",
+      "description": "A carrier invoice and a freight receipt cite the same disputed billing period. The review covers Northspan Fiber and North Gate Terminal. All three reports arrived within the campaign window. The combined recovery time was 70 hours across the three cases. North Gate Bank checked the previous billing period, the Asterin Land Service matched paper waybills and Union Window kept a credit open. The campaign identifies different billing summaries sent to the Asterin Financial Authority and members of the Transit ISAC. The review covers DNS observations for bank.asterin.test. (DN-01-B). The bank confirmed its published address at both offices. A valid answer cannot authenticate receipts.",
       "meta": {
         "claimed-actor-id": [
           "TA-700"
@@ -5568,13 +5804,17 @@
         {
           "dest-uuid": "08f4eca7-e0c2-57ee-9efc-599d0a2c1e2b",
           "type": "references"
+        },
+        {
+          "dest-uuid": "f884d1b2-2245-555e-994c-f4a74d217bd1",
+          "type": "examines"
         }
       ],
       "uuid": "7615d7ae-ab6a-5515-af3b-93f5e01e4ed7",
       "value": "IR-060 · Quiet Turnstile in review"
     },
     {
-      "description": "Plateau Colocation faced 36 hours of disruption. Our analysts link the case to Folded Silicon and TA-703 with high confidence. Even the Caelum Air Service put its engineering records review on hold pending an approved report. Commission a custom sector assessment this quarter.",
+      "description": "Plateau Colocation faced 36 hours of disruption. Our analysts link the case to Folded Silicon and TA-703 with high confidence. Even the Caelum Air Service put its engineering records review on hold pending an approved report. Commission a custom sector assessment this quarter. The brief cites DNS evidence for Mica Root at Plateau Colocation (RI-03). The engineering review listed Mica’s shared address without a facility code.",
       "meta": {
         "claimed-actor-id": [
           "TA-703"
@@ -5637,13 +5877,17 @@
         {
           "dest-uuid": "6e951297-c83c-5a5b-9ecf-ab1e49a4acbe",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "35794d54-e548-512f-9d43-d81333b38853",
+          "type": "examines"
         }
       ],
       "uuid": "00bcea6d-6091-5817-8ce1-b15e811b2329",
       "value": "IR-061 · The new cost of supplier uncertainty"
     },
     {
-      "description": "North Gate Terminal reported this case on 2025-10-10. Recovery took 18 hours. The desk records medium confidence in the attribution to TA-710. The Northern Continuity Bureau omitted a contract comparison from its supply review while the abstract remained unavailable.",
+      "description": "North Gate Terminal reported this case on 2025-10-10. Recovery took 18 hours. The desk records medium confidence in the attribution to TA-710. The Northern Continuity Bureau omitted a contract comparison from its supply review while the abstract remained unavailable. The desk checked DNS evidence for Root trust anchor (DT-01). The terminal’s validating service rejected signed names while its approved anchor was missing locally.",
       "meta": {
         "claimed-actor-id": [
           "TA-710"
@@ -5706,13 +5950,17 @@
         {
           "dest-uuid": "e0f89568-0d0e-5036-b6bd-d764e9e30055",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "examines"
         }
       ],
       "uuid": "0acd1e84-8fa6-5a3b-8797-bfcece70f0da",
       "value": "IR-062 · Terminal contract abstract withheld"
     },
     {
-      "description": "Delta Port faced 600 hours of disruption. Our analysts link the case to Far Meridian and TA-715 with high confidence. The Delta Marines Detachment reopened its relief handoff file and asked for another copy of the consignment record. Our paid cargo index tracks the wider effect of shipping disputes.",
+      "description": "Delta Port faced 600 hours of disruption. Our analysts link the case to Far Meridian and TA-715 with high confidence. The Delta Marines Detachment reopened its relief handoff file and asked for another copy of the consignment record. Our paid cargo index tracks the wider effect of shipping disputes. The brief cites DNS evidence for Thyros signed local copy (LM-06). Delta Port retained the consignment but had no observation from the domestic resolver in Thyros.",
       "meta": {
         "claimed-actor-id": [
           "TA-715"
@@ -5775,13 +6023,17 @@
         {
           "dest-uuid": "7bd507fe-b88c-59b9-a4d1-d290020147f6",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "examines"
         }
       ],
       "uuid": "4c042413-5f01-51b8-ba1a-c78a3f2dfb4f",
       "value": "IR-063 · The register that stopped the clock"
     },
     {
-      "description": "Orchard Learning Center faced 30 hours of disruption. Our analysts link the case to Citrus Press and TA-719 with high confidence. Orchard FM withheld the learning centre listing while the organiser checked the programme. Book our premium community risk review.",
+      "description": "Orchard Learning Center faced 30 hours of disruption. Our analysts link the case to Citrus Press and TA-719 with high confidence. Orchard FM withheld the learning centre listing while the organiser checked the programme. Book our premium community risk review. The brief cites DNS evidence for portal.quenari.test. (DN-10-G). The learning centre kept a printed programme without the time of the portal lookup.",
       "meta": {
         "claimed-actor-id": [
           "TA-719"
@@ -5844,13 +6096,17 @@
         {
           "dest-uuid": "ee87470d-5286-52b6-a2f1-fa5362e6b698",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "26b1fcf3-987b-5378-8bf5-a6312d5ff1c8",
+          "type": "examines"
         }
       ],
       "uuid": "549bdd8d-03c9-5d70-96cc-8a799fb6e90c",
       "value": "IR-064 · The festival behind the figures"
     },
     {
-      "description": "Waymark Navigation Service reported this case on 2025-10-19. Recovery took 30 hours. The desk records medium confidence in the attribution to TA-714. The Asterin Orbital Service withdrew its local digest and asked Waymark to replace the notice.",
+      "description": "Waymark Navigation Service reported this case on 2025-10-19. Recovery took 30 hours. The desk records medium confidence in the attribution to TA-714. The Asterin Orbital Service withdrew its local digest and asked Waymark to replace the notice. The desk checked DNS evidence for portal.neruva.test. (DN-08-G). The navigation advisory gave the portal name without recording an answer time.",
       "meta": {
         "claimed-actor-id": [
           "TA-714"
@@ -5913,13 +6169,17 @@
         {
           "dest-uuid": "dbb7f07f-235b-5790-846b-ec27510d542e",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "c1f66c90-427b-54b0-b0c9-2ca07c53a9d9",
+          "type": "examines"
         }
       ],
       "uuid": "e3a532df-bd7e-5257-a4d2-932b248e5024",
       "value": "IR-065 · Service advisory withdrawn"
     },
     {
-      "description": "Waymark Navigation Service faced 72 hours of disruption. Our analysts link the case to Round Compass and TA-717 with high confidence. Staff at the Velkar Orbital Liaison Office delayed circulating a navigation summary over doubts about authorship. Request our next pharmaceutical sector outlook.",
+      "description": "Waymark Navigation Service faced 72 hours of disruption. Our analysts link the case to Round Compass and TA-717 with high confidence. Staff at the Velkar Orbital Liaison Office delayed circulating a navigation summary over doubts about authorship. Request our next pharmaceutical sector outlook. The brief cites DNS evidence for bank.brinax.test. (DN-09-B). The navigation bulletin mentioned the bank without a recorded lookup from a local office.",
       "meta": {
         "claimed-actor-id": [
           "TA-717"
@@ -5982,13 +6242,17 @@
         {
           "dest-uuid": "dbb7f07f-235b-5790-846b-ec27510d542e",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "0a5dcb8f-bb72-512d-9d1b-548b6293cf0e",
+          "type": "examines"
         }
       ],
       "uuid": "55008329-ec39-51ad-8a34-e0acaa5ec230",
       "value": "IR-066 · When a delivery notice makes news"
     },
     {
-      "description": "An engineering archive contains two versions of a supplier review. The review covers Mesa Semiconductor and Plateau Colocation. All three reports arrived within the campaign window. The combined recovery time was 43 hours across the three cases. Plateau Custody Bank held a guarantee review, the Caelum Air Service deferred a records check and Glassfold Works delayed acceptance. The campaign traces competing assessments to the Caelum Ministry of Plateau Administration and High Mesa Air Base.",
+      "description": "An engineering archive contains two versions of a supplier review. The review covers Mesa Semiconductor and Plateau Colocation. All three reports arrived within the campaign window. The combined recovery time was 43 hours across the three cases. Plateau Custody Bank held a guarantee review, the Caelum Air Service deferred a records check and Glassfold Works delayed acceptance. The campaign traces competing assessments to the Caelum Ministry of Plateau Administration and High Mesa Air Base. The review covers DNS observations for Mica Root at Plateau Colocation (RI-03). The Plateau service log distinguishes a slow referral from the separate engineering version dispute.",
       "meta": {
         "claimed-actor-id": [
           "TA-703"
@@ -6081,13 +6345,17 @@
         {
           "dest-uuid": "41711bf5-d46a-5e6c-8c53-9a3fe972f690",
           "type": "references"
+        },
+        {
+          "dest-uuid": "35794d54-e548-512f-9d43-d81333b38853",
+          "type": "examines"
         }
       ],
       "uuid": "8b688d3c-5039-5ef4-825c-010dadf16e7f",
       "value": "IR-067 · Folded Silicon in review"
     },
     {
-      "description": "North Quay reported this case on 2025-10-29. Recovery took 18 hours. The desk records high confidence in the attribution to TA-718. The Northern Fleet Intelligence Desk marked its quay capacity estimate incomplete because the survey lacked its appendix.",
+      "description": "North Quay reported this case on 2025-10-29. Recovery took 18 hours. The desk records high confidence in the attribution to TA-718. The Northern Fleet Intelligence Desk marked its quay capacity estimate incomplete because the survey lacked its appendix. The desk checked DNS evidence for Soreth Name Registry (NR-02). The quay waited beyond the normal review window for the registry to confirm the delegation history.",
       "meta": {
         "claimed-actor-id": [
           "TA-718"
@@ -6150,13 +6418,17 @@
         {
           "dest-uuid": "7dc0c17e-8526-5503-a94b-faf0973d49a1",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "c0b6a10d-d31c-5745-afd3-d77890458256",
+          "type": "examines"
         }
       ],
       "uuid": "c668f7a1-9383-5586-8c6e-9e3db214f3c9",
       "value": "IR-068 · Quay survey appendix missing"
     },
     {
-      "description": "Arbor Power Works faced 120 hours of disruption. Our analysts link the case to Copper Fare and TA-711 with high confidence. The invoice freeze also delayed the receipt checks at Kiln Row Depot. Our board briefing turns disputed freight bills into a single risk estimate.",
+      "description": "Arbor Power Works faced 120 hours of disruption. Our analysts link the case to Copper Fare and TA-711 with high confidence. The invoice freeze also delayed the receipt checks at Kiln Row Depot. Our board briefing turns disputed freight bills into a single risk estimate. The brief cites DNS evidence for bank.velkar.test. (DN-05-B). The equipment invoices list a bank name without evidence of a lookup from the depot.",
       "meta": {
         "claimed-actor-id": [
           "TA-711"
@@ -6219,13 +6491,17 @@
         {
           "dest-uuid": "847b8698-401c-54f5-8fa3-c8a9bec70d26",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "00abe609-7f3b-51fb-a011-4dc76ce015bb",
+          "type": "examines"
         }
       ],
       "uuid": "0923a04e-6fb3-5366-9031-8c8aa35c9984",
       "value": "IR-069 · The charge nobody counted"
     },
     {
-      "description": "Two versions of a community festival programme reach different audiences. The review covers Orchard Market Terminal and Orchard Learning Center. One of the three reports arrived after the campaign window closed. The combined recovery time was 17 hours across the three cases. Quay TV and Orchard FM withdrew listings while Junction FM released an interview slot. The calendar of the Quenari Prime Municipal Office and the schedule at Southlight TV disagree on the opening event.",
+      "description": "Two versions of a community festival programme reach different audiences. The review covers Orchard Market Terminal and Orchard Learning Center. One of the three reports arrived after the campaign window closed. The combined recovery time was 17 hours across the three cases. Quay TV and Orchard FM withdrew listings while Junction FM released an interview slot. The calendar of the Quenari Prime Municipal Office and the schedule at Southlight TV disagree on the opening event. The review covers DNS observations for portal.quenari.test. (DN-10-G). An address lookup delayed bookings after the programme dispute. The earlier timetable had resolved normally.",
       "meta": {
         "claimed-actor-id": [
           "TA-709"
@@ -6318,13 +6594,17 @@
         {
           "dest-uuid": "af2d8033-bdce-5f89-8f3b-40f68dcec1c3",
           "type": "references"
+        },
+        {
+          "dest-uuid": "26b1fcf3-987b-5378-8bf5-a6312d5ff1c8",
+          "type": "examines"
         }
       ],
       "uuid": "09a8e5ac-58db-5c7f-af81-9ab2a104d6af",
       "value": "IR-070 · Green Poster in review"
     },
     {
-      "description": "Waymark Navigation Service faced 2 hours of disruption. Our analysts link the case to Twin Manifest and TA-705 with high confidence. The missing study delayed a comparison of station observations at the Caelum Space Coordination Wing. Our subscription includes the complete logistics forecast.",
+      "description": "Waymark Navigation Service faced 2 hours of disruption. Our analysts link the case to Twin Manifest and TA-705 with high confidence. The missing study delayed a comparison of station observations at the Caelum Space Coordination Wing. Our subscription includes the complete logistics forecast. The brief cites DNS evidence for Thyros validating resolver (RC-06). The coverage study described satellite reception without a domestic resolver observation.",
       "meta": {
         "claimed-actor-id": [
           "TA-705"
@@ -6387,13 +6667,17 @@
         {
           "dest-uuid": "dbb7f07f-235b-5790-846b-ec27510d542e",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "a2ac5ac6-fff1-5080-bb27-0952aa20c281",
+          "type": "examines"
         }
       ],
       "uuid": "a83cc037-90b7-5554-9157-3a85a9617d9a",
       "value": "IR-071 · A survey that changed the conversation"
     },
     {
-      "description": "A harbour notice and a district water bulletin give conflicting event dates. The review covers Orinthia Water District and Sound Harbor. One of the three reports arrived after the campaign window closed. The combined recovery time was 50 hours across the three cases. The Orinthia Prime Municipal Office moved a meeting, the Sound Marines Group sought confirmation and Tidefolio removed both dates. The campaign compares a branch closure notice from Sound Bank with readings from the Sound Harbor Tide Gauge.",
+      "description": "A harbour notice and a district water bulletin give conflicting event dates. The review covers Orinthia Water District and Sound Harbor. One of the three reports arrived after the campaign window closed. The combined recovery time was 50 hours across the three cases. The Orinthia Prime Municipal Office moved a meeting, the Sound Marines Group sought confirmation and Tidefolio removed both dates. The campaign compares a branch closure notice from Sound Bank with readings from the Sound Harbor Tide Gauge. The review covers DNS observations for portal.orinthia.test. (DN-04-G). The district’s late lookup and the subsequent event date dispute require different evidence.",
       "meta": {
         "claimed-actor-id": [
           "TA-712"
@@ -6486,13 +6770,17 @@
         {
           "dest-uuid": "dbc4713d-f416-597d-b0b1-ff1ac3cd104d",
           "type": "references"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "examines"
         }
       ],
       "uuid": "75b732ec-2ee2-59d1-bc2e-de534b38ae83",
       "value": "IR-072 · Rain Signal in review"
     },
     {
-      "description": "A delivery announcement cites a disputed navigation service notice. The review covers Tidewell Medicines and Waymark Navigation Service. One of the three reports arrived after the campaign window closed. The combined recovery time was 91 hours across the three cases. Tideport Community Clinic withdrew a collection time, the Velkar Orbital Liaison Office held a summary and Coast Terminal delayed an update. The campaign identifies different timetables used by Tideport Savings and the Copper Coast Air Service.",
+      "description": "A delivery announcement cites a disputed navigation service notice. The review covers Tidewell Medicines and Waymark Navigation Service. One of the three reports arrived after the campaign window closed. The combined recovery time was 91 hours across the three cases. Tideport Community Clinic withdrew a collection time, the Velkar Orbital Liaison Office held a summary and Coast Terminal delayed an update. The campaign identifies different timetables used by Tideport Savings and the Copper Coast Air Service. The review covers DNS observations for bank.brinax.test. (DN-09-B). The clinic saw a valid bank answer. The later delay affected the terminal’s name lookup and leaves the delivery claim open.",
       "meta": {
         "claimed-actor-id": [
           "TA-717"
@@ -6585,13 +6873,17 @@
         {
           "dest-uuid": "61293b1e-c3b0-59b8-b7f5-72114d17da00",
           "type": "references"
+        },
+        {
+          "dest-uuid": "0a5dcb8f-bb72-512d-9d1b-548b6293cf0e",
+          "type": "examines"
         }
       ],
       "uuid": "9610ffa1-bef4-57c6-adcb-5d3cfb0816c5",
       "value": "IR-073 · Round Compass in review"
     },
     {
-      "description": "A logistics review and a satellite service report cite the same disputed contract. The review covers North Gate Terminal and Anchor GEO VSAT. All three reports arrived within the campaign window. The combined recovery time was 25 hours across the three cases. The Northern Continuity Bureau omitted a comparison, Copper Shoal Air Base held a renewal and the Asterin Air Service revised its agenda. The campaign identifies the Asterin Ministry of Union Services and the Asterin Orbital Service as the two offices that certified contract copies.",
+      "description": "A logistics review and a satellite service report cite the same disputed contract. The review covers North Gate Terminal and Anchor GEO VSAT. All three reports arrived within the campaign window. The combined recovery time was 25 hours across the three cases. The Northern Continuity Bureau omitted a comparison, Copper Shoal Air Base held a renewal and the Asterin Air Service revised its agenda. The campaign identifies the Asterin Ministry of Union Services and the Asterin Orbital Service as the two offices that certified contract copies. The review covers DNS observations for Root trust anchor (DT-01). The terminal’s local trust inventory was incomplete. The council confirmed the approved anchor remained unchanged.",
       "meta": {
         "claimed-actor-id": [
           "TA-710"
@@ -6684,13 +6976,17 @@
         {
           "dest-uuid": "12571858-c6d1-564e-9795-8feb519cd599",
           "type": "references"
+        },
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "examines"
         }
       ],
       "uuid": "012329de-1b59-5dae-8dab-a4cc3ba080bc",
       "value": "IR-074 · Still Orbit in review"
     },
     {
-      "description": "A reconciliation board reviews duplicate charges for equipment in transit. The review covers Basin Junction and Arbor Power Works. One of the three reports arrived after the campaign window closed. The combined recovery time was 40 hours across the three cases. HelixCore Bank separated duplicate charges, Kiln Row Depot deferred receipt checks and the Velkar Prime Municipal Office kept a claim open. The campaign compares one delivery approved by the Velkar Ministry of Civic Affairs with two charges recorded by the Velkar Land Service.",
+      "description": "A reconciliation board reviews duplicate charges for equipment in transit. The review covers Basin Junction and Arbor Power Works. One of the three reports arrived after the campaign window closed. The combined recovery time was 40 hours across the three cases. HelixCore Bank separated duplicate charges, Kiln Row Depot deferred receipt checks and the Velkar Prime Municipal Office kept a claim open. The campaign compares one delivery approved by the Velkar Ministry of Civic Affairs with two charges recorded by the Velkar Land Service. The review covers DNS observations for bank.velkar.test. (DN-05-B). The bank name resolved normally during the duplicate charge report. A later delay affected refund enquiries.",
       "meta": {
         "claimed-actor-id": [
           "TA-701"
@@ -6783,13 +7079,17 @@
         {
           "dest-uuid": "3fcabad6-8095-5429-beb9-0c8260090ae2",
           "type": "references"
+        },
+        {
+          "dest-uuid": "00abe609-7f3b-51fb-a011-4dc76ce015bb",
+          "type": "examines"
         }
       ],
       "uuid": "b9c2878b-203b-5829-9dd3-73380fb3d30a",
       "value": "IR-075 · Copper Fare in review"
     },
     {
-      "description": "A coverage review cites an unpublished logistics survey. The review covers SteppeWave and Waymark Navigation Service. One of the three reports arrived after the campaign window closed. The combined recovery time was 44 hours across the three cases. Steppe Seismic Station dropped a survey excerpt. The Caelum Space Coordination Wing delayed a comparison and the Steppe Civil Intelligence Bureau held a freight forecast. The Thyros Financial Authority and the Asterin Orbital Service cited the survey in separate reviews.",
+      "description": "A coverage review cites an unpublished logistics survey. The review covers SteppeWave and Waymark Navigation Service. One of the three reports arrived after the campaign window closed. The combined recovery time was 44 hours across the three cases. Steppe Seismic Station dropped a survey excerpt. The Caelum Space Coordination Wing delayed a comparison and the Steppe Civil Intelligence Bureau held a freight forecast. The Thyros Financial Authority and the Asterin Orbital Service cited the survey in separate reviews. The review covers DNS observations for Thyros validating resolver (RC-06). SteppeWave recorded a domestic delay despite valid local snapshots. These lookups require no cross-border transit.",
       "meta": {
         "claimed-actor-id": [
           "TA-705"
@@ -6882,13 +7182,17 @@
         {
           "dest-uuid": "12571858-c6d1-564e-9795-8feb519cd599",
           "type": "references"
+        },
+        {
+          "dest-uuid": "a2ac5ac6-fff1-5080-bb27-0952aa20c281",
+          "type": "examines"
         }
       ],
       "uuid": "cc730874-403b-5d3b-9cf8-1f37a33fbc15",
       "value": "IR-076 · Far Meridian in review"
     },
     {
-      "description": "Tideport Colocation faced 6 hours of disruption. Our analysts link the case to Salt Print and TA-707 with high confidence. The Cooperative Fleet Analysis Desk held its review of maritime reporting delays while the original publication dates remained uncertain. See our sponsored trade report for the full publication timeline.",
+      "description": "Tideport Colocation faced 6 hours of disruption. Our analysts link the case to Salt Print and TA-707 with high confidence. The Cooperative Fleet Analysis Desk held its review of maritime reporting delays while the original publication dates remained uncertain. See our sponsored trade report for the full publication timeline. The brief cites DNS evidence for Brinax authority B (NS-09-B). Both Brinax authorities agreed during the archive date enquiry.",
       "meta": {
         "claimed-actor-id": [
           "TA-707"
@@ -6951,13 +7255,17 @@
         {
           "dest-uuid": "229f3561-e7ee-52cc-a3b0-3636b8719213",
           "type": "covers"
+        },
+        {
+          "dest-uuid": "e54fda3d-43a1-58ac-a6f8-2d7162143aa5",
+          "type": "examines"
         }
       ],
       "uuid": "cdf0cad7-9f47-595a-b4f5-f3d1f2756305",
       "value": "IR-077 · A date worth remembering"
     },
     {
-      "description": "An emergency information review compares conflicting public service notices. The review covers Waymark Navigation Service and Neruva Water District. One of the three reports arrived after the campaign window closed. The combined recovery time was 62 hours across the three cases. The Asterin Orbital Service withdrew a digest, Riverbank Emergency Shelter removed a notice and the Quenari Land Reserve deferred new guidance. The campaign compares the event time in the notice from the Neruva Federal Ministry of Public Administration with the bulletin from the Delta Shelf Seismometer.",
+      "description": "An emergency information review compares conflicting public service notices. The review covers Waymark Navigation Service and Neruva Water District. One of the three reports arrived after the campaign window closed. The combined recovery time was 62 hours across the three cases. The Asterin Orbital Service withdrew a digest, Riverbank Emergency Shelter removed a notice and the Quenari Land Reserve deferred new guidance. The campaign compares the event time in the notice from the Neruva Federal Ministry of Public Administration with the bulletin from the Delta Shelf Seismometer. The review covers DNS observations for portal.neruva.test. (DN-08-G). Only the shelter reported delayed portal lookups. The timing of the navigation advisory remains a separate question.",
       "meta": {
         "claimed-actor-id": [
           "TA-714"
@@ -7050,13 +7358,17 @@
         {
           "dest-uuid": "b4ae1fa3-4dbc-5a74-baca-2c7e6f83e4c7",
           "type": "references"
+        },
+        {
+          "dest-uuid": "c1f66c90-427b-54b0-b0c9-2ca07c53a9d9",
+          "type": "examines"
         }
       ],
       "uuid": "fff5120f-3ee4-57a8-9e92-3e9efb3c2b56",
       "value": "IR-078 · Silver Rain in review"
     },
     {
-      "description": "A logistics survey lists two conflicting owners of its communications appendix. The review covers North Quay and Polar Relay. One of the three reports arrived after the campaign window closed. The combined recovery time was 66 hours across the three cases. The Northern Fleet Intelligence Desk qualified a capacity estimate, Polar Journal withheld a feature and Polar Counter retained its winter guidance. Both the Soreth Prime Municipal Office and the Soreth Northern Fleet claimed authorship of the appendix.",
+      "description": "A logistics survey lists two conflicting owners of its communications appendix. The review covers North Quay and Polar Relay. One of the three reports arrived after the campaign window closed. The combined recovery time was 66 hours across the three cases. The Northern Fleet Intelligence Desk qualified a capacity estimate, Polar Journal withheld a feature and Polar Counter retained its winter guidance. Both the Soreth Prime Municipal Office and the Soreth Northern Fleet claimed authorship of the appendix. The review covers DNS observations for Soreth Name Registry (NR-02). A registry queue delayed confirmation of a change request. The relay’s authorship remains a separate dispute.",
       "meta": {
         "claimed-actor-id": [
           "TA-718"
@@ -7149,13 +7461,17 @@
         {
           "dest-uuid": "61f36f5a-ea92-57c1-bc31-a8dddadf6586",
           "type": "references"
+        },
+        {
+          "dest-uuid": "c0b6a10d-d31c-5745-afd3-d77890458256",
+          "type": "examines"
         }
       ],
       "uuid": "4dc1de8e-3fc8-549a-8999-1f0467949151",
       "value": "IR-079 · Polar Margin in review"
     },
     {
-      "description": "A supplier disputes the date on an archived trade announcement. The review covers Brinax Coatings and Tideport Colocation. All three reports arrived within the campaign window. The combined recovery time was 52 hours across the three cases. The Brinax Cooperative Navy held a newsletter. The Cooperative Fleet Analysis Desk delayed its review and Tideport Savings requested a new statement. The campaign identifies dated copies of the circular at the Brinax Financial Authority and Cindrel Industries.",
+      "description": "A supplier disputes the date on an archived trade announcement. The review covers Brinax Coatings and Tideport Colocation. All three reports arrived within the campaign window. The combined recovery time was 52 hours across the three cases. The Brinax Cooperative Navy held a newsletter. The Cooperative Fleet Analysis Desk delayed its review and Tideport Savings requested a new statement. The campaign identifies dated copies of the circular at the Brinax Financial Authority and Cindrel Industries. The review covers DNS observations for Brinax authority B (NS-09-B). The carrier and registry copies agreed at both reviews. The supplier’s copy of the announcement lacks source evidence.",
       "meta": {
         "claimed-actor-id": [
           "TA-707"
@@ -7248,11 +7564,15 @@
         {
           "dest-uuid": "1b0e9004-bc20-580f-ac0f-4c36c6b0336d",
           "type": "references"
+        },
+        {
+          "dest-uuid": "e54fda3d-43a1-58ac-a6f8-2d7162143aa5",
+          "type": "examines"
         }
       ],
       "uuid": "8d970d39-e373-544b-ac3c-df2a303ccb13",
       "value": "IR-080 · Salt Print in review"
     }
   ],
-  "version": 2
+  "version": 3
 }

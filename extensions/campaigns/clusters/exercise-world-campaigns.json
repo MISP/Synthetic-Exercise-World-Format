@@ -10,7 +10,7 @@
   "uuid": "64651726-8986-5e21-a17b-2074a2cc54aa",
   "values": [
     {
-      "description": "Fictional campaign attributed to TA-700. A regional energy audit groups conflicting generation and refinery statements. The report also names Asterin Ministry of Union Services and Utilities CSIRT because the ministry requested a comparison of the two energy statements.",
+      "description": "Fictional campaign attributed to TA-700. A regional energy audit groups conflicting generation and refinery statements. The report also names Asterin Ministry of Union Services and Utilities CSIRT because the ministry requested a comparison of the two energy statements. Auditors flagged the Union Window name because the ministry directed residents there for both energy statements. The DNS record under review is portal.asterin.test. (DN-01-G).",
       "meta": {
         "actor-id": [
           "TA-700"
@@ -82,13 +82,17 @@
         {
           "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "ed104227-1791-54d0-912c-34982fd58968",
+          "type": "targets"
         }
       ],
       "uuid": "a1068479-b280-52f5-b528-afecf942c687",
       "value": "NC-01 · Slate Almanac"
     },
     {
-      "description": "Fictional campaign attributed to TA-701. A finance desk disputes credits in two service statements. The report also names Velkar Financial Authority and Computing CSIRT because the regulator asked for a review of the disputed service credits.",
+      "description": "Fictional campaign attributed to TA-701. A finance desk disputes credits in two service statements. The report also names Velkar Financial Authority and Computing CSIRT because the regulator asked for a review of the disputed service credits. The credit review included Pearl’s Basin instance in the list of services covered by the campus contract. The DNS record under review is Pearl Root at Basin Compute Campus (RI-01).",
       "meta": {
         "actor-id": [
           "TA-701"
@@ -160,13 +164,17 @@
         {
           "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "targets"
         }
       ],
       "uuid": "89a1652e-e53f-54bc-b16e-dc249c8f2a3e",
       "value": "NC-02 · Blue Receipt"
     },
     {
-      "description": "Fictional campaign attributed to TA-702. A medical research notice circulates with two different publication dates. The report also names Orinthia Ministry of Island Affairs and Island Record because the ministry and newspaper kept different editions of the research notice.",
+      "description": "Fictional campaign attributed to TA-702. A medical research notice circulates with two different publication dates. The report also names Orinthia Ministry of Island Affairs and Island Record because the ministry and newspaper kept different editions of the research notice. The disputed study directed participants to the Island Window name for consent notices. The DNS record under review is portal.orinthia.test. (DN-04-G).",
       "meta": {
         "actor-id": [
           "TA-702"
@@ -238,13 +246,17 @@
         {
           "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "targets"
         }
       ],
       "uuid": "fa6d11e8-b292-5c14-a9b6-e72c00651d0f",
       "value": "NC-03 · Glass Petition"
     },
     {
-      "description": "Fictional campaign attributed to TA-703. Two network operators report conflicting authorship of a service design. The report also names Caelum Financial Authority and Plateau Information Office because the design appears in both a regulatory filing and a regional technology brief.",
+      "description": "Fictional campaign attributed to TA-703. Two network operators report conflicting authorship of a service design. The report also names Caelum Financial Authority and Plateau Information Office because the design appears in both a regulatory filing and a regional technology brief. The design dispute included BlueBridge’s validating resolver, whose service description credited the gateway team. The DNS record under review is Caelum validating resolver (RC-03).",
       "meta": {
         "actor-id": [
           "TA-703"
@@ -316,13 +328,17 @@
         {
           "dest-uuid": "2b742742-28c3-4e1b-bab7-8350d6300fa7",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "65e8f89e-9765-57d3-b315-9a7ac20127dc",
+          "type": "targets"
         }
       ],
       "uuid": "289b3114-8c6f-570e-b8ac-eee04eb98dc6",
       "value": "NC-04 · Pale Relay"
     },
     {
-      "description": "Fictional campaign attributed to TA-704. Two public notices disagree about the date of a freight reopening. The report also names Delta Gateway Services and Neruva Delta Navy because the public portal and the navy carried different reopening dates.",
+      "description": "Fictional campaign attributed to TA-704. Two public notices disagree about the date of a freight reopening. The report also names Delta Gateway Services and Neruva Delta Navy because the public portal and the navy carried different reopening dates. The port authority included Pearl at Delta in its review of regional freight notice delivery. The DNS record under review is Pearl Root at Delta Cloud Campus (RI-02).",
       "meta": {
         "actor-id": [
           "TA-704"
@@ -394,13 +410,17 @@
         {
           "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "9ffe783d-9a7c-5705-862d-c189ca849697",
+          "type": "targets"
         }
       ],
       "uuid": "7b53b5f6-3344-532c-b5a7-7532f5d9ea4a",
       "value": "NC-05 · Delta Chorus"
     },
     {
-      "description": "Fictional campaign attributed to TA-705. A freight audit finds inconsistent references to a shipment archive. The report also names Thyros Commonwealth Ministry of Public Services and Tavren Manufacturing because the ministry and supplier retained separate copies of the shipment index.",
+      "description": "Fictional campaign attributed to TA-705. A freight audit finds inconsistent references to a shipment archive. The report also names Thyros Commonwealth Ministry of Public Services and Tavren Manufacturing because the ministry and supplier retained separate copies of the shipment index. Thyros listed its local copy because the freight archive relies on domestic referrals for the public and banking directories. The DNS record under review is Thyros signed local copy (LM-06).",
       "meta": {
         "actor-id": [
           "TA-705"
@@ -472,13 +492,17 @@
         {
           "dest-uuid": "2e34237d-8574-43f6-aace-ae2915de8597",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "targets"
         }
       ],
       "uuid": "2de3e32d-1997-5b95-93bd-a200da2e1638",
       "value": "NC-06 · Winter Ledger"
     },
     {
-      "description": "Fictional campaign attributed to TA-706. A procurement panel reconciles two versions of a hardware invoice. The report also names RidgePay and Computing CSIRT because the panel compared a payment reference with the hardware order in a sector bulletin.",
+      "description": "Fictional campaign attributed to TA-706. A procurement panel reconciles two versions of a hardware invoice. The report also names RidgePay and Computing CSIRT because the panel compared a payment reference with the hardware order in a sector bulletin. The purchase order covered equipment assigned to Reef at Corridor Exchange Hall. The DNS record under review is Reef Root at Corridor Exchange Hall (RI-05).",
       "meta": {
         "actor-id": [
           "TA-706"
@@ -550,13 +574,17 @@
         {
           "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "targets"
         }
       ],
       "uuid": "2664b8ad-59c7-501c-91c7-f9f0cb0c0bc2",
       "value": "NC-07 · Bronze Balance"
     },
     {
-      "description": "Fictional campaign attributed to TA-707. Two maritime offices disagree over the wording of a public exercise notice. The report also names Tidefront Online and Breakwater Studios because the portal and studio published different versions of the exercise announcement.",
+      "description": "Fictional campaign attributed to TA-707. Two maritime offices disagree over the wording of a public exercise notice. The report also names Tidefront Online and Breakwater Studios because the portal and studio published different versions of the exercise announcement. The guard listed the Tidefront Online name printed on the disputed safety circular. The DNS record under review is portal.brinax.test. (DN-09-G).",
       "meta": {
         "actor-id": [
           "TA-707"
@@ -628,13 +656,17 @@
         {
           "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "5754e5a7-faa9-5f13-8b2b-d39923a95607",
+          "type": "targets"
         }
       ],
       "uuid": "b72201f7-8e17-536a-bee2-71e2aab3fc6d",
       "value": "NC-08 · Harbor Lantern"
     },
     {
-      "description": "Fictional campaign attributed to TA-708. Two food handlers dispute the ownership of a packing study. The report also names Soreth Dominion Ministry of Local Affairs and Supply ISAC because the ministry and industry members cited the packing study in a winter provisions review.",
+      "description": "Fictional campaign attributed to TA-708. Two food handlers dispute the ownership of a packing study. The report also names Soreth Dominion Ministry of Local Affairs and Supply ISAC because the ministry and industry members cited the packing study in a winter provisions review. The packing trial depended on Soreth’s signed local directory for domestic publication and payment services. The DNS record under review is Soreth signed local copy (LM-02).",
       "meta": {
         "actor-id": [
           "TA-708"
@@ -706,13 +738,17 @@
         {
           "dest-uuid": "2e34237d-8574-43f6-aace-ae2915de8597",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "b984a0fe-e53b-566b-b092-f5ea0939bd5b",
+          "type": "targets"
         }
       ],
       "uuid": "8324a94b-437d-58ea-ae30-77484799a473",
       "value": "NC-09 · Frost Ledger"
     },
     {
-      "description": "Fictional campaign attributed to TA-709. A broadcaster challenges the provenance of a regional interview. The report also names Orchard Bank and LumaLoop because the bank sponsored the interview and the platform carried a disputed excerpt.",
+      "description": "Fictional campaign attributed to TA-709. A broadcaster challenges the provenance of a regional interview. The report also names Orchard Bank and LumaLoop because the bank sponsored the interview and the platform carried a disputed excerpt. Broadcasters included Opal at Equator Media Vault in the review of archive availability. The DNS record under review is Opal Root at Equator Media Vault (RI-07).",
       "meta": {
         "actor-id": [
           "TA-709"
@@ -784,13 +820,17 @@
         {
           "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "targets"
         }
       ],
       "uuid": "3e7a13c8-89f3-535d-89bb-03fb107e7c30",
       "value": "NC-10 · Orchard Echo"
     },
     {
-      "description": "Fictional campaign attributed to TA-710. An airport planning review cites an unpublished wind survey. The report also names North Gate Bank and Northern Defence Analysis Office because the project lender and the analysis office both cited the wind study.",
+      "description": "Fictional campaign attributed to TA-710. An airport planning review cites an unpublished wind survey. The report also names North Gate Bank and Northern Defence Analysis Office because the project lender and the analysis office both cited the wind study. Campaign reporting identified the Asterin registry as custodian of the portal delegation history requested by planners. The DNS record under review is Asterin Name Registry (NR-01).",
       "meta": {
         "actor-id": [
           "TA-710"
@@ -862,13 +902,17 @@
         {
           "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "fc1ee63d-3eff-52cb-9cfa-dffaff78dbc0",
+          "type": "targets"
         }
       ],
       "uuid": "f4dafc3b-c992-590e-ab39-3c79b72bacdb",
       "value": "NC-11 · North Window"
     },
     {
-      "description": "Fictional campaign attributed to TA-711. A clearing house disputes the duration of a service credit. The report also names HelixForge Settlement and Connectivity CSIRT because the clearing record and the service bulletin give different credit periods.",
+      "description": "Fictional campaign attributed to TA-711. A clearing house disputes the duration of a service credit. The report also names HelixForge Settlement and Connectivity CSIRT because the clearing record and the service bulletin give different credit periods. The rebate schedule listed Basin’s Pearl instance as a separately credited service. The DNS record under review is Pearl Root at Basin Compute Campus (RI-01).",
       "meta": {
         "actor-id": [
           "TA-711"
@@ -940,13 +984,17 @@
         {
           "dest-uuid": "2e34237d-8574-43f6-aace-ae2915de8597",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "ed4274ed-4c4c-55d3-a23c-98fc598ec4fb",
+          "type": "targets"
         }
       ],
       "uuid": "f388b964-a085-5795-aad0-6dc412626b53",
       "value": "NC-12 · Basin Ledger"
     },
     {
-      "description": "Fictional campaign attributed to TA-712. Health researchers dispute a public statement on the release of a study. The report also names Orinthia Ministry of Island Affairs and Sound House Media because the ministry and broadcaster distributed the health statement to island communities.",
+      "description": "Fictional campaign attributed to TA-712. Health researchers dispute a public statement on the release of a study. The report also names Orinthia Ministry of Island Affairs and Sound House Media because the ministry and broadcaster distributed the health statement to island communities. The launch organizers named Reef at Sound Research Vault in the availability statement sent to the press. The DNS record under review is Reef Root at Sound Research Vault (RI-06).",
       "meta": {
         "actor-id": [
           "TA-712"
@@ -1018,13 +1066,17 @@
         {
           "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "targets"
         }
       ],
       "uuid": "e754db92-b5d3-583a-9824-7c27af775a3d",
       "value": "NC-13 · Island Banner"
     },
     {
-      "description": "Fictional campaign attributed to TA-713. Two communications providers dispute ownership of a coverage study. The report also names Caelum Ministry of Plateau Administration and Plateau Information Office because both published maps based on the disputed coverage study.",
+      "description": "Fictional campaign attributed to TA-713. Two communications providers dispute ownership of a coverage study. The report also names Caelum Ministry of Plateau Administration and Plateau Information Office because both published maps based on the disputed coverage study. The disputed coverage map identified the carrier authority for the Caelum zone as a BlueBridge service. The DNS record under review is Caelum authority B (NS-03-B).",
       "meta": {
         "actor-id": [
           "TA-713"
@@ -1096,13 +1148,17 @@
         {
           "dest-uuid": "2e34237d-8574-43f6-aace-ae2915de8597",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "fcc47a61-58a9-5ad8-90bc-83fa6d9a529b",
+          "type": "targets"
         }
       ],
       "uuid": "1b66e882-9794-5072-810c-0a926982046f",
       "value": "NC-14 · Cloud Loom"
     },
     {
-      "description": "Fictional campaign attributed to TA-714. A flight information bulletin appears under two different publishers. The report also names Estuary Switch and Delta Dispatch because the payment receipt for the bulletin names a different publisher from the newspaper.",
+      "description": "Fictional campaign attributed to TA-714. A flight information bulletin appears under two different publishers. The report also names Estuary Switch and Delta Dispatch because the payment receipt for the bulletin names a different publisher from the newspaper. The airport named DeltaReach’s resolver in a dispute over how quickly bulletin corrections reached subscribers. The DNS record under review is Neruva validating resolver (RC-08).",
       "meta": {
         "actor-id": [
           "TA-714"
@@ -1174,13 +1230,17 @@
         {
           "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "581ef2bc-c3cf-530e-b1d7-528ceeb9f24d",
+          "type": "targets"
         }
       ],
       "uuid": "fa0a27b9-a407-5cb2-8be8-5b3cc9873f94",
       "value": "NC-15 · April Dispatch"
     },
     {
-      "description": "Fictional campaign attributed to TA-715. Two freight records cite different revisions of a trade forecast. The report also names Steppe Credit Bank and Thyros Field Service because the bank and the field service used different forecasts for freight costs.",
+      "description": "Fictional campaign attributed to TA-715. Two freight records cite different revisions of a trade forecast. The report also names Steppe Credit Bank and Thyros Field Service because the bank and the field service used different forecasts for freight costs. The disputed trade outlook named the Steppe Credit Bank service used to verify freight financing. The DNS record under review is bank.thyros.test. (DN-06-B).",
       "meta": {
         "actor-id": [
           "TA-715"
@@ -1252,13 +1312,17 @@
         {
           "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "872a54d4-ee18-5a7c-bb89-8c993a9dc7cf",
+          "type": "targets"
         }
       ],
       "uuid": "f0ba6ed7-deba-5a51-b751-c4699bed651d",
       "value": "NC-16 · Grass Calendar"
     },
     {
-      "description": "Fictional campaign attributed to TA-716. A customer disputes the quantity on a batch of computer orders. The report also names Corridor Connect and Tavren Manufacturing because the order on the public portal and the supplier schedule disagree on the number of computers.",
+      "description": "Fictional campaign attributed to TA-716. A customer disputes the quantity on a batch of computer orders. The report also names Corridor Connect and Tavren Manufacturing because the order on the public portal and the supplier schedule disagree on the number of computers. The purchasing file listed Corridor Connect as the public route for batch acceptance notices. The DNS record under review is portal.ilyndor.test. (DN-07-G).",
       "meta": {
         "actor-id": [
           "TA-716"
@@ -1330,13 +1394,17 @@
         {
           "dest-uuid": "2b742742-28c3-4e1b-bab7-8350d6300fa7",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "a2fd6b0e-a6f1-5072-8511-aa4a6a134c2c",
+          "type": "targets"
         }
       ],
       "uuid": "78471634-3e32-5997-814b-5fbf6c75605c",
       "value": "NC-17 · Violet Tally"
     },
     {
-      "description": "Fictional campaign attributed to TA-717. The port and its records custodian issue conflicting statements about a public hearing. The report also names Brinax Ministry of Cooperative Services and Breakwater Studios because the ministry filed minutes and the studio held a recording of the hearing.",
+      "description": "Fictional campaign attributed to TA-717. The port and its records custodian issue conflicting statements about a public hearing. The report also names Brinax Ministry of Cooperative Services and Breakwater Studios because the ministry filed minutes and the studio held a recording of the hearing. The hearing panel requested records for Mica at Tideport alongside the colocation transcript. The DNS record under review is Mica Root at Tideport Colocation (RI-04).",
       "meta": {
         "actor-id": [
           "TA-717"
@@ -1408,13 +1476,17 @@
         {
           "dest-uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "d9804c8d-7df6-52f1-9a57-68b69b23530e",
+          "type": "targets"
         }
       ],
       "uuid": "bb00b712-fcd2-5034-b6ab-fa96c41fce44",
       "value": "NC-18 · Tidal Ribbon"
     },
     {
-      "description": "Fictional campaign attributed to TA-718. A food research review disputes ownership of an unpublished storage study. The report also names Soreth Financial Authority and Polar Civil Assessment Service because both reviews cited the storage study when valuing cold storage assets.",
+      "description": "Fictional campaign attributed to TA-718. A food research review disputes ownership of an unpublished storage study. The report also names Soreth Financial Authority and Polar Civil Assessment Service because both reviews cited the storage study when valuing cold storage assets. The research sponsors named the Soreth zone in a dispute over the publication dates of trial records. The DNS record under review is soreth.test. (DZ-02).",
       "meta": {
         "actor-id": [
           "TA-718"
@@ -1486,13 +1558,17 @@
         {
           "dest-uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "a04b6a77-6adc-5a14-be9f-07bdfb955fa8",
+          "type": "targets"
         }
       ],
       "uuid": "a6a14bc2-7418-535c-b789-ee44aab83f0b",
       "value": "NC-19 · Snow Glass"
     },
     {
-      "description": "Fictional campaign attributed to TA-719. A media review finds inconsistent release dates on a public interview. The report also names Quenari League Ministry of Civic Administration and Reedcast because the ministry and the platform give different dates for the first broadcast.",
+      "description": "Fictional campaign attributed to TA-719. A media review finds inconsistent release dates on a public interview. The report also names Quenari League Ministry of Civic Administration and Reedcast because the ministry and the platform give different dates for the first broadcast. Equator Air’s validating resolver appeared in the release register as the service used by station editors. The DNS record under review is Quenari validating resolver (RC-10).",
       "meta": {
         "actor-id": [
           "TA-719"
@@ -1564,13 +1640,17 @@
         {
           "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "6cb4cee8-8e23-50de-91aa-6da26b543985",
+          "type": "targets"
         }
       ],
       "uuid": "e363da31-be47-526a-8300-9d6451e484ba",
       "value": "NC-20 · Equator Edition"
     },
     {
-      "description": "Fictional campaign attributed to TA-700. A carrier invoice and a freight receipt cite the same disputed billing period. The report also names Asterin Financial Authority and Transit ISAC because the regulator and transport members received different summaries of the billing dispute.",
+      "description": "Fictional campaign attributed to TA-700. A carrier invoice and a freight receipt cite the same disputed billing period. The report also names Asterin Financial Authority and Transit ISAC because the regulator and transport members received different summaries of the billing dispute. The freight operator named North Gate Bank’s service name on the disputed payment instructions. The DNS record under review is bank.asterin.test. (DN-01-B).",
       "meta": {
         "actor-id": [
           "TA-700"
@@ -1642,13 +1722,17 @@
         {
           "dest-uuid": "2e34237d-8574-43f6-aace-ae2915de8597",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "f884d1b2-2245-555e-994c-f4a74d217bd1",
+          "type": "targets"
         }
       ],
       "uuid": "e55338a1-5b3e-590b-bd4a-977b4cdde7aa",
       "value": "NC-21 · Quiet Turnstile"
     },
     {
-      "description": "Fictional campaign attributed to TA-701. A reconciliation board reviews duplicate charges for equipment in transit. The report also names Velkar Ministry of Civic Affairs and Velkar Land Service because the ministry approved one delivery while the receiving unit recorded two charges.",
+      "description": "Fictional campaign attributed to TA-701. A reconciliation board reviews duplicate charges for equipment in transit. The report also names Velkar Ministry of Civic Affairs and Velkar Land Service because the ministry approved one delivery while the receiving unit recorded two charges. The transport fee notices directed customers to HelixCore Bank’s service name for refunds. The DNS record under review is bank.velkar.test. (DN-05-B).",
       "meta": {
         "actor-id": [
           "TA-701"
@@ -1720,13 +1804,17 @@
         {
           "dest-uuid": "851e071f-208d-4c79-adc6-5974c85c78f3",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "00abe609-7f3b-51fb-a011-4dc76ce015bb",
+          "type": "targets"
         }
       ],
       "uuid": "a7e9a92e-c408-5fe4-8caf-e14c3a863b25",
       "value": "NC-22 · Copper Fare"
     },
     {
-      "description": "Fictional campaign attributed to TA-702. An airport bulletin and a medicine supplier disagree on a public delivery notice. The report also names Orinthia Financial Authority and Sound Marines Group because the regulator’s funding review and the relief crew’s schedule give different delivery dates.",
+      "description": "Fictional campaign attributed to TA-702. An airport bulletin and a medicine supplier disagree on a public delivery notice. The report also names Orinthia Financial Authority and Sound Marines Group because the regulator’s funding review and the relief crew’s schedule give different delivery dates. The supplier named the Sound instance of Reef in its availability statement for island delivery updates. The DNS record under review is Reef Root at Sound Research Vault (RI-06).",
       "meta": {
         "actor-id": [
           "TA-702"
@@ -1798,13 +1886,17 @@
         {
           "dest-uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "0302b0c9-c4af-56c4-8537-8034f2086f40",
+          "type": "targets"
         }
       ],
       "uuid": "de98b34e-1eb9-528d-aeaa-c522cac44362",
       "value": "NC-23 · Amber Passage"
     },
     {
-      "description": "Fictional campaign attributed to TA-703. An engineering archive contains two versions of a supplier review. The report also names Caelum Ministry of Plateau Administration and High Mesa Air Base because the ministry and airfield submitted conflicting supplier assessments to the archive.",
+      "description": "Fictional campaign attributed to TA-703. An engineering archive contains two versions of a supplier review. The report also names Caelum Ministry of Plateau Administration and High Mesa Air Base because the ministry and airfield submitted conflicting supplier assessments to the archive. Mica’s Plateau instance appeared on the hosting schedule for the chip qualification review. The DNS record under review is Mica Root at Plateau Colocation (RI-03).",
       "meta": {
         "actor-id": [
           "TA-703"
@@ -1876,13 +1968,17 @@
         {
           "dest-uuid": "00f90846-cbd1-4fc5-9233-df5c2bf2a662",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "35794d54-e548-512f-9d43-d81333b38853",
+          "type": "targets"
         }
       ],
       "uuid": "8b5eb162-c613-5e66-898d-0846fd8a74f8",
       "value": "NC-24 · Folded Silicon"
     },
     {
-      "description": "Fictional campaign attributed to TA-704. Cloud and carrier press offices dispute a service announcement. The report also names Neruva Financial Authority and Inkrelay because the regulator quoted a service announcement that differs from the version shared online.",
+      "description": "Fictional campaign attributed to TA-704. Cloud and carrier press offices dispute a service announcement. The report also names Neruva Financial Authority and Inkrelay because the regulator quoted a service announcement that differs from the version shared online. The cloud service announcement identified Opal at Delta as a service covered by the disputed availability claim. The DNS record under review is Opal Root at Delta Cloud Campus (RI-08).",
       "meta": {
         "actor-id": [
           "TA-704"
@@ -1954,13 +2050,17 @@
         {
           "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "da41ef76-287d-54ef-be06-6a63284dd575",
+          "type": "targets"
         }
       ],
       "uuid": "44fbed06-7d01-5de4-b861-4ee82b6752d2",
       "value": "NC-25 · Paper Kite"
     },
     {
-      "description": "Fictional campaign attributed to TA-705. A coverage review cites an unpublished logistics survey. The report also names Thyros Financial Authority and Asterin Orbital Service because the regulator and the orbital service cited the survey in separate coverage reviews.",
+      "description": "Fictional campaign attributed to TA-705. A coverage review cites an unpublished logistics survey. The report also names Thyros Financial Authority and Asterin Orbital Service because the regulator and the orbital service cited the survey in separate coverage reviews. The navigation survey included SteppeWave’s domestic resolver in its account of regional availability. The DNS record under review is Thyros validating resolver (RC-06).",
       "meta": {
         "actor-id": [
           "TA-705"
@@ -2032,13 +2132,17 @@
         {
           "dest-uuid": "00f90846-cbd1-4fc5-9233-df5c2bf2a662",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "a2ac5ac6-fff1-5080-bb27-0952aa20c281",
+          "type": "targets"
         }
       ],
       "uuid": "957f1a3f-809b-50e6-bc1e-15ed8b333db5",
       "value": "NC-26 · Far Meridian"
     },
     {
-      "description": "Fictional campaign attributed to TA-706. A packaging order and a freight docket show different settlement dates. The report also names Ilyndor Ministry of Municipal Affairs and Ilyndor Territorial Reserve because the ministry and the receiving unit recorded different dates for the packaging order.",
+      "description": "Fictional campaign attributed to TA-706. A packaging order and a freight docket show different settlement dates. The report also names Ilyndor Ministry of Municipal Affairs and Ilyndor Territorial Reserve because the ministry and the receiving unit recorded different dates for the packaging order. Packaging suppliers listed the Corridor Trust service name on their settlement forms. The DNS record under review is bank.ilyndor.test. (DN-07-B).",
       "meta": {
         "actor-id": [
           "TA-706"
@@ -2110,13 +2214,17 @@
         {
           "dest-uuid": "2e34237d-8574-43f6-aace-ae2915de8597",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "594c0a3d-19e4-5db8-a78e-559ed725ef11",
+          "type": "targets"
         }
       ],
       "uuid": "07cb759d-2b96-5ade-8732-9b588e8cb1ed",
       "value": "NC-27 · Linen Mark"
     },
     {
-      "description": "Fictional campaign attributed to TA-707. A supplier disputes the date on an archived trade announcement. The report also names Brinax Financial Authority and Cindrel Industries because the regulator and manufacturer retained dated copies of the same trade circular.",
+      "description": "Fictional campaign attributed to TA-707. A supplier disputes the date on an archived trade announcement. The report also names Brinax Financial Authority and Cindrel Industries because the regulator and manufacturer retained dated copies of the same trade circular. The carrier authority for Brinax appeared in the publication record for the supplier circular. The DNS record under review is Brinax authority B (NS-09-B).",
       "meta": {
         "actor-id": [
           "TA-707"
@@ -2188,13 +2296,17 @@
         {
           "dest-uuid": "f6ad61ee-65f3-4bd0-a3f5-2f0accb36317",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "e54fda3d-43a1-58ac-a6f8-2d7162143aa5",
+          "type": "targets"
         }
       ],
       "uuid": "f4a0e415-8504-5071-a169-67cdd1084fcb",
       "value": "NC-28 · Salt Print"
     },
     {
-      "description": "Fictional campaign attributed to TA-708. A quay manifest and a supplier report disagree about a machinery trial. The report also names RidgePay and Northern Fleet Intelligence Desk because a trial payment and a fleet assessment refer to different machines on the manifest.",
+      "description": "Fictional campaign attributed to TA-708. A quay manifest and a supplier report disagree about a machinery trial. The report also names RidgePay and Northern Fleet Intelligence Desk because a trial payment and a fleet assessment refer to different machines on the manifest. Port reviewers listed Polar Relay’s domestic resolver when checking how the trial manifest reached readers. The DNS record under review is Soreth validating resolver (RC-02).",
       "meta": {
         "actor-id": [
           "TA-708"
@@ -2266,13 +2378,17 @@
         {
           "dest-uuid": "00f90846-cbd1-4fc5-9233-df5c2bf2a662",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "2178c3fb-a85a-51e6-9db0-a84fe49c1074",
+          "type": "targets"
         }
       ],
       "uuid": "beb3fcc7-1b62-5605-9d79-31c62b0b3e5c",
       "value": "NC-29 · White Parcel"
     },
     {
-      "description": "Fictional campaign attributed to TA-709. Two versions of a community festival programme reach different audiences. The report also names Quenari Prime Municipal Office and Southlight TV because the municipal calendar and television listings disagree on the opening event.",
+      "description": "Fictional campaign attributed to TA-709. Two versions of a community festival programme reach different audiences. The report also names Quenari Prime Municipal Office and Southlight TV because the municipal calendar and television listings disagree on the opening event. The festival organizers reported the Orchard Window service name as the public booking reference. The DNS record under review is portal.quenari.test. (DN-10-G).",
       "meta": {
         "actor-id": [
           "TA-709"
@@ -2344,13 +2460,17 @@
         {
           "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "26b1fcf3-987b-5378-8bf5-a6312d5ff1c8",
+          "type": "targets"
         }
       ],
       "uuid": "073ac0f4-b0d1-54fc-9b36-218418195f08",
       "value": "NC-30 · Green Poster"
     },
     {
-      "description": "Fictional campaign attributed to TA-710. A logistics review and a satellite service report cite the same disputed contract. The report also names Asterin Ministry of Union Services and Asterin Orbital Service because the ministry and orbital service both certified copies of the logistics contract.",
+      "description": "Fictional campaign attributed to TA-710. A logistics review and a satellite service report cite the same disputed contract. The report also names Asterin Ministry of Union Services and Asterin Orbital Service because the ministry and orbital service both certified copies of the logistics contract. The terminal contract listed the council’s trust anchor as the reference for validating the published service directory. The DNS record under review is Root trust anchor (DT-01).",
       "meta": {
         "actor-id": [
           "TA-710"
@@ -2422,13 +2542,17 @@
         {
           "dest-uuid": "2e34237d-8574-43f6-aace-ae2915de8597",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "b39308c1-0588-5a4f-99a7-17156d7dee32",
+          "type": "targets"
         }
       ],
       "uuid": "2f8a0a60-08e1-5413-806b-12528612b4e3",
       "value": "NC-31 · Still Orbit"
     },
     {
-      "description": "Fictional campaign attributed to TA-711. A fuel payment dispute involves an airport and its supplier. The report also names Velkar Ministry of Civic Affairs and Caelum Air Service because the ministry’s invoice and a visiting flight crew’s fuel receipt list different totals.",
+      "description": "Fictional campaign attributed to TA-711. A fuel payment dispute involves an airport and its supplier. The report also names Velkar Ministry of Civic Affairs and Caelum Air Service because the ministry’s invoice and a visiting flight crew’s fuel receipt list different totals. The refinery identified the Velkar zone as the common parent of the billing and public enquiry names. The DNS record under review is velkar.test. (DZ-05).",
       "meta": {
         "actor-id": [
           "TA-711"
@@ -2500,13 +2624,17 @@
         {
           "dest-uuid": "1cfcb312-b8d7-47a4-b560-4b16cc677292",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "956d505a-9c93-5b9c-a6d4-4805952ec31e",
+          "type": "targets"
         }
       ],
       "uuid": "ea41dbf3-522f-5ebc-9168-8b8d669dfcff",
       "value": "NC-32 · Apron Stamp"
     },
     {
-      "description": "Fictional campaign attributed to TA-712. A harbour notice and a district water bulletin give conflicting event dates. The report also names Sound Bank and Sound Harbor Tide Gauge because a bank notice on branch closures cites a different high tide from the harbour log.",
+      "description": "Fictional campaign attributed to TA-712. A harbour notice and a district water bulletin give conflicting event dates. The report also names Sound Bank and Sound Harbor Tide Gauge because a bank notice on branch closures cites a different high tide from the harbour log. The water district circulated the Island Window name for changes to the public meeting schedule. The DNS record under review is portal.orinthia.test. (DN-04-G).",
       "meta": {
         "actor-id": [
           "TA-712"
@@ -2578,13 +2706,17 @@
         {
           "dest-uuid": "bed81616-3dde-4685-be6e-ba9820f9a7ed",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "11d78449-d40e-5800-bac9-2dfe7f33f409",
+          "type": "targets"
         }
       ],
       "uuid": "5ab335ef-d1c9-58a0-ac55-2aa325b44eab",
       "value": "NC-33 · Rain Signal"
     },
     {
-      "description": "Fictional campaign attributed to TA-713. A design review lists two custodians for a wafer research archive. The report also names Plateau Custody Bank and Glassfold Works because the financing agreement and the manufacturer’s inventory name different archive custodians.",
+      "description": "Fictional campaign attributed to TA-713. A design review lists two custodians for a wafer research archive. The report also names Plateau Custody Bank and Glassfold Works because the financing agreement and the manufacturer’s inventory name different archive custodians. The design review listed the Caelum zone in its record of publication authority. The DNS record under review is caelum.test. (DZ-03).",
       "meta": {
         "actor-id": [
           "TA-713"
@@ -2656,13 +2788,17 @@
         {
           "dest-uuid": "00f90846-cbd1-4fc5-9233-df5c2bf2a662",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "97ebc3a3-2ea8-5757-b003-0e1426c10de6",
+          "type": "targets"
         }
       ],
       "uuid": "fd8a833a-2ecb-551c-a571-7ef23183a0b5",
       "value": "NC-34 · Mesa Folio"
     },
     {
-      "description": "Fictional campaign attributed to TA-714. An emergency information review compares conflicting public service notices. The report also names Neruva Federal Ministry of Public Administration and Delta Shelf Seismometer because the ministry’s emergency notice quotes a different event time from the station bulletin.",
+      "description": "Fictional campaign attributed to TA-714. An emergency information review compares conflicting public service notices. The report also names Neruva Federal Ministry of Public Administration and Delta Shelf Seismometer because the ministry’s emergency notice quotes a different event time from the station bulletin. The water district named the Delta Gateway Services address printed on the emergency notices. The DNS record under review is portal.neruva.test. (DN-08-G).",
       "meta": {
         "actor-id": [
           "TA-714"
@@ -2734,13 +2870,17 @@
         {
           "dest-uuid": "bb5e59c4-abe7-40c7-8196-e373cb1e5974",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "c1f66c90-427b-54b0-b0c9-2ca07c53a9d9",
+          "type": "targets"
         }
       ],
       "uuid": "9bd7a3f5-e390-5a39-bfcb-bd8bf3876c66",
       "value": "NC-35 · Silver Rain"
     },
     {
-      "description": "Fictional campaign attributed to TA-715. A cargo review links two disputed copies of a shipping register. The report also names Thyros Commonwealth Ministry of Public Services and Transit ISAC because the ministry and transport members each submitted a copy of the cargo register.",
+      "description": "Fictional campaign attributed to TA-715. A cargo review links two disputed copies of a shipping register. The report also names Thyros Commonwealth Ministry of Public Services and Transit ISAC because the ministry and transport members each submitted a copy of the cargo register. The joint freight inquiry listed the signed copies used by the Thyros end of the shipment. The DNS record under review is Thyros signed local copy (LM-06).",
       "meta": {
         "actor-id": [
           "TA-715"
@@ -2812,13 +2952,17 @@
         {
           "dest-uuid": "2b742742-28c3-4e1b-bab7-8350d6300fa7",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "7d019b85-6045-5f05-8c61-b8d59fc8f84a",
+          "type": "targets"
         }
       ],
       "uuid": "ce3f059f-2f89-5406-9b71-d2e1a3aa700b",
       "value": "NC-36 · Twin Manifest"
     },
     {
-      "description": "Fictional campaign attributed to TA-716. A settlement review questions two different service balances. The report also names RidgePay and Utilities CSIRT because the payment statement and the sector review disagree on the water service balance.",
+      "description": "Fictional campaign attributed to TA-716. A settlement review questions two different service balances. The report also names RidgePay and Utilities CSIRT because the payment statement and the sector review disagree on the water service balance. The utilities review listed the Corridor instance of Reef in its regional service credit schedule. The DNS record under review is Reef Root at Corridor Exchange Hall (RI-05).",
       "meta": {
         "actor-id": [
           "TA-716"
@@ -2890,13 +3034,17 @@
         {
           "dest-uuid": "1cfcb312-b8d7-47a4-b560-4b16cc677292",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "584ad986-f947-542b-aebd-2be32ddee7b8",
+          "type": "targets"
         }
       ],
       "uuid": "27f5ea24-6d0f-5794-9a60-2504fd4206da",
       "value": "NC-37 · Blue Meter"
     },
     {
-      "description": "Fictional campaign attributed to TA-717. A delivery announcement cites a disputed navigation service notice. The report also names Tideport Savings and Copper Coast Air Service because the lender and the air carrier relied on different versions of the delivery timetable.",
+      "description": "Fictional campaign attributed to TA-717. A delivery announcement cites a disputed navigation service notice. The report also names Tideport Savings and Copper Coast Air Service because the lender and the air carrier relied on different versions of the delivery timetable. The medicine distributor identified Tideport Savings’ service name on the disputed delivery guarantees. The DNS record under review is bank.brinax.test. (DN-09-B).",
       "meta": {
         "actor-id": [
           "TA-717"
@@ -2968,13 +3116,17 @@
         {
           "dest-uuid": "2b742742-28c3-4e1b-bab7-8350d6300fa7",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "0a5dcb8f-bb72-512d-9d1b-548b6293cf0e",
+          "type": "targets"
         }
       ],
       "uuid": "3caf3fea-0b76-5223-abf2-20dde05197d0",
       "value": "NC-38 · Round Compass"
     },
     {
-      "description": "Fictional campaign attributed to TA-718. A logistics survey lists two conflicting owners of its communications appendix. The report also names Soreth Prime Municipal Office and Soreth Northern Fleet because the municipal office and the fleet each claimed authorship of the survey appendix.",
+      "description": "Fictional campaign attributed to TA-718. A logistics survey lists two conflicting owners of its communications appendix. The report also names Soreth Prime Municipal Office and Soreth Northern Fleet because the municipal office and the fleet each claimed authorship of the survey appendix. The survey named the Soreth registry as the source for domestic delegation approvals. The DNS record under review is Soreth Name Registry (NR-02).",
       "meta": {
         "actor-id": [
           "TA-718"
@@ -3046,13 +3198,17 @@
         {
           "dest-uuid": "00f90846-cbd1-4fc5-9233-df5c2bf2a662",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "c0b6a10d-d31c-5745-afd3-d77890458256",
+          "type": "targets"
         }
       ],
       "uuid": "767725e1-56ef-5c8f-b8b4-fd4ce7d78fb6",
       "value": "NC-39 · Polar Margin"
     },
     {
-      "description": "Fictional campaign attributed to TA-719. A relief announcement names two different arrival dates for the same consignment. The report also names Orchard Bank and Tidefolio because the relief fund’s bank and the platform hosting the appeal published different arrival dates.",
+      "description": "Fictional campaign attributed to TA-719. A relief announcement names two different arrival dates for the same consignment. The report also names Orchard Bank and Tidefolio because the relief fund’s bank and the platform hosting the appeal published different arrival dates. Relief coordinators listed Equator’s Opal instance in the availability notice supplied to the airport. The DNS record under review is Opal Root at Equator Media Vault (RI-07).",
       "meta": {
         "actor-id": [
           "TA-719"
@@ -3124,11 +3280,15 @@
         {
           "dest-uuid": "c9e0c59e-162e-40a4-b8b1-78fab4329ada",
           "type": "uses"
+        },
+        {
+          "dest-uuid": "752a60cc-d973-5066-880d-d0d8da57f7d4",
+          "type": "targets"
         }
       ],
       "uuid": "999e631e-e4ef-5508-9c80-a59f52cf21a7",
       "value": "NC-40 · Citrus Press"
     }
   ],
-  "version": 2
+  "version": 3
 }

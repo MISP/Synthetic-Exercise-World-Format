@@ -70,7 +70,7 @@ summary{cursor:pointer;color:#096a61}
 <label>Named actor<select id="actor"><option value="">All actors</option></select></label>
 <label>Report<input type="search" id="query" placeholder="ID or headline"></label>
 <label>Extension<select id="extension"><option value="">All extensions</option></select></label>
-<label>Coverage<select id="role"><option value="">All roles</option><option value="primary">Primary impact</option><option value="secondary">Secondary impact</option><option value="context">Campaign only</option></select></label>
+<label>Coverage<select id="role"><option value="">All roles</option><option value="primary">Primary impact</option><option value="secondary">Secondary impact</option><option value="dns">DNS evidence</option><option value="context">Campaign only</option></select></label>
 <label>Covered record<select id="record"><option value="">All records</option></select></label>
 </form>
 <div class="bar">
@@ -83,7 +83,7 @@ summary{cursor:pointer;color:#096a61}
 <div>
 <div id="matrix"><!-- MATRIX --></div>
 <p class="note">Select a report number or choose a matching report from the list. Use the incident filter to compare coverage by different providers. Open a cited incident to verify the publisher’s claims.</p>
-<p class="note">Filter by extension, coverage and record to trace one subject across reports. Choosing a cited incident limits matches to that case’s impacts. <b>Campaign only</b> marks targets named in a campaign review without a recorded impact in its cited incidents.</p>
+<p class="note">Filter by extension, coverage and record to trace one subject across reports. Choosing a cited incident limits matches to that case’s impacts and DNS evidence. <b>Campaign only</b> marks targets named in a campaign review without a recorded impact in its cited incidents.</p>
 <p class="note"><b>Facilitators</b> can use <b>Check claims</b> to compare actor, campaign and recovery hours against the incident register. The CSV includes reference values only while checks are visible.</p>
 <p class="note"><a href="incidents.html">Incident register</a> · <a href="campaigns.html">Campaign timeline</a> · <a href="explorer.html?extension=cti-reports">Relationship explorer</a></p>
 </div>
@@ -118,7 +118,7 @@ for (const field of ['provider','actor','campaign','incident']) {
   for (const [id,label] of [...values].sort((a,b) => a[1].localeCompare(b[1]))) el(field).add(new Option(label,id));
 }
 for (const form of [...new Set(rows.map(r => r.form))].sort()) el('form').add(new Option(form,form));
-const roles = {primary:'Primary impact',secondary:'Secondary impact',context:'Campaign only'};
+const roles = {primary:'Primary impact',secondary:'Secondary impact',dns:'DNS evidence',context:'Campaign only'};
 const coverage = rows.flatMap(r => r.coverage);
 const extensions = new Map(coverage.map(t => [t.slug,t.extension]));
 const incidentCodes = new Map(rows.flatMap(r => r.incidents).map(c => [c.uuid,c.name.split(' ')[0]]));
@@ -178,7 +178,8 @@ function select(code) {
     if ((el('incident').value || el('extension').value || el('role').value || el('record').value) && matchesRecord(t)) {
       item.classList.add('match');
     }
-    add(item,'small',roles[t.role]+' · '+t.extension);
+    add(item,'small',roles[t.role]+' · '+(t.status || t.extension));
+    if (t.role === 'dns') add(item,'small',t.observation);
   }
   add(claims,'dt','Cited incidents');
   for (const c of row.incidents) {
@@ -265,14 +266,16 @@ el('filters').onreset = () => setTimeout(() => {updateRecords(); setChecking(fal
 el('export').onclick = () => {
   const columns = ['report','report_uuid','published','format','provider','provider_uuid','incident_ids',
     'incident_uuids','claimed_actor','actor_uuid','claimed_campaign','campaign_uuid','claimed_hours','summary','mapping',
-    'covered_records','covered_uuids','extensions','coverage_roles','coverage_sources'];
+    'covered_records','covered_uuids','extensions','coverage_roles','coverage_sources','dns_incidents','dns_statuses','dns_observations'];
   if (checking) columns.push('register_actor','register_campaign','register_hours','discrepancies');
   const lines = [columns];
   for (const r of visible) {
+    const dns = r.coverage.filter(t => t.role === 'dns');
     const line = [r.value,r.uuid,r.published,r.form,r.provider.name,r.provider.uuid,
       r.incidents.map(t => t.name.split(' ')[0]).join(' | '),r.incidents.map(t => t.uuid).join(' | '),
       r.claims.actor,r.actor.uuid,r.claims.campaign,r.campaign.uuid,r.claims.hours,r.summary,'synthetic',
-      ...['name','uuid','slug','role','source'].map(key => r.coverage.map(t => t[key]).join(' | '))];
+      ...['name','uuid','slug','role','source'].map(key => r.coverage.map(t => t[key]).join(' | ')),
+      ...['source','status','observation'].map(key => dns.map(t => t[key]).join(' | '))];
     if (checking) line.push(r.reference.actor,r.reference.campaign,r.reference.hours,differences(r).join(' | '));
     lines.push(line);
   }
