@@ -21,6 +21,7 @@ INCIDENTS = PREFIX + "cyber-incidents"
 REPORTS = PREFIX + "cti-reports"
 ASSESSMENTS = PREFIX + "attribution-assessments"
 RESPONSE = PREFIX + "response-teams"
+CRIME = PREFIX + "criminal-groups"
 POSTS = PREFIX + "social-posts"
 SOCIAL = PREFIX + "social-media"
 MEDIA = PREFIX + "media"
@@ -860,6 +861,83 @@ def check_posts(entries, records, edges):
         raise ValueError("Each narrative needs one first observed claim")
 
 
+def check_criminal_groups(entries, records, edges, metadata):
+    """Check the partnership evidence separately from incident attribution and operator status."""
+    links = defaultdict(lambda: defaultdict(set))
+    for src, role, dst in edges:
+        links[src][role].add(dst)
+
+    def one(src, role, collection, kind=None):
+        matches = [dst for dst in links[src][role] if records[dst]["group"] == collection
+                   and (not kind or metadata[dst]["entity-type"] == [kind])]
+        if len(matches) != 1:
+            raise ValueError(f"{records[src]['value']}: expected one {role} link to {kind or collection}")
+        return matches[0]
+
+    illicit = PREFIX + "illicit-drugs"
+    licit = PREFIX + "licit-drugs"
+    groups, reviews, codes = set(), defaultdict(dict), set()
+    for entry in entries:
+        uid, meta = entry["uuid"], entry["meta"]
+        kind, = meta["entity-type"]
+        code, = meta["group-record-id"]
+        if code in codes or not entry["value"].startswith(code + " · "):
+            raise ValueError(f"Duplicate or inconsistent criminal group record ID {code}")
+        codes.add(code)
+        records[uid].update(kind=kind, code=code)
+        if kind == "criminal-group":
+            groups.add(uid)
+            continue
+        if kind not in {"registry-review", "criminal-intelligence-review"}:
+            raise ValueError(f"{code}: unknown review type")
+        group = one(uid, "documents", CRIME, "criminal-group")
+        if (kind in reviews[group] or set(links[uid]) != {"documents", "references"}
+                or len(links[uid]["documents"]) != 1):
+            raise ValueError(f"{code}: invalid or duplicate group review")
+        reviews[group][kind] = uid
+
+    for group in groups:
+        node = records[group]
+        code = node["code"]
+        actor = one(group, "cooperates-with", ACTORS)
+        review = reviews[group].get("criminal-intelligence-review")
+        if not review:
+            raise ValueError(f"{code}: missing intelligence review")
+        incident = one(review, "references", INCIDENTS)
+        campaign = one(review, "references", CAMPAIGNS)
+        report = one(review, "references", REPORTS)
+        family = one(review, "references", SOFTWARE, "malware-family")
+        refs = {incident, campaign, report, family}
+        if len(links[review]["references"]) > 4:
+            account = one(review, "references", SOCIAL, "reviewed-account")
+            refs.add(account)
+            if actor not in links[account]["attributed-to"]:
+                raise ValueError(f"{code}: account attributed to another actor")
+        if (refs != links[review]["references"] or actor not in links[campaign]["attributed-to"]
+                or campaign not in links[incident]["part-of"] or incident not in links[report]["documents"]
+                or not {actor, campaign} <= links[report]["mentions"]
+                or not {actor, campaign} <= links[family]["used-by"]):
+            raise ValueError(f"{code}: inconsistent intelligence references")
+        expected = {"cooperates-with": {actor}}
+        registry = reviews[group].get("registry-review")
+        if registry:
+            case = one(group, "involved-in", illicit, "drug-production-case")
+            producer = one(group, "associated-with", illicit, "illicit-drug-producer")
+            holder = one(registry, "references", licit, "licensed-drug-producer")
+            product = one(registry, "references", illicit, "drug-product")
+            finding, = metadata[registry]["finding"]
+            role = {"Shared operator": "operated-by", "Impersonation": "impersonates"}.get(finding)
+            if (links[registry]["references"] != {case, product, holder}
+                    or not {producer, product, holder} <= links[case]["references"]
+                    or product not in links[producer]["manufactures"] or holder not in links[producer][role]
+                    or metadata[case]["finding"] != [finding]):
+                raise ValueError(f"{code}: inconsistent registry finding")
+            records[registry]["finding"] = finding
+            expected.update({"involved-in": {case}, "associated-with": {producer}})
+        if links[group] != expected:
+            raise ValueError(f"{code}: unexpected direct group relationship")
+
+
 def audit(root, base_path, attack_path=HERE / "attack.json"):
     records, groups, owners = {}, {}, {}
     edges = set()
@@ -889,6 +967,7 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
     campaigns = []
     software = []
     incidents = []
+    criminal_groups = []
     posts = []
     social = []
     media = []
@@ -947,6 +1026,8 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
             media = values
         if group == SOCIAL:
             social = values
+        if group == CRIME:
+            criminal_groups = values
         if group == POSTS:
             posts = values
         if group == VULNERABILITIES:
@@ -1014,6 +1095,9 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
 
     if posts:
         check_posts(posts, records, edges)
+
+    if criminal_groups:
+        check_criminal_groups(criminal_groups, records, edges, metadata)
 
     # Keep every local record, but only referenced upstream records.
     targets = {dst for _, _, dst in edges}
@@ -2084,6 +2168,74 @@ def post_views(data):
     return {"posts.svg": featured["chart"], "posts.html": html.replace("<!-- DATA -->", payload)}
 
 
+def criminal_group_chart(data):
+    """One row per group. Only the partner and producer columns assert direct ties."""
+    nodes = data["nodes"]
+    groups = sorted((uid for uid, n in nodes.items() if n.get("kind") == "criminal-group"),
+                    key=lambda uid: nodes[uid]["code"])
+    reviews, refs = defaultdict(dict), defaultdict(dict)
+    for src, role, dst in data["edges"]:
+        if nodes[src]["group"] != CRIME:
+            continue
+        if role == "documents":
+            reviews[dst][nodes[src]["kind"]] = src
+        elif role == "references":
+            if nodes[src]["kind"] == "criminal-intelligence-review":
+                refs[src][nodes[dst]["group"]] = nodes[dst]["value"].split(" · ")[0]
+        else:
+            refs[src][role] = nodes[dst]["value"].split(" · ")[0]
+
+    height = 190 + 92 * len(groups)
+    ink, muted, teal = "#163548", "#455f70", "#14665f"
+    svg = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 {height}" '
+           'font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="title desc">',
+           '<title id="title">Nacre criminal groups and the records behind each link</title>',
+           '<desc id="desc">Groups are paired by shared actor names. Compare the actor IDs, '
+           'registry findings and intelligence sources before attributing an incident.</desc>',
+           '<rect width="100%" height="100%" fill="#f7f5ee"/>']
+
+    def label(x, y, text, size=17, weight=400, color=ink):
+        svg.append(f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" '
+                   f'fill="{color}">{escape(text)}</text>')
+
+    label(30, 43, "Nacre criminal groups", 31, 700)
+    label(30, 74, "Read across each file. A shared actor name or malware family can appear in two separate investigations.", 18)
+    for x, title in zip((34, 285, 565, 820, 1026),
+                        ("GROUP", "PRODUCER / CASE", "ACTOR PARTNER", "REVIEW SOURCES", "INCIDENT / REPORT")):
+        label(x, 118, title, 15, 700, muted)
+    for i, group in enumerate(groups):
+        y = 132 + i * 92
+        color = ("#1c756e", "#8b5034", "#685193")[i // 2 % 3]
+        svg.append(f'<rect x="22" y="{y}" width="1196" height="86" fill="white"/>')
+        svg.append(f'<rect x="22" y="{y}" width="5" height="86" fill="{color}"/>')
+        first, second = y + 34, y + 63
+        row = refs[group]
+        dossier = reviews[group]["criminal-intelligence-review"]
+        sources = refs[dossier]
+        code, name = nodes[group]["value"].split(" · ", 1)
+        label(34, first, name, 18, 700)
+        label(34, second, code + "  /  " + nodes[dossier]["code"], 16, 400, muted)
+        registry = reviews[group].get("registry-review")
+        if registry:
+            case = row["involved-in"].split()[-1]
+            finding = nodes[registry]["finding"]
+            label(285, first, row["associated-with"], 18, 700)
+            label(285, second, case + "  ·  " + finding, 16, 400, "#924622" if finding == "Impersonation" else teal)
+        else:
+            label(285, first, "No registry link", 17, 400, muted)
+            if SOCIAL in sources:
+                label(285, second, "Account  ·  " + sources[SOCIAL], 16, 400, muted)
+        actor, alias = row["cooperates-with"].split(" ", 1)
+        label(565, first, actor, 18, 700, color)
+        label(565, second, alias)
+        label(820, first, sources[CAMPAIGNS], 18, 700)
+        label(820, second, sources[SOFTWARE])
+        label(1026, first, sources[INCIDENTS], 17, 700)
+        label(1026, second, sources[REPORTS])
+    label(30, height - 23, "Registry findings concern the licence holder. Intelligence reviews cite incidents for comparison only.", 17, 400, muted)
+    return "\n".join([*svg, "</svg>"]) + "\n"
+
+
 def pivotick_index(data):
     """Point the browser at the same collections that Quarto publishes, including the full base."""
     world = read(HERE / "world.json")
@@ -2160,6 +2312,8 @@ def render(data):
         files.update(media_views(data))
     if SOCIAL in charts:
         files.update(social_views(data))
+    if CRIME in charts:
+        files["criminal-groups.svg"] = criminal_group_chart(data)
     if POSTS in charts:
         files.update(post_views(data))
     return files

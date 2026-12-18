@@ -1,0 +1,9 @@
+{
+  "description": "Six fictional criminal groups on Nacre, four registry reviews and six intelligence reviews. Compare producer associations, confirmed partnerships and separately attributed incidents.",
+  "icon": "users",
+  "name": "Synthetic Exercise World - Criminal Groups",
+  "namespace": "misp",
+  "type": "exercise-world-criminal-groups",
+  "uuid": "acc3f8db-261f-52f6-9918-fc6121a50495",
+  "version": 1
+}

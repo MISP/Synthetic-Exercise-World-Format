@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 742" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Nacre criminal groups and the records behind each link</title>
+<desc id="desc">Groups are paired by shared actor names. Compare the actor IDs, registry findings and intelligence sources before attributing an incident.</desc>
+<rect width="100%" height="100%" fill="#f7f5ee"/>
+<text x="30" y="43" font-size="31" font-weight="700" fill="#163548">Nacre criminal groups</text>
+<text x="30" y="74" font-size="18" font-weight="400" fill="#163548">Read across each file. A shared actor name or malware family can appear in two separate investigations.</text>
+<text x="34" y="118" font-size="15" font-weight="700" fill="#455f70">GROUP</text>
+<text x="285" y="118" font-size="15" font-weight="700" fill="#455f70">PRODUCER / CASE</text>
+<text x="565" y="118" font-size="15" font-weight="700" fill="#455f70">ACTOR PARTNER</text>
+<text x="820" y="118" font-size="15" font-weight="700" fill="#455f70">REVIEW SOURCES</text>
+<text x="1026" y="118" font-size="15" font-weight="700" fill="#455f70">INCIDENT / REPORT</text>
+<rect x="22" y="132" width="1196" height="86" fill="white"/>
+<rect x="22" y="132" width="5" height="86" fill="#1c756e"/>
+<text x="34" y="166" font-size="18" font-weight="700" fill="#163548">Copper Loom Circle</text>
+<text x="34" y="195" font-size="16" font-weight="400" fill="#455f70">CG-01  /  GI-01</text>
+<text x="285" y="166" font-size="18" font-weight="700" fill="#163548">Hollow Reed Unit</text>
+<text x="285" y="195" font-size="16" font-weight="400" fill="#14665f">IP01  ·  Shared operator</text>
+<text x="565" y="166" font-size="18" font-weight="700" fill="#1c756e">TA-701</text>
+<text x="565" y="195" font-size="17" font-weight="400" fill="#163548">Silver Mantis</text>
+<text x="820" y="166" font-size="18" font-weight="700" fill="#163548">NC-02</text>
+<text x="820" y="195" font-size="17" font-weight="400" fill="#163548">MF12</text>
+<text x="1026" y="166" font-size="17" font-weight="700" fill="#163548">INC-2025-0032</text>
+<text x="1026" y="195" font-size="17" font-weight="400" fill="#163548">IR-021</text>
+<rect x="22" y="224" width="1196" height="86" fill="white"/>
+<rect x="22" y="224" width="5" height="86" fill="#1c756e"/>
+<text x="34" y="258" font-size="18" font-weight="700" fill="#163548">Fenmark Ring</text>
+<text x="34" y="287" font-size="16" font-weight="400" fill="#455f70">CG-02  /  GI-02</text>
+<text x="285" y="258" font-size="18" font-weight="700" fill="#163548">Slate Ford Group</text>
+<text x="285" y="287" font-size="16" font-weight="400" fill="#924622">IP02  ·  Impersonation</text>
+<text x="565" y="258" font-size="18" font-weight="700" fill="#1c756e">TA-711</text>
+<text x="565" y="287" font-size="17" font-weight="400" fill="#163548">Silver Mantis</text>
+<text x="820" y="258" font-size="18" font-weight="700" fill="#163548">NC-12</text>
+<text x="820" y="287" font-size="17" font-weight="400" fill="#163548">MF12</text>
+<text x="1026" y="258" font-size="17" font-weight="700" fill="#163548">INC-2025-0042</text>
+<text x="1026" y="287" font-size="17" font-weight="400" fill="#163548">IR-027</text>
+<rect x="22" y="316" width="1196" height="86" fill="white"/>
+<rect x="22" y="316" width="5" height="86" fill="#8b5034"/>
+<text x="34" y="350" font-size="18" font-weight="700" fill="#163548">Lacquer Finch</text>
+<text x="34" y="379" font-size="16" font-weight="400" fill="#455f70">CG-03  /  GI-03</text>
+<text x="285" y="350" font-size="18" font-weight="700" fill="#163548">Nightglass Unit</text>
+<text x="285" y="379" font-size="16" font-weight="400" fill="#14665f">IP03  ·  Shared operator</text>
+<text x="565" y="350" font-size="18" font-weight="700" fill="#8b5034">TA-706</text>
+<text x="565" y="379" font-size="17" font-weight="400" fill="#163548">Onyx Mantis</text>
+<text x="820" y="350" font-size="18" font-weight="700" fill="#163548">NC-27</text>
+<text x="820" y="379" font-size="17" font-weight="400" fill="#163548">MF13</text>
+<text x="1026" y="350" font-size="17" font-weight="700" fill="#163548">INC-2025-0073</text>
+<text x="1026" y="379" font-size="17" font-weight="400" fill="#163548">IR-045</text>
+<rect x="22" y="408" width="1196" height="86" fill="white"/>
+<rect x="22" y="408" width="5" height="86" fill="#8b5034"/>
+<text x="34" y="442" font-size="18" font-weight="700" fill="#163548">Basalt Choir</text>
+<text x="34" y="471" font-size="16" font-weight="400" fill="#455f70">CG-04  /  GI-04</text>
+<text x="285" y="442" font-size="18" font-weight="700" fill="#163548">Ember Row Group</text>
+<text x="285" y="471" font-size="16" font-weight="400" fill="#924622">IP04  ·  Impersonation</text>
+<text x="565" y="442" font-size="18" font-weight="700" fill="#8b5034">TA-716</text>
+<text x="565" y="471" font-size="17" font-weight="400" fill="#163548">Onyx Mantis</text>
+<text x="820" y="442" font-size="18" font-weight="700" fill="#163548">NC-37</text>
+<text x="820" y="471" font-size="17" font-weight="400" fill="#163548">MF13</text>
+<text x="1026" y="442" font-size="17" font-weight="700" fill="#163548">INC-2025-0062</text>
+<text x="1026" y="471" font-size="17" font-weight="400" fill="#163548">IR-041</text>
+<rect x="22" y="500" width="1196" height="86" fill="white"/>
+<rect x="22" y="500" width="5" height="86" fill="#685193"/>
+<text x="34" y="534" font-size="18" font-weight="700" fill="#163548">Mirror Wharf</text>
+<text x="34" y="563" font-size="16" font-weight="400" fill="#455f70">CG-05  /  GI-05</text>
+<text x="285" y="534" font-size="17" font-weight="400" fill="#455f70">No registry link</text>
+<text x="285" y="563" font-size="16" font-weight="400" fill="#455f70">Account  ·  SR-09</text>
+<text x="565" y="534" font-size="18" font-weight="700" fill="#685193">TA-709</text>
+<text x="565" y="563" font-size="17" font-weight="400" fill="#163548">Copper Drift</text>
+<text x="820" y="534" font-size="18" font-weight="700" fill="#163548">NC-10</text>
+<text x="820" y="563" font-size="17" font-weight="400" fill="#163548">MF14</text>
+<text x="1026" y="534" font-size="17" font-weight="700" fill="#163548">INC-2025-0002</text>
+<text x="1026" y="563" font-size="17" font-weight="400" fill="#163548">IR-001</text>
+<rect x="22" y="592" width="1196" height="86" fill="white"/>
+<rect x="22" y="592" width="5" height="86" fill="#685193"/>
+<text x="34" y="626" font-size="18" font-weight="700" fill="#163548">Saffron Bench</text>
+<text x="34" y="655" font-size="16" font-weight="400" fill="#455f70">CG-06  /  GI-06</text>
+<text x="285" y="626" font-size="17" font-weight="400" fill="#455f70">No registry link</text>
+<text x="285" y="655" font-size="16" font-weight="400" fill="#455f70">Account  ·  SR-11</text>
+<text x="565" y="626" font-size="18" font-weight="700" fill="#685193">TA-719</text>
+<text x="565" y="655" font-size="17" font-weight="400" fill="#163548">Copper Drift</text>
+<text x="820" y="626" font-size="18" font-weight="700" fill="#163548">NC-20</text>
+<text x="820" y="655" font-size="17" font-weight="400" fill="#163548">MF14</text>
+<text x="1026" y="626" font-size="17" font-weight="700" fill="#163548">INC-2025-0048</text>
+<text x="1026" y="655" font-size="17" font-weight="400" fill="#163548">IR-032</text>
+<text x="30" y="719" font-size="17" font-weight="400" fill="#455f70">Registry findings concern the licence holder. Intelligence reviews cite incidents for comparison only.</text>
+</svg>

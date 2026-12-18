@@ -1,0 +1,694 @@
+{
+  "authors": [
+    "MISP Project"
+  ],
+  "category": "context",
+  "description": "Six fictional criminal groups on Nacre, four registry reviews and six intelligence reviews. Compare producer associations, confirmed partnerships and separately attributed incidents.",
+  "name": "Synthetic Exercise World - Criminal Groups",
+  "source": "https://github.com/MISP/Synthetic-Exercise-World-Format",
+  "type": "exercise-world-criminal-groups",
+  "uuid": "cd22437f-9510-54a6-b5a3-9f5efc7971d9",
+  "values": [
+    {
+      "description": "A confiscation order names the circle as a beneficiary of payments from Hollow Reed Unit. A recovered arbitration award names the circle and TA-701 as joint claimants.",
+      "meta": {
+        "activity": [
+          "Proceeds concealment"
+        ],
+        "entity-type": [
+          "criminal-group"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "group-record-id": [
+          "CG-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "80b3aebd-cb37-534b-ae17-7c6f196a045a",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "2b6c7550-cc34-551a-89dc-407934555394",
+          "type": "involved-in"
+        },
+        {
+          "dest-uuid": "65aa14e1-799d-54c5-898e-1a2f3ecd775b",
+          "type": "associated-with"
+        }
+      ],
+      "uuid": "c38dd7d5-46e8-5283-94fd-4422905ca9cf",
+      "value": "CG-01 · Copper Loom Circle"
+    },
+    {
+      "description": "A confiscation order names the circle as a beneficiary of payments from Hollow Reed Unit. The registry identifies Linden Vale Cooperative as the operator.",
+      "meta": {
+        "entity-type": [
+          "registry-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "Shared operator"
+        ],
+        "group-record-id": [
+          "GR-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c38dd7d5-46e8-5283-94fd-4422905ca9cf",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "2b6c7550-cc34-551a-89dc-407934555394",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "7b4f9a82-c338-5ccf-b3cc-7e5ad087bb97",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "d49e7b5d-4f02-5968-b06c-72bcd219b0a8",
+          "type": "references"
+        }
+      ],
+      "uuid": "01c9a820-afec-5f47-affe-d0f83857c700",
+      "value": "GR-01 · IP01 registry review"
+    },
+    {
+      "description": "A recovered arbitration award names the circle and TA-701 as joint claimants. Analysts cross-checked IR-021 and its incident. The report concerns the actor. It does not attribute the incident to the group.",
+      "meta": {
+        "entity-type": [
+          "criminal-intelligence-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "group-record-id": [
+          "GI-01"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-09-11"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c38dd7d5-46e8-5283-94fd-4422905ca9cf",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "ecfe1c47-a644-50e2-b926-80f694dd7e16",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "940a07c2-9019-579e-8d61-032585fa94f5",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "89a1652e-e53f-54bc-b16e-dc249c8f2a3e",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "dcdc2af5-e810-515b-bccb-f489bf57cd32",
+          "type": "references"
+        }
+      ],
+      "uuid": "e75a90e8-026e-52da-8d4c-8478d6ac12f2",
+      "value": "GI-01 · Copper Loom Circle intelligence review"
+    },
+    {
+      "description": "A registry judgment links the ring to false declarations filed by Slate Ford Group. A signed settlement and two independent interviews confirm a joint venture with TA-711.",
+      "meta": {
+        "activity": [
+          "Document fraud"
+        ],
+        "entity-type": [
+          "criminal-group"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "group-record-id": [
+          "CG-02"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "270cb30a-a47a-5f06-bcdc-e96fdb166643",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "77dc3137-2f4c-5680-b767-6ec4d817717e",
+          "type": "involved-in"
+        },
+        {
+          "dest-uuid": "2e5ce0b4-3e2f-5698-be7f-d2c1ee752f52",
+          "type": "associated-with"
+        }
+      ],
+      "uuid": "06c01c41-1225-521f-af62-94decfe29e05",
+      "value": "CG-02 · Fenmark Ring"
+    },
+    {
+      "description": "A registry judgment links the ring to false declarations filed by Slate Ford Group. The producer copied the identity of Fairbank Growers. The licence holder is a victim of impersonation.",
+      "meta": {
+        "entity-type": [
+          "registry-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "Impersonation"
+        ],
+        "group-record-id": [
+          "GR-02"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "06c01c41-1225-521f-af62-94decfe29e05",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "77dc3137-2f4c-5680-b767-6ec4d817717e",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "db4ec17f-77a1-5845-b8d9-a4bc45ab3650",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "30366e4c-fd92-56f2-99d3-0e357780e089",
+          "type": "references"
+        }
+      ],
+      "uuid": "231e4747-5b45-5706-91e9-3119e9cd9adf",
+      "value": "GR-02 · IP02 registry review"
+    },
+    {
+      "description": "A signed settlement and two independent interviews confirm a joint venture with TA-711. Analysts cross-checked IR-027 and its incident. The report concerns the actor. It does not attribute the incident to the group.",
+      "meta": {
+        "entity-type": [
+          "criminal-intelligence-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "group-record-id": [
+          "GI-02"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-09-12"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "06c01c41-1225-521f-af62-94decfe29e05",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "6cc9b2cc-2bf4-59db-b0e2-a74b2c762b41",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "ff039c99-113e-5ec8-af6a-133d7ae602ee",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "f388b964-a085-5795-aad0-6dc412626b53",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "dcdc2af5-e810-515b-bccb-f489bf57cd32",
+          "type": "references"
+        }
+      ],
+      "uuid": "18bb9a67-9558-51b2-81c4-d876b973dcb6",
+      "value": "GI-02 · Fenmark Ring intelligence review"
+    },
+    {
+      "description": "The ethics panel links the group to improper payments on behalf of Nightglass Unit. Two witnesses identify TA-706 as the group’s partner in a separate extortion case.",
+      "meta": {
+        "activity": [
+          "Commercial bribery"
+        ],
+        "entity-type": [
+          "criminal-group"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "group-record-id": [
+          "CG-03"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "dd3440e2-e19e-5529-8aee-a8e59c4180d8",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "db459d82-a72c-5154-b5b7-3e8d5e7e740a",
+          "type": "involved-in"
+        },
+        {
+          "dest-uuid": "6c623981-4f61-5397-82c3-d6e6505e692a",
+          "type": "associated-with"
+        }
+      ],
+      "uuid": "a2846720-c1de-58f1-a3ff-347c1443af91",
+      "value": "CG-03 · Lacquer Finch"
+    },
+    {
+      "description": "The ethics panel links the group to improper payments on behalf of Nightglass Unit. The registry identifies Aster Bay Therapeutics as the operator.",
+      "meta": {
+        "entity-type": [
+          "registry-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "Shared operator"
+        ],
+        "group-record-id": [
+          "GR-03"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a2846720-c1de-58f1-a3ff-347c1443af91",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "db459d82-a72c-5154-b5b7-3e8d5e7e740a",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "44330a9d-69ec-5785-afee-3ea8adfa7f55",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "4df5b550-55b6-5e6d-bbdb-041605546a78",
+          "type": "references"
+        }
+      ],
+      "uuid": "4eb396c9-6b2f-513a-9233-61c20c724555",
+      "value": "GR-03 · IP03 registry review"
+    },
+    {
+      "description": "Two witnesses identify TA-706 as the group’s partner in a separate extortion case. Analysts cross-checked IR-045 and its incident. The report concerns the actor. It does not attribute the incident to the group.",
+      "meta": {
+        "entity-type": [
+          "criminal-intelligence-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "group-record-id": [
+          "GI-03"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-09-13"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "a2846720-c1de-58f1-a3ff-347c1443af91",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "7ccd9ab2-3604-53ae-92ee-48e38b9040b0",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "f254b112-2e57-5ccc-836a-d1ca0f36c919",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "07cb759d-2b96-5ade-8732-9b588e8cb1ed",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "4c5b87d7-ccce-52ad-88ba-bcb7a7c85c4e",
+          "type": "references"
+        }
+      ],
+      "uuid": "2f6fbea4-91b0-5e88-8489-4b526a4e152b",
+      "value": "GI-03 · Lacquer Finch intelligence review"
+    },
+    {
+      "description": "The inquiry links the group to false identity claims in the Ember Row Group file. An appeals ruling confirms the group worked with TA-716 on a disputed collection contract.",
+      "meta": {
+        "activity": [
+          "Identity fraud"
+        ],
+        "entity-type": [
+          "criminal-group"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "group-record-id": [
+          "CG-04"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4411fb6c-cfeb-5a92-a28d-1f00cfbb1a5f",
+          "type": "cooperates-with"
+        },
+        {
+          "dest-uuid": "0233ad74-28a8-524b-98b0-2c1ff00149d1",
+          "type": "involved-in"
+        },
+        {
+          "dest-uuid": "c99eb7d5-83e5-5824-9635-dc7dc8040a43",
+          "type": "associated-with"
+        }
+      ],
+      "uuid": "aa5f6512-e920-516c-8878-fbb1a1673128",
+      "value": "CG-04 · Basalt Choir"
+    },
+    {
+      "description": "The inquiry links the group to false identity claims in the Ember Row Group file. The producer copied the identity of Mesa Vale Pharma. The licence holder is a victim of impersonation.",
+      "meta": {
+        "entity-type": [
+          "registry-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "finding": [
+          "Impersonation"
+        ],
+        "group-record-id": [
+          "GR-04"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "aa5f6512-e920-516c-8878-fbb1a1673128",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "0233ad74-28a8-524b-98b0-2c1ff00149d1",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "9f6c2be3-3689-5f1a-aeb5-f2d14b44d353",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "8fbdcf0f-0f61-5b80-ba92-01c9f7db33ec",
+          "type": "references"
+        }
+      ],
+      "uuid": "e1fb104d-c62d-57ee-91f6-6339215e6b01",
+      "value": "GR-04 · IP04 registry review"
+    },
+    {
+      "description": "An appeals ruling confirms the group worked with TA-716 on a disputed collection contract. Analysts cross-checked IR-041 and its incident. The report concerns the actor. It does not attribute the incident to the group.",
+      "meta": {
+        "entity-type": [
+          "criminal-intelligence-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "group-record-id": [
+          "GI-04"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-09-14"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "aa5f6512-e920-516c-8878-fbb1a1673128",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "b344b43e-ca89-5ef8-b21d-9f207e110cd2",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "2a85fa70-1c65-56fc-ab39-048096462342",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "27f5ea24-6d0f-5794-9a60-2504fd4206da",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "4c5b87d7-ccce-52ad-88ba-bcb7a7c85c4e",
+          "type": "references"
+        }
+      ],
+      "uuid": "03836717-34f0-5021-8922-c402a9baf858",
+      "value": "GI-04 · Basalt Choir intelligence review"
+    },
+    {
+      "description": "A court order identifies this group in a case concerning false endorsements. An authenticated correspondence register connects the group to TA-709 in an endorsement dispute.",
+      "meta": {
+        "activity": [
+          "Media fraud"
+        ],
+        "entity-type": [
+          "criminal-group"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "group-record-id": [
+          "CG-05"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "49bde2da-ab2d-5ee6-86c2-6128345c5b4a",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "777a2493-44ba-5da5-83b7-be2a7df8de53",
+      "value": "CG-05 · Mirror Wharf"
+    },
+    {
+      "description": "An authenticated correspondence register connects the group to TA-709 in an endorsement dispute. Analysts cross-checked IR-001 and its incident. The report concerns the actor. It does not attribute the incident to the group.",
+      "meta": {
+        "entity-type": [
+          "criminal-intelligence-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "group-record-id": [
+          "GI-05"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-09-15"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "777a2493-44ba-5da5-83b7-be2a7df8de53",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "041d954d-4a73-5e93-bce5-152a7a8e32c8",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "f5f0e030-aa99-5ec3-b8d2-43cae32caf9f",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "3e7a13c8-89f3-535d-89bb-03fb107e7c30",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "48dba443-1816-5785-8d68-f9f8de235ede",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "c4db9833-8884-55b6-b637-e0d7bb3b5272",
+          "type": "references"
+        }
+      ],
+      "uuid": "9d0778bb-634a-5d6d-a174-0be456d36909",
+      "value": "GI-05 · Mirror Wharf intelligence review"
+    },
+    {
+      "description": "An independent audit links this group to fraudulent publishing rights claims. An adjudicator identifies TA-719 as a partner in the group’s false rights claims.",
+      "meta": {
+        "activity": [
+          "Rights fraud"
+        ],
+        "entity-type": [
+          "criminal-group"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "group-record-id": [
+          "CG-06"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "fb17aaeb-c9b6-5d9c-9b6a-33ddea5b2639",
+          "type": "cooperates-with"
+        }
+      ],
+      "uuid": "bfd28bf8-0107-56cb-bf71-3b4fe7bfe366",
+      "value": "CG-06 · Saffron Bench"
+    },
+    {
+      "description": "An adjudicator identifies TA-719 as a partner in the group’s false rights claims. Analysts cross-checked IR-032 and its incident. The report concerns the actor. It does not attribute the incident to the group.",
+      "meta": {
+        "entity-type": [
+          "criminal-intelligence-review"
+        ],
+        "exercise-use": [
+          "cti-training"
+        ],
+        "group-record-id": [
+          "GI-06"
+        ],
+        "mapping-status": [
+          "synthetic"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "review-date": [
+          "2025-09-16"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "bfd28bf8-0107-56cb-bf71-3b4fe7bfe366",
+          "type": "documents"
+        },
+        {
+          "dest-uuid": "8cf2b1cd-9a36-5d30-a69d-0f3fadbb47d3",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "ce193504-b579-58b4-aa36-cdce440614aa",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "e363da31-be47-526a-8300-9d6451e484ba",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "48dba443-1816-5785-8d68-f9f8de235ede",
+          "type": "references"
+        },
+        {
+          "dest-uuid": "3498a1fc-7494-5aaa-adbc-7ab2cf7c1f1a",
+          "type": "references"
+        }
+      ],
+      "uuid": "ec1a3b0f-6093-5f38-ba8a-483663b3c7b6",
+      "value": "GI-06 · Saffron Bench intelligence review"
+    }
+  ],
+  "version": 1
+}
