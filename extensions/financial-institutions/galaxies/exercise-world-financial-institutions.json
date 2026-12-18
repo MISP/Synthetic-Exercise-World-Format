@@ -1,0 +1,9 @@
+{
+  "description": "Fictional banks, payment processors, settlement, supervisors and the banking association on Nacre. Finance CSIRT and the financial ISAC distinguish service bulletins from restricted anti-money-laundering reviews.",
+  "icon": "university",
+  "name": "Synthetic Exercise World - Financial Institutions",
+  "namespace": "misp",
+  "type": "exercise-world-financial-institutions",
+  "uuid": "56dcd7a1-2c20-5baf-ade0-44b3607a2791",
+  "version": 1
+}

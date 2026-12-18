@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nacre · Banking and payments</title>
+<link rel="stylesheet" href="../scripts/browser-footer.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#163448;background:#f0f5f8;font:16px/1.5 system-ui,sans-serif}
+header{background:#102334;color:white;padding:22px max(3%,(100% - 1460px)/2)}
+header b,dt,label{font-size:.8rem;letter-spacing:.07em;text-transform:uppercase;font-weight:700}
+header b{color:#89e3cc}
+h1,h2,p{margin:0}
+h1{font-size:clamp(1.7rem,3vw,2.1rem);margin:.12em 0}
+h2{font-size:1.2rem}
+main{width:min(94%,1460px);margin:18px auto 36px}
+a{color:#08635c;font-weight:600}
+form,article,aside,details{background:white;border:1px solid #cad7df;border-radius:10px;padding:16px}
+form{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+label{flex:1;min-width:min(100%,180px)}
+select,input,button{font:400 1rem system-ui;cursor:pointer;border:1px solid #afc3cf;color:inherit;background:white;border-radius:5px;padding:9px}
+select,input{display:block;width:100%;margin-top:5px;min-height:43px}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d27b12;outline-offset:2px}
+#caption,nav{margin:14px 0}
+section{display:grid;grid-template-columns: minmax(0,1.9fr) minmax(310px,1fr);gap:16px;align-items:start}
+#list{overflow-x:auto;padding:0}
+table{width:100%;text-align:left;border-collapse:collapse;font-size:.94rem}
+th{font-size:.83rem;color:#425969;background:#f6fafb}
+td,th{padding:10px 12px;border-bottom:1px solid #dae3e9}
+td:first-child{min-width:165px}
+td button{font-size:inherit;font-weight:700;text-align:left;border:0;background:none;color:#105b61;padding:4px 0;text-decoration:underline;text-underline-offset:3px}
+tr:has([aria-pressed=true]){background:#dff4ef;box-shadow:inset 4px 0 #14665f}
+aside{border-top:4px solid #14665f}
+dt{margin-top:12px;color:#51677a}
+dd{margin:2px 0}
+aside p,details p{margin-top:10px}
+details{margin-top:16px}
+summary{cursor:pointer;font-weight:700}
+code{font-size:.85rem;display:block;overflow-wrap:anywhere}
+#empty{padding:18px}
+@media(max-width:930px){section{grid-template-columns:minmax(0,1fr)}td,th{padding:8px}}
+@media(max-width:600px){
+  td,td:first-child,tr{display:block;min-width:0}
+  td,th{border:0;padding:2px 10px}
+  tr{border-bottom:1px solid #cad7df;padding:6px 0}
+  thead{position:absolute;clip-path:inset(50%)}
+  td:not(:first-child)::before{content:attr(data-label) " · ";color:#51677a;font-size:.85rem}
+}
+</style>
+</head>
+<body>
+<header>
+<b>Synthetic Exercise World / Finance</b>
+<h1>Banking and payments</h1>
+<p>Trace a bank’s payment service, check who can receive a notice and review the evidence for a financial finding.</p>
+</header>
+<main>
+<form id="filters">
+<label>Exercise view<select id="view">
+<option value="banks">Bank directory</option>
+<option value="team">Finance CSIRT</option>
+<option value="members">Financial ISAC</option>
+<option value="aml">Restricted AML reviews</option>
+</select></label>
+<label>Payment processor<select id="processor"><option value="">All processors</option></select></label>
+<label>As of<input type="date" id="day" value="2025-12-31"></label>
+<button type="reset">Reset</button>
+</form>
+<p id="caption" role="status"></p>
+<section aria-label="Financial records">
+<article id="list"></article>
+<aside id="record" aria-live="polite" tabindex="-1"></aside>
+</section>
+<details><summary>Coordination and membership</summary><div id="partners"></div></details>
+<p style="margin-top:12px">All records are fictional and public. The views simulate information sharing for an exercise. They do not enforce access restrictions.</p>
+<nav><a href="finance.svg">Printable chart</a> · <a href="sharing.html">Response teams</a> · <a href="explorer.html?extension=financial-institutions">Relationships</a> · <a href="pivotick.html?extension=financial-institutions">Open in Pivotick</a></nav>
+</main>
+<footer class="nacre-footer">
+  <div class="nacre-context">
+    <strong>Banking and payments</strong>
+    <span>Compare financial service dependencies, ISAC notices and restricted bank reviews.</span>
+    <a data-book="extensions/financial-institutions/index.html" href="https://misp.github.io/Synthetic-Exercise-World-Format/extensions/financial-institutions/index.html">Read the guide</a>
+  </div>
+  <div class="nacre-project">
+    <a href="https://github.com/MISP/Synthetic-Exercise-World-Format">Synthetic Exercise World on GitHub</a>
+    <span>Fictional exercise data · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>
+  </div>
+</footer>
+<script src="../scripts/browser-footer.js"></script>
+<script type="application/json" id="data">{"association": "FA-01 · Nacre Banking Association", "banks": [{"cert": "CE-01 · Asterin CERT", "country": "Asterin Union", "name": "BK-01 · North Gate Bank", "processor": "PP-01 · HelixMatrix Payments", "supervisor": "FR-01 · Asterin Financial Authority", "tags": ["financial:categories-and-types-of-services=\"banking\"", "financial:categories-and-types-of-services=\"retail\"", "financial:services=\"credit-granting\"", "financial:services=\"deposit-management\"", "financial:services=\"payment-services\"", "financial:online-exposition=\"extended\"", "financial:physical-presence=\"atm\"", "financial:geographical-footprint=\"client-coverage-local\""]}, {"cert": "CE-09 · Soreth CERT", "country": "Soreth Dominion", "name": "BK-02 · Tundra Mutual", "processor": "PP-02 · RidgePay", "supervisor": "FR-02 · Soreth Financial Authority", "tags": ["financial:categories-and-types-of-services=\"banking\"", "financial:categories-and-types-of-services=\"retail\"", "financial:services=\"credit-granting\"", "financial:services=\"deposit-management\"", "financial:services=\"payment-services\"", "financial:online-exposition=\"extended\"", "financial:physical-presence=\"atm\"", "financial:geographical-footprint=\"client-coverage-local\""]}, {"cert": "CE-04 · Caelum CERT", "country": "Caelum Protectorate", "name": "BK-03 · Plateau Custody Bank", "processor": "PP-02 · RidgePay", "supervisor": "FR-03 · Caelum Financial Authority", "tags": ["financial:categories-and-types-of-services=\"banking\"", "financial:categories-and-types-of-services=\"custodian-banking\"", "financial:services=\"custodian-banking\"", "financial:services=\"payment-services\"", "financial:online-exposition=\"crucial\"", "financial:geographical-footprint=\"client-coverage-local\""]}, {"cert": "CE-03 · Orinthia CERT", "country": "Orinthia", "name": "BK-04 · Sound Bank", "processor": "PP-02 · RidgePay", "supervisor": "FR-04 · Orinthia Financial Authority", "tags": ["financial:categories-and-types-of-services=\"banking\"", "financial:categories-and-types-of-services=\"private\"", "financial:services=\"deposit-management\"", "financial:services=\"investment-services\"", "financial:services=\"payment-services\"", "financial:online-exposition=\"crucial\"", "financial:geographical-footprint=\"client-coverage-local\""]}, {"cert": "CE-02 · Velkar CERT", "country": "Velkar Republic", "name": "BK-05 · HelixCore Bank", "processor": "PP-01 · HelixMatrix Payments", "supervisor": "FR-05 · Velkar Financial Authority", "tags": ["financial:categories-and-types-of-services=\"banking\"", "financial:categories-and-types-of-services=\"retail\"", "financial:services=\"credit-granting\"", "financial:services=\"deposit-management\"", "financial:services=\"payment-services\"", "financial:online-exposition=\"extended\"", "financial:physical-presence=\"atm\"", "financial:geographical-footprint=\"client-coverage-local\""]}, {"cert": "CE-06 · Thyros CERT", "country": "Thyros Commonwealth", "name": "BK-06 · Steppe Credit Bank", "processor": "PP-01 · HelixMatrix Payments", "supervisor": "FR-06 · Thyros Financial Authority", "tags": ["financial:categories-and-types-of-services=\"banking\"", "financial:categories-and-types-of-services=\"retail\"", "financial:services=\"credit-granting\"", "financial:services=\"deposit-management\"", "financial:services=\"payment-services\"", "financial:online-exposition=\"extended\"", "financial:physical-presence=\"atm\"", "financial:geographical-footprint=\"client-coverage-local\""]}, {"cert": "CE-07 · Ilyndor CERT", "country": "Ilyndor", "name": "BK-07 · Corridor Trust", "processor": "PP-01 · HelixMatrix Payments", "supervisor": "FR-07 · Ilyndor Financial Authority", "tags": ["financial:categories-and-types-of-services=\"banking\"", "financial:categories-and-types-of-services=\"custodian-banking\"", "financial:services=\"custodian-banking\"", "financial:services=\"payment-services\"", "financial:online-exposition=\"crucial\"", "financial:geographical-footprint=\"client-coverage-local\""]}, {"cert": "CE-05 · Neruva CERT", "country": "Neruva Federation", "name": "BK-08 · Delta Cooperative Bank", "processor": "PP-03 · Estuary Switch", "supervisor": "FR-08 · Neruva Financial Authority", "tags": ["financial:categories-and-types-of-services=\"banking\"", "financial:categories-and-types-of-services=\"retail\"", "financial:services=\"credit-granting\"", "financial:services=\"deposit-management\"", "financial:services=\"payment-services\"", "financial:online-exposition=\"extended\"", "financial:physical-presence=\"atm\"", "financial:geographical-footprint=\"client-coverage-local\""]}, {"cert": "CE-08 · Brinax CERT", "country": "Brinax Collective", "name": "BK-09 · Tideport Savings", "processor": "PP-03 · Estuary Switch", "supervisor": "FR-09 · Brinax Financial Authority", "tags": ["financial:categories-and-types-of-services=\"banking\"", "financial:categories-and-types-of-services=\"retail\"", "financial:services=\"credit-granting\"", "financial:services=\"deposit-management\"", "financial:services=\"payment-services\"", "financial:online-exposition=\"extended\"", "financial:physical-presence=\"atm\"", "financial:geographical-footprint=\"client-coverage-local\""]}, {"cert": "CE-10 · Quenari CERT", "country": "Quenari League", "name": "BK-10 · Orchard Bank", "processor": "PP-03 · Estuary Switch", "supervisor": "FR-10 · Quenari Financial Authority", "tags": ["financial:categories-and-types-of-services=\"banking\"", "financial:categories-and-types-of-services=\"retail\"", "financial:services=\"credit-granting\"", "financial:services=\"deposit-management\"", "financial:services=\"payment-services\"", "financial:online-exposition=\"extended\"", "financial:physical-presence=\"atm\"", "financial:geographical-footprint=\"client-coverage-local\""]}], "forum": "IX-07 · Nacre Financial ISAC", "notices": [{"assessment": "AA-0032-2", "cert": "CE-02 · Velkar CERT", "date": "2025-05-12", "incident": "INC-2025-0032 · Campus credits frozen", "name": "PP-01 · HelixMatrix Payments", "notice": "FN-01 · Campus credit reconciliation", "provider": "Basin Compute Campus", "state": "member bulletin", "status": "aligned", "summary": "Basin Compute Campus restored its credit register after an interruption. Check the campus statement before closing the reconciliation period.", "supervisor": "FR-05 · Velkar Financial Authority", "tags": ["financial:categories-and-types-of-services=\"e-money-and-payment\"", "financial:services=\"payment-services\"", "financial:online-exposition=\"crucial\""]}, {"assessment": "AA-0005-2", "cert": "CE-04 · Caelum CERT", "date": "2025-03-03", "incident": "INC-2025-0005 · Coverage maps recalled", "name": "PP-02 · RidgePay", "notice": "FN-02 · Network coverage revision", "provider": "BlueBridge Networks", "state": "member bulletin", "status": "aligned", "summary": "BlueBridge Networks recalled a coverage map. Confirm which revision the continuity desk is using.", "supervisor": "FR-03 · Caelum Financial Authority", "tags": ["financial:categories-and-types-of-services=\"e-money-and-payment\"", "financial:services=\"payment-services\"", "financial:online-exposition=\"crucial\"", "financial:physical-presence=\"pos\""]}, {"assessment": "AA-0078-1", "cert": "CE-05 · Neruva CERT", "date": "2025-09-08", "incident": "INC-2025-0078 · Carrier announcement recalled", "name": "PP-03 · Estuary Switch", "notice": "FN-03 · Carrier notice on hold", "provider": "DeltaReach", "state": "team only", "status": "provisional", "summary": "DeltaReach delayed a customer notice. Keep the draft with Finance CSIRT pending further assessment.", "supervisor": "FR-08 · Neruva Financial Authority", "tags": ["financial:categories-and-types-of-services=\"e-money-and-payment\"", "financial:services=\"payment-services\"", "financial:online-exposition=\"crucial\""]}], "partners": ["CE-01 · Asterin CERT", "CE-02 · Velkar CERT", "CE-03 · Orinthia CERT", "CE-04 · Caelum CERT", "CE-05 · Neruva CERT", "CE-06 · Thyros CERT", "CE-07 · Ilyndor CERT", "CE-08 · Brinax CERT", "CE-09 · Soreth CERT", "CE-10 · Quenari CERT", "SC-02 · Connectivity CSIRT", "SC-04 · Computing CSIRT"], "reviews": [{"bank": "BK-10 · Orchard Bank", "date": "2025-11-11", "finding": "confirmed", "group": "CG-01 · Copper Loom Circle", "name": "AM-01 · Orchard proceeds order", "recipient": "FR-10 · Quenari Financial Authority", "registry": ["GR-01 · IP01 registry review"], "summary": "A final confiscation order traced the funds to Copper Loom Circle and established laundering of proceeds associated with IP01."}, {"bank": "BK-07 · Corridor Trust", "date": "2025-11-12", "finding": "under review", "group": "CG-02 · Fenmark Ring", "name": "AM-02 · Disputed declarations", "recipient": "FR-07 · Ilyndor Financial Authority", "registry": ["GR-02 · IP02 registry review"], "summary": "A witness named Fenmark Ring in a review of disputed declarations. The IP02 finding concerns impersonation. The financial link still lacks independent confirmation."}, {"bank": "BK-04 · Sound Bank", "date": "2025-11-13", "finding": "confirmed", "group": "CG-03 · Lacquer Finch", "name": "AM-03 · Sound proceeds ruling", "recipient": "FR-04 · Orinthia Financial Authority", "registry": ["GR-03 · IP03 registry review"], "summary": "A separate court decision established that Lacquer Finch laundered proceeds from the improper payments documented in the Nightglass file."}, {"bank": "BK-03 · Plateau Custody Bank", "date": "2025-11-14", "finding": "excluded", "group": "CG-04 · Basalt Choir", "name": "AM-04 · Copied identity on file", "recipient": "FR-03 · Caelum Financial Authority", "registry": ["GR-04 · IP04 registry review"], "summary": "A registry correction excluded Basalt Choir from the funds under review. The group’s existing identity fraud finding in IP04 stands."}, {"bank": "BK-08 · Delta Cooperative Bank", "date": "2025-11-15", "finding": "under review", "group": "CG-05 · Mirror Wharf", "name": "AM-05 · Endorsement dispute", "recipient": "FR-08 · Neruva Financial Authority", "registry": [], "summary": "A referral mentions Mirror Wharf. The ownership record remains contested and investigators have yet to establish the source of funds."}, {"bank": "BK-05 · HelixCore Bank", "date": "2025-11-16", "finding": "excluded", "group": "CG-06 · Saffron Bench", "name": "AM-06 · Namesake correction", "recipient": "FR-05 · Velkar Financial Authority", "registry": [], "summary": "Independent records showed that a name match with Saffron Bench was incorrect. The reviewer closed this referral."}], "settlement": {"cert": "CE-02 · Velkar CERT", "name": "ST-01 · HelixForge Settlement", "supervisor": "FR-05 · Velkar Financial Authority", "tags": ["financial:categories-and-types-of-services=\"financial-market-infrastructure\"", "financial:services=\"settlement\"", "financial:services=\"collateral-management\"", "financial:online-exposition=\"crucial\""]}, "team": "SC-07 · Finance CSIRT"}</script>
+<script>
+const el = id => document.getElementById(id);
+const data = JSON.parse(el("data").textContent);
+const view = el("view"), processor = el("processor"), day = el("day");
+const list = el("list"), record = el("record");
+function append(parent, tag, text) {
+  const node = document.createElement(tag);
+  if (text) node.textContent = text;
+  parent.append(node);
+  return node;
+}
+for (const item of data.notices) processor.add(new Option(item.name, item.name));
+const members = [...data.banks, ...data.notices, data.settlement].map(item => item.name);
+append(el("partners"), "p", data.association + " sponsors " + data.forum + ". Its members are the banks, processors, settlement operator and " + data.team + ".");
+append(el("partners"), "p", "Operators · " + members.join(", "));
+append(el("partners"), "p", "CSIRT coordination · " + data.partners.join(", "));
+const definitions = {
+  banks: ["Bank", "Country", "Regulator", "Processor"],
+  team: ["Notice", "Processor", "Decision", "Circulation"],
+  members: ["Bulletin", "Processor", "Released"],
+  aml: ["Review", "Reporting bank", "Decision", "Group finding"]
+};
+function show(row, button) {
+  list.querySelector('[aria-pressed="true"]')?.setAttribute("aria-pressed", "false");
+  button.setAttribute("aria-pressed", "true");
+  record.replaceChildren();
+  append(record, "h2", row.title);
+  append(record, "p", row.summary);
+  const fields = append(record, "dl");
+  for (const [label, value] of row.fields) {
+    append(fields, "dt", label);
+    append(fields, "dd", value);
+  }
+  for (const operator of row.operators || []) {
+    const details = append(record, "details");
+    append(details, "summary", operator.name + " · MISP tags");
+    for (const tag of operator.tags) append(details, "code", tag);
+  }
+}
+function rowsFor(mode) {
+  const matches = name => !processor.value || name === processor.value;
+  const banks = data.banks.filter(b => matches(b.processor));
+  const visible = item => !day.value || item.date <= day.value;
+  if (mode === "banks") return banks.map(b => {
+    const p = data.notices.find(n => n.name === b.processor);
+    return {title:b.name, cells:[b.name, b.country, b.supervisor, b.processor],
+      summary:b.name + " uses " + p.name + " for payment processing.",
+      fields:[["National contact",b.cert],["Processor supervisor",p.supervisor],
+        ["Service dependency",p.provider],["Settlement",data.settlement.name],
+        ["Settlement supervisor",data.settlement.supervisor]],
+      operators:[b,p,data.settlement]};
+  });
+  if (mode === "aml") return data.reviews.filter(r => visible(r) && banks.some(b => b.name === r.bank)).map(r => ({
+    title:r.name, cells:[r.name,r.bank,r.date,r.finding], summary:r.summary,
+    fields:[["Group under review",r.group],["Finding",r.finding],["Restricted to",r.bank + " and " + r.recipient],
+      ["Registry evidence",r.registry.join(", ") || "No registry review cited"]]
+  }));
+  const team = mode === "team";
+  return data.notices.filter(n => matches(n.name) && visible(n) && (team || n.state === "member bulletin")).map(n => ({
+    title:n.notice, cells:team ? [n.notice,n.name,n.date,n.state] : [n.notice,n.name,n.date], summary:n.summary,
+    fields:[["Provider",n.provider],["Client banks",banks.filter(b => b.processor === n.name).map(b => b.name).join(", ")],
+      ...(team ? [["Incident",n.incident],["Assessment",n.assessment + " · " + n.status]] : [["Community",data.forum]])]
+  }));
+}
+function render() {
+  const mode = view.value;
+  day.disabled = mode === "banks";
+  const rows = rowsFor(mode);
+  const hints = {banks:"Select a bank to see its service chain and financial taxonomy tags.",
+    team:"All decisions through the selected date, including drafts held by the team.",
+    members:"Only approved service summaries circulate to members.",
+    aml:"Each finding applies to one review. Select it to check the group and the reporting authority."};
+  el("caption").textContent = rows.length + " " + (rows.length === 1 ? "record" : "records") + " · " + hints[mode];
+  list.replaceChildren();
+  record.replaceChildren();
+  if (!rows.length) {
+    append(list, "p", "No records for this selection. Change the date or processor.").id = "empty";
+    record.hidden = true;
+    return;
+  }
+  record.hidden = false;
+  const table = append(list, "table");
+  table.setAttribute("aria-label", view.selectedOptions[0].textContent);
+  const head = append(append(table, "thead"), "tr");
+  const headers = definitions[mode];
+  for (const title of headers) append(head, "th", title).scope = "col";
+  const body = append(table, "tbody");
+  for (const row of rows) {
+    const tr = append(body, "tr");
+    const button = append(append(tr, "td"), "button", row.cells[0]);
+    button.setAttribute("aria-pressed", "false");
+    button.setAttribute("aria-controls", "record");
+    row.cells.slice(1).forEach((value,i) => append(tr, "td", value).dataset.label = headers[i+1]);
+    button.onclick = () => {
+      show(row, button);
+      if (matchMedia("(max-width:930px)").matches) record.focus();
+    };
+    if (row === rows[0]) show(row, button);
+  }
+}
+const initial = new URLSearchParams(location.search).get("view");
+if (Object.hasOwn(definitions, initial)) view.value = initial;
+el("filters").onchange = render;
+el("filters").onreset = () => setTimeout(render, 0);
+render();
+</script>
+</body>
+</html>

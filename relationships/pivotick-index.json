@@ -68,6 +68,10 @@
       "name": "Electricity",
       "url": "../extensions/electricity/clusters/exercise-world-electricity.json"
     },
+    "exercise-world-financial-institutions": {
+      "name": "Finance",
+      "url": "../extensions/financial-institutions/clusters/exercise-world-financial-institutions.json"
+    },
     "exercise-world-illicit-drugs": {
       "name": "Illicit drugs",
       "url": "../extensions/illicit-drugs/clusters/exercise-world-illicit-drugs.json"
@@ -169,6 +173,6 @@
       "url": "attack.json"
     }
   },
-  "records": 1317,
-  "relationships": 6522
+  "records": 1353,
+  "relationships": 6696
 }
