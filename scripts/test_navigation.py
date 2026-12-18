@@ -80,6 +80,42 @@ class NavigationTests(unittest.TestCase):
         page.wait_for_function("document.querySelector('#choice').length === 40")
         self.assertEqual(page.locator("#target option").count(), 123)
 
+    def test_report_coverage(self):
+        page = self.page
+        page.goto(self.root + "relationships/reports.html?extension=financial-institutions")
+        self.assertEqual(page.locator("#choice option").count(), 33)
+        page.select_option("#record", label="BK-01 · North Gate Bank")
+        self.assertEqual(page.locator("#choice option").count(), 3)
+        page.select_option("#role", "context")
+        self.assertEqual(page.input_value("#choice"), "IR-017")
+        self.assertIn("Campaign only", page.inner_text(".record.match"))
+        page.select_option("#role", "secondary")
+        self.assertEqual(page.locator("#choice option").count(), 2)
+        page.select_option("#choice", "IR-050")
+        self.assertIn("Secondary impact", page.inner_text(".record.match"))
+        page.select_option("#extension", "government")
+        self.assertEqual(page.input_value("#record"), "")
+        self.assertEqual(page.locator("#choice option").count(), 19)
+        page.select_option("#choice", "IR-025")
+        self.assertEqual(page.locator(".record.match").count(), 2)
+        with page.expect_download() as download:
+            page.click("#export")
+        with download.value.path().open(encoding="utf-8", newline="") as stream:
+            row = next(r for r in csv.DictReader(stream) if r["report"].startswith("IR-025"))
+        self.assertNotIn("register_actor", row)
+        sources = [source for record, source in zip(row["covered_records"].split(" | "),
+                                                    row["coverage_sources"].split(" | "))
+                   if record.endswith("Polar Counter")]
+        self.assertEqual(sources, ["INC-2025-0017", "INC-2025-0030"])
+        page.select_option("#incident", page.locator('#incident option:has-text("INC-2025-0038")').get_attribute("value"))
+        self.assertTrue(page.is_disabled("#export"))
+        page.click('button[type="reset"]')
+        page.wait_for_function("document.querySelector('#choice').length === 80")
+        self.assertEqual(page.locator("#record option").count(), 185)
+        page.click("#check")
+        page.check("#only")
+        self.assertEqual(page.locator("#choice option").count(), 12)
+
     def test_incident_impacts(self):
         page = self.page
         page.goto(self.root + "relationships/incidents.html")

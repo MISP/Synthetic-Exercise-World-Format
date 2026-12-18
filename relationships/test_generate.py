@@ -452,6 +452,35 @@ class RelationshipTests(unittest.TestCase):
         self.assertIn("TA-710", example.text)
         self.assertIn(files["reports.svg"], files["reports.html"])
 
+    def test_cti_record_coverage(self):
+        data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
+        nodes = data["nodes"]
+        links = defaultdict(lambda: defaultdict(set))
+        for src, role, dst in data["edges"]:
+            links[src][role].add(dst)
+        page = generate.report_views(data)["reports.html"]
+        rows = json.loads(page.split('id="data">')[1].split('</script>')[0])
+        self.assertEqual(len(rows), 80)
+        subjects = set()
+        sectors = Counter()
+        for row in rows:
+            refs = links[row["uuid"]]
+            impacts = {(nodes[c]["code"], role, nodes[c][role])
+                       for c in refs["documents"] for role in ("primary", "secondary")}
+            affected = {uid for _, _, uid in impacts}
+            self.assertEqual(refs["covers"], affected)
+            if row["form"] == "Campaign review":
+                campaign, = {u for c in refs["documents"] for u in links[c]["part-of"]}
+                self.assertEqual(refs["references"], links[campaign]["targets"] - affected)
+                impacts.update((nodes[campaign]["code"], "context", uid) for uid in refs["references"])
+            else:
+                self.assertFalse(refs["references"])
+            self.assertCountEqual([(t["source"], t["role"], t["uuid"]) for t in row["coverage"]], impacts)
+            subjects.update(affected | refs["references"])
+            sectors.update({nodes[u]["group"] for u in affected | refs["references"]})
+        self.assertEqual((len(subjects), len(sectors)), (184, 29))
+        self.assertEqual((sectors[generate.GOVERNMENT], sectors[generate.FINANCE]), (35, 33))
+
     def test_cti_validation(self):
         data, _ = generate.audit(generate.ROOT, generate.HERE / "base.json")
         path = generate.ROOT / "extensions/cti-reports/clusters/exercise-world-cti-reports.json"
@@ -473,6 +502,12 @@ class RelationshipTests(unittest.TestCase):
                            else v for v in entries]
                 with self.assertRaisesRegex(ValueError, message):
                     generate.check_reports(changed, nodes, edges, expected)
+        review = next(v["uuid"] for v in entries if v["meta"].get("report-id") == ["IR-007"])
+        for role, message in [("covers", "incident impacts"), ("references", "campaign context")]:
+            with self.subTest(role=role):
+                edge = next(e for e in edges if e[:2] == (review, role))
+                with self.assertRaisesRegex(ValueError, message):
+                    generate.check_reports(entries, nodes, [e for e in edges if e != edge], expected)
         missing = next(e for e in edges if e[1] == "publishes" and nodes[e[0]]["group"] == generate.REPORTS)
         with self.assertRaisesRegex(ValueError, "inconsistent publication"):
             generate.check_reports(entries, nodes, [e for e in edges if e != missing], expected)
