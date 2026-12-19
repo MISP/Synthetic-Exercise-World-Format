@@ -12,10 +12,10 @@ header{background:#102334;color:#f5fbff;padding:22px max(3%,(100% - 1640px)/2)}
 h1,h2,p{margin:0}
 h1{font-size:clamp(1.7rem,3vw,2.1rem);margin:.2em 0}
 h2{font-size:1.2rem}
-header b,dt{letter-spacing:.08em;font-size:.8rem;text-transform:uppercase;font-weight:700}
+header b{letter-spacing:.08em;font-size:.8rem;text-transform:uppercase;font-weight:700}
 header b{color:#89e3cc}
 main{width:min(94%,1640px);margin:18px auto 36px}
-form{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px 14px}
+form{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 14px}
 label{min-width:0;font-size:.9rem;font-weight:600}
 input,select,button{padding:.52rem .6rem;border:1px solid #9aafbd;border-radius:6px;color:inherit;background:white;font:inherit;font-weight:400;max-width:100%}
 input,select{display:block;width:100%;margin-top:4px;min-height:42px}
@@ -26,7 +26,7 @@ button:disabled{opacity:.55;cursor:default}
 .primary:hover{background:#05544d}
 .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 10px}
 #counts{margin-right:auto}
-.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(325px,28%);gap:16px;align-items:start}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(350px,30%);gap:16px;align-items:start}
 #register{overflow:auto;border-radius:12px;background:#102334}
 svg{display:block;width:100%;min-width:970px}
 g[data-gcve]{cursor:pointer}
@@ -35,12 +35,12 @@ g[aria-disabled=true]{opacity:.09;cursor:default;pointer-events:none}
 aside{background:white;border:1px solid #d5e0e6;border-radius:12px;padding:17px;overflow-wrap:anywhere}
 aside label{display:block;margin-bottom:14px}
 aside p{margin:8px 0}
-dl{margin-bottom:0}
-dt{color:#496479;margin-top:12px}
-dd{margin:2px 0}
+#details h2:not(:first-child){margin-top:16px}
+#details .case{border-top:1px solid #d5e0e6;padding-top:12px;margin-top:12px}
+#details .match{color:#096a61;font-size:.88rem;font-weight:700}
 .note{font-size:.92rem;color:#486277;margin-top:12px}
 a{color:#096a61}
-@media(max-width:1270px){.layout{grid-template-columns:minmax(0,1fr)}#register{max-height:52vh}form{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:1500px){.layout{grid-template-columns:minmax(0,1fr)}#register{max-height:52vh}form{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:650px){header{padding:15px}main{width:93%}form{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}label{font-size:.82rem}button{font-size:.9rem}aside{padding:14px}}
 </style>
 </head>
@@ -55,16 +55,19 @@ a{color:#096a61}
 <label>Product or GCVE ID<input id="query" type="search" placeholder="Search advisories"></label>
 <label>Type<select id="kind"><option value="">All types</option></select></label>
 <label>Severity<select id="severity"><option value="">All severities</option></select></label>
-<label>Incident actor<select id="actor"><option value="">All actors</option></select></label>
 <label>Published through<input id="until" type="date"></label>
+<label>Incident actor<select id="actor"><option value="">All actors</option></select></label>
+<label>Campaign<select id="campaign"><option value="">All campaigns</option></select></label>
+<label>DNS subject<select id="dns"><option value="">All DNS subjects</option></select></label>
+<label>DNS observation<select id="dns_status"><option value="">All observations</option></select></label>
 </form>
 <div class="bar"><strong id="counts" role="status"></strong>
 <button type="reset" form="filters">Reset</button><button class="primary" id="export">Download CSV</button></div>
 <div class="layout">
 <div>
 <div id="register"><!-- REGISTER --></div>
-<p class="note">Faded rows fall outside the filters. An actor filter selects advisories and keeps all their cited incidents together. A citation shows why the desk reviewed a product. It does not confirm exploitation.</p>
-<p class="note"><a href="incidents.html">Incident register</a> · <a href="explorer.html?extension=vulnerabilities">Relationship explorer</a> · <a href="https://gcve.eu/gna/65534/">GNA 65534</a></p>
+<p class="note">Faded rows fall outside the filters. DNS codes follow the incident order. Actor, campaign and DNS filters must match the same incident. The panel and CSV keep both cases for comparison. A citation shows why the desk reviewed a product. It does not confirm exploitation.</p>
+<p class="note"><a href="incidents.html">Incident register</a> · <a href="dns.html">DNS infrastructure</a> · <a href="explorer.html?extension=vulnerabilities">Relationship explorer</a> · <a href="https://gcve.eu/gna/65534/">GNA 65534</a></p>
 </div>
 <aside>
 <label>Matching advisories<select id="choice"></select></label>
@@ -94,9 +97,16 @@ for (const field of ['kind','severity']) {
   for (const value of [...new Set(rows.map(r => r[field]))].sort())
     el(field).add(new Option(value[0].toUpperCase()+value.slice(1),value));
 }
-const actors = new Map(rows.flatMap(r => r.cases).map(c => [c.actor_uuid,c.actor]));
-for (const [id,label] of [...actors].sort((a,b) => a[1].localeCompare(b[1])))
-  el('actor').add(new Option(label,id));
+const cases = rows.flatMap(r => r.cases);
+const caseFilters = {actor:'actor_uuid',campaign:'campaign_uuid',dns:'dns_uuid',dns_status:'dns_status'};
+for (const [field,key] of Object.entries(caseFilters)) {
+  const options = new Map(cases.map(c => [c[key],c[field]]));
+  for (const [id,label] of [...options].sort((a,b) => a[1].localeCompare(b[1])))
+    el(field).add(new Option(label,id));
+}
+function matchesCase(c) {
+  return Object.entries(caseFilters).every(([field,key]) => !el(field).value || c[key] === el(field).value);
+}
 
 function select(code) {
   const row = visible.find(r => r.code === code);
@@ -108,10 +118,10 @@ function select(code) {
     panel.textContent = 'No matching advisories. Change a filter or choose Reset.';
     return;
   }
-  function add(tag,text) {
+  function add(tag,text,parent=panel) {
     const item = document.createElement(tag);
     item.textContent = text;
-    panel.append(item);
+    parent.append(item);
     return item;
   }
   add('h2',row.product);
@@ -119,18 +129,40 @@ function select(code) {
   add('p',row.kind+' · '+row.severity+' severity · '+row.impact);
   add('strong','Affected '+row.affected+' → Fixed '+row.fixed);
   add('p',row.summary);
-  add('h2','Incident context');
+  const supply = row.supply;
+  if (supply.supplier) {
+    add('h2','Supplier notice');
+    add('strong',supply.supplier+' · '+supply.component);
+    add('p',supply.supplier_notice);
+  }
+  add('h2','DNS review');
+  add('p',row.dns_review);
+  const filtered = Object.keys(caseFilters).some(field => el(field).value);
   for (const c of row.cases) {
-    add('a',c.value).href = 'incidents.html?incident='+encodeURIComponent(c.code);
-    add('p',c.target+' · '+c.campaign);
-    add('p',c.actor+' · '+c.confidence+' confidence · '+c.status).className = 'note';
+    const section = add('section','');
+    section.className = 'case';
+    if (filtered) add('p',matchesCase(c) ? 'Matches filters' : 'Related case',section).className = 'match';
+    add('a',c.value,section).href = 'incidents.html?incident='+encodeURIComponent(c.code);
+    add('p',c.target,section);
+    add('a',c.campaign,section).href = 'campaigns.html?campaign='+encodeURIComponent(c.campaign_code);
+    add('p',c.actor+' · '+c.confidence+' confidence · '+c.status,section).className = 'note';
+    add('strong',c.dns+' · '+c.dns_status,section);
+    add('p',c.observation,section);
+    if (c.version) {
+      add('strong',(c.deployed ? 'Affected release confirmed' : 'Comparison release')+' · '+c.version,section);
+      add('p',c.evidence,section);
+    }
+  }
+  if (supply.recovery_check) {
+    add('h2','Recovery check');
+    add('p',supply.recovery_check);
   }
 }
 function filter() {
   const q = el('query').value.trim().toLowerCase();
   visible = rows.filter(r => r.value.toLowerCase().includes(q) &&
     ['kind','severity'].every(k => !el(k).value || el(k).value === r[k]) &&
-    (!el('actor').value || r.cases.some(c => c.actor_uuid === el('actor').value)) &&
+    r.cases.some(matchesCase) &&
     (!el('until').value || r.published <= el('until').value));
   const codes = new Set(visible.map(r => r.code));
   el('counts').textContent = visible.length+' of '+rows.length+' advisories';
@@ -151,7 +183,7 @@ for (const marker of markers) {
   marker.onclick = () => {
     if (marker.getAttribute('aria-disabled') === 'true') return;
     select(marker.dataset.gcve);
-    if (matchMedia('(max-width:1270px)').matches) el('choice').scrollIntoView({block:'start'});
+    if (matchMedia('(max-width:1500px)').matches) el('choice').scrollIntoView({block:'start'});
   };
   marker.onkeydown = e => {
     if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); marker.onclick(); }
@@ -163,10 +195,14 @@ el('filters').onsubmit = e => e.preventDefault();
 el('filters').onreset = () => setTimeout(filter,0);
 el('export').onclick = () => {
   const lines = [['gcve_id','uuid','type','product','product_uuid','affected','fixed','published','impact',
-    'severity','incident','incident_uuid','actor','actor_uuid','confidence','status','campaign','campaign_uuid','summary','mapping']];
+    'severity','incident','incident_uuid','actor','actor_uuid','confidence','status','campaign','campaign_uuid','summary','mapping',
+    'dns_subject','dns_uuid','dns_status','dns_observation','dns_review','supplier','component','supplier_notice',
+    'installed_version','observed_at_uuid','release_evidence','recovery_check','matches_case_filters']];
   for (const r of visible) for (const c of r.cases) {
     lines.push([r.code,r.uuid,r.kind,r.product,r.product_uuid,r.affected,r.fixed,r.published,r.impact,
-      r.severity,c.code,c.uuid,c.actor,c.actor_uuid,c.confidence,c.status,c.campaign,c.campaign_uuid,r.summary,'synthetic']);
+      r.severity,c.code,c.uuid,c.actor,c.actor_uuid,c.confidence,c.status,c.campaign,c.campaign_uuid,r.summary,'synthetic',
+      c.dns,c.dns_uuid,c.dns_status,c.observation,r.dns_review,r.supply.supplier || '',r.supply.component || '',
+      r.supply.supplier_notice || '',c.version,c.deployed ? c.dns_uuid : '',c.evidence,r.supply.recovery_check || '',matchesCase(c)]);
   }
   const csv = lines.map(row => row.map(v => '"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n');
   const a = document.createElement('a');
@@ -175,6 +211,8 @@ el('export').onclick = () => {
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href),1000);
 };
+const gcve = new URLSearchParams(location.search).get('gcve');
+if (rows.some(r => r.code === gcve)) el('query').value = gcve;
 filter();
 </script>
 </body>

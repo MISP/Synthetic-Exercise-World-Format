@@ -46,6 +46,10 @@ For example, compare [Blue Receipt](../../relationships/incidents.html?campaign=
 
 The [assessment desk](../attribution-assessments/README.md#assess-dns-evidence) adds an interpretation for each of the 172 dated revisions. The [sharing matrix](../../relationships/sharing.html?extension=dns) shows the observation at intake and the later decision about circulation. The 23 response and community records add 136 links to DNS subjects and six links to independent exercises. Follow the [community exercise guide](../response-teams/README.md#dns-checks-and-community-exercises) to practise a refusal without distributing a case file.
 
+The [software and hardware advisories](../vulnerabilities/README.md) add 25 review links to 22 DNS records. One additional link records confirmed deployment of the affected [Shoal Recursor release](../../relationships/vulnerabilities.html?gcve=GCVE-65534-2025-00013) at RC-03. Compare the inventory at RC-08 before grouping the two delays.
+
+The [malware and tool catalogue](../malware-tools/README.md) adds 74 links to the 34 DNS records examined in those software reports. Compare the [two resolver inventories](../../relationships/campaigns.html?view=software&evidence=supply) with the software named in each incident before assessing responsibility for the altered release.
+
 ## Run a tabletop exercise
 
 Select an exercise and download the **player brief**. Give players the CSV, which contains the report, hypothesis, evidence and contacts. Keep the interactive page with the facilitator because the complete notes are embedded in it. The cases are independent of Nacre’s historical incident timeline.

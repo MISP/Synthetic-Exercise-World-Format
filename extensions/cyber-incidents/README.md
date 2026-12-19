@@ -38,7 +38,7 @@ For a second round, filter for **Government** and compare [INC-2025-0036](../../
 
 **Facilitator check.** The desk had received INC-2025-0004 and INC-2025-0008. Northhaven Refinery’s fuel audit incident, INC-2025-0018, occurred on 22 February. Its two-hour disruption ended well before the report arrived on 27 February. Keep it in NC-01 and update the cumulative total to three on receipt. Across all 40 campaigns, 20 reports arrive after the associated campaign ends.
 
-The [vulnerability register](../../relationships/vulnerabilities.html) cites 24 incidents in [software and hardware advisories](../vulnerabilities/README.md). A citation records why the desk reviewed a product. Exploitation remains unconfirmed.
+The [vulnerability register](../../relationships/vulnerabilities.html) cites 26 incidents in [software and hardware advisories](../vulnerabilities/README.md). A citation records why the desk reviewed a product. In the [Shoal Recursor review](../../relationships/vulnerabilities.html?gcve=GCVE-65534-2025-00013), both incidents record delays. Only INC-2025-0050 has evidence of the altered release. Its role in the delay remains unconfirmed.
 
 The [intelligence reports](../cti-reports/README.md) cite all 120 cases. Filter the [report matrix](../../relationships/reports.html) by incident to compare different accounts of the same case.
 
@@ -128,7 +128,7 @@ The original target determines the assigned CERT and sector CSIRT. A secondary i
 
 The incident UUID identifies a case even when reports share an actor, target or software. The `incident-id`, `campaign-id` and `actor-id` fields supply display labels. Dates use `incident-date` and `reported-date`. The remaining fields describe `operational-impact`, `recovery-hours`, `severity`, `attribution-confidence` and `investigation-status`. Every record carries `mapping-status` set to `synthetic`.
 
-Software associations record what the report mentions. They do not establish cause. Follow the campaign or software links for ATT&CK context. Assigning every campaign technique to each affected record would overstate the evidence.
+Select a reported family or tool to open its campaign in the [software matrix](../../relationships/campaigns.html?view=software). Software associations record what the report mentions. They do not establish cause. Follow the campaign or software links for ATT&CK context. Assigning every campaign technique to each affected record would overstate the evidence.
 
 ### Affected collections
 

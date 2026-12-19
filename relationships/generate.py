@@ -184,8 +184,14 @@ def check_campaigns(campaigns, records, edges):
 def check_software(entries, records, edges):
     """Reconcile software reports with campaign attributions and ATT&CK assignments."""
     links = defaultdict(lambda: defaultdict(set))
+    citations = defaultdict(set)
+    advisories = defaultdict(set)
     for src, role, dst in edges:
         links[src][role].add(dst)
+        if role == "associated-with" and records[src]["group"] == INCIDENTS:
+            citations[dst].add(src)
+        if role == "references" and records[src]["group"] == VULNERABILITIES and records[src]["supply"]:
+            advisories[dst].add(src)
     campaigns = {k for k, v in records.items() if v["group"] == CAMPAIGNS}
     vendors = {v["uuid"] for v in entries if v["meta"]["entity-type"] == ["surveillance-vendor"]}
     contexts = {"malware-family": {"State-sponsored", "Surveillance vendor", "Cybercriminal"},
@@ -234,7 +240,21 @@ def check_software(entries, records, edges):
             coverage[campaign][kind] += 1
         if supported != patterns:
             raise ValueError(f"{code}: technique missing from related campaigns")
-        records[uid].update(context=context, techniques=ids, kind=kind, code=code)
+        cases = citations[uid]
+        if (refs.get("references") != cases
+                or {p for c in cases for p in links[c]["part-of"]} != reports):
+            raise ValueError(f"{code}: incident citations must match reported software and campaigns")
+        subjects = {records[c]["dns_target"] for c in cases}
+        if refs.get("examines") != subjects:
+            raise ValueError(f"{code}: DNS subjects differ from incident evidence")
+        reviews = {v for c in cases for v in advisories[c]}
+        if refs.get("mentions", set()) != reviews:
+            raise ValueError(f"{code}: inconsistent resolver advisory citations")
+        if set(refs) - {"used-by", "uses", "created-by", "references", "examines", "mentions"}:
+            raise ValueError(f"{code}: unexpected software relationship")
+        records[uid].update(context=context, techniques=ids, kind=kind, code=code,
+                            dns_review=single_note(meta, "dns-review", code),
+                            case_count=len(cases), dns_count=len(subjects))
         if creators:
             records[uid]["vendor"] = records[next(iter(creators))]["value"]
     for vendor in vendors:
@@ -651,6 +671,8 @@ def check_vulnerabilities(entries, records, edges, metadata):
     links = defaultdict(lambda: defaultdict(set))
     for src, role, dst in edges:
         links[src][role].add(dst)
+    supply_fields = ("supplier", "component", "supplier-notice", "deployment-incident",
+                     "deployment-evidence", "comparison-version", "comparison-evidence", "recovery-check")
     seen = set()
     for entry in entries:
         uid, meta = entry["uuid"], entry["meta"]
@@ -681,7 +703,8 @@ def check_vulnerabilities(entries, records, edges, metadata):
             raise ValueError(f"{code}: expected incident references")
         if any(records[c]["reported"] > published for c in cases):
             raise ValueError(f"{code}: advisory precedes incident report")
-        expected = {"references": cases,
+        subjects = {records[c]["dns_target"] for c in cases}
+        expected = {"references": cases, "examines": subjects,
                     "mentions": {a for c in cases for a in links[c]["attributed-to"]},
                     "associated-with": {p for c in cases for p in links[c]["part-of"]}}
         if entity == "hardware-vulnerability":
@@ -693,10 +716,25 @@ def check_vulnerabilities(entries, records, edges, metadata):
             ):
                 raise ValueError(f"{code}: expected matching microelectronics product")
             expected["affects"] = targets
+        supply = {}
+        if "observed-at" in refs or any(field in meta for field in supply_fields):
+            supply = {field.replace("-", "_"): single_note(meta, field, code) for field in supply_fields}
+            if (entity != "software-vulnerability" or len(cases) != 2 or len(subjects) != 2
+                    or any(records[t]["group"] != DNS or records[t]["kind"] != "dns-resolver"
+                           for t in subjects)):
+                raise ValueError(f"{code}: expected two resolver incidents for software comparison")
+            if supply["comparison_version"] in {affected, fixed}:
+                raise ValueError(f"{code}: expected a distinct comparison version")
+            deployed = {records[c]["dns_target"] for c in cases
+                        if records[c]["code"] == supply["deployment_incident"]}
+            if len(deployed) != 1:
+                raise ValueError(f"{code}: deployment incident must be a cited case")
+            expected["observed-at"] = deployed
         if refs != expected:
             raise ValueError(f"{code}: inconsistent advisory relationships")
         records[uid].update(code=code, kind=entity.removesuffix("-vulnerability"), product=product,
                             affected=affected, fixed=fixed, published=published, impact=impact,
+                            dns_review=single_note(meta, "dns-review", code), supply=supply,
                             severity=severity, summary=required(entry, "description", code))
 
 
@@ -1536,12 +1574,12 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
         nacre_dns.check(dns, records, edges, metadata)
     if campaigns:
         check_campaigns(campaigns, records, edges)
-    if software:
-        check_software(software, records, edges)
     if incidents:
         check_incidents(incidents, records, edges)
     if vulnerabilities:
         check_vulnerabilities(vulnerabilities, records, edges, metadata)
+    if software:
+        check_software(software, records, edges)
     if reports:
         check_reports(reports, records, edges, read(HERE / "report-discrepancies.json"))
 
@@ -1876,7 +1914,7 @@ def software_matrix(rows, actors):
         for item in row["software"]:
             items[item["uuid"]] = item
             cells[item["uuid"], row["actor"]].append(row["code"])
-    width = 550 + 36*len(actors)
+    width = 680 + 36*len(actors)
 
     def heading(item):
         if item["kind"] == "exercise-tool":
@@ -1891,13 +1929,15 @@ def software_matrix(rows, actors):
         'font-family="DejaVu Sans, sans-serif" fill="#eef6fa">',
         '<title>Nacre · Malware families and tools by actor</title>',
         '<desc>Columns identify actor profiles. Numbers in each cell identify the campaigns '
-        'reporting that software. ATT&amp;CK IDs cover the whole row.</desc>',
+        'reporting that software. Counts cover distinct incidents and DNS subjects per row.</desc>',
         '<rect width="100%" height="100%" fill="#102334"/>',
         '<text x="24" y="46" font-size="31" font-weight="700">Nacre · Malware families and tools</text>',
         '<text x="24" y="80" font-size="17">Read down an actor column for campaign numbers (NC). '
-        'Read across to compare profiles. ATT&amp;CK IDs cover the whole row.</text>',
+        'Cases and DNS count distinct incidents and DNS subjects for each row.</text>',
         '<text x="24" y="120" font-size="15" font-weight="700">SOFTWARE  /  ACTOR (TA)</text>',
-        f'<text x="{width-280}" y="120" font-size="15" font-weight="700">MITRE ATT&amp;CK</text>',
+        f'<text x="{width-410}" y="120" font-size="15" font-weight="700">MITRE ATT&amp;CK</text>',
+        f'<text x="{width-128}" y="120" font-size="15" font-weight="700">CASES</text>',
+        f'<text x="{width-64}" y="120" font-size="15" font-weight="700">DNS</text>',
     ]
     for j, actor in enumerate(actors):
         number = actor.split()[0].removeprefix("TA-")
@@ -1913,7 +1953,9 @@ def software_matrix(rows, actors):
             y += 32
         svg.append(f'<g data-software="{uid}"><rect x="14" y="{y}" width="{width-28}" height="36" fill="#1d3547"/>'
                    f'<text x="24" y="{y+23}" font-size="16">{escape(item["value"])}</text>'
-                   f'<text x="{width-280}" y="{y+23}" font-size="15">{escape(" · ".join(item["techniques"]))}</text>')
+                   f'<text x="{width-104}" y="{y+23}" text-anchor="middle">{item["case_count"]}</text>'
+                   f'<text x="{width-48}" y="{y+23}" text-anchor="middle">{item["dns_count"]}</text>'
+                   f'<text x="{width-410}" y="{y+23}" font-size="15">{escape(" · ".join(item["techniques"]))}</text>')
         for j, actor in enumerate(actors):
             codes = cells[uid, actor]
             x = 251 + j*36
@@ -1930,16 +1972,36 @@ def software_matrix(rows, actors):
     return "\n".join([*svg, "</svg>", ""])
 
 
+def resolver_release(advisory, case):
+    """Report the inventory for this cited incident, independently of campaign membership."""
+    supply = advisory["supply"]
+    deployed = supply.get("deployment_incident") == case["code"]
+    return {"version": advisory["affected"] if deployed else supply.get("comparison_version", ""),
+            "evidence": supply.get("deployment_evidence" if deployed else "comparison_evidence", ""),
+            "deployed": deployed}
+
+
 def campaign_views(data):
     """Render a printable timeline and the same selectable bars in the standalone view."""
     nodes = data["nodes"]
     links = defaultdict(lambda: defaultdict(list))
     incident_counts = Counter()
+    cases = defaultdict(list)
+    mentions = defaultdict(set)
+    releases = {}
     for src, role, dst in data["edges"]:
         if nodes[src]["group"] == CAMPAIGNS:
             links[src][role].append(dst)
         elif nodes[src]["group"] == INCIDENTS and role == "part-of":
             incident_counts[dst, nodes[src]["primary"]] += 1
+            cases[dst].append(src)
+        elif nodes[src]["group"] == SOFTWARE and role == "references":
+            mentions[dst].add(src)
+        elif nodes[src]["group"] == VULNERABILITIES and role == "references" and nodes[src]["supply"]:
+            advisory = nodes[src]
+            releases[dst] = {"uuid": src, "code": advisory["code"], "product": advisory["product"],
+                             "published": advisory["published"], "supplier": advisory["supply"]["supplier"],
+                             "notice": advisory["supply"]["supplier_notice"], **resolver_release(advisory, nodes[dst])}
         elif nodes[src]["group"] == SOFTWARE and role == "used-by" and nodes[dst]["group"] == CAMPAIGNS:
             links[dst]["software"].append({**nodes[src], "uuid": src})
     rows = []
@@ -1950,7 +2012,13 @@ def campaign_views(data):
                    for k in refs["targets"]]
         techniques = [{"uuid": k, "id": nodes[k]["external_id"], "name": nodes[k]["value"].rsplit(" - ", 1)[0]}
                       for k in refs["uses"]]
-        rows.append({**nodes[uid], "uuid": uid, "actor": nodes[actor]["value"].split(" · ")[0],
+        evidence = []
+        for case in sorted(cases[uid], key=lambda c: nodes[c]["code"]):
+            incident = nodes[case]
+            evidence.append({"uuid": case, "code": incident["code"], "date": incident["occurred"],
+                             "status": incident["dns_status"], "observation": incident["observation"],
+                             "software": sorted(mentions[case]), "release": releases.get(case)})
+        rows.append({"cases": evidence, **nodes[uid], "uuid": uid, "actor": nodes[actor]["value"].split(" · ")[0],
                      "software": sorted(refs["software"], key=lambda s: s["code"]),
                      "actor_uuid": actor, "targets": sorted(targets, key=lambda t: t["name"]),
                      "techniques": sorted(techniques, key=lambda t: t["id"])})
@@ -2402,9 +2470,14 @@ def vulnerability_views(data):
             actor, = links[case]["attributed-to"]
             campaign, = links[case]["part-of"]
             target = nodes[case]["primary"]
+            subject = nodes[case]["dns_target"]
             cases.append({"uuid": case, "code": nodes[case]["code"], "value": nodes[case]["value"],
                           "actor": nodes[actor]["value"].split(" · ")[0], "actor_uuid": actor,
                           "campaign": nodes[campaign]["value"], "campaign_uuid": campaign,
+                          "campaign_code": nodes[campaign]["code"],
+                          "dns": nodes[subject]["value"], "dns_uuid": subject,
+                          "dns_status": nodes[case]["dns_status"], "observation": nodes[case]["observation"],
+                          **resolver_release(node, nodes[case]),
                           "target": nodes[target]["value"], "confidence": nodes[case]["confidence"],
                           "status": nodes[case]["status"]})
         rows.append({**node, "uuid": uid, "product_uuid": next(iter(links[uid]["affects"]), ""),
@@ -2413,16 +2486,16 @@ def vulnerability_views(data):
 
     height = 136 + 44*len(rows) + 48*len({row["kind"] for row in rows})
     svg = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 {height}" '
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1350 {height}" '
         'font-family="DejaVu Sans, sans-serif" fill="#eef6fa">',
         '<title>Nacre · Software and hardware vulnerabilities</title>',
-        '<desc>Fictional GCVE advisories with version changes and related incident numbers.</desc>',
+        '<desc>Fictional GCVE advisories with version changes and incident numbers. DNS subjects follow incident order.</desc>',
         '<rect width="100%" height="100%" fill="#102334"/>',
         '<text x="24" y="46" font-weight="700" font-size="30">Nacre · Vulnerability register</text>',
-        '<text x="1136" y="44" text-anchor="end" fill="#89e3cc">GNA 65534   /   EXERCISE ONLY</text>',
+        '<text x="1326" y="44" text-anchor="end" fill="#89e3cc">GNA 65534   /   EXERCISE ONLY</text>',
     ]
-    columns = (24, 288, 532, 705, 880, 1000)
-    for x, title in zip(columns, ["GCVE ID", "PRODUCT", "AFFECTED → FIXED", "IMPACT", "SEVERITY", "INC-2025-…"]):
+    columns = (24, 288, 532, 705, 880, 1000, 1150)
+    for x, title in zip(columns, ["GCVE ID", "PRODUCT", "AFFECTED → FIXED", "IMPACT", "SEVERITY", "INC-2025-…", "DNS SUBJECTS"]):
         svg.append(f'<text x="{x}" y="90" font-size="14" font-weight="700" fill="#b3cadb">{title}</text>')
     y, kind = 102, None
     for i, row in enumerate(rows):
@@ -2434,10 +2507,11 @@ def vulnerability_views(data):
         code = escape(row["code"])
         bg = "#203b51" if i % 2 == 0 else "#193247"
         svg.extend([f'<g data-gcve="{code}"><title>{escape(row["value"])}</title>',
-                    f'<rect x="12" y="{y}" width="1136" height="42" rx="4" fill="{bg}"/>'])
+                    f'<rect x="12" y="{y}" width="1326" height="42" rx="4" fill="{bg}"/>'])
         cells = [row["code"], row["product"], row["affected"] + " → " + row["fixed"],
                  row["impact"].title(), row["severity"].title(),
-                 " · ".join(case["code"].split("-")[-1] for case in row["cases"])]
+                 " · ".join(case["code"].split("-")[-1] for case in row["cases"]),
+                 " · ".join(nodes[case["dns_uuid"]]["code"] for case in row["cases"])]
         for x, value in zip(columns, cells):
             color = "#ffab94" if value in ("High", "Critical") else "#eef6fa"
             svg.append(f'<text x="{x}" y="{y+27}" font-size="17" fill="{color}">{escape(value)}</text>')

@@ -168,7 +168,12 @@ function select(code) {
   detail('Attribution',row.actor.name+' · '+row.confidence+' confidence').title = row.actor.uuid;
   detail('Investigation',row.status);
   add(list,'dt','Reported software');
-  for (const s of row.software) add(list,'dd',s.name).title = s.uuid;
+  for (const s of row.software) {
+    const link = add(add(list,'dd',''),'a',s.name);
+    link.title = s.uuid;
+    link.href = 'campaigns.html?view=software&campaign='+encodeURIComponent(row.campaign.name.split(' ')[0])+
+      '&software='+encodeURIComponent(s.name.split(' ')[0]);
+  }
 }
 function filter() {
   const date = el('date').value, q = el('query').value.trim().toLowerCase();
