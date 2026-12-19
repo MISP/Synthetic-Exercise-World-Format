@@ -1,0 +1,55 @@
+name: NACRE-04 reversing lab
+
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/reversing-lab.yml'
+      - 'misp-exercise/reversing/**'
+      - 'extensions/*/clusters/*.json'
+      - 'relationships/attack.json'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/reversing-lab.yml'
+      - 'misp-exercise/reversing/**'
+      - 'extensions/*/clusters/*.json'
+      - 'relationships/attack.json'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Compile the cases and check the instructor key against Nacre
+        run: python3 misp-exercise/reversing/build.py
+
+      - name: Verify the two handouts
+        working-directory: misp-exercise/reversing/build
+        run: |
+          unzip -q nacre-04-player.zip -d player
+          unzip -q nacre-04-instructor.zip -d instructor
+          test -s instructor/key.md
+          test ! -e player/key.md
+          test ! -e player/src
+          cd player
+          sha256sum -c SHA256SUMS
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: nacre-04-player
+          path: misp-exercise/reversing/build/player/
+          if-no-files-found: error
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: nacre-04-instructor
+          path: misp-exercise/reversing/build/instructor/
+          if-no-files-found: error
