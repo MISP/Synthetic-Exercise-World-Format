@@ -1,0 +1,176 @@
+{
+  "01": {
+    "family": "MF02",
+    "incidents": [
+      "INC-2025-0009"
+    ],
+    "rows": [
+      2,
+      6
+    ],
+    "hint": "Start with the three fields compared inside the loop. Which two kinds pass the final test?",
+    "finding": "Desk 3 and revision 42 admit the internal and public page changes. Row 3 is an approval. Row 4 has the wrong revision. A changed page on each side supports both defacement categories."
+  },
+  "02": {
+    "family": "MF08",
+    "incidents": [
+      "INC-2025-0022"
+    ],
+    "rows": [
+      2,
+      5
+    ],
+    "hint": "Only one reference number survives. Desk numbers are irrelevant.",
+    "finding": "The filter retains a local document observation and a screen image for reference 317. The share observation at row 3 concerns the same reference but a different data source."
+  },
+  "03": {
+    "family": "MF05",
+    "incidents": [
+      "INC-2025-0052"
+    ],
+    "rows": [
+      3,
+      6
+    ],
+    "hint": "Check both endpoints of the time window. A health marker is distinct from a stop.",
+    "finding": "Desk 4 has a service stop at tick 16 and a public change at tick 24. Both endpoints count. The internal page entry at tick 20 is unrelated to the selected pair."
+  },
+  "04": {
+    "family": "MF06",
+    "incidents": [
+      "INC-2025-0077"
+    ],
+    "rows": [
+      2,
+      7
+    ],
+    "hint": "Two different kinds must match the same desk and reference. Look for an inner loop.",
+    "finding": "The screen image and local mailbox event have reference 501 at desk 6. The hosted mailbox at row 3 and the different desk at row 4 fail different comparisons."
+  },
+  "05": {
+    "family": "MF10",
+    "incidents": [
+      "INC-2025-0025"
+    ],
+    "rows": [
+      1,
+      4,
+      6
+    ],
+    "hint": "An opening record selects a desk. Watch what clears the active state.",
+    "finding": "A batch opens at desk 5. Only local document observations for that desk count before the reset. Row 3 is a cloud object and the local record after the reset is outside the batch."
+  },
+  "06": {
+    "family": "MF07",
+    "incidents": [
+      "INC-2025-0097"
+    ],
+    "rows": [
+      3,
+      6
+    ],
+    "hint": "A later candidate replaces the earlier one. Check how long it stays eligible.",
+    "finding": "The most recent share entry at tick 12 pairs with a hosted mailbox observation five ticks later at desk 8. The local mailbox and the other desk are excluded."
+  },
+  "07": {
+    "family": "MF12",
+    "incidents": [
+      "INC-2025-0115"
+    ],
+    "rows": [
+      3,
+      7
+    ],
+    "hint": "Recover the join key and the threshold. A large value alone is insufficient.",
+    "finding": "An access loss for account reference 812 precedes an unapproved debit of 90 for that reference. The amount must be at least 75. A larger debit in row 4 has a different reference."
+  },
+  "08": {
+    "family": "MF14",
+    "incidents": [
+      "INC-2025-0053"
+    ],
+    "rows": [
+      2,
+      5
+    ],
+    "hint": "The field at offset six can name another row’s reference. Compare the desk too.",
+    "finding": "The claimed role at desk 2 points to stored record 901. The matching edit is row 5. Row 3 matches the reference at a different desk, and row 4 records approval rather than an edit."
+  },
+  "09": {
+    "family": "MF01",
+    "incidents": [
+      "INC-2025-0008"
+    ],
+    "rows": [
+      1,
+      4,
+      7
+    ],
+    "hint": "The last field is a quantity. Accumulate it for one desk and compare the total with a later receipt.",
+    "finding": "Desk 3 has two share entries of 12 and 8 units. Only the archive utility receipt for 20 fits. The matching techniques also fit Chalk Swell. The Northwind Farms and Larch Index context points to NC-01 and Vellum Tide."
+  },
+  "10": {
+    "family": "MF11",
+    "incidents": [
+      "INC-2025-0083"
+    ],
+    "rows": [
+      2,
+      6
+    ],
+    "hint": "Start at a receipt and scan backward. A more recent matching reference takes precedence.",
+    "finding": "The utility receipt at row 6 points back to reference 420 at desk 9. The more recent shared record wins. The two technique IDs alone also fit Vellum Tide. The independent Oris Vale vendor record distinguishes Chalk Swell."
+  },
+  "11": {
+    "family": "MF03",
+    "incidents": [
+      "INC-2025-0050"
+    ],
+    "rows": [
+      2,
+      4,
+      7
+    ],
+    "hint": "A batch defines an interval and a desk. Watch the remainder comparison.",
+    "finding": "The batch at tick 4 sets a period of 3 for desk 1. Cloud readings at ticks 7 and 13 qualify. The local observation at tick 10 and the cloud event at tick 11 each fail a different condition. No row identifies a supplier or a package author."
+  },
+  "12": {
+    "family": "MF04",
+    "incidents": [
+      "INC-2025-0036"
+    ],
+    "rows": [
+      2,
+      5
+    ],
+    "hint": "Find the inequality between fields in the same row. Which subsequent event refers to that row?",
+    "finding": "A role assertion has different observed and claimed identities, 72 and 93. The service invitation at desk 6 refers to 93 inside the four-tick window. Row 1 has identical identities. Nothing here links the invitation to a library change."
+  },
+  "13": {
+    "family": "MF13",
+    "incidents": [
+      "INC-2025-0035"
+    ],
+    "rows": [
+      2,
+      6
+    ],
+    "hint": "Track the last open interval. A recovery in a different desk does not close it.",
+    "finding": "Desk 2 reports a stop at tick 3. The desk 7 recovery leaves the desk 2 interval open. An edit at tick 8 changes the value for reference 255. The earlier edit repeats the old value and the final one follows recovery."
+  },
+  "14": {
+    "family": "MF09",
+    "incidents": [
+      "INC-2025-0100",
+      "INC-2025-0069"
+    ],
+    "rows": [
+      1,
+      3,
+      5,
+      8
+    ],
+    "hint": "There are two batches. The opening record selects a different channel in each one.",
+    "finding": "The first batch requests sound and the second moving images. Only rows with both the requested channel and the current desk qualify. Both campaigns share automated collection. NC-26 covers audio and NC-36 video. Do not assign both channels to each campaign."
+  }
+}

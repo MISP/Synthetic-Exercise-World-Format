@@ -15,6 +15,7 @@ For a first exercise, try [Delta Port](misp-exercise/README.md). At 09:05 UTC, t
 | [NACRE-01 · Delta Port](misp-exercise/README.md) | Load the Galaxies, record the incident and write an assessment. Add a second team to test sharing. |
 | [NACRE-02 · Telecom defence](misp-exercise/telecom-defence.md) | Share URL and IP-port objects, test protections against synthetic traffic and retire a withdrawn indicator. |
 | [NACRE-03 · Invoice investigation](misp-exercise/invoice-investigation.md) | Investigate an invoice lure, distinguish object references from correlations and share an event extension with one restricted attribute. |
+| [NACRE-04 · Reverse engineering](misp-exercise/reversing/README.md) | Analyse 14 harmless binaries, compare family profiles and assess evidence from the Shoal Recursor case. |
 
 To design your own exercise, start with a [scenario idea](#scenario-ideas), choose the [countries](#country-index) involved and follow their [extension relationships](#extension-relationships). To use the records in another tool, see [Integrating the dataset](#integrating-the-dataset).
 
