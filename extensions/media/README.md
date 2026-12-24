@@ -41,6 +41,8 @@ Each outlet has one cultural feature. For example, Delta Dispatch publishes pers
 
 ## Exercises
 
+Run the H17 case in MISP 3.0.2 with [NACRE-04 · Who cleared Delta Port?](../../misp-exercise/media-review.md) The starter event and three updates let a reviewer challenge the draft before seeing the newsroom findings.
+
 **Two clearances.** Search for `H17` on 6 February, 28 February, 4 March and 6 March 2025. Record what changed at each step. Which incidents are involved? Count independent reports. Request a check against the outlets’ publication records before deciding whether the notices belong together.
 
 **Follow the money.** Select Estuary Memory as commercial partner. Compare the wire, radio and port desks. Check their purchases and cultural features. Which observations establish a common supplier? What further evidence would justify a claim of interference?

@@ -8,6 +8,8 @@ The collection follows 16 fictional narratives through 103 posts on four Nacre p
 
 ## Run the port exercise
 
+For a MISP version with a starter event and a Review queue, see [NACRE-04 · Who cleared Delta Port?](../../misp-exercise/media-review.md)
+
 1. Open **PN-04 · Port clearance** in the [timeline](../../relationships/posts.html). Leave **Show findings** off. Set **Through date** to 8 February 2025. Export the CSV and ask participants to list the evidence for reopening. Which post asks for verification?
 2. Advance to 10 February. Who challenged the notice? Who shared both versions? Compare the paths taken by the claim and the correction. Identify a platform where the record still shows only the original wording.
 3. Advance to 6 March. Compare the desk’s evidence with **PN-07 · Freight clearance**. Ask participants to date the earliest supported campaign finding and explain which accounts they can identify with confidence.
