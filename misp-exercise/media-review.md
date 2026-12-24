@@ -26,7 +26,7 @@ Ask the administrator to confirm the database migration created the `reviews` ta
 
 1. Open **Review**. A fresh starter has **six pending** rows. Find the event, four Attributes and N1. Open the event row and choose **Mark as reviewed**. Have your partner refresh and count the remaining rows.
 2. Start at Ena Quill’s Tidefolio post, PS-04-4. Trace each share to its immediate source. Write down how many posts assert reopening, how many distinct origins they document and what Kiri Vale actually contributes.
-3. Under **Note → All**, open N1. In its [Analyst Data](https://www.circl.lu/doc/misp/analyst-data/) discussion add an **Opinion** on N1. Choose a score from 0 to 100 for agreement with the draft. Cite the post IDs and ask for one missing check. The score measures agreement with the draft, not the chance the port is open.
+3. In the **Note** row, select the count under **All** and open N1. In its [Analyst Data](https://www.circl.lu/doc/misp/analyst-data/) discussion add an **Opinion** on N1. Choose a score from 0 to 100 for agreement with the draft. Cite the post IDs and ask for one missing check. The score measures agreement with the draft, not the chance the port is open.
 4. Choose **Mark as reviewed** on N1 even if you disagree. Confirm that the Opinion remains on N1 and that four rows are pending. Open a pending Attribute and try **Next pending** without marking the post. Check the count again. Give the dispatcher a one-sentence answer.
 
 ## Round 2 · Where did the correction travel?
@@ -37,7 +37,7 @@ Add the three records. Compare SR-04 with SN-10. What can each account tell you 
 
 Add a new **event Note N2** with your revised dispatch advice. Preserve N1 and its Opinion. From N2 create directed **Relationships** using the target records’ UUIDs. Use `supersedes` for N1, `supported-by` for evidence behind your revision and `cites` for context. Start each link on the Note itself. The post IDs in the text help locate the right Attribute.
 
-**Test the queue.** Open N2 in **Review**. Follow **Earlier versions** to N1 and **Supporting material** to the correction. Mark PS-04-4 reviewed. Wait at least one second. The analyst then edits only its comment to record the source check. Refresh **Pending** and find **Changed**. Recheck the post, mark it reviewed, then use **Mark as pending** to hand it back. What changed in the evidence? What changed in the queue?
+**Test the queue.** Open N2 in **Review**. Follow **Earlier versions** to N1 and **Supporting material** to the correction. Mark PS-04-4 reviewed. Wait at least one second. The analyst then edits only its comment to record the source check. Refresh **Pending** and find **Changed**. Recheck the post and mark it reviewed. In the **Attribute** row, select the count under **All**, reopen PS-04-4 and choose **Mark as pending** to hand it back. Clear the filters before continuing. What changed in the evidence? What changed in the queue?
 
 ## Round 3 · One receipt, two newsrooms
 
@@ -64,6 +64,18 @@ Write a short organisation-only **Event Report** with the cutoff, dispatch advic
 
 **Example handover.** “6 March, 21:00 UTC. Hold dispatch pending a fresh port bulletin. LOG-04 and LOG-07 rule out both claimed authorisations. ORDER-H17 links the false notices to one paid distribution order. The platform liaison should request placement records. We cannot identify the operator or say who acted on the posts.”
 
+### Review the handover
+
+These screenshots come from an isolated [MISP 3.0.2 instance](https://github.com/MISP/MISP/tree/316ebb14cc6af5c1dff134f94196f765f4d83c21) with Review enabled. The starter opened with six pending records. Two users in the same organisation saw the same marks.
+
+Search **Review** for `PS-04-4`. After the comment edit, the post counts as pending and carries the **Changed** badge. The search narrows the counts to the matching post.
+
+![The Review queue shows PS-04-4 as Changed. Its comment traces the share back to PS-04-1.](figures/nacre-04-review-changed.png)
+
+Clear the filters. Once the team has reviewed all 16 records, adding the handover report creates the only pending row. Open **Read the report**, check the dispatch advice and mark the report reviewed. The queue should now show 17 reviewed and zero pending.
+
+![The H17 handover is the only pending record. The event, 12 Attributes and three Notes are reviewed.](figures/nacre-04-review-handover.png)
+
 ### Check a worked event
 
 Import the [worked event](examples/nacre-04-worked.json) separately for comparison. It has its own UUIDs and stops before the Event Report. Expect **16 pending rows** on first import, comprising the event, 12 Attributes and three Notes. The Opinion and 14 Relationships appear in the discussion. Editing a Note clears its review marks. An edit to the event does not reopen its own row.
@@ -73,6 +85,14 @@ Import the [worked event](examples/nacre-04-worked.json) separately for comparis
 | N3 | Three supporting checks, plus citations to N2, MR-07 and IR-009 |
 | N2 | Six supporting records, a citation to Kiri’s question and a link that supersedes N1 |
 | N1 | The original advice and an Opinion of 10 disputing the independence of the posts |
+
+In the **Note** row, select **All** and open N1. The reviewer disputes the claim that the three posts independently confirm reopening.
+
+![The worked event has 16 pending records. N1 shows the reviewer’s Opinion of 10 and a link to the later assessment.](figures/nacre-04-review-dissent.png)
+
+Choose **Mark as reviewed** on N1. MISP opens N2 and leaves 15 records pending. Follow **Supporting material** to PS-04-5, then return to N2 and use **Earlier versions** to verify that the objection remains on N1.
+
+![N2 shows the supporting posts, Kiri’s question as cited context and N1 under Earlier versions.](figures/nacre-04-review-correction.png)
 
 For an optional local export check, request JSON from `POST /events/restSearch` with `eventid` set to the worked event’s local ID and `includeAnalystData` set to `true`. Save the response as `export.json`. Compare it with the original using the [Python checker](examples/check_nacre_04.py) from the same directory as the worked JSON.
 
