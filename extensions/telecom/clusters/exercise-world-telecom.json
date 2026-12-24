@@ -43,6 +43,22 @@
         {
           "dest-uuid": "0c013e27-f94c-598b-b9fc-244d02e14480",
           "type": "terminates"
+        },
+        {
+          "dest-uuid": "2ea2245c-8215-5c83-82bf-6b8d76d835cc",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "18041d19-cd93-5253-b711-a9660e706442",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "01d23f77-17e9-505e-88e1-81d77d4a71cb",
+          "type": "provides-telecom-to"
+        },
+        {
+          "dest-uuid": "09c8b72e-8fe0-5d20-bcbb-ccaf27de34dd",
+          "type": "provides-telecom-to"
         }
       ],
       "uuid": "3d83a50d-7976-5da1-b751-203087492f8a",
@@ -91,6 +107,18 @@
         {
           "dest-uuid": "a6529ad8-d658-5197-b88f-42a302ed9480",
           "type": "terminates"
+        },
+        {
+          "dest-uuid": "45dbdd0b-0e06-52ee-be39-d4297cafecb7",
+          "type": "provides-telecom-to"
+        },
+        {
+          "dest-uuid": "41e850f5-3a7f-505d-8b93-6216dc27ead7",
+          "type": "provides-telecom-to"
+        },
+        {
+          "dest-uuid": "fa096988-b836-5e6b-bef5-25eb822d85c1",
+          "type": "provides-telecom-to"
         }
       ],
       "uuid": "7bf88fa9-be22-5b6a-bcd1-40879dd64602",
@@ -143,6 +171,14 @@
         {
           "dest-uuid": "b709765b-19e0-5d76-a936-b47bade6518f",
           "type": "terminates"
+        },
+        {
+          "dest-uuid": "1dd2e418-7842-536f-9e79-969e3384ed72",
+          "type": "provides-telecom-to"
+        },
+        {
+          "dest-uuid": "e9d21079-865d-539a-ba79-5bb2ddfdd803",
+          "type": "provides-telecom-to"
         }
       ],
       "uuid": "9547d310-1b5d-554f-95d7-1c1e2b223adb",
@@ -186,6 +222,14 @@
         {
           "dest-uuid": "6dc91d2f-d1e2-54d7-ab6c-5183780cf6e4",
           "type": "terminates"
+        },
+        {
+          "dest-uuid": "52afb8f1-1816-501c-86f5-a7cf521879ed",
+          "type": "provides-telecom-to"
+        },
+        {
+          "dest-uuid": "c23d57e7-d7b7-5a33-8205-e709d617ce38",
+          "type": "provides-telecom-to"
         }
       ],
       "uuid": "9df1eaab-6203-51c4-bd84-c7343ae224c1",
@@ -221,6 +265,14 @@
         {
           "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
           "type": "operates-in"
+        },
+        {
+          "dest-uuid": "23d23bf1-65cc-53ed-9b67-532a64b95454",
+          "type": "provides-telecom-to"
+        },
+        {
+          "dest-uuid": "9c1699d2-d2ab-56d7-a05b-ed891c69cd67",
+          "type": "provides-telecom-to"
         }
       ],
       "uuid": "4bf278fc-f88d-5335-bd29-a1aa6326adff",
@@ -277,6 +329,18 @@
         {
           "dest-uuid": "5d7fce06-d462-54a0-8fb7-9b5e3cccdf8b",
           "type": "terminates"
+        },
+        {
+          "dest-uuid": "1dd7cafb-edca-58e4-a4ee-cb093a23076f",
+          "type": "provides-telecom-to"
+        },
+        {
+          "dest-uuid": "cd990358-eac6-5086-a154-50bb21a19420",
+          "type": "provides-telecom-to"
+        },
+        {
+          "dest-uuid": "91040f2a-2c1c-596e-8496-388641a2d995",
+          "type": "provides-telecom-to"
         }
       ],
       "uuid": "69aa2d21-8251-52f8-91c0-c33b1f684040",
@@ -321,6 +385,14 @@
         {
           "dest-uuid": "fd569323-0057-5ac0-af7c-a2858501f7c4",
           "type": "terminates"
+        },
+        {
+          "dest-uuid": "032e02bf-3882-5669-9256-af4e5eb3b425",
+          "type": "provides-telecom-to"
+        },
+        {
+          "dest-uuid": "9e2ca548-13d5-58c1-96de-c481d6988857",
+          "type": "provides-telecom-to"
         }
       ],
       "uuid": "a8a57b75-e769-5ba1-b6b2-fdff1caa2b30",
@@ -364,6 +436,22 @@
         {
           "dest-uuid": "1e2a886d-6ea3-5a60-bb93-f3cadf295127",
           "type": "terminates"
+        },
+        {
+          "dest-uuid": "6f1059a7-8087-53cb-af4c-bfa89fcc9987",
+          "type": "provides-telecom-to"
+        },
+        {
+          "dest-uuid": "6a3e7004-9561-58a6-9523-227b79937dc0",
+          "type": "provides-telecom-to"
+        },
+        {
+          "dest-uuid": "2ea2245c-8215-5c83-82bf-6b8d76d835cc",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "18041d19-cd93-5253-b711-a9660e706442",
+          "type": "uses"
         }
       ],
       "uuid": "ef987a45-cb47-50b2-a795-a561af0e2b8a",
@@ -403,6 +491,14 @@
         {
           "dest-uuid": "5d7fce06-d462-54a0-8fb7-9b5e3cccdf8b",
           "type": "terminates"
+        },
+        {
+          "dest-uuid": "8fa629f1-8056-5ba6-926e-fd99b69b42ef",
+          "type": "provides-telecom-to"
+        },
+        {
+          "dest-uuid": "15eb3763-81c7-5d7f-af5e-2d62f1c6548f",
+          "type": "provides-telecom-to"
         }
       ],
       "uuid": "1747fb93-72b2-54dd-add1-8852bb420adb",
@@ -442,6 +538,10 @@
         {
           "dest-uuid": "6dc91d2f-d1e2-54d7-ab6c-5183780cf6e4",
           "type": "terminates"
+        },
+        {
+          "dest-uuid": "2ea2245c-8215-5c83-82bf-6b8d76d835cc",
+          "type": "provides-telecom-to"
         }
       ],
       "uuid": "8f31b6a5-fa95-5e4b-bdc0-7e2c7ba3d6d6",
@@ -828,5 +928,5 @@
       "value": "Orchard Spur"
     }
   ],
-  "version": 3
+  "version": 4
 }

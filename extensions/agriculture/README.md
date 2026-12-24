@@ -48,6 +48,8 @@ Whitebank Rice Mill books **12 pallets of 40 bags** for Corridor Relief Depot. D
 
 Load the [pinned base world](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json) and the linked records from [electricity](../electricity/README.md#misp-galaxy), [water supply](../water-supply/README.md#misp-galaxy), [transport](../transport/README.md#misp-galaxy) and [civil and humanitarian services](../civil-humanitarian/README.md#misp-galaxy). Import the [Galaxy definition](galaxies/exercise-world-agriculture.json) and [cluster collection](clusters/exercise-world-agriculture.json) under type `exercise-world-agriculture`.
 
+Tidemark Bakery uses Basin platinum temperature probes. Sunvale Fruit Works uses Waystone ceramic pump seals. Follow these [equipment purchases](../rare-materials/README.md#misp-galaxy) with `uses` for the component and `supplied-by` for the plant, separately from food deliveries.
+
 | Relationship | Meaning |
 |---|---|
 | `located-in`, `operated-by` | Reference a base country and, for the three Soreth sites, a base food company. |

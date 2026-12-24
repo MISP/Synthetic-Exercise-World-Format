@@ -33,6 +33,8 @@ The [criminal group reviews](../criminal-groups/README.md#registry-reviews) cite
 
 Import the [Galaxy definition](galaxies/exercise-world-licit-drugs.json) and [cluster collection](clusters/exercise-world-licit-drugs.json) under type `exercise-world-licit-drugs`. The collection contains six producers and six products. Load the [pinned base world](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json) and [civil and humanitarian services](../civil-humanitarian/README.md#misp-galaxy) for countries and healthcare recipients. Load both drug collections together to resolve links in both directions with [illicit drug production](../illicit-drugs/README.md#misp-galaxy).
 
+Tidewell Medicines uses Basin platinum temperature probes. Follow `uses` to the probes and `supplied-by` to Basin Gauge Works in the [platinum supply chain](../rare-materials/README.md#misp-galaxy).
+
 | Relationship | Meaning |
 |---|---|
 | `located-in` | Places a registered office in its country. |

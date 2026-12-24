@@ -307,6 +307,14 @@
         {
           "dest-uuid": "30366e4c-fd92-56f2-99d3-0e357780e089",
           "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "fa096988-b836-5e6b-bef5-25eb822d85c1",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "69bb81f1-376a-5060-b494-fb6207ff7d42",
+          "type": "uses"
         }
       ],
       "uuid": "2fce0634-1b04-5687-885d-aa3783933ce3",
@@ -504,5 +512,5 @@
       "value": "Caldrin sedative"
     }
   ],
-  "version": 2
+  "version": 3
 }

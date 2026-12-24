@@ -338,6 +338,14 @@
         {
           "dest-uuid": "ac6f660d-1b34-585f-a100-ac2d056d05f6",
           "type": "monitors"
+        },
+        {
+          "dest-uuid": "032e02bf-3882-5669-9256-af4e5eb3b425",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "7ff7e898-08b9-5a04-8fe4-416544c04b37",
+          "type": "uses"
         }
       ],
       "uuid": "eaf89ca4-3aa7-56c8-a3d3-b7114067c4df",
@@ -651,5 +659,5 @@
       "value": "Sound offshore exercise earthquake"
     }
   ],
-  "version": 2
+  "version": 3
 }

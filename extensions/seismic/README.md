@@ -48,6 +48,8 @@ The Sound offshore exercise earthquake (E01) occurs on the Sound Forearc Fault. 
 
 Load the base Synthetic Exercise World and the [transport](../transport/README.md#misp-galaxy), [coast guard](../coast-guard/README.md#misp-galaxy), and [civil and humanitarian services](../civil-humanitarian/README.md#misp-galaxy) Galaxy files. Import the seismic hazards [Galaxy definition](galaxies/exercise-world-seismic.json) and [cluster collection](clusters/exercise-world-seismic.json) under type `exercise-world-seismic`.
 
+Steppe Seismic Station uses Reedbank backup battery packs. Follow `uses` to the packs and `supplied-by` to Reedbank Battery Works in the [lithium supply chain](../rare-materials/README.md#misp-galaxy).
+
 | `meta.entity-type` | Relationships |
 |---|---|
 | `seismic-fault` | `observed-by` identifies the modeled seismic station. `meta.fault-motion` describes the fault. |

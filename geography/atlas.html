@@ -880,9 +880,12 @@
       if (props.corridor_id) addDetail(list, "Freight route", siteLinks([props.corridor_id]));
       addDetail(list, "Local services", siteLinks([props.power_id, props.water_id, props.telecom_id].filter(Boolean)));
     } else {
-      const suppliers = data.features.filter(({properties: p}) =>
-        p.layer === "rare-materials" && p.recipient_ids.includes(feature.id));
+      const materials = data.features.filter(f => f.properties.layer === "rare-materials");
+      const suppliers = materials.filter(({properties: p}) => p.recipient_ids.includes(feature.id));
       if (suppliers.length) addDetail(list, "Materials suppliers", siteLinks(suppliers.map(f => f.id)));
+      const clients = materials.filter(({properties: p}) =>
+        [p.power_id, p.water_id, p.telecom_id, p.terminal_id, p.corridor_id].includes(feature.id));
+      if (clients.length) addDetail(list, "Materials sites served", siteLinks(clients.map(f => f.id)));
     }
     if (["agriculture", "microelectronics", "rare-materials"].includes(props.layer) || props.kind === "chemical-facility") {
       if (props.commodity) addDetail(list, "Commodity", props.commodity);

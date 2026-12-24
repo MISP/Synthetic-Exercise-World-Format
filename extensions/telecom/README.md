@@ -56,6 +56,8 @@ For an indicator-sharing drill on the same network, follow [NACRE-02 · Telecom 
 
 Load the base Synthetic Exercise World galaxy and cluster collection first, then import the extension's [Galaxy definition](galaxies/exercise-world-telecom.json) and [cluster collection](clusters/exercise-world-telecom.json). Use the galaxy type `exercise-world-telecom`.
 
+Northspan Fiber and Tidegrid Fiber buy Frosthaven optical fibre cable. Follow `uses` to the cable and `supplied-by` to Frosthaven Fibre Mill in the [germanium supply chain](../rare-materials/README.md#misp-galaxy). Operators also identify the materials sites they serve through `provides-telecom-to`.
+
 Operators link to their base country UUIDs with `operates-in`. The BlueBridge Networks operator record also links to the existing company with `models-role-of`. Each fiber route links to its two operators with `terminated-by`, and operators link back with `terminates`. These associations describe physical endpoints. Use `meta.service-state` on fiber records to build a traffic graph. For shared transit, only include `shared-transit` routes. Operators describe subscriber access in `meta.access-networks`.
 
 The country and company UUIDs were verified against [MISP Galaxy revision `779b780`](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json).

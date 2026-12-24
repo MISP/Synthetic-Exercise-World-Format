@@ -79,6 +79,8 @@ Corridor Technical School orders **80 workstations**. Corridor Exchange Hall ord
 
 Load the [pinned base world](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json), including Ilyndor’s three manufacturing companies. Load [electricity](../electricity/README.md#misp-galaxy), [water supply](../water-supply/README.md#misp-galaxy), [telecommunications](../telecom/README.md#misp-galaxy), [transport](../transport/README.md#misp-galaxy), [civil and humanitarian services](../civil-humanitarian/README.md#misp-galaxy) and [data centers](../datacenters/README.md#misp-galaxy). Import the [Galaxy definition](galaxies/exercise-world-microelectronics.json) and [cluster collection](clusters/exercise-world-microelectronics.json) under type `exercise-world-microelectronics`.
 
+Corridor Board Works, Inlet Card Works and Arbor Power Works buy Gatepass tantalum capacitors. Follow `uses` to the capacitors and `supplied-by` to Gatepass Capacitor Works in the [tantalum supply chain](../rare-materials/README.md#misp-galaxy).
+
 The collection adds six companies, 20 facilities and 25 products including two designs. Only facilities have atlas points. Each point uses the facility UUID. Open the [microelectronics chart](../../relationships/explorer.html?extension=microelectronics), select **Internal** and search for a model name to inspect its components.
 
 | Relationship | Meaning |

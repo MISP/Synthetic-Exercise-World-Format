@@ -42,6 +42,14 @@
         {
           "dest-uuid": "8a9d5472-77ca-5e66-a4dd-674ae9a0a25b",
           "type": "supplies"
+        },
+        {
+          "dest-uuid": "1dd7cafb-edca-58e4-a4ee-cb093a23076f",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "9e9f9a0d-4e19-5662-a3e5-8a078db5f775",
+          "type": "uses"
         }
       ],
       "uuid": "d7fbf9c8-d94c-5d85-a23b-7b7cc81a2362",
@@ -125,6 +133,14 @@
         {
           "dest-uuid": "8a9d5472-77ca-5e66-a4dd-674ae9a0a25b",
           "type": "receives-from"
+        },
+        {
+          "dest-uuid": "01d23f77-17e9-505e-88e1-81d77d4a71cb",
+          "type": "powers-facility"
+        },
+        {
+          "dest-uuid": "09c8b72e-8fe0-5d20-bcbb-ccaf27de34dd",
+          "type": "powers-facility"
         }
       ],
       "uuid": "1eb396ed-ad4d-5f7a-bd73-6f150b6bf567",
@@ -254,6 +270,18 @@
         {
           "dest-uuid": "be9a4418-2329-5f3c-8cb3-364ffe8b5b99",
           "type": "receives-from"
+        },
+        {
+          "dest-uuid": "45dbdd0b-0e06-52ee-be39-d4297cafecb7",
+          "type": "powers-facility"
+        },
+        {
+          "dest-uuid": "41e850f5-3a7f-505d-8b93-6216dc27ead7",
+          "type": "powers-facility"
+        },
+        {
+          "dest-uuid": "fa096988-b836-5e6b-bef5-25eb822d85c1",
+          "type": "powers-facility"
         }
       ],
       "uuid": "1f79396a-6b4e-5c6c-bdd4-2653746bda20",
@@ -383,6 +411,14 @@
         {
           "dest-uuid": "0b312c84-4b60-53b1-9608-17d920877beb",
           "type": "receives-from"
+        },
+        {
+          "dest-uuid": "1dd2e418-7842-536f-9e79-969e3384ed72",
+          "type": "powers-facility"
+        },
+        {
+          "dest-uuid": "e9d21079-865d-539a-ba79-5bb2ddfdd803",
+          "type": "powers-facility"
         }
       ],
       "uuid": "9bba65c7-9f4c-5436-8a09-d76fe550e776",
@@ -421,6 +457,14 @@
         {
           "dest-uuid": "2956afaa-3205-5714-b0ac-d09cddd52c85",
           "type": "supplies"
+        },
+        {
+          "dest-uuid": "1dd7cafb-edca-58e4-a4ee-cb093a23076f",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "9e9f9a0d-4e19-5662-a3e5-8a078db5f775",
+          "type": "uses"
         }
       ],
       "uuid": "4a70347c-fb7d-5faa-943e-15441d6b1ea9",
@@ -505,6 +549,14 @@
         {
           "dest-uuid": "2956afaa-3205-5714-b0ac-d09cddd52c85",
           "type": "receives-from"
+        },
+        {
+          "dest-uuid": "52afb8f1-1816-501c-86f5-a7cf521879ed",
+          "type": "powers-facility"
+        },
+        {
+          "dest-uuid": "c23d57e7-d7b7-5a33-8205-e709d617ce38",
+          "type": "powers-facility"
         }
       ],
       "uuid": "d01782ea-fad6-5ed1-9c9f-5cc21e183de4",
@@ -630,6 +682,14 @@
         {
           "dest-uuid": "51f5a69f-ca48-5ae4-938a-51b4354809b6",
           "type": "receives-from"
+        },
+        {
+          "dest-uuid": "23d23bf1-65cc-53ed-9b67-532a64b95454",
+          "type": "powers-facility"
+        },
+        {
+          "dest-uuid": "9c1699d2-d2ab-56d7-a05b-ed891c69cd67",
+          "type": "powers-facility"
         }
       ],
       "uuid": "d4f819de-4304-59ce-a095-d5e52de53b8d",
@@ -763,6 +823,18 @@
         {
           "dest-uuid": "0cb1d12b-5605-5a08-a808-9f638530dc03",
           "type": "receives-from"
+        },
+        {
+          "dest-uuid": "1dd7cafb-edca-58e4-a4ee-cb093a23076f",
+          "type": "powers-facility"
+        },
+        {
+          "dest-uuid": "cd990358-eac6-5086-a154-50bb21a19420",
+          "type": "powers-facility"
+        },
+        {
+          "dest-uuid": "91040f2a-2c1c-596e-8496-388641a2d995",
+          "type": "powers-facility"
         }
       ],
       "uuid": "993b1bc9-2616-5c0c-be4c-c3b8586dfebd",
@@ -892,6 +964,14 @@
         {
           "dest-uuid": "c49f8f68-b3e7-51be-8225-f907f9afe516",
           "type": "receives-from"
+        },
+        {
+          "dest-uuid": "032e02bf-3882-5669-9256-af4e5eb3b425",
+          "type": "powers-facility"
+        },
+        {
+          "dest-uuid": "9e2ca548-13d5-58c1-96de-c481d6988857",
+          "type": "powers-facility"
         }
       ],
       "uuid": "16d9efa9-79d3-51fb-9dd2-34f11f87468a",
@@ -1017,6 +1097,14 @@
         {
           "dest-uuid": "68e93c0b-8667-5276-8000-ba02dc70cd94",
           "type": "receives-from"
+        },
+        {
+          "dest-uuid": "6f1059a7-8087-53cb-af4c-bfa89fcc9987",
+          "type": "powers-facility"
+        },
+        {
+          "dest-uuid": "6a3e7004-9561-58a6-9523-227b79937dc0",
+          "type": "powers-facility"
         }
       ],
       "uuid": "d1c53679-81b7-5825-ac54-4d16b05777c9",
@@ -1138,6 +1226,14 @@
         {
           "dest-uuid": "ba34fab8-e763-5d5a-8956-264b7effcaca",
           "type": "receives-from"
+        },
+        {
+          "dest-uuid": "8fa629f1-8056-5ba6-926e-fd99b69b42ef",
+          "type": "powers-facility"
+        },
+        {
+          "dest-uuid": "15eb3763-81c7-5d7f-af5e-2d62f1c6548f",
+          "type": "powers-facility"
         }
       ],
       "uuid": "6cd6ca5e-ea24-5cc9-a821-0ea8e8bd65a8",
@@ -1255,6 +1351,10 @@
         {
           "dest-uuid": "055a7b46-1201-5dd9-bf27-98beca580954",
           "type": "receives-from"
+        },
+        {
+          "dest-uuid": "2ea2245c-8215-5c83-82bf-6b8d76d835cc",
+          "type": "powers-facility"
         }
       ],
       "uuid": "7c50efd5-c772-58cb-9741-42dc17aadfc1",
@@ -1671,5 +1771,5 @@
       "value": "Cooperative Reserve Tie"
     }
   ],
-  "version": 3
+  "version": 4
 }

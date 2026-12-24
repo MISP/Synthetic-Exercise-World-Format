@@ -385,6 +385,22 @@
         {
           "dest-uuid": "6ef4607b-fc3f-50ee-989c-f60af56516c4",
           "type": "powered-via"
+        },
+        {
+          "dest-uuid": "032e02bf-3882-5669-9256-af4e5eb3b425",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "7ff7e898-08b9-5a04-8fe4-416544c04b37",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2ea2245c-8215-5c83-82bf-6b8d76d835cc",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "18041d19-cd93-5253-b711-a9660e706442",
+          "type": "uses"
         }
       ],
       "uuid": "21f8d527-4458-516b-944e-810cbe6ef162",
@@ -1516,5 +1532,5 @@
       "value": "Equator Media Vault feed E10"
     }
   ],
-  "version": 3
+  "version": 4
 }

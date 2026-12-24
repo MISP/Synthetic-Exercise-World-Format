@@ -82,7 +82,7 @@ The seven component plants have 27 supply agreements with 26 customers. Delta Cl
 
 Import the [Galaxy definition](galaxies/exercise-world-rare-materials.json) and [cluster collection](clusters/exercise-world-rare-materials.json) under `exercise-world-rare-materials`. The 49 records cover seven operators, 21 facilities and 21 products. Only facilities have coordinates.
 
-Load the [pinned base world](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json) for the countries. Load the linked collections for customers and services.
+Load the [pinned base world](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json) for the countries. Import the 15 linked collections to follow all 137 external links in both directions.
 
 | Collection | Customers in this collection |
 | --- | --- |
@@ -106,9 +106,9 @@ Load the [pinned base world](https://github.com/MISP/misp-galaxy/blob/779b780a13
 |---|---|
 | `located-in`, `operated-by`, `operator-of` | Locate operators and facilities and identify the three sites each operator runs. |
 | `manufactures`, `manufactured-by` | Connect each site to its output, including the concentrate at a mine. |
-| `uses`, `used-by` | Identify a plant’s input and the users of a product. |
-| `supplies`, `supplied-by` | Link sites in both directions. Count a plant’s `supplies` and its product’s `used-by` link to the same customer as one agreement. |
-| `stages-supplies-via`, `uses-transport-route` | Identify staging terminals and freight bookings. |
-| `draws-power-from`, `uses-telecom-provider`, `receives-water-from` | Identify local services where recorded. |
+| `uses`, `used-by` | A customer `uses` a component. The component links back with `used-by`. |
+| `supplies`, `supplied-by` | Follow `supplied-by` from a customer to its plant. Count the plant and product links as one agreement. |
+| `stages-supplies-via`, `uses-transport-route` | Terminals link back with `stages-supplies-for` and corridors with `carries-freight-for`. |
+| `draws-power-from`, `uses-telecom-provider`, `receives-water-from` | Power areas, carriers and water districts link back with `powers-facility`, `provides-telecom-to` and `supplies-water-to` respectively. |
 
 [Relationship explorer](../../relationships/explorer.html?extension=rare-materials) · [Guide](../../relationships/README.md#rare-materials) · Map adapted from [Nacre atlas v2](../../geography/README.md#coordinate-reference) under [CC BY 4.0](../../LICENSE).

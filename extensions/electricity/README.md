@@ -59,6 +59,8 @@ Assume stable island operation for the tabletop. The balances use the stated loa
 
 Load the base Synthetic Exercise World galaxy and cluster collection first, then import the electricity [Galaxy definition](galaxies/exercise-world-electricity.json) and [cluster collection](clusters/exercise-world-electricity.json). Use the galaxy type `exercise-world-electricity`.
 
+Northwind Farms and East Isles Wind buy permanent magnet sets from Crossfield Magnet Works. Follow `uses` to the magnet sets and `supplied-by` to the plant in the [neodymium supply chain](../rare-materials/README.md#misp-galaxy). Distribution areas also link to the 21 materials sites they power through `powers-facility`.
+
 The collection contains four entity families.
 
 | `meta.entity-type` | Metadata and relationships |

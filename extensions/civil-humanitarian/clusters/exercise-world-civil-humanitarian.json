@@ -273,6 +273,14 @@
         {
           "dest-uuid": "a8a57b75-e769-5ba1-b6b2-fdff1caa2b30",
           "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "032e02bf-3882-5669-9256-af4e5eb3b425",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "7ff7e898-08b9-5a04-8fe4-416544c04b37",
+          "type": "uses"
         }
       ],
       "uuid": "5a56b77c-ccd1-5fc2-aaeb-46787d4244a8",
@@ -699,5 +707,5 @@
       "value": "Corridor–Delta Relief Supply Arrangement"
     }
   ],
-  "version": 3
+  "version": 4
 }

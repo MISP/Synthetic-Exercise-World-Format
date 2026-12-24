@@ -35,6 +35,7 @@ POSTS = PREFIX + "social-posts"
 SOCIAL = PREFIX + "social-media"
 MEDIA = PREFIX + "media"
 VULNERABILITIES = PREFIX + "vulnerabilities"
+RARE_MATERIALS = PREFIX + "rare-materials"
 ATTACK = "mitre-attack-pattern"
 
 # These roles have a specific inverse in the local model. Generic roles such
@@ -63,6 +64,18 @@ PRODUCT_INVERSES = {
     "uses": "used-by",
     "used-by": "uses",
 }
+
+# Only contracts between rare materials and another extension use these pairs.
+MATERIAL_INVERSES = {
+    "supplies": "supplied-by",
+    "used-by": "uses",
+    "draws-power-from": "powers-facility",
+    "receives-water-from": "supplies-water-to",
+    "uses-telecom-provider": "provides-telecom-to",
+    "stages-supplies-via": "stages-supplies-for",
+    "uses-transport-route": "carries-freight-for",
+}
+MATERIAL_REVERSE = {b: a for a, b in MATERIAL_INVERSES.items()}
 
 
 def read(path):
@@ -1558,16 +1571,20 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
         if group == ACTORS and role == "targets":
             if destination == ACTORS or groups.get(destination, {}).get("scope") != "extension":
                 errors.append(f"{context}: expected a target in another extension")
-        if group != destination:
+        if group == destination:
+            inverse = INVERSES.get(role)
+            if group in {"exercise-world-microelectronics", "exercise-world-chemical-industry", RARE_MATERIALS}:
+                inverse = PRODUCT_INVERSES.get(role, inverse)
+            if role == "coordinates-with" and (dst, role, src) not in edges:
+                notes.append(f"{context}: one-way {role} → {records[dst]['value']}")
+        elif group == RARE_MATERIALS and groups.get(destination, {}).get("scope") == "extension":
+            inverse = MATERIAL_INVERSES.get(role)
+        elif destination == RARE_MATERIALS and groups[group]["scope"] == "extension":
+            inverse = MATERIAL_REVERSE.get(role)
+        else:
             continue
-        inverse = INVERSES.get(role)
-        if group in {"exercise-world-microelectronics", "exercise-world-chemical-industry",
-                     "exercise-world-rare-materials"}:
-            inverse = PRODUCT_INVERSES.get(role, inverse)
         if inverse and (dst, inverse, src) not in edges:
             errors.append(f"{context}: {role} → {dst} missing reverse {inverse}")
-        if role == "coordinates-with" and (dst, role, src) not in edges:
-            notes.append(f"{context}: one-way {role} → {records[dst]['value']}")
     if errors:
         raise ValueError("\n".join(errors))
 

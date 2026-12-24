@@ -184,6 +184,14 @@
         {
           "dest-uuid": "a4788601-2f69-5810-ae59-aa6df5d19041",
           "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "91040f2a-2c1c-596e-8496-388641a2d995",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "2fe85d16-1056-575b-a1cd-09ab60245c2d",
+          "type": "uses"
         }
       ],
       "uuid": "ff560f6a-c3b1-53bc-bbbd-23dad734b815",
@@ -364,6 +372,14 @@
         {
           "dest-uuid": "7bd507fe-b88c-59b9-a4d1-d290020147f6",
           "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "fa096988-b836-5e6b-bef5-25eb822d85c1",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "69bb81f1-376a-5060-b494-fb6207ff7d42",
+          "type": "uses"
         }
       ],
       "uuid": "321c40b9-b0f7-5a18-a02a-3ff3dd35bc6e",
@@ -726,5 +742,5 @@
       "value": "Aurora Cold Store"
     }
   ],
-  "version": 2
+  "version": 3
 }

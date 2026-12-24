@@ -73,6 +73,8 @@ During the recovery, the Neruva utility interrupts E07 for repair work. Both car
 
 Load the base Synthetic Exercise World, the [telecom Galaxy files](../telecom/README.md#misp-galaxy), and the [electricity Galaxy files](../electricity/README.md#misp-galaxy). Then import the data center [Galaxy definition](galaxies/exercise-world-datacenters.json) and [cluster collection](clusters/exercise-world-datacenters.json). Use galaxy type `exercise-world-datacenters`.
 
+Delta Cloud Campus has two [component suppliers](../rare-materials/README.md#misp-galaxy). Follow `supplied-by` to Reedbank Battery Works or Frosthaven Fibre Mill. The matching `uses` links identify backup battery packs and optical fibre cable.
+
 | `meta.entity-type` | Relationships and fields |
 |---|---|
 | `data-center` | `owned-by` allows multiple owners. `operated-by` identifies the facility operator. `local-handoff-to` identifies the telecom metro. `located-in` references the base country. |

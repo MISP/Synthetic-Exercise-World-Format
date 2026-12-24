@@ -97,6 +97,13 @@ def segments_intersect(a, b, c, d):
     return overlap and turn(a, b, c) * turn(a, b, d) <= 0 and turn(c, d, a) * turn(c, d, b) <= 0
 
 
+def production_targets(record, role, records):
+    # Food, chemical and electronics layers track their own production inputs.
+    # The rare materials layer records component purchases separately.
+    return [key for key in targets(record, role)
+            if records[key]["meta"]["entity-type"][0] not in {"rare-material-facility", "rare-material-product"}]
+
+
 def check_agriculture(feature, countries, features, records):
     ident = feature["id"]
     props = feature["properties"]
@@ -109,7 +116,7 @@ def check_agriculture(feature, countries, features, records):
                        ("commodity", "commodity"), ("product", "product")):
         assert meta[field] == [props[key]], props
     suppliers = [props["supplier_id"]] if "supplier_id" in props else []
-    assert targets(record, "supplied-by") == suppliers, props
+    assert production_targets(record, "supplied-by", records) == suppliers, props
     for supplier in suppliers:
         assert ident in targets(records[supplier], "supplies"), props
         assert features[supplier]["properties"]["commodity"] == props["commodity"], props
@@ -119,7 +126,7 @@ def check_agriculture(feature, countries, features, records):
         layer = features[recipient]["properties"]["layer"]
         assert layer in {"agriculture", "civil-humanitarian"}, props
         if layer == "agriculture":
-            assert targets(records[recipient], "supplied-by") == [ident], props
+            assert production_targets(records[recipient], "supplied-by", records) == [ident], props
     for role in ("draws-power-from", "receives-water-from", "stages-supplies-via"):
         for site in targets(record, role):
             assert features[site]["properties"]["country"] == country, props
@@ -142,8 +149,9 @@ def check_chemical_industry(feature, countries, features, records):
         country = props["country"]
         assert country == meta["country"] and targets(record, "located-in") == [countries[country]["id"]], props
         assert meta["facility-id"] == [props["map_id"]] and meta["facility-type"] == [props["facility_type"]], props
-        for role, field in (("supplies", "recipient_ids"), ("supplied-by", "supplier_ids"),
-                            ("sends-via", "outbound_ids"), ("receives-via", "inbound_ids")):
+        assert production_targets(record, "supplied-by", records) == props["supplier_ids"], props
+        for role, field in (("supplies", "recipient_ids"), ("sends-via", "outbound_ids"),
+                            ("receives-via", "inbound_ids")):
             assert targets(record, role) == props[field], props
         products = [records[key] for key in targets(record, "manufactures")]
         assert [p["value"] for p in products] == meta["product"] == props["products"], props
@@ -164,7 +172,7 @@ def check_chemical_industry(feature, countries, features, records):
         assert props["commodity"] in records[start]["meta"]["produces"], props
     else:
         assert end in targets(records[start], "supplies"), props
-        product, = targets(records[end], "uses")
+        product, = production_targets(records[end], "uses", records)
         assert product in targets(records[start], "manufactures"), props
         assert records[product]["value"] == props["commodity"] and end in targets(records[product], "used-by"), props
 
@@ -275,7 +283,7 @@ def check_microelectronics(features, countries, records, base):
         if "process-node-nm" in meta or "process_node_nm" in props:
             node = meta["process-node-nm"]
             assert node == [str(props["process_node_nm"])], props
-            for product in outputs + targets(record, "uses"):
+            for product in outputs + production_targets(record, "uses", records):
                 # Blank wafers are shared across process nodes.
                 product_meta = records[product]["meta"]
                 if product_meta["product-type"] != ["Silicon wafer"]:
@@ -283,9 +291,9 @@ def check_microelectronics(features, countries, records, base):
 
     for key, props in sites.items():
         record = records[key]
-        inputs = targets(record, "uses")
+        inputs = production_targets(record, "uses", records)
         suppliers = {makers[product] for product in inputs}
-        assert suppliers == set(props["supplier_ids"]) == set(targets(record, "supplied-by")), props
+        assert suppliers == set(props["supplier_ids"]) == set(production_targets(record, "supplied-by", records)), props
         for supplier in suppliers:
             assert key in targets(records[supplier], "supplies"), props
         recipients = targets(record, "supplies")

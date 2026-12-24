@@ -966,6 +966,14 @@
         {
           "dest-uuid": "15ad64dd-426a-5b96-b543-6b434ca9a91d",
           "type": "sees-in-snapshot"
+        },
+        {
+          "dest-uuid": "032e02bf-3882-5669-9256-af4e5eb3b425",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "7ff7e898-08b9-5a04-8fe4-416544c04b37",
+          "type": "uses"
         }
       ],
       "uuid": "b0711dfd-9692-5afb-a9c1-111f41f08914",
@@ -1190,5 +1198,5 @@
       "value": "Delta Port Interference Exercise"
     }
   ],
-  "version": 3
+  "version": 4
 }
