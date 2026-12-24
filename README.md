@@ -1,6 +1,6 @@
 # Synthetic Exercise World - A fictional dataset for cyber exercises and standards
 
-[Read online](https://misp.github.io/Synthetic-Exercise-World-Format/) · [Download PDF](https://misp.github.io/Synthetic-Exercise-World-Format/synthetic-exercise-world.pdf) · [Atlas](https://misp.github.io/Synthetic-Exercise-World-Format/geography/atlas.html) · [Pivotick](https://misp.github.io/Synthetic-Exercise-World-Format/relationships/pivotick.html) · [Explorer](https://misp.github.io/Synthetic-Exercise-World-Format/relationships/explorer.html) · [MISP exercises](#run-an-exercise-in-misp) · [World extensions](#world-extensions) · [Acknowledgements](acknowledgements/README.md)
+[Read online](https://misp.github.io/Synthetic-Exercise-World-Format/) · [Download PDF](https://misp.github.io/Synthetic-Exercise-World-Format/synthetic-exercise-world.pdf) · [Atlas](https://misp.github.io/Synthetic-Exercise-World-Format/geography/atlas.html) · [Pivotick](https://misp.github.io/Synthetic-Exercise-World-Format/relationships/pivotick.html) · [Explorer](https://misp.github.io/Synthetic-Exercise-World-Format/relationships/explorer.html) · [MISP exercises](#run-an-exercise-in-misp) · [World extensions](#world-extensions) · [Who uses Nacre?](#who-uses-the-synthetic-exercise-world-format) · [Acknowledgements](acknowledgements/README.md)
 
 **Nacre** is a fictional planet with 10 countries, 30 companies and 20 threat actors. Use it to run cyber threat intelligence (CTI) exercises, write examples for standards or test how tools exchange data. Teams can work from the same records without naming real victims or attributing incidents to real countries. [Why use a synthetic world?](why-nacre/README.md)
 
@@ -15,6 +15,7 @@ For a first exercise, try [Delta Port](misp-exercise/README.md). At 09:05 UTC, t
 | [NACRE-01 · Delta Port](misp-exercise/README.md) | Load the Galaxies, record the incident and write an assessment. Add a second team to test sharing. |
 | [NACRE-02 · Telecom defence](misp-exercise/telecom-defence.md) | Share URL and IP-port objects, test protections against synthetic traffic and retire a withdrawn indicator. |
 | [NACRE-03 · Invoice investigation](misp-exercise/invoice-investigation.md) | Investigate an invoice lure, distinguish object references from correlations and share an event extension with one restricted attribute. |
+| [BJ-17 · Basin Junction (MISP Book)](https://www.circl.lu/doc/misp/intrep/) | Compare dispatch and receipt reports by pump model and decide whether to close the consignment. |
 
 To design your own exercise, start with a [scenario idea](#scenario-ideas), choose the [countries](#country-index) involved and follow their [extension relationships](#extension-relationships). To use the records in another tool, see [Integrating the dataset](#integrating-the-dataset).
 
@@ -310,9 +311,15 @@ Each guide includes a tabletop case, a Galaxy definition and a cluster collectio
 | <a href="extensions/nuclear-arsenals/nuclear-arsenals-map.svg"><img src="extensions/nuclear-arsenals/nuclear-arsenals-map.svg" alt="Nacre map of national declaration status and published figures" width="240"></a> | **[Nuclear arsenal declarations](extensions/nuclear-arsenals/README.md)**<br>Ten fictional country records, an almanac index and a reporting exercise about the difference between zero and missing data. |
 | <a href="extensions/seismic/seismic-map.svg"><img src="extensions/seismic/seismic-map.svg" alt="Nacre map showing onshore and offshore faults, monitoring sites, Mount Vireth, and a simulated epicenter" width="240"></a> | **[Seismic hazards](extensions/seismic/README.md)**<br>Onshore and offshore faults, seven monitoring sites, Mount Vireth, and a coastal earthquake exercise. |
 
-## Community integrations
+## Who uses the Synthetic Exercise World Format?
 
-[Range42](https://github.com/range42) is integrating Nacre into its open-source cyber range for MISP labs, scenario manifests, reporting and exercise management. Follow [the project](https://github.com/range42/project_management/issues/106) and the work on the [catalog](https://github.com/range42/range42-catalog/pull/211) and [playbooks](https://github.com/range42/range42-playbooks/pull/151).
+The **MISP Book** adapts the Army extension’s [Supplies at Basin Junction](extensions/army/README.md#exercise-case--supplies-at-basin-junction) scenario in [Working with Intelligence Reports (INTREP)](https://www.circl.lu/doc/misp/intrep/). The chapter includes a downloadable MISP event for consignment BJ-17.
+
+### Community integrations
+
+- [MISP Galaxy](https://github.com/MISP/misp-galaxy/blob/main/clusters/exercise-world.json) publishes Nacre’s countries, companies and threat actors as the `exercise-world` cluster collection.
+- [MISP Objects](https://github.com/MISP/misp-objects/blob/main/relationships/README.md#infrastructure-and-exercise-relationships) includes relationship names from Nacre, such as `delivers-to` for a supply route and its destination depot.
+- [Range42](https://github.com/range42) is integrating Nacre into its open-source cyber range. The proposed [catalog update](https://github.com/range42/range42-catalog/pull/211) packages the Galaxy for MISP labs, and the [playbook update](https://github.com/range42/range42-playbooks/pull/151) links sample events to Nacre entities.
 
 ## HTML and PDF documentation
 

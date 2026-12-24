@@ -26,6 +26,8 @@ A flood closes the road used to dispatch a relief consignment from Basin Junctio
 
 **Facilitator check.** The Velkar Land Service handles the origin report. The Ilyndor Territorial Reserve confirms the receiving plan with Corridor Relief Depot. Keep the original consignment ID across the rail and road handoffs, and mark delivery complete when the depot acknowledges it.
 
+The MISP Book extends this scenario in [Working with Intelligence Reports (INTREP)](https://www.circl.lu/doc/misp/intrep/). Download the [BJ-17 event (JSON)](https://www.circl.lu/doc/misp/intrep/examples/nacre-bj-17.json) and compare the two reports. Velkar dispatched six drainage pumps, but the depot signed for five. Which model should the relief desk check? You can run the exercise without custom Galaxies or [attach the two services from the Army Galaxy](https://www.circl.lu/doc/misp/intrep/#add-nacres-army-galaxy-optional).
+
 ## MISP Galaxy
 
 Load the base Synthetic Exercise World and the linked records from [transport and logistics](../transport/README.md#misp-galaxy) and [civil and humanitarian services](../civil-humanitarian/README.md#misp-galaxy). Import the [Galaxy definition](galaxies/exercise-world-army.json) and [cluster collection](clusters/exercise-world-army.json) under type `exercise-world-army`.
