@@ -1,0 +1,336 @@
+{
+  "Event": {
+    "uuid": "f1420b36-ceef-4d56-9acd-3cbab4c849b2",
+    "info": "[EXERCISE] NACRE-04 · Who cleared Delta Port? H17 (worked)",
+    "date": "2025-02-08",
+    "distribution": "0",
+    "analysis": "1",
+    "threat_level_id": "4",
+    "published": false,
+    "Attribute": [
+      {
+        "uuid": "eb911379-2485-4d1f-9d66-0fc721cbbe34",
+        "category": "Other",
+        "type": "text",
+        "value": "PS-04-1 | 2025-02-07 08:00 UTC | Inkrelay, SR-04, display name Delta Dispatch | Notice H17 says Delta Port has reopened. The slip carries the Delta Dispatch name.",
+        "distribution": "0",
+        "to_ids": false,
+        "disable_correlation": true
+      },
+      {
+        "uuid": "72dd1c05-cd90-4497-8a01-c9b74a322fc1",
+        "category": "Other",
+        "type": "text",
+        "value": "PS-04-2 | 2025-02-07 10:00 UTC | Reedcast, SC-09, Fenn Ori shares PS-04-1 | Notice H17 says Delta Port has reopened. The slip carries the Delta Dispatch name.",
+        "distribution": "0",
+        "to_ids": false,
+        "disable_correlation": true
+      },
+      {
+        "uuid": "b3c01e90-92f5-43df-b0c6-64f08190ecf9",
+        "category": "Other",
+        "type": "text",
+        "value": "PS-04-3 | 2025-02-07 12:00 UTC | Inkrelay, SC-10, Kiri Vale asks about PS-04-1 | Can the port desk confirm a time? The copy I saw has no bulletin number.",
+        "distribution": "0",
+        "to_ids": false,
+        "disable_correlation": true
+      },
+      {
+        "uuid": "1cc7f381-91af-4f13-88fb-b92874e0810b",
+        "category": "Other",
+        "type": "text",
+        "value": "PS-04-4 | 2025-02-08 14:00 UTC | Tidefolio, SC-03, Ena Quill shares PS-04-2 | Notice H17 says Delta Port has reopened. The slip carries the Delta Dispatch name.",
+        "distribution": "0",
+        "to_ids": false,
+        "disable_correlation": true
+      },
+      {
+        "uuid": "391b20fb-3792-4dde-8f53-03f05a4700d6",
+        "category": "Other",
+        "type": "text",
+        "value": "SR-04 | 2025-02-09 | The wire desk rejects the account. Inkrelay confirms that the profile used the Delta Dispatch name without permission.",
+        "distribution": "0",
+        "to_ids": false,
+        "disable_correlation": true
+      },
+      {
+        "uuid": "04d6b7d3-dd56-4c05-971f-cb80f3a5400d",
+        "category": "Other",
+        "type": "text",
+        "value": "PS-04-5 | 2025-02-09 16:00 UTC | LumaLoop, SN-10, Delta Dispatch responds to PS-04-1 and PS-04-3 | Delta Dispatch issued no such slip. The reopening notice remains suspended.",
+        "distribution": "0",
+        "to_ids": false,
+        "disable_correlation": true
+      },
+      {
+        "uuid": "e2361ddd-5d4f-4c33-aeed-7de4fb3d3e41",
+        "category": "Other",
+        "type": "text",
+        "value": "PS-04-6 | 2025-02-10 18:00 UTC | Reedcast, SC-09, Fenn Ori shares PS-04-5 | Delta Dispatch issued no such slip. The reopening notice remains suspended.",
+        "distribution": "0",
+        "to_ids": false,
+        "disable_correlation": true
+      },
+      {
+        "uuid": "6588e0d3-97a6-43dc-8e4b-97c9d65e8daf",
+        "category": "Other",
+        "type": "text",
+        "value": "MR-07 | 2025-02-28 | A producer receives a supposed Junction FM transcript announcing cargo clearance. Receipt H17 appears in the margin.",
+        "distribution": "0",
+        "to_ids": false,
+        "disable_correlation": true
+      },
+      {
+        "uuid": "ab9b4c40-b65f-4caf-aadf-d639c6b8ea00",
+        "category": "Other",
+        "type": "text",
+        "value": "IR-009 | 2025-03-04 | Coral Index covers both the suspended port bulletin (INC-2025-0010, MR-04) and the diverted cargo enquiries (INC-2025-0021, MR-07) in one review.",
+        "distribution": "0",
+        "to_ids": false,
+        "disable_correlation": true
+      },
+      {
+        "uuid": "41a920e0-f6d6-4ccc-b8e6-a52bb89a15e2",
+        "category": "Other",
+        "type": "text",
+        "value": "LOG-04 | 2025-03-06 | MR-04: The Delta Dispatch issue log has no matching slip. The port desk confirms the notice was suspended.",
+        "distribution": "0",
+        "to_ids": false,
+        "disable_correlation": true
+      },
+      {
+        "uuid": "ff5cc1d6-0bd6-49d1-9ae1-83a21ff3105a",
+        "category": "Other",
+        "type": "text",
+        "value": "LOG-07 | 2025-03-06 | MR-07: The Junction FM recording contains no clearance. The freight desk confirms the announcement is false.",
+        "distribution": "0",
+        "to_ids": false,
+        "disable_correlation": true
+      },
+      {
+        "uuid": "3969645e-55fe-4abf-8ff9-cf4207ddf5ac",
+        "category": "Other",
+        "type": "text",
+        "value": "ORDER-H17 | 2025-03-06 | The paid distribution order covers both the false Delta Dispatch slip and the false Junction FM transcript.",
+        "distribution": "0",
+        "to_ids": false,
+        "disable_correlation": true
+      }
+    ],
+    "Note": [
+      {
+        "uuid": "fe0e889b-ff66-46ea-b27c-f18150747fc1",
+        "object_type": "Event",
+        "object_uuid": "f1420b36-ceef-4d56-9acd-3cbab4c849b2",
+        "authors": "Nacre news desk",
+        "created": "2025-02-08 15:00:00",
+        "modified": "2025-02-08 15:00:00",
+        "distribution": "0",
+        "note": "N1 | 8 February, 15:00 UTC | Draft for review. Three platforms independently confirm Delta Port has reopened. Send the all-clear to the dispatch desk."
+      },
+      {
+        "uuid": "1db49653-c799-479e-a187-958e9feb9d27",
+        "object_type": "Event",
+        "object_uuid": "f1420b36-ceef-4d56-9acd-3cbab4c849b2",
+        "authors": "Nacre news desk",
+        "created": "2025-02-10 19:00:00",
+        "modified": "2025-02-10 19:00:00",
+        "distribution": "0",
+        "note": "N2 | 10 February, 19:00 UTC | Withhold the all-clear. Three appearances trace to one post from a profile using the wire name without permission. The newsroom says the notice remains suspended. Fenn shared the correction. No Tidefolio correction appears in the six PN-04 posts checked through this cutoff. Readership and actual port operations remain unknown."
+      },
+      {
+        "uuid": "ad801087-784d-48c3-8727-5a9ef249ddcb",
+        "object_type": "Event",
+        "object_uuid": "f1420b36-ceef-4d56-9acd-3cbab4c849b2",
+        "authors": "Nacre news desk",
+        "created": "2025-03-06 21:00:00",
+        "modified": "2025-03-06 21:00:00",
+        "distribution": "0",
+        "note": "N3 | 6 March, 21:00 UTC | Both desks reject the clearances. One paid order covers both forgeries, supporting coordinated distribution under MD-01, Borrowed Seal. IR-009 is one common report. Seek platform placement records before linking specific accounts. Operator, audience response and effect remain unknown."
+      }
+    ],
+    "Opinion": [
+      {
+        "uuid": "5cef5ba2-66eb-43fe-b40b-f464bb1b49f1",
+        "object_type": "Note",
+        "object_uuid": "fe0e889b-ff66-46ea-b27c-f18150747fc1",
+        "authors": "Nacre review desk",
+        "created": "2025-02-08 15:10:00",
+        "modified": "2025-02-08 15:10:00",
+        "distribution": "0",
+        "opinion": 10,
+        "comment": "PS-04-4 copies PS-04-2, which copies PS-04-1. Kiri asks for a bulletin number. Hold the all-clear until the port desk confirms it."
+      }
+    ],
+    "Relationship": [
+      {
+        "uuid": "6b0cd522-3b4e-454a-898f-e3cea8cd4660",
+        "object_type": "Note",
+        "object_uuid": "1db49653-c799-479e-a187-958e9feb9d27",
+        "authors": "Nacre news desk",
+        "created": "2025-02-10 19:00:00",
+        "modified": "2025-02-10 19:00:00",
+        "distribution": "0",
+        "relationship_type": "supersedes",
+        "related_object_uuid": "fe0e889b-ff66-46ea-b27c-f18150747fc1",
+        "related_object_type": "Note"
+      },
+      {
+        "uuid": "0fa63da6-0ea2-44a4-a990-76dfcac44927",
+        "object_type": "Note",
+        "object_uuid": "1db49653-c799-479e-a187-958e9feb9d27",
+        "authors": "Nacre news desk",
+        "created": "2025-02-10 19:00:00",
+        "modified": "2025-02-10 19:00:00",
+        "distribution": "0",
+        "relationship_type": "supported-by",
+        "related_object_uuid": "eb911379-2485-4d1f-9d66-0fc721cbbe34",
+        "related_object_type": "Attribute"
+      },
+      {
+        "uuid": "787a13ca-4ffe-4fe9-b5da-c1d016aaeb42",
+        "object_type": "Note",
+        "object_uuid": "1db49653-c799-479e-a187-958e9feb9d27",
+        "authors": "Nacre news desk",
+        "created": "2025-02-10 19:00:00",
+        "modified": "2025-02-10 19:00:00",
+        "distribution": "0",
+        "relationship_type": "supported-by",
+        "related_object_uuid": "72dd1c05-cd90-4497-8a01-c9b74a322fc1",
+        "related_object_type": "Attribute"
+      },
+      {
+        "uuid": "82badcec-3913-4f34-8a00-ed15f85a98a0",
+        "object_type": "Note",
+        "object_uuid": "1db49653-c799-479e-a187-958e9feb9d27",
+        "authors": "Nacre news desk",
+        "created": "2025-02-10 19:00:00",
+        "modified": "2025-02-10 19:00:00",
+        "distribution": "0",
+        "relationship_type": "supported-by",
+        "related_object_uuid": "1cc7f381-91af-4f13-88fb-b92874e0810b",
+        "related_object_type": "Attribute"
+      },
+      {
+        "uuid": "a37eb0e3-8659-4a92-bcc6-4949351fc1b1",
+        "object_type": "Note",
+        "object_uuid": "1db49653-c799-479e-a187-958e9feb9d27",
+        "authors": "Nacre news desk",
+        "created": "2025-02-10 19:00:00",
+        "modified": "2025-02-10 19:00:00",
+        "distribution": "0",
+        "relationship_type": "supported-by",
+        "related_object_uuid": "391b20fb-3792-4dde-8f53-03f05a4700d6",
+        "related_object_type": "Attribute"
+      },
+      {
+        "uuid": "a1a04c33-dff3-45ce-8569-b51a7ef3773f",
+        "object_type": "Note",
+        "object_uuid": "1db49653-c799-479e-a187-958e9feb9d27",
+        "authors": "Nacre news desk",
+        "created": "2025-02-10 19:00:00",
+        "modified": "2025-02-10 19:00:00",
+        "distribution": "0",
+        "relationship_type": "supported-by",
+        "related_object_uuid": "04d6b7d3-dd56-4c05-971f-cb80f3a5400d",
+        "related_object_type": "Attribute"
+      },
+      {
+        "uuid": "898d0a49-fb47-491b-bb55-ce8950bc6b3f",
+        "object_type": "Note",
+        "object_uuid": "1db49653-c799-479e-a187-958e9feb9d27",
+        "authors": "Nacre news desk",
+        "created": "2025-02-10 19:00:00",
+        "modified": "2025-02-10 19:00:00",
+        "distribution": "0",
+        "relationship_type": "supported-by",
+        "related_object_uuid": "e2361ddd-5d4f-4c33-aeed-7de4fb3d3e41",
+        "related_object_type": "Attribute"
+      },
+      {
+        "uuid": "b6e05cdf-9c7a-4736-b3cb-c55ef774b970",
+        "object_type": "Note",
+        "object_uuid": "1db49653-c799-479e-a187-958e9feb9d27",
+        "authors": "Nacre news desk",
+        "created": "2025-02-10 19:00:00",
+        "modified": "2025-02-10 19:00:00",
+        "distribution": "0",
+        "relationship_type": "cites",
+        "related_object_uuid": "b3c01e90-92f5-43df-b0c6-64f08190ecf9",
+        "related_object_type": "Attribute"
+      },
+      {
+        "uuid": "adda98f4-a138-453b-b3fd-c91e501f3ce7",
+        "object_type": "Note",
+        "object_uuid": "ad801087-784d-48c3-8727-5a9ef249ddcb",
+        "authors": "Nacre news desk",
+        "created": "2025-03-06 21:00:00",
+        "modified": "2025-03-06 21:00:00",
+        "distribution": "0",
+        "relationship_type": "cites",
+        "related_object_uuid": "1db49653-c799-479e-a187-958e9feb9d27",
+        "related_object_type": "Note"
+      },
+      {
+        "uuid": "e5a64729-e4f8-43e9-b943-7d017d13e964",
+        "object_type": "Note",
+        "object_uuid": "ad801087-784d-48c3-8727-5a9ef249ddcb",
+        "authors": "Nacre news desk",
+        "created": "2025-03-06 21:00:00",
+        "modified": "2025-03-06 21:00:00",
+        "distribution": "0",
+        "relationship_type": "supported-by",
+        "related_object_uuid": "41a920e0-f6d6-4ccc-b8e6-a52bb89a15e2",
+        "related_object_type": "Attribute"
+      },
+      {
+        "uuid": "a8ed86b0-4146-48a0-ade0-dc2dbc148752",
+        "object_type": "Note",
+        "object_uuid": "ad801087-784d-48c3-8727-5a9ef249ddcb",
+        "authors": "Nacre news desk",
+        "created": "2025-03-06 21:00:00",
+        "modified": "2025-03-06 21:00:00",
+        "distribution": "0",
+        "relationship_type": "supported-by",
+        "related_object_uuid": "ff5cc1d6-0bd6-49d1-9ae1-83a21ff3105a",
+        "related_object_type": "Attribute"
+      },
+      {
+        "uuid": "b9ceba5b-2082-43e6-9a5c-4609c514ad86",
+        "object_type": "Note",
+        "object_uuid": "ad801087-784d-48c3-8727-5a9ef249ddcb",
+        "authors": "Nacre news desk",
+        "created": "2025-03-06 21:00:00",
+        "modified": "2025-03-06 21:00:00",
+        "distribution": "0",
+        "relationship_type": "supported-by",
+        "related_object_uuid": "3969645e-55fe-4abf-8ff9-cf4207ddf5ac",
+        "related_object_type": "Attribute"
+      },
+      {
+        "uuid": "f518d42d-580c-45e4-bc1e-eb17804f361d",
+        "object_type": "Note",
+        "object_uuid": "ad801087-784d-48c3-8727-5a9ef249ddcb",
+        "authors": "Nacre news desk",
+        "created": "2025-03-06 21:00:00",
+        "modified": "2025-03-06 21:00:00",
+        "distribution": "0",
+        "relationship_type": "cites",
+        "related_object_uuid": "6588e0d3-97a6-43dc-8e4b-97c9d65e8daf",
+        "related_object_type": "Attribute"
+      },
+      {
+        "uuid": "62ed677a-323e-4864-ab56-63271a760a56",
+        "object_type": "Note",
+        "object_uuid": "ad801087-784d-48c3-8727-5a9ef249ddcb",
+        "authors": "Nacre news desk",
+        "created": "2025-03-06 21:00:00",
+        "modified": "2025-03-06 21:00:00",
+        "distribution": "0",
+        "relationship_type": "cites",
+        "related_object_uuid": "ab9b4c40-b65f-4caf-aadf-d639c6b8ea00",
+        "related_object_type": "Attribute"
+      }
+    ]
+  }
+}

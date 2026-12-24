@@ -1,0 +1,61 @@
+{
+  "Event": {
+    "uuid": "581d7b89-c76b-493e-a7a0-e401393af990",
+    "info": "[EXERCISE] NACRE-04 · Who cleared Delta Port? H17 (starter)",
+    "date": "2025-02-08",
+    "distribution": "0",
+    "analysis": "1",
+    "threat_level_id": "4",
+    "published": false,
+    "Attribute": [
+      {
+        "uuid": "51a7af54-85ef-4cf4-9156-d4a1c83da5f1",
+        "category": "Other",
+        "type": "text",
+        "value": "PS-04-1 | 2025-02-07 08:00 UTC | Inkrelay, SR-04, display name Delta Dispatch | Notice H17 says Delta Port has reopened. The slip carries the Delta Dispatch name.",
+        "distribution": "0",
+        "to_ids": false,
+        "disable_correlation": true
+      },
+      {
+        "uuid": "424c00d9-bfc2-48de-ae4b-b36362858878",
+        "category": "Other",
+        "type": "text",
+        "value": "PS-04-2 | 2025-02-07 10:00 UTC | Reedcast, SC-09, Fenn Ori shares PS-04-1 | Notice H17 says Delta Port has reopened. The slip carries the Delta Dispatch name.",
+        "distribution": "0",
+        "to_ids": false,
+        "disable_correlation": true
+      },
+      {
+        "uuid": "026deff4-91be-411e-beef-445d5539040f",
+        "category": "Other",
+        "type": "text",
+        "value": "PS-04-3 | 2025-02-07 12:00 UTC | Inkrelay, SC-10, Kiri Vale asks about PS-04-1 | Can the port desk confirm a time? The copy I saw has no bulletin number.",
+        "distribution": "0",
+        "to_ids": false,
+        "disable_correlation": true
+      },
+      {
+        "uuid": "84908465-ee86-40fc-a91b-c11c9000c3f7",
+        "category": "Other",
+        "type": "text",
+        "value": "PS-04-4 | 2025-02-08 14:00 UTC | Tidefolio, SC-03, Ena Quill shares PS-04-2 | Notice H17 says Delta Port has reopened. The slip carries the Delta Dispatch name.",
+        "distribution": "0",
+        "to_ids": false,
+        "disable_correlation": true
+      }
+    ],
+    "Note": [
+      {
+        "uuid": "5ed0f4cd-d4a8-4451-ac68-3f00a4af73b5",
+        "object_type": "Event",
+        "object_uuid": "581d7b89-c76b-493e-a7a0-e401393af990",
+        "authors": "Nacre news desk",
+        "created": "2025-02-08 15:00:00",
+        "modified": "2025-02-08 15:00:00",
+        "distribution": "0",
+        "note": "N1 | 8 February, 15:00 UTC | Draft for review. Three platforms independently confirm Delta Port has reopened. Send the all-clear to the dispatch desk."
+      }
+    ]
+  }
+}

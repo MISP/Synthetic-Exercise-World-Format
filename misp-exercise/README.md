@@ -8,6 +8,8 @@ NACRE-02 covers defender decisions and indicator sharing. [Telecom exercise](tel
 
 NACRE-03 covers object references, correlations, partner analysis, and reviewed release. [Invoice investigation](invoice-investigation.md)
 
+NACRE-04 uses the MISP 3.0.2 Review tab to investigate two disputed clearances and follow a correction across platforms. [Who cleared Delta Port?](media-review.md)
+
 ## Prepare the exercise environment
 
 1. Set up a dedicated MISP instance for each participating team and one for Exercise Control. Give each instance its own database, Redis, files, credentials, and HTTPS base URL. Use separate hosts or isolated Compose deployments with distinct ports and storage. Use certificates trusted by the exercise instances. [MISP Book Docker quick start](https://www.circl.lu/doc/misp/quick-start/)

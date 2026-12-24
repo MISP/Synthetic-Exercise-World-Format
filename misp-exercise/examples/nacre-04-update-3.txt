@@ -1,0 +1,10 @@
+NACRE-04  /  Delta Port desk  /  6 March 2025 UTC
+Fictional training material. Keep inside the exercise.
+
+LOG-04 | 2025-03-06 | MR-04: The Delta Dispatch issue log has no matching slip. The port desk confirms the notice was suspended.
+
+LOG-07 | 2025-03-06 | MR-07: The Junction FM recording contains no clearance. The freight desk confirms the announcement is false.
+
+ORDER-H17 | 2025-03-06 | The paid distribution order covers both the false Delta Dispatch slip and the false Junction FM transcript.
+
+Which record connects the two notices? What remains unknown about the accounts and audience?
