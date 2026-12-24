@@ -107,3 +107,39 @@ class PoliticalMapTests(unittest.TestCase):
                 crossings = sum(validate.segments_intersect(a, b, c, d)
                                 for a, b in zip(points, points[1:]) for c, d in coast)
                 self.assertEqual(crossings, 2 if mode == "sea" else 0)
+
+
+class RareMaterialsTests(unittest.TestCase):
+    def setUp(self):
+        atlas = validate.load(validate.HERE / "nacre.geojson")
+        self.features = {f["id"]: f for f in atlas["features"]}
+        self.countries = {f["properties"]["country"]: f for f in atlas["features"]
+                          if f["properties"]["kind"] == "country"}
+        cluster = validate.ROOT / "extensions/rare-materials/clusters/exercise-world-rare-materials.json"
+        self.records = {r["uuid"]: r for r in validate.load(cluster)["values"]}
+
+    def check(self):
+        validate.check_rare_materials(self.features, self.countries, self.records)
+
+    def test_shared_customer(self):
+        self.check()
+        campus = next(key for key, f in self.features.items()
+                      if f["properties"]["name"] == "Delta Cloud Campus")
+        suppliers = {r["meta"]["material"][0] for r in self.records.values()
+                     if campus in validate.targets(r, "supplies")}
+        self.assertEqual(suppliers, {"Lithium", "Germanium"})
+
+    def test_product_and_site_must_agree_on_customers(self):
+        packs = next(r for r in self.records.values() if r["value"] == "Reedbank backup battery packs")
+        packs["related"].remove(next(edge for edge in packs["related"] if edge["type"] == "used-by"))
+        with self.assertRaises(AssertionError):
+            self.check()
+
+    def test_wrong_freight_corridor(self):
+        # Change both sources to a real freight route with the wrong terminals.
+        site = next(r for r in self.records.values() if r["value"] == "Windpath Refinery")
+        route = next(key for key, f in self.features.items() if f["properties"].get("route_id") == "D03")
+        self.features[site["uuid"]]["properties"]["corridor_id"] = route
+        next(e for e in site["related"] if e["type"] == "uses-transport-route")["dest-uuid"] = route
+        with self.assertRaises(AssertionError):
+            self.check()

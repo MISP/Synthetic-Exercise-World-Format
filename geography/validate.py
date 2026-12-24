@@ -24,7 +24,7 @@ NON_GEOGRAPHIC = {
     "social-platform", "influencer", "registered-account", "reviewed-account",
     "media-outlet", "media-review", "disinformation-campaign",
     "almanac-edition", "aircraft-type", "facility-company", "fictional-ethnicity", "fictional-religion",
-    "chemical-product", "chemical-tanker", "drug-product", "illicit-drug-producer",
+    "rare-material-product", "chemical-product", "chemical-tanker", "drug-product", "illicit-drug-producer",
     "microelectronics-product", "military-aircraft-type", "navigation-coverage-snapshot", "navigation-interference-exercise",
     "threat-actor-profile", "threat-actor-campaign", "cyber-incident",
     "malware-family", "exercise-tool", "surveillance-vendor",
@@ -308,6 +308,67 @@ def check_microelectronics(features, countries, records, base):
                        for dest in recipients for terminal in targets(records[dest], "stages-supplies-via")), props
 
 
+def check_rare_materials(features, countries, records):
+    sites = {key: f["properties"] for key, f in features.items()
+             if f["properties"]["layer"] == "rare-materials"}
+    services = (
+        ("power_id", "draws-power-from", "distribution-area"),
+        ("water_id", "receives-water-from", "water-distribution-district"),
+        ("telecom_id", "uses-telecom-provider", "telecom-operator"),
+        ("terminal_id", "stages-supplies-via", "transport-terminal"),
+    )
+    districts = {f["properties"]["country"] for f in features.values()
+                 if f["properties"]["kind"] == "water-distribution-district"}
+    for key, props in sites.items():
+        record = records[key]
+        meta = record["meta"]
+        country = props["country"]
+        assert props["name"] == record["value"] and country == meta["country"], props
+        assert targets(record, "located-in") == [countries[country]["id"]], props
+        assert meta["facility-id"] == [props["map_id"]], props
+        assert meta["facility-type"] == [props["facility_type"]], props
+        operator, = targets(record, "operated-by")
+        assert [records[operator]["value"]] == meta["operator"] == [props["operator"]], props
+        assert key in targets(records[operator], "operator-of"), props
+        for field, role, kind in services:
+            expected = [props[field]] if field in props else []
+            assert targets(record, role) == expected, props
+            if not expected:
+                assert field == "water_id" and country not in districts, props
+                continue
+            service = features[props[field]]["properties"]
+            assert service["kind"] == kind and service["country"] == country, props
+
+        # A delivery has two views, the site contract and the product's users.
+        product, = targets(record, "manufactures")
+        output = records[product]
+        assert output["meta"]["entity-type"] == ["rare-material-product"], props
+        assert output["meta"]["material"] == meta["material"] == [props["material"]], props
+        assert targets(output, "manufactured-by") == [key], props
+        assert [output["value"]] == meta["product"] == props["products"], props
+        recipients = set(props["recipient_ids"])
+        assert recipients and recipients == set(targets(record, "supplies")) == set(targets(output, "used-by")), props
+        assert set(props["supplier_ids"]) == set(targets(record, "supplied-by")), props
+        inputs = [p for src in props["supplier_ids"] for p in targets(records[src], "manufactures")]
+        assert set(inputs) == set(targets(record, "uses")), props
+        for src in props["supplier_ids"]:
+            assert key in sites[src]["recipient_ids"] and sites[src]["material"] == props["material"], props
+        for dest in recipients:
+            if dest in sites:
+                assert key in sites[dest]["supplier_ids"], props
+            else:
+                assert features[dest]["geometry"]["type"] == "Point", props
+
+        # Only the inter-country leg between two materials sites has a booked route.
+        transfers = [sites[d] for d in recipients if d in sites and sites[d]["country"] != country]
+        assert ("corridor_id" in props) == bool(transfers), props
+        assert targets(record, "uses-transport-route") == ([props["corridor_id"]] if transfers else []), props
+        for buyer in transfers:
+            route = features[props["corridor_id"]]["properties"]
+            assert route["layer"] == "transport" and "freight" in route["services"], props
+            assert set(route["endpoint_ids"]) == {props["terminal_id"], buyer["terminal_id"]}, props
+
+
 def check_seismic(feature, countries, features, records):
     props = feature["properties"]
     record = records[feature["id"]]
@@ -501,6 +562,7 @@ def main():
             ], entry
 
     base = load(args.base_cluster or ROOT / "relationships" / "base.json")
+    check_rare_materials(features, countries, records)
     check_microelectronics(features, countries, records, {r["uuid"]: r["value"] for r in base["values"]})
 
     capitals = {}

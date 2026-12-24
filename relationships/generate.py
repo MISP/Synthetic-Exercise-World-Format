@@ -56,7 +56,7 @@ INVERSES = {
     "monitors": "observed-by",
 }
 INVERSES.update({b: a for a, b in INVERSES.items()})
-# Check these roles within the chemical industry and microelectronics catalogues.
+# Check these roles within the industrial product catalogues.
 PRODUCT_INVERSES = {
     "manufactures": "manufactured-by",
     "manufactured-by": "manufactures",
@@ -1561,7 +1561,8 @@ def audit(root, base_path, attack_path=HERE / "attack.json"):
         if group != destination:
             continue
         inverse = INVERSES.get(role)
-        if group in {"exercise-world-microelectronics", "exercise-world-chemical-industry"}:
+        if group in {"exercise-world-microelectronics", "exercise-world-chemical-industry",
+                     "exercise-world-rare-materials"}:
             inverse = PRODUCT_INVERSES.get(role, inverse)
         if inverse and (dst, inverse, src) not in edges:
             errors.append(f"{context}: {role} → {dst} missing reverse {inverse}")

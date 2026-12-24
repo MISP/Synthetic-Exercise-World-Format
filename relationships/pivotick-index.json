@@ -124,6 +124,10 @@
       "name": "Oil refining",
       "url": "../extensions/oil-refining/clusters/exercise-world-oil-refining.json"
     },
+    "exercise-world-rare-materials": {
+      "name": "Rare materials",
+      "url": "../extensions/rare-materials/clusters/exercise-world-rare-materials.json"
+    },
     "exercise-world-response-teams": {
       "name": "Response teams",
       "url": "../extensions/response-teams/clusters/exercise-world-response-teams.json"
@@ -185,6 +189,6 @@
       "url": "attack.json"
     }
   },
-  "records": 1595,
-  "relationships": 10296
+  "records": 1644,
+  "relationships": 10601
 }

@@ -85,6 +85,9 @@ class RelationshipTests(unittest.TestCase):
     def test_chemical_industry_product_links(self):
         self.check_product_links("chemical-industry")
 
+    def test_rare_material_product_links(self):
+        self.check_product_links("rare-materials")
+
     def check_product_links(self, slug):
         self.add_group(slug, 40, [])
         path = next((self.root / "extensions" / slug / "clusters").glob("*.json"))
