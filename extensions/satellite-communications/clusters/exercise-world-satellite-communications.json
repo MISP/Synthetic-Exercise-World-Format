@@ -581,6 +581,14 @@
         {
           "dest-uuid": "118dc29b-9f44-5a23-8626-ebaeac6a7556",
           "type": "terminates"
+        },
+        {
+          "dest-uuid": "032e02bf-3882-5669-9256-af4e5eb3b425",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "7ff7e898-08b9-5a04-8fe4-416544c04b37",
+          "type": "uses"
         }
       ],
       "uuid": "8b0b1eeb-13f3-54af-a3b0-0ca1283a7b49",
@@ -631,6 +639,14 @@
         {
           "dest-uuid": "dd6ed717-6eb6-57f1-8a66-bf28e9708b66",
           "type": "terminates"
+        },
+        {
+          "dest-uuid": "2ea2245c-8215-5c83-82bf-6b8d76d835cc",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "18041d19-cd93-5253-b711-a9660e706442",
+          "type": "uses"
         }
       ],
       "uuid": "c81861c0-d4d5-574b-907b-cb0bd5a4771e",
@@ -1411,5 +1427,5 @@
       "value": "Swift L2–L4 Crosslink"
     }
   ],
-  "version": 3
+  "version": 4
 }

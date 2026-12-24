@@ -61,6 +61,8 @@ Brinax is delivering 26 units of treated water over W03. The W02 mutual-aid tie 
 
 Load the base world and the [water supply](../water-supply/README.md#misp-galaxy), [electricity](../electricity/README.md#misp-galaxy), [telecom](../telecom/README.md#misp-galaxy), and [transport](../transport/README.md#misp-galaxy) Galaxy files. Then import the [Galaxy definition](galaxies/exercise-world-civil-humanitarian.json) and [cluster collection](clusters/exercise-world-civil-humanitarian.json) for galaxy type `exercise-world-civil-humanitarian`.
 
+Delta General Hospital buys Reedbank backup battery packs. Follow `uses` to the packs and `supplied-by` to Reedbank Battery Works in the [lithium supply chain](../rare-materials/README.md#misp-galaxy).
+
 | `meta.entity-type` | Relationships |
 |---|---|
 | `civil-humanitarian-facility` | `located-in` points to a base country. `receives-water-from`, `draws-power-from`, and `uses-telecom-provider` point to the respective utility records. `stages-supplies-via` links a relief facility to its transport terminal. |

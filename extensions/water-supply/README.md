@@ -43,6 +43,8 @@ Neruva has 36 units of priority demand and normally uses 80 units during the sam
 
 Load the base Synthetic Exercise World and the [electricity Galaxy files](../electricity/README.md#misp-galaxy), then import the water supply [Galaxy definition](galaxies/exercise-world-water-supply.json) and [cluster collection](clusters/exercise-world-water-supply.json). Use galaxy type `exercise-world-water-supply`.
 
+Corridor Waterworks buys Crossfield permanent magnet sets. Tidegate Desalination Plant buys Waystone ceramic pump seals. For these [equipment purchases](../rare-materials/README.md#misp-galaxy), `uses` identifies the component and `supplied-by` identifies the plant. Districts link to their materials customers through `supplies-water-to`.
+
 | `meta.entity-type` | Relationships |
 |---|---|
 | `water-source` | `supplies-raw-water-to` identifies the treatment plant. |

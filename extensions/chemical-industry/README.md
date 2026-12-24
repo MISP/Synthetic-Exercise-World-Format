@@ -46,6 +46,8 @@ Delta Port’s dispatch board shows “tanker delivered” without a route ID. S
 
 Import the [Galaxy definition](galaxies/exercise-world-chemical-industry.json) and [cluster collection](clusters/exercise-world-chemical-industry.json) under type `exercise-world-chemical-industry`. The 20 records cover six plants, seven products, six deliveries and one vessel. The vessel has no fixed position.
 
+Delta Polymer Works uses Basin platinum temperature probes and Sound Lubricants uses Waystone ceramic pump seals. Each [equipment purchase](../rare-materials/README.md#misp-galaxy) links to the component through `uses` and to its plant through `supplied-by`. These purchases are separate from bulk chemical deliveries.
+
 Load the [pinned base world](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json) for countries. Import both this collection and [oil refining](../oil-refining/README.md#misp-galaxy) to resolve the refinery links in both directions. The other linked collections are [transport](../transport/README.md#misp-galaxy), [electricity](../electricity/README.md#misp-galaxy), [water supply](../water-supply/README.md#misp-galaxy), [agriculture](../agriculture/README.md#misp-galaxy), [microelectronics](../microelectronics/README.md#misp-galaxy) and [licit drug production](../licit-drugs/README.md#misp-galaxy).
 
 | Relationship | Meaning |

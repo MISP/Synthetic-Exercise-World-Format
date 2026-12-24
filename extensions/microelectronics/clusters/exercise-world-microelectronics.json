@@ -1082,6 +1082,14 @@
         {
           "dest-uuid": "0dbdda68-7b32-5cd8-866f-298ec948c46f",
           "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "cd990358-eac6-5086-a154-50bb21a19420",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "8ffb7acb-ad9c-56b4-a8b8-a270d3aaa018",
+          "type": "uses"
         }
       ],
       "uuid": "661ea6a0-fdf5-5cea-8970-bf49bc7e8c7b",
@@ -1154,6 +1162,14 @@
         {
           "dest-uuid": "7f57b5b3-9eef-5e32-a3a8-1f0879612e9b",
           "type": "uses-transport-route"
+        },
+        {
+          "dest-uuid": "cd990358-eac6-5086-a154-50bb21a19420",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "8ffb7acb-ad9c-56b4-a8b8-a270d3aaa018",
+          "type": "uses"
         }
       ],
       "uuid": "eae9ccf9-785c-5df2-b2d6-fe51bc501072",
@@ -1769,6 +1785,14 @@
         {
           "dest-uuid": "2e249902-72e4-5619-8309-a7dc01a77897",
           "type": "uses-transport-route"
+        },
+        {
+          "dest-uuid": "cd990358-eac6-5086-a154-50bb21a19420",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "8ffb7acb-ad9c-56b4-a8b8-a270d3aaa018",
+          "type": "uses"
         }
       ],
       "uuid": "ea68922a-a470-522a-8010-bc59974b898d",
@@ -2580,5 +2604,5 @@
       "value": "Prism G2 graphics card"
     }
   ],
-  "version": 2
+  "version": 3
 }

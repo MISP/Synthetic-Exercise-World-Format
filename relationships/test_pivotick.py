@@ -62,7 +62,9 @@ class PivotickTests(unittest.TestCase):
             self.assertEqual(Counter((e["from"], e["data"]["label"], e["to"]) for e in data["edges"]), edges)
             page.check("#geo")
             mapped = json.loads(download("json"))
-            self.assertEqual(sum("atlas" in n["data"] for n in mapped["nodes"]), 386)
+            atlas = json.loads((here.parent / "geography/nacre.geojson").read_text())
+            self.assertEqual({n["id"] for n in mapped["nodes"] if "atlas" in n["data"]},
+                             {f["id"] for f in atlas["features"]})
             self.assertTrue(any(e["data"]["layer"] == "Atlas" for e in mapped["edges"]))
 
             # The atlas-only collection is derived from GeoJSON and has no cluster URL.

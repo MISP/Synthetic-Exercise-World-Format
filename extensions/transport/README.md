@@ -60,6 +60,8 @@ The next Brinax passenger ferry (S03) and its connecting coaches (D07) each have
 
 Load the base Synthetic Exercise World galaxy and cluster collection first, then import the transport [Galaxy definition](galaxies/exercise-world-transport.json) and [cluster collection](clusters/exercise-world-transport.json). Use galaxy type `exercise-world-transport`.
 
+For [rare materials freight](../rare-materials/README.md#misp-galaxy), follow `stages-supplies-for` from a terminal to its sites and `carries-freight-for` from a corridor to the processor that booked it. Steppe Yard and Sound Harbor also identify Riverlight Panel Works through `supplied-by` and its display panels through `uses`.
+
 Terminals use `meta.freight-modes` and `meta.passenger-modes` to describe the modes available for each service. Each terminal is `located-in` a base country by UUID and `terminates` its routes. Routes use `meta.route-id`, `meta.transport-mode`, `meta.services`, and `meta.vehicle-service`, and each is `terminated-by` two terminal UUIDs. To build an itinerary, filter routes by the service, then join routes at terminals that support the relevant mode changes.
 
 The country UUIDs were verified against [MISP Galaxy revision `779b780`](https://github.com/MISP/misp-galaxy/blob/779b780a13f67288d9b1a031b064fb140cdacaae/clusters/exercise-world.json).

@@ -46,6 +46,14 @@
         {
           "dest-uuid": "5fa49288-f52c-508f-aec5-3f18478a6454",
           "type": "terminates"
+        },
+        {
+          "dest-uuid": "01d23f77-17e9-505e-88e1-81d77d4a71cb",
+          "type": "stages-supplies-for"
+        },
+        {
+          "dest-uuid": "09c8b72e-8fe0-5d20-bcbb-ccaf27de34dd",
+          "type": "stages-supplies-for"
         }
       ],
       "uuid": "e0f89568-0d0e-5036-b6bd-d764e9e30055",
@@ -102,6 +110,18 @@
         {
           "dest-uuid": "82562067-cabc-5744-a6f1-3532f2dbd5d0",
           "type": "terminates"
+        },
+        {
+          "dest-uuid": "45dbdd0b-0e06-52ee-be39-d4297cafecb7",
+          "type": "stages-supplies-for"
+        },
+        {
+          "dest-uuid": "41e850f5-3a7f-505d-8b93-6216dc27ead7",
+          "type": "stages-supplies-for"
+        },
+        {
+          "dest-uuid": "fa096988-b836-5e6b-bef5-25eb822d85c1",
+          "type": "stages-supplies-for"
         }
       ],
       "uuid": "4a93ab65-0a43-5658-9486-b9afa7ce4533",
@@ -157,6 +177,14 @@
         {
           "dest-uuid": "82562067-cabc-5744-a6f1-3532f2dbd5d0",
           "type": "terminates"
+        },
+        {
+          "dest-uuid": "1dd2e418-7842-536f-9e79-969e3384ed72",
+          "type": "stages-supplies-for"
+        },
+        {
+          "dest-uuid": "e9d21079-865d-539a-ba79-5bb2ddfdd803",
+          "type": "stages-supplies-for"
         }
       ],
       "uuid": "f050ac0f-b398-5408-b0c1-e183e7433248",
@@ -207,6 +235,22 @@
         {
           "dest-uuid": "62e1e333-57d8-5135-983c-3599755f5ffe",
           "type": "terminates"
+        },
+        {
+          "dest-uuid": "52afb8f1-1816-501c-86f5-a7cf521879ed",
+          "type": "stages-supplies-for"
+        },
+        {
+          "dest-uuid": "c23d57e7-d7b7-5a33-8205-e709d617ce38",
+          "type": "stages-supplies-for"
+        },
+        {
+          "dest-uuid": "9e2ca548-13d5-58c1-96de-c481d6988857",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "6168db11-2e14-50c1-a207-b2b771fe2a34",
+          "type": "uses"
         }
       ],
       "uuid": "bf7e40db-7e91-5671-8a6e-af8e49c7d32d",
@@ -253,6 +297,22 @@
         {
           "dest-uuid": "2bf5584a-0f40-5258-b8a7-b9fb9250788d",
           "type": "terminates"
+        },
+        {
+          "dest-uuid": "23d23bf1-65cc-53ed-9b67-532a64b95454",
+          "type": "stages-supplies-for"
+        },
+        {
+          "dest-uuid": "9c1699d2-d2ab-56d7-a05b-ed891c69cd67",
+          "type": "stages-supplies-for"
+        },
+        {
+          "dest-uuid": "9e2ca548-13d5-58c1-96de-c481d6988857",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "6168db11-2e14-50c1-a207-b2b771fe2a34",
+          "type": "uses"
         }
       ],
       "uuid": "f0c047c4-b145-59cc-83f8-f2e15a7cb74d",
@@ -309,6 +369,18 @@
         {
           "dest-uuid": "2e249902-72e4-5619-8309-a7dc01a77897",
           "type": "terminates"
+        },
+        {
+          "dest-uuid": "1dd7cafb-edca-58e4-a4ee-cb093a23076f",
+          "type": "stages-supplies-for"
+        },
+        {
+          "dest-uuid": "cd990358-eac6-5086-a154-50bb21a19420",
+          "type": "stages-supplies-for"
+        },
+        {
+          "dest-uuid": "91040f2a-2c1c-596e-8496-388641a2d995",
+          "type": "stages-supplies-for"
         }
       ],
       "uuid": "0dbdda68-7b32-5cd8-866f-298ec948c46f",
@@ -367,6 +439,14 @@
         {
           "dest-uuid": "567cca8f-c3f5-58ab-be55-71b4cc0493d7",
           "type": "terminates"
+        },
+        {
+          "dest-uuid": "032e02bf-3882-5669-9256-af4e5eb3b425",
+          "type": "stages-supplies-for"
+        },
+        {
+          "dest-uuid": "9e2ca548-13d5-58c1-96de-c481d6988857",
+          "type": "stages-supplies-for"
         }
       ],
       "uuid": "7bd507fe-b88c-59b9-a4d1-d290020147f6",
@@ -419,6 +499,14 @@
         {
           "dest-uuid": "62e1e333-57d8-5135-983c-3599755f5ffe",
           "type": "terminates"
+        },
+        {
+          "dest-uuid": "6f1059a7-8087-53cb-af4c-bfa89fcc9987",
+          "type": "stages-supplies-for"
+        },
+        {
+          "dest-uuid": "6a3e7004-9561-58a6-9523-227b79937dc0",
+          "type": "stages-supplies-for"
         }
       ],
       "uuid": "a6a29bca-7989-509d-a8dc-d112e18747e6",
@@ -461,6 +549,14 @@
         {
           "dest-uuid": "24530724-25ed-5089-9201-997a393a3dbd",
           "type": "terminates"
+        },
+        {
+          "dest-uuid": "8fa629f1-8056-5ba6-926e-fd99b69b42ef",
+          "type": "stages-supplies-for"
+        },
+        {
+          "dest-uuid": "15eb3763-81c7-5d7f-af5e-2d62f1c6548f",
+          "type": "stages-supplies-for"
         }
       ],
       "uuid": "a4788601-2f69-5810-ae59-aa6df5d19041",
@@ -508,6 +604,10 @@
         {
           "dest-uuid": "e16b8557-349f-5780-ada4-828eedac41e3",
           "type": "terminates"
+        },
+        {
+          "dest-uuid": "2ea2245c-8215-5c83-82bf-6b8d76d835cc",
+          "type": "stages-supplies-for"
         }
       ],
       "uuid": "7dc0c17e-8526-5503-a94b-faf0973d49a1",
@@ -550,6 +650,10 @@
         {
           "dest-uuid": "4a93ab65-0a43-5658-9486-b9afa7ce4533",
           "type": "terminated-by"
+        },
+        {
+          "dest-uuid": "09c8b72e-8fe0-5d20-bcbb-ccaf27de34dd",
+          "type": "carries-freight-for"
         }
       ],
       "uuid": "5fa49288-f52c-508f-aec5-3f18478a6454",
@@ -634,6 +738,10 @@
         {
           "dest-uuid": "7dc0c17e-8526-5503-a94b-faf0973d49a1",
           "type": "terminated-by"
+        },
+        {
+          "dest-uuid": "e9d21079-865d-539a-ba79-5bb2ddfdd803",
+          "type": "carries-freight-for"
         }
       ],
       "uuid": "27652077-7009-56d7-b170-0be88001541f",
@@ -717,6 +825,10 @@
         {
           "dest-uuid": "7bd507fe-b88c-59b9-a4d1-d290020147f6",
           "type": "terminated-by"
+        },
+        {
+          "dest-uuid": "9c1699d2-d2ab-56d7-a05b-ed891c69cd67",
+          "type": "carries-freight-for"
         }
       ],
       "uuid": "2bf5584a-0f40-5258-b8a7-b9fb9250788d",
@@ -759,6 +871,10 @@
         {
           "dest-uuid": "a4788601-2f69-5810-ae59-aa6df5d19041",
           "type": "terminated-by"
+        },
+        {
+          "dest-uuid": "15eb3763-81c7-5d7f-af5e-2d62f1c6548f",
+          "type": "carries-freight-for"
         }
       ],
       "uuid": "24530724-25ed-5089-9201-997a393a3dbd",
@@ -843,6 +959,10 @@
         {
           "dest-uuid": "0dbdda68-7b32-5cd8-866f-298ec948c46f",
           "type": "terminated-by"
+        },
+        {
+          "dest-uuid": "41e850f5-3a7f-505d-8b93-6216dc27ead7",
+          "type": "carries-freight-for"
         }
       ],
       "uuid": "7f57b5b3-9eef-5e32-a3a8-1f0879612e9b",
@@ -926,6 +1046,10 @@
         {
           "dest-uuid": "a6a29bca-7989-509d-a8dc-d112e18747e6",
           "type": "terminated-by"
+        },
+        {
+          "dest-uuid": "6a3e7004-9561-58a6-9523-227b79937dc0",
+          "type": "carries-freight-for"
         }
       ],
       "uuid": "2e249902-72e4-5619-8309-a7dc01a77897",
@@ -1050,6 +1174,10 @@
         {
           "dest-uuid": "7bd507fe-b88c-59b9-a4d1-d290020147f6",
           "type": "terminated-by"
+        },
+        {
+          "dest-uuid": "c23d57e7-d7b7-5a33-8205-e709d617ce38",
+          "type": "carries-freight-for"
         }
       ],
       "uuid": "567cca8f-c3f5-58ab-be55-71b4cc0493d7",
@@ -1097,5 +1225,5 @@
       "value": "Brinax Island Ferry"
     }
   ],
-  "version": 3
+  "version": 4
 }

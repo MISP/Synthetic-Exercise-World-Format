@@ -73,6 +73,8 @@ Delta Refinery has 18 units of finished diesel cleared for dispatch in the exerc
 
 Load the base world and the [electricity Galaxy files](../electricity/README.md#misp-galaxy). Then import the [Galaxy definition](galaxies/exercise-world-oil-refining.json) and [cluster collection](clusters/exercise-world-oil-refining.json). Use galaxy type `exercise-world-oil-refining`. Load [chemical industry](../chemical-industry/README.md#misp-galaxy) alongside this collection to resolve Delta Refinery’s two additional `sends-via` references.
 
+Basin Refinery buys platinum temperature probes from Basin Gauge Works. Delta Refinery buys ceramic pump seals from Waystone Ceramics. Follow these [equipment purchases](../rare-materials/README.md#misp-galaxy) with `uses` for the component and `supplied-by` for the plant.
+
 | `meta.entity-type` | Relationships and fields |
 |---|---|
 | `petroleum-country-profile` | `profiles-country` identifies the original country by UUID, `includes-site` identifies its modeled sites, and `supply-role` describes its capability. |

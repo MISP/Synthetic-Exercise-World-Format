@@ -567,6 +567,14 @@
         {
           "dest-uuid": "6a66a19a-b2e9-5d9b-868d-b59e63c89c2c",
           "type": "sends-via"
+        },
+        {
+          "dest-uuid": "fa096988-b836-5e6b-bef5-25eb822d85c1",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "69bb81f1-376a-5060-b494-fb6207ff7d42",
+          "type": "uses"
         }
       ],
       "uuid": "f5033e86-9c17-54ea-953c-110d45cc0f03",
@@ -851,6 +859,14 @@
         {
           "dest-uuid": "d044b245-4c53-559b-8687-0caf9b80ea82",
           "type": "sends-via"
+        },
+        {
+          "dest-uuid": "91040f2a-2c1c-596e-8496-388641a2d995",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "2fe85d16-1056-575b-a1cd-09ab60245c2d",
+          "type": "uses"
         }
       ],
       "uuid": "10c97512-8748-50a9-acd6-e0f8b875bf41",
@@ -1471,5 +1487,5 @@
       "value": "Delta Associated Gas Feed"
     }
   ],
-  "version": 4
+  "version": 5
 }

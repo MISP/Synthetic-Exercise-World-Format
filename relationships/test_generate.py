@@ -85,6 +85,22 @@ class RelationshipTests(unittest.TestCase):
     def test_chemical_industry_product_links(self):
         self.check_product_links("chemical-industry")
 
+    def test_rare_material_product_links(self):
+        self.check_product_links("rare-materials")
+
+    def test_material_contracts_require_both_directions(self):
+        for role, inverse in generate.MATERIAL_INVERSES.items():
+            with self.subTest(role=role):
+                self.add_group("rare-materials", 40, [(1, "located-in"), (50, role)])
+                self.add_group("industry", 50, [])
+                with self.assertRaisesRegex(ValueError, "missing reverse " + inverse):
+                    generate.audit(self.root, self.base)
+                self.add_group("industry", 50, [(40, inverse)])
+                generate.audit(self.root, self.base)
+                self.add_group("rare-materials", 40, [])
+                with self.assertRaisesRegex(ValueError, "missing reverse " + role):
+                    generate.audit(self.root, self.base)
+
     def check_product_links(self, slug):
         self.add_group(slug, 40, [])
         path = next((self.root / "extensions" / slug / "clusters").glob("*.json"))

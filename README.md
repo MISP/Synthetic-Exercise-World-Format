@@ -216,11 +216,12 @@ references were verified against [MISP Galaxy revision `779b780`](https://github
 
 [Browse Nacre in Pivotick](relationships/pivotick.html) · [Open the explorer](relationships/explorer.html) · [View the full graph](relationships/overview.svg) · [Read the relationship guide](relationships/README.md)
 
-The graph shows **6,666 direct references across 43 extensions**. Select a line to inspect its records. Choose an extension to see incoming, outgoing, internal and base-world links.
+The graph shows **6,940 direct references across 44 extensions**. Select a line to inspect its records. Choose an extension to see incoming, outgoing, internal and base-world links.
 
 - [Open social posts in Pivotick](relationships/pivotick.html?extension=social-posts) to follow relationships across collections, simplify the graph and download a view for an exercise.
 - [Compare actor targets](relationships/compare.html?view=targets) across 30 extensions, including [DNS](relationships/campaigns.html?extension=dns), [government](relationships/campaigns.html?extension=government) and [financial institutions](relationships/campaigns.html?extension=financial-institutions). The [target matrix](relationships/actor-targets.svg) shows where actors share a target and where they target different records in the same sector.
-- [Explore microelectronics](relationships/explorer.html?extension=microelectronics) to trace 20 sites to utilities, transport and customers. The [site diagram](relationships/microelectronics.svg) shows 52 outgoing links, including 10 to terminals and six to freight routes.
+- [Explore rare materials](relationships/explorer.html?extension=rare-materials) to trace 27 component orders back to the plants, processors and mines that supply them.
+- [Explore microelectronics](relationships/explorer.html?extension=microelectronics) to trace 20 sites to utilities, transport and customers. The [site diagram](relationships/microelectronics.svg) shows 58 outgoing links, including six to the tantalum supply chain.
 
 ## World extensions
 
@@ -275,6 +276,7 @@ Each guide includes a tabletop case, a Galaxy definition and a cluster collectio
 |---|---|
 | <a href="extensions/electricity/electricity-map.svg"><img src="extensions/electricity/electricity-map.svg" alt="Nacre power plants, transmission lines, and distribution hubs" width="240"></a> | **[Electricity](extensions/electricity/README.md)**<br>Renewable, nuclear, and fossil generation, cross-border transmission, local distribution, and an island supply shortfall exercise. |
 | <a href="extensions/oil-refining/oil-refining-map.svg"><img src="extensions/oil-refining/oil-refining-map.svg" alt="Oil production sites, pipelines, and refineries across Nacre" width="240"></a> | **[Oil production and refining](extensions/oil-refining/README.md)**<br>Country capabilities, offshore and onshore crude supply, pipelines, refineries, and fuel links to the electricity grid. |
+| <a href="extensions/rare-materials/rare-materials-map.svg"><img src="extensions/rare-materials/rare-materials-map.svg" alt="Seven supply chains from mines to component plants across Nacre" width="240"></a> | **[Rare materials](extensions/rare-materials/README.md)**<br>Trace seven minerals from extraction and processing to components used in 15 industries. Decide which customers need a delivery update when a lithium shipment misses its departure. |
 | <a href="extensions/chemical-industry/chemical-industry-map.svg"><img src="extensions/chemical-industry/chemical-industry-map.svg" alt="Six chemical plants and their freight routes from Delta Refinery" width="240"></a> | **[Chemical industry](extensions/chemical-industry/README.md)**<br>Follow polymer feedstock and base oil by pipeline and coastal tanker. Trace resin, binder and lubricants by rail, truck, road tanker and cargo boat. |
 | <a href="extensions/water-supply/water-supply-map.svg"><img src="extensions/water-supply/water-supply-map.svg" alt="Water sources, treatment plants, and transfer routes across Nacre" width="240"></a> | **[Water supply](extensions/water-supply/README.md)**<br>Water sources, treatment plants, local distribution districts, and treated-water transfers across part of Nacre. |
 

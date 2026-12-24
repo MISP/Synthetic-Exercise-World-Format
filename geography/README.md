@@ -1,6 +1,6 @@
 # Nacre geographic atlas
 
-The atlas registers country boundaries, capitals, and extension features to the latitude and longitude grid printed on the official Nacre political map. The [GeoJSON](nacre.geojson) covers 386 features across 26 layers. Open the [standalone atlas](atlas.html) in a browser to filter layers, search for a feature, and inspect its coordinates or endpoints. Browsers that require HTTP can load the atlas through `python3 -m http.server --bind 127.0.0.1` from the repository root and open `/geography/atlas.html`.
+The atlas registers country boundaries, capitals, and extension features to the latitude and longitude grid printed on the official Nacre political map. The [GeoJSON](nacre.geojson) covers 407 features across 27 layers. Open the [standalone atlas](atlas.html) in a browser to filter layers, search for a feature, and inspect its coordinates or endpoints. Browsers that require HTTP can load the atlas through `python3 -m http.server --bind 127.0.0.1` from the repository root and open `/geography/atlas.html`.
 
 Point at a location and roll the mouse wheel to zoom in or out around it. Drag anywhere on the map to pan, even while zooming. Click a feature to see its details.
 
@@ -82,6 +82,7 @@ These point values do not define a continuous terrain surface. The globe keeps a
 | [Agriculture and food production](../extensions/agriculture/README.md) | Search by commodity, product or map ID. Select a supplier or recipient in the details to follow a food shipment. Each point represents a facility, including farms whose fields extend beyond the marker. |
 | [Licit drug production](../extensions/licit-drugs/README.md) | Each marker represents a producer’s registered office. Select a product recipient or a related case to see its record. |
 | [Illicit drug production](../extensions/illicit-drugs/README.md) | Markers locate the offices holding the four case files. Production locations are unknown. Search by case ID, producer, product or finding. |
+| [Rare materials](../extensions/rare-materials/README.md) | Search by material or RM number. At Delta Cloud Campus, select **Materials suppliers** and follow either plant back to its mine. Select **Materials sites served** at a utility, terminal or freight route to find the sites that use it. |
 | [Microelectronics](../extensions/microelectronics/README.md) | Search by product, operator or foundry process node (7 nm or 12 nm). Follow the supplier and recipient links between plants. Companies and products have separate records without map points. |
 | [Arms manufacturers](../extensions/arms-manufacturers/README.md) | Search by owner, operator, facility type or map ID. Each point represents a directory entry. Copperleaf Archive shares its host’s point at Basin Compute Campus. |
 | Utility districts and hubs | A point identifies each district's representative anchor. |

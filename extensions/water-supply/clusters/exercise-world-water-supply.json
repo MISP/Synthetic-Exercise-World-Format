@@ -130,6 +130,14 @@
         {
           "dest-uuid": "70e02821-f439-5c55-bab7-8ce0bca9e4fc",
           "type": "exports-via"
+        },
+        {
+          "dest-uuid": "1dd2e418-7842-536f-9e79-969e3384ed72",
+          "type": "supplies-water-to"
+        },
+        {
+          "dest-uuid": "e9d21079-865d-539a-ba79-5bb2ddfdd803",
+          "type": "supplies-water-to"
         }
       ],
       "uuid": "515b3bb8-c927-57dd-a5a5-9525bc30ab60",
@@ -213,6 +221,14 @@
         {
           "dest-uuid": "993b1bc9-2616-5c0c-be4c-c3b8586dfebd",
           "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "1dd7cafb-edca-58e4-a4ee-cb093a23076f",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "9e9f9a0d-4e19-5662-a3e5-8a078db5f775",
+          "type": "uses"
         }
       ],
       "uuid": "6eb82037-6248-5e6a-95b2-aa321a569b09",
@@ -260,6 +276,18 @@
         {
           "dest-uuid": "70e02821-f439-5c55-bab7-8ce0bca9e4fc",
           "type": "imports-via"
+        },
+        {
+          "dest-uuid": "1dd7cafb-edca-58e4-a4ee-cb093a23076f",
+          "type": "supplies-water-to"
+        },
+        {
+          "dest-uuid": "cd990358-eac6-5086-a154-50bb21a19420",
+          "type": "supplies-water-to"
+        },
+        {
+          "dest-uuid": "91040f2a-2c1c-596e-8496-388641a2d995",
+          "type": "supplies-water-to"
         }
       ],
       "uuid": "31c6340b-f548-53a8-b107-20a6ea249021",
@@ -390,6 +418,14 @@
         {
           "dest-uuid": "551bf442-82a6-5efa-8d5c-d74f7b275231",
           "type": "imports-via"
+        },
+        {
+          "dest-uuid": "032e02bf-3882-5669-9256-af4e5eb3b425",
+          "type": "supplies-water-to"
+        },
+        {
+          "dest-uuid": "9e2ca548-13d5-58c1-96de-c481d6988857",
+          "type": "supplies-water-to"
         }
       ],
       "uuid": "fd510da1-f942-5112-bbdf-888da49b8b0b",
@@ -473,6 +509,14 @@
         {
           "dest-uuid": "d1c53679-81b7-5825-ac54-4d16b05777c9",
           "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "91040f2a-2c1c-596e-8496-388641a2d995",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "2fe85d16-1056-575b-a1cd-09ab60245c2d",
+          "type": "uses"
         }
       ],
       "uuid": "65ee96b1-0597-516d-9eec-6db673d1b7bd",
@@ -516,6 +560,14 @@
         {
           "dest-uuid": "551bf442-82a6-5efa-8d5c-d74f7b275231",
           "type": "exports-via"
+        },
+        {
+          "dest-uuid": "6f1059a7-8087-53cb-af4c-bfa89fcc9987",
+          "type": "supplies-water-to"
+        },
+        {
+          "dest-uuid": "6a3e7004-9561-58a6-9523-227b79937dc0",
+          "type": "supplies-water-to"
         }
       ],
       "uuid": "2d14cd2a-a810-55cc-bf98-46e813c3221f",
@@ -638,6 +690,14 @@
         {
           "dest-uuid": "3109e71c-6dcb-5269-931f-5641f94b9054",
           "type": "receives-treated-water-from"
+        },
+        {
+          "dest-uuid": "52afb8f1-1816-501c-86f5-a7cf521879ed",
+          "type": "supplies-water-to"
+        },
+        {
+          "dest-uuid": "c23d57e7-d7b7-5a33-8205-e709d617ce38",
+          "type": "supplies-water-to"
         }
       ],
       "uuid": "73ca00e7-02ce-5b60-8832-dec02c43b624",
@@ -760,6 +820,14 @@
         {
           "dest-uuid": "c10c96dd-fd08-5964-9261-8550e21f349c",
           "type": "receives-treated-water-from"
+        },
+        {
+          "dest-uuid": "8fa629f1-8056-5ba6-926e-fd99b69b42ef",
+          "type": "supplies-water-to"
+        },
+        {
+          "dest-uuid": "15eb3763-81c7-5d7f-af5e-2d62f1c6548f",
+          "type": "supplies-water-to"
         }
       ],
       "uuid": "38bc0273-5b09-5f11-a263-ab83ce549fe2",
@@ -871,5 +939,5 @@
       "value": "Coastal Treated-Water Main"
     }
   ],
-  "version": 3
+  "version": 4
 }

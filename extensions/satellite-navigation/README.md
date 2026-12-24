@@ -37,6 +37,8 @@ Delta Port starts in the coverage snapshot with WM02, WM03, WM04, and WM06 in vi
 
 Load the base Synthetic Exercise World and the [civil aviation](../aviation/README.md#misp-galaxy), [transport](../transport/README.md#misp-galaxy), and [telecom](../telecom/README.md#misp-galaxy) Galaxy files. Import the satellite navigation [Galaxy definition](galaxies/exercise-world-satellite-navigation.json) and [cluster collection](clusters/exercise-world-satellite-navigation.json) for galaxy type `exercise-world-satellite-navigation`.
 
+Delta Port Receiver uses Reedbank backup battery packs. Follow `uses` to the packs and `supplied-by` to Reedbank Battery Works in the [lithium supply chain](../rare-materials/README.md#misp-galaxy).
+
 | `meta.entity-type` | Meaning and relationships |
 |---|---|
 | `satellite-navigation-service` | Waymark's one-way broadcast service. `uses-satellite` identifies its space segment, and `monitored-by` identifies reference monitors. |

@@ -69,6 +69,8 @@ Coast Airport confirms it can receive the Meridian 108 and handle up to 100 arri
 
 Load the base Synthetic Exercise World galaxy and cluster collection first, then import the aviation [Galaxy definition](galaxies/exercise-world-aviation.json) and [cluster collection](clusters/exercise-world-aviation.json). Use galaxy type `exercise-world-aviation`.
 
+Delta Gateway and Continental Control use Riverlight display panels. In the [rare materials chain](../rare-materials/README.md#misp-galaxy), `uses` identifies the panels and `supplied-by` identifies Riverlight Panel Works.
+
 | `meta.entity-type` | Metadata and relationships |
 |---|---|
 | `aircraft-type` | `airframe`, `service`, `capacity`, and `capacity-unit` describe the aircraft. Each type links to its routes with `used-on`. |

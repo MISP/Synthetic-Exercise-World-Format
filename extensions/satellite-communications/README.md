@@ -78,6 +78,8 @@ A storm hits Orinthia. Pelagic Radio retains local radio coverage and needs to m
 
 Load the base Synthetic Exercise World and the [telecommunications Galaxy files](../telecom/README.md#misp-galaxy), then import the satellite communications [Galaxy definition](galaxies/exercise-world-satellite-communications.json) and [cluster collection](clusters/exercise-world-satellite-communications.json). Use galaxy type `exercise-world-satellite-communications`.
 
+Polar Clinic VSAT uses Reedbank backup battery packs. Velkar Teleport uses Frosthaven optical fibre cable. For each [ground equipment purchase](../rare-materials/README.md#misp-galaxy), `uses` identifies the component and `supplied-by` identifies its plant.
+
 | `meta.entity-type` | Metadata and relationships |
 |---|---|
 | `satellite-service` | `orbit-class`, `topology`, and `traffic-class` describe the service. `uses-satellite`, `uses-site`, and `uses-link` associate its components. Arc and Swift link to F05 with `provides-fallback-for`. |

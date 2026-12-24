@@ -1,0 +1,9 @@
+{
+  "description": "Fictional mines, processors, component plants and industrial customers for seven rare materials on Nacre.",
+  "icon": "gem",
+  "name": "Synthetic Exercise World - Rare Materials",
+  "namespace": "misp",
+  "type": "exercise-world-rare-materials",
+  "uuid": "cece3c05-ff01-5ada-bc2c-e1940c46efd8",
+  "version": 1
+}

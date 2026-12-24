@@ -1,0 +1,2732 @@
+{
+  "authors": [
+    "MISP Project"
+  ],
+  "category": "context",
+  "description": "Fictional mines, processors, component plants and industrial customers for seven rare materials on Nacre.",
+  "name": "Synthetic Exercise World - Rare Materials",
+  "source": "https://github.com/MISP/Synthetic-Exercise-World-Format",
+  "type": "exercise-world-rare-materials",
+  "uuid": "82413c36-225e-517f-9dcb-9bc6739296dc",
+  "values": [
+    {
+      "description": "Lodestone Basin Metals operates the neodymium supply chain from Lantern Ridge Mine in Velkar Republic to Crossfield Magnet Works in Ilyndor.",
+      "meta": {
+        "company-type": [
+          "Mineral extraction and processing"
+        ],
+        "country": "Velkar Republic",
+        "entity-type": [
+          "facility-company"
+        ],
+        "material": [
+          "Neodymium"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "45dbdd0b-0e06-52ee-be39-d4297cafecb7",
+          "type": "operator-of"
+        },
+        {
+          "dest-uuid": "41e850f5-3a7f-505d-8b93-6216dc27ead7",
+          "type": "operator-of"
+        },
+        {
+          "dest-uuid": "1dd7cafb-edca-58e4-a4ee-cb093a23076f",
+          "type": "operator-of"
+        }
+      ],
+      "uuid": "cabb78d6-b7fa-57d3-a336-6e9dcba3f280",
+      "value": "Lodestone Basin Metals"
+    },
+    {
+      "description": "Lantern Ridge Mine supplies Lantern rare-earth concentrate to Lodestone Refinery in Velkar Republic.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Velkar Republic",
+        "entity-type": [
+          "rare-material-facility"
+        ],
+        "facility-id": [
+          "RM01"
+        ],
+        "facility-type": [
+          "Mine"
+        ],
+        "geographic-feature-id": [
+          "45dbdd0b-0e06-52ee-be39-d4297cafecb7"
+        ],
+        "latitude": [
+          "-3"
+        ],
+        "longitude": [
+          "-67"
+        ],
+        "material": [
+          "Neodymium"
+        ],
+        "operator": [
+          "Lodestone Basin Metals"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Lantern rare-earth concentrate"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "cabb78d6-b7fa-57d3-a336-6e9dcba3f280",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "99da1ec9-80e6-50f8-9d8c-bd675f58df52",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "41e850f5-3a7f-505d-8b93-6216dc27ead7",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "1f79396a-6b4e-5c6c-bdd4-2653746bda20",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "4a93ab65-0a43-5658-9486-b9afa7ce4533",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "7bf88fa9-be22-5b6a-bcd1-40879dd64602",
+          "type": "uses-telecom-provider"
+        }
+      ],
+      "uuid": "45dbdd0b-0e06-52ee-be39-d4297cafecb7",
+      "value": "Lantern Ridge Mine"
+    },
+    {
+      "description": "Lodestone Refinery receives this concentrate from Lantern Ridge Mine for neodymium production.",
+      "meta": {
+        "entity-type": [
+          "rare-material-product"
+        ],
+        "material": [
+          "Neodymium"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Mineral concentrate"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "45dbdd0b-0e06-52ee-be39-d4297cafecb7",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "41e850f5-3a7f-505d-8b93-6216dc27ead7",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "99da1ec9-80e6-50f8-9d8c-bd675f58df52",
+      "value": "Lantern rare-earth concentrate"
+    },
+    {
+      "description": "Lodestone Refinery processes Lantern rare-earth concentrate and dispatches Lodestone neodymium metal to Crossfield Magnet Works via the Basin Main Line.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Velkar Republic",
+        "entity-type": [
+          "rare-material-facility"
+        ],
+        "facility-id": [
+          "RM02"
+        ],
+        "facility-type": [
+          "Refinery"
+        ],
+        "geographic-feature-id": [
+          "41e850f5-3a7f-505d-8b93-6216dc27ead7"
+        ],
+        "latitude": [
+          "6"
+        ],
+        "longitude": [
+          "-56"
+        ],
+        "material": [
+          "Neodymium"
+        ],
+        "operator": [
+          "Lodestone Basin Metals"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Lodestone neodymium metal"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "cabb78d6-b7fa-57d3-a336-6e9dcba3f280",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "c4225aa3-ceeb-5bad-a914-1e7ff9dece42",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "45dbdd0b-0e06-52ee-be39-d4297cafecb7",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "99da1ec9-80e6-50f8-9d8c-bd675f58df52",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1dd7cafb-edca-58e4-a4ee-cb093a23076f",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "1f79396a-6b4e-5c6c-bdd4-2653746bda20",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "4a93ab65-0a43-5658-9486-b9afa7ce4533",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "7bf88fa9-be22-5b6a-bcd1-40879dd64602",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "7f57b5b3-9eef-5e32-a3a8-1f0879612e9b",
+          "type": "uses-transport-route"
+        }
+      ],
+      "uuid": "41e850f5-3a7f-505d-8b93-6216dc27ead7",
+      "value": "Lodestone Refinery"
+    },
+    {
+      "description": "Crossfield Magnet Works uses this material from Lodestone Refinery to make Crossfield permanent magnet sets.",
+      "meta": {
+        "entity-type": [
+          "rare-material-product"
+        ],
+        "material": [
+          "Neodymium"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Processed material"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "41e850f5-3a7f-505d-8b93-6216dc27ead7",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "1dd7cafb-edca-58e4-a4ee-cb093a23076f",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "c4225aa3-ceeb-5bad-a914-1e7ff9dece42",
+      "value": "Lodestone neodymium metal"
+    },
+    {
+      "description": "Crossfield Magnet Works uses Lodestone neodymium metal to make Crossfield permanent magnet sets for Northwind Farms, East Isles Wind and Corridor Waterworks.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Ilyndor",
+        "entity-type": [
+          "rare-material-facility"
+        ],
+        "facility-id": [
+          "RM03"
+        ],
+        "facility-type": [
+          "Component plant"
+        ],
+        "geographic-feature-id": [
+          "1dd7cafb-edca-58e4-a4ee-cb093a23076f"
+        ],
+        "latitude": [
+          "-27"
+        ],
+        "longitude": [
+          "-4"
+        ],
+        "material": [
+          "Neodymium"
+        ],
+        "operator": [
+          "Lodestone Basin Metals"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Crossfield permanent magnet sets"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "cabb78d6-b7fa-57d3-a336-6e9dcba3f280",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "9e9f9a0d-4e19-5662-a3e5-8a078db5f775",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "41e850f5-3a7f-505d-8b93-6216dc27ead7",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "c4225aa3-ceeb-5bad-a914-1e7ff9dece42",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "d7fbf9c8-d94c-5d85-a23b-7b7cc81a2362",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "4a70347c-fb7d-5faa-943e-15441d6b1ea9",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "6eb82037-6248-5e6a-95b2-aa321a569b09",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "993b1bc9-2616-5c0c-be4c-c3b8586dfebd",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "31c6340b-f548-53a8-b107-20a6ea249021",
+          "type": "receives-water-from"
+        },
+        {
+          "dest-uuid": "0dbdda68-7b32-5cd8-866f-298ec948c46f",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "69aa2d21-8251-52f8-91c0-c33b1f684040",
+          "type": "uses-telecom-provider"
+        }
+      ],
+      "uuid": "1dd7cafb-edca-58e4-a4ee-cb093a23076f",
+      "value": "Crossfield Magnet Works"
+    },
+    {
+      "description": "Generator rotors at two wind farms and pump motors at the waterworks.",
+      "meta": {
+        "entity-type": [
+          "rare-material-product"
+        ],
+        "material": [
+          "Neodymium"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Component"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1dd7cafb-edca-58e4-a4ee-cb093a23076f",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "d7fbf9c8-d94c-5d85-a23b-7b7cc81a2362",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "4a70347c-fb7d-5faa-943e-15441d6b1ea9",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "6eb82037-6248-5e6a-95b2-aa321a569b09",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "9e9f9a0d-4e19-5662-a3e5-8a078db5f775",
+      "value": "Crossfield permanent magnet sets"
+    },
+    {
+      "description": "Fallow Run Energy operates the lithium supply chain from Fallow Run Mine in Thyros Commonwealth to Reedbank Battery Works in Neruva Federation.",
+      "meta": {
+        "company-type": [
+          "Mineral extraction and processing"
+        ],
+        "country": "Thyros Commonwealth",
+        "entity-type": [
+          "facility-company"
+        ],
+        "material": [
+          "Lithium"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "23d23bf1-65cc-53ed-9b67-532a64b95454",
+          "type": "operator-of"
+        },
+        {
+          "dest-uuid": "9c1699d2-d2ab-56d7-a05b-ed891c69cd67",
+          "type": "operator-of"
+        },
+        {
+          "dest-uuid": "032e02bf-3882-5669-9256-af4e5eb3b425",
+          "type": "operator-of"
+        }
+      ],
+      "uuid": "477ee204-5108-56ca-bb9f-3df7160badd7",
+      "value": "Fallow Run Energy"
+    },
+    {
+      "description": "Fallow Run Mine supplies Fallow spodumene concentrate to Windpath Refinery in Thyros Commonwealth.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Thyros Commonwealth",
+        "entity-type": [
+          "rare-material-facility"
+        ],
+        "facility-id": [
+          "RM04"
+        ],
+        "facility-type": [
+          "Mine"
+        ],
+        "geographic-feature-id": [
+          "23d23bf1-65cc-53ed-9b67-532a64b95454"
+        ],
+        "latitude": [
+          "16"
+        ],
+        "longitude": [
+          "10"
+        ],
+        "material": [
+          "Lithium"
+        ],
+        "operator": [
+          "Fallow Run Energy"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Fallow spodumene concentrate"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "477ee204-5108-56ca-bb9f-3df7160badd7",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "3a60f55f-042c-56b1-88e0-54816c0c9d1c",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "9c1699d2-d2ab-56d7-a05b-ed891c69cd67",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "d4f819de-4304-59ce-a095-d5e52de53b8d",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "f0c047c4-b145-59cc-83f8-f2e15a7cb74d",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "4bf278fc-f88d-5335-bd29-a1aa6326adff",
+          "type": "uses-telecom-provider"
+        }
+      ],
+      "uuid": "23d23bf1-65cc-53ed-9b67-532a64b95454",
+      "value": "Fallow Run Mine"
+    },
+    {
+      "description": "Windpath Refinery receives this concentrate from Fallow Run Mine for lithium production.",
+      "meta": {
+        "entity-type": [
+          "rare-material-product"
+        ],
+        "material": [
+          "Lithium"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Mineral concentrate"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "23d23bf1-65cc-53ed-9b67-532a64b95454",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "9c1699d2-d2ab-56d7-a05b-ed891c69cd67",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "3a60f55f-042c-56b1-88e0-54816c0c9d1c",
+      "value": "Fallow spodumene concentrate"
+    },
+    {
+      "description": "Windpath Refinery processes Fallow spodumene concentrate and dispatches Windpath lithium carbonate to Reedbank Battery Works via the Delta Highway.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Thyros Commonwealth",
+        "entity-type": [
+          "rare-material-facility"
+        ],
+        "facility-id": [
+          "RM05"
+        ],
+        "facility-type": [
+          "Refinery"
+        ],
+        "geographic-feature-id": [
+          "9c1699d2-d2ab-56d7-a05b-ed891c69cd67"
+        ],
+        "latitude": [
+          "6"
+        ],
+        "longitude": [
+          "22"
+        ],
+        "material": [
+          "Lithium"
+        ],
+        "operator": [
+          "Fallow Run Energy"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Windpath lithium carbonate"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "970fd807-b09e-4379-9a44-bebc5d0b9869",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "477ee204-5108-56ca-bb9f-3df7160badd7",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "6ffe4e74-535d-5885-b28e-7e89977b9ea2",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "23d23bf1-65cc-53ed-9b67-532a64b95454",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "3a60f55f-042c-56b1-88e0-54816c0c9d1c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "032e02bf-3882-5669-9256-af4e5eb3b425",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "d4f819de-4304-59ce-a095-d5e52de53b8d",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "f0c047c4-b145-59cc-83f8-f2e15a7cb74d",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "4bf278fc-f88d-5335-bd29-a1aa6326adff",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "2bf5584a-0f40-5258-b8a7-b9fb9250788d",
+          "type": "uses-transport-route"
+        }
+      ],
+      "uuid": "9c1699d2-d2ab-56d7-a05b-ed891c69cd67",
+      "value": "Windpath Refinery"
+    },
+    {
+      "description": "Reedbank Battery Works uses this material from Windpath Refinery to make Reedbank backup battery packs.",
+      "meta": {
+        "entity-type": [
+          "rare-material-product"
+        ],
+        "material": [
+          "Lithium"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Processed material"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9c1699d2-d2ab-56d7-a05b-ed891c69cd67",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "032e02bf-3882-5669-9256-af4e5eb3b425",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "6ffe4e74-535d-5885-b28e-7e89977b9ea2",
+      "value": "Windpath lithium carbonate"
+    },
+    {
+      "description": "Reedbank Battery Works uses Windpath lithium carbonate to make Reedbank backup battery packs for Delta Cloud Campus, Delta General Hospital, Delta Port Receiver, Polar Clinic VSAT and Steppe Seismic Station.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Neruva Federation",
+        "entity-type": [
+          "rare-material-facility"
+        ],
+        "facility-id": [
+          "RM06"
+        ],
+        "facility-type": [
+          "Component plant"
+        ],
+        "geographic-feature-id": [
+          "032e02bf-3882-5669-9256-af4e5eb3b425"
+        ],
+        "latitude": [
+          "-40"
+        ],
+        "longitude": [
+          "15"
+        ],
+        "material": [
+          "Lithium"
+        ],
+        "operator": [
+          "Fallow Run Energy"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Reedbank backup battery packs"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "477ee204-5108-56ca-bb9f-3df7160badd7",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "7ff7e898-08b9-5a04-8fe4-416544c04b37",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "9c1699d2-d2ab-56d7-a05b-ed891c69cd67",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "6ffe4e74-535d-5885-b28e-7e89977b9ea2",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "21f8d527-4458-516b-944e-810cbe6ef162",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "5a56b77c-ccd1-5fc2-aaeb-46787d4244a8",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "b0711dfd-9692-5afb-a9c1-111f41f08914",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "8b0b1eeb-13f3-54af-a3b0-0ca1283a7b49",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "eaf89ca4-3aa7-56c8-a3d3-b7114067c4df",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "16d9efa9-79d3-51fb-9dd2-34f11f87468a",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "fd510da1-f942-5112-bbdf-888da49b8b0b",
+          "type": "receives-water-from"
+        },
+        {
+          "dest-uuid": "7bd507fe-b88c-59b9-a4d1-d290020147f6",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "a8a57b75-e769-5ba1-b6b2-fdff1caa2b30",
+          "type": "uses-telecom-provider"
+        }
+      ],
+      "uuid": "032e02bf-3882-5669-9256-af4e5eb3b425",
+      "value": "Reedbank Battery Works"
+    },
+    {
+      "description": "Short-duration backup power for communications, monitoring and computing equipment.",
+      "meta": {
+        "entity-type": [
+          "rare-material-product"
+        ],
+        "material": [
+          "Lithium"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Component"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "032e02bf-3882-5669-9256-af4e5eb3b425",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "21f8d527-4458-516b-944e-810cbe6ef162",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "5a56b77c-ccd1-5fc2-aaeb-46787d4244a8",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "b0711dfd-9692-5afb-a9c1-111f41f08914",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "8b0b1eeb-13f3-54af-a3b0-0ca1283a7b49",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "eaf89ca4-3aa7-56c8-a3d3-b7114067c4df",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "7ff7e898-08b9-5a04-8fe4-416544c04b37",
+      "value": "Reedbank backup battery packs"
+    },
+    {
+      "description": "Copperfen Components operates the tantalum supply chain from Copperfen Mine in Brinax Collective to Gatepass Capacitor Works in Ilyndor.",
+      "meta": {
+        "company-type": [
+          "Mineral extraction and processing"
+        ],
+        "country": "Brinax Collective",
+        "entity-type": [
+          "facility-company"
+        ],
+        "material": [
+          "Tantalum"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "6f1059a7-8087-53cb-af4c-bfa89fcc9987",
+          "type": "operator-of"
+        },
+        {
+          "dest-uuid": "6a3e7004-9561-58a6-9523-227b79937dc0",
+          "type": "operator-of"
+        },
+        {
+          "dest-uuid": "cd990358-eac6-5086-a154-50bb21a19420",
+          "type": "operator-of"
+        }
+      ],
+      "uuid": "d1d2a7a4-ecfb-5ac6-a3e5-d9ac1d978710",
+      "value": "Copperfen Components"
+    },
+    {
+      "description": "Copperfen Mine supplies Copperfen tantalum concentrate to West Inlet Refinery in Brinax Collective.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Brinax Collective",
+        "entity-type": [
+          "rare-material-facility"
+        ],
+        "facility-id": [
+          "RM07"
+        ],
+        "facility-type": [
+          "Mine"
+        ],
+        "geographic-feature-id": [
+          "6f1059a7-8087-53cb-af4c-bfa89fcc9987"
+        ],
+        "latitude": [
+          "-59"
+        ],
+        "longitude": [
+          "5"
+        ],
+        "material": [
+          "Tantalum"
+        ],
+        "operator": [
+          "Copperfen Components"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Copperfen tantalum concentrate"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "d1d2a7a4-ecfb-5ac6-a3e5-d9ac1d978710",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "f94c6f1a-8385-5517-9e7a-b7446d0db289",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "6a3e7004-9561-58a6-9523-227b79937dc0",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "d1c53679-81b7-5825-ac54-4d16b05777c9",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "2d14cd2a-a810-55cc-bf98-46e813c3221f",
+          "type": "receives-water-from"
+        },
+        {
+          "dest-uuid": "a6a29bca-7989-509d-a8dc-d112e18747e6",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "ef987a45-cb47-50b2-a795-a561af0e2b8a",
+          "type": "uses-telecom-provider"
+        }
+      ],
+      "uuid": "6f1059a7-8087-53cb-af4c-bfa89fcc9987",
+      "value": "Copperfen Mine"
+    },
+    {
+      "description": "West Inlet Refinery receives this concentrate from Copperfen Mine for tantalum production.",
+      "meta": {
+        "entity-type": [
+          "rare-material-product"
+        ],
+        "material": [
+          "Tantalum"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Mineral concentrate"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "6f1059a7-8087-53cb-af4c-bfa89fcc9987",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "6a3e7004-9561-58a6-9523-227b79937dc0",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "f94c6f1a-8385-5517-9e7a-b7446d0db289",
+      "value": "Copperfen tantalum concentrate"
+    },
+    {
+      "description": "West Inlet Refinery processes Copperfen tantalum concentrate and dispatches West Inlet tantalum powder to Gatepass Capacitor Works via the Brinax Freight Line.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Brinax Collective",
+        "entity-type": [
+          "rare-material-facility"
+        ],
+        "facility-id": [
+          "RM08"
+        ],
+        "facility-type": [
+          "Refinery"
+        ],
+        "geographic-feature-id": [
+          "6a3e7004-9561-58a6-9523-227b79937dc0"
+        ],
+        "latitude": [
+          "-64"
+        ],
+        "longitude": [
+          "24"
+        ],
+        "material": [
+          "Tantalum"
+        ],
+        "operator": [
+          "Copperfen Components"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "West Inlet tantalum powder"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91f273f8-66c0-446f-bdb2-4233fd0c55ef",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "d1d2a7a4-ecfb-5ac6-a3e5-d9ac1d978710",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "ab3292d2-c3d7-5e59-94c5-20f26a19043f",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "6f1059a7-8087-53cb-af4c-bfa89fcc9987",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "f94c6f1a-8385-5517-9e7a-b7446d0db289",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "cd990358-eac6-5086-a154-50bb21a19420",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "d1c53679-81b7-5825-ac54-4d16b05777c9",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "2d14cd2a-a810-55cc-bf98-46e813c3221f",
+          "type": "receives-water-from"
+        },
+        {
+          "dest-uuid": "a6a29bca-7989-509d-a8dc-d112e18747e6",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "ef987a45-cb47-50b2-a795-a561af0e2b8a",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "2e249902-72e4-5619-8309-a7dc01a77897",
+          "type": "uses-transport-route"
+        }
+      ],
+      "uuid": "6a3e7004-9561-58a6-9523-227b79937dc0",
+      "value": "West Inlet Refinery"
+    },
+    {
+      "description": "Gatepass Capacitor Works uses this material from West Inlet Refinery to make Gatepass tantalum capacitors.",
+      "meta": {
+        "entity-type": [
+          "rare-material-product"
+        ],
+        "material": [
+          "Tantalum"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Processed material"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "6a3e7004-9561-58a6-9523-227b79937dc0",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "cd990358-eac6-5086-a154-50bb21a19420",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "ab3292d2-c3d7-5e59-94c5-20f26a19043f",
+      "value": "West Inlet tantalum powder"
+    },
+    {
+      "description": "Gatepass Capacitor Works uses West Inlet tantalum powder to make Gatepass tantalum capacitors for Corridor Board Works, Inlet Card Works and Arbor Power Works.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Ilyndor",
+        "entity-type": [
+          "rare-material-facility"
+        ],
+        "facility-id": [
+          "RM09"
+        ],
+        "facility-type": [
+          "Component plant"
+        ],
+        "geographic-feature-id": [
+          "cd990358-eac6-5086-a154-50bb21a19420"
+        ],
+        "latitude": [
+          "-14"
+        ],
+        "longitude": [
+          "-62"
+        ],
+        "material": [
+          "Tantalum"
+        ],
+        "operator": [
+          "Copperfen Components"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Gatepass tantalum capacitors"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "d1d2a7a4-ecfb-5ac6-a3e5-d9ac1d978710",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "8ffb7acb-ad9c-56b4-a8b8-a270d3aaa018",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "6a3e7004-9561-58a6-9523-227b79937dc0",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "ab3292d2-c3d7-5e59-94c5-20f26a19043f",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "661ea6a0-fdf5-5cea-8970-bf49bc7e8c7b",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "ea68922a-a470-522a-8010-bc59974b898d",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "eae9ccf9-785c-5df2-b2d6-fe51bc501072",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "993b1bc9-2616-5c0c-be4c-c3b8586dfebd",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "31c6340b-f548-53a8-b107-20a6ea249021",
+          "type": "receives-water-from"
+        },
+        {
+          "dest-uuid": "0dbdda68-7b32-5cd8-866f-298ec948c46f",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "69aa2d21-8251-52f8-91c0-c33b1f684040",
+          "type": "uses-telecom-provider"
+        }
+      ],
+      "uuid": "cd990358-eac6-5086-a154-50bb21a19420",
+      "value": "Gatepass Capacitor Works"
+    },
+    {
+      "description": "Power filtering on motherboards, graphics cards and power supplies.",
+      "meta": {
+        "entity-type": [
+          "rare-material-product"
+        ],
+        "material": [
+          "Tantalum"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Component"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cd990358-eac6-5086-a154-50bb21a19420",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "661ea6a0-fdf5-5cea-8970-bf49bc7e8c7b",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "ea68922a-a470-522a-8010-bc59974b898d",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "eae9ccf9-785c-5df2-b2d6-fe51bc501072",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "8ffb7acb-ad9c-56b4-a8b8-a270d3aaa018",
+      "value": "Gatepass tantalum capacitors"
+    },
+    {
+      "description": "Pale Ridge Optics operates the germanium supply chain from Pale Ridge Zinc Mine in Caelum Protectorate to Frosthaven Fibre Mill in Soreth Dominion.",
+      "meta": {
+        "company-type": [
+          "Mineral extraction and processing"
+        ],
+        "country": "Caelum Protectorate",
+        "entity-type": [
+          "facility-company"
+        ],
+        "material": [
+          "Germanium"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "1dd2e418-7842-536f-9e79-969e3384ed72",
+          "type": "operator-of"
+        },
+        {
+          "dest-uuid": "e9d21079-865d-539a-ba79-5bb2ddfdd803",
+          "type": "operator-of"
+        },
+        {
+          "dest-uuid": "2ea2245c-8215-5c83-82bf-6b8d76d835cc",
+          "type": "operator-of"
+        }
+      ],
+      "uuid": "e16732e1-9e54-5b1f-9501-710890f04bab",
+      "value": "Pale Ridge Optics"
+    },
+    {
+      "description": "Pale Ridge Zinc Mine supplies Pale Ridge germanium-bearing zinc concentrate to Highbank Recovery Works in Caelum Protectorate.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Caelum Protectorate",
+        "entity-type": [
+          "rare-material-facility"
+        ],
+        "facility-id": [
+          "RM10"
+        ],
+        "facility-type": [
+          "Mine"
+        ],
+        "geographic-feature-id": [
+          "1dd2e418-7842-536f-9e79-969e3384ed72"
+        ],
+        "latitude": [
+          "47"
+        ],
+        "longitude": [
+          "12"
+        ],
+        "material": [
+          "Germanium"
+        ],
+        "operator": [
+          "Pale Ridge Optics"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Pale Ridge germanium-bearing zinc concentrate"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "e16732e1-9e54-5b1f-9501-710890f04bab",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "aa6b716a-7cff-5bed-9267-8424ac9257ba",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "e9d21079-865d-539a-ba79-5bb2ddfdd803",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "9bba65c7-9f4c-5436-8a09-d76fe550e776",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "515b3bb8-c927-57dd-a5a5-9525bc30ab60",
+          "type": "receives-water-from"
+        },
+        {
+          "dest-uuid": "f050ac0f-b398-5408-b0c1-e183e7433248",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "9547d310-1b5d-554f-95d7-1c1e2b223adb",
+          "type": "uses-telecom-provider"
+        }
+      ],
+      "uuid": "1dd2e418-7842-536f-9e79-969e3384ed72",
+      "value": "Pale Ridge Zinc Mine"
+    },
+    {
+      "description": "Highbank Recovery Works receives this concentrate from Pale Ridge Zinc Mine for germanium production.",
+      "meta": {
+        "entity-type": [
+          "rare-material-product"
+        ],
+        "material": [
+          "Germanium"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Mineral concentrate"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1dd2e418-7842-536f-9e79-969e3384ed72",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "e9d21079-865d-539a-ba79-5bb2ddfdd803",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "aa6b716a-7cff-5bed-9267-8424ac9257ba",
+      "value": "Pale Ridge germanium-bearing zinc concentrate"
+    },
+    {
+      "description": "Highbank Recovery Works processes Pale Ridge germanium-bearing zinc concentrate and dispatches Highbank germanium tetrachloride to Frosthaven Fibre Mill via the Polar Pass.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Caelum Protectorate",
+        "entity-type": [
+          "rare-material-facility"
+        ],
+        "facility-id": [
+          "RM11"
+        ],
+        "facility-type": [
+          "By-product recovery plant"
+        ],
+        "geographic-feature-id": [
+          "e9d21079-865d-539a-ba79-5bb2ddfdd803"
+        ],
+        "latitude": [
+          "35"
+        ],
+        "longitude": [
+          "-2"
+        ],
+        "material": [
+          "Germanium"
+        ],
+        "operator": [
+          "Pale Ridge Optics"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Highbank germanium tetrachloride"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "4a600b9f-b843-446f-a234-415aded47e1b",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "e16732e1-9e54-5b1f-9501-710890f04bab",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "a604b3f0-c017-5b95-9531-e73b26ec4059",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "1dd2e418-7842-536f-9e79-969e3384ed72",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "aa6b716a-7cff-5bed-9267-8424ac9257ba",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2ea2245c-8215-5c83-82bf-6b8d76d835cc",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "9bba65c7-9f4c-5436-8a09-d76fe550e776",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "515b3bb8-c927-57dd-a5a5-9525bc30ab60",
+          "type": "receives-water-from"
+        },
+        {
+          "dest-uuid": "f050ac0f-b398-5408-b0c1-e183e7433248",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "9547d310-1b5d-554f-95d7-1c1e2b223adb",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "27652077-7009-56d7-b170-0be88001541f",
+          "type": "uses-transport-route"
+        }
+      ],
+      "uuid": "e9d21079-865d-539a-ba79-5bb2ddfdd803",
+      "value": "Highbank Recovery Works"
+    },
+    {
+      "description": "Frosthaven Fibre Mill uses this material from Highbank Recovery Works to make Frosthaven optical fibre cable.",
+      "meta": {
+        "entity-type": [
+          "rare-material-product"
+        ],
+        "material": [
+          "Germanium"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Processed material"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e9d21079-865d-539a-ba79-5bb2ddfdd803",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "2ea2245c-8215-5c83-82bf-6b8d76d835cc",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "a604b3f0-c017-5b95-9531-e73b26ec4059",
+      "value": "Highbank germanium tetrachloride"
+    },
+    {
+      "description": "Frosthaven Fibre Mill uses Highbank germanium tetrachloride to make Frosthaven optical fibre cable for Northspan Fiber, Tidegrid Fiber, Delta Cloud Campus and Velkar Teleport.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Soreth Dominion",
+        "entity-type": [
+          "rare-material-facility"
+        ],
+        "facility-id": [
+          "RM12"
+        ],
+        "facility-type": [
+          "Component plant"
+        ],
+        "geographic-feature-id": [
+          "2ea2245c-8215-5c83-82bf-6b8d76d835cc"
+        ],
+        "latitude": [
+          "75"
+        ],
+        "longitude": [
+          "-40"
+        ],
+        "material": [
+          "Germanium"
+        ],
+        "operator": [
+          "Pale Ridge Optics"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Frosthaven optical fibre cable"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c4be7f53-6d08-4472-8480-49ccb7946e78",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "e16732e1-9e54-5b1f-9501-710890f04bab",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "18041d19-cd93-5253-b711-a9660e706442",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "e9d21079-865d-539a-ba79-5bb2ddfdd803",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "a604b3f0-c017-5b95-9531-e73b26ec4059",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3d83a50d-7976-5da1-b751-203087492f8a",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "ef987a45-cb47-50b2-a795-a561af0e2b8a",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "21f8d527-4458-516b-944e-810cbe6ef162",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "c81861c0-d4d5-574b-907b-cb0bd5a4771e",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "7c50efd5-c772-58cb-9741-42dc17aadfc1",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "7dc0c17e-8526-5503-a94b-faf0973d49a1",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "8f31b6a5-fa95-5e4b-bdc0-7e2c7ba3d6d6",
+          "type": "uses-telecom-provider"
+        }
+      ],
+      "uuid": "2ea2245c-8215-5c83-82bf-6b8d76d835cc",
+      "value": "Frosthaven Fibre Mill"
+    },
+    {
+      "description": "Fibre links for telecom networks, campus equipment and ground communications.",
+      "meta": {
+        "entity-type": [
+          "rare-material-product"
+        ],
+        "material": [
+          "Germanium"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Component"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "2ea2245c-8215-5c83-82bf-6b8d76d835cc",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "3d83a50d-7976-5da1-b751-203087492f8a",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "ef987a45-cb47-50b2-a795-a561af0e2b8a",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "21f8d527-4458-516b-944e-810cbe6ef162",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "c81861c0-d4d5-574b-907b-cb0bd5a4771e",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "18041d19-cd93-5253-b711-a9660e706442",
+      "value": "Frosthaven optical fibre cable"
+    },
+    {
+      "description": "Grey Inlet Instruments operates the platinum supply chain from Grey Inlet Mine in Asterin Union to Basin Gauge Works in Velkar Republic.",
+      "meta": {
+        "company-type": [
+          "Mineral extraction and processing"
+        ],
+        "country": "Asterin Union",
+        "entity-type": [
+          "facility-company"
+        ],
+        "material": [
+          "Platinum"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "01d23f77-17e9-505e-88e1-81d77d4a71cb",
+          "type": "operator-of"
+        },
+        {
+          "dest-uuid": "09c8b72e-8fe0-5d20-bcbb-ccaf27de34dd",
+          "type": "operator-of"
+        },
+        {
+          "dest-uuid": "fa096988-b836-5e6b-bef5-25eb822d85c1",
+          "type": "operator-of"
+        }
+      ],
+      "uuid": "4290e8a9-612f-53fa-a7fd-1d4926acd800",
+      "value": "Grey Inlet Instruments"
+    },
+    {
+      "description": "Grey Inlet Mine supplies Grey Inlet platinum concentrate to Rainstone Refinery in Asterin Union.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Asterin Union",
+        "entity-type": [
+          "rare-material-facility"
+        ],
+        "facility-id": [
+          "RM13"
+        ],
+        "facility-type": [
+          "Mine"
+        ],
+        "geographic-feature-id": [
+          "01d23f77-17e9-505e-88e1-81d77d4a71cb"
+        ],
+        "latitude": [
+          "37"
+        ],
+        "longitude": [
+          "-92"
+        ],
+        "material": [
+          "Platinum"
+        ],
+        "operator": [
+          "Grey Inlet Instruments"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Grey Inlet platinum concentrate"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "4290e8a9-612f-53fa-a7fd-1d4926acd800",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "a3fd8c8b-4f94-5373-b725-5887ee1232f4",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "09c8b72e-8fe0-5d20-bcbb-ccaf27de34dd",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "1eb396ed-ad4d-5f7a-bd73-6f150b6bf567",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "e0f89568-0d0e-5036-b6bd-d764e9e30055",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "3d83a50d-7976-5da1-b751-203087492f8a",
+          "type": "uses-telecom-provider"
+        }
+      ],
+      "uuid": "01d23f77-17e9-505e-88e1-81d77d4a71cb",
+      "value": "Grey Inlet Mine"
+    },
+    {
+      "description": "Rainstone Refinery receives this concentrate from Grey Inlet Mine for platinum production.",
+      "meta": {
+        "entity-type": [
+          "rare-material-product"
+        ],
+        "material": [
+          "Platinum"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Mineral concentrate"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "01d23f77-17e9-505e-88e1-81d77d4a71cb",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "09c8b72e-8fe0-5d20-bcbb-ccaf27de34dd",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "a3fd8c8b-4f94-5373-b725-5887ee1232f4",
+      "value": "Grey Inlet platinum concentrate"
+    },
+    {
+      "description": "Rainstone Refinery processes Grey Inlet platinum concentrate and dispatches Rainstone platinum wire to Basin Gauge Works via the Northern Highway.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Asterin Union",
+        "entity-type": [
+          "rare-material-facility"
+        ],
+        "facility-id": [
+          "RM14"
+        ],
+        "facility-type": [
+          "Refinery"
+        ],
+        "geographic-feature-id": [
+          "09c8b72e-8fe0-5d20-bcbb-ccaf27de34dd"
+        ],
+        "latitude": [
+          "46"
+        ],
+        "longitude": [
+          "-82"
+        ],
+        "material": [
+          "Platinum"
+        ],
+        "operator": [
+          "Grey Inlet Instruments"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Rainstone platinum wire"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cb97ba71-e477-4acb-9470-10f3e6c9e1a9",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "4290e8a9-612f-53fa-a7fd-1d4926acd800",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "0fac9737-370e-55ec-9af9-e675f4f4aedf",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "01d23f77-17e9-505e-88e1-81d77d4a71cb",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "a3fd8c8b-4f94-5373-b725-5887ee1232f4",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "fa096988-b836-5e6b-bef5-25eb822d85c1",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "1eb396ed-ad4d-5f7a-bd73-6f150b6bf567",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "e0f89568-0d0e-5036-b6bd-d764e9e30055",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "3d83a50d-7976-5da1-b751-203087492f8a",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "5fa49288-f52c-508f-aec5-3f18478a6454",
+          "type": "uses-transport-route"
+        }
+      ],
+      "uuid": "09c8b72e-8fe0-5d20-bcbb-ccaf27de34dd",
+      "value": "Rainstone Refinery"
+    },
+    {
+      "description": "Basin Gauge Works uses this material from Rainstone Refinery to make Basin platinum temperature probes.",
+      "meta": {
+        "entity-type": [
+          "rare-material-product"
+        ],
+        "material": [
+          "Platinum"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Processed material"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "09c8b72e-8fe0-5d20-bcbb-ccaf27de34dd",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "fa096988-b836-5e6b-bef5-25eb822d85c1",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "0fac9737-370e-55ec-9af9-e675f4f4aedf",
+      "value": "Rainstone platinum wire"
+    },
+    {
+      "description": "Basin Gauge Works uses Rainstone platinum wire to make Basin platinum temperature probes for Basin Refinery, Delta Polymer Works, Tidewell Medicines and Tidemark Bakery.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Velkar Republic",
+        "entity-type": [
+          "rare-material-facility"
+        ],
+        "facility-id": [
+          "RM15"
+        ],
+        "facility-type": [
+          "Component plant"
+        ],
+        "geographic-feature-id": [
+          "fa096988-b836-5e6b-bef5-25eb822d85c1"
+        ],
+        "latitude": [
+          "6"
+        ],
+        "longitude": [
+          "-29"
+        ],
+        "material": [
+          "Platinum"
+        ],
+        "operator": [
+          "Grey Inlet Instruments"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Basin platinum temperature probes"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "e4cd09cc-7be7-46ef-8989-5b9a812b49fe",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "4290e8a9-612f-53fa-a7fd-1d4926acd800",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "69bb81f1-376a-5060-b494-fb6207ff7d42",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "09c8b72e-8fe0-5d20-bcbb-ccaf27de34dd",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "0fac9737-370e-55ec-9af9-e675f4f4aedf",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f5033e86-9c17-54ea-953c-110d45cc0f03",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "6082448e-6885-5a15-8efd-0e07dab913cb",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "2fce0634-1b04-5687-885d-aa3783933ce3",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "321c40b9-b0f7-5a18-a02a-3ff3dd35bc6e",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "1f79396a-6b4e-5c6c-bdd4-2653746bda20",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "4a93ab65-0a43-5658-9486-b9afa7ce4533",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "7bf88fa9-be22-5b6a-bcd1-40879dd64602",
+          "type": "uses-telecom-provider"
+        }
+      ],
+      "uuid": "fa096988-b836-5e6b-bef5-25eb822d85c1",
+      "value": "Basin Gauge Works"
+    },
+    {
+      "description": "Temperature measurement in refining, polymer, medicine and food production.",
+      "meta": {
+        "entity-type": [
+          "rare-material-product"
+        ],
+        "material": [
+          "Platinum"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Component"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "fa096988-b836-5e6b-bef5-25eb822d85c1",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "f5033e86-9c17-54ea-953c-110d45cc0f03",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "6082448e-6885-5a15-8efd-0e07dab913cb",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "2fce0634-1b04-5687-885d-aa3783933ce3",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "321c40b9-b0f7-5a18-a02a-3ff3dd35bc6e",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "69bb81f1-376a-5060-b494-fb6207ff7d42",
+      "value": "Basin platinum temperature probes"
+    },
+    {
+      "description": "Shoalglass Displays operates the indium supply chain from Shoalglass Zinc Mine in Orinthia to Riverlight Panel Works in Neruva Federation.",
+      "meta": {
+        "company-type": [
+          "Mineral extraction and processing"
+        ],
+        "country": "Orinthia",
+        "entity-type": [
+          "facility-company"
+        ],
+        "material": [
+          "Indium"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "52afb8f1-1816-501c-86f5-a7cf521879ed",
+          "type": "operator-of"
+        },
+        {
+          "dest-uuid": "c23d57e7-d7b7-5a33-8205-e709d617ce38",
+          "type": "operator-of"
+        },
+        {
+          "dest-uuid": "9e2ca548-13d5-58c1-96de-c481d6988857",
+          "type": "operator-of"
+        }
+      ],
+      "uuid": "f99b12be-d79e-55e0-9085-6ca4addc09dc",
+      "value": "Shoalglass Displays"
+    },
+    {
+      "description": "Shoalglass Zinc Mine supplies Shoalglass indium-bearing zinc concentrate to East Sound Recovery Works in Orinthia.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Orinthia",
+        "entity-type": [
+          "rare-material-facility"
+        ],
+        "facility-id": [
+          "RM16"
+        ],
+        "facility-type": [
+          "Mine"
+        ],
+        "geographic-feature-id": [
+          "52afb8f1-1816-501c-86f5-a7cf521879ed"
+        ],
+        "latitude": [
+          "28"
+        ],
+        "longitude": [
+          "70"
+        ],
+        "material": [
+          "Indium"
+        ],
+        "operator": [
+          "Shoalglass Displays"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Shoalglass indium-bearing zinc concentrate"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "f99b12be-d79e-55e0-9085-6ca4addc09dc",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "ce472fc2-3f42-585e-a1ea-41aded10490c",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "c23d57e7-d7b7-5a33-8205-e709d617ce38",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "d01782ea-fad6-5ed1-9c9f-5cc21e183de4",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "73ca00e7-02ce-5b60-8832-dec02c43b624",
+          "type": "receives-water-from"
+        },
+        {
+          "dest-uuid": "bf7e40db-7e91-5671-8a6e-af8e49c7d32d",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "9df1eaab-6203-51c4-bd84-c7343ae224c1",
+          "type": "uses-telecom-provider"
+        }
+      ],
+      "uuid": "52afb8f1-1816-501c-86f5-a7cf521879ed",
+      "value": "Shoalglass Zinc Mine"
+    },
+    {
+      "description": "East Sound Recovery Works receives this concentrate from Shoalglass Zinc Mine for indium production.",
+      "meta": {
+        "entity-type": [
+          "rare-material-product"
+        ],
+        "material": [
+          "Indium"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Mineral concentrate"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "52afb8f1-1816-501c-86f5-a7cf521879ed",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "c23d57e7-d7b7-5a33-8205-e709d617ce38",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "ce472fc2-3f42-585e-a1ea-41aded10490c",
+      "value": "Shoalglass indium-bearing zinc concentrate"
+    },
+    {
+      "description": "East Sound Recovery Works processes Shoalglass indium-bearing zinc concentrate and dispatches East Sound indium ingots to Riverlight Panel Works via the Azure Ro-Pax Route.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Orinthia",
+        "entity-type": [
+          "rare-material-facility"
+        ],
+        "facility-id": [
+          "RM17"
+        ],
+        "facility-type": [
+          "By-product recovery plant"
+        ],
+        "geographic-feature-id": [
+          "c23d57e7-d7b7-5a33-8205-e709d617ce38"
+        ],
+        "latitude": [
+          "39"
+        ],
+        "longitude": [
+          "63"
+        ],
+        "material": [
+          "Indium"
+        ],
+        "operator": [
+          "Shoalglass Displays"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "East Sound indium ingots"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "74d2286a-1b87-4984-8dd1-c5bd466ecca5",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "f99b12be-d79e-55e0-9085-6ca4addc09dc",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "a2a8a6f3-1b59-56ce-8cd2-1d84fb567549",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "52afb8f1-1816-501c-86f5-a7cf521879ed",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "ce472fc2-3f42-585e-a1ea-41aded10490c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "9e2ca548-13d5-58c1-96de-c481d6988857",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "d01782ea-fad6-5ed1-9c9f-5cc21e183de4",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "73ca00e7-02ce-5b60-8832-dec02c43b624",
+          "type": "receives-water-from"
+        },
+        {
+          "dest-uuid": "bf7e40db-7e91-5671-8a6e-af8e49c7d32d",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "9df1eaab-6203-51c4-bd84-c7343ae224c1",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "567cca8f-c3f5-58ab-be55-71b4cc0493d7",
+          "type": "uses-transport-route"
+        }
+      ],
+      "uuid": "c23d57e7-d7b7-5a33-8205-e709d617ce38",
+      "value": "East Sound Recovery Works"
+    },
+    {
+      "description": "Riverlight Panel Works uses this material from East Sound Recovery Works to make Riverlight display panels.",
+      "meta": {
+        "entity-type": [
+          "rare-material-product"
+        ],
+        "material": [
+          "Indium"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Processed material"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "c23d57e7-d7b7-5a33-8205-e709d617ce38",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "9e2ca548-13d5-58c1-96de-c481d6988857",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "a2a8a6f3-1b59-56ce-8cd2-1d84fb567549",
+      "value": "East Sound indium ingots"
+    },
+    {
+      "description": "Riverlight Panel Works uses East Sound indium ingots to make Riverlight display panels for Delta Gateway, Steppe Yard, Sound Harbor and Continental Control.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Neruva Federation",
+        "entity-type": [
+          "rare-material-facility"
+        ],
+        "facility-id": [
+          "RM18"
+        ],
+        "facility-type": [
+          "Component plant"
+        ],
+        "geographic-feature-id": [
+          "9e2ca548-13d5-58c1-96de-c481d6988857"
+        ],
+        "latitude": [
+          "-32"
+        ],
+        "longitude": [
+          "27"
+        ],
+        "material": [
+          "Indium"
+        ],
+        "operator": [
+          "Shoalglass Displays"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Riverlight display panels"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "cfe1b22e-38b5-4077-bb90-b2bc5fedb965",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "f99b12be-d79e-55e0-9085-6ca4addc09dc",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "6168db11-2e14-50c1-a207-b2b771fe2a34",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "c23d57e7-d7b7-5a33-8205-e709d617ce38",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "a2a8a6f3-1b59-56ce-8cd2-1d84fb567549",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "394252c7-1651-5a3a-86b0-75cc07a89819",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "f0c047c4-b145-59cc-83f8-f2e15a7cb74d",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "bf7e40db-7e91-5671-8a6e-af8e49c7d32d",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "156bf5c7-67a6-5067-8721-9f07d50e80ca",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "16d9efa9-79d3-51fb-9dd2-34f11f87468a",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "fd510da1-f942-5112-bbdf-888da49b8b0b",
+          "type": "receives-water-from"
+        },
+        {
+          "dest-uuid": "7bd507fe-b88c-59b9-a4d1-d290020147f6",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "a8a57b75-e769-5ba1-b6b2-fdff1caa2b30",
+          "type": "uses-telecom-provider"
+        }
+      ],
+      "uuid": "9e2ca548-13d5-58c1-96de-c481d6988857",
+      "value": "Riverlight Panel Works"
+    },
+    {
+      "description": "Information displays at passenger and freight terminals and in the control centre.",
+      "meta": {
+        "entity-type": [
+          "rare-material-product"
+        ],
+        "material": [
+          "Indium"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Component"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "9e2ca548-13d5-58c1-96de-c481d6988857",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "394252c7-1651-5a3a-86b0-75cc07a89819",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "f0c047c4-b145-59cc-83f8-f2e15a7cb74d",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "bf7e40db-7e91-5671-8a6e-af8e49c7d32d",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "156bf5c7-67a6-5067-8721-9f07d50e80ca",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "6168db11-2e14-50c1-a207-b2b771fe2a34",
+      "value": "Riverlight display panels"
+    },
+    {
+      "description": "Orchard Kiln Ceramics operates the yttrium supply chain from Ochre Hill Mine in Quenari League to Waystone Ceramics in Ilyndor.",
+      "meta": {
+        "company-type": [
+          "Mineral extraction and processing"
+        ],
+        "country": "Quenari League",
+        "entity-type": [
+          "facility-company"
+        ],
+        "material": [
+          "Yttrium"
+        ],
+        "planet": [
+          "Nacre"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "8fa629f1-8056-5ba6-926e-fd99b69b42ef",
+          "type": "operator-of"
+        },
+        {
+          "dest-uuid": "15eb3763-81c7-5d7f-af5e-2d62f1c6548f",
+          "type": "operator-of"
+        },
+        {
+          "dest-uuid": "91040f2a-2c1c-596e-8496-388641a2d995",
+          "type": "operator-of"
+        }
+      ],
+      "uuid": "62125552-cdf3-5e7c-9f7a-5fd7485af847",
+      "value": "Orchard Kiln Ceramics"
+    },
+    {
+      "description": "Ochre Hill Mine supplies Ochre Hill rare-earth concentrate to Orchard Oxide Works in Quenari League.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Quenari League",
+        "entity-type": [
+          "rare-material-facility"
+        ],
+        "facility-id": [
+          "RM19"
+        ],
+        "facility-type": [
+          "Mine"
+        ],
+        "geographic-feature-id": [
+          "8fa629f1-8056-5ba6-926e-fd99b69b42ef"
+        ],
+        "latitude": [
+          "-46"
+        ],
+        "longitude": [
+          "-97"
+        ],
+        "material": [
+          "Yttrium"
+        ],
+        "operator": [
+          "Orchard Kiln Ceramics"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Ochre Hill rare-earth concentrate"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "62125552-cdf3-5e7c-9f7a-5fd7485af847",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "bdec10ca-cc1d-5f59-8af8-51110931d617",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "15eb3763-81c7-5d7f-af5e-2d62f1c6548f",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "6cd6ca5e-ea24-5cc9-a821-0ea8e8bd65a8",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "38bc0273-5b09-5f11-a263-ab83ce549fe2",
+          "type": "receives-water-from"
+        },
+        {
+          "dest-uuid": "a4788601-2f69-5810-ae59-aa6df5d19041",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "1747fb93-72b2-54dd-add1-8852bb420adb",
+          "type": "uses-telecom-provider"
+        }
+      ],
+      "uuid": "8fa629f1-8056-5ba6-926e-fd99b69b42ef",
+      "value": "Ochre Hill Mine"
+    },
+    {
+      "description": "Orchard Oxide Works receives this concentrate from Ochre Hill Mine for yttrium production.",
+      "meta": {
+        "entity-type": [
+          "rare-material-product"
+        ],
+        "material": [
+          "Yttrium"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Mineral concentrate"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "8fa629f1-8056-5ba6-926e-fd99b69b42ef",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "15eb3763-81c7-5d7f-af5e-2d62f1c6548f",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "bdec10ca-cc1d-5f59-8af8-51110931d617",
+      "value": "Ochre Hill rare-earth concentrate"
+    },
+    {
+      "description": "Orchard Oxide Works processes Ochre Hill rare-earth concentrate and dispatches Orchard yttrium oxide to Waystone Ceramics via the Orchard Road.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Quenari League",
+        "entity-type": [
+          "rare-material-facility"
+        ],
+        "facility-id": [
+          "RM20"
+        ],
+        "facility-type": [
+          "Refinery"
+        ],
+        "geographic-feature-id": [
+          "15eb3763-81c7-5d7f-af5e-2d62f1c6548f"
+        ],
+        "latitude": [
+          "-33"
+        ],
+        "longitude": [
+          "-91"
+        ],
+        "material": [
+          "Yttrium"
+        ],
+        "operator": [
+          "Orchard Kiln Ceramics"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Orchard yttrium oxide"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "54670ad5-49fe-4d0c-8a81-84b06a8b5050",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "62125552-cdf3-5e7c-9f7a-5fd7485af847",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "6962739e-5e09-56be-bd5e-71aec523543e",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "8fa629f1-8056-5ba6-926e-fd99b69b42ef",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "bdec10ca-cc1d-5f59-8af8-51110931d617",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "91040f2a-2c1c-596e-8496-388641a2d995",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "6cd6ca5e-ea24-5cc9-a821-0ea8e8bd65a8",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "38bc0273-5b09-5f11-a263-ab83ce549fe2",
+          "type": "receives-water-from"
+        },
+        {
+          "dest-uuid": "a4788601-2f69-5810-ae59-aa6df5d19041",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "1747fb93-72b2-54dd-add1-8852bb420adb",
+          "type": "uses-telecom-provider"
+        },
+        {
+          "dest-uuid": "24530724-25ed-5089-9201-997a393a3dbd",
+          "type": "uses-transport-route"
+        }
+      ],
+      "uuid": "15eb3763-81c7-5d7f-af5e-2d62f1c6548f",
+      "value": "Orchard Oxide Works"
+    },
+    {
+      "description": "Waystone Ceramics uses this material from Orchard Oxide Works to make Waystone ceramic pump seals.",
+      "meta": {
+        "entity-type": [
+          "rare-material-product"
+        ],
+        "material": [
+          "Yttrium"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Processed material"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "15eb3763-81c7-5d7f-af5e-2d62f1c6548f",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "91040f2a-2c1c-596e-8496-388641a2d995",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "6962739e-5e09-56be-bd5e-71aec523543e",
+      "value": "Orchard yttrium oxide"
+    },
+    {
+      "description": "Waystone Ceramics uses Orchard yttrium oxide to make Waystone ceramic pump seals for Tidegate Desalination Plant, Sound Lubricants, Delta Refinery and Sunvale Fruit Works.",
+      "meta": {
+        "coordinate-reference": [
+          "nacre-atlas-v2"
+        ],
+        "country": "Ilyndor",
+        "entity-type": [
+          "rare-material-facility"
+        ],
+        "facility-id": [
+          "RM21"
+        ],
+        "facility-type": [
+          "Component plant"
+        ],
+        "geographic-feature-id": [
+          "91040f2a-2c1c-596e-8496-388641a2d995"
+        ],
+        "latitude": [
+          "-20"
+        ],
+        "longitude": [
+          "-35"
+        ],
+        "material": [
+          "Yttrium"
+        ],
+        "operator": [
+          "Orchard Kiln Ceramics"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product": [
+          "Waystone ceramic pump seals"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "1e875520-fb3e-4d26-a982-44a5fb7f9375",
+          "type": "located-in"
+        },
+        {
+          "dest-uuid": "62125552-cdf3-5e7c-9f7a-5fd7485af847",
+          "type": "operated-by"
+        },
+        {
+          "dest-uuid": "2fe85d16-1056-575b-a1cd-09ab60245c2d",
+          "type": "manufactures"
+        },
+        {
+          "dest-uuid": "15eb3763-81c7-5d7f-af5e-2d62f1c6548f",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "6962739e-5e09-56be-bd5e-71aec523543e",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "65ee96b1-0597-516d-9eec-6db673d1b7bd",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "ed113d9b-06c0-51d7-9dba-c391dfec34c2",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "10c97512-8748-50a9-acd6-e0f8b875bf41",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "ff560f6a-c3b1-53bc-bbbd-23dad734b815",
+          "type": "supplies"
+        },
+        {
+          "dest-uuid": "993b1bc9-2616-5c0c-be4c-c3b8586dfebd",
+          "type": "draws-power-from"
+        },
+        {
+          "dest-uuid": "31c6340b-f548-53a8-b107-20a6ea249021",
+          "type": "receives-water-from"
+        },
+        {
+          "dest-uuid": "0dbdda68-7b32-5cd8-866f-298ec948c46f",
+          "type": "stages-supplies-via"
+        },
+        {
+          "dest-uuid": "69aa2d21-8251-52f8-91c0-c33b1f684040",
+          "type": "uses-telecom-provider"
+        }
+      ],
+      "uuid": "91040f2a-2c1c-596e-8496-388641a2d995",
+      "value": "Waystone Ceramics"
+    },
+    {
+      "description": "Wear-resistant seals for pumps handling water, oil and fruit juice.",
+      "meta": {
+        "entity-type": [
+          "rare-material-product"
+        ],
+        "material": [
+          "Yttrium"
+        ],
+        "planet": [
+          "Nacre"
+        ],
+        "product-type": [
+          "Component"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "91040f2a-2c1c-596e-8496-388641a2d995",
+          "type": "manufactured-by"
+        },
+        {
+          "dest-uuid": "65ee96b1-0597-516d-9eec-6db673d1b7bd",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "ed113d9b-06c0-51d7-9dba-c391dfec34c2",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "10c97512-8748-50a9-acd6-e0f8b875bf41",
+          "type": "used-by"
+        },
+        {
+          "dest-uuid": "ff560f6a-c3b1-53bc-bbbd-23dad734b815",
+          "type": "used-by"
+        }
+      ],
+      "uuid": "2fe85d16-1056-575b-a1cd-09ab60245c2d",
+      "value": "Waystone ceramic pump seals"
+    }
+  ],
+  "version": 1
+}

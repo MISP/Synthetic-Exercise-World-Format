@@ -794,6 +794,14 @@
         {
           "dest-uuid": "8c4b1089-f295-52ac-a5a0-53bf83e50051",
           "type": "terminates"
+        },
+        {
+          "dest-uuid": "9e2ca548-13d5-58c1-96de-c481d6988857",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "6168db11-2e14-50c1-a207-b2b771fe2a34",
+          "type": "uses"
         }
       ],
       "uuid": "394252c7-1651-5a3a-86b0-75cc07a89819",
@@ -1237,6 +1245,14 @@
         {
           "dest-uuid": "64bedec8-c65c-588a-b022-07e9815e365a",
           "type": "coordinates-with"
+        },
+        {
+          "dest-uuid": "9e2ca548-13d5-58c1-96de-c481d6988857",
+          "type": "supplied-by"
+        },
+        {
+          "dest-uuid": "6168db11-2e14-50c1-a207-b2b771fe2a34",
+          "type": "uses"
         }
       ],
       "uuid": "156bf5c7-67a6-5067-8721-9f07d50e80ca",
@@ -1725,5 +1741,5 @@
       "value": "Steppe Cargo Link"
     }
   ],
-  "version": 3
+  "version": 4
 }
