@@ -10,13 +10,15 @@ For a first exercise, try [Delta Port](misp-exercise/README.md). At 09:05 UTC, t
 
 ## Run an exercise in MISP
 
+[Tag exercise events and filter sync](misp-exercise/README.md#tag-exercise-events) before exchanging data. The downloadable MISP events in this repository start on hold.
+
 | Exercise | What you’ll practice |
 |---|---|
 | [NACRE-01 · Delta Port](misp-exercise/README.md) | Load the Galaxies, record the incident and write an assessment. Add a second team to test sharing. |
 | [NACRE-02 · Telecom defence](misp-exercise/telecom-defence.md) | Share URL and IP-port objects, test protections against synthetic traffic and retire a withdrawn indicator. |
 | [NACRE-03 · Invoice investigation](misp-exercise/invoice-investigation.md) | Investigate an invoice lure, distinguish object references from correlations and share an event extension with one restricted attribute. |
 | [NACRE-04 · Who cleared Delta Port?](misp-exercise/media-review.md) | Trace a disputed notice, record dissent and use MISP 3.0.2 Review to check a correction and a disinformation finding. |
-| [BJ-17 · Basin Junction (MISP Book)](https://www.circl.lu/doc/misp/intrep/) | Compare dispatch and receipt reports by pump model and decide whether to close the consignment. |
+| [BJ-17 · Basin Junction (MISP Book)](https://www.circl.lu/doc/misp/intrep/) | Compare dispatch and receipt reports by pump model and decide whether to close the consignment. [BJ-17 event tags](misp-exercise/README.md#bj-17-basin-junction) |
 
 To design your own exercise, start with a [scenario idea](#scenario-ideas), choose the [countries](#country-index) involved and follow their [extension relationships](#extension-relationships). To use the records in another tool, see [Integrating the dataset](#integrating-the-dataset).
 

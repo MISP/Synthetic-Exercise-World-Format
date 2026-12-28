@@ -20,6 +20,21 @@ Ask the administrator to confirm the database migration created the `reviews` ta
 2. Open **[EXERCISE] NACRE-04 · Who cleared Delta Port? H17 (starter)**. Check **Your organisation only**, **Unpublished**, four text Attributes and one event Note, N1. If N1 is missing, add the quoted draft above as an event Note labelled N1.
 3. For each update, add one **Other → text** Attribute per record. Copy the complete line starting with its ID, including its source and date. Leave **For IDS** off and set **Disable correlation**. Keep the event, Attributes and each Analyst Data entry **Your organisation only**. Use the dates in the cards for the scenario and let MISP record the actual review times.
 
+### Check the starter tags
+
+Verify the [four common event tags](README.md#tag-exercise-events) and these tags before opening Review. The analyst follows links between posts to advise on a dispatch decision.
+
+```text
+sewf:scenario="nacre-04"
+sewf:extension="social-posts"
+sewf:depth="relationships"
+sewf:level="tactical"
+sewf:mode="hands-on"
+sewf:role="inject"
+```
+
+Keep **Push** and **Pull** off for Events and Analyst Data. Leave `sewf:handover="hold"` on both the starter and worked event. Even a fully reviewed queue stays inside this organisation.
+
 ## Round 1 · Would you send the convoy?
 
 **8 February, 15:00 UTC · 10 minutes**
@@ -102,4 +117,4 @@ python3 check_nacre_04.py export.json
 
 Check the source and destination of each link. A PyMISP 3.0.0 round trip can preserve the count while moving the source from a Note to the event. Use the original JSON for import.
 
-After the exercise, compare the [post trail](../extensions/social-posts/README.md), [newsroom reviews](../extensions/media/README.md) and [account decisions](../extensions/social-media/README.md). The exercise draws on the review and handover methods in [Dulaunoy and Bonhomme’s MISP study](https://github.com/adulau/fimi-misp-paper) and the [MISP Book Review walkthrough](https://www.circl.lu/doc/misp/disinformation/#disinfo-review-queue).
+The worked event uses `sewf:role="assessment"` instead of inject and adds `sewf:extension="media"` and `sewf:extension="social-media"` for the newsroom and account evidence. After the exercise, compare the [post trail](../extensions/social-posts/README.md), [newsroom reviews](../extensions/media/README.md) and [account decisions](../extensions/social-media/README.md). The exercise draws on the review and handover methods in [Dulaunoy and Bonhomme’s MISP study](https://github.com/adulau/fimi-misp-paper) and the [MISP Book Review walkthrough](https://www.circl.lu/doc/misp/disinformation/#disinfo-review-queue).

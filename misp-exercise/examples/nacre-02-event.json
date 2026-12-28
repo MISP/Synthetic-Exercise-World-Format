@@ -7,6 +7,19 @@
     "threat_level_id": "4",
     "analysis": "0",
     "published": false,
+    "Tag": [
+      {"name": "exercise:synthetic-model=\"nacre\"", "exportable": true},
+      {"name": "sewf:scope=\"exercise-only\"", "exportable": true},
+      {"name": "sewf:setting=\"nacre\"", "exportable": true},
+      {"name": "sewf:handover=\"hold\"", "exportable": true},
+      {"name": "sewf:scenario=\"nacre-02\"", "exportable": true},
+      {"name": "sewf:extension=\"telecom\"", "exportable": true},
+      {"name": "sewf:depth=\"relationships\"", "exportable": true},
+      {"name": "sewf:level=\"tactical\"", "exportable": true},
+      {"name": "sewf:mode=\"replay\"", "exportable": true},
+      {"name": "sewf:mode=\"sharing\"", "exportable": true},
+      {"name": "sewf:role=\"inject\"", "exportable": true}
+    ],
     "Object": [
       {
         "uuid": "2e2d395e-829c-59ef-bcf4-5349889533f7",
