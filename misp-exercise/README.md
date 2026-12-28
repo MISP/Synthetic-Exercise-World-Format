@@ -17,6 +17,58 @@ NACRE-04 uses the MISP 3.0.2 Review tab to investigate two disputed clearances a
 3. Give exercise authors permission to create and edit their organisation's events, attach tags and Galaxy clusters, and create Analyst Data. Give publication permission to the designated reviewer. Use separate Sync user accounts for instance-to-instance sharing and leave production peers, feeds, email notifications, and downstream detection integrations outside the exercise.
 4. Use the same fictitious country names and incident ID in all handovers. Give defenders the public brief and keep the later injects with Exercise Control. Start with manually triggered sync so the facilitator can see who received each item.
 
+## Tag exercise events
+
+On each isolated instance, enable the **exercise** and **sewf** taxonomies and their tags. If your catalogue lacks SEWF, use the exact names from the [proposed taxonomy](https://github.com/MISP/misp-taxonomies/pull/372) as global, exportable tags in the lab. Include both handover states. Record the taxonomy revision with the run.
+
+Apply these four **global event tags** to every new exercise event. The JSON examples in this repository already include them. Check the saved event after import, as permissions or import settings can prevent tags from being attached.
+
+```text
+exercise:synthetic-model="nacre"
+sewf:scope="exercise-only"
+sewf:setting="nacre"
+sewf:handover="hold"
+```
+
+Keep the scope tag through release and debrief. Hold means no peer exchange, even when an exercise calls for publication inside one instance. Only the reviewer should change the handover state. Tags describe intent. Distribution, sharing groups and peer configuration control access.
+
+Add the scenario and describe what participants do. Choose the highest decision level required and how much of the world model the event uses. For example, a team can make an operational decision using links between ports without simulating the whole network. Add each relevant world extension and mode. Use Galaxy clusters for individual places and organisations.
+
+### NACRE-01 Delta Port
+
+Add these tags to the dispatch delay inject for the multi-team tabletop round.
+
+```text
+sewf:scenario="nacre-01"
+sewf:extension="transport"
+sewf:depth="relationships"
+sewf:level="operational"
+sewf:mode="tabletop"
+sewf:role="inject"
+```
+
+For a separate Neruva reply, start on hold with the same scenario and transport context and use `sewf:role="response"` in place of inject. Review the return path independently. For a single-instance run, leave Push and Pull off. For separate instances, follow the [release pilot](#set-the-rules-and-run-a-release-pilot) in each direction.
+
+### BJ-17 Basin Junction
+
+After importing the [MISP Book consignment event](https://www.circl.lu/doc/misp/intrep/), add the four common tags above and the following tags. The relief desk uses named units and locations to decide whether to close a consignment. The report links are evidence within the event.
+
+```text
+sewf:scenario="bj-17"
+sewf:depth="entities"
+sewf:level="tactical"
+sewf:mode="hands-on"
+sewf:role="assessment"
+```
+
+Leave Push and Pull off, keep the event unpublished and **Your organisation only**, and check that the reply and any corrected receipt stay within the desk. A new reply does not change the handover state.
+
+### Keep exercise data off external peers
+
+Leave production peers disconnected. On any non-exercise route that could carry these events, add `sewf:scope="exercise-only"` to **Push rules → Tags → Blockedlist** at the sender and **Pull rules → Tags → Blockedlist** at the receiver. Keep this exclusion even for approved events. Test with an isolated stand-in for the external peer. **Test Push Rules** and **Test Pull Rules** should exclude even a published, otherwise eligible approved exercise event. Verify that no exercise UUID arrives.
+
+An untagged event can escape a tag filter. Restrict group membership, exports, feeds and API access separately. A hold cannot recall copies already delivered.
+
 ## Load the Nacre Galaxy and clusters
 
 MISP loads a Galaxy definition from `galaxies/` and its cluster collection from `clusters/`. Install both files on every peer. NACRE-01 uses the base `exercise-world` pair and the `exercise-world-transport` extension. Other extensions can be added using the dependencies in their individual guides. Keep the original UUIDs and use the same catalog revisions on all teams' instances. [World extensions](../README.md#world-extensions)
@@ -109,7 +161,7 @@ Use the relevant attribute's **Sighting details** control if a team receives an 
 
 ![The MISP Assessment card displaying a Note, an Opinion, and a Relationship.](figures/misp3-event-assessment.png)
 
-Before sending the event, have the reviewer check the two attributes, attached clusters, report references, and each record's audience. On a single instance, publish the reviewed event with **Your organisation only** and notifications off. For team exchange, first complete the [release pilot](#set-the-rules-and-run-a-release-pilot) below. Then change the event to the approved sharing group, set the report to **Inherit event** if it goes to the same recipients, and review the audience of each analyst record. Select **Publish** with notifications off and verify receipt. A draft's privacy depends on its distribution. [MISP publication and review](https://www.circl.lu/doc/misp/using-the-system/#publish-an-event)
+Before sending the event, have the reviewer check the two attributes, attached clusters, report references, and each record's audience. On a single instance, publish the reviewed event with **Your organisation only** and notifications off. For team exchange, first complete the [release pilot](#set-the-rules-and-run-a-release-pilot) below. Then replace hold with approved, change the event to the approved sharing group, set the report to **Inherit event** if it goes to the same recipients, and review the audience of each analyst record. Select **Publish** with notifications off and verify receipt. A draft's privacy depends on its distribution. [MISP publication and review](https://www.circl.lu/doc/misp/using-the-system/#publish-an-event)
 
 ![The MISP Publish dialog with the optional notification switch.](figures/misp3-publish.png)
 
@@ -153,17 +205,27 @@ After the peer records exist, open **Sync → Sharing Groups → List Sharing Gr
 
 ### Set the rules and run a release pilot
 
-1. Create agreed global event tags on the exercise instances. This run uses `nacre-01:handover="approved"` and `nacre-01:handover="hold"`. Record both as exercise workflow labels. The sharing group defines audience and the tags narrow candidacy for this pull.
-2. In the receiving server entry's **Pull rules**, allow the approved tag, block the hold tag, and allow the source host organisation by UUID. Save the rules. Keep scheduled pulls paused while testing. [MISP pull rules](https://www.circl.lu/doc/misp/first-synchronization/#pull-rules-and-time-windows)
-3. On the source, prepare a shareable pilot with the approved tag and matching sharing group. Also create a published synthetic control record with the same group and both tags to test the block rule. Keep a third draft organisation-only. Use a separate pairwise group when testing whether another country is excluded.
-4. Use **Test connection**, then **Test Pull Rules** from the server list. Confirm the candidate set and select **Pull all** on the receiver to exercise the saved rules. Check the job and compare actual event UUIDs, creator organisation, distribution, global tags and Galaxy attachments, report links, and any enabled Analyst Data. Verify that the held record and private draft stay out of the receiving instance.
+Use a dedicated exercise peer and sharing group for this run. On **Neruva**, edit the saved Control server under **Sync rules → Pull rules**. Leave Push and scheduled sync off. [MISP sync rules](https://www.circl.lu/doc/misp/first-synchronization/#pull-rules-and-time-windows)
+
+| Pull rule | Control to Neruva |
+|---|---|
+| Tags → Allowedlist | Only `sewf:handover="approved"` |
+| Tags → Blockedlist | `sewf:handover="hold"` |
+| Organisations → Allowedlist | Creator organisation (Orgc) UUID of Ilyndor Control |
+
+For the reverse pull, use Neruva Defenders’ creator UUID. For other countries substitute the actual producer. A tag allowedlist matches **any** listed tag. Adding a scenario or scope there would admit events without approval. MISP 3.0 can also match an allowed tag on a visible attribute, so reserve handover tags for events. The blocked tag must be on the event to exclude it.
+
+1. Save the rules. Check that the selected tags appear in the intended lists. Use **Pull all** for a full pull with the saved filters. Direct **Fetch** and the **Update** technique bypass these selection rules.
+2. On the source, check the scope, scenario, run, recipient group and event contents. For one synthetic pilot in the group, replace `sewf:handover="hold"` with `sewf:handover="approved"` and publish with notifications off.
+3. Publish two fresh controls from the same creator to the same group, one held and one without a handover tag. Keep another draft organisation-only. Test an approved event in a different country's group too. Only the approved in-group pilot should arrive. Stop if the results differ.
+4. Use **Test connection**, then **Test Pull Rules** from the server list. Confirm the candidate set and select **Pull all** on the receiver to exercise the saved rules. Check the job and compare actual event UUIDs, creator organisation, distribution, global tags and Galaxy attachments, report links, and any enabled Analyst Data. Verify that every control UUID stays out of the receiving instance.
 5. Open the result as an ordinary recipient and check that the group covers the intended readers. Repeat the positive and negative checks for every direction and country before running a timed round. If an annotation is missing, check its own distribution and the peer's **Analyst data** switch in addition to the parent event's result. [MISP pilot procedure](https://www.circl.lu/doc/misp/first-synchronization/#test-the-rules-and-run-a-pilot)
 
 ![The MISP Pull rules form with separate allow and block lists for tags and organisations.](figures/pull-rules.png)
 
-For each approved inject or response, select the intended sharing group, apply the approved tag, and clear any hold tag as part of review. Publish the reviewed version and have the recipient run **Pull all** on the saved peer. Record the event UUID, intended audience, and receipt confirmation in Control's handover log.
+For each approved inject or response, select the intended sharing group, replace hold with approved, and retain the exercise-only scope. Publish the reviewed version and have the recipient run **Pull all** on the saved peer. Record the event UUID, intended audience, and receipt confirmation in Control's handover log.
 
-For an exercise without server sync, have Control share a reviewed **MISP JSON** event export through the agreed exercise channel. On the recipient, review the import audience and publication settings before uploading the export. Confirm the event UUID, creator, fields, and locks after import. Use the locally authored **POST `/events/add`** fixture only to seed the original exercise event. [MISP event exports](https://www.circl.lu/doc/misp/using-the-system/#exporting-data)
+For an exercise without server sync, have Control verify the audience, replace hold with approved and share a reviewed **MISP JSON** event export through the agreed exercise channel. On the recipient, review the import audience and publication settings before uploading the export. Confirm the event UUID, creator, fields, and locks after import. Use the locally authored **POST `/events/add`** fixture only to seed the original exercise event. [MISP event exports](https://www.circl.lu/doc/misp/using-the-system/#exporting-data)
 
 ### Run the round and debrief
 

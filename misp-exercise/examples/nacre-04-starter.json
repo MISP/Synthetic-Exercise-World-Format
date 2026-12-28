@@ -7,6 +7,18 @@
     "analysis": "1",
     "threat_level_id": "4",
     "published": false,
+    "Tag": [
+      {"name": "exercise:synthetic-model=\"nacre\"", "exportable": true},
+      {"name": "sewf:scope=\"exercise-only\"", "exportable": true},
+      {"name": "sewf:setting=\"nacre\"", "exportable": true},
+      {"name": "sewf:handover=\"hold\"", "exportable": true},
+      {"name": "sewf:scenario=\"nacre-04\"", "exportable": true},
+      {"name": "sewf:extension=\"social-posts\"", "exportable": true},
+      {"name": "sewf:depth=\"relationships\"", "exportable": true},
+      {"name": "sewf:level=\"tactical\"", "exportable": true},
+      {"name": "sewf:mode=\"hands-on\"", "exportable": true},
+      {"name": "sewf:role=\"inject\"", "exportable": true}
+    ],
     "Attribute": [
       {
         "uuid": "51a7af54-85ef-4cf4-9156-d4a1c83da5f1",

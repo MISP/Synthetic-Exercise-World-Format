@@ -39,6 +39,28 @@ From **Objects**, choose **Add Object** and select the template. Use the relatio
 
 You can also create the unpublished event and both objects by pasting the supplied JSON into **API → REST client** and submitting **POST `/events/add`** on the DeltaReach instance. Use a key for an authorised author. Inspect the response and saved Objects tab, then attach the Galaxy context below. The fixture uses fixed event, object, and attribute UUIDs. Use fresh UUIDs for an independent run on the same instance. [NACRE-02 starter event](examples/nacre-02-event.json) · [Pinned URL template](https://github.com/MISP/misp-objects/blob/478075d8a79fa9e0b01f79a1835a64f2461fa866/objects/url/definition.json) · [Pinned IP-port template](https://github.com/MISP/misp-objects/blob/478075d8a79fa9e0b01f79a1835a64f2461fa866/objects/ip-port/definition.json)
 
+### Tag the DeltaReach handover
+
+Check the [four common event tags](README.md#tag-exercise-events) and these tags on the saved event. The teams use the links between operators and routes to choose immediate actions during a replay.
+
+```text
+sewf:scenario="nacre-02"
+sewf:extension="telecom"
+sewf:depth="relationships"
+sewf:level="tactical"
+sewf:mode="replay"
+sewf:mode="sharing"
+sewf:role="inject"
+```
+
+For separate instances, run the [release pilot](README.md#set-the-rules-and-run-a-release-pilot) on both Corridor Exchange and Tidegrid Fiber. On each receiver’s DeltaReach peer, set **Pull rules** as follows.
+
+- **Tags → Allowedlist** — only `sewf:handover="approved"`.
+- **Tags → Blockedlist** — `sewf:handover="hold"`.
+- **Organisations → Allowedlist** — DeltaReach’s creator organisation UUID.
+
+Leave Push off. Use a fresh three-team group for this run. On a shared instance, disable Pull too and keep hold throughout the local exercise.
+
 ### Attach the Galaxy context
 
 After creating the event and objects, either manually or with the starter JSON, open the event's Galaxy picker. Attach **Neruva Federation** from **Synthetic Exercise World** and **DeltaReach**, **Delta Trunk**, and **Coastal Link** from **Synthetic Exercise World - Telecommunications**. Use global attachment scope for all four clusters so the context travels with the approved event. Verify the four attachments before preparing the brief.
@@ -52,7 +74,7 @@ In **Reports**, add **NACRE-02 · Partner protection brief** with **Inherit even
 
 A full MISP JSON event carries object membership and named relations. For the exercise, review that representation in the receiving MISP or export it with the event's MISP JSON download. Use all three fields for a flow match. A flat list of attributes loses the tuple's AND semantics, and **Publish** distributes intelligence without placing controls on a gateway or router. Warninglists or IDS-only exports may omit these training values. Use the replay and keep the local warninglists in effect. [MISP Objects guide](https://www.circl.lu/doc/misp/misp-objects/#objects-encoding)
 
-At **09:25 UTC**, review and publish to an approved group containing the **three telecom teams' organisations and their instances**. Scope it to this handover. Set the event and report audience deliberately, and keep any team-only annotation organisation-only. For native sync, use a round-specific approved tag such as `nacre-02:handover="approved"`, allow it in each receiving peer's Pull rules, and block the matching hold tag. Test the rules, run **Pull all** on both partner instances, and verify that an unrelated organisation lacks access. On a single instance, the partners perform those same visibility checks on the shared event. [Release pilot and recipient checks](README.md#set-the-rules-and-run-a-release-pilot)
+At **09:25 UTC**, review the event for a group containing the **three telecom teams' organisations and their instances**. Scope it to this handover. Set the event and report audience deliberately, and keep any team-only annotation organisation-only. For native sync, replace hold with approved and retain the exercise-only scope. Publish with notifications off. For separate instances, run **Pull all** on both partner instances and verify that an unrelated organisation lacks access. On a single instance, the partners perform those same visibility checks on the shared event. [Release pilot and recipient checks](README.md#set-the-rules-and-run-a-release-pilot)
 
 Before opening the replay, each partner confirms the event UUID and creator, all four Galaxy attachments, the brief and both live references, the two objects and five relations, the priority guidance, and the intended audience. Exercise Control logs each confirmation.
 
@@ -60,7 +82,7 @@ Before opening the replay, each partner confirms the event UUID and creator, all
 
 Give each partner its rows **R01–R06** from the [replay CSV](examples/nacre-02-replay.csv). Start at **09:32 UTC** using the reviewed brief. Filter the CSV by operator. For web rows, compare the exact `url` field with URL01. For flow rows, compare `destination_ip`, `destination_port`, and `protocol` with all three FLOW01 relations. Record the action, the object UUID that justified it, and the time. In the replay, **deny** and **alert** are decisions recorded on paper or in your offline test harness. **Allow** means the exercise control takes no action on that row.
 
-At **09:50 UTC**, Control releases a correction to the **DeltaReach** author. Approved maintenance telemetry accounts for the observed FLOW01 connection. On the same event, update the brief to **retire the FLOW01 alert guidance**, give the reason and effective time, and keep the source observation for the audit trail. The URL guidance retains its original expiry. Have the DeltaReach reviewer republish the update and both peers confirm receipt of the revised report and the unchanged event UUID. Both teams revise their local exercise actions before opening **R07–R08**.
+At **09:50 UTC**, Control releases a correction to the **DeltaReach** author. Approved maintenance telemetry accounts for the observed FLOW01 connection. On the same event, return the handover to hold, add `sewf:role="correction"` and update the brief to **retire the FLOW01 alert guidance**, give the reason and effective time, and keep the source observation for the audit trail. The URL guidance retains its original expiry. For native sync, have the DeltaReach reviewer replace hold with approved after review, republish and ask both partners to run **Pull all**. For the shared instance, republish locally with hold. Have both teams confirm receipt of the revised report and the unchanged event UUID. Both teams revise their local exercise actions before opening **R07–R08**.
 
 | Replay rows | Facilitator's expected result |
 |---|---|
